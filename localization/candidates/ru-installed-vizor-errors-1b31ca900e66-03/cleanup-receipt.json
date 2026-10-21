@@ -1,0 +1,40 @@
+{
+  "pid": 33521,
+  "signalSent": true,
+  "stoppedPids": [
+    33521
+  ],
+  "allExactPathProcessesStopped": true,
+  "processStoppedVerified": true,
+  "ownerProfiles": [
+    {
+      "path": "/Users/antonkrutov/Library/Application Support/unity.Weappy.This Is The Police",
+      "filesBefore": 6,
+      "filesAfter": 6,
+      "exact": true
+    },
+    {
+      "path": "/Users/antonkrutov/Library/Application Support/Weappy/This Is The Police",
+      "filesBefore": 0,
+      "filesAfter": 0,
+      "exact": true
+    }
+  ],
+  "allOwnerProfilesExact": true,
+  "qaProfile": "/Users/antonkrutov/Library/Application Support/VNRevivalQA/PoliceRUProbe20261022VizorErrors03",
+  "qaProfileFiles": {
+    "Settings.xml": "821314a1d4c0889dedd81c384955a663ccbb1de835b7886f5fa75fc4f991707a",
+    "Unity/ff1a2040-ae3d-4ec0-a9fb-dfcdd9d3fa84/Analytics/ArchivedEvents/179261934600002.6974d1a9/e": "e365006a7cd77a6a47d23b3d8ecdb389b8343439be10412a73dd36b3ca5d692f",
+    "Unity/ff1a2040-ae3d-4ec0-a9fb-dfcdd9d3fa84/Analytics/ArchivedEvents/179261934600002.6974d1a9/s": "2c1e54a42be548ffb78310c7f989e6b4828a71c3febcc33ac98af583cc9a7f05",
+    "Unity/ff1a2040-ae3d-4ec0-a9fb-dfcdd9d3fa84/Analytics/config": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Unity/ff1a2040-ae3d-4ec0-a9fb-dfcdd9d3fa84/Analytics/values": "e2258f343753a86426c652fc7a7ffce86b48e7195b281cbedaa1913a8492f614"
+  },
+  "campaignSaveCreated": false,
+  "candidateSha256": "1b31ca900e66a14fcb8bed6070f1863e869293e189692b649eb9788c8e3c6259",
+  "managedSha256": {
+    "PoliceProbeBridge.dll": "5ee5e62ba942fdda0cb40cb8040ee011496b8202ee31b47bfd38faaa40b450e2",
+    "Assembly-CSharp.dll": "c588ec68e80638297ce760c217a1746b207325bd4a74f5c45fcf33f696bba73e",
+    "UnityEngine.dll": "4073c9dc0953fc16af914b975040f7343f33f6a2ff1835beabce886466b10364",
+    "VnrFontRuntime.dll": "bf565c3aff32d91652456228ed289d8969795e9674ace6a53b2e3f22655045bf"
+  }
+}

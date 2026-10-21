@@ -1,0 +1,427 @@
+# This Is the Police localization
+
+The owner-authorized multilingual draft queue is in `localization/multilingual/`.
+It reuses the Russian process's exact shared English asset inventory and the 23
+accepted non-Russian glossary layers. The coordinator never authors translation.
+Six isolated CLI processes use GPT-6.1 Sol, medium, without inherited parent history;
+each writes only its assigned locale. Artwork and credits retain the existing exclusions.
+The owner explicitly deferred script rendering verification until after drafts.
+
+Inspect actual progress with `python3 scripts/localization-cli.py status`.
+The percentage is reviewed authored nonempty distinct keys / 8,229 per locale;
+exact empty sources and five protected credit occurrences are excluded from that
+linguistic denominator. This is draft coverage, not full editorial or release acceptance.
+Each accepted batch has a hash-bound author-edit receipt; full semantic and independent
+diff/delta audits remain separate. Derived generations are immutable and `progress.json`
+is written last as the multi-output publication boundary. An interrupted generation
+does not change the previously committed progress; the assembler can resume it.
+
+Process binding: `scope` uses the owner-selected inventory/scope hashes; `probe`
+retains the explicit owner draft-risk decision and unverified per-script rendering;
+`source` uses the shared pinned three-file export with source-role discovery still
+pending; `glossary` uses accepted canonical 80-entry layers and resolved decisions;
+`translate-edit` uses locale batches and `assemble-locale-draft.py`; `editorial`
+requires the universal semantic/independent-diff/delta protocol; `resources`, `package`
+and `runtime` remain pending; `delivery` requires canonical integration (currently
+blocked because this game folder has no Git repository). None of these statuses is
+silently promoted by a translation percentage. The run manifest pins the process
+manuals, tooling, source and glossary files.
+
+The owner stopped the first execution on October 21, 2026 after diagnosis confirmed
+that fresh sessions repeatedly loaded the same manuals, glossaries and case registry.
+The original frozen tooling and attempt logs remain historical evidence. That runner
+must not be relaunched. `stop-process-snapshot.json` records the exact stopped process
+tree; `stop-usage.json` counts completed turns and the last measured own-session totals
+of interrupted attempts once, with their unknown tails disclosed.
+
+The first historical repair was `localization/multilingual/revisions/context-reuse-v2/`.
+`python3 scripts/localization-cli.py prepare-resume` prepares it without inference.
+Dispatch stays disabled after preparation. Only a separately owner-authorized resume
+may execute the frozen revision's `localization-cli.py resume` command. No automatic
+restart, replacement queue, new goal, user task or model probe is part of this repair.
+
+Regression contract: one new session per locale, with no inherited parent conversation;
+every subsequent turn resumes that exact locale ID. Never use `--last` with parallel
+lanes or fall back to a fresh session after a resume failure. Mandatory rules and the
+complete compact glossary are loaded once per continuing context, retained through
+compaction, and reread only for a concrete missing/changed section. Continuation prompts
+contain the next bounded context packet and no repeated bootstrap/manual payload.
+The shared registry is parsed locally; `context --locale <code>` returns at most 16
+whole case groups by default (hard maximum 24), their bound source rows, dependency
+references, existing targets and interrupted files. It never prints the whole registry
+or decision history. Case declarations select work; they do not establish editorial
+acceptance. A declaration whose wording is not committed remains pending. Ordinary
+text requires the existing complete special-scene wording gate.
+
+A completed batch is a checkpoint, not an instruction to end the turn. Workers
+continue multiple coherent packets, preserving their own context. A partial return
+must give a concrete blocker or context-limit checkpoint bound to the launch packet.
+Only new verified translated keys permit automatic continuation; metadata rewrites
+do not. Interrupted target files without completed reviews remain uncredited and must
+be reconciled in the same locale session. No existing translation is discarded.
+Use nonoverlapping before/after session-usage deltas on resumed sessions; raw event
+usage and cumulative snapshots are not added again. Unknown telemetry remains unknown.
+
+Offline regressions in `scripts/test-localization-cli.py` exercise six simultaneous
+fake CLI children, fresh-to-resumed and already-resumed session identity, wrong-session
+rejection without fallback, bounded case selection, interrupted wording recovery and
+usage accounting. These replace model inference and assembler acceptance at the runner
+boundary; they do not prove real Codex context retention or measured token savings.
+`scripts/test-locale-draft.py` separately checks the real static assembler, protected
+tokens, review binding and interrupted multi-output generation recovery. No publication,
+deployment, server lifecycle action or new repository is part of these commands.
+
+Ongoing execution uses immutable `context-reuse-v13` with the same model, medium
+reasoning, own locale sessions and shared source inventory. Automatic compaction
+is now 60,000 tokens. Real journal receipts show that the previous 90,000 threshold
+worked, but allowed 80–90k request inputs between compactions. Compaction does not
+mean restarting the locale or reloading unchanged instructions/glossaries.
+
+The ordinary selector previously stopped when the nonnumeric part of a key changed.
+Named UI labels therefore became singleton packets: 58 of Italy's last60 batches
+contained one key. The repaired selector combines independent labels within one
+bounded packet (soft targets: 180 rows / 2,500 source words; complete scene groups stay whole), retains complete consecutive numeric
+scene families and keeps the special-scene gate. Actual consumer/scene review is
+still required. Same-state Italy comparison: old1 row/1 word, new180 rows/2,379 words.
+An actual Polish packet subsequently committed180 reviewed keys/1,121 source words.
+This is verified batching improvement, not yet a controlled aggregate token-saving
+benchmark. Requests also batch independent image views and avoid unchanged duplicate
+dumps; required image inspection and genuine wording review remain mandatory.
+
+Every frozen helper now reads its own `technical-context.json` snapshot. The initial
+v7 handoff mistakenly changed the shared pointer while v6 helpers still depended on
+its pinned hash; Korean/Vietnamese/Indonesian workers safely blocked with authored
+translations preserved. v8/v9 snapshots repair that dependency boundary. Historical
+attempts and genuine cost holds remain unchanged. Existing native requests are
+adopted by exact PID/command/session/output identity before any new dispatch; native
+exit status unavailable to the adopter is unknown, never fabricated. Coordinator
+handoffs do not resend existing requests. Source/scripts outside frozen revisions may
+be maintained, but never edit live frozen helpers or dependencies they may read later.
+Regression: mutate a checkout supplement after freezing; the frozen helper continues
+using its original snapshot, while mutation of the referenced evidence is rejected.
+
+The sole coordinator can consume explicit evidence-bound repair requests from
+`localization/multilingual/repair-requests/`: exact locale, own session, failed attempt,
+material reason and source-evidence hashes are mandatory. This only queues the same
+locale session; it neither supplies target wording nor grants review acceptance.
+Use the pinned packet context for translation. Ordinary/semantic/source blockers need
+actual evidence first; no unchanged blind retry or direct concurrent execution-state edit.
+
+The frozen local supervisor is `monitor-tooling-v9/monitor.py`; its current report is
+`localization/multilingual/monitor.json`. It makes no model/API requests. Every30 seconds
+it checks verified slots, session identities, incremental instruction-read events and
+nonoverlapping rate windows (at least3,000 source words and3 accepted batches).
+Three consecutive windows over1.5x total-token rate or1.35x uncached-input rate hold
+further dispatch; thresholds are unchanged. Active requests may checkpoint. Prior
+holds are retained in `monitor.before-v7.json` and `monitor.before-v8.json`.
+Comparisons across text quests, image investigations and short UI labels are different
+workloads; they detect operational regression, not causal savings or billed cost.
+`report-localization-efficiency.py --output <receipt>` records exact own-session deltas,
+new committed keys/words/batches and unknown coordinator/reporting tails. Cache is a
+subset of input and reasoning a subset of output. Live intervals include unfinished work.
+
+Supervisor regression: prose such as `Refined cat cuddling` inside Python here-docs is
+not a shell `cat` command. Parse shell command positions and exclude here-doc bodies;
+do not search arbitrary command text for the substring `cat `. A previous false-positive
+hold and report remain as `monitor-hold.false-positive.json` and
+`monitor.false-positive.json`. The corrected detector passed the exact recorded command
+and its focused offline tests before dispatch was restored. Targeted bounded lookups
+and local hashing do not establish repeated full context loading.
+
+Further regression coverage distinguishes a shell `cat > helper.py <<EOF` write from
+a context read. Startup clipping is determined from actual model-visible tool-output
+receipts, rather than the full raw command log: one recovery of proven unread initial
+material is recorded separately, while resumed-session full rereads still trigger the
+guard. Fresh sessions must perform initial mandatory reads before applying the
+continuation-only instruction. Read manuals individually and emit `result.output` with
+a sufficient outer tool budget; concatenating large manuals under the default outer
+cap caused avoidable recovery reads. Holds leave the six lane threads available and
+preserve pending locales; dispatch can resume after actual regression reconciliation.
+Existing adopted requests take priority over all queued work so handoff never adds
+new requests above the six-lane limit.
+
+Investigation context now includes the verified shared
+`localization/review/investigation-resource-map.json` supplement, generated by
+`scripts/map-investigation-resources.py`. It resolves original
+`globalgamemanagers` ResourceManager paths through typed Sprite/Texture pointers to
+the existing unchanged PNG exports: 62 investigations and 794 images. Identical
+`Frame01` basenames in different investigations must not be used as identity. All
+required frames, exact PNG fingerprints and original order/arrest records were
+verified. Wording authors still inspect the relevant actual frames; this is neither
+semantic acceptance nor runtime QA. `technical-context.json` is pinned with the current
+runner and referenced in every new bounded packet. A recorded resource blocker is
+retried only when this concrete input changed; retries keep the same locale session.
+
+Current offline coverage: eight queue/orchestration tests, six supervisor tests and
+the separately verified four static assembler tests. The queue tests replace inference
+and native session handling with fake CLI children; live identity/read telemetry is
+checked separately. All historical frozen runners, handoff receipts and false-positive
+reports remain preserved.
+
+Full-context read detection must compare the actual emitted content with canonical
+document/glossary values. A script may locally open the whole JSON to print three
+relevant terms; its unrelated batch output can be large without exposing the full
+glossary. Filename presence and output length alone are not evidence of a full reread.
+The detector requires at least 95% canonical content coverage before treating such a
+dump as full context exposure; targeted lookups remain permitted. The exact false
+positives are preserved in `monitor.lookup-false-positive.json`. A replay of 812 real
+completed commands found zero genuine full rereads and two proven truncated-startup
+recoveries. The supervisor tests include a large unrelated output plus a three-entry
+lookup and a matching full-dictionary positive control.
+
+Current work: an original Russian localization authored directly from English,
+bound to our 80-entry [Russian glossary](source/glossary-ru.json). Our locale is
+the separate ninth option **Русский (VN Revival)** (`RussianVNRevival`, 1000);
+all eight built-in slots, including Russian, must remain exact. Credits and
+artwork remain excluded. The 155 authored batches contain 8,231 distinct keys
+(8,235 source occurrences; 8,233 nonempty). All 10,297 inventory occurrences have
+a target or exact-preservation value. Source/UI closure, the full author read,
+the accepted independent dependency delta, structural checks and bounded native
+runtime checks are complete. The verified local installer is
+[This Is the Police RU Installer.zip](dist/This%20Is%20the%20Police%20RU%20Installer.zip),
+with byte-level delivery evidence in [ru-local-delivery-manifest.json](dist/ru-local-delivery-manifest.json).
+The Russian delivery is integrated locally on `main`, using the owner's provided
+GitHub identity `Master1C8` and email in repository-local configuration. No remote
+repository or publication was created. Generated game copies, toolchains and
+unrelated multilingual work remain outside this commit; pinned source inventories,
+Russian text, implementation, review evidence and final archives are tracked.
+
+Native checks cover the ninth-language menu and restart, both S05 choice
+callbacks, representative text-quest choice permutations, employee-card message
+parsing/queue/history, save/load error captions and callbacks, and the newspaper
+note including handwritten layout and state-dependent ratings. These are
+bounded shared-mechanism checks, not a full campaign playthrough. Historical
+backlog entries retain the rendered text already stored in the owner's save.
+Do not infer missing graphics from repeated image previews: compare original
+PNG pixels and a full OS observation. The apparent missing corruption-dialog
+buttons were present in the saved PNGs; [the reconciliation](localization/checks/ru-error-png-pixel-reconciliation-04.json)
+supersedes that provisional diagnosis. Production text and fonts were unchanged.
+
+The prepared asset package and mechanism report are in [localization/MECHANISM.md](localization/MECHANISM.md). Current asset preparation status is [localization/checkpoint.json](localization/checkpoint.json). Original glossary evidence below is preserved separately.
+
+# This Is the Police glossary preparation
+
+Active translation inputs: [localization/assets/translation-assets.json](localization/assets/translation-assets.json): 10,235 main-table occurrences, 47 logical UI fields and 15 code-display templates (10,297 occurrences; 10,272 distinct keys). Five opening-credit occurrences in the main table are covered by an exact-English preservation policy. Credits and all raster/vector artwork remain excluded under [localization/scope.json](localization/scope.json). Source completeness, editorial acceptance and renderer feasibility remain separate gates.
+
+Additional text sources are reproduced after base extraction with
+`python3 scripts/prepare-extra-text-sources.py --assets <assets-folder>` and then
+`python3 scripts/write-translation-asset-list.py --assets <assets-folder>`.
+The extension directory must be new. Its manifest is written last; readers reject
+interrupted or changed exports. Existing source versions must be retained when
+revising the source inventory. Authored targets are in `localization/ru/batches/`; bound source/target JSONL and the
+combined partial draft are rebuilt with `scripts/assemble-ru-draft.py`. Untranslated nonempty
+rows remain null; all 2,059 exact empty sources remain empty, and five excluded
+credit occurrences retain exact English.
+
+Author UTF-8 target JSON files directly. Long Cyrillic Python stdin payloads
+have failed before execution in this environment; use direct file patches
+instead of retrying the same payload. Reconcile file existence and saved
+progress before resubmission, then run the assembler after a valid file is saved.
+
+Protected currency templates such as ${0} must remain literal in saved JSON.
+JavaScript backtick interpolation consumes that sequence before a patch is sent;
+use non-interpolating strings or structured file data and inspect the saved target.
+Regression: the final-score target must retain both the dollar sign and {0},
+while the two CD-player mode labels must each contain exactly seven characters.
+Assembler progress distinguishes complete authoring from semantic and release acceptance.
+
+
+Resolve ambiguous location labels against linked English incidents and
+investigations before choosing a translation. For example, LOCATION0046
+River Bank links to the bank robbery CRIME0023 and INVEST0053: it is a bank
+brand and must match the incident wording, rather than describe a river shore.
+
+For news headlines, reuse the existing place labels and keep identical English
+headlines identical across branches. A role or personal name alone does not
+establish gender. Check explicit facts in our source glossary first: Emma is
+female, while Kruchinsky remains unknown even though the doctor has a wife.
+Keep natural past tense when gender is established; otherwise use historical
+present or an impersonal construction.
+
+Bind a pronoun to its actual referent before accepting character evidence.
+Regression: PALMER says he is a joker in SCENE0830 about Jack; it does not establish
+Palmer pronouns. Jack names Palmer in SCENE0973 and refers back to him in
+SCENE0976. Preserve the supported glossary fact and repair the evidence link,
+rather than changing character facts from a misleading nearby pronoun.
+ Regression examples: the pilot in NEWS0362,
+the pupil in NEWS0193, and the prosecutor in NEWS0025. Preserve explicit source
+gender where supplied. Invitations must not become invented named events:
+NEWS0258 invites people to show their own sportscars.
+
+Music catalog fields are visible game text, distinct from excluded credit rolls
+and cover artwork. Keep ensemble brands and stage names exact when appropriate;
+record every unchanged nonempty field rather than treating it as an English
+fallback. The provisional Sweet Ginger Green title and ambiguous title/review
+readings are tracked in localization/review/ru-vinyl-decisions.draft.json.
+Do not replace a narrator's chosen action with an obligation merely to avoid
+gender: VINYL0040_REVIEW must retain the decision to save the tape first.
+
+Bind story text to StorySceneDatabase scene IDs before reviewing continuity.
+Adjacent source ranges can be alternatives: S05-1 and S05-2 contain different
+answers, while S06 and S07 deliberately disagree about Kendrick's family.
+Keep meaning-equivalent repeated dialogue identical across branches. Surface-equal
+phrases can have different senses: SCENE0360 asks about another journey stop,
+while SCENE1191 identifies an envelope. Bind exact-ID contextual exceptions to
+source/context/target hashes in localization/review/ru-contextual-repeat-decisions.draft.json;
+continue rejecting unexplained variants. Preserve the first colon after the
+translated speaker label for StoryTextField. Narration and dialogue
+have different rendering paths; static checks do not establish final layout.
+
+Keep violence severity and action completion tied to the supplied wording.
+SCENE0337 describes completed causative killings, SCENE0402 specifies a rifle,
+and SCENE0519 describes a severe beating without establishing near death.
+Preserve these distinctions when editing rhetoric or replacing an English idiom.
+
+Keep source speaker prefixes exact in the inventory, while localized display
+labels follow confirmed identities. SCENE0895 has PALME in the English source
+inside Palmer's continuous S24 speech; its Russian display label uses the
+canonical Palmer surname. Record such aliases explicitly rather than treating
+arbitrary shortened names as interchangeable.
+
+The current story contract preserves source colons in narration as well as
+speaker lines; SCENE1090 is a regression example. Do not loosen this contract
+without completing the text-field role audit. The assembler validates and writes
+bound batches sequentially: a later validation failure can leave a new bound
+batch while progress and combined files still describe the previous run.
+Treat the progress hash list as the publication boundary, reconcile partial
+outputs and complete a successful assembly before handoff. This is not rollback
+or an atomic transaction across every output file.
+
+The translated-only handoff is `localization/ru/text.ru.translated.jsonl`.
+Current counts and fingerprints are in `localization/ru/progress.json`.
+
+Canonical game folder: `/Users/antonkrutov/Desktop/This is police`.
+Website master: `/Users/antonkrutov/Desktop/SiteForMods`.
+Current source glossary: `source/glossary.draft.json` (draft; not accepted).
+Read `source/glossary-sources.md` and `source/glossary-checkpoint.json` before resuming.
+
+Reproduce read-only source extraction with Python 3.9, UnityPy 1.25.4 and
+TypeTreeGeneratorAPI 0.0.10. The temporary verified environment is
+`/private/tmp/police-assets-env`; .NET 8 is at
+`/opt/homebrew/Cellar/dotnet@8/8.0.131/libexec`.
+
+```sh
+DOTNET_ROOT=/opt/homebrew/Cellar/dotnet@8/8.0.131/libexec \
+  /private/tmp/police-assets-env/bin/python scripts/extract-glossary-evidence.py \
+  --output /private/tmp/police-new-extraction
+```
+
+Use a new output folder and compare its complete contents with `source/extracted`.
+Do not overwrite evidence for a different installation. No game launch, game-file
+modification, reinsertion, translation, production publication or deployment has
+been performed in this glossary phase.
+
+When checking category references, separate blank source placeholders from missing
+nonempty text IDs. The eight blank CrimeType rows have exact empty descriptions
+and reports; they must not be reported as eight missing labels. An unresolved
+nonempty code must still fail the reference check.
+
+The mandatory Russian regression catalog is `localization/review/mandatory-regressions.json`.
+`GenericMessageWindow.ProcessMessage` interprets square brackets as employee-card
+serialization. Run `python3 scripts/check-message-brackets.py --candidate <corpus>
+--output <new-receipt>` before correction application; any candidate requires actual
+sink review. Zero bracket candidates proves only absence of literal brackets, not
+valid dynamic IDs or actual C# execution. Runtime suffixes remain outside authored text.
+
+Message-window caller discovery uses `scripts/message-callers/MessageCallers.csproj`.
+It uses only SDK-bundled Roslyn references and project-local empty NuGet sources.
+Always reconcile recursive scanned-input hashes against the full pinned code inventory;
+a top-level scan misses nested namespaces. Preserve historical discovery outputs.
+Reuse method review only when method text and upstream dependencies remain identical.
+
+Confirmation caller review must include serialized typed fields as well as singleton
+receivers. Missing optional INFACE _Yes/_No keys intentionally fall back to localized
+Yes/No; inspect that fallback before labeling a missing generated key an omission.
+Cashout returns remaining poker money,not necessarily profit. Preorder availability
+labels describe when content becomes available,not its first sale. Preserve these
+meaning distinctions in future builds; corrections are stored in authored batches.
+
+For code-literal review use `scripts/view-code-review.py`,not raw discovery dumps.
+Credential-bearing transport files and URL/query fragments must be withheld before
+printing; inspecting only variable names does not catch embedded query credentials.
+Review receipts store hashes for those technical values. Excluding unused library UI
+requires both source-call and serialized-instance evidence; MonoScript presence alone
+does not establish an active screen. Optional UI checks are reproduced with
+`scripts/inspect-optional-ui-components.py`.
+
+Owner correction, October21: a blocked locale must never be replaced by a new language.
+Existing live requests are reconciled first; already-started locale work may continue
+within the existing six-slot maximum. Fresh locales are ineligible while any locale
+needs attention. A coordinator handoff preserves an existing dispatch hold. Six is
+capacity, not permission to evade a blocker by starting another locale.
+
+Interrogation packets now close the actual GangInterrogationDatabase GangId/PackIndex
+unit, including questions beyond the ordinary case/word target. The frozen revision
+includes its own database snapshot. Regression: a packet ending at INTERQ0038 in
+GANG0006/PackIndex3 must also contain INTERQ0039/0040 and all four question/answer rows.
+A worker's explicit blocked result is handled before whole-directory assembly;
+verify the previous committed generation and retain the unreviewed draft without
+fabricating a review receipt or masking the real source dependency as Assembly failed.
+
+During activation the prior coordinator and all six native workers were absent from
+the verified process inventory; their event streams had no terminal completion or
+result file. The replacement reconciled them as interrupted/failed with unknown native
+exit status and preserved measured own-session usage, committed output and partial
+files. No fresh model request was submitted. Dispatch remains held; do not report
+saved running statuses as live processes.
+
+Validation runtime recovery: multilingual draft validation uses the permanent project
+`.venv-localization/bin/python`, not `/private/tmp/police-assets-env`. Dependencies are
+pinned in `localization/runtime-requirements.lock`. To recreate while no task uses it:
+`python3 -m venv .venv-localization` then
+`.venv-localization/bin/python -m pip install -r localization/runtime-requirements.lock`.
+A fresh-request preflight checks interpreter availability and UnityPy/Pillow imports
+before inference. Missing imports are a technical blocker, not a reason to restart a
+locale, reread instructions, weaken review or begin another language. The frozen
+assembler/validator and all source/glossary fingerprints remain unchanged.
+Actual recovery validated and committed351 already-reviewed keys with no new wording.
+Supervisor capacity now excludes fresh queued locales when blockers make them
+ineligible; it must not demand replacement languages to fill six slots.
+
+Psycho/serial visual-context repair (October22): `scripts/map-puzzle-resources.py`
+binds40 exact original ResourceManager SVGAsset entries through verified raw-header
+document PPtrs to existing SVGDocumentAsset exports and source-hash-bound PNG previews.
+It checks all10 PSYCHO images and6 images for each MURDER1–5. Typed duplicates are
+preserved; no basename inference, game modification, new translation assets or artwork
+translation. The immutable output is `localization/review/puzzle-context/resource-map.json`.
+Use only current case keys; do not print the whole map. Original assembly IL metadata
+is read using the existing ConsumerInspect helper, including generated iterator bodies
+for PsychoTestScreen.Start/ShowPicture and actual Investigation.CheckSolution/arrest
+methods. Metadata is not game execution or runtime acceptance.
+
+`scripts/trace-lead-ui-context.py` follows original GameObject/RectTransform parents
+and component script identities from all3 Lead localizers. Native Slots siblings are
+LeadDetectiveSlot/LeadDetective. The context index binds this evidence, image maps,
+source-faithful provisional adjudications and per-locale routes to138 input hashes.
+Frozen v12 verifies nested hashes and uses its own pointer snapshot; older live helpers
+and evidence are preserved. A concise repair delta now reaches the resumed model prompt,
+and already-started repairs take priority after live-request adoption. Source/glossary
+files are unchanged, and the coordinator never authors translated wording.
+
+To reproduce exact consumer metadata, run the existing
+`/opt/homebrew/Cellar/dotnet@8/8.0.131/libexec/dotnet`
+with `scripts/ru-consumer-inspect/bin/Debug/net8.0/ConsumerInspect.dll`, the original
+`/Applications/This Is the Police.app/Contents/Resources/Data/Managed/Assembly-CSharp.dll`
+and selector `body:ExactType` (including exact generated nested type for iterators).
+Set DOTNET_ROOT to that libexec directory. Save a new receipt, never overwrite frozen evidence.
+
+Spanish reached8229/8229 draft keys. Full semantic/independent editorial, rendering,
+packaging and release remain separate. Exact visual linkage only supplies author context;
+it must not be credited as genuine image/puzzle wording review by itself.
+
+Preservation clarification: preserve correct committed wording, never known source/visual
+fidelity errors. Existing owner repair authorization covers objective corrections; a
+blanket preservation sentence must not cause repeated approval requests. The assigned
+CLI model authors/reviews every replacement. Require exact original full-file backups,
+full old/new targets, affected review/decision hashes, unchanged-neighbor equality and
+immediate assembler validation; preserve backups and restore exact original authored
+inputs/progress on failure or interruption before continuing. Final independent review
+remains pending. Korean SCENE0939 explicitly says half a million in the same source line;
+its later five is an ellipsis for five hundred thousand, not five currency units.
+
+`repairPending` keeps fresh languages ineligible while a queued/running repair is still
+being validated. Only validated continuation with genuine progress or complete draft
+clears it. Supervisor expected capacity applies the same predicate, so a blocked fresh
+language is never demanded to fill an empty slot. Regression: one running repair and
+one fresh queued language yield expected capacity1; fresh remains unselectable until
+repair acceptance. The bounded clarification file is version-pinned in frozen v13.

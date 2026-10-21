@@ -1,0 +1,20 @@
+{
+  "candidateSha256": "1b31ca900e66a14fcb8bed6070f1863e869293e189692b649eb9788c8e3c6259",
+  "previousReview": "localization/review/ru-independent-diff-01/review.json",
+  "previousCoverageSha256": "02ac684291ea5d8713c6e369cb87251e185b42b82fa94958a19479d004c141e4",
+  "closureOccurrences": 1736,
+  "retainedIndependentOccurrences": 1688,
+  "correctedOccurrences": 3,
+  "newOccurrences": 44,
+  "invalidatedPriorOccurrences": 4,
+  "reviewDeltaOccurrences": 48,
+  "deltaFormula": "corrected + (currentClosure - previousClosure) + explicitly invalidated prior Bishop rows",
+  "files": {
+    "review-delta-ids.txt": "06e7f65a25ce05c6daf18f4b97060f9bc041a906682ad4e59e11342f283fd746",
+    "review-delta-rows.jsonl": "e636b0950940e08daa84accd4af4b03ad52c11f60d4cd7772c6049d073f0307b",
+    "invalidated-prior-ids.txt": "bb4433ade32d03cd6f0d0c8b7eeb33fe322533d513589280d2d7c6b9c5af109b",
+    "retained-independent-ids.txt": "9f6b49769034e2a0eb30e4fcf14d460838e4329c7e7622e450bd49f9e500d44c"
+  },
+  "recipeApplicability": "Prior apply/closure execution versions preserved byte-exact in recipe-before. Optional metadata reporting and prior-component retention repair do not move or rebind text.",
+  "acceptance": "Independent48row delta pending; no whole-closure reread required."
+}

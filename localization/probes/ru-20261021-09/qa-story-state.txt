@@ -1,0 +1,107 @@
+choiceResult=2 branch=S05-2
+isPlaying=False locale=RussianVNRevival scene=MainMenu timeScale=1
+playerInstance=-4008 enabled=True active=False
+player.sceneId=S05-2
+player.current=
+player.request=
+player.eventRaised=True
+text=OFF font=Roboto-Black SDF VN Revival probe
+text=40% font=Roboto-Black SDF VN Revival probe
+text=Max font=Roboto-Black SDF VN Revival probe
+text=Graphics font=Roboto-Black SDF VN Revival probe
+text=97% font=Roboto-Black SDF VN Revival probe
+text=Low font=Roboto-Black SDF VN Revival probe
+text=OFF font=Roboto-Black SDF VN Revival probe
+text=System font=Roboto-Black SDF VN Revival probe
+text=30% font=Roboto-Black SDF VN Revival probe
+text=4X font=Roboto-Black SDF VN Revival probe
+text=Version: 1.1.3.0 font=Roboto-Regular SDF VN Revival probe
+text=10% font=Roboto-Black SDF VN Revival probe
+text=ON font=Roboto-Black SDF VN Revival probe
+text=Full font=Roboto-Black SDF VN Revival probe
+text=ЖЩЦЧШ ЭЮЯ font=Roboto-Black SDF VN Revival probe
+text=OFF font=Roboto-Black SDF VN Revival probe
+text=Others font=Roboto-Black SDF VN Revival probe
+text=Custom font=Roboto-Black SDF VN Revival probe
+text=10% font=Roboto-Black SDF VN Revival probe
+text=ёЁ йЙ ъЪ ыЫ ьЬ font=Roboto-Black SDF VN Revival probe
+text=Language font=Roboto-Black SDF VN Revival probe
+text=90% font=Roboto-Black SDF VN Revival probe
+text=96% font=Roboto-Black SDF VN Revival probe
+text=Graphics font=Roboto-Black SDF VN Revival probe
+text=Effects font=Roboto-Black SDF VN Revival probe
+text=ON font=Roboto-Black SDF VN Revival probe
+text=Back font=Roboto-Black SDF VN Revival probe
+text=80% font=Roboto-Black SDF VN Revival probe
+text=Story font=Roboto-Black SDF VN Revival probe
+text=Audio font=Roboto-Black SDF VN Revival probe
+text=Resolution font=Roboto-Black SDF VN Revival probe
+text=Back font=Roboto-Black SDF VN Revival probe
+text=OFF font=Roboto-Black SDF VN Revival probe
+text=Safe Area font=Roboto-Black SDF VN Revival probe
+text=80% font=Roboto-Black SDF VN Revival probe
+text=40% font=Roboto-Black SDF VN Revival probe
+text=Cursor font=Roboto-Black SDF VN Revival probe
+text=98% font=Roboto-Black SDF VN Revival probe
+text=Max font=Roboto-Black SDF VN Revival probe
+text=40% font=Roboto-Black SDF VN Revival probe
+text=Audio font=Roboto-Black SDF VN Revival probe
+text=OFF font=Roboto-Black SDF VN Revival probe
+text=30% font=Roboto-Black SDF VN Revival probe
+text=Display font=Roboto-Black SDF VN Revival probe
+text=Vibration font=Roboto-Black SDF VN Revival probe
+text=20% font=Roboto-Black SDF VN Revival probe
+text=Anti-Aliasing font=Roboto-Black SDF VN Revival probe
+text=60% font=Roboto-Black SDF VN Revival probe
+text=Windowed font=Roboto-Black SDF VN Revival probe
+text=Leaderboards font=Roboto-Black SDF VN Revival probe
+text=OFF font=Roboto-Black SDF VN Revival probe
+text=92% font=Roboto-Black SDF VN Revival probe
+text=8X font=Roboto-Black SDF VN Revival probe
+text=50% font=Roboto-Black SDF VN Revival probe
+text=ON font=Roboto-Black SDF VN Revival probe
+text=Back font=Roboto-Black SDF VN Revival probe
+text=OFF font=Roboto-Black SDF VN Revival probe
+text=60% font=Roboto-Black SDF VN Revival probe
+text=30% font=Roboto-Black SDF VN Revival probe
+text=ЁЖИК — «ЩУКА» font=Roboto-Black SDF VN Revival probe
+text=OFF font=Roboto-Black SDF VN Revival probe
+text=CutScenes font=Roboto-Black SDF VN Revival probe
+text=70% font=Roboto-Black SDF VN Revival probe
+text=93% font=Roboto-Black SDF VN Revival probe
+text=ёЁ йЙ ъЪ ыЫ ьЬ font=Roboto-Black SDF VN Revival probe
+text=VSync font=Roboto-Black SDF VN Revival probe
+text=Sound Fx font=Roboto-Black SDF VN Revival probe
+text=20% font=Roboto-Black SDF VN Revival probe
+text=90% font=Roboto-Black SDF VN Revival probe
+text=50% font=Roboto-Black SDF VN Revival probe
+text=20% font=Roboto-Black SDF VN Revival probe
+text=90% font=Roboto-Black SDF VN Revival probe
+text=Back font=Roboto-Black SDF VN Revival probe
+text=Gamepad font=Roboto-Black SDF VN Revival probe
+text=Music font=Roboto-Black SDF VN Revival probe
+text=91% font=Roboto-Black SDF VN Revival probe
+text=94% font=Roboto-Black SDF VN Revival probe
+text=70% font=Roboto-Black SDF VN Revival probe
+text=Max font=Roboto-Black SDF VN Revival probe
+text=Story font=Roboto-Black SDF VN Revival probe
+text=95% font=Roboto-Black SDF VN Revival probe
+text=90% font=Roboto-Black SDF VN Revival probe
+text=10% font=Roboto-Black SDF VN Revival probe
+text=99% font=Roboto-Black SDF VN Revival probe
+text=80% font=Roboto-Black SDF VN Revival probe
+text=70% font=Roboto-Black SDF VN Revival probe
+text=ЁЖИК — «ЩУКА» font=Roboto-Black SDF VN Revival probe
+text=Aberration font=Roboto-Black SDF VN Revival probe
+text=2X font=Roboto-Black SDF VN Revival probe
+text=Fullscreen font=Roboto-Black SDF VN Revival probe
+text=Sandbox font=Roboto-Black SDF VN Revival probe
+text=60% font=Roboto-Black SDF VN Revival probe
+text=OFF font=Roboto-Black SDF VN Revival probe
+text=Back font=Roboto-Black SDF VN Revival probe
+text=Back font=Roboto-Black SDF VN Revival probe
+text=50% font=Roboto-Black SDF VN Revival probe
+text=100% font=Roboto-Black SDF VN Revival probe
+text=ON font=Roboto-Black SDF VN Revival probe
+text=Others font=Roboto-Black SDF VN Revival probe
+text=Apply font=Roboto-Black SDF VN Revival probe

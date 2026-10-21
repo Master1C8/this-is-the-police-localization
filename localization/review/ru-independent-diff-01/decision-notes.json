@@ -1,0 +1,41 @@
+[
+  {
+    "ids": [
+      "INVEST0012_CLUE1",
+      "INVEST0012_CLUE2"
+    ],
+    "kind": "secondary-reference-metadata-discrepancy",
+    "decision": "No target correction proposed; explicitly gendered source honorifics are direct evidence, not inference from names or occupations. Reference-list UNKNOWN is insufficient metadata for these rows. Protected source/reference files left unchanged.",
+    "evidence": {
+      "INVEST0012_WITNESS1": "Ms. Ayers",
+      "INVEST0012_WITNESS2": "Mrs. James"
+    },
+    "referenceEntries": [
+      "invest0012-witness1",
+      "invest0012-witness2"
+    ]
+  },
+  {
+    "ids": [
+      "INVEST0014_CLUE2",
+      "INVEST0014_CLUE3",
+      "INVEST0014_CLUE4"
+    ],
+    "kind": "dismissed-apparent-literal-mismatch",
+    "decision": "Original frame01/frame03 directly show yellow playground slide and light-blue dress. Retain accepted slide adaptation; English hill/roller-coaster wording is inconsistent with depicted landmark. No target correction."
+  },
+  {
+    "ids": [
+      "QUEST5097_1_DESC"
+    ],
+    "kind": "dismissed-weapon-specificity-concern",
+    "decision": "Owning CRIME5097_DESC explicitly says pistol; current «пистолет» is justified."
+  },
+  {
+    "ids": [
+      "SPECIAL0002_WARNING"
+    ],
+    "kind": "runtime-aware-wording-decision",
+    "decision": "Shared get_Warning has no gender branch; Initialize selector excludes fired/investigated/dead only. Current «обеспечьте безопасность сотрудника» avoids selected-person agreement and preserves protection request for both selected sexes. get_Message retains male/female variants and appended [CopId]. No correction."
+  }
+]

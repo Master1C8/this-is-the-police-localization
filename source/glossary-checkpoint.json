@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "game": "this-is-the-police",
+  "sourceLocale": "en",
+  "intendedUse": "standard-localization",
+  "status": "curated80-source-two-author-self-review-layers-clean",
+  "entries": 80,
+  "importantCharacters": 24,
+  "otherTerms": 56,
+  "separateReferenceEntries": 801,
+  "canonicalSourceIntegrated": true,
+  "productionPublished": true,
+  "editorialAccepted": true,
+  "ownerDecision": {
+    "date": "2026-10-20",
+    "scope": "Speakers with gender/pronouns unestablished after research",
+    "policy": "Retain uncertainty and use neutral wording",
+    "approved": true
+  },
+  "scopeDecision": {
+    "date": "2026-10-21",
+    "policy": "Important characters and translation-relevant terminology only; all secondary people and terms moved to reference-list.json. Owner explicitly overrides exhaustive speaker inclusion for this game.",
+    "execution": "Assigned coordinator works directly; Astra and CLI task queue remain stopped."
+  },
+  "editorialLayers": {
+    "layer1": {
+      "status": "clean-author-self-review",
+      "acceptedReceipts": [
+        {
+          "path": "glossary-source-review/layer1-complete.json",
+          "sha256": "9770fc87cde240e289b9d91836255c40cef4ed95620a3615dbfc7c78f663600b"
+        }
+      ],
+      "entries": 80,
+      "dimensions": [
+        "fidelity",
+        "nativeEnglish"
+      ]
+    },
+    "layer2": {
+      "status": "clean-author-self-review",
+      "acceptedReceipts": [
+        {
+          "path": "glossary-source-review/layer2-complete.json",
+          "sha256": "13a12144226a2dddd64514c8013bdd62d3c4848ed155a0918991d17ed5f63d48"
+        }
+      ],
+      "entries": 80,
+      "dimensions": [
+        "fidelity",
+        "nativeEnglish"
+      ]
+    }
+  },
+  "curationReview": "Coordinator read all 80 retained terms and meanings for selection relevance and preservation. Existing wording retained exactly; this is not new factual or full editorial acceptance.",
+  "size": {
+    "schemaVersion": 1,
+    "file": "/Users/antonkrutov/Desktop/This is police/source/glossary.draft.json",
+    "entries": 80,
+    "sourceLocale": "en",
+    "tokenizer": {
+      "package": "js-tiktoken",
+      "version": "1.0.21",
+      "encoding": "o200k_base"
+    },
+    "scope": "Local text count for a fixed encoding; not model request usage, billed tokens, or a speed prediction.",
+    "artifact": {
+      "sha256": "f763ac1a3cc869a123464834b35687c1d3e1d23b37758eb98b7579b8043e28cd",
+      "bytes": 14859,
+      "tokens": 4314
+    },
+    "reference": {
+      "format": "source-reference-v1: compact JSON {sourceLocale,entries:[{id,term,meaning}]}, original order, no trailing newline",
+      "sha256": "8fdb566e8c9678ba7d86492fee0bdc33b114ad8060d79342c3f2721bf06db45e",
+      "tokens": 2148,
+      "excluded": "Other source metadata, evidence, shared instructions, target locale and conversation history; count the actual working file separately when used."
+    },
+    "meanings": {
+      "tokens": 883,
+      "format": "Meanings joined by one newline; diagnostic only, not additive with reference tokens.",
+      "largest": [
+        {
+          "id": "jack-boyd",
+          "tokens": 30
+        },
+        {
+          "id": "jordan-dawson",
+          "tokens": 25
+        },
+        {
+          "id": "original-dentist",
+          "tokens": 25
+        },
+        {
+          "id": "eugene-chaffee",
+          "tokens": 24
+        },
+        {
+          "id": "lana-berman",
+          "tokens": 24
+        }
+      ]
+    },
+    "notice": {
+      "level": "info",
+      "message": "Report size at drafting milestones; no size-driven compression is indicated."
+    },
+    "policy": "Project editorial thresholds, not model limits. Advisory only; preserve required facts and IDs. Empty/partial drafts are not complete or accepted."
+  },
+  "files": {
+    "glossary.draft.json": "f763ac1a3cc869a123464834b35687c1d3e1d23b37758eb98b7579b8043e28cd",
+    "reference-list.json": "3c1ccbb533d3e3f092513c8e6aa27d72b8e0aeea8a97fec31eb183b7852ba4ff",
+    "reference-list.csv": "652d03b0b25a590c9bd4ee8fc657564baee39b50ba95ba1d0ad6ccba91101d3a",
+    "glossary-selection.json": "983fef4e96bbf8237d2d544403c1db451b44b8b1989441bf9a1ae2587934d090",
+    "glossary-curation-receipt.json": "2f6325eaa1a17d7869ab1975a4c5980e4464ecdd094dcbe087b715272864c186"
+  },
+  "reproduction": "python3 scripts/curate-glossary.py source/archives/glossary-expanded-881-20261021.json source/glossary-selection.json source",
+  "previousCheckpoint": "archives/glossary-checkpoint-before-curation-20261021.json",
+  "fullInputSnapshot": "archives/glossary-expanded-881-20261021.json",
+  "continuation": "Reuse unchanged80-entry English source under owner-selected scope and neutrality decision. Both actual author fidelity/native-English layers are complete. Keep full game source/UI closure, Russian game-text semantic audit, independent diff review, runtime and packaging separate.",
+  "canonicalMirrorState": "Curated 80-entry source committed and published; fresh exact parity and unchanged repeat plan verified.",
+  "integrationStatus": "Canonical main and production contain the owner-selected curated source.",
+  "canonicalCliSourceFingerprint": "1ac8f64c523d866e6af1b579d1b23256c5bdc0bc0405fb331ba46079f70c38da",
+  "canonicalSourcePath": "data/games/this-is-the-police/glossary.json",
+  "productionMirrorReceipt": "data/games/this-is-the-police/glossary-publication.json",
+  "locales": {
+    "ru": {
+      "status": "translated-and-self-reviewed",
+      "entries": 80,
+      "sourceCliFingerprint": "1ac8f64c523d866e6af1b579d1b23256c5bdc0bc0405fb331ba46079f70c38da",
+      "translationRawSha256": "43624bb87654f84143e6e7db4516a96e11e200a6fb08895f1dd6a441aef01e15",
+      "reviewIndex": "data/game-drafts/this-is-the-police-glossary/reviews/ru-20261021/coverage-index.json",
+      "reviewLayers": "two complete author self-review layers; no independent reviewer dispatched",
+      "ownerWordplayDecisions": [
+        "копкейк",
+        "Дантист",
+        "Осёл"
+      ],
+      "publication": "published-and-exactly-verified",
+      "authorship": "Assigned assistant directly; Astra and other worker models not used",
+      "publicationReceipt": "data/games/this-is-the-police/glossary-publication-ru.json"
+    }
+  },
+  "independentReview": "not performed; both source layers are author self-reviews"
+}

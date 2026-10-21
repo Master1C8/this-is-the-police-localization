@@ -1,0 +1,69 @@
+{
+  "kind": "targeted-author-draft-check-not-complete-semantic-audit",
+  "batches": [
+    {
+      "authoredFile": "localization/ru/batches/122-story-0756-0801.targets.json",
+      "authoredSha256": "299666fe8b004271092568d1a3ba01b6faeb2ca50a222d97551703e88f3276ed",
+      "boundFile": "localization/ru/batches/122-story-0756-0801.jsonl",
+      "boundSha256": "5a4568626203a454bcd77f46531689437ba93b626f6425ca619aa073be40b0d3",
+      "occurrences": 37,
+      "keys": 37
+    },
+    {
+      "authoredFile": "localization/ru/batches/123-story-0820-0863.targets.json",
+      "authoredSha256": "cefbe3a80f085f79f1d66268089f0f6aace0d07abe8d7c8f93698a34ca616734",
+      "boundFile": "localization/ru/batches/123-story-0820-0863.jsonl",
+      "boundSha256": "8708e97fcfa5d7ee4adaf6805c4e0ac14109aa2208a0bbdbbe216cc5ea11ef68",
+      "occurrences": 33,
+      "keys": 33
+    },
+    {
+      "authoredFile": "localization/ru/batches/124-story-0866-0904.targets.json",
+      "authoredSha256": "cf2c30cf0877f91f234354e3da923500eeb470a411e0d0462233ecd6bcb63136",
+      "boundFile": "localization/ru/batches/124-story-0866-0904.jsonl",
+      "boundSha256": "0c1eb0069349905d1895e431566f55ed46edbf0b4ad30766b3376dc569b71f64",
+      "occurrences": 33,
+      "keys": 33
+    },
+    {
+      "authoredFile": "localization/ru/batches/125-story-0906-0927.targets.json",
+      "authoredSha256": "84e6700194b26a2a9639b826b059cfa6fec171cd1fedf6f0346f92afc5b559d5",
+      "boundFile": "localization/ru/batches/125-story-0906-0927.jsonl",
+      "boundSha256": "106bd852925f8752f7e90eb38f6c05dd98fccc71a98cf536b3c9bc0686a0177b",
+      "occurrences": 20,
+      "keys": 20
+    },
+    {
+      "authoredFile": "localization/ru/batches/126-story-0930-0967.targets.json",
+      "authoredSha256": "353f57fe7eea3b5f33d7900232e68c16b6488b594ee57af44257dd64a91888e3",
+      "boundFile": "localization/ru/batches/126-story-0930-0967.jsonl",
+      "boundSha256": "32cffd884e72ff222b982fd7d5374db4530300473a5290f6d7ffb924adf3776f",
+      "occurrences": 30,
+      "keys": 30
+    },
+    {
+      "authoredFile": "localization/ru/batches/127-story-0973-1020.targets.json",
+      "authoredSha256": "d6861b7ed44708880062ebd9b428684be4ec076426d6dbf1387c9005b27848b9",
+      "boundFile": "localization/ru/batches/127-story-0973-1020.jsonl",
+      "boundSha256": "dcde2c84b9c7a0cc20b42f3f0c038ba4c15a913a12a5bf463f406743c8bfa6ed",
+      "occurrences": 42,
+      "keys": 42
+    }
+  ],
+  "glossaryFactsConsulted": [
+    "lana-berman",
+    "ethan-palmer",
+    "agent-avrahami",
+    "agent-roberts"
+  ],
+  "speakerCorrection": {
+    "id": "SCENE0895_TEXT",
+    "sourcePrefix": "PALME",
+    "canonicalSpeaker": "Ethan Palmer",
+    "reason": "Contiguous S24 exchange and own glossary name, not a source inventory rewrite."
+  },
+  "storyDecisions": "localization/review/ru-story-decisions.draft.json",
+  "structuralEvidence": "localization/checks/ru-draft-story-0756-1021.json",
+  "fullSemanticAudit": "pending",
+  "independentReview": "not run; no independent reviewer dispatched"
+}

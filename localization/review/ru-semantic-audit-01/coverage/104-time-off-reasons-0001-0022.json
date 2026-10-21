@@ -1,0 +1,48 @@
+{
+  "kind": "actual-source-target-semantic-read-receipt",
+  "reviewer": "assigned assistant; original author; not independent",
+  "auditManifestSha256": "5fbf56045003a449c1781ef51b34a369d580f8b8ffb24583a32c37ec8c0ec978",
+  "batch": "localization/ru/batches/104-time-off-reasons-0001-0022.jsonl",
+  "batchSha256": "c44bd4ec09e71b0fe69f09a2cb81220e5eb4aa7e25d31b1aaa5e055c73a0c7af",
+  "range": [
+    0,
+    21
+  ],
+  "reviewedFields": [
+    "complete English source",
+    "complete Russian target"
+  ],
+  "reviewedUids": [
+    "TextDatabase/08065",
+    "TextDatabase/08066",
+    "TextDatabase/08067",
+    "TextDatabase/08068",
+    "TextDatabase/08069",
+    "TextDatabase/08070",
+    "TextDatabase/08071",
+    "TextDatabase/08072",
+    "TextDatabase/08073",
+    "TextDatabase/08074",
+    "TextDatabase/08075",
+    "TextDatabase/08076",
+    "TextDatabase/08077",
+    "TextDatabase/08078",
+    "TextDatabase/08079",
+    "TextDatabase/08080",
+    "TextDatabase/08081",
+    "TextDatabase/08082",
+    "TextDatabase/08083",
+    "TextDatabase/08084",
+    "TextDatabase/08085",
+    "TextDatabase/08086"
+  ],
+  "fieldsRead": 22,
+  "findings": [],
+  "reviewNotes": [
+    "All 22 complete pairs read without truncation. Generic officer first-person text avoids gendered past tense. Explicit female dog, male neighbor/wife and school-child pronoun retained; illness, sale, car repair, museums, cats, mirror superstition, relatives and four detective-book ending guesses remain distinct.",
+    "General is the housecat name in the book, not another human general. Seven years versus seven hours joke preserved. No objective correction found.",
+    "No existing Russian localization consulted. Target unchanged."
+  ],
+  "runtimeLayout": "not established by this read",
+  "coverageMeaning": "22 actual source-target reads; not whole-corpus acceptance"
+}

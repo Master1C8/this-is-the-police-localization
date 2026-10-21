@@ -1,0 +1,37 @@
+{
+  "contextPath": "localization/assets/context/CrimeDatabase.json",
+  "contextSha256": "dececd641f265f674d7fa78f843e13ae8a956bd216920ffd5234a00466622512",
+  "crime": {
+    "Id": "CRIME0691",
+    "LocationId": "LOCATION0043",
+    "Day": 0,
+    "Time": 0.0,
+    "Scores": [
+      480,
+      240
+    ],
+    "PoliticalView": 0,
+    "CrimeType": "11-11e",
+    "Duration": 0.0,
+    "MaxCops": 4,
+    "Swat": 0,
+    "PaddyWagon": 0,
+    "CopsCanDie": 0,
+    "CiviliansCanDie": 0,
+    "Loot": "",
+    "IsFalseAlarm": 1,
+    "Reinforcements": 0,
+    "HasTextQuest": 0
+  },
+  "sourceSnapshot": "localization/review/ru-semantic-audit-01/inputs/localization/assets/text/source.en.jsonl",
+  "sourceSha256": "06345d938d61582b97c96e7a076156afbfe40092d2e9208eb6b792dc316efe85",
+  "location": {
+    "uid": "TextDatabase/04745",
+    "ordinal": 4745,
+    "id": "LOCATION0043_NAME",
+    "source": "Freeburg High School",
+    "target": null,
+    "protectedTokens": []
+  },
+  "decision": "CRIME0691 senior student at Freeburg High School supports high-school pupil translation."
+}

@@ -1,0 +1,53 @@
+{
+  "assetPathId": 39275,
+  "data": {
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+      "m_FileID": 16777216,
+      "m_PathID": 1191182336
+    },
+    "m_Name": "LabourUnionDatabase",
+    "Items": [
+      {
+        "Id": "LABOUR0001",
+        "LocationId": "LOCATION0001",
+        "Day": 0,
+        "Time": 10.0,
+        "Duration": 0.0,
+        "NumCops": 5,
+        "Money": 15000
+      },
+      {
+        "Id": "LABOUR0002",
+        "LocationId": "LOCATION0067",
+        "Day": 166,
+        "Time": 12.0,
+        "Duration": 60.0,
+        "NumCops": 4,
+        "Money": 12000
+      },
+      {
+        "Id": "LABOUR0003",
+        "LocationId": "LOCATION0064",
+        "Day": 177,
+        "Time": 15.0,
+        "Duration": 60.0,
+        "NumCops": 6,
+        "Money": 18000
+      },
+      {
+        "Id": "LABOUR0004",
+        "LocationId": "LOCATION2005",
+        "Day": 178,
+        "Time": 14.0,
+        "Duration": 60.0,
+        "NumCops": 3,
+        "Money": 9000
+      }
+    ]
+  }
+}

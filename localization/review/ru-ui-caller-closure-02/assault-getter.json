@@ -1,0 +1,123 @@
+{
+  "target": "body:AssaultUnitsExtensions::GetDescription",
+  "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "matches": [
+    {
+      "type": "AssaultUnitsExtensions",
+      "method": "System.String AssaultUnitsExtensions::GetDescription(AssaultUnits,System.Boolean)",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "brfalse",
+          "operand": "IL_0014: ldstr \u0022Climax\u0022"
+        },
+        {
+          "offset": 6,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 7,
+          "op": "ldc.i4.6",
+          "operand": null
+        },
+        {
+          "offset": 8,
+          "op": "beq",
+          "operand": "IL_0014: ldstr \u0022Climax\u0022"
+        },
+        {
+          "offset": 13,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 14,
+          "op": "ldc.i4.5",
+          "operand": null
+        },
+        {
+          "offset": 15,
+          "op": "bne.un",
+          "operand": "IL_002f: ldstr \u0022Climax\u0022"
+        },
+        {
+          "offset": 20,
+          "op": "ldstr",
+          "operand": "Climax"
+        },
+        {
+          "offset": 25,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 26,
+          "op": "box",
+          "operand": "AssaultUnits"
+        },
+        {
+          "offset": 31,
+          "op": "ldstr",
+          "operand": "Description"
+        },
+        {
+          "offset": 36,
+          "op": "call",
+          "operand": "System.String System.String::Concat(System.Object,System.Object,System.Object)"
+        },
+        {
+          "offset": 41,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 46,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 47,
+          "op": "ldstr",
+          "operand": "Climax"
+        },
+        {
+          "offset": 52,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 53,
+          "op": "box",
+          "operand": "AssaultUnits"
+        },
+        {
+          "offset": 58,
+          "op": "ldstr",
+          "operand": "PrivateDescription"
+        },
+        {
+          "offset": 63,
+          "op": "call",
+          "operand": "System.String System.String::Concat(System.Object,System.Object,System.Object)"
+        },
+        {
+          "offset": 68,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 73,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    }
+  ]
+}

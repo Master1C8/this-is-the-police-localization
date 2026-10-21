@@ -1,0 +1,86 @@
+{
+  "kind": "actual-source-target-semantic-read-receipt",
+  "reviewer": "assigned assistant; original author; not independent",
+  "auditManifestSha256": "5fbf56045003a449c1781ef51b34a369d580f8b8ffb24583a32c37ec8c0ec978",
+  "batch": "localization/ru/batches/150-jackass-dialogue.jsonl",
+  "batchSha256": "d63e883f8f88f23229df36bc6092739b91b9b0d1a362add532822690407b2a4f",
+  "range": [
+    0,
+    43
+  ],
+  "reviewedFields": [
+    "complete English source",
+    "complete Russian target"
+  ],
+  "reviewedUids": [
+    "TextDatabase/10101",
+    "TextDatabase/10102",
+    "TextDatabase/10103",
+    "TextDatabase/10104",
+    "TextDatabase/10105",
+    "TextDatabase/10106",
+    "TextDatabase/10107",
+    "TextDatabase/10108",
+    "TextDatabase/10109",
+    "TextDatabase/10110",
+    "TextDatabase/10111",
+    "TextDatabase/10112",
+    "TextDatabase/10113",
+    "TextDatabase/10114",
+    "TextDatabase/10115",
+    "TextDatabase/10116",
+    "TextDatabase/10117",
+    "TextDatabase/10118",
+    "TextDatabase/10119",
+    "TextDatabase/10120",
+    "TextDatabase/10121",
+    "TextDatabase/10122",
+    "TextDatabase/10123",
+    "TextDatabase/10124",
+    "TextDatabase/10125",
+    "TextDatabase/10126",
+    "TextDatabase/10127",
+    "TextDatabase/10128",
+    "TextDatabase/10129",
+    "TextDatabase/10130",
+    "TextDatabase/10131",
+    "TextDatabase/10132",
+    "TextDatabase/10133",
+    "TextDatabase/10134",
+    "TextDatabase/10135",
+    "TextDatabase/10136",
+    "TextDatabase/10137",
+    "TextDatabase/10138",
+    "TextDatabase/10139",
+    "TextDatabase/10140",
+    "TextDatabase/10141",
+    "TextDatabase/10142",
+    "TextDatabase/10143",
+    "TextDatabase/10144"
+  ],
+  "fieldsRead": 44,
+  "findings": [
+    {
+      "id": "JACKASS0011",
+      "type": "unestablished-reporter-agreement",
+      "reason": "Unnamed reporter has no established sex. Recast reported speech through canonically male Jack, preserving attribution without assigning reporter gender.",
+      "uid": "TextDatabase/10111",
+      "observedTarget": "«Кому какое дело? — сказал мне как-то репортёр. — Через месяц появится другая банда».",
+      "proposedTarget": "«Кому какое дело? — услышал я как-то от репортёра. — Через месяц появится другая банда».",
+      "proposedReplacements": [
+        {
+          "before": "сказал мне как-то репортёр.",
+          "after": "услышал я как-то от репортёра."
+        }
+      ],
+      "status": "queued; not applied"
+    }
+  ],
+  "reviewNotes": [
+    "All44 complete pairs read in two untruncated views. Press anti-fraud discussion, torture accusation, Jack narration, Laura haircut/weight/phone argument and explosive ending retained. One neutral reporter-attribution recast queued.",
+    "Jack/Laura speaker sequence uses explicit relationship and contextual dialogue; narrator male Jack and wife female Laura supported. Haircut scissors/machine and new-car remark remain distinct. Profanity and thin-skin/scissors power joke preserved.",
+    "No existing Russian localization consulted. Target unchanged."
+  ],
+  "runtimeLayout": "not established by this read",
+  "coverageMeaning": "44 actual source-target reads; not whole-corpus acceptance"
+}

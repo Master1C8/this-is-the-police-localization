@@ -1,0 +1,322 @@
+{
+  "target": "body:PoliticalViewTypesExtension",
+  "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "matches": [
+    {
+      "type": "PoliticalViewTypesExtension",
+      "method": "System.String PoliticalViewTypesExtension::GetText(PoliticalViewTypes)",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 2,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 3,
+          "op": "switch",
+          "operand": "IL_0019,IL_0024,IL_002f"
+        },
+        {
+          "offset": 20,
+          "op": "br",
+          "operand": "IL_003a: ldstr \u0022Unsupported political view: \u0022"
+        },
+        {
+          "offset": 25,
+          "op": "ldstr",
+          "operand": "PoliticalViewUnknow"
+        },
+        {
+          "offset": 30,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 35,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 36,
+          "op": "ldstr",
+          "operand": "PoliticalView1"
+        },
+        {
+          "offset": 41,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 46,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 47,
+          "op": "ldstr",
+          "operand": "PoliticalView2"
+        },
+        {
+          "offset": 52,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 57,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 58,
+          "op": "ldstr",
+          "operand": "Unsupported political view: "
+        },
+        {
+          "offset": 63,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 64,
+          "op": "box",
+          "operand": "PoliticalViewTypes"
+        },
+        {
+          "offset": 69,
+          "op": "call",
+          "operand": "System.String System.String::Concat(System.Object,System.Object)"
+        },
+        {
+          "offset": 74,
+          "op": "newobj",
+          "operand": "System.Void System.ApplicationException::.ctor(System.String)"
+        },
+        {
+          "offset": 79,
+          "op": "throw",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "PoliticalViewTypesExtension",
+      "method": "UnityEngine.Color PoliticalViewTypesExtension::GetColor(PoliticalViewTypes)",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 2,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 3,
+          "op": "switch",
+          "operand": "IL_0019,IL_0024,IL_002f"
+        },
+        {
+          "offset": 20,
+          "op": "br",
+          "operand": "IL_003a: ldstr \u0022Unsupported political view: \u0022"
+        },
+        {
+          "offset": 25,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 30,
+          "op": "callvirt",
+          "operand": "UnityEngine.Color GameParametersDatabase::get_PolitivalViewUnknownColor()"
+        },
+        {
+          "offset": 35,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 36,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 41,
+          "op": "callvirt",
+          "operand": "UnityEngine.Color GameParametersDatabase::get_PolitivalView1Color()"
+        },
+        {
+          "offset": 46,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 47,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 52,
+          "op": "callvirt",
+          "operand": "UnityEngine.Color GameParametersDatabase::get_PolitivalView2Color()"
+        },
+        {
+          "offset": 57,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 58,
+          "op": "ldstr",
+          "operand": "Unsupported political view: "
+        },
+        {
+          "offset": 63,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 64,
+          "op": "box",
+          "operand": "PoliticalViewTypes"
+        },
+        {
+          "offset": 69,
+          "op": "call",
+          "operand": "System.String System.String::Concat(System.Object,System.Object)"
+        },
+        {
+          "offset": 74,
+          "op": "newobj",
+          "operand": "System.Void System.ApplicationException::.ctor(System.String)"
+        },
+        {
+          "offset": 79,
+          "op": "throw",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "PoliticalViewTypesExtension",
+      "method": "PoliticalViewTypes PoliticalViewTypesExtension::GetOpposingView(PoliticalViewTypes)",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 2,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 3,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 4,
+          "op": "beq",
+          "operand": "IL_0015: ldc.i4.2"
+        },
+        {
+          "offset": 9,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 10,
+          "op": "ldc.i4.2",
+          "operand": null
+        },
+        {
+          "offset": 11,
+          "op": "beq",
+          "operand": "IL_0017: ldc.i4.1"
+        },
+        {
+          "offset": 16,
+          "op": "br",
+          "operand": "IL_0019: ldstr \u0022Unsupported political view: \u0022"
+        },
+        {
+          "offset": 21,
+          "op": "ldc.i4.2",
+          "operand": null
+        },
+        {
+          "offset": 22,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 23,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 24,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 25,
+          "op": "ldstr",
+          "operand": "Unsupported political view: "
+        },
+        {
+          "offset": 30,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 31,
+          "op": "box",
+          "operand": "PoliticalViewTypes"
+        },
+        {
+          "offset": 36,
+          "op": "call",
+          "operand": "System.String System.String::Concat(System.Object,System.Object)"
+        },
+        {
+          "offset": 41,
+          "op": "newobj",
+          "operand": "System.Void System.ApplicationException::.ctor(System.String)"
+        },
+        {
+          "offset": 46,
+          "op": "throw",
+          "operand": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "kind": "actual-source-target-semantic-read-receipt",
+  "reviewer": "assigned assistant; original author; not independent",
+  "auditManifestSha256": "5fbf56045003a449c1781ef51b34a369d580f8b8ffb24583a32c37ec8c0ec978",
+  "batch": "localization/ru/batches/063-investigations-0046-0049.jsonl",
+  "batchSha256": "2575a3f5b489be54f9007d78b9eabac4e53285e737f187708dfd3a34b794c33a",
+  "range": [
+    0,
+    52
+  ],
+  "reviewedFields": [
+    "complete English source",
+    "complete Russian target"
+  ],
+  "reviewedUids": [
+    "TextDatabase/05831",
+    "TextDatabase/05832",
+    "TextDatabase/05833",
+    "TextDatabase/05834",
+    "TextDatabase/05835",
+    "TextDatabase/05836",
+    "TextDatabase/05837",
+    "TextDatabase/05838",
+    "TextDatabase/05839",
+    "TextDatabase/05840",
+    "TextDatabase/05841",
+    "TextDatabase/05842",
+    "TextDatabase/05843",
+    "TextDatabase/05844",
+    "TextDatabase/05849",
+    "TextDatabase/05852",
+    "TextDatabase/05853",
+    "TextDatabase/05854",
+    "TextDatabase/05855",
+    "TextDatabase/05856",
+    "TextDatabase/05857",
+    "TextDatabase/05858",
+    "TextDatabase/05859",
+    "TextDatabase/05860",
+    "TextDatabase/05861",
+    "TextDatabase/05862",
+    "TextDatabase/05863",
+    "TextDatabase/05864",
+    "TextDatabase/05865",
+    "TextDatabase/05870",
+    "TextDatabase/05873",
+    "TextDatabase/05874",
+    "TextDatabase/05875",
+    "TextDatabase/05876",
+    "TextDatabase/05877",
+    "TextDatabase/05878",
+    "TextDatabase/05879",
+    "TextDatabase/05880",
+    "TextDatabase/05885",
+    "TextDatabase/05886",
+    "TextDatabase/05891",
+    "TextDatabase/05892",
+    "TextDatabase/05894",
+    "TextDatabase/05895",
+    "TextDatabase/05896",
+    "TextDatabase/05897",
+    "TextDatabase/05898",
+    "TextDatabase/05899",
+    "TextDatabase/05900",
+    "TextDatabase/05901",
+    "TextDatabase/05906",
+    "TextDatabase/05907",
+    "TextDatabase/05912"
+  ],
+  "fieldsRead": 53,
+  "findings": [],
+  "reviewNotes": [
+    "All 53 complete English/Russian pairs read in two bounded views without truncation. Four families: church biker vandalism, jewelry-van heist, garage receiving and City Hall graffiti.",
+    "Biker: 36 years parishioner memory, bottle into occupied confessional, devil accusations, helmet black/white top spot and three tire traces retained. Heist: black security-logo van, one pistol guard, three SMG bikers/camouflage bikes, head-on median jump/van rollover, guard emerges after loot then killed.",
+    "Garage: Simon leader/white sneakers, Anton alone with bag, small safe behind Dead End sign. Graffiti: mayor sexist-coward slogan/feminist symbol, biased watchman, whole-night camera, tall baggy-clothed hat wearer/paintbrush backpack and unknown offender gender until named suspect retained.",
+    "Louise female pronoun explicit; group membership gender is not inferred solely from one woman. Provisional generic-group proposal awaits related feminist-gang cases, not accepted as final correction. No existing Russian localization consulted; target unchanged. Frame order and runtime remain unaccepted."
+  ],
+  "runtimeLayout": "not established by this read",
+  "coverageMeaning": "53 actual source-target reads; not whole-corpus acceptance",
+  "withdrawnFindings": [
+    {
+      "id": "INVEST0049_SUSPECTDESC1",
+      "type": "provisional-group-gender",
+      "reason": "Generic radical feminists does not by itself establish an entirely female gang. Keep Louise female from her pronoun but queue generic group noun pending related gang context.",
+      "proposedReplacements": [
+        {
+          "before": "банды радикальных феминисток.",
+          "after": "банды радикальных феминистов."
+        }
+      ],
+      "uid": "TextDatabase/05907",
+      "observedTarget": "участница банды радикальных феминисток.",
+      "proposedTarget": "участница банды радикальных феминистов.",
+      "status": "withdrawn after related source roster review",
+      "withdrawalReason": "Displayed GANG0010 roster comprises Dominique, Marie and Louise; explicit female pronouns for all three occur in investigations 0049-0051. Feminine group noun supported by this bounded cast context, not inferred from names."
+    }
+  ],
+  "contextFollowups": [
+    {
+      "previousReceiptSha256": "5dadb87fbdd19a3ba69a5202aef38580f6cefea176b6ec24e424a2d462c44295",
+      "evidence": "coverage/070-gangs-0009-0013.json plus coverage/064-investigations-0050-0053.json",
+      "effect": "Withdraw provisional group-gender finding; preserve target; no additional coverage claimed."
+    }
+  ]
+}

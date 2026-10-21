@@ -1,0 +1,105 @@
+id	term	meaning	evidence
+harley-jones	Harley Jones	Male; he/him.	CRIME0032_DESC,CRIME0032_REPORT
+sarah-wilkinson	Sarah Wilkinson	Female; she/her.	CRIME0035_DESC,CRIME0035_REPORT
+gordon-booker	Gordon Booker	Male; he/him.	CRIME0036_DESC,CRIME0036_REPORT
+betty-sanchez	Betty Sanchez	Gender unestablished; she/her.	CRIME0046_DESC,CRIME0046_REPORT
+takara-montez	Takara Montez	Gender unestablished; she/her.	CRIME0050_DESC,CRIME0050_REPORT
+carl-carder	Dr. Carl Carder	Gender/pronouns unestablished; neutral wording. Retain Dr.	CRIME0058_DESC,CRIME0058_REPORT
+roland-sleyton	Roland Sleyton	Gender/pronouns unestablished; neutral wording.	CRIME0063_DESC,CRIME0063_REPORT
+sonia-franco	Sonia Franco	Gender/pronouns unestablished; neutral wording.	CRIME0078_DESC,CRIME0078_REPORT
+cynthia-jason	Cynthia Jason	Female; she/her. Called Cynthia Jackson in the same incident's report.	CRIME0081_DESC,CRIME0081_REPORT
+viola-corley	Viola Corley	Gender unestablished; she/her.	CRIME0083_DESC,CRIME0083_REPORT
+rhianna-smith	Rhianna Smith	Gender unestablished; she/her.	CRIME0088_DESC,CRIME0088_REPORT
+marisa-brown	Marisa Brown	Gender unestablished; she/her.	CRIME0092_DESC,CRIME0092_REPORT
+leboko-clark	Leboko Clark	Male; pronouns unestablished; neutral wording.	CRIME0093_DESC,CRIME0093_REPORT
+ernest-irwin	Ernest Irwin	Gender/pronouns unestablished; neutral wording.	CRIME0094_DESC,CRIME0094_REPORT
+dolores-ponder	Dolores Ponder	Gender unestablished; she/her.	CRIME0103_DESC,CRIME0103_REPORT
+yang-yang-hu	Yang Yang Hu	Gender unestablished; she/her.	CRIME0105_DESC,CRIME0105_REPORT
+abigail-jones	Abigail Jones	Gender unestablished; she/her.	CRIME0106_DESC,CRIME0106_REPORT
+maria-serpentine	Maria Serpentine	Gender/pronouns unestablished; neutral wording.	CRIME0107_DESC,CRIME0107_REPORT
+hilda-hutchinson	Hilda Hutchinson	Gender/pronouns unestablished; neutral wording.	CRIME0111_DESC,CRIME0111_REPORT
+peggy-smith	Peggy Smith	Gender unestablished; she/her.	CRIME0133_DESC,CRIME0133_REPORT
+klim-yuriev	Mr. Klim Yuriev	Gender unestablished; he/him. Retain Mr.	CRIME0135_DESC,CRIME0135_REPORT
+amanda-price	Amanda Price	Gender unestablished; she/her.	CRIME0154_DESC,CRIME0154_REPORT
+anna-gruz	Mrs. Anna Gruz	Gender unestablished; she/her. Retain Mrs.	CRIME0155_DESC,CRIME0155_REPORT
+thomas-baxter	Mr. Thomas Baxter	Gender unestablished; he/him. Retain Mr.	CRIME0157_DESC,CRIME0157_REPORT
+roberta-lynn	Mrs. Roberta Lynn	Female; she/her. Retain Mrs.	CRIME0170_DESC,CRIME0170_REPORT
+paul-herges	Mr. Paul Herges	Gender unestablished; he/him. Retain Mr.	CRIME0171_DESC,CRIME0171_REPORT
+martha-mier	Martha Mier	Gender unestablished; she/her.	CRIME0173_DESC,CRIME0173_REPORT
+roberto-morales	Roberto Morales	Gender/pronouns unestablished; neutral wording.	CRIME0173_DESC,CRIME0173_REPORT
+morris-queen	Mr. Morris Queen	Gender unestablished; he/him. Retain Mr.	CRIME0176_DESC,CRIME0176_REPORT
+emmet-brooks	Emmet Brooks	Gender/pronouns unestablished; neutral wording.	CRIME0180_DESC,CRIME0180_REPORT
+betty-davis	Betty Davis	Gender unestablished; she/her.	CRIME0182_DESC,CRIME0182_REPORT
+dollores-parks	Dollores Parks	Gender/pronouns unestablished; neutral wording.	CRIME0187_DESC,CRIME0187_REPORT
+frank-seter	Mr. Frank Seter	Gender unestablished; he/him. Retain Mr.	CRIME0191_DESC,CRIME0191_REPORT
+lily-austen	Lily Austen	Female; she/her. Anonymous caller whose identity is revealed in the report.	CRIME0193_DESC,CRIME0193_REPORT
+eleanor-compton	Mrs. Eleanor Compton	Gender unestablished; she/her. Retain Mrs.	CRIME0195_DESC,CRIME0195_REPORT
+bill-buckler	Bill Buckler	Gender unestablished; he/him. Farmer appearing in multiple incidents.	CRIME0015_DESC,CRIME0196_DESC,CRIME5003_DESC,CRIME5003_REPORT,QUEST5196_1_DESC
+sigmund-hamerling	Sigmund Hamerling	Male; pronouns unestablished; neutral wording. Artist whose performances can be mistaken for crimes.	CRIME0203_DESC,CRIME0203_REPORT
+miguel-marquinhos	Miguel Marquinhos	Gender unestablished; he/him.	CRIME0204_DESC,CRIME0204_REPORT
+emma-hadzic	Emma Hadzic	Gender unestablished; she/her.	CRIME0204_DESC,CRIME0204_REPORT
+joseph-lowery	Joseph Lowery	Gender unestablished; he/him. Child caller; preserve the later identity reveal.	CRIME0212_DESC,CRIME0212_REPORT
+daniel-crockett	Daniel Crockett	Gender unestablished; he/him.	CRIME0216_DESC,CRIME0216_REPORT
+theodore-deramus	Theodore Deramus	Gender unestablished; he/him.	CRIME0218_DESC,CRIME0218_REPORT
+cornella-davis	Cornella Davis	Gender/pronouns unestablished; neutral wording.	CRIME0222_DESC,CRIME0222_REPORT
+alana-moraes	Alana Moraes	Female; she/her.	CRIME0224_DESC,CRIME0224_REPORT,CRIME5094_DESC,CRIME5094_REPORT
+mana-bush	Mana Bush	Gender unestablished; she/her.	CRIME0229_DESC,CRIME0229_REPORT
+aaron-griggs	Aaron Griggs	Gender/pronouns unestablished; neutral wording.	CRIME0230_DESC,CRIME0230_REPORT
+janet-salazar-guerrero	Janet Salazar Guerrero	Gender unestablished; she/her.	CRIME0236_DESC,CRIME0236_REPORT
+erin-fredette	Erin Fredette	Gender unestablished; she/her.	CRIME0237_DESC,CRIME0237_REPORT
+john-hockensmith	John Hockensmith	Gender/pronouns unestablished; neutral wording.	CRIME0238_DESC,CRIME0238_REPORT
+donnie-husted	Donnie Husted	Gender/pronouns unestablished; neutral wording.	CRIME0239_DESC,CRIME0239_REPORT
+patricia-buckler	Patricia Buckler	Gender unestablished; she/her.	CRIME0244_DESC,CRIME0244_REPORT
+ralph-ingle	Ralph Ingle	Gender unestablished; he/him.	CRIME0245_DESC,CRIME0245_REPORT
+john-whitman	Mr. John Whitman	Gender unestablished; he/him. Retain Mr.	CRIME0251_DESC,CRIME0251_REPORT
+crystal-herrington	Crystal Herrington	Gender/pronouns unestablished; neutral wording.	CRIME0252_DESC,CRIME0252_REPORT
+clara-jenkins	Clara Jenkins	Female; pronouns unestablished; neutral wording.	CRIME0255_DESC,CRIME0255_REPORT
+phyllis-emery	Phyllis Emery	Gender unestablished; she/her.	CRIME0258_DESC,CRIME0258_REPORT
+morris-brown	Morris Brown	Gender unestablished; he/him.	CRIME0261_DESC,CRIME0261_REPORT
+leroy-everett	Leroy Everett	Gender/pronouns unestablished; neutral wording.	CRIME0262_DESC,CRIME0262_REPORT
+linda-howard	Linda Howard	Female; she/her.	CRIME0266_DESC,CRIME0266_REPORT
+betty-medina	Betty Medina	Gender/pronouns unestablished; neutral wording.	CRIME0272_DESC,CRIME0272_REPORT
+julko-grobler	Julko Grobler	Gender unestablished; he/him. Also called Mr. Gobler and Mr. Grobler; retain Mr. where used.	CRIME0275_DESC,CRIME0275_REPORT
+jose-sugg	Jose Sugg	Male; pronouns unestablished; neutral wording.	CRIME0279_DESC,CRIME0279_REPORT
+russell-slifer	Russell Slifer	Gender/pronouns unestablished; neutral wording.	CRIME0280_DESC,CRIME0280_REPORT
+lorie-knauer	Lorie Knauer	Female; she/her.	CRIME0286_DESC,CRIME0286_REPORT
+michael-may	Michael May	Gender/pronouns unestablished; neutral wording.	CRIME0292_DESC,CRIME0292_REPORT
+robert-wilson	Mr. Robert Wilson	Gender unestablished; he/him. Retain Mr.	CRIME0293_DESC,CRIME0293_REPORT
+aayan-kazmi	Aayan Kazmi	Gender unestablished; he/him.	CRIME0295_DESC,CRIME0295_REPORT
+naomi-rutherford	Naomi Rutherford	Female; pronouns unestablished; neutral wording.	CRIME0298_DESC,CRIME0298_REPORT
+sherry-miller	Sherry Miller	Gender unestablished; she/her.	CRIME0299_DESC,CRIME0299_REPORT
+martin-coker	Martin Coker	Gender/pronouns unestablished; neutral wording.	CRIME0301_DESC,CRIME0301_REPORT
+shuang-mao	Mrs. Shuang Mao	Gender unestablished; she/her. Retain Mrs.	CRIME0302_DESC,CRIME0302_REPORT
+frank-zucker	Frank Zucker	Gender unestablished; he/him.	CRIME0308_DESC,CRIME0308_REPORT
+mr-norris	Mr. Norris	Male; he/him. Recurring elderly caller; retain Mr.	CRIME0309_DESC,CRIME0348_DESC,CRIME0348_REPORT,CRIME0482_DESC,CRIME0660_DESC
+eugene-ward	Eugene Ward	Gender unestablished; he/him.	CRIME0312_DESC,CRIME0312_REPORT
+mr-adams	Mr. Adams	Gender unestablished; he/him. Retain Mr.; distinct from callers addressed as Mrs. Adams.	CRIME0314_DESC,CRIME0314_REPORT
+lisa-guillen	Lisa Guillen	Female; pronouns unestablished; neutral wording.	CRIME0318_DESC,CRIME0318_REPORT
+mrs-kent	Mrs. Kent	Gender/pronouns unestablished; neutral wording. Retain Mrs.	CRIME0321_DESC,CRIME0321_REPORT
+mrs-magat	Mrs. Magat	Gender unestablished; she/her. Retain Mrs.	CRIME0328_DESC,CRIME0328_REPORT
+mrs-kazorla	Mrs. Kazorla	Gender/pronouns unestablished; neutral wording. Retain Mrs.	CRIME0330_DESC,CRIME0330_REPORT
+mrs-richardson	Mrs. Richardson	Female; she/her. Retain Mrs.	CRIME0331_DESC,CRIME0331_REPORT
+mrs-adams	Mrs. Adams	Gender/pronouns unestablished; neutral wording. Retain Mrs.; no established identity with Kimberly Adams.	CRIME0334_DESC,CRIME0334_REPORT
+georgina-miller	Georgina Miller	Gender unestablished; she/her.	CRIME0338_DESC,CRIME0338_REPORT
+clark-mcclellan	Clark McClellan	Male; he/him. Anonymous caller identified in the report.	CRIME0339_DESC,CRIME0339_REPORT
+mr-conelly	Mr. Conelly	Gender/pronouns unestablished; neutral wording. Retain Mr.	CRIME0343_DESC,CRIME0343_REPORT
+joseph-hopper	Joseph Hopper	Gender unestablished; he/him.	CRIME0345_DESC,CRIME0345_REPORT
+sharon-roberts	Sharon Roberts	Female; she/her.	CRIME0345_DESC,CRIME0345_REPORT
+mr-mordeev	Mr. Mordeev	Gender unestablished; he/him. Retain Mr.	CRIME0349_DESC,CRIME0349_REPORT
+mrs-lombardi	Mrs. Lombardi	Female; pronouns unestablished; neutral wording. Retain Mrs.	CRIME0352_DESC,CRIME0352_REPORT
+alice-hawthorne	Alice Hawthorne	Gender/pronouns unestablished; neutral wording.	CRIME0355_DESC,CRIME0355_REPORT
+mr-sahin	Mr. Sahin	Gender unestablished; he/him. Retain Mr.	CRIME0356_DESC,CRIME0356_REPORT
+beth-fouch	Beth Fouch	Female; pronouns unestablished; neutral wording.	CRIME0357_DESC,CRIME0357_REPORT
+vanessa-gantt	Vanessa Gantt	Gender unestablished; she/her.	CRIME0359_DESC,CRIME0359_REPORT
+stanley-gower	Mr. Stanley Gower	Gender unestablished; he/him. Retain Mr.	CRIME0364_DESC,CRIME0364_REPORT
+judith-webb	Ms. Judith Webb	Female; she/her. Retain Ms.	CRIME0366_DESC,CRIME0366_REPORT
+mrs-gunderson	Mrs. Gunderson	Gender unestablished; she/her. Retain Mrs.	CRIME0367_DESC,CRIME0367_REPORT
+pavel-holub	Mr. Pavel Holub	Gender unestablished; he/him. Retain Mr.	CRIME0370_DESC,CRIME0370_REPORT
+jeanette-allen	Jeanette Allen	Gender unestablished; she/her. Nun.	CRIME0378_DESC,CRIME0378_REPORT
+leonard-rodriguez	Leonard Rodriguez	Gender/pronouns unestablished; neutral wording.	CRIME0381_DESC,CRIME0381_REPORT
+mrs-anderson	Mrs. Anderson	Gender/pronouns unestablished; neutral wording. Retain Mrs.	CRIME0383_DESC,CRIME0383_REPORT
+carrie-martin	Carrie Martin	Gender/pronouns unestablished; neutral wording.	CRIME0386_DESC,CRIME0386_REPORT
+mrs-ferguson	Mrs. Ferguson	Female; she/her. Retain Mrs.	CRIME0392_DESC,CRIME0392_REPORT,CRIME5151_DESC,CRIME5151_REPORT
+mrs-hatch	Mrs. Hatch	Gender/pronouns unestablished; neutral wording. Retain Mrs.	CRIME0403_DESC,CRIME0403_REPORT
+mrs-maldonado	Mrs. Maldonado	Gender/pronouns unestablished; neutral wording. Retain Mrs.	CRIME0408_DESC,CRIME0408_REPORT
+mrs-cronkite	Mrs. Cronkite	Gender unestablished; she/her. Retain Mrs.	CRIME0410_DESC,CRIME0410_REPORT

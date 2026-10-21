@@ -1,0 +1,17 @@
+{"payload": "fc7f3feedc0f4b27bf0f5cd4a9d65f6c|snapshot", "pid": 22134, "result": null, "status": "pending"}
+{"payload": "fc7f3feedc0f4b27bf0f5cd4a9d65f6c|snapshot", "pid": 22134, "result": "PASS fc7f3feedc0f4b27bf0f5cd4a9d65f6c|snapshot", "status": "pass", "reconciled": true}
+{"payload": "6ceae40a761b4d249111572f405036c2|startup:skip", "pid": 22134, "result": "PASS 6ceae40a761b4d249111572f405036c2|startup:skip", "status": "pass"}
+{"payload": "acfed494148648b7bf6b8a1cb600c6ea|snapshot", "pid": 22134, "result": "PASS acfed494148648b7bf6b8a1cb600c6ea|snapshot", "status": "pass"}
+{"payload": "d6457100b9524980b245d8f2741f59d9|extensions:contracts", "pid": 22134, "result": "PASS d6457100b9524980b245d8f2741f59d9|extensions:contracts", "status": "pass"}
+{"payload": "53627a041e2a400f907dbeb104a71b38|font-runtime:contracts", "pid": 22134, "result": "PASS 53627a041e2a400f907dbeb104a71b38|font-runtime:contracts", "status": "pass"}
+{"payload": "b2f2a67a44de4311b7d4a2a59398bee5|special:map", "pid": 22134, "result": "PASS b2f2a67a44de4311b7d4a2a59398bee5|special:map", "status": "pass"}
+{"payload": "6702a16abfaa4c25bc3ab20573ee9f3b|special:resource-state", "pid": 22134, "result": "PASS 6702a16abfaa4c25bc3ab20573ee9f3b|special:resource-state", "status": "pass"}
+{"payload": "6241b437b7c94e5d976ec777c3cea565|special:church:CHURCH0002", "pid": 22134, "result": "PASS 6241b437b7c94e5d976ec777c3cea565|special:church:CHURCH0002", "status": "pass"}
+{"payload": "bff08822e23b433483653cdab6b91ec9|special:church-state", "pid": 22134, "result": "PASS bff08822e23b433483653cdab6b91ec9|special:church-state", "status": "pass"}
+{"payload": "268bf4d4859943658cb8ed3975fae0a6|capture:native:ru-03-church-0002.png", "pid": 22134, "result": "PASS 268bf4d4859943658cb8ed3975fae0a6|capture:native:ru-03-church-0002.png", "status": "pass"}
+{"payload": "c00d46821fa44e48817c1514eed6cd2e|special:church:CHURCH0004", "pid": 22134, "result": "PASS c00d46821fa44e48817c1514eed6cd2e|special:church:CHURCH0004", "status": "pass"}
+{"payload": "c8f5e443bf8349e0871f68c252bf8b53|special:church-state", "pid": 22134, "result": "PASS c8f5e443bf8349e0871f68c252bf8b53|special:church-state", "status": "pass"}
+{"payload": "326bef40bd6d46b7933e91edd0b7bf78|capture:native:ru-04-church-0004.png", "pid": 22134, "result": "PASS 326bef40bd6d46b7933e91edd0b7bf78|capture:native:ru-04-church-0004.png", "status": "pass"}
+{"payload": "d852d24e17a34ddaa377cca68645e0b1|special:church:CHURCH0005", "pid": 22134, "result": "PASS d852d24e17a34ddaa377cca68645e0b1|special:church:CHURCH0005", "status": "pass"}
+{"payload": "35e7626d176945939a7c85232fc9b1b7|special:church-state", "pid": 22134, "result": "PASS 35e7626d176945939a7c85232fc9b1b7|special:church-state", "status": "pass"}
+{"payload": "7bc2341a595548bcb5aba1f2286060b5|capture:native:ru-05-church-0005.png", "pid": 22134, "result": "PASS 7bc2341a595548bcb5aba1f2286060b5|capture:native:ru-05-church-0005.png", "status": "pass"}

@@ -1,0 +1,84 @@
+{
+  "kind": "targeted-author-draft-check-not-complete-semantic-audit",
+  "batches": [
+    {
+      "authoredFile": "localization/ru/batches/128-story-1022-1069.targets.json",
+      "authoredSha256": "6031ed3d4dcc1a63045cd510723613fdcdc75cff414c705ea74812b6e5d65b19",
+      "boundFile": "localization/ru/batches/128-story-1022-1069.jsonl",
+      "boundSha256": "5250e80077f719ceceef43e284f5467752a3ae27dfd34c0ba4ce5616a8038975",
+      "occurrences": 40,
+      "keys": 40
+    },
+    {
+      "authoredFile": "localization/ru/batches/129-story-1072-1097.targets.json",
+      "authoredSha256": "16117084fa611364d02910a8527debfcb9de3d24a7612b90fa84eec6f8a1ace3",
+      "boundFile": "localization/ru/batches/129-story-1072-1097.jsonl",
+      "boundSha256": "cab2f58cc92352c5a41b39ae78c1b870588ef80fa1e3dc5158ac97feebe7de69",
+      "occurrences": 19,
+      "keys": 19
+    },
+    {
+      "authoredFile": "localization/ru/batches/130-story-1100-1174.targets.json",
+      "authoredSha256": "3d4b43f54c7b082f70a275f14dad5e4c1b48baef323d2d121c4220945afb7c64",
+      "boundFile": "localization/ru/batches/130-story-1100-1174.jsonl",
+      "boundSha256": "385f26c78c594790f4547f77e8ea3b5fa737a9241b816b4207cd8a0e4308e6dc",
+      "occurrences": 55,
+      "keys": 55
+    },
+    {
+      "authoredFile": "localization/ru/batches/131-story-1177-1223.targets.json",
+      "authoredSha256": "fe86a3c8196a4885532ad0b2a3464487f03bf94bedd9e71a185f5d4a54582bfe",
+      "boundFile": "localization/ru/batches/131-story-1177-1223.jsonl",
+      "boundSha256": "5e9a5dbc99a7c5b683960ca4e3eb177832bdff296c0e6eeba05c31e9141d2175",
+      "occurrences": 32,
+      "keys": 32
+    }
+  ],
+  "findingsApplied": [
+    {
+      "id": "SCENE1090_TEXT",
+      "repair": "Restore missing colon without weakening validator."
+    },
+    {
+      "id": "SCENE1053_TEXT",
+      "repair": "Clear drug-state/action syntax."
+    },
+    {
+      "id": "SCENE1086_TEXT",
+      "repair": "Inference remains a bet, not a request to gamble."
+    },
+    {
+      "id": "SCENE1151_TEXT",
+      "repair": "Restore affirmative prior-meal confirmation."
+    },
+    {
+      "id": "SCENE1168_TEXT",
+      "repair": "Natural-process participation without added serving-nature ideology."
+    },
+    {
+      "id": "SCENE1196_TEXT",
+      "repair": "Remove unneeded dismissive qualifier and avoid forced name inflection."
+    }
+  ],
+  "assemblyFailureAccounting": {
+    "failedBoundary": "Missing story colon at TextDatabase/09197 rejected batch129 before bound output.",
+    "observedAfterFailure": {
+      "progressAuthoredOccurrences": 6675,
+      "progressUntranslatedOccurrences": 1560,
+      "batch128BoundExisted": true,
+      "batch129BoundExisted": false
+    },
+    "publicationBoundary": "Bound batches write during validation; combined files/progress write after every batch validates. No global rollback claimed.",
+    "recovery": "Corrected target, completed assembly and verified current hashes."
+  },
+  "verificationCorrection": {
+    "observed": "Blanket equal-English/equal-target guard failed on SCENE0360 and SCENE1191.",
+    "cause": "Different contextual meanings, not a same-ID inconsistency.",
+    "repair": "Exact-ID source/context/target-hash exception; all unexplained variants still fail. Assembler same-ID contract unchanged.",
+    "evidence": "localization/review/ru-contextual-repeat-decisions.draft.json"
+  },
+  "storyDecisions": "localization/review/ru-story-decisions.draft.json",
+  "structuralEvidence": "localization/checks/ru-draft-story-1022-1226.json",
+  "fullSemanticAudit": "pending",
+  "independentReview": "not run; no independent reviewer dispatched"
+}

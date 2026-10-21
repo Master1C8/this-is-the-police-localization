@@ -1,0 +1,74 @@
+{
+  "kind": "bounded-actual-caller-and-upstream-binding-review",
+  "candidateSha256": "1b31ca900e66a14fcb8bed6070f1863e869293e189692b649eb9788c8e3c6259",
+  "sourceAssemblySha256": "cea2625276f2503b77c0b2d620f284288c3dce6d54726f8b38c184c3a81171b6",
+  "groups": [
+    72,
+    74,
+    86
+  ],
+  "actualFullCallerMethodsRead": [
+    "System.Void InYourFaceMission::ShowShiftMessage(System.Action)",
+    "System.Void AbsentEmployeeWindow::Show(Employee,System.String,System.Action)",
+    "System.Void ShiftWindow::ShowAbsentEmployeeMessage(System.Collections.Generic.List`1<Employee>,System.Int32,System.Action)",
+    "System.Void ShiftWindow::DoResignations(System.Action)",
+    "System.Void ShiftWindow::DoAtticusResignation(System.Action)",
+    "System.Void GangInterrogationScreen::OnOpen()",
+    "System.Boolean GangInterrogationScreen/<ShowTortureOptions>c__Iterator4C::MoveNext()",
+    "System.Void GangScreen::OnOpen()",
+    "System.Boolean GangTortureScreen/<TortureCoroutine>c__Iterator53::MoveNext()",
+    "System.Boolean MafiaWarsScreen/<ShowTutorial>c__Iterator63::MoveNext()",
+    "System.Void SerialKillerFramesReportWindow::<DoOtherThings>m__25F()",
+    "System.Void SerialKillerNotebookWindow::ShowSelectionTutorial()",
+    "System.Void SerialKillerNotebookWindow::ShowSequenceTutorial()",
+    "System.Boolean AssaultSuccessScreen/<SuccessCoroutine>c__Iterator33::MoveNext()"
+  ],
+  "upstreamMethodRead": "System.String InYourFaceMission::get_Result()",
+  "evidence": {
+    "localization/review/ru-ui-caller-closure-01/absent.json": "a7604e7a64cba2f92710ae322a584fc64d7e8e16e8c05f519be6ad6ea3550b37",
+    "localization/review/ru-ui-caller-closure-01/climax.json": "71e98deb2408c6e6a57c6e157f7446c93a98c1d852a8193a25c1e5cc834f58ea",
+    "localization/review/ru-ui-caller-closure-01/absent-result-getter.json": "20adc943116014a35d7d6eededabb778a1ffb2f35f8771495f832ec7493663f2",
+    "localization/review/ru-ui-caller-closure-01/deputy.json": "cb65c7cfc88798afbdcb0dcd95e126efba4e107be1917baa7404f0f0a6ce771d"
+  },
+  "allGeneratedAndFixedKeysPresent": [
+    "AtticusResignationMessage",
+    "ClimaxCityHallSuccessMessage",
+    "ClimaxCityHallSuccessMessage2",
+    "ClimaxCityHallSuccessSender",
+    "ClimaxCityHallSuccessTilte",
+    "ClimaxSlaughterHouseSuccessMessage",
+    "ClimaxSlaughterHouseSuccessMessage2",
+    "ClimaxSlaughterHouseSuccessSender",
+    "ClimaxSlaughterHouseSuccessTilte",
+    "EmployeeAbsentMessage",
+    "GangTortureTutorialMessage2",
+    "GangTortureTutorialMessage3",
+    "GangTortureTutorialMessage4",
+    "INFACE001_RESULT",
+    "INFACE002_RESULT",
+    "INFACE003_RESULT",
+    "INFACE004_RESULT",
+    "INFACE005_RESULT",
+    "INFACE006_RESULT",
+    "INFACE007_RESULT",
+    "INFACE008_RESULT",
+    "MafiaInvestigationWarning",
+    "MafiaWarsSandsTutorial",
+    "MafiaWarsVargasTutorial",
+    "PsychoTestResignationMessage",
+    "SerialKillerTutorial2Message",
+    "SerialKillerTutorial3Message",
+    "SerialKillerTutorial4Message"
+  ],
+  "inYourFaceModelSha256": "45a9d53f9b19c21d9a03b3560bbd6f638750e7d79f2eb6671626864163c52ea9",
+  "decisions": {
+    "72": "All direct Show callers read, including same-class single-employee overload. InYourFaceMission.Result uses Id_RESULT and formats two bold localized surnames; all eight IDs exist. ShiftWindow supplies EmployeeAbsentMessage with localized surname, PsychoTestResignationMessage, or AtticusResignationMessage. No unlocalized caller literal found.",
+    "74": "All eight direct callers read, including serialized-field MafiaWarsScreen.TutorialWindow call. Tutorial strings come from GangTortureTutorialMessage2/3/4, MafiaInvestigationWarning, MafiaWarsVargasTutorial/MafiaWarsSandsTutorial, SerialKillerTutorial2/3/4Message. Other arguments control dark overlay and callback, not wording. No game actions executed.",
+    "86": "Only direct ClimaxLetterWindow.Show caller is AssaultSuccessScreen success coroutine. Both assault-plan paths derive letter message and sender from four exact main-table keys; these are separate from initial success title/message. Callback controls waiting and DayStart transition. No ending/achievement executed."
+  },
+  "newSemanticTranslationReadsCredited": 0,
+  "limits": [
+    "Direct call and model-dataflow proof, not native outcomes or visual QA for these windows.",
+    "Remaining controller families and special-scene gates remain pending."
+  ]
+}

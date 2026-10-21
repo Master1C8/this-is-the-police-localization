@@ -1,0 +1,32 @@
+{
+  "assetPathId": 39283,
+  "data": {
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+      "m_FileID": 16777216,
+      "m_PathID": 3439329280
+    },
+    "m_Name": "RGIDatabase",
+    "Items": [
+      {
+        "Id": "RGI0001"
+      },
+      {
+        "Id": "RGI0002"
+      },
+      {
+        "Id": "RGI0003"
+      },
+      {
+        "Id": "RGI0004"
+      },
+      {
+        "Id": "RGI0005"
+      }
+    ]
+  }
+}

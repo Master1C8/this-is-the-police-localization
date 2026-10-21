@@ -1,0 +1,58 @@
+{
+  "kind": "current-native-picker-and-map-preparation-check",
+  "candidateSha256": "1b31ca900e66a14fcb8bed6070f1863e869293e189692b649eb9788c8e3c6259",
+  "process": 17601,
+  "singlePidAttachmentProof": "cua-attachment-process-check.json",
+  "picker": {
+    "status": "native-callbacks-and-persisted-settings-pass-restart-pending",
+    "route": [
+      "group:MainButtons",
+      "click:Options",
+      "click:Others",
+      "picker:state",
+      "picker:english",
+      "picker:custom",
+      "picker:save"
+    ],
+    "count": 9,
+    "customIndex": 8,
+    "customLabel": "\u0420\u0443\u0441\u0441\u043a\u0438\u0439 (VN Revival)",
+    "englishState": "count=9 index=0 language=English label=English",
+    "customState": "count=9 index=8 language=RussianVNRevival label=\u0420\u0443\u0441\u0441\u043a\u0438\u0439 (VN Revival)",
+    "fontTransitions": [
+      "VNR_FONT locale=30 active=False cloned=0",
+      "VNR_FONT locale=1000 active=True cloned=4",
+      "VNR_FONT locale=1000 active=True cloned=4",
+      "VNR_FONT locale=10 active=False cloned=4",
+      "VNR_FONT locale=1000 active=True cloned=4"
+    ],
+    "manualFontProbeCalled": false,
+    "savedSettingsSha256": "c8c9a5da81dee60dad55942969672d3a6c7ab4df660732c398b980a34cbf3d93",
+    "savedXmlLanguage": "RussianVNRevival",
+    "negativeControl": "english-capture-negative-control.json"
+  },
+  "rejectedRoutes": [
+    {
+      "route": [
+        "group:Options",
+        "group:OtherOptions"
+      ],
+      "observation": "Native Language list was not initialized; count check failed and visible value blank. These bypass Options button InitializeSettings; not a game defect.",
+      "repair": "Canonical bridge now rejects direct group entry to Options/OtherOptions and requires native buttons."
+    }
+  ],
+  "screenshots": {
+    "raw/ru-01-language-picker.png": "rejected: pre-initialization blank language value and macOS recording badge; no visual acceptance"
+  },
+  "map": {
+    "status": "preparation-failed",
+    "observedScene": "Map",
+    "firstObservedRuntimeBoundary": "ResourceCard.Update NullReferenceException after native map entry",
+    "churchWindowsOpened": 0,
+    "notClaimed": "No Church layout or complete map runtime acceptance. No product repair inferred before exact null-field diagnosis.",
+    "nextHypothesis": "New disposable bridge reads ResourceCard serialized image/button/siren fields; native Screenshot command captures game buffer without OS-window overlay."
+  },
+  "cleanup": "cleanup-receipt.json",
+  "ownerProfilesExact": true,
+  "campaignSaveCreated": false
+}

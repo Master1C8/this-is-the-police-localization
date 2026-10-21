@@ -1,0 +1,127 @@
+{
+  "kind": "actual-source-target-semantic-read-receipt",
+  "reviewer": "assigned assistant; original author; not independent",
+  "auditManifestSha256": "5fbf56045003a449c1781ef51b34a369d580f8b8ffb24583a32c37ec8c0ec978",
+  "batch": "localization/ru/batches/153-climax-chaffee-informants.jsonl",
+  "batchSha256": "0af7eeb639da6774e5f8f8a7d64272af31643d4aff521a5f677b0f795abcb7e1",
+  "range": [
+    0,
+    68
+  ],
+  "reviewedFields": [
+    "complete English source",
+    "complete Russian target"
+  ],
+  "reviewedUids": [
+    "TextDatabase/09936",
+    "TextDatabase/09937",
+    "TextDatabase/09938",
+    "TextDatabase/09939",
+    "TextDatabase/09940",
+    "TextDatabase/09941",
+    "TextDatabase/09942",
+    "TextDatabase/09943",
+    "TextDatabase/09944",
+    "TextDatabase/09945",
+    "TextDatabase/09946",
+    "TextDatabase/09947",
+    "TextDatabase/09948",
+    "TextDatabase/09949",
+    "TextDatabase/09950",
+    "TextDatabase/09951",
+    "TextDatabase/09952",
+    "TextDatabase/09953",
+    "TextDatabase/09954",
+    "TextDatabase/09955",
+    "TextDatabase/09956",
+    "TextDatabase/09957",
+    "TextDatabase/09958",
+    "TextDatabase/09959",
+    "TextDatabase/09960",
+    "TextDatabase/09961",
+    "TextDatabase/09962",
+    "TextDatabase/09963",
+    "TextDatabase/09964",
+    "TextDatabase/09965",
+    "TextDatabase/09966",
+    "TextDatabase/09967",
+    "TextDatabase/09968",
+    "TextDatabase/09969",
+    "TextDatabase/09970",
+    "TextDatabase/09971",
+    "TextDatabase/09972",
+    "TextDatabase/09973",
+    "TextDatabase/09974",
+    "TextDatabase/09975",
+    "TextDatabase/09976",
+    "TextDatabase/09977",
+    "TextDatabase/09978",
+    "TextDatabase/09979",
+    "TextDatabase/09980",
+    "TextDatabase/09981",
+    "TextDatabase/09982",
+    "TextDatabase/09983",
+    "TextDatabase/09984",
+    "TextDatabase/09985",
+    "TextDatabase/09986",
+    "TextDatabase/09987",
+    "TextDatabase/09988",
+    "TextDatabase/09989",
+    "TextDatabase/09990",
+    "TextDatabase/09991",
+    "TextDatabase/09992",
+    "TextDatabase/09993",
+    "TextDatabase/09994",
+    "TextDatabase/09995",
+    "TextDatabase/09996",
+    "TextDatabase/09997",
+    "TextDatabase/09998",
+    "TextDatabase/09999",
+    "TextDatabase/10000",
+    "TextDatabase/10001",
+    "TextDatabase/10002",
+    "TextDatabase/10003",
+    "TextDatabase/10004"
+  ],
+  "fieldsRead": 69,
+  "findings": [
+    {
+      "id": "CLIMAX0007_INFO",
+      "type": "added-gratitude-recipient",
+      "reason": "The source is thankful for prison time but does not say thanks are directed to fate. Preserve grateful reflection and subsequent Jesus conversion without adding a recipient.",
+      "uid": "TextDatabase/09964",
+      "observedTarget": "С преступностью покончено, и за время в тюрьме я благодарю судьбу. Именно там в мою жизнь пришёл Иисус и всё изменил. Три года назад меня тянуло к лёгким деньгам, и кто-то подсказал: в ресторане «Дом Чаффи» в определённые дни держат много наличных. Нужно было только вырубить шокером старого одноглазого охранника. Оба входа в ресторан стояли открытыми, но на первом этаже ничего ценного не держали. Поднимаюсь на второй, добираюсь до сейфа, пробую открыть — и всё, темнота. Прихожу в себя уже в изоляторе. Не такой уж это был одноглазый дедушка, ха-ха!",
+      "proposedTarget": "С преступностью покончено, а время в тюрьме я вспоминаю с благодарностью. Именно там в мою жизнь пришёл Иисус и всё изменил. Три года назад меня тянуло к лёгким деньгам, и кто-то подсказал: в ресторане «Дом Чаффи» в определённые дни держат много наличных. Нужно было только вырубить шокером старого одноглазого охранника. Оба входа в ресторан стояли открытыми, но на первом этаже ничего ценного не держали. Поднимаюсь на второй, добираюсь до сейфа, пробую открыть — и всё, темнота. Прихожу в себя уже в изоляторе. Не такой уж это был одноглазый дедушка, ха-ха!",
+      "proposedReplacements": [
+        {
+          "before": "С преступностью покончено, и за время в тюрьме я благодарю судьбу.",
+          "after": "С преступностью покончено, а время в тюрьме я вспоминаю с благодарностью."
+        }
+      ],
+      "status": "queued; not applied"
+    },
+    {
+      "id": "CLIMAX0008_INFO",
+      "type": "weakened-entry-certainty",
+      "reason": "The informant says no way to break in. Tak prosto weakens it to merely difficult, potentially changing an assault clue. Preserve the source categorical claim, whether or not the informant is correct.",
+      "uid": "TextDatabase/09968",
+      "observedTarget": "Много лет моей жизни ушло на охрану скотобойни, но, видимо, честного увольнения я не заслуживаю. Месяц назад позвонила какая-то девчонка-секретарша и сказала, что мои услуги больше не нужны. Конечно, мне нужны были объяснения, но на встречу с хозяином скотобойни меня не пустили. Замену нашли — здоровых молодых парней с большими стволами. Парадную дверь дома и оба входа в ресторан охраняют какие-то военные. Так просто не прорвёшься.",
+      "proposedTarget": "Много лет моей жизни ушло на охрану скотобойни, но, видимо, честного увольнения я не заслуживаю. Месяц назад позвонила какая-то девчонка-секретарша и сказала, что мои услуги больше не нужны. Конечно, мне нужны были объяснения, но на встречу с хозяином скотобойни меня не пустили. Замену нашли — здоровых молодых парней с большими стволами. Парадную дверь дома и оба входа в ресторан охраняют какие-то военные. Прорваться невозможно.",
+      "proposedReplacements": [
+        {
+          "before": "Так просто не прорвёшься.",
+          "after": "Прорваться невозможно."
+        }
+      ],
+      "status": "queued; not applied"
+    }
+  ],
+  "reviewNotes": [
+    "All69 complete fields read in two untruncated views.17informants,including repeated ChristopherReyes name field,all descriptions/short labels and complete tactical statements covered. Two grateful-fate/categorical-entry findings queued.",
+    "Keys,barn tunnel,water-tower supports versus broken stairs,armed front entrances,narrow doors/second floor,delayed window bars,explosive-only glazing,delusional wall visions,weak drywall/gas relocation and3-person trained command group retained. Claims not converted to guaranteed game instructions.",
+    "Milkmaid/waitress are explicitly gendered English roles. Tuula male he is explicit in Ivan account. Unknown first-person voices remain neutral. No inference solely from names.",
+    "No existing Russian localization consulted. Target unchanged."
+  ],
+  "runtimeLayout": "not established by this read",
+  "coverageMeaning": "69 actual source-target reads; not whole-corpus acceptance"
+}

@@ -1,0 +1,7 @@
+{
+  "stage": "settings-preparation",
+  "cause": "Source settings were UTF16; byte-literal ASCII count assertion rejected before any profile or launch.",
+  "repair": "Canonical recipe now decodes/re-encodes detected UTF16/UTF8 while replacing exactly one locale literal.",
+  "evidenceJsonPresent": false,
+  "launchIntentPresent": false
+}

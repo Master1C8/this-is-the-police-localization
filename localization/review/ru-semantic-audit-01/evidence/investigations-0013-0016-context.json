@@ -1,0 +1,101 @@
+{
+  "resourceLocatorOnlyFrom": "localization/multilingual/locales/vi/frame-review/INVEST0014.mapping.json",
+  "resourceLocatorSha256": "07400af25925cb1691dba66adffa478443547f904e050c68b55d6f42de684a66",
+  "locatorReuseLimit": "Only technical resource paths reused; no other-locale audit or translation prose consulted. Actual images read from original shared exports and verified against their own manifest.",
+  "exportManifestPath": "localization/assets/output-manifest.json",
+  "exportManifestSha256": "b8adee206fe835c597666351148b27d430997c26717f277556085115d3961884",
+  "viewedOriginalImages": {
+    "main": {
+      "originalExportPath": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/1714.png",
+      "sha256": "8da0a49072a384e98277da912c284e13fe035fadc55493c3d16ee8948a23c3a6",
+      "resourcePath": "investigations/invest0014/main",
+      "sprite": {
+        "asset": "resources.assets",
+        "pathId": 5909
+      },
+      "texture": {
+        "asset": "resources.assets",
+        "pathId": 1714
+      },
+      "visuallyInspected": true
+    },
+    "frame01": {
+      "originalExportPath": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/1108.png",
+      "sha256": "479e2f566f74d01be8ab4ae45bc89509b840f5fb5c5b1c2f7de5d3524f706fef",
+      "resourcePath": "investigations/invest0014/frame01",
+      "sprite": {
+        "asset": "resources.assets",
+        "pathId": 5274
+      },
+      "texture": {
+        "asset": "resources.assets",
+        "pathId": 1108
+      },
+      "visuallyInspected": true
+    },
+    "frame03": {
+      "originalExportPath": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/818.png",
+      "sha256": "eb38df9cdad6975649725312094a1a52248ab6d5994d806c6379c1aba6601a71",
+      "resourcePath": "investigations/invest0014/frame03",
+      "sprite": {
+        "asset": "resources.assets",
+        "pathId": 4967
+      },
+      "texture": {
+        "asset": "resources.assets",
+        "pathId": 818
+      },
+      "visuallyInspected": true
+    }
+  },
+  "caseMetadataPath": "localization/assets/context/InvestigationDatabase.json",
+  "caseMetadataSha256": "dee6af75bb21ec221d3d00705ca0bad1211c313c89a0b23cfb288564c287331e",
+  "case": {
+    "Id": "INVEST0014",
+    "LocationId": "LOCATION0065",
+    "Day": 84,
+    "Time": 11.333333015441895,
+    "Scores": [
+      800,
+      700,
+      600,
+      500,
+      400
+    ],
+    "PoliticalView": 0,
+    "NumFrames": 12,
+    "CorrectOrder": [
+      1,
+      3,
+      2,
+      4,
+      5,
+      6
+    ],
+    "DetectiveCanDie": 0,
+    "NumSuspects": 1,
+    "Arrests": [
+      {
+        "LocationId": "LOCATION0158",
+        "Score": 100,
+        "PossibleOffenders": [],
+        "ActualOffenders": [
+          1
+        ]
+      }
+    ],
+    "GangId": ""
+  },
+  "codePath": "localization/assets/code/InvestigationDatabase.cs",
+  "codeSha256": "7b03900adc4cb6950231d9f5a54231cad796adde2dfbf80ffa11431fc90d0ca8",
+  "frameResourceMappingExcerpt": "\tpublic static string GetInvestigationFramePath(string id, int frame)\n\t{\n\t\treturn $\"Investigations/{id}/Frame{frame:00}\";\n\t}\n\n\tpublic static Sprite GetInvestigationFrame(string id, int frame)\n\t{\n\t\treturn MyResourceManager.LoadSprite(GetInvestigationFramePath(id, frame));\n\t}",
+  "forgedNotePreparationPath": "localization/ru/special-scene-decisions.json",
+  "forgedNotePreparationSha256": "89cecd3eb8031da82ad15b8086932296373a922991e66716ff53aa95e1a55ac3",
+  "observations": [
+    "Frame01 shows two men drinking by a bench beside a yellow playground slide, with a light-blue-dressed child.",
+    "Frame03 shows the child bent beside the same yellow slide toward a doll.",
+    "Main image is English missing-child milk-carton artwork and is excluded from translation.",
+    "Only main/frame01/frame03 were visually inspected. No complete twelve-frame visual QA or actual-game rendering acceptance claimed."
+  ],
+  "decision": "Queue hill/roller-coaster to playground-slide wording and light-blue clarification. All images, frame order and source English remain unchanged. Preserve intentional forged-note errors; only distinguish uppercase letters."
+}

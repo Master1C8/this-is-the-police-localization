@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 1,
+  "game": "this-is-the-police",
+  "locale": "ru",
+  "standard": "standard-localization",
+  "reviewer": "Assigned assistant; author self-review",
+  "independent": false,
+  "sourceCliFingerprint": "1ac8f64c523d866e6af1b579d1b23256c5bdc0bc0405fb331ba46079f70c38da",
+  "sourceRawSha256": "f763ac1a3cc869a123464834b35687c1d3e1d23b37758eb98b7579b8043e28cd",
+  "decisionsRawSha256": "ae921efc1ca342fd6d7653fb3049067bdf4db80ec8a5bca17a9f9fdcdb76ab0e",
+  "protocolRawSha256": "5319d645d57ec7abc0c2b136d42ce4d2b14ce1e7f2e64a621bc64d62d63ef03a",
+  "fields": [
+    "term",
+    "meaning"
+  ],
+  "dimensions": [
+    "fidelity",
+    "native-language"
+  ],
+  "scopeNote": "Human/model semantic readings are the basis of this receipt. The script only records their IDs, versions and linkage; it does not perform semantic review.",
+  "layer": 1,
+  "kind": "bounded-repair",
+  "targetSnapshot": "final.json",
+  "targetRawSha256": "43624bb87654f84143e6e7db4516a96e11e200a6fb08895f1dd6a441aef01e15",
+  "changedIds": [
+    "laura-boyd",
+    "lana-berman",
+    "paddy-wagon",
+    "political-views",
+    "water-assaulter",
+    "original-dentist",
+    "labor-union",
+    "eleonora-waterbury"
+  ],
+  "reviewedIds": [
+    "jack-boyd",
+    "stewart-rogers",
+    "laura-boyd",
+    "sally-markham",
+    "lana-berman",
+    "eugene-chaffee",
+    "paddy-wagon",
+    "political-views",
+    "assault-operation",
+    "assaulter",
+    "water-assaulter",
+    "ethan-palmer",
+    "original-dentist",
+    "jordan-dawson",
+    "labor-union",
+    "eleonora-waterbury"
+  ],
+  "retainedIds": [
+    "francis-kendrick",
+    "christopher-sand",
+    "vicus-varga",
+    "troy-starr",
+    "kevin-paulsen",
+    "mr-fry",
+    "freeburg",
+    "city-hall",
+    "sands",
+    "vargas",
+    "prosecutors-office",
+    "professionalism",
+    "stripes",
+    "officer",
+    "detective",
+    "swat",
+    "job-slot",
+    "investigation",
+    "frame",
+    "snitch",
+    "informant",
+    "municipal-assignment",
+    "mafia-assignment",
+    "crime-trap",
+    "investigation-trap",
+    "hearing",
+    "breacher",
+    "mercutio-pond",
+    "iago-stadium",
+    "chaffee-house",
+    "st-johns-cathedral",
+    "university-of-freeburg",
+    "museum-of-feelings",
+    "corn-monument",
+    "atticus-tower",
+    "bank-of-freeburg",
+    "rubinovich-casino",
+    "brodvell-asylum",
+    "desire-park",
+    "diamond-dogs",
+    "freeburg-tribune",
+    "red-masks",
+    "atala-funeral-home",
+    "keylesses",
+    "the-church-gang",
+    "snow-warriors",
+    "pagangsters",
+    "wheels-of-empire",
+    "uterus-magna",
+    "traveling-circus",
+    "guardian-angels",
+    "flesh-and-bone",
+    "emma",
+    "martin-stett",
+    "kruchinsky",
+    "steve",
+    "agent-avrahami",
+    "agent-roberts",
+    "ron-atticus",
+    "bishop-of-freeburg",
+    "atticus-corp",
+    "church-institution",
+    "copcake",
+    "jackass-comic"
+  ],
+  "entryDigests": {
+    "jack-boyd": {
+      "source": "a307a0d5a329bb40a794d938f9b76507467918c4663ce5fdf3e07317fdb14b07",
+      "target": "3abb20222963a166529a0c0b7010655c6109cc2aa3756c599e2b3630f72d88c5"
+    },
+    "stewart-rogers": {
+      "source": "ca546415fcf19c78f21df9e7a7906e43c8ab6223b508bca91cae1e46feb65a51",
+      "target": "62d8d5b5e0dbe4f16e513b2463ba57f91e53081a25a658fae06b976a4ae9a75e"
+    },
+    "laura-boyd": {
+      "source": "23558ec35aca4d2ac49456aa32bf8095bfff53ba0d190f6115029020a7a884dd",
+      "target": "f86c1427355271ca12c56cb410407a307e95ffcf0152d0c5b9f272600e630a38"
+    },
+    "sally-markham": {
+      "source": "d16ead09c67c09d6c5408a5a194a8d6566b9ec6038c3dc3accd020ad0b3160cf",
+      "target": "f64b9b1a753cd5ce32b275fffce214f76211ae7f08cfdd8f8f3af71b35576663"
+    },
+    "lana-berman": {
+      "source": "d28479f586b72c070b74273f0f445ad53841588a2d1da409f707a53b71225a6c",
+      "target": "402a92d5c9932f3133d6142e31701da9e04d6bcfe1c900f1b19ee4d4dd550094"
+    },
+    "eugene-chaffee": {
+      "source": "bdaf5dbf2f87f49b6da0fdbd12545d8448d4ca8093cf30816a702c1c80e32e79",
+      "target": "825383262abc7f9f0e235bf73d3a427001cdda00f27d63bf62b06a2af3559ce2"
+    },
+    "paddy-wagon": {
+      "source": "d4655ce8adf44a9312c505de8a70ec3b212fd9681a882cfbe680859fe7925c6f",
+      "target": "74072fd1e44f12a4750e5b3e8e4cad7cf8bb1e8f7f6eabb3219e68cc2013af5d"
+    },
+    "political-views": {
+      "source": "24d92a9558536589e0ccf7035d16a77ef8ddbd01feac233880123d9e0e3d8c48",
+      "target": "035f886355bc2d81b8a1f8e5df58bacfd16a064356f58d7b6763c1512e75e947"
+    },
+    "assault-operation": {
+      "source": "bddc3e771a59b18e479a9bbce2a7030681e1612199786dd12dd92f09972f0746",
+      "target": "bc38e28671602b19d923f58fb0c0c399cc9bc029a254b216804ca0954b1f909a"
+    },
+    "assaulter": {
+      "source": "655d7c0148b080b3f109e3c38a44f6e61203ed4ea82da30a6676effb85e763e3",
+      "target": "8587ceb30db0d50fb4689f46762c2241de05fe6ce7c88d916707976a4c40608e"
+    },
+    "water-assaulter": {
+      "source": "2de345885b3fed46efde6f2ef18094fc375465d61eaf772be76f54fae758ea45",
+      "target": "2a5a4a00d3d09cdb3591c6b1e4bf78890a35a0dd95330f2dffde2e48b9a6e917"
+    },
+    "ethan-palmer": {
+      "source": "c1ae6c08fa7bb50726bfea381915024b206144956dbb0ca83694cda3ec72aa04",
+      "target": "65ad8ce317beee36e660d983311c08f4c6c0505f4930906fe9176185c55f2878"
+    },
+    "original-dentist": {
+      "source": "50b56d34a2e24361e604b1421d195f2870211ccc220b23ce187e7a5abe409d37",
+      "target": "4ddea5caa026d577be0fdd2c692a6b5246bee07c0eb9829b39dab51deb476033"
+    },
+    "jordan-dawson": {
+      "source": "f20812b682a8913e5061f8db2dfa5b32f8ee2d04d62d6922328cac7f2c59fe34",
+      "target": "8f562579c0b31b3bd3a27778ac3df114bf32c0a33b91040356bac0bab5f9fc5d"
+    },
+    "labor-union": {
+      "source": "6fa75a4c16677605e98fddc854bf1b2c7ffdd257aeb29e088831a6917caba837",
+      "target": "512cc3473e0de9907df247bca182b907ddc231f393795d9853cd6ebce4acd712"
+    },
+    "eleonora-waterbury": {
+      "source": "f72469316bff1db59594e618e16cc53333dc62535450af4a158ae0153f091de2",
+      "target": "4fac651b78900772f5251bc79890805437f057e2e74982c3c970bd8ca816cebe"
+    }
+  },
+  "closureReason": "All changed referents plus the Jack/Laura/Lana/Sally relationship group, Rogers/Robespierre political references, assault team terminology and original-Dentist/copycat/Palmer references. Complete all-entry review identified the cross-references; exact search was not treated as a semantic coverage proof. No source or global decision-rule change.",
+  "readRecord": "Read every repair-closure source and target field in full, then separately read the Russian closure without English. Eight original findings resolved; no remaining repair finding.",
+  "clean": true
+}

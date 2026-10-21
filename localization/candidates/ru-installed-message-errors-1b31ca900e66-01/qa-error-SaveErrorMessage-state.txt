@@ -1,0 +1,4 @@
+fixture=SaveErrorMessage
+MessageText=Не удалось сохранить игру.
+Option1Text=Повторить
+Option2Text=Продолжить без сохранения

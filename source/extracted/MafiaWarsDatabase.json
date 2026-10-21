@@ -1,0 +1,557 @@
+{
+  "assetPathId": 39279,
+  "data": {
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+      "m_FileID": 16777216,
+      "m_PathID": 14193524736
+    },
+    "m_Name": "MafiaWarsDatabase",
+    "Items": [
+      {
+        "Id": "WAR0001",
+        "LocationId": "LOCATION0050",
+        "Day": 1,
+        "Time": 8.833333015441895,
+        "Duration": 40.0,
+        "NewMafia": 0,
+        "NumCops": 2
+      },
+      {
+        "Id": "WAR0002",
+        "LocationId": "LOCATION0028",
+        "Day": 1,
+        "Time": 12.0,
+        "Duration": 40.0,
+        "NewMafia": 0,
+        "NumCops": 1
+      },
+      {
+        "Id": "WAR0003",
+        "LocationId": "LOCATION0074",
+        "Day": 2,
+        "Time": 7.666666507720947,
+        "Duration": 40.0,
+        "NewMafia": 0,
+        "NumCops": 3
+      },
+      {
+        "Id": "WAR0004",
+        "LocationId": "LOCATION0112",
+        "Day": 2,
+        "Time": 18.16666603088379,
+        "Duration": 40.0,
+        "NewMafia": 0,
+        "NumCops": 1
+      },
+      {
+        "Id": "WAR0005",
+        "LocationId": "LOCATION0042",
+        "Day": 3,
+        "Time": 12.833333015441895,
+        "Duration": 40.0,
+        "NewMafia": 0,
+        "NumCops": 2
+      },
+      {
+        "Id": "WAR0006",
+        "LocationId": "LOCATION0037",
+        "Day": 3,
+        "Time": 19.83333396911621,
+        "Duration": 40.0,
+        "NewMafia": 0,
+        "NumCops": 2
+      },
+      {
+        "Id": "WAR0007",
+        "LocationId": "LOCATION0033",
+        "Day": 4,
+        "Time": 8.0,
+        "Duration": 40.0,
+        "NewMafia": 0,
+        "NumCops": 2
+      },
+      {
+        "Id": "WAR0008",
+        "LocationId": "LOCATION0099",
+        "Day": 4,
+        "Time": 15.166666984558105,
+        "Duration": 40.0,
+        "NewMafia": 0,
+        "NumCops": 2
+      },
+      {
+        "Id": "WAR0009",
+        "LocationId": "LOCATION2005",
+        "Day": 5,
+        "Time": 16.16666603088379,
+        "Duration": 40.0,
+        "NewMafia": 0,
+        "NumCops": 1
+      },
+      {
+        "Id": "WAR0010",
+        "LocationId": "LOCATION0004",
+        "Day": 5,
+        "Time": 22.66666603088379,
+        "Duration": 40.0,
+        "NewMafia": 0,
+        "NumCops": 3
+      },
+      {
+        "Id": "WAR0011",
+        "LocationId": "LOCATION0031",
+        "Day": 6,
+        "Time": 18.16666603088379,
+        "Duration": 40.0,
+        "NewMafia": 0,
+        "NumCops": 2
+      },
+      {
+        "Id": "WAR0012",
+        "LocationId": "LOCATION0014",
+        "Day": 6,
+        "Time": 9.333333015441895,
+        "Duration": 40.0,
+        "NewMafia": 0,
+        "NumCops": 1
+      },
+      {
+        "Id": "WAR0013",
+        "LocationId": "LOCATION0021",
+        "Day": 7,
+        "Time": 16.0,
+        "Duration": 40.0,
+        "NewMafia": 0,
+        "NumCops": 1
+      },
+      {
+        "Id": "WAR0014",
+        "LocationId": "LOCATION0112",
+        "Day": 7,
+        "Time": 13.416666984558105,
+        "Duration": 40.0,
+        "NewMafia": 0,
+        "NumCops": 2
+      },
+      {
+        "Id": "WAR0015",
+        "LocationId": "LOCATION0035",
+        "Day": 8,
+        "Time": 18.0,
+        "Duration": 40.0,
+        "NewMafia": 0,
+        "NumCops": 1
+      },
+      {
+        "Id": "WAR0016",
+        "LocationId": "LOCATION0110",
+        "Day": 8,
+        "Time": 22.16666603088379,
+        "Duration": 40.0,
+        "NewMafia": 0,
+        "NumCops": 2
+      },
+      {
+        "Id": "WAR0017",
+        "LocationId": "LOCATION0042",
+        "Day": 9,
+        "Time": 18.16666603088379,
+        "Duration": 40.0,
+        "NewMafia": 0,
+        "NumCops": 1
+      },
+      {
+        "Id": "WAR0018",
+        "LocationId": "LOCATION0065",
+        "Day": 9,
+        "Time": 8.833333015441895,
+        "Duration": 40.0,
+        "NewMafia": 0,
+        "NumCops": 1
+      },
+      {
+        "Id": "WAR0019",
+        "LocationId": "LOCATION0023",
+        "Day": 10,
+        "Time": 14.0,
+        "Duration": 40.0,
+        "NewMafia": 0,
+        "NumCops": 2
+      },
+      {
+        "Id": "WAR0020",
+        "LocationId": "LOCATION0087",
+        "Day": 10,
+        "Time": 19.83333396911621,
+        "Duration": 40.0,
+        "NewMafia": 0,
+        "NumCops": 2
+      },
+      {
+        "Id": "WAR0021",
+        "LocationId": "LOCATION0024",
+        "Day": 11,
+        "Time": 13.166666984558105,
+        "Duration": 40.0,
+        "NewMafia": 0,
+        "NumCops": 1
+      },
+      {
+        "Id": "WAR0022",
+        "LocationId": "LOCATION0073",
+        "Day": 11,
+        "Time": 22.0,
+        "Duration": 40.0,
+        "NewMafia": 0,
+        "NumCops": 2
+      },
+      {
+        "Id": "WAR0023",
+        "LocationId": "LOCATION0115",
+        "Day": 12,
+        "Time": 18.0,
+        "Duration": 40.0,
+        "NewMafia": 0,
+        "NumCops": 3
+      },
+      {
+        "Id": "WAR0024",
+        "LocationId": "LOCATION0058",
+        "Day": 12,
+        "Time": 22.25,
+        "Duration": 40.0,
+        "NewMafia": 0,
+        "NumCops": 1
+      },
+      {
+        "Id": "WAR0025",
+        "LocationId": "LOCATION0029",
+        "Day": 13,
+        "Time": 9.166666984558105,
+        "Duration": 40.0,
+        "NewMafia": 0,
+        "NumCops": 2
+      },
+      {
+        "Id": "WAR0026",
+        "LocationId": "LOCATION0047",
+        "Day": 13,
+        "Time": 17.83333396911621,
+        "Duration": 40.0,
+        "NewMafia": 0,
+        "NumCops": 2
+      },
+      {
+        "Id": "WAR0027",
+        "LocationId": "LOCATION0024",
+        "Day": 14,
+        "Time": 17.83333396911621,
+        "Duration": 40.0,
+        "NewMafia": 0,
+        "NumCops": 2
+      },
+      {
+        "Id": "WAR0028",
+        "LocationId": "LOCATION0060",
+        "Day": 14,
+        "Time": 21.91666603088379,
+        "Duration": 40.0,
+        "NewMafia": 0,
+        "NumCops": 2
+      },
+      {
+        "Id": "WAR0029",
+        "LocationId": "LOCATION0112",
+        "Day": 15,
+        "Time": 18.0,
+        "Duration": 40.0,
+        "NewMafia": 0,
+        "NumCops": 3
+      },
+      {
+        "Id": "WAR0030",
+        "LocationId": "LOCATION0021",
+        "Day": 15,
+        "Time": 19.66666603088379,
+        "Duration": 40.0,
+        "NewMafia": 0,
+        "NumCops": 3
+      },
+      {
+        "Id": "WAR0031",
+        "LocationId": "LOCATION0086",
+        "Day": 1,
+        "Time": 22.16666603088379,
+        "Duration": 40.0,
+        "NewMafia": 1,
+        "NumCops": 2
+      },
+      {
+        "Id": "WAR0032",
+        "LocationId": "LOCATION0030",
+        "Day": 1,
+        "Time": 16.33333396911621,
+        "Duration": 40.0,
+        "NewMafia": 1,
+        "NumCops": 2
+      },
+      {
+        "Id": "WAR0033",
+        "LocationId": "LOCATION0002",
+        "Day": 2,
+        "Time": 21.83333396911621,
+        "Duration": 40.0,
+        "NewMafia": 1,
+        "NumCops": 1
+      },
+      {
+        "Id": "WAR0034",
+        "LocationId": "LOCATION0101",
+        "Day": 2,
+        "Time": 14.666666984558105,
+        "Duration": 40.0,
+        "NewMafia": 1,
+        "NumCops": 1
+      },
+      {
+        "Id": "WAR0035",
+        "LocationId": "LOCATION0091",
+        "Day": 3,
+        "Time": 22.0,
+        "Duration": 40.0,
+        "NewMafia": 1,
+        "NumCops": 2
+      },
+      {
+        "Id": "WAR0036",
+        "LocationId": "LOCATION0042",
+        "Day": 3,
+        "Time": 14.833333015441895,
+        "Duration": 40.0,
+        "NewMafia": 1,
+        "NumCops": 2
+      },
+      {
+        "Id": "WAR0037",
+        "LocationId": "LOCATION0058",
+        "Day": 4,
+        "Time": 22.25,
+        "Duration": 40.0,
+        "NewMafia": 1,
+        "NumCops": 2
+      },
+      {
+        "Id": "WAR0038",
+        "LocationId": "LOCATION0023",
+        "Day": 4,
+        "Time": 13.333333015441895,
+        "Duration": 40.0,
+        "NewMafia": 1,
+        "NumCops": 1
+      },
+      {
+        "Id": "WAR0039",
+        "LocationId": "LOCATION0056",
+        "Day": 5,
+        "Time": 11.5,
+        "Duration": 40.0,
+        "NewMafia": 1,
+        "NumCops": 2
+      },
+      {
+        "Id": "WAR0040",
+        "LocationId": "LOCATION0004",
+        "Day": 5,
+        "Time": 18.33333396911621,
+        "Duration": 40.0,
+        "NewMafia": 1,
+        "NumCops": 1
+      },
+      {
+        "Id": "WAR0041",
+        "LocationId": "LOCATION0040",
+        "Day": 6,
+        "Time": 20.83333396911621,
+        "Duration": 40.0,
+        "NewMafia": 1,
+        "NumCops": 1
+      },
+      {
+        "Id": "WAR0042",
+        "LocationId": "LOCATION0065",
+        "Day": 6,
+        "Time": 14.0,
+        "Duration": 40.0,
+        "NewMafia": 1,
+        "NumCops": 1
+      },
+      {
+        "Id": "WAR0043",
+        "LocationId": "LOCATION0056",
+        "Day": 7,
+        "Time": 9.166666984558105,
+        "Duration": 40.0,
+        "NewMafia": 1,
+        "NumCops": 1
+      },
+      {
+        "Id": "WAR0044",
+        "LocationId": "LOCATION0094",
+        "Day": 7,
+        "Time": 20.25,
+        "Duration": 40.0,
+        "NewMafia": 1,
+        "NumCops": 2
+      },
+      {
+        "Id": "WAR0045",
+        "LocationId": "LOCATION0100",
+        "Day": 8,
+        "Time": 14.166666984558105,
+        "Duration": 40.0,
+        "NewMafia": 1,
+        "NumCops": 2
+      },
+      {
+        "Id": "WAR0046",
+        "LocationId": "LOCATION0059",
+        "Day": 8,
+        "Time": 9.25,
+        "Duration": 40.0,
+        "NewMafia": 1,
+        "NumCops": 1
+      },
+      {
+        "Id": "WAR0047",
+        "LocationId": "LOCATION0051",
+        "Day": 9,
+        "Time": 10.5,
+        "Duration": 40.0,
+        "NewMafia": 1,
+        "NumCops": 1
+      },
+      {
+        "Id": "WAR0048",
+        "LocationId": "LOCATION0108",
+        "Day": 9,
+        "Time": 22.0,
+        "Duration": 40.0,
+        "NewMafia": 1,
+        "NumCops": 2
+      },
+      {
+        "Id": "WAR0049",
+        "LocationId": "LOCATION0092",
+        "Day": 10,
+        "Time": 18.16666603088379,
+        "Duration": 40.0,
+        "NewMafia": 1,
+        "NumCops": 2
+      },
+      {
+        "Id": "WAR0050",
+        "LocationId": "LOCATION0108",
+        "Day": 10,
+        "Time": 7.666666507720947,
+        "Duration": 40.0,
+        "NewMafia": 1,
+        "NumCops": 1
+      },
+      {
+        "Id": "WAR0051",
+        "LocationId": "LOCATION0112",
+        "Day": 11,
+        "Time": 17.83333396911621,
+        "Duration": 40.0,
+        "NewMafia": 1,
+        "NumCops": 1
+      },
+      {
+        "Id": "WAR0052",
+        "LocationId": "LOCATION0108",
+        "Day": 11,
+        "Time": 17.16666603088379,
+        "Duration": 40.0,
+        "NewMafia": 1,
+        "NumCops": 3
+      },
+      {
+        "Id": "WAR0053",
+        "LocationId": "LOCATION0107",
+        "Day": 12,
+        "Time": 19.33333396911621,
+        "Duration": 40.0,
+        "NewMafia": 1,
+        "NumCops": 3
+      },
+      {
+        "Id": "WAR0054",
+        "LocationId": "LOCATION0004",
+        "Day": 12,
+        "Time": 7.666666507720947,
+        "Duration": 40.0,
+        "NewMafia": 1,
+        "NumCops": 2
+      },
+      {
+        "Id": "WAR0055",
+        "LocationId": "LOCATION0086",
+        "Day": 13,
+        "Time": 15.166666984558105,
+        "Duration": 40.0,
+        "NewMafia": 1,
+        "NumCops": 1
+      },
+      {
+        "Id": "WAR0056",
+        "LocationId": "LOCATION0010",
+        "Day": 13,
+        "Time": 21.83333396911621,
+        "Duration": 40.0,
+        "NewMafia": 1,
+        "NumCops": 2
+      },
+      {
+        "Id": "WAR0057",
+        "LocationId": "LOCATION0098",
+        "Day": 14,
+        "Time": 13.833333015441895,
+        "Duration": 40.0,
+        "NewMafia": 1,
+        "NumCops": 2
+      },
+      {
+        "Id": "WAR0058",
+        "LocationId": "LOCATION0102",
+        "Day": 14,
+        "Time": 7.666666507720947,
+        "Duration": 40.0,
+        "NewMafia": 1,
+        "NumCops": 3
+      },
+      {
+        "Id": "WAR0059",
+        "LocationId": "LOCATION0087",
+        "Day": 15,
+        "Time": 9.166666984558105,
+        "Duration": 40.0,
+        "NewMafia": 1,
+        "NumCops": 1
+      },
+      {
+        "Id": "WAR0060",
+        "LocationId": "LOCATION0115",
+        "Day": 15,
+        "Time": 15.333333015441895,
+        "Duration": 40.0,
+        "NewMafia": 1,
+        "NumCops": 3
+      }
+    ]
+  }
+}

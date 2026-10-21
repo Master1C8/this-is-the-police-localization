@@ -1,0 +1,11 @@
+{"payload": "928b00c9e7a3499f93a9ea00e00f2087|snapshot", "pid": 24018, "result": null, "status": "pending"}
+{"payload": "928b00c9e7a3499f93a9ea00e00f2087|snapshot", "pid": 24018, "result": "PASS 928b00c9e7a3499f93a9ea00e00f2087|snapshot", "status": "pass", "reconciled": true}
+{"payload": "17fedc054d9e40cdaca7b09d846158e0|startup:skip", "pid": 24018, "result": "PASS 17fedc054d9e40cdaca7b09d846158e0|startup:skip", "status": "pass"}
+{"payload": "4a3dd283ee3a4be5af76d2372394805d|capture:native:ru-01-installed-main-menu.png", "pid": 24018, "result": "PASS 4a3dd283ee3a4be5af76d2372394805d|capture:native:ru-01-installed-main-menu.png", "status": "pass"}
+{"payload": "0829f1f4c39a470bbfa8cb984a1c48b6|music:CD", "pid": 24018, "result": "PASS 0829f1f4c39a470bbfa8cb984a1c48b6|music:CD", "status": "pass"}
+{"payload": "c58f35f388de4a16aaabadbae1ab3ba2|capture:native:ru-02-installed-cd-room.png", "pid": 24018, "result": "PASS c58f35f388de4a16aaabadbae1ab3ba2|capture:native:ru-02-installed-cd-room.png", "status": "pass"}
+{"payload": "0c67f07c9b9a4aa1ad24df7ae65eae9d|cover:show", "pid": 24018, "result": "PASS 0c67f07c9b9a4aa1ad24df7ae65eae9d|cover:show", "status": "pass"}
+{"payload": "959453e67e744c24bfd2f02f4891fbac|capture:native:ru-03-installed-cd-cover.png", "pid": 24018, "result": "PASS 959453e67e744c24bfd2f02f4891fbac|capture:native:ru-03-installed-cd-cover.png", "status": "pass"}
+{"payload": "140dcac3e33a4608b97984b3099d8a4a|click:Back", "pid": 24018, "result": "PASS 140dcac3e33a4608b97984b3099d8a4a|click:Back", "status": "pass"}
+{"payload": "f85bda79202e44b3b963632e55126422|sample:lcd", "pid": 24018, "result": "PASS f85bda79202e44b3b963632e55126422|sample:lcd", "status": "pass"}
+{"payload": "e72c80fe8c004a0d8d578dd45e9d5442|capture:native:ru-04-installed-lcd-glyphs.png", "pid": 24018, "result": "PASS e72c80fe8c004a0d8d578dd45e9d5442|capture:native:ru-04-installed-lcd-glyphs.png", "status": "pass"}

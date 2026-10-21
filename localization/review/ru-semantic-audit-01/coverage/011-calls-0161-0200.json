@@ -1,0 +1,148 @@
+{
+  "kind": "actual-source-target-semantic-read-receipt",
+  "reviewer": "assigned assistant; original author; not independent",
+  "auditManifestSha256": "5fbf56045003a449c1781ef51b34a369d580f8b8ffb24583a32c37ec8c0ec978",
+  "batch": "localization/ru/batches/011-calls-0161-0200.jsonl",
+  "batchSha256": "254ff5e59d85ed0c6635c8581565dd604715f418ef895597e9cbb8429491aee7",
+  "range": [
+    0,
+    57
+  ],
+  "reviewedFields": [
+    "complete English source",
+    "complete Russian target"
+  ],
+  "reviewedUids": [
+    "TextDatabase/01986",
+    "TextDatabase/01988",
+    "TextDatabase/01990",
+    "TextDatabase/01992",
+    "TextDatabase/01994",
+    "TextDatabase/01996",
+    "TextDatabase/01998",
+    "TextDatabase/02000",
+    "TextDatabase/02002",
+    "TextDatabase/02004",
+    "TextDatabase/02006",
+    "TextDatabase/02008",
+    "TextDatabase/02009",
+    "TextDatabase/02010",
+    "TextDatabase/02011",
+    "TextDatabase/02012",
+    "TextDatabase/02013",
+    "TextDatabase/02014",
+    "TextDatabase/02015",
+    "TextDatabase/02016",
+    "TextDatabase/02017",
+    "TextDatabase/02018",
+    "TextDatabase/02019",
+    "TextDatabase/02020",
+    "TextDatabase/02022",
+    "TextDatabase/02023",
+    "TextDatabase/02024",
+    "TextDatabase/02025",
+    "TextDatabase/02026",
+    "TextDatabase/02028",
+    "TextDatabase/02030",
+    "TextDatabase/02032",
+    "TextDatabase/02033",
+    "TextDatabase/02034",
+    "TextDatabase/02036",
+    "TextDatabase/02038",
+    "TextDatabase/02039",
+    "TextDatabase/02040",
+    "TextDatabase/02041",
+    "TextDatabase/02042",
+    "TextDatabase/02043",
+    "TextDatabase/02044",
+    "TextDatabase/02046",
+    "TextDatabase/02047",
+    "TextDatabase/02048",
+    "TextDatabase/02050",
+    "TextDatabase/02051",
+    "TextDatabase/02052",
+    "TextDatabase/02053",
+    "TextDatabase/02054",
+    "TextDatabase/02055",
+    "TextDatabase/02056",
+    "TextDatabase/02057",
+    "TextDatabase/02058",
+    "TextDatabase/02060",
+    "TextDatabase/02062",
+    "TextDatabase/02064",
+    "TextDatabase/02065"
+  ],
+  "fieldsRead": 58,
+  "findings": [
+    {
+      "id": "CRIME0169_DESC",
+      "type": "weapon-specificity",
+      "reason": "Gun is narrowed to pistol without source support.",
+      "proposedReplacements": [
+        {
+          "before": "выронил пистолет",
+          "after": "выронил огнестрельное оружие"
+        }
+      ],
+      "uid": "TextDatabase/02002",
+      "observedTarget": "Продавец Рейнальдо Котто стоял позади чернокожего посетителя и увидел, как тот выронил пистолет, а затем быстро поднял и спрятал его. После этого подозрительный мужчина как ни в чём не бывало продолжил разглядывать вермишель. Мистер Котто боится, что тот что-то замышляет.",
+      "proposedTarget": "Продавец Рейнальдо Котто стоял позади чернокожего посетителя и увидел, как тот выронил огнестрельное оружие, а затем быстро поднял и спрятал его. После этого подозрительный мужчина как ни в чём не бывало продолжил разглядывать вермишель. Мистер Котто боится, что тот что-то замышляет.",
+      "status": "queued; apply after complete audit findings collected"
+    },
+    {
+      "id": "CRIME0171_DESC",
+      "type": "weapon-specificity",
+      "reason": "Gun in belt does not establish pistol.",
+      "proposedReplacements": [
+        {
+          "before": "у одного за поясом был пистолет",
+          "after": "у одного за поясом было огнестрельное оружие"
+        }
+      ],
+      "uid": "TextDatabase/02006",
+      "observedTarget": "Выходя из машины, адвокат Пол Хергес заметил устрашающих парней, рисующих свастику на парковке. «Кажется, у одного за поясом был пистолет». Мистер Хергес добавил: «Если арестуете, дайте им мой номер. С удовольствием буду их защищать».",
+      "proposedTarget": "Выходя из машины, адвокат Пол Хергес заметил устрашающих парней, рисующих свастику на парковке. «Кажется, у одного за поясом было огнестрельное оружие». Мистер Хергес добавил: «Если арестуете, дайте им мой номер. С удовольствием буду их защищать».",
+      "status": "queued; apply after complete audit findings collected"
+    },
+    {
+      "id": "CRIME0179_DESC",
+      "type": "idiomatic-threat",
+      "reason": "У этого зверя нет предела is an unnatural literal rendering of the speaker saying the attacker has no limits.",
+      "proposedReplacements": [
+        {
+          "before": "У этого зверя нет предела!",
+          "after": "Этот зверь ни перед чем не остановится!"
+        }
+      ],
+      "uid": "TextDatabase/02022",
+      "observedTarget": "В экстренную службу кричат явно обкуренным голосом: какой-то тип в цилиндре собирается распилить женщину пополам в парке. «У этого зверя нет предела! Он убьёт бедную девушку. Что-то распевал перед толпой психов, которые собрались посмотреть. Какое-то жертвоприношение! Пожалуйста, пришлите всех копов, каких сможете!»",
+      "proposedTarget": "В экстренную службу кричат явно обкуренным голосом: какой-то тип в цилиндре собирается распилить женщину пополам в парке. «Этот зверь ни перед чем не остановится! Он убьёт бедную девушку. Что-то распевал перед толпой психов, которые собрались посмотреть. Какое-то жертвоприношение! Пожалуйста, пришлите всех копов, каких сможете!»",
+      "status": "queued; apply after complete audit findings collected"
+    },
+    {
+      "id": "CRIME0197_DESC",
+      "type": "weapon-specificity",
+      "reason": "Gun is narrowed to pistol without source support.",
+      "proposedReplacements": [
+        {
+          "before": "Один достал пистолет",
+          "after": "Один достал огнестрельное оружие"
+        }
+      ],
+      "uid": "TextDatabase/02058",
+      "observedTarget": "Перестраховочная группа Фрибурга сообщает: несколько вооружённых мужчин ворвались в офис и напали на сотрудников. Один достал пистолет и пригрозил убить молодую сотрудницу, если она немедленно не вернёт все его деньги. Кто-то из коллег вызвал полицию: нападавшие пьяны и еле держатся на ногах. «Да пьяные они, чёрт возьми, но не в этом дело. У них хватит дури кого-нибудь убить!»",
+      "proposedTarget": "Перестраховочная группа Фрибурга сообщает: несколько вооружённых мужчин ворвались в офис и напали на сотрудников. Один достал огнестрельное оружие и пригрозил убить молодую сотрудницу, если она немедленно не вернёт все его деньги. Кто-то из коллег вызвал полицию: нападавшие пьяны и еле держатся на ногах. «Да пьяные они, чёрт возьми, но не в этом дело. У них хватит дури кого-нибудь убить!»",
+      "status": "queued; apply after complete audit findings collected"
+    }
+  ],
+  "reviewNotes": [
+    "All 58 complete English/Russian pairs read in three bounded views without truncation.",
+    "Reviewed paired false-alarm reports together: sleeping dancer, gardening neighbor, locked keys, legitimate ID, horror films, innocent boy, magician, anniversary haircut, drinking companion, early-returning husband, staples parcel, coffee, grass cutting, schoolgirl prank, salt and soap-opera actor.",
+    "Retained explicit pistol in CRIME0178 and CRIME0190, versus generic guns in flagged rows.",
+    "Bill Buckler he/him is established in the already-reviewed secondary references; no new gender assumption required. Second cousin correctly maps to троюродная сестра.",
+    "Counts and conditions checked: three pit bulls, once monthly lawn, four animal activists, fifty-year-old cousin, uncertain armed bank entrants, potentially peaceful surrender.",
+    "No existing Russian localization consulted; target unchanged."
+  ],
+  "runtimeLayout": "not established by this read",
+  "coverageMeaning": "58 actual source-target reads; not whole-corpus acceptance"
+}

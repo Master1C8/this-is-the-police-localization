@@ -1,0 +1,4682 @@
+{
+  "kind": "canonical-key-call-source-role-closure-not-runtime-or-semantic-acceptance",
+  "discovery": {
+    "path": "localization/review/text-key-callers-01.json",
+    "sha256": "7bd2c995538fe7867924fdce70142e55aab340f75fda1f98ff2a65f7cfdd75b7"
+  },
+  "source": {
+    "path": "localization/assets/text/source.en.jsonl",
+    "sha256": "06345d938d61582b97c96e7a076156afbfe40092d2e9208eb6b792dc316efe85",
+    "occurrences": 10235
+  },
+  "target": {
+    "path": "localization/ru/text.ru.draft.jsonl",
+    "sha256": "177fb524f90004c9d1c1e9fc9f50d2154a9c708f3d69d15fbd5e0df32acd7123"
+  },
+  "excludedCredentialFiles": [
+    {
+      "file": "AssetServerConnector.cs",
+      "sha256": "6abafaa910dd3d52c18f36a02fd25c4280b5b4ae77bfb0230c30e1edfa2f7942",
+      "canonicalKeyCallTokenPresent": false
+    },
+    {
+      "file": "GoGConnector.cs",
+      "sha256": "76008008f688f62de458e84c627be4aaec22d8805b39a2f168181c05fb373c0e",
+      "canonicalKeyCallTokenPresent": false
+    }
+  ],
+  "checks": [
+    {
+      "uid": "ArrestDispatchWindow.cs:582",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00854"
+      ]
+    },
+    {
+      "uid": "ArrestDispatchWindow.cs:669",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00858"
+      ]
+    },
+    {
+      "uid": "ArrestDispatchWindow.cs:733",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00857"
+      ]
+    },
+    {
+      "uid": "ArrestDispatchWindow.cs:1896",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00744"
+      ]
+    },
+    {
+      "uid": "AssaultScreenInputManager.cs:1205",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01455"
+      ]
+    },
+    {
+      "uid": "AssaultScreenTutorials.cs:1303",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "AssaultScreenTutorials.cs:1391",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "AssaultScreenTutorials.cs:1478",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00937"
+      ]
+    },
+    {
+      "uid": "AssaultSuccessScreen.cs:495",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01456"
+      ]
+    },
+    {
+      "uid": "AssaultSuccessScreen.cs:569",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01457"
+      ]
+    },
+    {
+      "uid": "AssaultSuccessScreen.cs:697",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01460"
+      ]
+    },
+    {
+      "uid": "AssaultSuccessScreen.cs:777",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01461"
+      ]
+    },
+    {
+      "uid": "AssaultSuccessScreen.cs:1258",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01459"
+      ]
+    },
+    {
+      "uid": "AssaultSuccessScreen.cs:1339",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01458"
+      ]
+    },
+    {
+      "uid": "AssaultSuccessScreen.cs:1430",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01463"
+      ]
+    },
+    {
+      "uid": "AssaultSuccessScreen.cs:1517",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01462"
+      ]
+    },
+    {
+      "uid": "AssaultUnitsExtensions.cs:241",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "AssaultUnitsExtensions.cs:331",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "Assignment.cs:369",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "Assignment.cs:454",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "Atticus.cs:2930",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01314"
+      ]
+    },
+    {
+      "uid": "Atticus.cs:3021",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01315"
+      ]
+    },
+    {
+      "uid": "Atticus.cs:3114",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01286"
+      ]
+    },
+    {
+      "uid": "Atticus.cs:3460",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01320"
+      ]
+    },
+    {
+      "uid": "Atticus.cs:3535",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "Atticus.cs:3645",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01321"
+      ]
+    },
+    {
+      "uid": "AtticusMission.cs:182",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01289"
+      ]
+    },
+    {
+      "uid": "AtticusMission.cs:276",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "AtticusMission.cs:1886",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01287"
+      ]
+    },
+    {
+      "uid": "AtticusMission.cs:1972",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01288"
+      ]
+    },
+    {
+      "uid": "AtticusMission.cs:2057",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01286"
+      ]
+    },
+    {
+      "uid": "AtticusMission.cs:2130",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00937"
+      ]
+    },
+    {
+      "uid": "AtticusMission.cs:2416",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01286"
+      ]
+    },
+    {
+      "uid": "AtticusMission.cs:2676",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01290"
+      ]
+    },
+    {
+      "uid": "AtticusMission.cs:2763",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01286"
+      ]
+    },
+    {
+      "uid": "AtticusServicesExtensions.cs:950",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "AtticusServicesExtensions.cs:1408",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "AtticusServicesExtensions.cs:1865",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "AtticusServicesExtensions.cs:2321",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "BuyGlassesWindow.cs:1370",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01213"
+      ]
+    },
+    {
+      "uid": "BuyGlassesWindow.cs:2825",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "BuyingGlassesScreen.cs:1397",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01203"
+      ]
+    },
+    {
+      "uid": "BuyingGlassesScreen.cs:1836",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01204"
+      ]
+    },
+    {
+      "uid": "BuyingGlassesScreen.cs:2076",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "CaseClosedWindow.cs:1901",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00734"
+      ]
+    },
+    {
+      "uid": "CaseClosedWindow.cs:2016",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00735"
+      ]
+    },
+    {
+      "uid": "CaseClosedWindow.cs:2112",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00736"
+      ]
+    },
+    {
+      "uid": "CaseClosedWindow.cs:2269",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00737"
+      ]
+    },
+    {
+      "uid": "CaseClosedWindow.cs:2418",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00738"
+      ]
+    },
+    {
+      "uid": "CaseClosedWindow.cs:2520",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00739"
+      ]
+    },
+    {
+      "uid": "CatalogCover.cs:707",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01000"
+      ]
+    },
+    {
+      "uid": "CatalogCover.cs:1136",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01002"
+      ]
+    },
+    {
+      "uid": "CatalogCover.cs:1476",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01001"
+      ]
+    },
+    {
+      "uid": "CatalogItem.cs:1811",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00888"
+      ]
+    },
+    {
+      "uid": "CatalogItem.cs:2015",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01011"
+      ]
+    },
+    {
+      "uid": "CatalogItemList.cs:852",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01008"
+      ]
+    },
+    {
+      "uid": "CatalogItemList.cs:959",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01009"
+      ]
+    },
+    {
+      "uid": "CatalogItemList.cs:1077",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01005"
+      ]
+    },
+    {
+      "uid": "CatalogItemList.cs:1261",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01006"
+      ]
+    },
+    {
+      "uid": "CatalogItemList.cs:1355",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01007"
+      ]
+    },
+    {
+      "uid": "CatalogItemList.cs:1608",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01010"
+      ]
+    },
+    {
+      "uid": "ChurchMission.cs:180",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01326"
+      ]
+    },
+    {
+      "uid": "ChurchMission.cs:273",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "ChurchMission.cs:1869",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01324"
+      ]
+    },
+    {
+      "uid": "ChurchMission.cs:1954",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01325"
+      ]
+    },
+    {
+      "uid": "ChurchMission.cs:2038",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01323"
+      ]
+    },
+    {
+      "uid": "ChurchMission.cs:2116",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00937"
+      ]
+    },
+    {
+      "uid": "ChurchMission.cs:2396",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01323"
+      ]
+    },
+    {
+      "uid": "ChurchMission.cs:2661",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01327"
+      ]
+    },
+    {
+      "uid": "ChurchMission.cs:2747",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01323"
+      ]
+    },
+    {
+      "uid": "ChurchServicesExtensions.cs:944",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "ChurchServicesExtensions.cs:1107",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "ChurchServicesExtensions.cs:1275",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "CityHall.cs:7993",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01481"
+      ]
+    },
+    {
+      "uid": "CityHall.cs:8065",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00747"
+      ]
+    },
+    {
+      "uid": "CityHall.cs:8202",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/06568"
+      ]
+    },
+    {
+      "uid": "CityHall.cs:8922",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01184"
+      ]
+    },
+    {
+      "uid": "CityHall.cs:9144",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01183"
+      ]
+    },
+    {
+      "uid": "CityHall.cs:9302",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01182"
+      ]
+    },
+    {
+      "uid": "CityHall.cs:9466",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01181"
+      ]
+    },
+    {
+      "uid": "CityHall.cs:9549",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00747"
+      ]
+    },
+    {
+      "uid": "CityHall.cs:10561",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00752"
+      ]
+    },
+    {
+      "uid": "CityHall.cs:10629",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00753"
+      ]
+    },
+    {
+      "uid": "CityHall.cs:10998",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00753"
+      ]
+    },
+    {
+      "uid": "CityHall.cs:11178",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00753"
+      ]
+    },
+    {
+      "uid": "CityHall.cs:11546",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00753"
+      ]
+    },
+    {
+      "uid": "CityHall.cs:11703",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00753"
+      ]
+    },
+    {
+      "uid": "CityHall.cs:12004",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00753"
+      ]
+    },
+    {
+      "uid": "CityHallRequestResultWindow.cs:1117",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00754"
+      ]
+    },
+    {
+      "uid": "CityHallRequestResultWindow.cs:1471",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00755"
+      ]
+    },
+    {
+      "uid": "CityHallRequestResultWindow.cs:1613",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00756"
+      ]
+    },
+    {
+      "uid": "CityHallRequestTypesExtenstions.cs:1063",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00757"
+      ]
+    },
+    {
+      "uid": "CityHallRequestTypesExtenstions.cs:1173",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00760"
+      ]
+    },
+    {
+      "uid": "CityHallRequestTypesExtenstions.cs:1284",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00766"
+      ]
+    },
+    {
+      "uid": "CityHallRequestTypesExtenstions.cs:1386",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00763"
+      ]
+    },
+    {
+      "uid": "CityHallRequestTypesExtenstions.cs:1680",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00758"
+      ]
+    },
+    {
+      "uid": "CityHallRequestTypesExtenstions.cs:1796",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00761"
+      ]
+    },
+    {
+      "uid": "CityHallRequestTypesExtenstions.cs:1913",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00767"
+      ]
+    },
+    {
+      "uid": "CityHallRequestTypesExtenstions.cs:2021",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00764"
+      ]
+    },
+    {
+      "uid": "CityHallRequestTypesExtenstions.cs:2324",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00759"
+      ]
+    },
+    {
+      "uid": "CityHallRequestTypesExtenstions.cs:2437",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00762"
+      ]
+    },
+    {
+      "uid": "CityHallRequestTypesExtenstions.cs:2551",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00768"
+      ]
+    },
+    {
+      "uid": "CityHallRequestTypesExtenstions.cs:2656",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00765"
+      ]
+    },
+    {
+      "uid": "CityHallRequestsWindow.cs:705",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00751"
+      ]
+    },
+    {
+      "uid": "CityHallSideQuest22Assignment.cs:595",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01480"
+      ]
+    },
+    {
+      "uid": "CityHallSideQuest22Assignment.cs:665",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00747"
+      ]
+    },
+    {
+      "uid": "CityHallSideQuest22Assignment.cs:800",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/06544"
+      ]
+    },
+    {
+      "uid": "ClimaxAssignment.cs:130",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01420"
+      ]
+    },
+    {
+      "uid": "ClimaxAssignment.cs:212",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "ClimaxAssignment.cs:834",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "ClimaxEvent.cs:4352",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01464"
+      ]
+    },
+    {
+      "uid": "ClimaxEvent.cs:4616",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01465"
+      ]
+    },
+    {
+      "uid": "ClimaxEvent.cs:4668",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01467"
+      ]
+    },
+    {
+      "uid": "ClimaxEvent.cs:4785",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01466"
+      ]
+    },
+    {
+      "uid": "ClimaxEvent.cs:4845",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01468"
+      ]
+    },
+    {
+      "uid": "ClimaxEvent.cs:5049",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00937"
+      ]
+    },
+    {
+      "uid": "ClimaxNote.cs:225",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "ClimaxNote.cs:301",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "ClimaxNote.cs:382",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "ClimaxNote.cs:452",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "ComplaintWindow.cs:1095",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00701"
+      ]
+    },
+    {
+      "uid": "ComplaintWindow.cs:1192",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00702"
+      ]
+    },
+    {
+      "uid": "ComplaintWindow.cs:1851",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "ConferenceQuestion.cs:97",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "ConferenceQuestion.cs:333",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "ConferenceQuestion.cs:454",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "ConfirmationWithImageWindow.cs:1222",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00682"
+      ]
+    },
+    {
+      "uid": "ConfirmationWithImageWindow.cs:1496",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00683"
+      ]
+    },
+    {
+      "uid": "Crime.cs:423",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "Crime.cs:4547",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "Crime.cs:6330",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00706"
+      ]
+    },
+    {
+      "uid": "CrimeLootUI.cs:943",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00794"
+      ]
+    },
+    {
+      "uid": "CrimeReportWindow.cs:4992",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00711"
+      ]
+    },
+    {
+      "uid": "CrimeReportWindow.cs:5096",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00712"
+      ]
+    },
+    {
+      "uid": "CrimeReportWindow.cs:5699",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00715"
+      ]
+    },
+    {
+      "uid": "CrimeReportWindow.cs:6100",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00707"
+      ]
+    },
+    {
+      "uid": "CrimeReportWindow.cs:6282",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00708"
+      ]
+    },
+    {
+      "uid": "CrimeReportWindow.cs:6911",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00711"
+      ]
+    },
+    {
+      "uid": "CrimeReportWindow.cs:7019",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00712"
+      ]
+    },
+    {
+      "uid": "CrimeReportWindow.cs:7299",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00709"
+      ]
+    },
+    {
+      "uid": "CrimeReportWindow.cs:7402",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00710"
+      ]
+    },
+    {
+      "uid": "CrimeReportWindow.cs:7714",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00714"
+      ]
+    },
+    {
+      "uid": "CrimeReportWindow.cs:8006",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00713"
+      ]
+    },
+    {
+      "uid": "CrimeReportWindow.cs:8478",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00793"
+      ]
+    },
+    {
+      "uid": "CrimeReportWindow.cs:9156",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00707"
+      ]
+    },
+    {
+      "uid": "CrimeReportWindow.cs:9528",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00711"
+      ]
+    },
+    {
+      "uid": "CrimeReportWindow.cs:9628",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00712"
+      ]
+    },
+    {
+      "uid": "CrimeReportWindow.cs:9931",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00714"
+      ]
+    },
+    {
+      "uid": "CrimeReportWindow.cs:10218",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00793"
+      ]
+    },
+    {
+      "uid": "CrimeReportWindow.cs:10617",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00937"
+      ]
+    },
+    {
+      "uid": "CrimeReportWindow.cs:10700",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00685"
+      ]
+    },
+    {
+      "uid": "CrimeReportWindow.cs:11548",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00745"
+      ]
+    },
+    {
+      "uid": "CrimeReportWindow.cs:11924",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00707"
+      ]
+    },
+    {
+      "uid": "CrimeReportWindow.cs:12083",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00708"
+      ]
+    },
+    {
+      "uid": "CrimeReportWindow.cs:12733",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00726"
+      ]
+    },
+    {
+      "uid": "CrimeReportWindow.cs:13220",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01506"
+      ]
+    },
+    {
+      "uid": "CrimeTrap.cs:138",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "CrimeTrap.cs:240",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "CrimeTrap.cs:1326",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00706"
+      ]
+    },
+    {
+      "uid": "DayStartScreen.cs:1090",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00672"
+      ]
+    },
+    {
+      "uid": "DayStartScreen.cs:4094",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00906"
+      ]
+    },
+    {
+      "uid": "DeadSoulMoneyAnimator.cs:661",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01022"
+      ]
+    },
+    {
+      "uid": "DeadSoulSalaryWindow.cs:768",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00796"
+      ]
+    },
+    {
+      "uid": "Deputy.cs:1219",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00872"
+      ]
+    },
+    {
+      "uid": "Deputy.cs:1260",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00873"
+      ]
+    },
+    {
+      "uid": "Deputy.cs:3787",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01224"
+      ]
+    },
+    {
+      "uid": "Deputy.cs:3876",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01225"
+      ]
+    },
+    {
+      "uid": "Deputy.cs:3964",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01151"
+      ]
+    },
+    {
+      "uid": "Deputy.cs:4389",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01386"
+      ]
+    },
+    {
+      "uid": "Deputy.cs:4474",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01387"
+      ]
+    },
+    {
+      "uid": "Deputy.cs:4561",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01151"
+      ]
+    },
+    {
+      "uid": "Deputy.cs:6767",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00891"
+      ]
+    },
+    {
+      "uid": "Deputy.cs:6819",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00872"
+      ]
+    },
+    {
+      "uid": "Deputy.cs:6953",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00892"
+      ]
+    },
+    {
+      "uid": "Deputy.cs:7066",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00891"
+      ]
+    },
+    {
+      "uid": "Deputy.cs:7118",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00872"
+      ]
+    },
+    {
+      "uid": "DeputyServiceCard.cs:601",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00873"
+      ]
+    },
+    {
+      "uid": "DeputyServiceCard.cs:654",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00875"
+      ]
+    },
+    {
+      "uid": "DeputyServiceCard.cs:1094",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00878"
+      ]
+    },
+    {
+      "uid": "DeputyServiceCard.cs:1142",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00880"
+      ]
+    },
+    {
+      "uid": "DeputyServiceCard.cs:1577",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00881"
+      ]
+    },
+    {
+      "uid": "DeputyServiceCard.cs:1627",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00883"
+      ]
+    },
+    {
+      "uid": "DeputyServiceCard.cs:1970",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00889"
+      ]
+    },
+    {
+      "uid": "DeputyServiceCard.cs:2126",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00890"
+      ]
+    },
+    {
+      "uid": "DeputyServiceCard.cs:2295",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01550"
+      ]
+    },
+    {
+      "uid": "DeputyServicesExtensions.cs:1054",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "DeputyServicesExtensions.cs:1524",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "DispatchWindow.cs:4535",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00854"
+      ]
+    },
+    {
+      "uid": "DispatchWindow.cs:4722",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00855"
+      ]
+    },
+    {
+      "uid": "DispatchWindow.cs:4933",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00856"
+      ]
+    },
+    {
+      "uid": "DispatchWindow.cs:5146",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00858"
+      ]
+    },
+    {
+      "uid": "DispatchWindow.cs:5302",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00858"
+      ]
+    },
+    {
+      "uid": "Employee.cs:716",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "Employee.cs:1016",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "EmployeeCardPoliceStation.cs:1170",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00779"
+      ]
+    },
+    {
+      "uid": "EmployeeCardPoliceStation.cs:1303",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00779"
+      ]
+    },
+    {
+      "uid": "EmployeeCollection.cs:11868",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00723"
+      ]
+    },
+    {
+      "uid": "EmployeeCollection.cs:13306",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01383"
+      ]
+    },
+    {
+      "uid": "EmployeeCollection.cs:13389",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01384"
+      ]
+    },
+    {
+      "uid": "EmployeeCollection.cs:13471",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01385"
+      ]
+    },
+    {
+      "uid": "EmployeeDiedWindow.cs:919",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00723"
+      ]
+    },
+    {
+      "uid": "EmployeeDiedWindow.cs:1055",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00725"
+      ]
+    },
+    {
+      "uid": "EmployeeDiedWindow.cs:1110",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00724"
+      ]
+    },
+    {
+      "uid": "EmployeeDiedWindow.cs:1742",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00716"
+      ]
+    },
+    {
+      "uid": "EmployeeDiedWindow.cs:2311",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00718"
+      ]
+    },
+    {
+      "uid": "EmployeeDiedWindow.cs:2373",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00717"
+      ]
+    },
+    {
+      "uid": "EmployeeDiedWindow.cs:2501",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00720"
+      ]
+    },
+    {
+      "uid": "EmployeeDiedWindow.cs:2563",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00719"
+      ]
+    },
+    {
+      "uid": "EmployeeDiedWindow.cs:2665",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00722"
+      ]
+    },
+    {
+      "uid": "EmployeeDiedWindow.cs:2729",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00721"
+      ]
+    },
+    {
+      "uid": "EmployeeInfoWindow.cs:1176",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00780"
+      ]
+    },
+    {
+      "uid": "EmployeeInfoWindow.cs:1753",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00781"
+      ]
+    },
+    {
+      "uid": "EmployeeSlotPenaltyWindow.cs:1254",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00969"
+      ]
+    },
+    {
+      "uid": "EmployeeTutorialWindow.cs:760",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "EmployeeTutorialWindow.cs:852",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "EmployeeTutorialWindow.cs:977",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00937"
+      ]
+    },
+    {
+      "uid": "EmployeeTutorialWindow.cs:1055",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00685"
+      ]
+    },
+    {
+      "uid": "EmployeeUnderInvestigationWindow.cs:337",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00853"
+      ]
+    },
+    {
+      "uid": "EndTheDayButton.cs:1147",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01127"
+      ]
+    },
+    {
+      "uid": "EndTheDayButton.cs:1224",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01128"
+      ]
+    },
+    {
+      "uid": "FirstGangMemberCaughtWindow.cs:732",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00786"
+      ]
+    },
+    {
+      "uid": "GameLevelManager.cs:1560",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "GameLevelManager.cs:1595",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01537"
+      ]
+    },
+    {
+      "uid": "GameLevelManager.cs:1635",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01577"
+      ]
+    },
+    {
+      "uid": "GameSettings.cs:5378",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "GameSettings.cs:5413",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01537"
+      ]
+    },
+    {
+      "uid": "GameSettings.cs:5453",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01577"
+      ]
+    },
+    {
+      "uid": "GameSettings.cs:6820",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01578"
+      ]
+    },
+    {
+      "uid": "GameSettings.cs:6872",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01579"
+      ]
+    },
+    {
+      "uid": "GameSettings.cs:6978",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01537"
+      ]
+    },
+    {
+      "uid": "GameSettings.cs:7018",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00630"
+      ]
+    },
+    {
+      "uid": "GameTutorialManager.cs:3300",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01101",
+        "TextDatabase/01103"
+      ]
+    },
+    {
+      "uid": "GameTutorialManager.cs:3389",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01102",
+        "TextDatabase/01104"
+      ]
+    },
+    {
+      "uid": "GameTutorialManager.cs:3473",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00937"
+      ]
+    },
+    {
+      "uid": "GameTutorialManager.cs:5564",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00727"
+      ]
+    },
+    {
+      "uid": "GameTutorialManager.cs:5881",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00728"
+      ]
+    },
+    {
+      "uid": "GameTutorialManager.cs:6286",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "GameTutorialManager.cs:6381",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "GameTutorialManager.cs:6471",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00937"
+      ]
+    },
+    {
+      "uid": "GameTutorialManager.cs:8300",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "GameTutorialManager.cs:8383",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "GameTutorialManager.cs:8456",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00937"
+      ]
+    },
+    {
+      "uid": "Gang.cs:191",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "GangFrame.cs:2693",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00788"
+      ]
+    },
+    {
+      "uid": "GangInterrogation.cs:564",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "GangInterrogation.cs:655",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "GangInterrogation.cs:745",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "GangInterrogationQuestion.cs:145",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "GangInterrogationQuestion.cs:225",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "GangInterrogationScreen.cs:1323",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01380"
+      ]
+    },
+    {
+      "uid": "GangInterrogationScreen.cs:4000",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01381"
+      ]
+    },
+    {
+      "uid": "GangInterrogationScreen.cs:4279",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01170"
+      ]
+    },
+    {
+      "uid": "GangInterrogationScreen.cs:4331",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01171"
+      ]
+    },
+    {
+      "uid": "GangInterrogationScreen.cs:4883",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01175"
+      ]
+    },
+    {
+      "uid": "GangMember.cs:409",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "GangMemberArrestRewardWindow.cs:878",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00791"
+      ]
+    },
+    {
+      "uid": "GangMemberArrestRewardWindow.cs:989",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00749"
+      ]
+    },
+    {
+      "uid": "GangScreen.cs:3572",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01487"
+      ]
+    },
+    {
+      "uid": "GangScreenTutorial.cs:2415",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "GangScreenTutorial.cs:2498",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "GangScreenTutorial.cs:2571",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00937"
+      ]
+    },
+    {
+      "uid": "GangScreenTutorial.cs:2786",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01379"
+      ]
+    },
+    {
+      "uid": "GangTortureScreen.cs:1113",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01175"
+      ]
+    },
+    {
+      "uid": "GangTortureScreen.cs:2061",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01382"
+      ]
+    },
+    {
+      "uid": "GangTortureScreen.cs:4709",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01178"
+      ]
+    },
+    {
+      "uid": "GangTortureScreen.cs:4760",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01179"
+      ]
+    },
+    {
+      "uid": "GangTortureTypesExtensions.cs:123",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "GangTortureTypesExtensions.cs:259",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "GenderTypesExtensions.cs:167",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01168"
+      ]
+    },
+    {
+      "uid": "GenderTypesExtensions.cs:238",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01169"
+      ]
+    },
+    {
+      "uid": "GenericMessageWindow.cs:2236",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00685"
+      ]
+    },
+    {
+      "uid": "HearingQuestion.cs:101",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "HearingQuestion.cs:1099",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00851"
+      ]
+    },
+    {
+      "uid": "HearingQuestion.cs:1238",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "HearingQuestion.cs:1384",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "InYourFaceMission.cs:276",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "InYourFaceMission.cs:547",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "InYourFaceMission.cs:625",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "InYourFaceMission.cs:696",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "InYourFaceMission.cs:1682",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "InYourFaceMission.cs:1753",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "InYourFaceMission.cs:5329",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01151"
+      ]
+    },
+    {
+      "uid": "InYourFaceMission.cs:5978",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01567"
+      ]
+    },
+    {
+      "uid": "InYourFaceMission.cs:6053",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01568"
+      ]
+    },
+    {
+      "uid": "InYourFaceMission.cs:6131",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01569"
+      ]
+    },
+    {
+      "uid": "InYourFaceMission.cs:7343",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01570"
+      ]
+    },
+    {
+      "uid": "InYourFaceMission.cs:9537",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01566"
+      ]
+    },
+    {
+      "uid": "InYourFaceMission.cs:9878",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00871"
+      ]
+    },
+    {
+      "uid": "InfoPanel.cs:851",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00672"
+      ]
+    },
+    {
+      "uid": "Inspection.cs:1599",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01143"
+      ]
+    },
+    {
+      "uid": "Inspection.cs:1673",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01142"
+      ]
+    },
+    {
+      "uid": "Inspection.cs:1737",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01144"
+      ]
+    },
+    {
+      "uid": "Inspection.cs:2964",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00777"
+      ]
+    },
+    {
+      "uid": "Inspection.cs:3046",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00778"
+      ]
+    },
+    {
+      "uid": "Inspection.cs:3130",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00753"
+      ]
+    },
+    {
+      "uid": "Inspection.cs:3604",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01145"
+      ]
+    },
+    {
+      "uid": "Inspection.cs:3695",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01142"
+      ]
+    },
+    {
+      "uid": "Inspection.cs:3999",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01142"
+      ]
+    },
+    {
+      "uid": "Inspection.cs:4070",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01146"
+      ]
+    },
+    {
+      "uid": "Inspection.cs:4446",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01147"
+      ]
+    },
+    {
+      "uid": "Inspection.cs:4520",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01142"
+      ]
+    },
+    {
+      "uid": "Inspection.cs:4598",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01148"
+      ]
+    },
+    {
+      "uid": "Inspection.cs:5243",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01149"
+      ]
+    },
+    {
+      "uid": "Inspection.cs:5319",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01142"
+      ]
+    },
+    {
+      "uid": "Inspection.cs:5383",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01150"
+      ]
+    },
+    {
+      "uid": "IntroVideoTitles.cs:1136",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01514"
+      ]
+    },
+    {
+      "uid": "IntroVideoTitles.cs:1222",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01515"
+      ]
+    },
+    {
+      "uid": "IntroVideoTitles.cs:1315",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01516"
+      ]
+    },
+    {
+      "uid": "IntroVideoTitles.cs:1549",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01517"
+      ]
+    },
+    {
+      "uid": "IntroVideoTitles.cs:1635",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01518"
+      ]
+    },
+    {
+      "uid": "Investigation.cs:5814",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00740"
+      ]
+    },
+    {
+      "uid": "Investigation.cs:9152",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00746"
+      ]
+    },
+    {
+      "uid": "Investigation.cs:9538",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00790"
+      ]
+    },
+    {
+      "uid": "Investigation.cs:13810",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00727"
+      ]
+    },
+    {
+      "uid": "Investigation.cs:14423",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00706"
+      ]
+    },
+    {
+      "uid": "Investigation.cs:16762",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00728"
+      ]
+    },
+    {
+      "uid": "Investigation.cs:19971",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00706"
+      ]
+    },
+    {
+      "uid": "InvestigationArchiveCard.cs:560",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01161"
+      ]
+    },
+    {
+      "uid": "InvestigationArrest.cs:1434",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00743"
+      ]
+    },
+    {
+      "uid": "InvestigationArrest.cs:4192",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00706"
+      ]
+    },
+    {
+      "uid": "InvestigationReportWindow.cs:1707",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00732"
+      ]
+    },
+    {
+      "uid": "InvestigationReportWindow.cs:1803",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00733"
+      ]
+    },
+    {
+      "uid": "InvestigationReportWindow.cs:2332",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00729"
+      ]
+    },
+    {
+      "uid": "InvestigationReportWindow.cs:2504",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00731"
+      ]
+    },
+    {
+      "uid": "InvestigationReportWindow.cs:2615",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00730"
+      ]
+    },
+    {
+      "uid": "InvestigationScreenTutorial.cs:1215",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01093"
+      ]
+    },
+    {
+      "uid": "InvestigationScreenTutorial.cs:1296",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01094"
+      ]
+    },
+    {
+      "uid": "InvestigationScreenTutorial.cs:1372",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00937"
+      ]
+    },
+    {
+      "uid": "InvestigationTrap.cs:141",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "InvestigationTrap.cs:251",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "InvestigationTrap.cs:1293",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00706"
+      ]
+    },
+    {
+      "uid": "Jack.cs:3554",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01500"
+      ]
+    },
+    {
+      "uid": "Jack.cs:3635",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01501"
+      ]
+    },
+    {
+      "uid": "Jack.cs:3717",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01502"
+      ]
+    },
+    {
+      "uid": "Jack.cs:4901",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00900"
+      ]
+    },
+    {
+      "uid": "Jack.cs:4981",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00901"
+      ]
+    },
+    {
+      "uid": "Jack.cs:5060",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00902"
+      ]
+    },
+    {
+      "uid": "Jack.cs:5478",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "Jack.cs:5600",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00905"
+      ]
+    },
+    {
+      "uid": "Jack.cs:6066",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00893"
+      ]
+    },
+    {
+      "uid": "Jack.cs:6138",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00841"
+      ]
+    },
+    {
+      "uid": "Jack.cs:6432",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00898"
+      ]
+    },
+    {
+      "uid": "Jack.cs:6997",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00899"
+      ]
+    },
+    {
+      "uid": "Jack.cs:7876",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00748"
+      ]
+    },
+    {
+      "uid": "Jack.cs:7922",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00749"
+      ]
+    },
+    {
+      "uid": "Jack.cs:8373",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01020"
+      ]
+    },
+    {
+      "uid": "Jack.cs:8434",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01021"
+      ]
+    },
+    {
+      "uid": "Jack.cs:9719",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01023"
+      ]
+    },
+    {
+      "uid": "Jack.cs:9776",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00747"
+      ]
+    },
+    {
+      "uid": "Jack.cs:9893",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01023"
+      ]
+    },
+    {
+      "uid": "Jack.cs:9950",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00747"
+      ]
+    },
+    {
+      "uid": "Jack.cs:9993",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01024"
+      ]
+    },
+    {
+      "uid": "Jack.cs:10366",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01023"
+      ]
+    },
+    {
+      "uid": "Jack.cs:10423",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01026"
+      ]
+    },
+    {
+      "uid": "Jack.cs:10555",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01031"
+      ]
+    },
+    {
+      "uid": "Jack.cs:10622",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01026"
+      ]
+    },
+    {
+      "uid": "Jack.cs:10680",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01032"
+      ]
+    },
+    {
+      "uid": "Jack.cs:10897",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01023"
+      ]
+    },
+    {
+      "uid": "Jack.cs:10954",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00747"
+      ]
+    },
+    {
+      "uid": "Jack.cs:11071",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01033"
+      ]
+    },
+    {
+      "uid": "Jack.cs:11137",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00747"
+      ]
+    },
+    {
+      "uid": "Jack.cs:11180",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01034"
+      ]
+    },
+    {
+      "uid": "LabourUnion.cs:1891",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00893"
+      ]
+    },
+    {
+      "uid": "LabourUnion.cs:1973",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01351"
+      ]
+    },
+    {
+      "uid": "LabourUnion.cs:2056",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01503"
+      ]
+    },
+    {
+      "uid": "LabourUnion.cs:5683",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00893"
+      ]
+    },
+    {
+      "uid": "LabourUnion.cs:5755",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01350"
+      ]
+    },
+    {
+      "uid": "LabourUnion.cs:5940",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00894"
+      ]
+    },
+    {
+      "uid": "LabourUnion.cs:6175",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00893"
+      ]
+    },
+    {
+      "uid": "LabourUnion.cs:6345",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01350"
+      ]
+    },
+    {
+      "uid": "LabourUnion.cs:6526",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00893"
+      ]
+    },
+    {
+      "uid": "LabourUnion.cs:6588",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00895"
+      ]
+    },
+    {
+      "uid": "LabourUnion.cs:6858",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00841"
+      ]
+    },
+    {
+      "uid": "LabourUnion.cs:6943",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00896"
+      ]
+    },
+    {
+      "uid": "LabourUnion.cs:7304",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00893"
+      ]
+    },
+    {
+      "uid": "LabourUnion.cs:8093",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00893"
+      ]
+    },
+    {
+      "uid": "LabourUnion.cs:8147",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00841"
+      ]
+    },
+    {
+      "uid": "LabourUnion.cs:9687",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00897"
+      ]
+    },
+    {
+      "uid": "LabourUnion.cs:10052",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01388"
+      ]
+    },
+    {
+      "uid": "LabourUnion.cs:10131",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01351"
+      ]
+    },
+    {
+      "uid": "LabourUnionMission.cs:190",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01354"
+      ]
+    },
+    {
+      "uid": "LabourUnionMission.cs:288",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "LabourUnionMission.cs:1924",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01352"
+      ]
+    },
+    {
+      "uid": "LabourUnionMission.cs:2014",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01353"
+      ]
+    },
+    {
+      "uid": "LabourUnionMission.cs:2103",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01351"
+      ]
+    },
+    {
+      "uid": "LabourUnionMission.cs:2185",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00937"
+      ]
+    },
+    {
+      "uid": "LabourUnionMission.cs:2475",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01351"
+      ]
+    },
+    {
+      "uid": "LabourUnionMission.cs:2744",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01355"
+      ]
+    },
+    {
+      "uid": "LabourUnionMission.cs:2835",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01351"
+      ]
+    },
+    {
+      "uid": "LabourUnionServiceCard.cs:594",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00881"
+      ]
+    },
+    {
+      "uid": "LabourUnionServiceCard.cs:644",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00883"
+      ]
+    },
+    {
+      "uid": "LabourUnionServicesExtensions.cs:754",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "LabourUnionServicesExtensions.cs:927",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "LabourUnionServicesExtensions.cs:1105",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "LastDayManager.cs:1269",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01494"
+      ]
+    },
+    {
+      "uid": "LastDayManager.cs:1345",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01467"
+      ]
+    },
+    {
+      "uid": "LastDayManager.cs:1423",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01495"
+      ]
+    },
+    {
+      "uid": "LastDayManager.cs:1676",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01496"
+      ]
+    },
+    {
+      "uid": "LastDayManager.cs:2071",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01497"
+      ]
+    },
+    {
+      "uid": "LastDayManager.cs:2156",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01465"
+      ]
+    },
+    {
+      "uid": "LastDayManager.cs:2234",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01498"
+      ]
+    },
+    {
+      "uid": "LoadGameWindow.cs:1115",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00672"
+      ]
+    },
+    {
+      "uid": "LoadGameWindow.cs:1461",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00635"
+      ]
+    },
+    {
+      "uid": "LoadGameWindow.cs:2497",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "LocalizedTextCollection.cs:106",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "LocalizedTextCollectionPattern.cs:155",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "Location.cs:183",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "Loot.cs:218",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "LootFoundWindow.cs:692",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00794"
+      ]
+    },
+    {
+      "uid": "LootSoldWindow.cs:584",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00795"
+      ]
+    },
+    {
+      "uid": "LootSoldWindow.cs:754",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00796"
+      ]
+    },
+    {
+      "uid": "MadDoctor.cs:934",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01370"
+      ]
+    },
+    {
+      "uid": "MadDoctor.cs:1011",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01371"
+      ]
+    },
+    {
+      "uid": "MadDoctor.cs:1084",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01369"
+      ]
+    },
+    {
+      "uid": "MadDoctor.cs:2250",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01374"
+      ]
+    },
+    {
+      "uid": "MadDoctor.cs:2330",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01375"
+      ]
+    },
+    {
+      "uid": "MadDoctor.cs:2409",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01369"
+      ]
+    },
+    {
+      "uid": "Mafia.cs:247",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00800"
+      ]
+    },
+    {
+      "uid": "Mafia.cs:336",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00802"
+      ]
+    },
+    {
+      "uid": "Mafia.cs:425",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00803"
+      ]
+    },
+    {
+      "uid": "Mafia.cs:514",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00805"
+      ]
+    },
+    {
+      "uid": "Mafia.cs:4370",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00797"
+      ]
+    },
+    {
+      "uid": "Mafia.cs:4425",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00798"
+      ]
+    },
+    {
+      "uid": "Mafia.cs:10656",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00807"
+      ]
+    },
+    {
+      "uid": "Mafia.cs:10776",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00806"
+      ]
+    },
+    {
+      "uid": "Mafia.cs:10951",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00808"
+      ]
+    },
+    {
+      "uid": "Mafia.cs:11886",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00807"
+      ]
+    },
+    {
+      "uid": "Mafia.cs:12006",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00806"
+      ]
+    },
+    {
+      "uid": "Mafia.cs:12181",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00809"
+      ]
+    },
+    {
+      "uid": "Mafia.cs:12951",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00816"
+      ]
+    },
+    {
+      "uid": "Mafia.cs:13422",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00812"
+      ]
+    },
+    {
+      "uid": "Mafia.cs:13546",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00813"
+      ]
+    },
+    {
+      "uid": "Mafia.cs:13752",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00815"
+      ]
+    },
+    {
+      "uid": "Mafia.cs:13826",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00814"
+      ]
+    },
+    {
+      "uid": "Mafia.cs:14100",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00819"
+      ]
+    },
+    {
+      "uid": "Mafia.cs:14201",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00818"
+      ]
+    },
+    {
+      "uid": "Mafia.cs:14351",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00820"
+      ]
+    },
+    {
+      "uid": "MafiaAssignment.cs:602",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "MafiaServiceCard.cs:594",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00817"
+      ]
+    },
+    {
+      "uid": "MafiaServicesExtensions.cs:621",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00823"
+      ]
+    },
+    {
+      "uid": "MafiaServicesExtensions.cs:714",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00825"
+      ]
+    },
+    {
+      "uid": "MafiaServicesExtensions.cs:806",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00827"
+      ]
+    },
+    {
+      "uid": "MafiaServicesExtensions.cs:1073",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00824"
+      ]
+    },
+    {
+      "uid": "MafiaServicesExtensions.cs:1172",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00826"
+      ]
+    },
+    {
+      "uid": "MafiaServicesExtensions.cs:1270",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00828"
+      ]
+    },
+    {
+      "uid": "MafiaServicesWindow.cs:238",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00822"
+      ]
+    },
+    {
+      "uid": "MafiaWars.cs:1142",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01129"
+      ]
+    },
+    {
+      "uid": "MafiaWars.cs:1224",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01130"
+      ]
+    },
+    {
+      "uid": "MafiaWarsAssignment.cs:232",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00821"
+      ]
+    },
+    {
+      "uid": "MafiaWarsAssignment.cs:368",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00821"
+      ]
+    },
+    {
+      "uid": "MafiaWarsAssignment.cs:600",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "MafiaWarsAssignment.cs:2167",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00811"
+      ]
+    },
+    {
+      "uid": "MafiaWarsScreen.cs:1970",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01133"
+      ]
+    },
+    {
+      "uid": "MafiaWarsScreen.cs:2042",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01134"
+      ]
+    },
+    {
+      "uid": "MafiaWarsScreen.cs:2176",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01131"
+      ]
+    },
+    {
+      "uid": "MafiaWarsScreen.cs:2247",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01132"
+      ]
+    },
+    {
+      "uid": "MafiaWarsScreen.cs:2708",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01376"
+      ]
+    },
+    {
+      "uid": "MafiaWarsScreen.cs:2766",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01377"
+      ]
+    },
+    {
+      "uid": "MainMenu.cs:1557",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "MainMenu.cs:2272",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01563"
+      ]
+    },
+    {
+      "uid": "MainMenu.cs:7320",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01579"
+      ]
+    },
+    {
+      "uid": "MainMenu.cs:7421",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01578"
+      ]
+    },
+    {
+      "uid": "MainMenu.cs:7568",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01537"
+      ]
+    },
+    {
+      "uid": "MainMenu.cs:7608",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00630"
+      ]
+    },
+    {
+      "uid": "MapCardList.cs:3106",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01140"
+      ]
+    },
+    {
+      "uid": "MapCardList.cs:3180",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01141"
+      ]
+    },
+    {
+      "uid": "MoneyRecievedWindow.cs:596",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00748"
+      ]
+    },
+    {
+      "uid": "MoneyRecievedWindow.cs:642",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00749"
+      ]
+    },
+    {
+      "uid": "MoneyRecievedWindow.cs:689",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00750"
+      ]
+    },
+    {
+      "uid": "MoneyRecievedWindow.cs:862",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00810"
+      ]
+    },
+    {
+      "uid": "MoneyRecievedWindow.cs:940",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00811"
+      ]
+    },
+    {
+      "uid": "MusicRoomTutorial.cs:784",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01071"
+      ]
+    },
+    {
+      "uid": "MusicRoomTutorial.cs:868",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01072"
+      ]
+    },
+    {
+      "uid": "MusicRoomTutorial.cs:947",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00937"
+      ]
+    },
+    {
+      "uid": "MusicRoomTutorial.cs:1865",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "MusicRoomTutorial.cs:1954",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "MusicRoomTutorial.cs:2038",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00937"
+      ]
+    },
+    {
+      "uid": "NewspaperManager.cs:1118",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01488"
+      ]
+    },
+    {
+      "uid": "NewspaperManager.cs:1221",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01489"
+      ]
+    },
+    {
+      "uid": "NewspaperManager.cs:1332",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01490"
+      ]
+    },
+    {
+      "uid": "NewspaperManager.cs:1458",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01491"
+      ]
+    },
+    {
+      "uid": "NewspaperManager.cs:1561",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01492"
+      ]
+    },
+    {
+      "uid": "NewspaperManager.cs:1672",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01493"
+      ]
+    },
+    {
+      "uid": "NewspaperManager.cs:4593",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "PauseMenu.cs:912",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00703"
+      ]
+    },
+    {
+      "uid": "PauseMenu.cs:1404",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00704"
+      ]
+    },
+    {
+      "uid": "PokerBetControls.cs:833",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01408"
+      ]
+    },
+    {
+      "uid": "PokerBetControls.cs:879",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01410"
+      ]
+    },
+    {
+      "uid": "PokerBetControls.cs:964",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01407"
+      ]
+    },
+    {
+      "uid": "PokerBetControls.cs:1008",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01409"
+      ]
+    },
+    {
+      "uid": "PokerGameManager.cs:2784",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01388"
+      ]
+    },
+    {
+      "uid": "PokerGameManager.cs:2836",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01656"
+      ]
+    },
+    {
+      "uid": "PokerGameManager.cs:2895",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00937"
+      ]
+    },
+    {
+      "uid": "PokerGameManager.cs:3240",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01388"
+      ]
+    },
+    {
+      "uid": "PokerGameManager.cs:3292",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01657"
+      ]
+    },
+    {
+      "uid": "PokerGameManager.cs:3349",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00937"
+      ]
+    },
+    {
+      "uid": "PokerGameManager.cs:6275",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01419"
+      ]
+    },
+    {
+      "uid": "PokerGameManager.cs:6327",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01655"
+      ]
+    },
+    {
+      "uid": "PokerHandTypesExtensions.cs:115",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "PokerPlayerAI.cs:322",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "PokerPlayerControls.cs:1657",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01416"
+      ]
+    },
+    {
+      "uid": "PokerPlayerControls.cs:1709",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01654"
+      ]
+    },
+    {
+      "uid": "PokerPlayerControls.cs:2674",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01412"
+      ]
+    },
+    {
+      "uid": "PokerPlayerControls.cs:2802",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01418"
+      ]
+    },
+    {
+      "uid": "PokerPlayerControls.cs:2942",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01407"
+      ]
+    },
+    {
+      "uid": "PokerPlayerControls.cs:2986",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01409"
+      ]
+    },
+    {
+      "uid": "PokerPlayerHuman.cs:78",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01394"
+      ]
+    },
+    {
+      "uid": "PokerPlayerUIItem.cs:3276",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01407"
+      ]
+    },
+    {
+      "uid": "PokerPlayerUIItem.cs:3320",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01409"
+      ]
+    },
+    {
+      "uid": "PoliceAcademyReportWindow.cs:1148",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00876"
+      ]
+    },
+    {
+      "uid": "PoliceAcademyReportWindow.cs:1343",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00877"
+      ]
+    },
+    {
+      "uid": "PoliceStationHireTutorial.cs:3098",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "PoliceStationHireTutorial.cs:3186",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "PoliceStationHireTutorial.cs:3269",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00937"
+      ]
+    },
+    {
+      "uid": "PoliticalViewTypesExtension.cs:205",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00698"
+      ]
+    },
+    {
+      "uid": "PoliticalViewTypesExtension.cs:300",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00696"
+      ]
+    },
+    {
+      "uid": "PoliticalViewTypesExtension.cs:390",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00697"
+      ]
+    },
+    {
+      "uid": "PromotionTutorialWindow.cs:863",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "PromotionTutorialWindow.cs:985",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00937"
+      ]
+    },
+    {
+      "uid": "PromotionTutorialWindow.cs:1063",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00685"
+      ]
+    },
+    {
+      "uid": "PsychoTestQuestion.cs:205",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "PsychoTestQuestion.cs:281",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "PsychoTestQuestion.cs:355",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "RGInvestigation.cs:1661",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "RGInvestigation.cs:3276",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "RGInvestigationClueTexts.cs:442",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01614"
+      ]
+    },
+    {
+      "uid": "RGInvestigationClueTexts.cs:578",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01615"
+      ]
+    },
+    {
+      "uid": "RGInvestigationClueTexts.cs:715",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01616"
+      ]
+    },
+    {
+      "uid": "ReanimateMessageWindow.cs:520",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01175"
+      ]
+    },
+    {
+      "uid": "ReasonsToFireExtensions.cs:688",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00782"
+      ]
+    },
+    {
+      "uid": "ReasonsToFireExtensions.cs:781",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00783"
+      ]
+    },
+    {
+      "uid": "ReasonsToFireExtensions.cs:865",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00784"
+      ]
+    },
+    {
+      "uid": "ReasonsToFireExtensions.cs:966",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00785"
+      ]
+    },
+    {
+      "uid": "ReinforcementsDispatchWindow.cs:1656",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00705"
+      ]
+    },
+    {
+      "uid": "ResourceTypesExtension.cs:270",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "Riot.cs:390",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "Riot.cs:1013",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "Riot.cs:2573",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00841"
+      ]
+    },
+    {
+      "uid": "Riot.cs:2820",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00844"
+      ]
+    },
+    {
+      "uid": "Riot.cs:3339",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "Riot.cs:3808",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00844"
+      ]
+    },
+    {
+      "uid": "Riot.cs:3866",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00845"
+      ]
+    },
+    {
+      "uid": "Riot.cs:4088",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "Riot.cs:4201",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00846"
+      ]
+    },
+    {
+      "uid": "Riot.cs:4354",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00841"
+      ]
+    },
+    {
+      "uid": "RiotDispatchWindow.cs:508",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00842"
+      ]
+    },
+    {
+      "uid": "SandboxGame.cs:4413",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01664"
+      ]
+    },
+    {
+      "uid": "SandboxGame.cs:4476",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01650"
+      ]
+    },
+    {
+      "uid": "SandboxGame.cs:14497",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01658"
+      ]
+    },
+    {
+      "uid": "SandboxGame.cs:14579",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01659"
+      ]
+    },
+    {
+      "uid": "SandboxRankingsWindow.cs:2631",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01638"
+      ]
+    },
+    {
+      "uid": "SandboxRankingsWindow.cs:3071",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01639"
+      ]
+    },
+    {
+      "uid": "SandboxStartScreen.cs:450",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01561"
+      ]
+    },
+    {
+      "uid": "SandboxStartScreen.cs:495",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01640"
+      ]
+    },
+    {
+      "uid": "SandboxStartScreen.cs:550",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00937"
+      ]
+    },
+    {
+      "uid": "SandboxStartScreen.cs:662",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01641"
+      ]
+    },
+    {
+      "uid": "SandboxStartScreen.cs:715",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01647"
+      ]
+    },
+    {
+      "uid": "SandboxStartScreen.cs:770",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00937"
+      ]
+    },
+    {
+      "uid": "SandboxStartWindow.cs:793",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01651"
+      ]
+    },
+    {
+      "uid": "SandboxStartWindow.cs:933",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01648"
+      ]
+    },
+    {
+      "uid": "SendCopAssignment.cs:366",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00771"
+      ]
+    },
+    {
+      "uid": "SendCopAssignment.cs:478",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00821"
+      ]
+    },
+    {
+      "uid": "SendCopAssignment.cs:638",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00821"
+      ]
+    },
+    {
+      "uid": "SendCopAssignment.cs:1457",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "SendCopAssignment.cs:1702",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00747"
+      ]
+    },
+    {
+      "uid": "SequenceSolvedWindow.cs:1239",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00741"
+      ]
+    },
+    {
+      "uid": "SequenceSolvedWindow.cs:1332",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00742"
+      ]
+    },
+    {
+      "uid": "SerialKillerAssignment.cs:241",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "SerialKillerAssignment.cs:332",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "SerialKillerEvent.cs:4215",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01247"
+      ]
+    },
+    {
+      "uid": "SerialKillerEvent.cs:4297",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00872"
+      ]
+    },
+    {
+      "uid": "SerialKillerEvent.cs:4443",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01248"
+      ]
+    },
+    {
+      "uid": "SerialKillerEvent.cs:6027",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00747"
+      ]
+    },
+    {
+      "uid": "SerialKillerEvent.cs:6087",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01249"
+      ]
+    },
+    {
+      "uid": "SerialKillerEvent.cs:6233",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01250"
+      ]
+    },
+    {
+      "uid": "SerialKillerEvent.cs:8586",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00747"
+      ]
+    },
+    {
+      "uid": "SerialKillerEvent.cs:8646",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01276"
+      ]
+    },
+    {
+      "uid": "SerialKillerEvent.cs:8725",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01277"
+      ]
+    },
+    {
+      "uid": "SerialKillerEvent.cs:9227",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00747"
+      ]
+    },
+    {
+      "uid": "SerialKillerEvent.cs:9534",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01278"
+      ]
+    },
+    {
+      "uid": "SerialKillerEvent.cs:9627",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01279"
+      ]
+    },
+    {
+      "uid": "SerialKillerEvidenceAssignment.cs:645",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "SerialKillerEvidenceAssignment.cs:1098",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01235"
+      ]
+    },
+    {
+      "uid": "SerialKillerEvidenceReportWindow.cs:1695",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01237"
+      ]
+    },
+    {
+      "uid": "SerialKillerEvidenceReportWindow.cs:1913",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01238"
+      ]
+    },
+    {
+      "uid": "SerialKillerEvidenceReportWindow.cs:2225",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01239"
+      ]
+    },
+    {
+      "uid": "SerialKillerEvidenceReportWindow.cs:2325",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01240"
+      ]
+    },
+    {
+      "uid": "SerialKillerFramesReportWindow.cs:1733",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01239"
+      ]
+    },
+    {
+      "uid": "SerialKillerFramesReportWindow.cs:1833",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01240"
+      ]
+    },
+    {
+      "uid": "SerialKillerFramesReportWindow.cs:2802",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01282"
+      ]
+    },
+    {
+      "uid": "SerialKillerInvestigationScreen.cs:3401",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01274"
+      ]
+    },
+    {
+      "uid": "SerialKillerInvestigationScreen.cs:3486",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01275"
+      ]
+    },
+    {
+      "uid": "SerialKillerInvestigationScreen.cs:3573",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00872"
+      ]
+    },
+    {
+      "uid": "SerialKillerLeftPage.cs:457",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01251"
+      ]
+    },
+    {
+      "uid": "SerialKillerMessageWindow.cs:1057",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01519"
+      ]
+    },
+    {
+      "uid": "SerialKillerMessageWindow.cs:1221",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01520"
+      ]
+    },
+    {
+      "uid": "SerialKillerMurder.cs:1180",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "SerialKillerMurder.cs:1952",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01261"
+      ]
+    },
+    {
+      "uid": "SerialKillerMurder.cs:5278",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01281"
+      ]
+    },
+    {
+      "uid": "SerialKillerMurderAssignment.cs:513",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01231"
+      ]
+    },
+    {
+      "uid": "SerialKillerNotebookWindow.cs:2276",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01258"
+      ]
+    },
+    {
+      "uid": "SerialKillerNotebookWindow.cs:3276",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01283"
+      ]
+    },
+    {
+      "uid": "SerialKillerNotebookWindow.cs:3955",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01284"
+      ]
+    },
+    {
+      "uid": "SerialKillerSwatMessage.cs:502",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01242"
+      ]
+    },
+    {
+      "uid": "ServiceCardBase.cs:1275",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00888"
+      ]
+    },
+    {
+      "uid": "ShiftWindow.cs:11123",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00700"
+      ]
+    },
+    {
+      "uid": "ShiftWindow.cs:14272",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01035"
+      ]
+    },
+    {
+      "uid": "ShiftWindow.cs:14882",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01298"
+      ]
+    },
+    {
+      "uid": "ShiftWindow.cs:15914",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "ShiftWindow.cs:15997",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "ShiftWindow.cs:16070",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00937"
+      ]
+    },
+    {
+      "uid": "ShiftsExtension.cs:447",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00699"
+      ]
+    },
+    {
+      "uid": "ShootingRange.cs:4143",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01663"
+      ]
+    },
+    {
+      "uid": "ShoppingDayScreen.cs:730",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "SideQuest.cs:1689",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "SideQuest.cs:1847",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "SideQuest.cs:2177",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "SideQuest.cs:2349",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "SideQuest.cs:2926",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "SideQuest.cs:3066",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "SideQuest.cs:3404",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "SideQuest.cs:3524",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00871"
+      ]
+    },
+    {
+      "uid": "SideQuest.cs:7108",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "SideQuest.cs:8264",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00869"
+      ]
+    },
+    {
+      "uid": "SideQuest.cs:10219",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01316"
+      ]
+    },
+    {
+      "uid": "SideQuest.cs:10389",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01317"
+      ]
+    },
+    {
+      "uid": "SideQuest.cs:10631",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01318"
+      ]
+    },
+    {
+      "uid": "SideQuest.cs:10716",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01286"
+      ]
+    },
+    {
+      "uid": "SideQuest.cs:10781",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01319"
+      ]
+    },
+    {
+      "uid": "SideQuestReportWindow.cs:1899",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01378"
+      ]
+    },
+    {
+      "uid": "SideQuestReportWindow.cs:2628",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00870"
+      ]
+    },
+    {
+      "uid": "SideQuestReportWindow.cs:3107",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01506"
+      ]
+    },
+    {
+      "uid": "SideQuestReportWindow.cs:5290",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00937"
+      ]
+    },
+    {
+      "uid": "SideQuestReportWindow.cs:5373",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00685"
+      ]
+    },
+    {
+      "uid": "SmartAssCopsWindow.cs:798",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01227"
+      ]
+    },
+    {
+      "uid": "SmartAssCopsWindow.cs:1151",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01228"
+      ]
+    },
+    {
+      "uid": "Snitch.cs:1484",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00868"
+      ]
+    },
+    {
+      "uid": "Snitch.cs:1601",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00867"
+      ]
+    },
+    {
+      "uid": "Snitch.cs:1660",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00859"
+      ]
+    },
+    {
+      "uid": "Snitch.cs:1784",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00860"
+      ]
+    },
+    {
+      "uid": "Snitch.cs:2193",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00861"
+      ]
+    },
+    {
+      "uid": "Snitch.cs:2252",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00859"
+      ]
+    },
+    {
+      "uid": "Snitch.cs:2353",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00862"
+      ]
+    },
+    {
+      "uid": "Snitch.cs:2535",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00860"
+      ]
+    },
+    {
+      "uid": "Snitch.cs:2588",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00859"
+      ]
+    },
+    {
+      "uid": "Snitch.cs:2836",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00863"
+      ]
+    },
+    {
+      "uid": "Snitch.cs:2896",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00859"
+      ]
+    },
+    {
+      "uid": "Snitch.cs:3022",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00860"
+      ]
+    },
+    {
+      "uid": "Snitch.cs:3075",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00859"
+      ]
+    },
+    {
+      "uid": "Snitch.cs:3127",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00864"
+      ]
+    },
+    {
+      "uid": "Snitch.cs:3499",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00865"
+      ]
+    },
+    {
+      "uid": "Snitch.cs:3564",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00859"
+      ]
+    },
+    {
+      "uid": "Snitch.cs:3690",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00860"
+      ]
+    },
+    {
+      "uid": "Snitch.cs:3743",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00859"
+      ]
+    },
+    {
+      "uid": "Snitch.cs:3795",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00866"
+      ]
+    },
+    {
+      "uid": "Snitch.cs:4364",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01483"
+      ]
+    },
+    {
+      "uid": "Snitch.cs:4449",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01484"
+      ]
+    },
+    {
+      "uid": "SpecialAssignment.cs:298",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "SpecialAssignment.cs:407",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "SpecialAssignment.cs:739",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "SpecialAssignment.cs:1051",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "SpecialAssignmentReportWindow.cs:1150",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00774"
+      ]
+    },
+    {
+      "uid": "SpecialAssignmentReportWindow.cs:1332",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00776"
+      ]
+    },
+    {
+      "uid": "SpecialAssignmentReportWindow.cs:1571",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00773"
+      ]
+    },
+    {
+      "uid": "SpecialAssignmentReportWindow.cs:1676",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00775"
+      ]
+    },
+    {
+      "uid": "SpecialEvent.cs:249",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "SpecialEvent.cs:324",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "SpecialEvent.cs:856",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "SpecialEvent.cs:1010",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "SpecialEvent.cs:1222",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "SpecialEventManager.cs:1828",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00841"
+      ]
+    },
+    {
+      "uid": "SpecialEventManager.cs:1917",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00852"
+      ]
+    },
+    {
+      "uid": "SpecialEventManager.cs:2574",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "SpecialEventManager.cs:2652",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "SpecialEventManager.cs:2811",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00843"
+      ]
+    },
+    {
+      "uid": "SpecialEventManager.cs:3419",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00841"
+      ]
+    },
+    {
+      "uid": "SpecialEventManager.cs:3570",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00847"
+      ]
+    },
+    {
+      "uid": "SpecialEventManager.cs:3701",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00848"
+      ]
+    },
+    {
+      "uid": "StaticInvestigation.cs:1646",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "StatsTab.cs:864",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00672"
+      ]
+    },
+    {
+      "uid": "StoryScene.cs:6064",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "SubtitlePlayer.cs:1200",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "SwatUpdateTypesExtensions.cs:222",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00769"
+      ]
+    },
+    {
+      "uid": "SwatUpdateTypesExtensions.cs:413",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00770"
+      ]
+    },
+    {
+      "uid": "TextQuest.cs:311",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "TextQuest.cs:772",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "TextQuest.cs:850",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "TextQuest.cs:928",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "TextQuestWindow.cs:2552",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01062"
+      ]
+    },
+    {
+      "uid": "TextQuestWindow.cs:2636",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01063"
+      ]
+    },
+    {
+      "uid": "TextQuestWindow.cs:2715",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00937"
+      ]
+    },
+    {
+      "uid": "TotemButton.cs:870",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00849"
+      ]
+    },
+    {
+      "uid": "TotemButton.cs:1283",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00849"
+      ]
+    },
+    {
+      "uid": "TotemButton.cs:1340",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/01322"
+      ]
+    },
+    {
+      "uid": "TotemButton.cs:1431",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00849"
+      ]
+    },
+    {
+      "uid": "TotemButton.cs:2562",
+      "status": "static-key-source-and-target-present",
+      "sourceUids": [
+        "TextDatabase/00850"
+      ]
+    },
+    {
+      "uid": "UITextLocalizer.cs:450",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "Vinyl.cs:136",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "Vinyl.cs:208",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "Vinyl.cs:286",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "Vinyl.cs:357",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    },
+    {
+      "uid": "VizorInfo.cs:554",
+      "status": "dynamic-lookup-argument-not-display-prose",
+      "sourceUids": []
+    }
+  ],
+  "reasoning": [
+    "All 137 nonliteral argument expressions were read by assigned assistant. They construct or forward lookup IDs, not raw display prose.",
+    "TextDatabase.GetLocalizedText reads the matching table row, falls back to column zero for an empty localized value, and returns string.Empty for an absent ID.",
+    "The shared main-table export covers the entire English column; resolving every reachable key combination is not needed to discover extra English prose outside that column.",
+    "All 565 literal-key calls resolve to exported source rows with bound target values, including duplicate occurrences."
+  ],
+  "limits": [
+    "Canonical receiver only; aliases and reflective entrypoints require separate source handling.",
+    "No claim of complete UI consumer closure, semantic audit or runtime acceptance."
+  ]
+}

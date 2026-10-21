@@ -1,0 +1,54 @@
+{
+  "kind": "actual-source-target-semantic-read-receipt",
+  "reviewer": "assigned assistant; original author; not independent",
+  "auditManifestSha256": "5fbf56045003a449c1781ef51b34a369d580f8b8ffb24583a32c37ec8c0ec978",
+  "batch": "localization/ru/batches/102-vinyl-0037-0049.jsonl",
+  "batchSha256": "4c91dba015a44b4112623042a6ccaec65371994795268cd6fc34605e114f8fa0",
+  "range": [
+    0,
+    27
+  ],
+  "reviewedFields": [
+    "complete English source",
+    "complete Russian target"
+  ],
+  "reviewedUids": [
+    "TextDatabase/07983",
+    "TextDatabase/07984",
+    "TextDatabase/07987",
+    "TextDatabase/07988",
+    "TextDatabase/07991",
+    "TextDatabase/07992",
+    "TextDatabase/07995",
+    "TextDatabase/07996",
+    "TextDatabase/07998",
+    "TextDatabase/07999",
+    "TextDatabase/08000",
+    "TextDatabase/08002",
+    "TextDatabase/08003",
+    "TextDatabase/08004",
+    "TextDatabase/08007",
+    "TextDatabase/08008",
+    "TextDatabase/08011",
+    "TextDatabase/08012",
+    "TextDatabase/08015",
+    "TextDatabase/08016",
+    "TextDatabase/08019",
+    "TextDatabase/08020",
+    "TextDatabase/08023",
+    "TextDatabase/08024",
+    "TextDatabase/08027",
+    "TextDatabase/08028",
+    "TextDatabase/08031",
+    "TextDatabase/08032"
+  ],
+  "fieldsRead": 28,
+  "findings": [],
+  "reviewNotes": [
+    "All 28 complete pairs read without truncation. Track/artist fields and nonempty reviews through VINYL0049 covered. Tchaikovsky title preserves Op20, ActI and introduction; instrumental/synthetic titles remain titles, not commands. No objective correction found.",
+    "OGRE, Sweet Ginger Green, Pearce-Pickering Ragtime Five and Original Salty Dogs are retained proper names. Existing Cyrillic vinyl runtime probe does not accept changed final wording automatically; semantic coverage is separate from layout evidence.",
+    "No existing Russian localization consulted. Target unchanged."
+  ],
+  "runtimeLayout": "not established by this read",
+  "coverageMeaning": "28 actual source-target reads; not whole-corpus acceptance"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Lato-Black SDF",
+  "atlas": "sharedassets2.assets-1351.png",
+  "glyph": {
+    "id": 8212,
+    "x": 12.0,
+    "y": 13.0,
+    "width": 51.8125,
+    "height": 6.625,
+    "xOffset": 5.3125,
+    "yOffset": 22.5,
+    "xAdvance": 62.5625,
+    "scale": 1.0
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "kind": "actual-source-target-semantic-read-receipt",
+  "reviewer": "assigned assistant; original author; not independent",
+  "auditManifestSha256": "5fbf56045003a449c1781ef51b34a369d580f8b8ffb24583a32c37ec8c0ec978",
+  "batch": "localization/ru/batches/129-story-1072-1097.jsonl",
+  "batchSha256": "cab2f58cc92352c5a41b39ae78c1b870588ef80fa1e3dc5158ac97feebe7de69",
+  "range": [
+    0,
+    18
+  ],
+  "reviewedFields": [
+    "complete English source",
+    "complete Russian target"
+  ],
+  "reviewedUids": [
+    "TextDatabase/09179",
+    "TextDatabase/09180",
+    "TextDatabase/09181",
+    "TextDatabase/09185",
+    "TextDatabase/09186",
+    "TextDatabase/09187",
+    "TextDatabase/09188",
+    "TextDatabase/09189",
+    "TextDatabase/09190",
+    "TextDatabase/09191",
+    "TextDatabase/09192",
+    "TextDatabase/09193",
+    "TextDatabase/09195",
+    "TextDatabase/09196",
+    "TextDatabase/09197",
+    "TextDatabase/09198",
+    "TextDatabase/09201",
+    "TextDatabase/09202",
+    "TextDatabase/09204"
+  ],
+  "fieldsRead": 19,
+  "findings": [],
+  "reviewNotes": [
+    "All19 complete pairs read without truncation. Arrested guy-not-guy wordplay reveals female copycat, six-foot height, three officers despite no resistance, drill/bag, trailer evidence and mute interrogation retained.",
+    "Jack distinguishes original Dentist from young copycat using four-year-age impossibility. No pre-reveal profile normalization; source certainty and uncertainties preserved. Two additional hours sleep understood with Jack going home. No correction found.",
+    "No existing Russian localization consulted. Target unchanged."
+  ],
+  "runtimeLayout": "not established by this read",
+  "coverageMeaning": "19 actual source-target reads; not whole-corpus acceptance"
+}

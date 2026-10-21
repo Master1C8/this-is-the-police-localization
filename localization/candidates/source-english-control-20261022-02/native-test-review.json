@@ -1,0 +1,12 @@
+{
+  "kind": "source-control-observer-boundary-failure",
+  "status": "not-a-card-baseline-result",
+  "pid": 19119,
+  "observed": "Original English MainMenu visibly present; languageCount8 and English settings proven; post-Startup snapshot request remained unconsumed.",
+  "firstDivergingBoundary": "QA Tick injected only into InputManager.Update; source MainMenu lifecycle did not continue this observer.",
+  "repair": "Future immutable bridge starts one DontDestroyOnLoad QA-only pump at first injected Tick. Production input and native game methods remain untouched.",
+  "sourceCardObservation": "not-run",
+  "cleanup": "cleanup-receipt.json",
+  "ownerProfilesExact": true,
+  "campaignSaveCreated": false
+}

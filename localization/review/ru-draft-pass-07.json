@@ -1,0 +1,111 @@
+{
+  "kind": "targeted-author-draft-check-not-complete-semantic-audit",
+  "batches": [
+    {
+      "authoredFile": "localization/ru/batches/022-calls-0601-0640.targets.json",
+      "authoredSha256": "b998d223a9faafcce8d1e92b9e21dd8d2c5c91aa759db12b19a3a0308afb0156",
+      "boundFile": "localization/ru/batches/022-calls-0601-0640.jsonl",
+      "boundSha256": "bcc43d2676ed7c77f240490b10a652d9ffa5d7711966b9bbb92035a017af707e",
+      "occurrences": 60,
+      "keys": 60
+    },
+    {
+      "authoredFile": "localization/ru/batches/023-calls-0641-0680.targets.json",
+      "authoredSha256": "c6f3cc2aac45059a06725a0c9092a3996305283c66c1d9c85b5f2aa1b16ba9a1",
+      "boundFile": "localization/ru/batches/023-calls-0641-0680.jsonl",
+      "boundSha256": "fb1a27aa954a484513892bd15a887d02ff307d0349baf11b2a463963c2f26049",
+      "occurrences": 48,
+      "keys": 48
+    },
+    {
+      "authoredFile": "localization/ru/batches/024-calls-0681-0700-and-5001-5020.targets.json",
+      "authoredSha256": "476fe46ec40c75a9ceda91964f896a3a6771ac19668b6e9501e3868cdc42f8e1",
+      "boundFile": "localization/ru/batches/024-calls-0681-0700-and-5001-5020.jsonl",
+      "boundSha256": "6a91595c96cf983656e2c6d3b2e2efb42b32f4fee90206f2eaa02df4ca79fcee",
+      "occurrences": 43,
+      "keys": 43
+    },
+    {
+      "authoredFile": "localization/ru/batches/025-calls-5021-5060.targets.json",
+      "authoredSha256": "ccccbcd6c46c7cd8219a5d83e21d074a23cb4f3674da24fe138a6b61cfa6c340",
+      "boundFile": "localization/ru/batches/025-calls-5021-5060.jsonl",
+      "boundSha256": "51344e77721e22cd12d3666d63061b8463580ae8d1bd820fbe71ba02e634368f",
+      "occurrences": 40,
+      "keys": 40
+    },
+    {
+      "authoredFile": "localization/ru/batches/026-calls-5061-5100.targets.json",
+      "authoredSha256": "7a6460edd71afd5605d3e6a00684b11829a9dc6c4586866ce0480f68dfb76a68",
+      "boundFile": "localization/ru/batches/026-calls-5061-5100.jsonl",
+      "boundSha256": "fb9d2816dfd1445906f86624509425edcfb38756377ae3ff35b305b18d2d2439",
+      "occurrences": 37,
+      "keys": 37
+    }
+  ],
+  "findingsApplied": [
+    {
+      "id": "CRIME0641_DESC",
+      "finding": "At gunpoint does not specify the firearm type.",
+      "repair": "Keep a generic weapon reference."
+    },
+    {
+      "ids": [
+        "CRIME0667_DESC",
+        "CRIME0677_DESC",
+        "CRIME0678_DESC",
+        "CRIME0688_DESC",
+        "CRIME5005_DESC"
+      ],
+      "finding": "Do not assign an unspecified speaker or employee gender through unnecessary past-tense wording.",
+      "repair": "Use neutral construction or present-tense attribution; retain explicit first-person responsibility for kidnapping."
+    }
+  ],
+  "contextDecisions": [
+    {
+      "ids": [
+        "CRIME0613_DESC",
+        "CRIME0614_DESC",
+        "CRIME0614_REPORT",
+        "CRIME5035_DESC",
+        "CRIME5091_DESC"
+      ],
+      "decision": "Kitchen cook/chef is an actual occupation, unlike earlier source cook/kook-like insults. Generic dental profession uses stomatolog; the killer nickname remains glossary Dentist."
+    },
+    {
+      "id": "CRIME0660_REPORT",
+      "decision": "Retain the pomegranate/grenade confusion in Russian; the fruit remains fruit and the feared weapon remains a live grenade."
+    },
+    {
+      "ids": [
+        "CRIME5067_DESC",
+        "CRIME5080_DESC"
+      ],
+      "decision": "Ms remains marriage-neutral formal address, not Miss."
+    },
+    {
+      "id": "CRIME5098_DESC",
+      "decision": "Retain Adams/Admas source spelling discrepancy in the draft, consistent with earlier source-discrepancy policy; source unchanged."
+    },
+    {
+      "ids": [
+        "CRIME5062_DESC",
+        "CRIME5069_DESC",
+        "CRIME5088_DESC",
+        "CRIME5093_DESC"
+      ],
+      "decision": "Both fields are exact empty sources; preserve empty without inventing cases or counting linguistic translations."
+    },
+    {
+      "ids": [
+        "CRIME0647_DESC",
+        "CRIME0684_DESC",
+        "CRIME0697_DESC",
+        "CRIME5016_DESC",
+        "CRIME5100_DESC"
+      ],
+      "decision": "Preserve counts, explicit death versus shooting-only status, and witness allegations; no additional outcome inferred."
+    }
+  ],
+  "fullSemanticAudit": "pending",
+  "independentReview": "not run; no independent reviewer dispatched"
+}

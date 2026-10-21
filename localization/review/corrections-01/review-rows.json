@@ -1,0 +1,80 @@
+[
+  {
+    "uid": "TextDatabase/00888",
+    "ordinal": 888,
+    "id": "BuyConfirmationMessage",
+    "source": "Are you sure you want to buy this? ({0})",
+    "target": "Вы действительно хотите это купить? ({0})",
+    "protectedTokens": [
+      "{0}"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01006",
+    "ordinal": 1006,
+    "id": "ComingSoonDateSubtitle",
+    "source": "Listed vinyls will be available at <b>{0}</b>",
+    "target": "Эти пластинки станут доступны <b>{0}</b>",
+    "protectedTokens": [
+      "<b>",
+      "{0}",
+      "</b>"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01007",
+    "ordinal": 1007,
+    "id": "ComingSoonDiscountSubtitle",
+    "source": "Preorder now to get <b>{0}% discount</b>",
+    "target": "Оформите предзаказ сейчас и получите <b>скидку {0}%</b>",
+    "protectedTokens": [
+      "<b>",
+      "{0}",
+      "</b>"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01011",
+    "ordinal": 1011,
+    "id": "PreorderBuyMessage",
+    "source": "This song will be available on <b>{0}</b>.",
+    "target": "Эта песня станет доступна <b>{0}</b>.",
+    "protectedTokens": [
+      "<b>",
+      "{0}",
+      "</b>"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01118",
+    "ordinal": 1118,
+    "id": "CatalogTutorial2",
+    "source": "In the Ulrich's List catalog you can always find a rich assortment – at the lowest possible prices! Pre-order and save!",
+    "target": "В каталоге «Список Ульриха» всегда богатый выбор — по самым низким ценам! Оформляйте предзаказ и экономьте!",
+    "protectedTokens": []
+  },
+  {
+    "uid": "TextDatabase/01416",
+    "ordinal": 1416,
+    "id": "PokerQuitMessage",
+    "source": "Do you want to cash out and quit now?",
+    "target": "Забрать деньги и выйти сейчас?",
+    "protectedTokens": []
+  },
+  {
+    "uid": "TextDatabase/01419",
+    "ordinal": 1419,
+    "id": "PokerLostMessage",
+    "source": "You lost all your money. Do you want to quit now?",
+    "target": "Вы проиграли все деньги. Выйти сейчас?",
+    "protectedTokens": []
+  },
+  {
+    "uid": "TextDatabase/01654",
+    "ordinal": 1654,
+    "id": "SandboxPokerQuitMessage",
+    "source": "Do you want to quit now? You will lose 1 cop slot if you do that.",
+    "target": "Выйти сейчас? В таком случае вы потеряете 1 штатную единицу полицейского.",
+    "protectedTokens": []
+  }
+]

@@ -1,0 +1,89 @@
+{
+  "kind": "actual-installed-vizor-lcd-and-error-repeat-review",
+  "candidateSha256": "1b31ca900e66a14fcb8bed6070f1863e869293e189692b649eb9788c8e3c6259",
+  "nativeProcess": 32782,
+  "status": "vizor-native-and-unknown-pass-lcd-branches-pass-corrupt-error-buttons-unresolved",
+  "vizor": {
+    "passed": [
+      "actual DayStart.Awake/newspaper/native note canvas initialized at day63",
+      "native ShouldShowVizor predicate false62 true63 true177 false178 with day restored",
+      "actual Button.onClick/native paper opened; randomly selected VizorMessage4 displays authored current Russian",
+      "longest authored proverb VizorMessage7 rendered through actual handwritten field and native three-frame render-to-texture",
+      "known cityhall3up and mafia0up/3down plus missing-snitch questionmark match actual state"
+    ],
+    "visualRead": [
+      "raw/ru-10-vizor-native.png: complete three headings and two-line proverb, native icons; accepted",
+      "raw/ru-11-vizor-unknown.png: longest proverb complete two lines; city3up,mafia3down,policequestionmark; accepted"
+    ],
+    "scope": "Narrative attribution to Chaffee remains bounded chronology inference, not explicit identity. No headline acrostic transformation or texture translation.",
+    "incomplete": [
+      "positive snitch and mafia-hidden fixture: known attempt failed because artificial day63 model has no employees; original request not repeated; next immutable bridge uses a fully initialized in-memory DET0002 for the private backing-field setter."
+    ]
+  },
+  "lcd": {
+    "passed": [
+      "actual CDPlayer.UpdateLCD open branch equals authored seven-character target",
+      "actual CDPlayer.UpdateLCD playing-start branch equals authored seven-character target"
+    ],
+    "boundary": "Only private mode booleans are fixture inputs; actual UpdateLCD creates captions through release helper. No synthetic caption assignment and no actual audio playback or disc animation claim. Native currentTime0.",
+    "visualLimitation": "Blinking tiny display captured at arbitrary animation phases; these two images are not credited as fully readable label visuals. Earlier actual 3D glyph sample remains separate."
+  },
+  "errors": {
+    "fixtures": [
+      "SaveErrorMessage",
+      "LoadErrorMessage",
+      "LoadErrorMessageCorrupt"
+    ],
+    "bothNativeCallbacks": true,
+    "visualRead": {
+      "save": "both complete captions before both choices, identical paired hashes; accepted",
+      "load": "both complete captions before both choices, identical paired hashes; accepted",
+      "corrupt": "body complete but both buttons absent, including settled capture; not accepted"
+    },
+    "diagnosis": "PNG completion guard fixes the capture ordering race but does not resolve persistent corruption-dialog button disappearance. This is a real remaining rendered-state boundary, not yet attributed to localization or base game. Text fields remain active/enabled with alpha1 and exact current captions. Next immutable observer records actual renderer culling, mesh, world corners and ancestor rects."
+  },
+  "cleanup": {
+    "allExactPathProcessesStopped": true,
+    "allOwnerProfilesExact": true,
+    "campaignSaveCreated": false
+  },
+  "evidenceSha256": {
+    "cleanup-receipt.json": "00f853e08e5bfe97ed1d86efa13cb1a60c01bde48bf7c2d57e558fb50dac01e8",
+    "qa-command-history.jsonl": "b83d67723d0c2ec34a604746639141a35c68d5087f4beaca1476e588188cab92",
+    "qa-error-LoadErrorMessage-choice-0.txt": "1f7cd137ab1f8073bb2a0f4c9a86de21c1fe7e07cc09959c127d4305f29ccff5",
+    "qa-error-LoadErrorMessage-choice-1.txt": "233fed9377143efcdf0516c75b2db865bd5cbfc67ef7f91fda5b090252fd3493",
+    "qa-error-LoadErrorMessage-state.txt": "6570091e4b4242294fa6d2baea6466f822875b7f6f9cda1316eee7c11bdc52e7",
+    "qa-error-LoadErrorMessageCorrupt-choice-0.txt": "1f7cd137ab1f8073bb2a0f4c9a86de21c1fe7e07cc09959c127d4305f29ccff5",
+    "qa-error-LoadErrorMessageCorrupt-choice-1.txt": "233fed9377143efcdf0516c75b2db865bd5cbfc67ef7f91fda5b090252fd3493",
+    "qa-error-LoadErrorMessageCorrupt-state.txt": "7ba4c5e3a6b1f7f6f88f960c5fa4397050f10d7287819243aef05114c8614e80",
+    "qa-error-SaveErrorMessage-choice-0.txt": "1f7cd137ab1f8073bb2a0f4c9a86de21c1fe7e07cc09959c127d4305f29ccff5",
+    "qa-error-SaveErrorMessage-choice-1.txt": "75bb0eab3c59d525fe31690458fc532e4588c65c41d9772b0d52db6fa42a2bb0",
+    "qa-error-SaveErrorMessage-state.txt": "49d734af04a0f2496d2e2030baee1f5b92471df07bf9ff6414bea550b7dae93d",
+    "qa-lcd-open.txt": "7dfcb1080642ec370d05ed32854493fcaacd37d153b7e26c2b71d3c1954bb544",
+    "qa-lcd-play.txt": "90f121e13ca8d052e601882901e8805841efda77d75a87ee1e79c6763775bf35",
+    "qa-result.txt": "aa1b0c19e118611eb5bdf50f202b2ca28b8a5fe236616a0eaf597ab936aaf106",
+    "qa-staging.json": "0880e03f7f8119979356bf30813cc226da8da4a286b4759edb163a625c061d97",
+    "qa-state.txt": "432eecc2db9c53f8235d6454cf8ec2c23ecdfbadbfaebfac8a840e4fb29a926b",
+    "qa-vizor-boundary.txt": "bbe3aac8f610e6f6086734132c13541489cd924a51b800a661b0dbfb6a8c9558",
+    "qa-vizor-native-state.txt": "35aff9a5c256bb7818fba33d0e7099ad1571152def349a26b54dbf44bcc4e719",
+    "qa-vizor-unknown-state.txt": "31fe95de99227661e7b94ea4f053e64bb27f1dce2f1651662be00e8d143717a7"
+  },
+  "rawSha256": {
+    "ru-01-error-1-choice-0.png": "cd9de98d4f40322bbb065ffe2d20437f3edc1792fa55843f08a5407bcab89c28",
+    "ru-02-error-1-choice-1.png": "cd9de98d4f40322bbb065ffe2d20437f3edc1792fa55843f08a5407bcab89c28",
+    "ru-03-error-2-choice-0.png": "e10a21b2e8988ca44547551102953355e136d27ae5215ca46f56da9d1cbab174",
+    "ru-04-error-2-choice-1.png": "e10a21b2e8988ca44547551102953355e136d27ae5215ca46f56da9d1cbab174",
+    "ru-05-error-3-choice-0.png": "558a0f77111c68fbcffc90b0e6b7088734f40c5d8a44dd77fad89bf155236038",
+    "ru-06-error-3-choice-1.png": "558a0f77111c68fbcffc90b0e6b7088734f40c5d8a44dd77fad89bf155236038",
+    "ru-07-corrupt-settled.png": "558a0f77111c68fbcffc90b0e6b7088734f40c5d8a44dd77fad89bf155236038",
+    "ru-08-lcd-open.png": "0a16864ebdc8b585ab1ddaddb610f0e2fe45c49380ab9fb7ce055667d30a4f2e",
+    "ru-09-lcd-play.png": "3bf5571e772b20943d854fe5d3c0e215740622f3a35fb2c9bc668ff7b82192ae",
+    "ru-10-vizor-native.png": "d71a1e86a6e051b778ac6d77692af6152ab59f1723f18ecdf84a6948de59444a",
+    "ru-11-vizor-unknown.png": "1d0f7f30c1ef594062efaf01732de07c11526e0f5b1ba502aaea8788e7206633"
+  },
+  "attemptAccounting": [
+    "Failed compile snapshot qa-bridge-vizor-errors-20261022-01 retained; inaccessible Button/private CurrentSnitch setter corrected through existing components and verified single-field setter. No release payload change.",
+    "Unused staged vizor-errors-01 was never launched; extended snapshot03 ran once as this -02 run.",
+    "Known snitch fixture failed after in-memory loyalty assignments but before Initialize/redraw; next unknown fixture reset intended state and passed. No owner state write."
+  ]
+}

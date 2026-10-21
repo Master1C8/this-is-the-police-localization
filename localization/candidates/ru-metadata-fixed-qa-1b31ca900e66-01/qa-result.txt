@@ -1,0 +1,1 @@
+PASS 7bc2341a595548bcb5aba1f2286060b5|capture:native:ru-05-church-0005.png

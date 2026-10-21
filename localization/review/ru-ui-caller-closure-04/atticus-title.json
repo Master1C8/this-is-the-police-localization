@@ -1,0 +1,103 @@
+{
+  "target": "body:AtticusServicesExtensions::GetTitle",
+  "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "matches": [
+    {
+      "type": "AtticusServicesExtensions",
+      "method": "System.String AtticusServicesExtensions::GetTitle(AtticusServices)",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 2,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 3,
+          "op": "switch",
+          "operand": "IL_0021,IL_0021,IL_0021,IL_0021,IL_0021"
+        },
+        {
+          "offset": 28,
+          "op": "br",
+          "operand": "IL_003c: ldstr \u0022Invalid Atticus service: \u0022"
+        },
+        {
+          "offset": 33,
+          "op": "ldstr",
+          "operand": "AtticusService"
+        },
+        {
+          "offset": 38,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 39,
+          "op": "box",
+          "operand": "AtticusServices"
+        },
+        {
+          "offset": 44,
+          "op": "ldstr",
+          "operand": "Title"
+        },
+        {
+          "offset": 49,
+          "op": "call",
+          "operand": "System.String System.String::Concat(System.Object,System.Object,System.Object)"
+        },
+        {
+          "offset": 54,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 59,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 60,
+          "op": "ldstr",
+          "operand": "Invalid Atticus service: "
+        },
+        {
+          "offset": 65,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 66,
+          "op": "box",
+          "operand": "AtticusServices"
+        },
+        {
+          "offset": 71,
+          "op": "call",
+          "operand": "System.String System.String::Concat(System.Object,System.Object)"
+        },
+        {
+          "offset": 76,
+          "op": "newobj",
+          "operand": "System.Void System.ApplicationException::.ctor(System.String)"
+        },
+        {
+          "offset": 81,
+          "op": "throw",
+          "operand": null
+        }
+      ]
+    }
+  ]
+}

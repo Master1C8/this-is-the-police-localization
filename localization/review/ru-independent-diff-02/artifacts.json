@@ -1,0 +1,49 @@
+{
+  "files": [
+    {
+      "path": "localization/review/ru-independent-diff-02/REVIEW.md",
+      "sha256": "5e79cda59358123492de2fb9d11b0f17ba5b6576cbe3f029c2bf9c11bf8713ab",
+      "bytes": 1058
+    },
+    {
+      "path": "localization/review/ru-independent-diff-02/coverage.jsonl",
+      "sha256": "07d158aa0f8051b3914de7a25dad9665127f536416e529e84ea6e4e97eb44580",
+      "bytes": 2423
+    },
+    {
+      "path": "localization/review/ru-independent-diff-02/findings.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    {
+      "path": "localization/review/ru-independent-diff-02/input-verification.json",
+      "sha256": "b2da0820b611bfd0b569d5a4f06503628fd017bee9a5705670691d16cc569a14",
+      "bytes": 11642
+    },
+    {
+      "path": "localization/review/ru-independent-diff-02/recipe-applicability.json",
+      "sha256": "7aefcc7243f605a86b6df2610ed3379f4f06b52c2ce953299a16ba1375ccc98e",
+      "bytes": 1135
+    },
+    {
+      "path": "localization/review/ru-independent-diff-02/regression-reconciliation.json",
+      "sha256": "ec6ab3779f38a1fb3913bf892a7ad92fc006ee8ee5190d033017c8eada9597c0",
+      "bytes": 5883
+    },
+    {
+      "path": "localization/review/ru-independent-diff-02/review.json",
+      "sha256": "0e6b2371565bfc7e201aa0a6e39f0fa9b3ab799316bb605d5e124578c1fdfce9",
+      "bytes": 2846
+    },
+    {
+      "path": "localization/review/ru-independent-diff-02/semantic-decisions.json",
+      "sha256": "c15fffbf8dd4624bfda52f3362ac376e366174af3f9b096d5c45f736a2b467b9",
+      "bytes": 3072
+    },
+    {
+      "path": "localization/review/ru-independent-diff-02/usage.json",
+      "sha256": "80b6f9b00a8431161975f613fa6c679b2ae52de90dbb18ef5fbdb15c0a123714",
+      "bytes": 522
+    }
+  ]
+}

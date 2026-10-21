@@ -1,0 +1,187 @@
+{
+  "englishSourcePath": "localization/review/ru-semantic-audit-01/inputs/localization/assets/text/source.en.jsonl",
+  "englishSourceSha256": "06345d938d61582b97c96e7a076156afbfe40092d2e9208eb6b792dc316efe85",
+  "englishRows": [
+    {
+      "uid": "TextDatabase/01710",
+      "ordinal": 1710,
+      "id": "CRIME0023_DESC",
+      "source": "The silent alarm just tripped at River Bank's central branch. It appears that four to six armed robbers have stormed the bank and locked themselves inside. There are at least fifteen visitors inside with them, along with dozens of bank employees.",
+      "target": null,
+      "protectedTokens": []
+    },
+    {
+      "uid": "TextDatabase/04748",
+      "ordinal": 4748,
+      "id": "LOCATION0046_NAME",
+      "source": "River Bank",
+      "target": null,
+      "protectedTokens": []
+    },
+    {
+      "uid": "TextDatabase/05979",
+      "ordinal": 5979,
+      "id": "INVEST0053_DESC",
+      "source": "Murilo Diaz, along with accomplices, robbed the River Bank and killed a civilian.",
+      "target": null,
+      "protectedTokens": []
+    }
+  ],
+  "crimeContextPath": "localization/assets/context/CrimeDatabase.json",
+  "crimeContextSha256": "dececd641f265f674d7fa78f843e13ae8a956bd216920ffd5234a00466622512",
+  "locationCrimeLinks": [
+    {
+      "Id": "CRIME0023",
+      "LocationId": "LOCATION0046",
+      "Day": 68,
+      "Time": 14.0,
+      "Scores": [
+        940,
+        822,
+        705,
+        587,
+        470,
+        352,
+        235,
+        117
+      ],
+      "PoliticalView": 0,
+      "CrimeType": "9-10c",
+      "Duration": 30.0,
+      "MaxCops": 7,
+      "Swat": 1,
+      "PaddyWagon": 0,
+      "CopsCanDie": 1,
+      "CiviliansCanDie": 1,
+      "Loot": "",
+      "IsFalseAlarm": 0,
+      "Reinforcements": 0,
+      "HasTextQuest": 0
+    },
+    {
+      "Id": "CRIME0074",
+      "LocationId": "LOCATION0046",
+      "Day": 23,
+      "Time": 19.25,
+      "Scores": [
+        720,
+        360
+      ],
+      "PoliticalView": 0,
+      "CrimeType": "9-11",
+      "Duration": 40.0,
+      "MaxCops": 3,
+      "Swat": 0,
+      "PaddyWagon": 0,
+      "CopsCanDie": 0,
+      "CiviliansCanDie": 0,
+      "Loot": "",
+      "IsFalseAlarm": 0,
+      "Reinforcements": 3,
+      "HasTextQuest": 0
+    },
+    {
+      "Id": "CRIME0203",
+      "LocationId": "LOCATION0046",
+      "Day": 103,
+      "Time": 13.5,
+      "Scores": [
+        360,
+        180
+      ],
+      "PoliticalView": 0,
+      "CrimeType": "13-10",
+      "Duration": 25.0,
+      "MaxCops": 3,
+      "Swat": 0,
+      "PaddyWagon": 0,
+      "CopsCanDie": 0,
+      "CiviliansCanDie": 0,
+      "Loot": "",
+      "IsFalseAlarm": 1,
+      "Reinforcements": 0,
+      "HasTextQuest": 0
+    },
+    {
+      "Id": "CRIME0414",
+      "LocationId": "LOCATION0046",
+      "Day": 90,
+      "Time": 17.91666603088379,
+      "Scores": [
+        600,
+        450,
+        300,
+        150
+      ],
+      "PoliticalView": 0,
+      "CrimeType": "9-10c",
+      "Duration": 20.0,
+      "MaxCops": 4,
+      "Swat": 0,
+      "PaddyWagon": 0,
+      "CopsCanDie": 1,
+      "CiviliansCanDie": 0,
+      "Loot": "LOOT_MONEY",
+      "IsFalseAlarm": 0,
+      "Reinforcements": 1,
+      "HasTextQuest": 0
+    },
+    {
+      "Id": "CRIME0608",
+      "LocationId": "LOCATION0046",
+      "Day": 0,
+      "Time": 0.0,
+      "Scores": [
+        1300,
+        1137,
+        975,
+        812,
+        650,
+        487,
+        325,
+        162
+      ],
+      "PoliticalView": 0,
+      "CrimeType": "7-10b",
+      "Duration": 0.0,
+      "MaxCops": 6,
+      "Swat": 1,
+      "PaddyWagon": 0,
+      "CopsCanDie": 1,
+      "CiviliansCanDie": 1,
+      "Loot": "",
+      "IsFalseAlarm": 0,
+      "Reinforcements": 4,
+      "HasTextQuest": 0
+    },
+    {
+      "Id": "CRIME5182",
+      "LocationId": "LOCATION0046",
+      "Day": 178,
+      "Time": 12.5,
+      "Scores": [
+        1350,
+        1181,
+        1012,
+        843,
+        675,
+        506,
+        337,
+        168
+      ],
+      "PoliticalView": 0,
+      "CrimeType": "9-10c",
+      "Duration": 20.0,
+      "MaxCops": 10,
+      "Swat": 1,
+      "PaddyWagon": 0,
+      "CopsCanDie": 1,
+      "CiviliansCanDie": 1,
+      "Loot": "LOOT_EXPLOSIVE",
+      "IsFalseAlarm": 0,
+      "Reinforcements": 0,
+      "HasTextQuest": 1
+    }
+  ],
+  "decision": "River Bank is a named financial institution, not a river shore. Preserve authored River-bank transliteration, consistent with robbery and investigation references. Context-only investigation row does not grant whole-batch coverage."
+}

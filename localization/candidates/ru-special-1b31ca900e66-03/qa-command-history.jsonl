@@ -1,0 +1,5 @@
+{"payload": "afa78e2555e8409287740da0bb0f79e4|snapshot", "pid": 20163, "result": "PASS afa78e2555e8409287740da0bb0f79e4|snapshot", "status": "pass"}
+{"payload": "d6a443f282724a57b9dfbffb3113b137|startup:skip", "pid": 20163, "result": "PASS d6a443f282724a57b9dfbffb3113b137|startup:skip", "status": "pass"}
+{"payload": "1aa76dd3548a4622a3516ff11fe3d3be|snapshot", "pid": 20163, "result": "PASS 1aa76dd3548a4622a3516ff11fe3d3be|snapshot", "status": "pass"}
+{"payload": "094e6beddb9745f0b72cb2c00c422977|special:map", "pid": 20163, "result": "PASS 094e6beddb9745f0b72cb2c00c422977|special:map", "status": "pass"}
+{"payload": "06c5f4f8b505473a8069cc864365e423|special:resource-state", "pid": 20163, "result": "PASS 06c5f4f8b505473a8069cc864365e423|special:resource-state", "status": "pass"}

@@ -1,0 +1,381 @@
+{
+  "locale": "ru",
+  "stage": "special-scene decision preparation; not complete game-text semantic audit",
+  "registry": {
+    "path": "localization/review/special-scenes.json",
+    "sha256": "1e0e71969e8dda3fa0111ae60e43fad872347a78ad0e38d9416e2d9337ff1c76",
+    "cases": 439
+  },
+  "draft": {
+    "path": "localization/ru/text.ru.draft.jsonl",
+    "sha256": "177fb524f90004c9d1c1e9fc9f50d2154a9c708f3d69d15fbd5e0df32acd7123"
+  },
+  "glossary": {
+    "path": "source/glossary-ru.json",
+    "sha256": "43624bb87654f84143e6e7db4516a96e11e200a6fb08895f1dd6a441aef01e15"
+  },
+  "reviewer": "assigned assistant; direct English-source review; no existing Russian game translation consulted",
+  "cases": [
+    {
+      "caseId": "wordplay/copcake",
+      "decision": "Keep approved copcake -> копкейк in all nickname repetitions. Preserve mocking affection, old/little diminutives where present and explicit pun callback. No alphabet-dependent adapter is required for this pun.",
+      "findings": [],
+      "wordingReview": "bounded source-target read complete; no objective wording finding in these six rows",
+      "reviewedRows": [
+        {
+          "uid": "TextDatabase/08593",
+          "id": "SCENE0486_TEXT",
+          "sourceSha256": "7e292c5ace57e76886b62a6c06671e9adf1da4f11da16648fba5ea3a69ec695d",
+          "targetSha256": "e0a5f04bf8c0c8c2796d64f78828911a5076533af1a65f2ce45e6d43902a3086"
+        },
+        {
+          "uid": "TextDatabase/08630",
+          "id": "SCENE0523_TEXT",
+          "sourceSha256": "7e292c5ace57e76886b62a6c06671e9adf1da4f11da16648fba5ea3a69ec695d",
+          "targetSha256": "e0a5f04bf8c0c8c2796d64f78828911a5076533af1a65f2ce45e6d43902a3086"
+        },
+        {
+          "uid": "TextDatabase/08851",
+          "id": "SCENE0744_TEXT",
+          "sourceSha256": "234c84dde03cbdb5e40b723720803298a808eb594b3a1a9044508b706dc38d6d",
+          "targetSha256": "33105ef671ed0204ce2d2d99c99749d84dd33299a71353ba25c11beab32e06f6"
+        },
+        {
+          "uid": "TextDatabase/08854",
+          "id": "SCENE0747_TEXT",
+          "sourceSha256": "dbbc628351f6a3e40b4d8c1f195112730dae58c95eeb67d27abf68c4a8608673",
+          "targetSha256": "d3be4e166541e5e3d8ff1afaf8f67aef77fda97238e76785755d8c2b26a20765"
+        },
+        {
+          "uid": "TextDatabase/08855",
+          "id": "SCENE0748_TEXT",
+          "sourceSha256": "e684b85c9386e3227b8d5945735dd327b0978c55888cc907d0e42b489072280f",
+          "targetSha256": "1489d4f26cc467643d6ca9d7ccf9ed64a25cc313c252a8ac42678521d2dd8f36"
+        },
+        {
+          "uid": "TextDatabase/09432",
+          "id": "SCENE1325_TEXT",
+          "sourceSha256": "ab77f253efc8de5e912a86e4756d548259d2b1d0be8abf2dab95501a6f1436fb",
+          "targetSha256": "195bf00e9eba3c510737a7f1f5d6a85510ef4c3c32560253f27f1a2855a9fd6d"
+        }
+      ],
+      "runtimeVisual": "not-run",
+      "independentReview": "not performed"
+    },
+    {
+      "caseId": "language/forged-note",
+      "decision": "Keep the suicide-note quotation in uppercase with deliberately numerous spelling errors and preserve its racist/vulgar fictional attribution. Preserve all investigation identities and outcomes.",
+      "findings": [
+        {
+          "id": "INVEST0013_CLUE3",
+          "reason": "Capital letters specifies uppercase, while печатными буквами specifies print-style lettering.",
+          "proposedPrefix": "Записка заглавными буквами, с множеством ошибок:",
+          "action": "Queue with complete semantic-audit corrections; no target edit in this receipt."
+        }
+      ],
+      "wordingReview": "all 21 source-target rows read, including exact-preserved empty rows; one objective finding",
+      "reviewedRows": [
+        {
+          "uid": "TextDatabase/05159",
+          "id": "INVEST0013_TITLE",
+          "sourceSha256": "55f9d9fcc17f04e7af69dde2466f673e6bb98c37cd0f390709a19a80d1fc2a4b",
+          "targetSha256": "18cc3290b5cbd0984ac214af627d4e8627fe6182374b16146b92a34db7f17501"
+        },
+        {
+          "uid": "TextDatabase/05160",
+          "id": "INVEST0013_DESC",
+          "sourceSha256": "4a637cda9d17bee42356e17d0eed166009222ddfbec67ffe2dc182261554c1a3",
+          "targetSha256": "e9b812870b6658c9a42950591c7d6fb65bd66fd765c74d070a1d1e371281fafd"
+        },
+        {
+          "uid": "TextDatabase/05161",
+          "id": "INVEST0013_WITNESS1",
+          "sourceSha256": "caeff9ba64ad111d3ca432825ae7cc1d5c2dd9642bdae6e173d24a3b9bceaf14",
+          "targetSha256": "5a13380b52d8ddf78d22c2c920680ac0ef1851a2d97fcca3e85f9d5bc39c704c"
+        },
+        {
+          "uid": "TextDatabase/05162",
+          "id": "INVEST0013_CLUE1",
+          "sourceSha256": "cf799ff3132dddc3f9634e69d70e7346ddbbf026a8da72bdcaa986d38b69903a",
+          "targetSha256": "633a1001c91103a543ddfa63b4d7e5f5d10d0076f69e56b8515966c899c5a8d7"
+        },
+        {
+          "uid": "TextDatabase/05163",
+          "id": "INVEST0013_WITNESS2",
+          "sourceSha256": "cb6cf9fd832c621dc2ee021c46a937a64ace5119af60adcdffacd2b291a8d80c",
+          "targetSha256": "fdc596dc571ed9f4325719988fee598c70993bb6315c203c9c0519a80244f0b3"
+        },
+        {
+          "uid": "TextDatabase/05164",
+          "id": "INVEST0013_CLUE2",
+          "sourceSha256": "ab185fcc851763878d669adf274ca3018ee424337ba8902d30af935c8652ede5",
+          "targetSha256": "bd3a7bf1d5e3ca9d1a3972df39fad6b9895440d02aecd1a235057e7801381f30"
+        },
+        {
+          "uid": "TextDatabase/05165",
+          "id": "INVEST0013_WITNESS3",
+          "sourceSha256": "3d95ab4af3c41477652e5ca7135dca1f6f003be25f8a75d9abe9d8899296a683",
+          "targetSha256": "aea0966d1cb736a94c5bf88c305676d5c80eb193ac8246f837353a9acca63631"
+        },
+        {
+          "uid": "TextDatabase/05166",
+          "id": "INVEST0013_CLUE3",
+          "sourceSha256": "4a6b6f9563a6cbe8b20ff051e69842546ced03c9edb6472772169f4c964eabca",
+          "targetSha256": "d48899b957b13cd5677726eb01b91165f356dc7f03b993062bfe06a0c99bacb5"
+        },
+        {
+          "uid": "TextDatabase/05167",
+          "id": "INVEST0013_WITNESS4",
+          "sourceSha256": "104e49412695dd0dd46a97dfafbb5b008018f4e25a042e682be15689814be3f3",
+          "targetSha256": "bb6ca1031edb3e1da65124edf16d4fa7eb1a920787dcf98d4cdeb1cb510cb904"
+        },
+        {
+          "uid": "TextDatabase/05168",
+          "id": "INVEST0013_CLUE4",
+          "sourceSha256": "731ce83249af478b8d0cb0da378498282b6068ada1b11f70d133c5868928586d",
+          "targetSha256": "6eb2de9a10449b74e1dddadd9fc52177f420f76989f17b91e7945da51beac7a7"
+        },
+        {
+          "uid": "TextDatabase/05169",
+          "id": "INVEST0013_WITNESS5",
+          "sourceSha256": "52c5937a1e45a7b8ac8418d0747930c3c2094808ea13b13f260d2c82540153f7",
+          "targetSha256": "b6c34a912394dcd92154798cf70bf35369bbb72e84e6cdb2b4b3ac586d36b433"
+        },
+        {
+          "uid": "TextDatabase/05170",
+          "id": "INVEST0013_CLUE5",
+          "sourceSha256": "f44946a6cfc50c761bd2a9233e1d36912abad74f8785aa5742870fe191cff79e",
+          "targetSha256": "ab38f1782bbfba114358dda15ab41fd93569571125a9024fdd14a76eab054c59"
+        },
+        {
+          "uid": "TextDatabase/05171",
+          "id": "INVEST0013_SUSPECTNAME1",
+          "sourceSha256": "4155a8e94fd2ebda8138a3e9a5a36280edddcc7a9f4e11e5a3edcd1f1e0cd745",
+          "targetSha256": "29fe12f259c61dc389de8671e3d344e55fdec03b271f54ec4d3c83475c274096"
+        },
+        {
+          "uid": "TextDatabase/05172",
+          "id": "INVEST0013_SUSPECTDESC1",
+          "sourceSha256": "987b30fdefa9248724cc14fc3cbd6a4c6eb6dd1c65bc628c64fab971c52aca03",
+          "targetSha256": "8340775331f35920da04173557f61a16799cd7bd0b108313c262886b1c0631b5"
+        },
+        {
+          "uid": "TextDatabase/05173",
+          "id": "INVEST0013_SUSPECTNAME2",
+          "sourceSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "targetSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "uid": "TextDatabase/05174",
+          "id": "INVEST0013_SUSPECTDESC2",
+          "sourceSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "targetSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "uid": "TextDatabase/05175",
+          "id": "INVEST0013_SUSPECTNAME3",
+          "sourceSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "targetSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "uid": "TextDatabase/05176",
+          "id": "INVEST0013_SUSPECTDESC3",
+          "sourceSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "targetSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "uid": "TextDatabase/05177",
+          "id": "INVEST0013_LOCATIONDESC1",
+          "sourceSha256": "8b824ffbb8b056cef649bc3289b0368531bb4e63f98a93133575812df442025b",
+          "targetSha256": "e7b87c5060c0cc9694f092a5827c454fdff501e56acd10cbf60b91a9df5bba1b"
+        },
+        {
+          "uid": "TextDatabase/05178",
+          "id": "INVEST0013_LOCATIONDESC2",
+          "sourceSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "targetSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "uid": "TextDatabase/05179",
+          "id": "INVEST0013_LOCATIONDESC3",
+          "sourceSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "targetSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "runtimeVisual": "not-run",
+      "independentReview": "not performed"
+    },
+    {
+      "caseId": "assembly/random-officers",
+      "decision": "Preserve exact RandomSurname/RandomSurname1/RandomSurname2/RandomAsianCop tags and their multiplicities. Runtime replaces each with a bold selected surname. Female variants are selected from reportCops[0].Gender; two-officer branches preserve both participants.",
+      "findings": [
+        {
+          "id": "SIDE0029_SPECIAL",
+          "reason": "The generic у нас есть боец obscures the explicitly selected officer as the person whose fighting improved.",
+          "proposedTarget": "«Звезда и <RandomAsianCop> стали настоящими друзьями — даже тренируются вместе! Похоже, теперь наш коллега дерётся даже лучше некоторых профессиональных спортсменов!»",
+          "action": "Queue with complete semantic-audit corrections; confirm this referent in exact-delta review."
+        },
+        {
+          "id": "SIDE0029_SPECIAL_FEMALE",
+          "reason": "The female selected officer is not explicitly identified as the person whose fighting improved.",
+          "proposedTarget": "«Звезда и <RandomAsianCop> стали настоящими друзьями — даже тренируются вместе! Похоже, теперь наша коллега дерётся даже лучше некоторых профессиональных спортсменов!»",
+          "action": "Queue with complete semantic-audit corrections; confirm this referent in exact-delta review."
+        }
+      ],
+      "wordingReview": "all 15 source-target rows read; two referent findings",
+      "reviewedRows": [
+        {
+          "uid": "TextDatabase/01477",
+          "id": "SIDE0015_RESULT_FEMALE",
+          "sourceSha256": "7bd2274ed85b8d99e5ee9c143fbe36953d0866b7e69ad1ceab5f1ad04a5b104d",
+          "targetSha256": "4dc5d5046642ec97b2cd876de6174978584892ba887a1f38daf9eb94360d4e2c"
+        },
+        {
+          "uid": "TextDatabase/01478",
+          "id": "SIDE0017_RESULT_FEMALE",
+          "sourceSha256": "33af28686fce4a4049f78e7775ff3b3044197bad5c91b9e159839874278df01e",
+          "targetSha256": "5ca3ce3b7727afbc1a5720206bb88c54a3a369f71d7ff826ffb8f96c6d520a50"
+        },
+        {
+          "uid": "TextDatabase/01479",
+          "id": "SIDE0020_RESULT_FEMALE",
+          "sourceSha256": "453a1da1d843ce33f48faddbc1eed4bbc211a2eb7011ffc28866848019f6124f",
+          "targetSha256": "22e1852e770879f92d1d7fa96669f90c6d676d0391dab5b15c3f6a5793eabc93"
+        },
+        {
+          "uid": "TextDatabase/01482",
+          "id": "SIDE0029_SPECIAL_FEMALE",
+          "sourceSha256": "76e480aece81dbee5a665a0193ab6823f02b09481c89bb6b0b0cf69ed2958c64",
+          "targetSha256": "459fde6d6a70aeb3ebb5d827dbe186ce4810e7de80996bdb43e5f2e3c76c2730"
+        },
+        {
+          "uid": "TextDatabase/06463",
+          "id": "SIDE0002_RESULT",
+          "sourceSha256": "9f2427d7781bcbc26df15b1320e8212fd43b52173c6103d5e3e9b01f2249bf05",
+          "targetSha256": "416a0e69027d95520f4bec5f7c73b1615d88065a7c2c5fb58539330c1367fcfb"
+        },
+        {
+          "uid": "TextDatabase/06495",
+          "id": "SIDE0010_RESULT",
+          "sourceSha256": "831c1002ed252b9ed35e37768cedd30628d6cbbd3b4168098a7de9686cfe481b",
+          "targetSha256": "9b0f78f33e985e2f8b187655c98ccdde67912a24c4b8b72d33e70db0e2259cf3"
+        },
+        {
+          "uid": "TextDatabase/06515",
+          "id": "SIDE0015_RESULT",
+          "sourceSha256": "9e4ca5aa07ee78cc86a8d13ea1da9c90a404b49437906f6852f539005cf6dcef",
+          "targetSha256": "4dc5d5046642ec97b2cd876de6174978584892ba887a1f38daf9eb94360d4e2c"
+        },
+        {
+          "uid": "TextDatabase/06523",
+          "id": "SIDE0017_RESULT",
+          "sourceSha256": "895298b1150a045e88ca2d3be70c2528bf6ecbf15ae6219992fd9ec1b1e0ec75",
+          "targetSha256": "5ca3ce3b7727afbc1a5720206bb88c54a3a369f71d7ff826ffb8f96c6d520a50"
+        },
+        {
+          "uid": "TextDatabase/06531",
+          "id": "SIDE0019_RESULT",
+          "sourceSha256": "1bbd9615322ff1464c851911a6ea0eb804162c9c8c8767d8119734f04ec83e9c",
+          "targetSha256": "1848ee1d817395720299ec26fe596135b8f204fe15c3585c5547a77394b0ea90"
+        },
+        {
+          "uid": "TextDatabase/06535",
+          "id": "SIDE0020_RESULT",
+          "sourceSha256": "a0053d2d27ebb596eec1a9f3f6b840eeaec2f4325bddd6ff7ca9a4dd2bec9db9",
+          "targetSha256": "22e1852e770879f92d1d7fa96669f90c6d676d0391dab5b15c3f6a5793eabc93"
+        },
+        {
+          "uid": "TextDatabase/06544",
+          "id": "SIDE0022_SPECIAL",
+          "sourceSha256": "29f136c04221488e85e627965e393fc6f1f797fc4d5f0173662fead3ebad02fa",
+          "targetSha256": "d704f2cdd037cf02a35355455ceee747a301d00f874d804f366798770336f1ff"
+        },
+        {
+          "uid": "TextDatabase/06559",
+          "id": "SIDE0026_RESULT",
+          "sourceSha256": "4e76ca6493ed24f13118b4672dd7dc99cd7cb24cd32de65bcecb1825890fd943",
+          "targetSha256": "3ecdfbfc83f05359850d9ba9cbd2327fc01521a7e68bb745bd7e218145dc726a"
+        },
+        {
+          "uid": "TextDatabase/06563",
+          "id": "SIDE0027_RESULT",
+          "sourceSha256": "152871d471cdba77a42c43580c3fb7f1bd047cf053181e7f8aa6dadd35d30a25",
+          "targetSha256": "31c7c25bcc70ce8e77243f0e6bae7c065a8eaff46f8ae8104a7f8eb4d1cd9260"
+        },
+        {
+          "uid": "TextDatabase/06572",
+          "id": "SIDE0029_SPECIAL",
+          "sourceSha256": "bac7295d434c206bf67faa90320ece8b630291be64980a5588ae0c533aecc2ca",
+          "targetSha256": "459fde6d6a70aeb3ebb5d827dbe186ce4810e7de80996bdb43e5f2e3c76c2730"
+        },
+        {
+          "uid": "TextDatabase/06575",
+          "id": "SIDE0030_RESULT",
+          "sourceSha256": "07aad41ce93ab4d3fdc251b95fc1a2acad2074a17836f132e83c10607a11a543",
+          "targetSha256": "31c06e6f5f90bfde0658c6114b38f69a9e0cb545bde52fe55d1ce6e518fd91aa"
+        }
+      ],
+      "runtimeVisual": "not-run",
+      "independentReview": "not performed"
+    }
+  ],
+  "sourceContext": {
+    "file": "localization/assets/context/InvestigationDatabase.json",
+    "sha256": "dee6af75bb21ec221d3d00705ca0bad1211c313c89a0b23cfb288564c287331e",
+    "INVEST0013": {
+      "Id": "INVEST0013",
+      "LocationId": "LOCATION0100",
+      "Day": 0,
+      "Time": 0.0,
+      "Scores": [
+        1500,
+        1300,
+        1100,
+        900,
+        700
+      ],
+      "PoliticalView": 0,
+      "NumFrames": 14,
+      "CorrectOrder": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "DetectiveCanDie": 1,
+      "NumSuspects": 1,
+      "Arrests": [
+        {
+          "LocationId": "LOCATION0153",
+          "Score": 200,
+          "PossibleOffenders": [],
+          "ActualOffenders": [
+            1
+          ]
+        }
+      ],
+      "GangId": "GANG0005"
+    }
+  },
+  "runtimeCode": [
+    {
+      "file": "SideQuest.cs",
+      "sha256": "0f4b0283e8fce451279d3e169a2f32088632b814abad9060f2b43d3159239ed4"
+    },
+    {
+      "file": "CityHallSideQuest22Assignment.cs",
+      "sha256": "4651ef3f8d20e75dc1f4604c9500ad4b222a420d73a127581ef7d371289b6072"
+    }
+  ],
+  "remainingRegistryCases": 436,
+  "localePretranslationGate": "needs-review",
+  "remaining": [
+    "Apply and review the queued corrections in the complete audit correction batch.",
+    "Other 436 registry cases remain unaccepted.",
+    "Newspaper promised hidden-message owner/mechanism remains unresolved.",
+    "Visual dependencies and final runtime tests remain unaccepted."
+  ],
+  "targetEditsApplied": 0
+}

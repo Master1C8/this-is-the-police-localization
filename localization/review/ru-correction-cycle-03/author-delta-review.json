@@ -1,0 +1,15 @@
+{
+  "kind": "actual-author-delta-read",
+  "candidateAfterSha256": "1b31ca900e66a14fcb8bed6070f1863e869293e189692b649eb9788c8e3c6259",
+  "correctedUids": [
+    "TextDatabase/09930",
+    "TextDatabase/09932",
+    "TextDatabase/09933"
+  ],
+  "completeCorrectedUnitsRead": 3,
+  "relatedSourceTargetScreening": "localization/review/ru-correction-cycle-03/author-context-screening.json",
+  "screeningOccurrences": 48,
+  "decision": "Approved neutral policy applied to3direct Church-contact descriptions. Source explicit self-description as a man inCHURCH0003 retained; gang Bishop remains separate unconfirmed identity. Completed perfect construction and agency retained; no source/context/glossary fact or protected control value changed.",
+  "status": "author-clean; independent delta pending",
+  "runtime": "Affected Church-description layout not run; not inherited from unrelated screens."
+}

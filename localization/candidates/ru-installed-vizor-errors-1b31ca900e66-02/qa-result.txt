@@ -1,0 +1,1 @@
+PASS a47f68a868324f27bd6caf820cea7b8c|capture:native:ru-11-vizor-unknown.png

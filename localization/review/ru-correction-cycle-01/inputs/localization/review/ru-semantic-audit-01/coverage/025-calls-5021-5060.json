@@ -1,0 +1,114 @@
+{
+  "kind": "actual-source-target-semantic-read-receipt",
+  "reviewer": "assigned assistant; original author; not independent",
+  "auditManifestSha256": "5fbf56045003a449c1781ef51b34a369d580f8b8ffb24583a32c37ec8c0ec978",
+  "batch": "localization/ru/batches/025-calls-5021-5060.jsonl",
+  "batchSha256": "51344e77721e22cd12d3666d63061b8463580ae8d1bd820fbe71ba02e634368f",
+  "range": [
+    0,
+    39
+  ],
+  "reviewedFields": [
+    "complete English source",
+    "complete Russian target"
+  ],
+  "reviewedUids": [
+    "TextDatabase/03106",
+    "TextDatabase/03108",
+    "TextDatabase/03110",
+    "TextDatabase/03112",
+    "TextDatabase/03114",
+    "TextDatabase/03116",
+    "TextDatabase/03118",
+    "TextDatabase/03120",
+    "TextDatabase/03122",
+    "TextDatabase/03124",
+    "TextDatabase/03126",
+    "TextDatabase/03128",
+    "TextDatabase/03130",
+    "TextDatabase/03132",
+    "TextDatabase/03134",
+    "TextDatabase/03136",
+    "TextDatabase/03138",
+    "TextDatabase/03140",
+    "TextDatabase/03142",
+    "TextDatabase/03144",
+    "TextDatabase/03146",
+    "TextDatabase/03148",
+    "TextDatabase/03150",
+    "TextDatabase/03152",
+    "TextDatabase/03154",
+    "TextDatabase/03156",
+    "TextDatabase/03158",
+    "TextDatabase/03160",
+    "TextDatabase/03162",
+    "TextDatabase/03164",
+    "TextDatabase/03166",
+    "TextDatabase/03168",
+    "TextDatabase/03170",
+    "TextDatabase/03172",
+    "TextDatabase/03174",
+    "TextDatabase/03176",
+    "TextDatabase/03178",
+    "TextDatabase/03180",
+    "TextDatabase/03182",
+    "TextDatabase/03184"
+  ],
+  "fieldsRead": 40,
+  "findings": [
+    {
+      "id": "CRIME5026_DESC",
+      "type": "russian-grammar",
+      "reason": "Какого чёрта там творится is ungrammatical; use an idiomatic what-is-going-on question.",
+      "proposedReplacements": [
+        {
+          "before": "Какого чёрта там творится?!",
+          "after": "Что, чёрт возьми, там творится?!"
+        }
+      ],
+      "uid": "TextDatabase/03116",
+      "observedTarget": "Пожилой мужчина позвонил в участок: с лесопилки уже больше часа доносятся жуткие крики. «Какого чёрта там творится?! Что человеку сделать, чтобы хоть немного поспать? Съездите разберитесь».",
+      "proposedTarget": "Пожилой мужчина позвонил в участок: с лесопилки уже больше часа доносятся жуткие крики. «Что, чёрт возьми, там творится?! Что человеку сделать, чтобы хоть немного поспать? Съездите разберитесь».",
+      "status": "queued; apply after complete audit findings collected"
+    },
+    {
+      "id": "CRIME5030_DESC",
+      "type": "ambiguous-disturbance-target",
+      "reason": "Source woman asks the secretary not to disturb the woman and senior partners. Explicitly retain recipient and plural target.",
+      "proposedReplacements": [
+        {
+          "before": "и попросила её не беспокоить.",
+          "after": "и попросила секретаршу их не беспокоить."
+        }
+      ],
+      "uid": "TextDatabase/03124",
+      "observedTarget": "Позвонила секретарша юридической фирмы «Джонсон, Юрген и Кац». Женщина в дорогой шубе и на высоких каблуках зашла в кабинет старших партнёров и попросила её не беспокоить. Вскоре из кабинета раздались выстрелы.",
+      "proposedTarget": "Позвонила секретарша юридической фирмы «Джонсон, Юрген и Кац». Женщина в дорогой шубе и на высоких каблуках зашла в кабинет старших партнёров и попросила секретаршу их не беспокоить. Вскоре из кабинета раздались выстрелы.",
+      "status": "queued; apply after complete audit findings collected"
+    },
+    {
+      "id": "CRIME5054_DESC",
+      "type": "product-name",
+      "reason": "Diet Coke brand is reduced to generic diet cola. Preserve the supplied brand without changing locale-specific marketing name.",
+      "proposedReplacements": [
+        {
+          "before": "взяли диетической колы.",
+          "after": "взяли диетическую «Кока-колу»."
+        }
+      ],
+      "uid": "TextDatabase/03172",
+      "observedTarget": "Три пьяные женщины зашли в круглосуточный магазин и взяли диетической колы. Когда лавочник ушёл в подсобку, они забрались за прилавок, схватили дробовик и ранили его. Полицию вызвала жена лавочника, живущая на втором этаже.",
+      "proposedTarget": "Три пьяные женщины зашли в круглосуточный магазин и взяли диетическую «Кока-колу». Когда лавочник ушёл в подсобку, они забрались за прилавок, схватили дробовик и ранили его. Полицию вызвала жена лавочника, живущая на втором этаже.",
+      "status": "queued; apply after complete audit findings collected"
+    }
+  ],
+  "reviewNotes": [
+    "All 40 complete English/Russian pairs read in two bounded views without truncation.",
+    "Source female driver and law-office secretary explicitly supported. Other unnamed occupation nouns remain generic, without invented sex.",
+    "Checked two shoe thieves, two conflicting teens, five-month pregnancy/10000 dollars, three armed accomplices plus former partner, three-hour deadline/three years since company formation/first-year buyout, no older than thirteen, four gang cars, two wounded temple attendants, fifty-dollar tickets, three drunken women, second floor, fourth-floor deal and 20000-dollar bribe.",
+    "Preserved shiv versus knife, shotgun, generic gun, limp body without declaring death, firearm use with wounded shopkeeper and suspected child molestation rather than confirmed finding.",
+    "Film, law-firm, store/cafe names and suspect names retained consistently in this batch. No existing Russian localization consulted; target unchanged."
+  ],
+  "runtimeLayout": "not established by this read",
+  "coverageMeaning": "40 actual source-target reads; not whole-corpus acceptance"
+}

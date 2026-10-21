@@ -1,0 +1,6 @@
+{"payload": "85e35867b61c46f5b6e8ec454e6687fa|snapshot", "pid": 24555, "result": null, "status": "pending"}
+{"payload": "85e35867b61c46f5b6e8ec454e6687fa|snapshot", "pid": 24555, "result": "PASS 85e35867b61c46f5b6e8ec454e6687fa|snapshot", "status": "pass", "reconciled": true}
+{"payload": "4737ccf6bb4e487caf02c587aa0246a1|startup:skip", "pid": 24555, "result": "PASS 4737ccf6bb4e487caf02c587aa0246a1|startup:skip", "status": "pass"}
+{"payload": "c0ddbeae4662488f9348ff20b760fcfe|minigame:DrBoyd", "pid": 24555, "result": "PASS c0ddbeae4662488f9348ff20b760fcfe|minigame:DrBoyd", "status": "pass"}
+{"payload": "f86e5aa7aa4545cfbd6f3f03c7fb023a|capture:native:ru-01-installed-pixel-menu.png", "pid": 24555, "result": "PASS f86e5aa7aa4545cfbd6f3f03c7fb023a|capture:native:ru-01-installed-pixel-menu.png", "status": "pass"}
+{"payload": "96c9c92eefef4578b4d12c08b77f128f|sample:pixel", "pid": 24555, "result": "FAIL 96c9c92eefef4578b4d12c08b77f128f|sample:pixel System.Exception: No expected pixel-role source labels found\n  at PoliceProbeBridge.ProcessFrame () [0x00000] in <filename unknown>:0 ", "status": "fail"}

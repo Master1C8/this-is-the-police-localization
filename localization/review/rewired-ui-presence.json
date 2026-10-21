@@ -1,0 +1,11 @@
+{
+  "status": "serialized-instance-search-only",
+  "classes": [
+    "ControlMapper",
+    "LanguageData"
+  ],
+  "assetFilesScanned": 47,
+  "instances": [],
+  "installationManifestSha256": "02ae184d560cc3ce0ca93c2efb2ad1d85f6880ab9f4e17d231b76f3bd3c3d545",
+  "limits": "Absence of serialized instances is not by itself proof of no dynamic creation; inspect game-side references before excluding library UI defaults."
+}

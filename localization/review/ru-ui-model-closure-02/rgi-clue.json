@@ -1,0 +1,53 @@
+{
+  "target": "body:RGInvestigationClueTexts::get_Item",
+  "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "matches": [
+    {
+      "type": "RGInvestigationClueTexts",
+      "method": "System.String RGInvestigationClueTexts::get_Item(System.Int32)",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 2,
+          "op": "ldfld",
+          "operand": "RGInvestigation RGInvestigationClueTexts::investigation"
+        },
+        {
+          "offset": 7,
+          "op": "callvirt",
+          "operand": "System.Collections.Generic.List\u00601\u003CRGInvestigationClue\u003E RGInvestigation::get_RGIClues()"
+        },
+        {
+          "offset": 12,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 13,
+          "op": "callvirt",
+          "operand": "!0 System.Collections.Generic.List\u00601\u003CRGInvestigationClue\u003E::get_Item(System.Int32)"
+        },
+        {
+          "offset": 18,
+          "op": "call",
+          "operand": "System.String RGInvestigationClueTexts::GetText(RGInvestigationClue)"
+        },
+        {
+          "offset": 23,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    }
+  ]
+}

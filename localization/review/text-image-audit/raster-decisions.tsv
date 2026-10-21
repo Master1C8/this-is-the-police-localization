@@ -1,0 +1,100 @@
+locator	classification	text_or_reason
+resources.assets:38	text	Ulrich's List
+resources.assets:43	text	POLICE LINE DO NOT CROSS
+resources.assets:81	text	Franz Liszt; Hungarian Rhapsody No. 2
+resources.assets:113	no-text	Solid strokes imitate text; no letterforms
+resources.assets:138	no-text	Abstract cover artwork
+resources.assets:249	text	MORTGAGE; MOVE OUT
+resources.assets:314	text	DRUG LORD
+resources.assets:326	no-text	Document strokes and pictogram
+resources.assets:375	no-text	Folder strokes, not written names
+resources.assets:409	text	POLICE on vehicle
+resources.assets:418	symbol	Stylized F integrated in female-symbol emblem
+resources.assets:420	text	Camera 2
+resources.assets:453	text	Frederic Chopin; concerto title
+resources.assets:481	text	Luigi Boccherini; Quintet in C Major
+resources.assets:504	symbol	Stylized F female-symbol emblem
+resources.assets:539	text	G TUNES on record center
+resources.assets:543	text	Robespierre signature
+resources.assets:611	no-text	Crude drawing without letterforms
+resources.assets:632	letter-logo	Single G brand emblem
+resources.assets:649	text	ANTIQUE
+resources.assets:688	digits-only	5:56
+resources.assets:727	text	Frederic Chopin; Nocturne in B major
+resources.assets:771	no-text	Book cover illustration without letters
+resources.assets:831	text	MISSING; MILK
+resources.assets:848	text	POLICE
+resources.assets:878	no-text	Illegible signature-like scribble and strokes
+resources.assets:892	text	Camera 2
+resources.assets:907	text	unity
+resources.assets:943	digits-only	5606
+resources.assets:954	digits-only	16:01:35
+resources.assets:958	digits-only	6:56
+resources.assets:962	text	BIBLE
+resources.assets:989	symbol	Anarchy emblem
+resources.assets:1001	text	Car Wash; 24
+resources.assets:1011	text	Pharmacy
+resources.assets:1089	text	MOTEL
+resources.assets:1103	no-text	Door handle without inscription
+resources.assets:1189	text	MORTGAGE; DELAY OF PAYMENT
+resources.assets:1240	text	MARK WAR and advertising copy
+resources.assets:1285	text	PIZZA partially occluded
+resources.assets:1300	text	Alexander Borodin; quartet title
+resources.assets:1318	text	Back; Bottom; Front (texture placement labels)
+resources.assets:1332	no-text	Flag and architectural background without lettering
+resources.assets:1337	no-text	Document strokes and signature-like lines
+resources.assets:1376	text	EVERYDAY
+resources.assets:1399	no-text	Illustration and solid strokes
+resources.assets:1458	text	F. LATERZA
+resources.assets:1464	text	OCTOPUS; Eat. Drink. Repeat.
+resources.assets:1479	text	Frederic Chopin; Nocturne Oubliee
+resources.assets:1505	text	Partially visible burger restaurant name
+resources.assets:1506	text	The CINEMA; STRANGER THAN PARADISE; JIM JARMUSCH
+resources.assets:1549	text	F. LATERZA
+resources.assets:1551	text	Car Wash; 24
+resources.assets:1688	text	Esc
+resources.assets:1695	text	HALLOWEEN SALE
+resources.assets:1701	text	Frederic Chopin; Cello Sonata
+resources.assets:1714	text	MISSING; MILK
+resources.assets:1720	text	BIBLE
+resources.assets:1733	no-text	Illustrated documents represented by strokes
+resources.assets:1783	text	STOP; 4; 2
+resources.assets:1862	no-text	Folder labels represented by strokes
+resources.assets:1895	text	ANTIQUE
+resources.assets:1939	digits-only	16:01:35
+resources.assets:1981	text	Ludwig van Beethoven; String Quartet No. 6
+resources.assets:2004	no-text	Illustrated document strokes
+resources.assets:2019	no-text	Cover painting without legible lettering
+resources.assets:2025	text	STRANGER THAN PARADISE
+resources.assets:2044	text	Frederic Chopin; Nocturne in C minor
+resources.assets:2064	no-text	Book cover illustration
+resources.assets:2122	text	Majic Show (source spelling)
+resources.assets:2141	no-text	Illustrated document strokes
+resources.assets:2151	text-fragment	Partially cropped sign lettering above door
+resources.assets:2160	no-text	Bridge girders, not lettering
+resources.assets:2167	text	CONFIDENTIAL
+resources.assets:2186	text	MARK WAR and advertising copy
+resources.assets:2207	no-text	Empty red stamp outline and document strokes
+resources.assets:2254	text	Franz Liszt; Elegy No. 2
+resources.assets:2255	text	Franz Liszt; Elegy No. 1
+resources.assets:2265	text	F. LATERZA
+resources.assets:2276	pseudo-writing	Indecipherable handwritten zigzags; no readable phrase
+resources.assets:2281	text	Ludwig van Beethoven; Coriolan Overture
+resources.assets:2283	text	Franz Liszt; La Notte
+resources.assets:2299	text	MISSING PERSON
+resources.assets:2324	text-fragment	Cropped S from advertisement lettering
+resources.assets:2329	digits-only	5605
+resources.assets:2363	ambiguous	Cover shapes resemble East Asian writing; uncertain lettering
+resources.assets:2423	no-text	Blank maroon shop sign
+sharedassets0.assets:24	control-labels	Controller labels A/B/X/Y/L1 etc.; preserve exact control identities
+sharedassets0.assets:25	text	SWAT and controller labels
+sharedassets1.assets:4	text-fragment	Disassembled title letter geometry in atlas; requires reconstruction
+sharedassets17.assets:2	no-text	Comic page with blank speech boxes
+sharedassets17.assets:3	no-text	Comic page with blank speech boxes
+sharedassets17.assets:4	no-text	Comic page with blank speech boxes
+sharedassets17.assets:5	no-text	Comic page without lettering
+sharedassets17.assets:6	text	JACKASS
+sharedassets17.assets:7	no-text	Cover without lettering
+sharedassets17.assets:8	no-text	Comic page with blank speech boxes
+sharedassets8.assets:7	no-text	Document strokes and drawings
+sharedassets8.assets:9	text	LEADER

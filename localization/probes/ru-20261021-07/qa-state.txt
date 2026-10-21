@@ -1,0 +1,77 @@
+locale=RussianVNRevival
+scene=Map
+languageCount=9
+group=OtherOptions
+group=GraphicsOptions
+group=AudioOptions
+group=Options
+group=Menu
+label=ResourceTypesSwat; object=Title
+label=Back; object=Text
+label=SafeArea; object=Text
+label=CustomCursor; object=Item (1)
+label=SystemCursor; object=Item (0)
+label=Cursor; object=Text
+label=On; object=Item (1)
+label=Off; object=Item (0)
+label=Vibration; object=Text
+label=On; object=Item (1)
+label=Off; object=Item (0)
+label=Gamepad; object=Text
+label=Language; object=Text
+label=Others; object=Text
+label=Back; object=Text
+label=Apply; object=Text
+label=On; object=Item2
+label=Off; object=Item1
+label=AberrationEffect; object=Text
+label=Full; object=Item (2)
+label=Low; object=Item (1)
+label=Off; object=Item (0)
+label=Effects; object=Text
+label=Off; object=Item (0)
+label=AntiAliasing; object=Text
+label=On; object=Item2
+label=Off; object=Item1
+label=VSync; object=Text
+label=Resolution; object=Text
+label=Fullscreen; object=Item2
+label=Windowed; object=Item1
+label=Display; object=Text
+label=Graphics; object=Text
+label=Back; object=Text
+label=Max; object=Item (10)
+label=Off; object=Item (0)
+label=CutScenes; object=Text
+label=Max; object=Item (10)
+label=Off; object=Item (0)
+label=Music; object=Text
+label=Max; object=Item (10)
+label=Off; object=Item (0)
+label=SoundFx; object=Text
+label=Audio; object=Text
+label=Back; object=Text
+label=Others; object=Text
+label=Audio; object=Text
+label=Graphics; object=Text
+label=Options; object=Text
+label=Exit; object=Text
+label=MainMenu; object=Text
+label=Options; object=Text
+label=Resume; object=Text
+label=PauseMenuTitle; object=Text
+label=LabourUnion; object=Text
+label=Robespiere; object=Text
+label=EndTheDay; object=Text
+label=PoliceStation; object=Text
+label=Investigations; object=Text
+label=MafiaMansion; object=Text
+label=Songs; object=Text
+label=Calls; object=Text
+label=SandsRancho; object=Text
+label=CityHall; object=Text
+label=Affairs; object=Text
+label=AtticusCorp; object=Text
+label=Deputy; object=Text
+label=Church; object=Text
+label=Messages; object=Text

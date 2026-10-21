@@ -1,0 +1,19 @@
+{
+  "sourcePatterns": [
+    "cash\\s*out",
+    "pre-?order",
+    "(song|vinyls).*will be available"
+  ],
+  "contextIds": [
+    "PokerLostMessage",
+    "SandboxPokerQuitMessage",
+    "BuyConfirmationMessage"
+  ],
+  "runtimeFiles": [
+    "CatalogItem.cs",
+    "Vinyl.cs",
+    "PokerGameManager.cs",
+    "PokerPlayerControls.cs"
+  ],
+  "mandatoryCatalog": "localization/review/mandatory-regressions.json"
+}

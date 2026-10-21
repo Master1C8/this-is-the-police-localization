@@ -1,0 +1,41 @@
+{
+  "assetPathId": 39292,
+  "data": {
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+      "m_FileID": 16777216,
+      "m_PathID": 16777216000
+    },
+    "m_Name": "VinylCatalogDatabase",
+    "Items": [
+      {
+        "Id": "ISSUE0001",
+        "Day": 7
+      },
+      {
+        "Id": "ISSUE0002",
+        "Day": 17
+      },
+      {
+        "Id": "ISSUE0003",
+        "Day": 31
+      },
+      {
+        "Id": "ISSUE0004",
+        "Day": 80
+      },
+      {
+        "Id": "ISSUE0005",
+        "Day": 150
+      },
+      {
+        "Id": "ISSUE0006",
+        "Day": 170
+      }
+    ]
+  }
+}

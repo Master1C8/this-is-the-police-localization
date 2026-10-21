@@ -1,0 +1,877 @@
+{
+  "assemblySha256": "cea2625276f2503b77c0b2d620f284288c3dce6d54726f8b38c184c3a81171b6",
+  "files": [
+    {
+      "path": "review/ui-code/AbsentEmployeeWindow.cs",
+      "sha256": "a0b36c4a6042b4ee2e8f25bb11cf81d72c979863e74eaeaa725ac2746d7fb65a"
+    },
+    {
+      "path": "review/ui-code/AffairsWindowMafiaButton.cs",
+      "sha256": "7acf3975c2ab1579e06ccafe245ac65cad4968de77d15e16acd2a95cf76286c3"
+    },
+    {
+      "path": "review/ui-code/ArrestDispatchWindow.cs",
+      "sha256": "ef90d2191b49dd98be6b39589c994fab879a7c71dee1f4aeab48d6f33417c65c"
+    },
+    {
+      "path": "review/ui-code/AssaultUnitDescriptionWindow.cs",
+      "sha256": "0646d36b0c15d19f742f4c880c79790ca1160beb437fc431457171b58eeb6d0e"
+    },
+    {
+      "path": "review/ui-code/Assignment.cs",
+      "sha256": "dfeec1d4cd75d7aeb38a5db61fccd8c84860b824c155045184ad1d8bd6a6f02e"
+    },
+    {
+      "path": "review/ui-code/AtticusMission.cs",
+      "sha256": "11bdd1b2611271cac3a2b77c93f2645992adf5199b94c2ef6ff8c73497860778"
+    },
+    {
+      "path": "review/ui-code/AtticusMissionDispatchWindow.cs",
+      "sha256": "587da61ef1f6174ce05a5e8b1d806b8544b9c154d8c10ac281beb2d75ae27aa8"
+    },
+    {
+      "path": "review/ui-code/AtticusServiceCard.cs",
+      "sha256": "32946f0aefc753404831f12a09bed672076d903f7d2aebda58e0a8cd96cc2580"
+    },
+    {
+      "path": "review/ui-code/AtticusServicesExtensions.cs",
+      "sha256": "7c5c51c9177ca1dc3eb407db8513934f24e55dda4704476f6e80258d4c0e499d"
+    },
+    {
+      "path": "review/ui-code/BacklogDayItem.cs",
+      "sha256": "e665923e5f9d497aef7331fdeeaf8ac446bba4d29cbab30b9aa98749d0c56c24"
+    },
+    {
+      "path": "review/ui-code/BacklogMessageItem.cs",
+      "sha256": "83af850743d9c9daf67b0f58053231595382da46e02f75f3a0cbb1e4a21cefca"
+    },
+    {
+      "path": "review/ui-code/BadgesWindow.cs",
+      "sha256": "70bf5abc77d8ccde76c0962d97052582dbad94ffc78246ed4fee07295a7373b2"
+    },
+    {
+      "path": "review/ui-code/BuildInfo.cs",
+      "sha256": "a5acc797f6a7d9103396995ec6e57f8abb9d8989927b967bbc08083d6da069e1"
+    },
+    {
+      "path": "review/ui-code/BuildVersionOverlay.cs",
+      "sha256": "420eed838c1d706c12f31d8e2fd9e01bd0c7bab95b38ab41f455cb2703d57d44"
+    },
+    {
+      "path": "review/ui-code/CDOnPlayer.cs",
+      "sha256": "c9a2dfde6b727c62c55be37fa2823995bced72594f44e5dc87d29fe72887b739"
+    },
+    {
+      "path": "review/ui-code/CDPlayer.cs",
+      "sha256": "58080787a417357c2ec9d1d1b75dd3e904669aecb5b5759076af25c450879b69"
+    },
+    {
+      "path": "review/ui-code/CalendarDayButton.cs",
+      "sha256": "2f3309cb89324d213fc462b4010d4f79578dda5f43d3e3a770c7dcb0c197606c"
+    },
+    {
+      "path": "review/ui-code/CallListItem.cs",
+      "sha256": "86cada018bbedf26ae1ad8207625f8ba6a5957da05da1ae96fe796309223d0b2"
+    },
+    {
+      "path": "review/ui-code/CandidateCard.cs",
+      "sha256": "2469369c7c1ec268e8cb1ac0d8a79d1759604af13a0677a33ba538e9e844c084"
+    },
+    {
+      "path": "review/ui-code/CardList.cs",
+      "sha256": "946a676ea7ccd42db320330bb0e730e38ef442d05a7c82e18def97fd42348723"
+    },
+    {
+      "path": "review/ui-code/CaseClosedWindow.cs",
+      "sha256": "24feb9384b4e3dd9d892e4ced9be0ecb167d6529325294d6381716fc4f0632ad"
+    },
+    {
+      "path": "review/ui-code/CassetteBox.cs",
+      "sha256": "43060214e83f744215b5e8dd8fc8a01e0af110d276152be00c708c32899997ca"
+    },
+    {
+      "path": "review/ui-code/CassetteCoverWindowItem.cs",
+      "sha256": "bd2104b653c1e29d726a5af61b184cc8bd764bac109558cdb38cb187371fcaa9"
+    },
+    {
+      "path": "review/ui-code/CassetteTape.cs",
+      "sha256": "adde4b0126fd3b4eed03ff7d8d64a19e7535bf12c7e3ff4f15b4659db321eacf"
+    },
+    {
+      "path": "review/ui-code/CatalogCover.cs",
+      "sha256": "32ca653f508f7a83f7ce3d7260bb6eda64be9f5d4fea505f21d5099b6d112d41"
+    },
+    {
+      "path": "review/ui-code/CatalogItem.cs",
+      "sha256": "b15b746a7cfe38a8be95408971f57e84396a9534b9239f432e5279f753765378"
+    },
+    {
+      "path": "review/ui-code/CatalogItemList.cs",
+      "sha256": "095aabc7dd20fb17e7ec303fdade1a600a543bb52d97f9935702568b1a218900"
+    },
+    {
+      "path": "review/ui-code/ChurchMission.cs",
+      "sha256": "08961a454873e4d9f3b9292c9c157348003fac1beabe6a22e0e87eb844714961"
+    },
+    {
+      "path": "review/ui-code/ChurchMissionDispatchWindow.cs",
+      "sha256": "b39eff0949b72be8d0fffb684e40098d1fdeac11728a378ad65f5d2f0cc92eb5"
+    },
+    {
+      "path": "review/ui-code/ChurchServiceCard.cs",
+      "sha256": "30969412681f29a4e3e0a7c1f1a6ac7b8ab472b801686c849f97d615e7931926"
+    },
+    {
+      "path": "review/ui-code/ChurchServicesExtensions.cs",
+      "sha256": "8dbda295f02508931e073bd054ea3805d1963efc98cb2984fe72512e6fa6e200"
+    },
+    {
+      "path": "review/ui-code/CityHallRequestCard.cs",
+      "sha256": "5145d7355d3c23438f399f93a2e7b8e41894e4af1700d7e411b5be7dd6e2c7be"
+    },
+    {
+      "path": "review/ui-code/CityHallRequestResultWindow.cs",
+      "sha256": "b7610349fdf32280b48d5b68d16d2c71f62615192d798c23a4dac88191f4c2c3"
+    },
+    {
+      "path": "review/ui-code/CityHallRequestTypes.cs",
+      "sha256": "c287b12d2aa4335480ed3c1992d122628be1c819b91c73b1423283375d00e4ac"
+    },
+    {
+      "path": "review/ui-code/CityHallRequestTypesExtenstions.cs",
+      "sha256": "69ce51659eb22e0d8673ba25c956b0d6e4550ddff33079c0c4999c4487449efd"
+    },
+    {
+      "path": "review/ui-code/CityHallRequestsWindow.cs",
+      "sha256": "5cc4f647470fc697e42e99a1bfa14b5df03ec9945ca6ece398e5f90fd7085969"
+    },
+    {
+      "path": "review/ui-code/ClearCacheButton.cs",
+      "sha256": "46b313f692dcdca5e89eec690965222cb5e72d7fb2aecb14d059418b5e15e692"
+    },
+    {
+      "path": "review/ui-code/ClimaxAssignment.cs",
+      "sha256": "19ac7187bea1577833eba96a4bd5bef3f8be79e5a7aadd6a95db794cffaa7a3b"
+    },
+    {
+      "path": "review/ui-code/ClimaxDispatchWindow.cs",
+      "sha256": "dfc4caf3d2714db2ce9896d86729256362602c404478b14122d0f2a40f236ee3"
+    },
+    {
+      "path": "review/ui-code/ClimaxLetterWindow.cs",
+      "sha256": "93587d2047215459540e8fa77c84943041ae095fec02e3f1a65f1b810114738c"
+    },
+    {
+      "path": "review/ui-code/ClimaxNoteItem.cs",
+      "sha256": "660376f849309cf9455cf5f3a92ea4cff2d7a50f44857c3c312b12dde064a153"
+    },
+    {
+      "path": "review/ui-code/ClimaxNotesWindow.cs",
+      "sha256": "e2ce0c335841c77d20f062f933096abd49f3b1a4390cb5a4da8b3de79939c2f5"
+    },
+    {
+      "path": "review/ui-code/ComplaintWindow.cs",
+      "sha256": "f0528b26572b4d0e52b50298ec32b57a736b39ba60271a06c5b2c7b4bfa7ceda"
+    },
+    {
+      "path": "review/ui-code/ConfirmationMessage.cs",
+      "sha256": "07abeccac8cb1cac9376e6cc0f6ffaac155be600e3f6e13b47c08e322dbf69c5"
+    },
+    {
+      "path": "review/ui-code/ConfirmationWindow.cs",
+      "sha256": "1ad5d4ddace535d716c1ca56d0a38c82d11bc398527c8b6836d49a9ad1e1c5ec"
+    },
+    {
+      "path": "review/ui-code/ConfirmationWindowNonSingleton.cs",
+      "sha256": "e2fd2ed97205eb4978733b10e16dc53937c1e58d040d8bc5f927b14610d4c982"
+    },
+    {
+      "path": "review/ui-code/ConfirmationWithImageWindow.cs",
+      "sha256": "589df0fdf0438ad23afeb5e5570e6c67e457938587b3d9e7e2b6a0b5100e1511"
+    },
+    {
+      "path": "review/ui-code/CopSelectionCardList.cs",
+      "sha256": "98721b18f5c7e60ddcf24c706f9d4edf35b21e89efd53255fde46eb91e908695"
+    },
+    {
+      "path": "review/ui-code/CopSelectionWindow.cs",
+      "sha256": "67b4600d2b040ee70e9677e0e6fd67681225db089280535dd09eaa7c223f6936"
+    },
+    {
+      "path": "review/ui-code/CrimeDispatchWindow.cs",
+      "sha256": "8212863ab7823f07fc9a8f918cc3fd5336eb89fa1ebc75602cc00b92e09cb074"
+    },
+    {
+      "path": "review/ui-code/CrimeLootUI.cs",
+      "sha256": "c09345ff9affa7222f527ba31d8cb5352e8b1d1040340fcdf9649b95a0026569"
+    },
+    {
+      "path": "review/ui-code/CrimeReportItem.cs",
+      "sha256": "0dacfbdbb4371f40cb152f7fd142306bda47ff7b24ee987f53cc91513790ab0e"
+    },
+    {
+      "path": "review/ui-code/CrimeReportWindow.cs",
+      "sha256": "039b2c2f858e3fe3634e60e07f989050975bb48cc90f97f30bb2d3d7346e7fe9"
+    },
+    {
+      "path": "review/ui-code/CrimeTrapDispatchWindow.cs",
+      "sha256": "3abfc83f0c1d9ef5c3e30270bc4a096b5073abf415871e26eaf40ce6579c068f"
+    },
+    {
+      "path": "review/ui-code/DayStartScreen.cs",
+      "sha256": "fd4d90ab78aea4fe073eb2048f9015a9b63db168bac2d960caba6d220970e233"
+    },
+    {
+      "path": "review/ui-code/DeadSoulMoneyAnimator.cs",
+      "sha256": "26e2e0edd6734922db1439e8c35f1f8dfd08094ae07490573efcd330541e0d3c"
+    },
+    {
+      "path": "review/ui-code/DeadSoulSalaryWindow.cs",
+      "sha256": "96b7075f0c6809423fbfea46f37d87894be7685bd02da62cbbfb12c2128ed289"
+    },
+    {
+      "path": "review/ui-code/DebugDayChanger.cs",
+      "sha256": "bb70c084026bcd25571a2d06216e041f785ee43ce5728f2fb6ce53541d7cad40"
+    },
+    {
+      "path": "review/ui-code/DebugItem.cs",
+      "sha256": "ba175878e7f30f14885989fcd5000f24f2f81b10b5d1103e33b0794329fa150e"
+    },
+    {
+      "path": "review/ui-code/DebugMissionInfo.cs",
+      "sha256": "f289dcaa1d76387a5067d85379f16a3926cfd749574b29667e7f87d3cfefa84e"
+    },
+    {
+      "path": "review/ui-code/DebugMoneyChanger.cs",
+      "sha256": "bb6c437a16d8a53b6dd88d34fdc657e5ca9b03e4cd2e950f3bade4629038eb8a"
+    },
+    {
+      "path": "review/ui-code/DeputyGenericTutorialWindow.cs",
+      "sha256": "e13f46e428dfcdba7d1e2993b3f2cdc47d92c4c6923e5e876c8a2366f89c363a"
+    },
+    {
+      "path": "review/ui-code/DeputyServiceCard.cs",
+      "sha256": "70fc10715312c3e176d3fe23a7f1d4120902efcae20db71ef61f8e7b3b3fb090"
+    },
+    {
+      "path": "review/ui-code/DeputyServicesExtensions.cs",
+      "sha256": "8df283b498698dc0953b44bf3ae4ef56251ec3f68dfd17e9d31acf4a46127eda"
+    },
+    {
+      "path": "review/ui-code/DeputyTutorialStartWindow.cs",
+      "sha256": "fe9ee01df402a7a280d96491b2dbb1b5edaf1bacec162c2cc6f2dd2650fa8f8c"
+    },
+    {
+      "path": "review/ui-code/DispatchWindow.cs",
+      "sha256": "776e4f1ddf4b7c4be4e96e8fa9f98ff36a08c3d23194c448d32ec9d73de0a8e6"
+    },
+    {
+      "path": "review/ui-code/DispatchWindowSingletone.cs",
+      "sha256": "f8f192f16197691e0c087e4a1b7a6e741775d11b3778a47d6ebef1e6d99a53cf"
+    },
+    {
+      "path": "review/ui-code/DrBoydGameScreen.cs",
+      "sha256": "ebf446cd13bbb0d68df681248ea4bba0a337b106e78ac4c7fae34bfe668865b4"
+    },
+    {
+      "path": "review/ui-code/EmployeeCard.cs",
+      "sha256": "16abb691437a204bf23fc37a0b1ae953aef30e590d32fbd3888e42ae3eb395b2"
+    },
+    {
+      "path": "review/ui-code/EmployeeCardPoliceStation.cs",
+      "sha256": "bac4668a078d8c138d4864abbd74c311d25f062e6d01a3ce2fdcd68137ec467b"
+    },
+    {
+      "path": "review/ui-code/EmployeeDiedWindow.cs",
+      "sha256": "4387e3f7046af26620df7a0f53eb0cfde7bd15659f6b90455ccafb4b5fb036eb"
+    },
+    {
+      "path": "review/ui-code/EmployeeInfoWindow.cs",
+      "sha256": "fedde4ec57d17f9d9d90e77292b7c3b0d14dacb489d5949b098b208b89fdbdbc"
+    },
+    {
+      "path": "review/ui-code/EmployeeSlotPenaltyWindow.cs",
+      "sha256": "72dbe9e27c8821f4a8e9027a9547def81bf8f02ed568db6ea454412ca967689f"
+    },
+    {
+      "path": "review/ui-code/EmployeeTutorialWindow.cs",
+      "sha256": "3de2873a7394b98aa1e3b95dca8a54d627b10f37051b8f143151e13b61e5089f"
+    },
+    {
+      "path": "review/ui-code/EmployeeUnderInvestigationWindow.cs",
+      "sha256": "6b00a200ac6b44078c88176ca0f2fb651f7988a5fc25ae369907482b91db15ef"
+    },
+    {
+      "path": "review/ui-code/FirstGangMemberCaughtWindow.cs",
+      "sha256": "e5f02cc01843c7043ffe9e416908c8016bcb301f3da7b0f944ffccf5e1c538cc"
+    },
+    {
+      "path": "review/ui-code/FullScreenMessageWindow.cs",
+      "sha256": "a8ee3336353e629e7f0614ae295d27522653d082d7285166ccfdc66e66b8acf2"
+    },
+    {
+      "path": "review/ui-code/GameLevelManager.cs",
+      "sha256": "f9ee92ba6fc27ca4b7f8321c49f8ea36a073c674ef0fb79b8b1368f67dbdb057"
+    },
+    {
+      "path": "review/ui-code/GameOverWindow.cs",
+      "sha256": "3a94a4b7869517280e890534edec57a62e04b93258f8b0698045752aa334fd74"
+    },
+    {
+      "path": "review/ui-code/GangCard.cs",
+      "sha256": "3145bef83c93a710ed5f3dfab2cf6c06d4e73e74071ddfa90405b3860d4057a4"
+    },
+    {
+      "path": "review/ui-code/GangEliminatedWindow.cs",
+      "sha256": "a5f1718a4e13f99d74904c8eec13c9b8ab6f5264021d9b2bcb709c6f4ef6b437"
+    },
+    {
+      "path": "review/ui-code/GangFrame.cs",
+      "sha256": "4b4bf71effd883f2eec541eec0fdf3857d83003b165b3c8fe2c5adff9dd3379a"
+    },
+    {
+      "path": "review/ui-code/GangInterrogationAnswerItem.cs",
+      "sha256": "9a7a100efd49134acec800c5359b96dc7e0d4ae2b689c7b4ead553e831e12f23"
+    },
+    {
+      "path": "review/ui-code/GangInterrogationButton.cs",
+      "sha256": "f5742e8a764db7dee864dda76aa77148a3646f3a486ad3e2ed7331365bfe693d"
+    },
+    {
+      "path": "review/ui-code/GangInterrogationDossier.cs",
+      "sha256": "4b33c173da5fc25cce23bd31be0984c715566ad18077f2a10b5e2aa6cc660858"
+    },
+    {
+      "path": "review/ui-code/GangInterrogationMessageWindow.cs",
+      "sha256": "2d525ab7f77a01d350e7afc45ac327e0a44be6f30a199162b06fe18bf48f8558"
+    },
+    {
+      "path": "review/ui-code/GangMember.cs",
+      "sha256": "f2b8ab1b4ac4c7e95e789b024181628a5abe87c94fb01ab02061eeddf612c13d"
+    },
+    {
+      "path": "review/ui-code/GangMemberArrestRewardWindow.cs",
+      "sha256": "428f3cd33f710ef3de0c736452068a525f7d30dad9bcdbf262f250c6ee7e1e6e"
+    },
+    {
+      "path": "review/ui-code/GangScreen.cs",
+      "sha256": "9d6ed8178a7f1c0412f7e789605150fad1d86176df909cca6f1aaca8159d901c"
+    },
+    {
+      "path": "review/ui-code/GangTortureTypes.cs",
+      "sha256": "68f923242e3ab597a66ae5a7cce17633f93e378468813aa68c3e112301a7b746"
+    },
+    {
+      "path": "review/ui-code/GangTortureTypesExtensions.cs",
+      "sha256": "b13125d5f8f10236f359010e1ba617263e243050b67ea1b653499621e9454933"
+    },
+    {
+      "path": "review/ui-code/GenericMessageWindow.cs",
+      "sha256": "28bec1d297f9deae9e2198b02be8646af453d8b91d1b2215b4a83efe496c7a16"
+    },
+    {
+      "path": "review/ui-code/GenericMessageWithPortraitWindow.cs",
+      "sha256": "049bcba69bea73b8a0a042443edacbf0d2dd001e8083c6ed61517038ecc1a014"
+    },
+    {
+      "path": "review/ui-code/GenericTutorialSingletonWindow.cs",
+      "sha256": "141d01e7cff0adfaf9f366e1b3e55e5ad3d6f62128faf1e9cd62822e4d8bf981"
+    },
+    {
+      "path": "review/ui-code/GenericTutorialWindow.cs",
+      "sha256": "b7f36c81b30775e4eacabb23a1551a5a7c3ec2123d0bc58a6384cd1fdcb1c03f"
+    },
+    {
+      "path": "review/ui-code/HearingAnswerButton.cs",
+      "sha256": "a75e9fd33385f4809eb8e413cebc44bf4aca94ed30cd2f97cb12d1258d93612c"
+    },
+    {
+      "path": "review/ui-code/HearingScreen.cs",
+      "sha256": "78b55d42b2ba57dd60aeb230304344f7e1bc91e8e722ca0d8db8efd22e3c61bb"
+    },
+    {
+      "path": "review/ui-code/InfoPanel.cs",
+      "sha256": "eb887721c68c8ea28021a39a2cb830ed74f1029502213bf91ab36098adc157a3"
+    },
+    {
+      "path": "review/ui-code/InterrogationConfessionWindow.cs",
+      "sha256": "60359b13ab04862aebc6b33241ef5191303fd887ec2951afc8e4a2d9703ebfa7"
+    },
+    {
+      "path": "review/ui-code/IntroVideoTitles.cs",
+      "sha256": "b36aee225e528b2d23fce339b0723c4e99cb5bb2c874fed2f894b5e6df6e3e83"
+    },
+    {
+      "path": "review/ui-code/InvestigationArchiveCard.cs",
+      "sha256": "cc289f0ab0ebe19a9de5e162660a34628e36fb46acd0549bbf7ceaa003bdd072"
+    },
+    {
+      "path": "review/ui-code/InvestigationArrest.cs",
+      "sha256": "be02fbcd64fd2e28a89dd438950610db6744a570aa407fa39cb4df8bf813ce19"
+    },
+    {
+      "path": "review/ui-code/InvestigationCard.cs",
+      "sha256": "27fcf328cc9ed544245947d7c34a4e204905cd99a1056d1d7cebbfc4b3a7ec14"
+    },
+    {
+      "path": "review/ui-code/InvestigationDetectivesWindow.cs",
+      "sha256": "96e870f1fe08229eedc50ce0c1577c566ee0cdc1627f4099c823317a4224a4d7"
+    },
+    {
+      "path": "review/ui-code/InvestigationDispatchWindow.cs",
+      "sha256": "180322aaa6c8fcada36f890153d14593d8f131274b3d7444250575c166775cfd"
+    },
+    {
+      "path": "review/ui-code/InvestigationReportWindow.cs",
+      "sha256": "b3a1396fd88a649b312627c07c81b327c8e0c4bd2b82c1de0f903f347aaca28b"
+    },
+    {
+      "path": "review/ui-code/InvestigationScreen.cs",
+      "sha256": "8c8afe26bda7da5a9244e00607d3449745ea6507df7683af5d28b7ddb7d5fcc2"
+    },
+    {
+      "path": "review/ui-code/InvestigationTrapDispatchWindow.cs",
+      "sha256": "0a8fafb6a7f230f534dd1a1e87e6966109b2915726fc3c5748147aafa013ba2f"
+    },
+    {
+      "path": "review/ui-code/LabourMarketTab.cs",
+      "sha256": "a0ea3348d3977b3e5298027b4958dac12e8b3c59f1c32ffe9057dfbeebc55453"
+    },
+    {
+      "path": "review/ui-code/LabourMarketTabNotification.cs",
+      "sha256": "8e8e1be57ff3c6984b6f5b06b71afb9a35ccf9273811ffd098ec04a60bac0a87"
+    },
+    {
+      "path": "review/ui-code/LabourUnionMission.cs",
+      "sha256": "69370bf98640a982995bc2184b2eddffdf8c71b4a008bc3c61c8b88904f9c9e8"
+    },
+    {
+      "path": "review/ui-code/LabourUnionMissionDispatchWindow.cs",
+      "sha256": "a58b34d1af827f402288f6be9fc6ac15effce106e28a6d3107b4f9d28207949c"
+    },
+    {
+      "path": "review/ui-code/LabourUnionServiceCard.cs",
+      "sha256": "aff60146f2be4bacb971eb6430aa01471beb39fceeea2c931e5f91018d069974"
+    },
+    {
+      "path": "review/ui-code/LabourUnionServicesExtensions.cs",
+      "sha256": "5207b464a9ea051ce71d867eca79db8d6ee555a5f66644c9d5237b08f4aea783"
+    },
+    {
+      "path": "review/ui-code/LoadGameWindow.cs",
+      "sha256": "ae4aad7e5d761ba8a5d0fb1319ff84b68a4f871ee228e7ab2621e24a541108c3"
+    },
+    {
+      "path": "review/ui-code/Location.cs",
+      "sha256": "beea54b2f350e5bfd16d97274fb53f3e1056976dca525c0984541b5bfaab55a4"
+    },
+    {
+      "path": "review/ui-code/LootSoldWindow.cs",
+      "sha256": "ce3dfe418dfc9609a1f624d0937ab7332fee55b376c3445581f79a7b7354ed3f"
+    },
+    {
+      "path": "review/ui-code/MafiaServiceCard.cs",
+      "sha256": "23cf1a76ea3667647a0bac0bc0f67d494b962752cc97b8ec6a95c14cc83be103"
+    },
+    {
+      "path": "review/ui-code/MafiaServicesExtensions.cs",
+      "sha256": "c1e250efd950aec2e26ffc733cd7c9131d0c10037e389297e4d46dcfb4309031"
+    },
+    {
+      "path": "review/ui-code/MafiaServicesWindow.cs",
+      "sha256": "80ac9d26ed4851506fc718509372904ebe34c334c58703bcef25fb2e6f3636e0"
+    },
+    {
+      "path": "review/ui-code/MafiaWarsAssignment.cs",
+      "sha256": "d70df7599ede47902da7ddf21b01a5e586477312d6403443d9f0852dd7337177"
+    },
+    {
+      "path": "review/ui-code/MafiaWarsDispatchWindow.cs",
+      "sha256": "7cf1fc0aa98860d31c67c5a1f3e07c9ca7cb9b3dee9e0b7d99b947e5eaaa4283"
+    },
+    {
+      "path": "review/ui-code/MafiaWarsScreen.cs",
+      "sha256": "a1079906e3f4c080f32a5f6a8e5f8554984518f80d6175cfe49ef21df0da0bc8"
+    },
+    {
+      "path": "review/ui-code/MapPin.cs",
+      "sha256": "99c9e710a4811db9d9ca195dfe5b2d59565ebab6582f04a108a81732361f4a8e"
+    },
+    {
+      "path": "review/ui-code/MessageListItem.cs",
+      "sha256": "f38e702c587ca9b77ecded942a705ba73ae0282b684975a034dcdba124e2e5ed"
+    },
+    {
+      "path": "review/ui-code/MoneyRecievedWindow.cs",
+      "sha256": "24058ebbbd2f08b5a99fc0d4fe6c45922a64e5923599bccc03e7df65b59efb93"
+    },
+    {
+      "path": "review/ui-code/MusicRoomTutorial.cs",
+      "sha256": "8a888e86f6a587634e1d7e676adfde4f3ae02af6c53d7cdbf6ce31bc74e544f5"
+    },
+    {
+      "path": "review/ui-code/Newspaper.cs",
+      "sha256": "59ea6957bc4e84c58d68ca62f6566e4dff98bc0b79d637759b14f23c06645f76"
+    },
+    {
+      "path": "review/ui-code/NewspaperManager.cs",
+      "sha256": "1781ec95a725e638119d54868d9b603d01d14fb3398b00daa60d88e7a7f978c9"
+    },
+    {
+      "path": "review/ui-code/NextShiftToggle.cs",
+      "sha256": "037241a8962d087fb6435d2c09acac9826b075bd9371a52079aca6b38d2baa8e"
+    },
+    {
+      "path": "review/ui-code/OptionsList.cs",
+      "sha256": "73216a3d3cc2c584e47fd7ae8a848616b0ce4884d6a5b5816b3ee5e13fa11a29"
+    },
+    {
+      "path": "review/ui-code/OptionsListItem.cs",
+      "sha256": "1e3130782f973cde20ad5c34b56f22b44efa3ab56f0ce33047ae29f1e58d14ce"
+    },
+    {
+      "path": "review/ui-code/OptionsManager.cs",
+      "sha256": "352158c46ff403f8af88e446faed1408c731c2a7bcea58a755de301cf34c0983"
+    },
+    {
+      "path": "review/ui-code/PCAnswerButton.cs",
+      "sha256": "0ddef4f42fb733387d62220432cf851404ed51a23f5fff917ee2e69e9cf62d06"
+    },
+    {
+      "path": "review/ui-code/PS4UserInfo.cs",
+      "sha256": "56c80b9ba5a86ca16166a4a7377c3d31d40655f6345dd44df6d80fa38c2e3efb"
+    },
+    {
+      "path": "review/ui-code/PokerAIPlayers.cs",
+      "sha256": "1e0290343c8ad61a7c7c0b08d267f76412036b59a27f72ea8432a05f9823bc03"
+    },
+    {
+      "path": "review/ui-code/PokerBetControls.cs",
+      "sha256": "b0a0b2c3f0328db2ddd16a7dfac36a86c4a8a4af32b479ce7a929ac634dd277f"
+    },
+    {
+      "path": "review/ui-code/PokerGameManager.cs",
+      "sha256": "848f043ebdad4c4571c39b4b5d82b30eb290917207c6e12bfeda97e6d54d7bae"
+    },
+    {
+      "path": "review/ui-code/PokerHandTypes.cs",
+      "sha256": "f40ab3221177aaf2a607cddc28d79e911baacf90ccd9839aacd74f1a50e50938"
+    },
+    {
+      "path": "review/ui-code/PokerHandTypesExtensions.cs",
+      "sha256": "93d3107fc987baaa9baaedeb716de546c15704cb867d52841b3f4e2e262e8e44"
+    },
+    {
+      "path": "review/ui-code/PokerInvitationWindow.cs",
+      "sha256": "6f8453576df93453874c704ea26d5407065a87f5091b6e4f8a7048af0735c17c"
+    },
+    {
+      "path": "review/ui-code/PokerMiniCard.cs",
+      "sha256": "6a5a6077487c2a32e9a30ddf083075a2eff9665da6deb9e5907f10541d014f3d"
+    },
+    {
+      "path": "review/ui-code/PokerPlayer.cs",
+      "sha256": "5a66b353376d47de1d308b9fdf7bd286455f4034be904e18844cc495462fee27"
+    },
+    {
+      "path": "review/ui-code/PokerPlayerAI.cs",
+      "sha256": "3ebf134605fe28266e8ff9a78ada0c8fa14a95c9a3c5fcc4d13301042c2cb460"
+    },
+    {
+      "path": "review/ui-code/PokerPlayerControls.cs",
+      "sha256": "16cfde1273d6e8511abf22e296b23e2aa6ec8df2bdb02b647ec43d035d3c40a3"
+    },
+    {
+      "path": "review/ui-code/PokerPlayerHuman.cs",
+      "sha256": "80515c85eb7029180ca0c8ea217419443a43255fdef6f35c971dc20a4cc21fbf"
+    },
+    {
+      "path": "review/ui-code/PokerPlayerUIItem.cs",
+      "sha256": "e22d99be2b238732b963d06f805fa6c4f93d07fa7efafddfb75b0b86b365d6a5"
+    },
+    {
+      "path": "review/ui-code/PokerPotUIItem.cs",
+      "sha256": "06eeb4b5761145d138237bf7bc2ae735aa433ae0715962edae2afed4418c10ca"
+    },
+    {
+      "path": "review/ui-code/PoliceAcademyReportWindow.cs",
+      "sha256": "a429aa31a01b14051693b7057c2f2d52dc2773371b4f42df0665fc32d180e407"
+    },
+    {
+      "path": "review/ui-code/PoliceStationBuildingOnMap.cs",
+      "sha256": "0968841f6cce43ff30198fdf7318fc80a046cad9af5f2083f5bbe91d87b673d7"
+    },
+    {
+      "path": "review/ui-code/PoliceStationHireTutorial.cs",
+      "sha256": "6e16b539b398f21871751d6718aa5ff5c6b3576245f3455c71896e46b2cda1c8"
+    },
+    {
+      "path": "review/ui-code/PressConferenceScreen.cs",
+      "sha256": "b1ee41cb1250e7a0372bb0151a5fffe723832526083ed835fdf8b563a11c434f"
+    },
+    {
+      "path": "review/ui-code/ProfessionalismAnimation.cs",
+      "sha256": "7a0959c85d650b947a6f80939cb59dd4a8dab8438858205353b886c1bdb56a56"
+    },
+    {
+      "path": "review/ui-code/PromotionTutorialAnimation.cs",
+      "sha256": "f92c139b65c69e43fa529c6e61063c095c1bfb4e2d819fba4447e6fb825b946a"
+    },
+    {
+      "path": "review/ui-code/PromotionTutorialWindow.cs",
+      "sha256": "566970743f680801351880f0072763185f20cd87cb0bef7e6c06cae708bf53dd"
+    },
+    {
+      "path": "review/ui-code/PsychoTestButton.cs",
+      "sha256": "afc877ed0af259ce401238efbe40b13ea79047078bef7f1f4cc82bca37b75317"
+    },
+    {
+      "path": "review/ui-code/RGInvestigation.cs",
+      "sha256": "389f328cc2936ae9dddff5eb8993bfa8ed193effe6eb824b91925640a13c4b1c"
+    },
+    {
+      "path": "review/ui-code/ReasonToFireItem.cs",
+      "sha256": "990829449c4a7f98e28d31d43e1119324ae83b39f52c639d7d1212fad51dfefb"
+    },
+    {
+      "path": "review/ui-code/ReinforcementsDispatchWindow.cs",
+      "sha256": "b7d593a2816dd8eebec2ed57affc19715143e63352a8cfeeee9c22f2d01e58a1"
+    },
+    {
+      "path": "review/ui-code/RenameEmployeeWindow.cs",
+      "sha256": "dd720fc3cad00ad9fbc82085a23602f80c935685fbce7a720001f55009aa7d4d"
+    },
+    {
+      "path": "review/ui-code/Riot.cs",
+      "sha256": "af8fa4ddaeead83ca811c896da505e06235e88d74f68f8053d5a150d32c2303a"
+    },
+    {
+      "path": "review/ui-code/RiotDispatchWindow.cs",
+      "sha256": "e956095bf1205d75420a8b71f9009251db73879e79015c5d6b5d97a3f6a485ad"
+    },
+    {
+      "path": "review/ui-code/RiotTextQuestWindow.cs",
+      "sha256": "bd888a6c7cc55cf69683ac2c18f8bd6f676494c5e80aeb0d66cacfcbb03c082c"
+    },
+    {
+      "path": "review/ui-code/SandboxGame.cs",
+      "sha256": "d7cd7acccc7da4bd9d066e9655f0eb4bddf1ea2371f1e7c9274ceb9cba634a99"
+    },
+    {
+      "path": "review/ui-code/SandboxRankingItem.cs",
+      "sha256": "0aa07ffe6ee88384f47379aeb72ded56a1f390feba3bed9949a1fab7c8eb441a"
+    },
+    {
+      "path": "review/ui-code/SandboxRankingsWindow.cs",
+      "sha256": "a395b5d88d1d45fe70551489677832db43a05b2232ac3888c6ecb2a667604c8a"
+    },
+    {
+      "path": "review/ui-code/SandboxResultsWindow.cs",
+      "sha256": "5ebea4e5ec2f7768ee3ae83ef5fa2f625ec4c5163b18a4ccb0d89821e9b94c3e"
+    },
+    {
+      "path": "review/ui-code/SandboxStartScreen.cs",
+      "sha256": "5e6c0631bfa31cd9d7c5b89a44844c12cd83a05863c08c078b55cc8acc890f49"
+    },
+    {
+      "path": "review/ui-code/SandboxStartWindow.cs",
+      "sha256": "ec4d055e93c646843876a472232a6873c4b0dde67e1b60b75344fad537befbdf"
+    },
+    {
+      "path": "review/ui-code/SecretAccountWindow.cs",
+      "sha256": "a1c7adb14cccb61356e5c02c20e6ff822c48da493a4c12797e4874359adf942e"
+    },
+    {
+      "path": "review/ui-code/SendCopAssignment.cs",
+      "sha256": "98a54086aa7582fcec2206684d5bfe816cc0f30b7020dfc2caf7450573e64d69"
+    },
+    {
+      "path": "review/ui-code/SendCopDispatchWindow.cs",
+      "sha256": "06e95fdfc3edd56e73d9d15c06b5606e819348463f5199f494656e8c87dec423"
+    },
+    {
+      "path": "review/ui-code/SequenceSolvedWindow.cs",
+      "sha256": "9e37b5d32f861d8e1fcedcf62b14aa7ae043829fc6745326420030b6ce039c3d"
+    },
+    {
+      "path": "review/ui-code/SerialKillerCard.cs",
+      "sha256": "3e3e858d1930d661459da169a717d5991112f1c1d4954c6af8f72906fee061c4"
+    },
+    {
+      "path": "review/ui-code/SerialKillerCaseCard.cs",
+      "sha256": "a6aebb3f3f7d768dd3490858bda03f6e037b5c9213b6e5d6133438463596ecaa"
+    },
+    {
+      "path": "review/ui-code/SerialKillerDispatchWindow.cs",
+      "sha256": "bb4113f5d1c3c0ceade06e6c41538e7f72ca4cd142ed2317def372023b0be591"
+    },
+    {
+      "path": "review/ui-code/SerialKillerEvidenceReportWindow.cs",
+      "sha256": "c55dc0b58434f898bbd63baefec9a0034eeed12366f9915797d0f161857799c6"
+    },
+    {
+      "path": "review/ui-code/SerialKillerInvestigationScreen.cs",
+      "sha256": "26e0eb79e514725c4d2f4f729558d8cb5c1eb49e845da3df55a302f5f7088db6"
+    },
+    {
+      "path": "review/ui-code/SerialKillerLeftPage.cs",
+      "sha256": "8b7c0a750df0904b402261266ab90f481e0130a87a2bde413b2aa53018f00e94"
+    },
+    {
+      "path": "review/ui-code/SerialKillerMessageWindow.cs",
+      "sha256": "2694d62e4de7ed703c982f06b1fdb5106634b222fb9e9cf8da9475cd96969328"
+    },
+    {
+      "path": "review/ui-code/SerialKillerNotebookWindow.cs",
+      "sha256": "dbcd7a3e6dcb4e729e3fa709dfae94e7de07b7428721b2558e0006db35db8529"
+    },
+    {
+      "path": "review/ui-code/SerialKillerSwatMessage.cs",
+      "sha256": "5f227ac063749180372bb5d0950adb9d61aebe2bea6e72ec1d44eeaa0b4f95b1"
+    },
+    {
+      "path": "review/ui-code/ServiceCardBase.cs",
+      "sha256": "d7e63685cdbd5bd0a536854df9c957c8e17407d26d40d0993c8418245d9a72bd"
+    },
+    {
+      "path": "review/ui-code/ShiftLabel.cs",
+      "sha256": "8e87962b24ac40f629efa737ee3136aaa4f50df242360033b144ccd2eabb5e30"
+    },
+    {
+      "path": "review/ui-code/ShiftWindow.cs",
+      "sha256": "2261fb4f9a5c767e623f83dae0371d2588084f43514d73e20053ca3f5cdefe10"
+    },
+    {
+      "path": "review/ui-code/ShootingRange.cs",
+      "sha256": "07ce32766d1a844c185384426c8c3532c80162543264b62e801bdb6809b838c8"
+    },
+    {
+      "path": "review/ui-code/ShootingScore.cs",
+      "sha256": "d90d8759200462fd978218126aa4efa5a8cad02bb383ce4feb121ec176726712"
+    },
+    {
+      "path": "review/ui-code/ShootingTimer.cs",
+      "sha256": "a5f6993b26fa4613f466c9fe185ac5a5ba2d49822ecf8a549d0e2ac115bfaae7"
+    },
+    {
+      "path": "review/ui-code/ShoppingItemMessageWindow.cs",
+      "sha256": "2196fb8b199f46055927a671961fe32e0a3253c83a7d374eaf44739723901ab4"
+    },
+    {
+      "path": "review/ui-code/SideQuest.cs",
+      "sha256": "0f4b0283e8fce451279d3e169a2f32088632b814abad9060f2b43d3159239ed4"
+    },
+    {
+      "path": "review/ui-code/SideQuestDispatchWindow.cs",
+      "sha256": "beb9182dd336cfcc06034d159b2dd2be544a368d94baad5294538d71d23bb4d1"
+    },
+    {
+      "path": "review/ui-code/SideQuestReportWindow.cs",
+      "sha256": "c11098ddf5561b330e05a6c4c73028282d334a40c116727fcdb3d3af412db2a1"
+    },
+    {
+      "path": "review/ui-code/SmartAssCopsWindow.cs",
+      "sha256": "4063071b0efa3402c599e5c18fbe2bfe0204d0e3423c93bb210fbda82094c428"
+    },
+    {
+      "path": "review/ui-code/SpecialAssignmentReportWindow.cs",
+      "sha256": "33fb53f2f99f63c80d6435e23f9dc58e07aa431dc800ad637ddbc576287d1575"
+    },
+    {
+      "path": "review/ui-code/SpecialEvent.cs",
+      "sha256": "d23c6f9ce83f0aa6acaae03e2e4625fc157ec02bf58f3d1eb214a9cd2d4d65ed"
+    },
+    {
+      "path": "review/ui-code/SquadListItem.cs",
+      "sha256": "18fb14a2d1ff0b15aa7d50be7c60f1f2dcac87d6aa4a5591c4bc491faad58dc0"
+    },
+    {
+      "path": "review/ui-code/StaticInvestigation.cs",
+      "sha256": "7d25a464a147c879813d7effd1aaea2e943c119002fefe55ca054e06944d4d8f"
+    },
+    {
+      "path": "review/ui-code/StatsTab.cs",
+      "sha256": "00120f3f67c3df0da4e40fd793a9aea78e0eabb47e1fc8f2c63fb8e1c26a730c"
+    },
+    {
+      "path": "review/ui-code/StoryScene.cs",
+      "sha256": "ce8b935419b305c48ebae19119d92f9adce8a0894bde0ef1514d13acf6b22527"
+    },
+    {
+      "path": "review/ui-code/StoryTextField.cs",
+      "sha256": "29f23ea6b4f7025c82548a88bb0b078b6d0b3efbe1ab9ae0bc9bbf3536708301"
+    },
+    {
+      "path": "review/ui-code/SubtitlePlayer.cs",
+      "sha256": "9c6b92747504bef8df7505e03f3870b6df81bb6175ad1281cdf283cd21222729"
+    },
+    {
+      "path": "review/ui-code/SwatUpdateTypesExtensions.cs",
+      "sha256": "4f71d6af773a4cf9300f3ac4021549fb2a141ad36d21f1fb1a355fc39ef2d46d"
+    },
+    {
+      "path": "review/ui-code/SwatUpgradeItem.cs",
+      "sha256": "88546e7b68ddd16f5e91c3e126ef0a9edb1ad0b0d5141911aac690bf61cd7590"
+    },
+    {
+      "path": "review/ui-code/TextQuest.cs",
+      "sha256": "4d907a9e8db6c02b00a7fbf13032ec96a72ed0cac8eb373f0f0a117ce7269da1"
+    },
+    {
+      "path": "review/ui-code/TextQuestWindow.cs",
+      "sha256": "540c05ae55a1e75d0e58591c104032d81bf002b3c0fb6a4c935f66761adf9bf1"
+    },
+    {
+      "path": "review/ui-code/TortureButton.cs",
+      "sha256": "b2914e872490a7dd898597bca56cc70c71d116a55a7f9d57cf6aab4ae9400103"
+    },
+    {
+      "path": "review/ui-code/TortureOption.cs",
+      "sha256": "a8698d1440b2b33f01ff0b736d2976a7e9ffcbab9670148f5c2b0182d93ca8c3"
+    },
+    {
+      "path": "review/ui-code/TotemButton.cs",
+      "sha256": "d46e932734d56f7fc0f381ec97b4af01ca0585db0bae858d7e9cf1ba169b7fa7"
+    },
+    {
+      "path": "review/ui-code/TotemShopWindow.cs",
+      "sha256": "a02aa6c4b6fc85589b881e9b20410c1ac5adc571ad537a079c67eed75e8b3e59"
+    },
+    {
+      "path": "review/ui-code/UpdateDataButton.cs",
+      "sha256": "79ce6cadaec1c3d9970c675da47d5b33495c1757a482ddac9856fbc7ba1340a7"
+    },
+    {
+      "path": "review/ui-code/VersionNumberObject.cs",
+      "sha256": "8e6a22b663e1d45bb51d7bc4bae7c06da5c59958b8137f5c49c277fd7d35d65d"
+    },
+    {
+      "path": "review/ui-code/Vinyl.cs",
+      "sha256": "eb24d7e3d5ad8ee4670d7e386e3adff5dc22af8fc1726a72788558065819300f"
+    },
+    {
+      "path": "review/ui-code/VinylCoverWindowItem.cs",
+      "sha256": "fbdf9a61699ffb9a4376fbdbef139f34f4c00691f6b40e29e15821d2083a86ee"
+    },
+    {
+      "path": "review/ui-code/VinylOnPlayer.cs",
+      "sha256": "0f0860cd6e331580014f7cf84a000614ce9d8e3d31497a8f13256b60688b7469"
+    },
+    {
+      "path": "review/ui-code/VizorInfo.cs",
+      "sha256": "12b7cdcddaef40b04500c4bacb2a56c27c28fd3c79d22a94edab69f7f309293d"
+    },
+    {
+      "path": "review/ui-code/WCScore.cs",
+      "sha256": "86c88638f3a89863921421cb726e8f29d8db8e24aeb5a8b6fc8a4f993b15228d"
+    },
+    {
+      "path": "review/ui-code/WildCorruptionist.cs",
+      "sha256": "5fba65f1178bba6f5ded1c9b2eaef53a7f8f6276820a0fed521ca5ac455077b4"
+    },
+    {
+      "path": "review/ui-code/XboxOneUserInfoUI.cs",
+      "sha256": "d21c33dcb1e9a1aa6074732c62641c706ef62c27804a783340db7b64d7eace39"
+    }
+  ]
+}

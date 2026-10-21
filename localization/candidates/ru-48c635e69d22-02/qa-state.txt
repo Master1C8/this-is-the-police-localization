@@ -1,0 +1,6 @@
+locale=RussianVNRevival
+scene=DrBoyd
+mainMenuInitialized=True introPlaying=False startupPresent=False
+languageCount=9
+label=VNR_UI_level13_283_m_text; object=Text
+label=VNR_UI_level13_287_m_text; object=Text

@@ -1,0 +1,401 @@
+{
+  "assetPathId": 39284,
+  "data": {
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+      "m_FileID": 16777216,
+      "m_PathID": 5133828096
+    },
+    "m_Name": "SendCopAssignmentDatabase",
+    "Items": [
+      {
+        "Id": "SEND0001",
+        "Day": 29,
+        "Time": 17.16666603088379,
+        "From": 0,
+        "NumCops": 2,
+        "Penalty": -15
+      },
+      {
+        "Id": "SEND0002",
+        "Day": 14,
+        "Time": 10.5,
+        "From": 0,
+        "NumCops": 2,
+        "Penalty": -20
+      },
+      {
+        "Id": "SEND0003",
+        "Day": 5,
+        "Time": 14.166666984558105,
+        "From": 0,
+        "NumCops": 1,
+        "Penalty": -15
+      },
+      {
+        "Id": "SEND0004",
+        "Day": 7,
+        "Time": 12.0,
+        "From": 0,
+        "NumCops": 1,
+        "Penalty": -15
+      },
+      {
+        "Id": "SEND0005",
+        "Day": 21,
+        "Time": 16.33333396911621,
+        "From": 0,
+        "NumCops": 3,
+        "Penalty": -20
+      },
+      {
+        "Id": "SEND0006",
+        "Day": 156,
+        "Time": 11.333333015441895,
+        "From": 0,
+        "NumCops": 1,
+        "Penalty": -5
+      },
+      {
+        "Id": "SEND0007",
+        "Day": 168,
+        "Time": 12.0,
+        "From": 0,
+        "NumCops": 3,
+        "Penalty": -15
+      },
+      {
+        "Id": "SEND0008",
+        "Day": 157,
+        "Time": 11.333333015441895,
+        "From": 0,
+        "NumCops": 2,
+        "Penalty": -20
+      },
+      {
+        "Id": "SEND0009",
+        "Day": 166,
+        "Time": 17.0,
+        "From": 0,
+        "NumCops": 1,
+        "Penalty": -5
+      },
+      {
+        "Id": "SEND0010",
+        "Day": 60,
+        "Time": 14.166666984558105,
+        "From": 0,
+        "NumCops": 3,
+        "Penalty": -10
+      },
+      {
+        "Id": "SEND0011",
+        "Day": 92,
+        "Time": 11.166666984558105,
+        "From": 0,
+        "NumCops": 2,
+        "Penalty": -10
+      },
+      {
+        "Id": "SEND0012",
+        "Day": 85,
+        "Time": 16.16666603088379,
+        "From": 0,
+        "NumCops": 1,
+        "Penalty": -20
+      },
+      {
+        "Id": "SEND0013",
+        "Day": 75,
+        "Time": 8.5,
+        "From": 0,
+        "NumCops": 2,
+        "Penalty": -15
+      },
+      {
+        "Id": "SEND0014",
+        "Day": 102,
+        "Time": 12.5,
+        "From": 0,
+        "NumCops": 2,
+        "Penalty": -10
+      },
+      {
+        "Id": "SEND0015",
+        "Day": 64,
+        "Time": 15.166666984558105,
+        "From": 0,
+        "NumCops": 2,
+        "Penalty": -15
+      },
+      {
+        "Id": "SEND0016",
+        "Day": 165,
+        "Time": 23.0,
+        "From": 0,
+        "NumCops": 2,
+        "Penalty": -10
+      },
+      {
+        "Id": "SEND0017",
+        "Day": 176,
+        "Time": 26.0,
+        "From": 0,
+        "NumCops": 3,
+        "Penalty": -10
+      },
+      {
+        "Id": "SEND0018",
+        "Day": 175,
+        "Time": 23.08333396911621,
+        "From": 0,
+        "NumCops": 1,
+        "Penalty": -10
+      },
+      {
+        "Id": "SEND0019",
+        "Day": 158,
+        "Time": 25.25,
+        "From": 0,
+        "NumCops": 2,
+        "Penalty": -10
+      },
+      {
+        "Id": "SEND0020",
+        "Day": 170,
+        "Time": 26.0,
+        "From": 0,
+        "NumCops": 1,
+        "Penalty": -5
+      },
+      {
+        "Id": "SEND0021",
+        "Day": 161,
+        "Time": 23.0,
+        "From": 0,
+        "NumCops": 2,
+        "Penalty": -10
+      },
+      {
+        "Id": "SEND0022",
+        "Day": 169,
+        "Time": 30.66666603088379,
+        "From": 0,
+        "NumCops": 3,
+        "Penalty": -15
+      },
+      {
+        "Id": "SEND0023",
+        "Day": 167,
+        "Time": 22.08333396911621,
+        "From": 0,
+        "NumCops": 2,
+        "Penalty": -5
+      },
+      {
+        "Id": "SEND0024",
+        "Day": 160,
+        "Time": 22.33333396911621,
+        "From": 0,
+        "NumCops": 1,
+        "Penalty": -5
+      },
+      {
+        "Id": "SEND0025",
+        "Day": 177,
+        "Time": 29.0,
+        "From": 0,
+        "NumCops": 3,
+        "Penalty": -10
+      },
+      {
+        "Id": "SEND0026",
+        "Day": 171,
+        "Time": 17.0,
+        "From": 0,
+        "NumCops": 3,
+        "Penalty": -15
+      },
+      {
+        "Id": "SEND0027",
+        "Day": 178,
+        "Time": 12.0,
+        "From": 0,
+        "NumCops": 2,
+        "Penalty": -10
+      },
+      {
+        "Id": "SEND0028",
+        "Day": 159,
+        "Time": 11.166666984558105,
+        "From": 0,
+        "NumCops": 3,
+        "Penalty": -20
+      },
+      {
+        "Id": "SEND0029",
+        "Day": 172,
+        "Time": 12.0,
+        "From": 0,
+        "NumCops": 3,
+        "Penalty": -15
+      },
+      {
+        "Id": "SEND0030",
+        "Day": 174,
+        "Time": 14.5,
+        "From": 0,
+        "NumCops": 2,
+        "Penalty": -10
+      },
+      {
+        "Id": "SEND0031",
+        "Day": 173,
+        "Time": 18.08333396911621,
+        "From": 0,
+        "NumCops": 2,
+        "Penalty": -10
+      },
+      {
+        "Id": "SEND0032",
+        "Day": 162,
+        "Time": 12.0,
+        "From": 0,
+        "NumCops": 3,
+        "Penalty": -15
+      },
+      {
+        "Id": "SEND0033",
+        "Day": 163,
+        "Time": 18.5,
+        "From": 0,
+        "NumCops": 3,
+        "Penalty": -20
+      },
+      {
+        "Id": "SEND0034",
+        "Day": 164,
+        "Time": 13.5,
+        "From": 0,
+        "NumCops": 2,
+        "Penalty": -15
+      },
+      {
+        "Id": "SEND0035",
+        "Day": 6,
+        "Time": 17.25,
+        "From": 1,
+        "NumCops": 1,
+        "Penalty": -5
+      },
+      {
+        "Id": "SEND0036",
+        "Day": 10,
+        "Time": 10.666666984558105,
+        "From": 1,
+        "NumCops": 3,
+        "Penalty": -15
+      },
+      {
+        "Id": "SEND0037",
+        "Day": 9,
+        "Time": 21.16666603088379,
+        "From": 1,
+        "NumCops": 2,
+        "Penalty": -20
+      },
+      {
+        "Id": "SEND0038",
+        "Day": 11,
+        "Time": 13.333333015441895,
+        "From": 1,
+        "NumCops": 1,
+        "Penalty": -5
+      },
+      {
+        "Id": "SEND0039",
+        "Day": 62,
+        "Time": 20.5,
+        "From": 3,
+        "NumCops": 2,
+        "Penalty": -10
+      },
+      {
+        "Id": "SEND0040",
+        "Day": 88,
+        "Time": 17.16666603088379,
+        "From": 3,
+        "NumCops": 2,
+        "Penalty": -15
+      },
+      {
+        "Id": "SEND0041",
+        "Day": 71,
+        "Time": 15.333333015441895,
+        "From": 3,
+        "NumCops": 1,
+        "Penalty": -5
+      },
+      {
+        "Id": "SEND0042",
+        "Day": 79,
+        "Time": 13.166666984558105,
+        "From": 3,
+        "NumCops": 2,
+        "Penalty": -15
+      },
+      {
+        "Id": "SEND0043",
+        "Day": 97,
+        "Time": 15.666666984558105,
+        "From": 3,
+        "NumCops": 2,
+        "Penalty": -20
+      },
+      {
+        "Id": "SEND0044",
+        "Day": 105,
+        "Time": 19.33333396911621,
+        "From": 3,
+        "NumCops": 2,
+        "Penalty": -15
+      },
+      {
+        "Id": "SEND0045",
+        "Day": 78,
+        "Time": 8.416666984558105,
+        "From": 3,
+        "NumCops": 3,
+        "Penalty": -10
+      },
+      {
+        "Id": "SEND0046",
+        "Day": 68,
+        "Time": 8.5,
+        "From": 3,
+        "NumCops": 1,
+        "Penalty": -5
+      },
+      {
+        "Id": "SEND0047",
+        "Day": 96,
+        "Time": 20.0,
+        "From": 3,
+        "NumCops": 2,
+        "Penalty": -15
+      },
+      {
+        "Id": "SEND0048",
+        "Day": 90,
+        "Time": 20.25,
+        "From": 3,
+        "NumCops": 2,
+        "Penalty": -10
+      }
+    ]
+  }
+}

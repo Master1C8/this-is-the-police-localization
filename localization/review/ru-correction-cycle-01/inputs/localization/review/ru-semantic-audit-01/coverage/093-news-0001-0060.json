@@ -1,0 +1,125 @@
+{
+  "kind": "actual-source-target-semantic-read-receipt",
+  "reviewer": "assigned assistant; original author; not independent",
+  "auditManifestSha256": "5fbf56045003a449c1781ef51b34a369d580f8b8ffb24583a32c37ec8c0ec978",
+  "batch": "localization/ru/batches/093-news-0001-0060.jsonl",
+  "batchSha256": "41c0bca944ffc1742531f0fd4cbd17310fac858aeeababf509b6ef5f05e3c1bc",
+  "range": [
+    0,
+    59
+  ],
+  "reviewedFields": [
+    "complete English source",
+    "complete Russian target"
+  ],
+  "reviewedUids": [
+    "TextDatabase/07420",
+    "TextDatabase/07421",
+    "TextDatabase/07422",
+    "TextDatabase/07423",
+    "TextDatabase/07424",
+    "TextDatabase/07425",
+    "TextDatabase/07426",
+    "TextDatabase/07427",
+    "TextDatabase/07428",
+    "TextDatabase/07429",
+    "TextDatabase/07430",
+    "TextDatabase/07431",
+    "TextDatabase/07432",
+    "TextDatabase/07433",
+    "TextDatabase/07434",
+    "TextDatabase/07435",
+    "TextDatabase/07436",
+    "TextDatabase/07437",
+    "TextDatabase/07438",
+    "TextDatabase/07439",
+    "TextDatabase/07440",
+    "TextDatabase/07441",
+    "TextDatabase/07442",
+    "TextDatabase/07443",
+    "TextDatabase/07444",
+    "TextDatabase/07445",
+    "TextDatabase/07446",
+    "TextDatabase/07447",
+    "TextDatabase/07448",
+    "TextDatabase/07449",
+    "TextDatabase/07450",
+    "TextDatabase/07451",
+    "TextDatabase/07452",
+    "TextDatabase/07453",
+    "TextDatabase/07454",
+    "TextDatabase/07455",
+    "TextDatabase/07456",
+    "TextDatabase/07457",
+    "TextDatabase/07458",
+    "TextDatabase/07459",
+    "TextDatabase/07460",
+    "TextDatabase/07461",
+    "TextDatabase/07462",
+    "TextDatabase/07463",
+    "TextDatabase/07464",
+    "TextDatabase/07465",
+    "TextDatabase/07466",
+    "TextDatabase/07467",
+    "TextDatabase/07468",
+    "TextDatabase/07469",
+    "TextDatabase/07470",
+    "TextDatabase/07471",
+    "TextDatabase/07472",
+    "TextDatabase/07473",
+    "TextDatabase/07474",
+    "TextDatabase/07475",
+    "TextDatabase/07476",
+    "TextDatabase/07477",
+    "TextDatabase/07478",
+    "TextDatabase/07479"
+  ],
+  "fieldsRead": 60,
+  "findings": [
+    {
+      "id": "NEWS0015_TEXT",
+      "type": "unsupported-first-person-gender",
+      "reason": "All named English occurrences of Tomas Blaine were checked; none establishes sex/pronouns. Retired police officer is a generic role, not male proof. Avoid a gendered first-person verb in this quote.",
+      "uid": "TextDatabase/07434",
+      "observedTarget": "Полицейский Блейн объясняет: «Я думал, она смертница!»",
+      "proposedTarget": "Полицейский Блейн объясняет: «Мне казалось, она смертница!»",
+      "proposedReplacements": [
+        {
+          "before": "«Я думал, она смертница!»",
+          "after": "«Мне казалось, она смертница!»"
+        }
+      ],
+      "status": "queued; not applied"
+    },
+    {
+      "id": "NEWS0025_TEXT",
+      "type": "completed-election",
+      "reason": "Re-elected announces an achieved result; Russian pereizbiraetsya can read as an ongoing election. Preserve completed re-election without guessing Shea Broom gender.",
+      "uid": "TextDatabase/07444",
+      "observedTarget": "Шей Брум переизбирается на пост главного прокурора Фрибурга",
+      "proposedTarget": "Шей Брум остаётся главным прокурором Фрибурга по итогам перевыборов",
+      "proposedReplacements": [
+        {
+          "before": "Шей Брум переизбирается на пост главного прокурора Фрибурга",
+          "after": "Шей Брум остаётся главным прокурором Фрибурга по итогам перевыборов"
+        }
+      ],
+      "status": "queued; not applied"
+    }
+  ],
+  "reviewNotes": [
+    "All 60 complete headline pairs read in two untruncated views. Two findings: neutral first-person belief in Blaine quote; completed Shea Broom re-election. Financial sums, percentages, six restaurants, nephew role and planned demolition preserved.",
+    "All frozen English batch occurrences naming Tomas Blaine and Shea Broom were printed as bounded context: four Blaine source occurrences and three Broom occurrences. No direct Blaine pronoun established; no secondary reference entry found. Earlier PsychoTestMessageText target read as dependency, not additional coverage. Its generic role agreement differs from first-person quote agreement.",
+    "Political allegations and newspaper contradiction remain headlines, not established facts. News hidden-message mechanism remains unresolved under existing boundary receipt; this read proves headline semantics only, not puzzle correctness.",
+    "No existing Russian localization consulted. Target unchanged."
+  ],
+  "runtimeLayout": "not established by this read",
+  "coverageMeaning": "60 actual source-target reads; not whole-corpus acceptance",
+  "contextFollowups": [
+    {
+      "previousReceiptSha256": "64b6e813ceca17a67aa849e848af06c2b933e6d5056b09fdaecb9b401c17b6bc",
+      "evidence": "coverage/122-story-0756-0801.json, SCENE0791-0795",
+      "effect": "Broom female pronouns now explicit. Earlier neutral completed-election proposal remains valid. No extra coverage credited."
+    }
+  ]
+}

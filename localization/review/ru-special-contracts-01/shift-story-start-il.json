@@ -1,0 +1,603 @@
+{
+  "target": "body:ShiftWindow::DoStartupStoryScene",
+  "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "matches": [
+    {
+      "type": "ShiftWindow",
+      "method": "System.Void ShiftWindow::DoStartupStoryScene(System.Action)",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "newobj",
+          "operand": "System.Void ShiftWindow/\u003CDoStartupStoryScene\u003Ec__AnonStorey107::.ctor()"
+        },
+        {
+          "offset": 5,
+          "op": "stloc.1",
+          "operand": null
+        },
+        {
+          "offset": 6,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 7,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 8,
+          "op": "stfld",
+          "operand": "System.Action ShiftWindow/\u003CDoStartupStoryScene\u003Ec__AnonStorey107::callback"
+        },
+        {
+          "offset": 13,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 18,
+          "op": "callvirt",
+          "operand": "System.Boolean GameState::get_IsSandbox()"
+        },
+        {
+          "offset": 23,
+          "op": "brfalse",
+          "operand": "IL_0028: call GameState GameManager::get_State()"
+        },
+        {
+          "offset": 28,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 29,
+          "op": "ldfld",
+          "operand": "System.Action ShiftWindow/\u003CDoStartupStoryScene\u003Ec__AnonStorey107::callback"
+        },
+        {
+          "offset": 34,
+          "op": "callvirt",
+          "operand": "System.Void System.Action::Invoke()"
+        },
+        {
+          "offset": 39,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 40,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 45,
+          "op": "callvirt",
+          "operand": "System.Int32 GameState::get_Day()"
+        },
+        {
+          "offset": 50,
+          "op": "ldc.i4.2",
+          "operand": null
+        },
+        {
+          "offset": 51,
+          "op": "bne.un",
+          "operand": "IL_005a: call GameState GameManager::get_State()"
+        },
+        {
+          "offset": 56,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 57,
+          "op": "ldfld",
+          "operand": "System.Boolean ShiftWindow::IsShiftStart"
+        },
+        {
+          "offset": 62,
+          "op": "brfalse",
+          "operand": "IL_005a: call GameState GameManager::get_State()"
+        },
+        {
+          "offset": 67,
+          "op": "ldstr",
+          "operand": "S03-1"
+        },
+        {
+          "offset": 72,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 73,
+          "op": "ldftn",
+          "operand": "System.Void ShiftWindow/\u003CDoStartupStoryScene\u003Ec__AnonStorey107::\u003C\u003Em__18A(System.Int32)"
+        },
+        {
+          "offset": 79,
+          "op": "newobj",
+          "operand": "System.Void System.Action\u00601\u003CSystem.Int32\u003E::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 84,
+          "op": "call",
+          "operand": "System.Void StoryScenePlayer::PlayScene(System.String,System.Action\u00601\u003CSystem.Int32\u003E)"
+        },
+        {
+          "offset": 89,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 90,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 95,
+          "op": "callvirt",
+          "operand": "System.Int32 GameState::get_Day()"
+        },
+        {
+          "offset": 100,
+          "op": "ldc.i4.6",
+          "operand": null
+        },
+        {
+          "offset": 101,
+          "op": "bne.un",
+          "operand": "IL_00a8: call GameState GameManager::get_State()"
+        },
+        {
+          "offset": 106,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 107,
+          "op": "ldfld",
+          "operand": "System.Boolean ShiftWindow::IsShiftStart"
+        },
+        {
+          "offset": 112,
+          "op": "brfalse",
+          "operand": "IL_00a8: call GameState GameManager::get_State()"
+        },
+        {
+          "offset": 117,
+          "op": "ldstr",
+          "operand": "S06"
+        },
+        {
+          "offset": 122,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 123,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 128,
+          "op": "callvirt",
+          "operand": "Mafia GameState::get_Mafia()"
+        },
+        {
+          "offset": 133,
+          "op": "callvirt",
+          "operand": "System.Boolean Mafia::get_JackAcceptedToWorkForMafia()"
+        },
+        {
+          "offset": 138,
+          "op": "brtrue",
+          "operand": "IL_0095: ldloc.0"
+        },
+        {
+          "offset": 143,
+          "op": "ldstr",
+          "operand": "S07"
+        },
+        {
+          "offset": 148,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 149,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 150,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 151,
+          "op": "ldftn",
+          "operand": "System.Void ShiftWindow/\u003CDoStartupStoryScene\u003Ec__AnonStorey107::\u003C\u003Em__18B(System.Int32)"
+        },
+        {
+          "offset": 157,
+          "op": "newobj",
+          "operand": "System.Void System.Action\u00601\u003CSystem.Int32\u003E::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 162,
+          "op": "call",
+          "operand": "System.Void StoryScenePlayer::PlayScene(System.String,System.Action\u00601\u003CSystem.Int32\u003E)"
+        },
+        {
+          "offset": 167,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 168,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 173,
+          "op": "callvirt",
+          "operand": "System.Int32 GameState::get_Day()"
+        },
+        {
+          "offset": 178,
+          "op": "ldc.i4.s",
+          "operand": "62"
+        },
+        {
+          "offset": 180,
+          "op": "bne.un",
+          "operand": "IL_00db: call GameState GameManager::get_State()"
+        },
+        {
+          "offset": 185,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 186,
+          "op": "ldfld",
+          "operand": "System.Boolean ShiftWindow::IsShiftStart"
+        },
+        {
+          "offset": 191,
+          "op": "brfalse",
+          "operand": "IL_00db: call GameState GameManager::get_State()"
+        },
+        {
+          "offset": 196,
+          "op": "ldstr",
+          "operand": "S21"
+        },
+        {
+          "offset": 201,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 202,
+          "op": "ldftn",
+          "operand": "System.Void ShiftWindow/\u003CDoStartupStoryScene\u003Ec__AnonStorey107::\u003C\u003Em__18C(System.Int32)"
+        },
+        {
+          "offset": 208,
+          "op": "newobj",
+          "operand": "System.Void System.Action\u00601\u003CSystem.Int32\u003E::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 213,
+          "op": "call",
+          "operand": "System.Void StoryScenePlayer::PlayScene(System.String,System.Action\u00601\u003CSystem.Int32\u003E)"
+        },
+        {
+          "offset": 218,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 219,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 224,
+          "op": "callvirt",
+          "operand": "System.Int32 GameState::get_Day()"
+        },
+        {
+          "offset": 229,
+          "op": "ldc.i4.s",
+          "operand": "64"
+        },
+        {
+          "offset": 231,
+          "op": "bne.un",
+          "operand": "IL_010e: call GameState GameManager::get_State()"
+        },
+        {
+          "offset": 236,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 237,
+          "op": "ldfld",
+          "operand": "System.Boolean ShiftWindow::IsShiftStart"
+        },
+        {
+          "offset": 242,
+          "op": "brfalse",
+          "operand": "IL_010e: call GameState GameManager::get_State()"
+        },
+        {
+          "offset": 247,
+          "op": "ldstr",
+          "operand": "S22"
+        },
+        {
+          "offset": 252,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 253,
+          "op": "ldftn",
+          "operand": "System.Void ShiftWindow/\u003CDoStartupStoryScene\u003Ec__AnonStorey107::\u003C\u003Em__18D(System.Int32)"
+        },
+        {
+          "offset": 259,
+          "op": "newobj",
+          "operand": "System.Void System.Action\u00601\u003CSystem.Int32\u003E::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 264,
+          "op": "call",
+          "operand": "System.Void StoryScenePlayer::PlayScene(System.String,System.Action\u00601\u003CSystem.Int32\u003E)"
+        },
+        {
+          "offset": 269,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 270,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 275,
+          "op": "callvirt",
+          "operand": "System.Int32 GameState::get_Day()"
+        },
+        {
+          "offset": 280,
+          "op": "ldc.i4.s",
+          "operand": "84"
+        },
+        {
+          "offset": 282,
+          "op": "bne.un",
+          "operand": "IL_0141: call GameState GameManager::get_State()"
+        },
+        {
+          "offset": 287,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 288,
+          "op": "ldfld",
+          "operand": "System.Boolean ShiftWindow::IsShiftStart"
+        },
+        {
+          "offset": 293,
+          "op": "brfalse",
+          "operand": "IL_0141: call GameState GameManager::get_State()"
+        },
+        {
+          "offset": 298,
+          "op": "ldstr",
+          "operand": "S31"
+        },
+        {
+          "offset": 303,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 304,
+          "op": "ldftn",
+          "operand": "System.Void ShiftWindow/\u003CDoStartupStoryScene\u003Ec__AnonStorey107::\u003C\u003Em__18E(System.Int32)"
+        },
+        {
+          "offset": 310,
+          "op": "newobj",
+          "operand": "System.Void System.Action\u00601\u003CSystem.Int32\u003E::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 315,
+          "op": "call",
+          "operand": "System.Void StoryScenePlayer::PlayScene(System.String,System.Action\u00601\u003CSystem.Int32\u003E)"
+        },
+        {
+          "offset": 320,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 321,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 326,
+          "op": "callvirt",
+          "operand": "System.Int32 GameState::get_Day()"
+        },
+        {
+          "offset": 331,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 336,
+          "op": "ldfld",
+          "operand": "System.Int32 GameParametersDatabase::SecondBlackoutEndDay"
+        },
+        {
+          "offset": 341,
+          "op": "ldc.i4.2",
+          "operand": null
+        },
+        {
+          "offset": 342,
+          "op": "add",
+          "operand": null
+        },
+        {
+          "offset": 343,
+          "op": "bne.un",
+          "operand": "IL_017e: call GameState GameManager::get_State()"
+        },
+        {
+          "offset": 348,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 349,
+          "op": "ldfld",
+          "operand": "System.Boolean ShiftWindow::IsShiftStart"
+        },
+        {
+          "offset": 354,
+          "op": "brfalse",
+          "operand": "IL_017e: call GameState GameManager::get_State()"
+        },
+        {
+          "offset": 359,
+          "op": "ldstr",
+          "operand": "S39"
+        },
+        {
+          "offset": 364,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 365,
+          "op": "ldftn",
+          "operand": "System.Void ShiftWindow/\u003CDoStartupStoryScene\u003Ec__AnonStorey107::\u003C\u003Em__18F(System.Int32)"
+        },
+        {
+          "offset": 371,
+          "op": "newobj",
+          "operand": "System.Void System.Action\u00601\u003CSystem.Int32\u003E::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 376,
+          "op": "call",
+          "operand": "System.Void StoryScenePlayer::PlayScene(System.String,System.Action\u00601\u003CSystem.Int32\u003E)"
+        },
+        {
+          "offset": 381,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 382,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 387,
+          "op": "callvirt",
+          "operand": "System.Int32 GameState::get_Day()"
+        },
+        {
+          "offset": 392,
+          "op": "ldc.i4",
+          "operand": "170"
+        },
+        {
+          "offset": 397,
+          "op": "bne.un",
+          "operand": "IL_01b4: ldloc.1"
+        },
+        {
+          "offset": 402,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 403,
+          "op": "ldfld",
+          "operand": "System.Boolean ShiftWindow::IsShiftStart"
+        },
+        {
+          "offset": 408,
+          "op": "brfalse",
+          "operand": "IL_01b4: ldloc.1"
+        },
+        {
+          "offset": 413,
+          "op": "ldstr",
+          "operand": "S43"
+        },
+        {
+          "offset": 418,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 419,
+          "op": "ldftn",
+          "operand": "System.Void ShiftWindow/\u003CDoStartupStoryScene\u003Ec__AnonStorey107::\u003C\u003Em__190(System.Int32)"
+        },
+        {
+          "offset": 425,
+          "op": "newobj",
+          "operand": "System.Void System.Action\u00601\u003CSystem.Int32\u003E::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 430,
+          "op": "call",
+          "operand": "System.Void StoryScenePlayer::PlayScene(System.String,System.Action\u00601\u003CSystem.Int32\u003E)"
+        },
+        {
+          "offset": 435,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 436,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 437,
+          "op": "ldfld",
+          "operand": "System.Action ShiftWindow/\u003CDoStartupStoryScene\u003Ec__AnonStorey107::callback"
+        },
+        {
+          "offset": 442,
+          "op": "callvirt",
+          "operand": "System.Void System.Action::Invoke()"
+        },
+        {
+          "offset": 447,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    }
+  ]
+}

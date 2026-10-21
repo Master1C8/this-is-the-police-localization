@@ -1,0 +1,1515 @@
+{
+  "kind": "standard-source-glossary-layer1-author-self-review",
+  "sourceLocale": "en",
+  "intendedUse": "standard-localization",
+  "reviewer": "assigned root assistant; author self-review, not independent",
+  "sourceFile": "source/glossary.draft.json",
+  "sourceSha256": "f763ac1a3cc869a123464834b35687c1d3e1d23b37758eb98b7579b8043e28cd",
+  "masterRawSha256": "f763ac1a3cc869a123464834b35687c1d3e1d23b37758eb98b7579b8043e28cd",
+  "sourceEvidenceSha256": "e338822f21a4872a9c0c741a8d49b468bc6dbc08d0df0fde4146b157fcdcb91b",
+  "supplementalEvidenceSha256": "954c2ad2cc209cb15d70658040a2a905df3d4aecae36e7a08f2fe363a75e05da",
+  "reviewProtocol": {
+    "path": "/Users/antonkrutov/Desktop/SiteForMods/tools/codex-skills/shared/GLOSSARY-REVIEW.md",
+    "sha256": "5319d645d57ec7abc0c2b136d42ce4d2b14ce1e7f2e64a621bc64d62d63ef03a"
+  },
+  "dimensions": {
+    "fidelity": "Complete80 term/meaning read against pinned English text evidence, plus supplemental context for weak role/pronoun/mechanic links. Known unknown character strategy uses existing owner decision.",
+    "nativeEnglish": "Separate complete80 term/meaning read after evidence pass; checked grammar, concise definitions, natural phrasing, local terminology, cross-references and distinctions."
+  },
+  "reviewed": [
+    {
+      "id": "jack-boyd",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "d6ce311f77381288795ff8d25dbb4f05ec5b2498350d35274c3d506e2f86a605",
+      "evidence": [
+        {
+          "id": "SCENE0003_TEXT",
+          "sourceSha256": "4c2534d486c41ff0aca2d78b11aceed5f117b6a6210d741e60d67d383a3f13ef"
+        },
+        {
+          "id": "SCENE1400_TEXT",
+          "sourceSha256": "5aa50ea8e8071a71f47687e5075902ca16298269829059ee3d8bbf58ba3b93e0"
+        },
+        {
+          "id": "SCENE1402_TEXT",
+          "sourceSha256": "b3e09974290b474dde0a9ef59f84e7e528d958a5341a39ae64b4dd4446aa4bd5"
+        }
+      ]
+    },
+    {
+      "id": "stewart-rogers",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "fada41a61e935ce3dcb7b9d845018ca891c6f3d9ddd3c4506cd8e39c410c4421",
+      "evidence": [
+        {
+          "id": "SCENE0041_TEXT",
+          "sourceSha256": "b020dd8d84464b3ef7ee0e7218565c46134367985fa3d4646aa469d21107b772"
+        },
+        {
+          "id": "ClimaxCityHallSuccessMessage",
+          "sourceSha256": "e645dfea938b7d5be9932bf9603e366d5f27ab733b20701327a1efb079d59d6d"
+        }
+      ]
+    },
+    {
+      "id": "francis-kendrick",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "8b7149064934809e85da52c6eecabb9a899103c77e6dc8ce5979ffeb4339242a",
+      "evidence": [
+        {
+          "id": "SCENE0087_TEXT",
+          "sourceSha256": "bedb208b915d84996f510be4fcc593ee31bb701ca03e9dd12f27902a950169d5"
+        },
+        {
+          "id": "SCENE0094_TEXT",
+          "sourceSha256": "736afed6eb43fd13b405ef57925be9d4cbdac5942286774c097d0402aa85b070"
+        }
+      ]
+    },
+    {
+      "id": "christopher-sand",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "9d40638365dd38192dab40b4f872249cb5c3e9d19b1b2c78a64bc9fbe7ec69d9",
+      "evidence": [
+        {
+          "id": "OldMafiaBossName",
+          "sourceSha256": "24a1fb6d603951b274df25f7bd26f5c6f17b49b662da09cb4b07676142a8a8b3"
+        },
+        {
+          "id": "SCENE0117_TEXT",
+          "sourceSha256": "54df1586da9182bd10fd84238ccbc684e9df84197777cb77673066e357497292"
+        },
+        {
+          "id": "SCENE0403_TEXT",
+          "sourceSha256": "59c1042d77845de3ecf3a42c0d74a6bb073e062d64513b8bc73082bd1acbdc36"
+        },
+        {
+          "id": "GANG0006_MEMBER1",
+          "sourceSha256": "24a1fb6d603951b274df25f7bd26f5c6f17b49b662da09cb4b07676142a8a8b3"
+        }
+      ]
+    },
+    {
+      "id": "vicus-varga",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "aff937aa4225dc58d02c22f1f79e8373afde9de4ba75c497e09ece07816a5f7c",
+      "evidence": [
+        {
+          "id": "NewMafiaBossName",
+          "sourceSha256": "cd816308ccc685857731f344ee623576d29af40bf1d7d750c5c0bbf742029630"
+        },
+        {
+          "id": "SCENE0319_TEXT",
+          "sourceSha256": "aa1336f8fd8b90bb6b2a4f71625f2cad6062e47425251e688f1164caf653be53"
+        },
+        {
+          "id": "SCENE0320_TEXT",
+          "sourceSha256": "819587f2dad91e183c21bcc7a1a1f0d2b745ece5df785dd66cc517f4883451e1"
+        },
+        {
+          "id": "GANG0005_MEMBER1",
+          "sourceSha256": "cd816308ccc685857731f344ee623576d29af40bf1d7d750c5c0bbf742029630"
+        }
+      ]
+    },
+    {
+      "id": "laura-boyd",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "2d7f84a896ae388a83f0d8e87d61980ec1bb63713b20180e1cad88ace965143a",
+      "evidence": [
+        {
+          "id": "SCENE0136_TEXT",
+          "sourceSha256": "ea2bccebe6f7b8be107989b491f05bc71cb20eeb7b0034e9b5b60357c68acd4b"
+        },
+        {
+          "id": "SCENE0145_TEXT",
+          "sourceSha256": "7dc23edaec23befb68006c9e0c05ba7e0c6147edba8cfc67e439635a4ff4f74c"
+        }
+      ]
+    },
+    {
+      "id": "sally-markham",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "2af00ebafa37f77c781bcfb8a07cc4f876e9e682b0b370a95723e2238938ad57",
+      "evidence": [
+        {
+          "id": "SCENE0150_TEXT",
+          "sourceSha256": "b06fe4c782f2689796a5d85486488f08041833a72b12b5135f67a324174cfcb9"
+        },
+        {
+          "id": "SCENE0155_TEXT",
+          "sourceSha256": "065d36cf4701e21ab1bcf795753e6a8d1f2a5cf53845054ab85fe55b90279a4a"
+        },
+        {
+          "id": "SCENE0162_TEXT",
+          "sourceSha256": "61bf30ae7d2a9cc2ca5200dbf5061ed8ac3b17819d30a3221f561b27e50bed56"
+        },
+        {
+          "id": "SCENE0168_TEXT",
+          "sourceSha256": "48c997b18e90953a62a9f5294a92457eb17c20452eea54b0e20dfdbaf6b6497a"
+        }
+      ]
+    },
+    {
+      "id": "lana-berman",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "3438ad4715d2092510cfbcd00718cdc088680a567161997b18b843f6ca95b5e3",
+      "evidence": [
+        {
+          "id": "SCENE0788_TEXT",
+          "sourceSha256": "859674d2f7c8c521d127eca49f1ff9a06bce7f7488b6fda3f5e0a00676a34286"
+        },
+        {
+          "id": "SCENE0789_TEXT",
+          "sourceSha256": "41a0284ce88c222fbe17d6a55607656a0135be4b830bd25e4a951c20af54446e"
+        },
+        {
+          "id": "ClimaxCityHallSuccessMessage2",
+          "sourceSha256": "031949b3a8d584050c349e8ef7f70ddba082ae0cc400ba213d1855754194b9d3"
+        },
+        {
+          "id": "SCENE0773_TEXT",
+          "sourceSha256": "f79fde6b5cb1b73aec39cde765e71c813500f03896c2c85c9651f7867ff4ff4c"
+        },
+        {
+          "id": "SCENE0913_TEXT",
+          "sourceSha256": "c8de28e2f3f52c143d5d164cef8642a2519eb696434be5c1453ba8ba4a6e3d1c"
+        }
+      ]
+    },
+    {
+      "id": "troy-starr",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "e93ece105a529c2b26f3c12278e020e06aa9b4d4490ca431c5c14628b3d73ed5",
+      "evidence": [
+        {
+          "id": "SCENE0066_TEXT",
+          "sourceSha256": "bd84ed36018a880d1ff566a6825d98f31fad1396f60d966afc0af44d9f33b50a"
+        }
+      ]
+    },
+    {
+      "id": "kevin-paulsen",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "86be3a9457308a55f6c812c5474aef8dcd0e8729760d538279878d2c800106a2",
+      "evidence": [
+        {
+          "id": "SCENE0579_TEXT",
+          "sourceSha256": "863e78c013972b7188c0da8d4e867deb86f93212d9e62b6dd3870ac5877eaeeb"
+        },
+        {
+          "id": "ClimaxCityHallSuccessMessage2",
+          "sourceSha256": "031949b3a8d584050c349e8ef7f70ddba082ae0cc400ba213d1855754194b9d3"
+        }
+      ]
+    },
+    {
+      "id": "eugene-chaffee",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "8a7d69673dd2892c2deaed95ddbe0bdd14a122ada52a38ef1ebe70a49bfe58b0",
+      "evidence": [
+        {
+          "id": "SCENE1442_TEXT",
+          "sourceSha256": "c69b30c98c8f076a70c0b8f253e423486b022f4c68aea6e7e43a28f9cbfdc8d3"
+        },
+        {
+          "id": "SCENE1443_TEXT",
+          "sourceSha256": "12dfcf360938740d1a2eb08e5006137c0350b9953908b22689ca9b97ed50b007"
+        },
+        {
+          "id": "PoliticalView1",
+          "sourceSha256": "2badb0e62573a5e46201b3a6d57cbd110befd8ba0102b92d1f2ffd2dcab5ff60"
+        },
+        {
+          "id": "NewspaperGoldenBird179Rogers",
+          "sourceSha256": "0318775acd66c7d910469ae9b28afb71d71585aaedf3c2f799160c30ca6a79d1"
+        },
+        {
+          "id": "SCENE0751_TEXT",
+          "sourceSha256": "46937bbf838626faff31002445a779a1334e4df55d0d9d9fab41a0f17e6845f9"
+        },
+        {
+          "id": "SCENE1441_TEXT",
+          "sourceSha256": "5f67a54904e6beeacbbc33aef7501275b74d81355cdb5e08361e5a5560534e4b"
+        },
+        {
+          "id": "FinalMessageChaffee",
+          "sourceSha256": "f2d90d184a6846eea5b1d3c83bd58901f6ad1ec76faa722a9b3ad445b128ec2d"
+        }
+      ]
+    },
+    {
+      "id": "mr-fry",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "4aa60014afae3b66892a98aeb81b055ae9dafa22e506b9a145480eaeb262be97",
+      "evidence": [
+        {
+          "id": "SCENE0702_TEXT",
+          "sourceSha256": "d84b0d04b7e2ece767daab792a5e13548ad12e094a611146b86d9187156656e2"
+        },
+        {
+          "id": "SCENE1233_TEXT",
+          "sourceSha256": "8e9685d4d0b0804c4fca356d41dc60efeea564ef6ea64ed935b3613340f49787"
+        }
+      ]
+    },
+    {
+      "id": "freeburg",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "9e573d69ca695a41596ffa3901d8910cbc1ba73a97d5a6f71563dcfda5f2614f",
+      "evidence": [
+        {
+          "id": "SCENE0004_TEXT",
+          "sourceSha256": "feeca2441f11b4ee9c38c7d3a1e12998737ee3789668f2fddb1e7b508b9bd87a"
+        }
+      ]
+    },
+    {
+      "id": "city-hall",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "f3afd6c180eefdfc502e29435ec70798bb66b4f3fb112c81f489a44efbc64e7c",
+      "evidence": [
+        {
+          "id": "CityHall",
+          "sourceSha256": "62a6e46051fd319bd117d0c4f4e15dde1d684ec5033e1ff885481fe3bb42ee39"
+        },
+        {
+          "id": "ClimaxCityHall",
+          "sourceSha256": "62a6e46051fd319bd117d0c4f4e15dde1d684ec5033e1ff885481fe3bb42ee39"
+        }
+      ]
+    },
+    {
+      "id": "sands",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "a756d88dbd52e30d2ae681da92f05814d32aecb3d3f5fccf5e74259a977a66e7",
+      "evidence": [
+        {
+          "id": "OldMafiaFamilyName",
+          "sourceSha256": "83532fc35e7ea1fa86bd122ef99c0dfc80bded117f5155d6b00d5b93634c20d6"
+        },
+        {
+          "id": "OldMafiaBossName",
+          "sourceSha256": "24a1fb6d603951b274df25f7bd26f5c6f17b49b662da09cb4b07676142a8a8b3"
+        }
+      ]
+    },
+    {
+      "id": "vargas",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "ed8ec1d8e328319bdb839270d2bd80cfe65c16a9b0de410a8cde5eb6c2395794",
+      "evidence": [
+        {
+          "id": "NewMafiaFamilyName",
+          "sourceSha256": "42bdbc19ef007b75f26b42a8f62ca72493b1d7fad1a4b6d9dd18da0f845cd81b"
+        },
+        {
+          "id": "NewMafiaBossName",
+          "sourceSha256": "cd816308ccc685857731f344ee623576d29af40bf1d7d750c5c0bbf742029630"
+        }
+      ]
+    },
+    {
+      "id": "prosecutors-office",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "9ab8a116f946379ee648a34975793206d001dacb95582d32ceea46f5f827a181",
+      "evidence": [
+        {
+          "id": "ProsecutorOffice",
+          "sourceSha256": "13c0882dcda89047a63ab84419bb5f519eefe34a97b10715790cfc79d726548d"
+        }
+      ]
+    },
+    {
+      "id": "professionalism",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "432f5bf045514fb75b404b50745c98868d3da757c81c6dd3bbe0c83c607f039f",
+      "evidence": [
+        {
+          "id": "Professionalism",
+          "sourceSha256": "b149da4061a39d4dc5f7fafc0b708bf8db1efc8661f0c8a3434e22e9f068626d"
+        },
+        {
+          "id": "EmployeeCardTutorial2",
+          "sourceSha256": "5c04a235a539feebc3d6557380ad44aeead973408e5a6910233b04ffa6fa9657"
+        }
+      ]
+    },
+    {
+      "id": "stripes",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "3737fbed478977cca7e49b4b0f203f2d756f649ba7316017b1a0b84dbf7ecf2f",
+      "evidence": [
+        {
+          "id": "Badges",
+          "sourceSha256": "891ddea39b0d79c1446633d660b339442825b5449cb20b6107be71f238940619"
+        },
+        {
+          "id": "PromotionTutorial2",
+          "sourceSha256": "a6d68a247cecd14863b347f627a217f5709586f84d62847fd0a23e3b87c70961"
+        }
+      ]
+    },
+    {
+      "id": "officer",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "0d787f28fbe90d5fd9050498e422cfc16381e76406aaeeb094422061961d0426",
+      "evidence": [
+        {
+          "id": "ResourceTypesOfficer",
+          "sourceSha256": "3e91ab95c826a80686a8a83a7689eb68a3dabfa435effffee78201ee174d74db"
+        },
+        {
+          "id": "ResourceTypesDetective",
+          "sourceSha256": "eb052badc2c61e3935d500d975ea89814008845631a9d4510884c7f55dc7f66c"
+        }
+      ]
+    },
+    {
+      "id": "detective",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "3796bf9f5ed5772cadc1e95e68a43e7702e1e576ac6827edaf8e51d01ff4f587",
+      "evidence": [
+        {
+          "id": "ResourceTypesDetective",
+          "sourceSha256": "eb052badc2c61e3935d500d975ea89814008845631a9d4510884c7f55dc7f66c"
+        },
+        {
+          "id": "InvestigationReportFromField",
+          "sourceSha256": "fd28144e1da8854aa2f9d3a40092f8f84f32a28a1309db269c0bb0d0a3941741"
+        }
+      ]
+    },
+    {
+      "id": "swat",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "40591ee3b96607163537f0f21a153ae796999dc5d5d350cbfed16811da901d8c",
+      "evidence": [
+        {
+          "id": "ResourceTypesSwat",
+          "sourceSha256": "12a6903f2712e8133ebebd2ad1ad1eb462e0c86e1020dfa49fdfb8245b6cd32f"
+        },
+        {
+          "id": "DispatchRequirementSwat",
+          "sourceSha256": "12a6903f2712e8133ebebd2ad1ad1eb462e0c86e1020dfa49fdfb8245b6cd32f"
+        }
+      ]
+    },
+    {
+      "id": "paddy-wagon",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "43398dc1140f81177510ae323686611ddb97625d44c69f5717ac27c1753d15ef",
+      "evidence": [
+        {
+          "id": "ResourceTypesPaddyWagon",
+          "sourceSha256": "aae6702ef5f65eecc49bbbd79fd85d17111ba3fd6cb6789815c83d0e1bbc2c54"
+        }
+      ]
+    },
+    {
+      "id": "job-slot",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "e45459b3409116ccf03231eea9e1d393ef33210fbed1f7ad1e71d471e1e1343b",
+      "evidence": [
+        {
+          "id": "CityHallRequestVacancyOfficerTitle",
+          "sourceSha256": "7caddcc19c18c4be5c40bd9f30c888ab31e859ace403a7a7f0a47550d606e0f7"
+        },
+        {
+          "id": "CityHallRequestVacancyDetectiveTitle",
+          "sourceSha256": "15389568456b5e91ff0a3927dd1c94f7c7d73996254bf0455b1fa8ceefbb438b"
+        }
+      ]
+    },
+    {
+      "id": "investigation",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "306c0a6b0802e6ca1405c453c8f779c3b800b76213cff82e456935a45b728940",
+      "evidence": [
+        {
+          "id": "Investigation",
+          "sourceSha256": "35d7611f1337df1e274fb62e849f9fb23de2bc39b353fca6175c2fd4ff751aba"
+        },
+        {
+          "id": "InvestigationReportNewFrames",
+          "sourceSha256": "79bcb50896174c5766fe799f3dded599e358a8345430b02d618f3cd3140e86b0"
+        },
+        {
+          "id": "SuspectListMessageSigular",
+          "sourceSha256": "5da10baa0cc9b47201ede11662c3e0efd6f29b66ed1bce2b39a0bc5b31d942e5"
+        }
+      ]
+    },
+    {
+      "id": "frame",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "38f5abba0e88a5b4f39c2def93ae8211f679aa72da919bf9d75e8395502642b8",
+      "evidence": [
+        {
+          "id": "InvestigationTutorial4",
+          "sourceSha256": "158433fa76f8a6c1b680fda605387ae8b846aff8fdf649c990e452abd3db98c1"
+        },
+        {
+          "id": "InvestigationTutorial6",
+          "sourceSha256": "483c636a87c75391b23a051dd48eb8d5d5828043906683e14b83dd1b1351186f"
+        }
+      ]
+    },
+    {
+      "id": "snitch",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "f46c273395e488458a079ed668f8c76b1050de661511f6f046bedda3084392fa",
+      "evidence": [
+        {
+          "id": "SnitchMessageFrom",
+          "sourceSha256": "032c1d29c9bc0ea901e14cc717aeb5b261e90fa1d179d44da50d5742081a1b0e"
+        },
+        {
+          "id": "SnitchPayDayMessage",
+          "sourceSha256": "02cda2ab093166b6f9cc1060aa725132b0b685c0e00948539618df50f57490a7"
+        }
+      ]
+    },
+    {
+      "id": "informant",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "f190b317867e9ca269583390e74b95abe558f1693225c55754f38ec91141c00c",
+      "evidence": [
+        {
+          "id": "ClimaxTutorialTitle1",
+          "sourceSha256": "f5ff4b1fac15b6a5367136df67b7786c095f97b632f2444f5bfdcd0764983493"
+        },
+        {
+          "id": "GangInformers",
+          "sourceSha256": "e5ca4ddf465e7192f125aee1dcf99022b95ec599d1a94711d5795d2ec8c7a7cc"
+        },
+        {
+          "id": "ClimaxTutorialText1Mayor",
+          "sourceSha256": "b408f927e34567549a1e487c129eb248d1520551d80732949838dd95881ab2d1"
+        },
+        {
+          "id": "ClimaxTutorialText1Chaffee",
+          "sourceSha256": "0f8cc2da2ebb243d6e94453a39cfdd312cbd927fffe290741bb7c8e3795245bb"
+        }
+      ]
+    },
+    {
+      "id": "municipal-assignment",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "d2efa18a369571b372abd8d8a002c1525d3db7c4aa460832cff6007942e0db11",
+      "evidence": [
+        {
+          "id": "MunicipalAssignmentTitle",
+          "sourceSha256": "6b1c49c4e80b575ea96badcdb59f4f592e397a7bf9a4a385e3bbc3afab78b677"
+        }
+      ]
+    },
+    {
+      "id": "mafia-assignment",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "9492b99d7a9a2936c378ef807339cea264688685358226083ca9e99a415b436d",
+      "evidence": [
+        {
+          "id": "MafiaAssignmentTitle",
+          "sourceSha256": "b49fe92ae624c8675da22f3ef0db090ed9d1645f33548195eeb10e1bb26f305a"
+        }
+      ]
+    },
+    {
+      "id": "crime-trap",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "f2675666cc0f5edcffc914e546a0d4972628b6597463bc0c6659db43fb9966f6",
+      "evidence": [
+        {
+          "id": "MafiaCrimeTrapTitle",
+          "sourceSha256": "79808b65042fecc454eb1de7b88cefbfbef2e5c3375c27fc8373929a0b1347c0"
+        },
+        {
+          "id": "MafiaCrimeTrapDescription",
+          "sourceSha256": "09237ab31b4ee2ef0a56889f978fa4faf22de8e4007afac9b38199909d04e087"
+        }
+      ]
+    },
+    {
+      "id": "investigation-trap",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "39a018d092e3adbe1a699115af62b7234d8bebd4ff2de9c19a772872a1383b9d",
+      "evidence": [
+        {
+          "id": "MafiaInvestigationTrapTitle",
+          "sourceSha256": "97ac9c25e7b006f2165fc1e496181c3e3870be9596e697ca8bb9ec4f05b229e7"
+        },
+        {
+          "id": "MafiaInvestigationTrapDescription",
+          "sourceSha256": "7aaa15e935e7b2b5da756b1a17083d2b66a9d70b9020d55d055391b55fdb04f2"
+        }
+      ]
+    },
+    {
+      "id": "hearing",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "cdff67c23e8af6bca12e1402b6167b758ffe653ef9eafce3d94ac04e5d6d920e",
+      "evidence": [
+        {
+          "id": "SpecialEventHearingReminderMessage",
+          "sourceSha256": "bc6adf0803b90c786adbdd059f02e263f7fba71f8426ebec419d5ccb4bcec5e6"
+        },
+        {
+          "id": "SpecialEventHearingDate",
+          "sourceSha256": "fa1df680199d9e86057c08cd9904d93e9af7f26a6f6b6568d0a80b36c5eeabe2"
+        }
+      ]
+    },
+    {
+      "id": "political-views",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "e9e33b83e1575beaff03beab1b6b95e062260b0b6600a343c3cb06db3c276637",
+      "evidence": [
+        {
+          "id": "PoliticalViews",
+          "sourceSha256": "d2d521ff953e6d59622c0373ac8337144ffd4bb7ed461f85259d0bb08a2d8f9f"
+        },
+        {
+          "id": "PoliticalStruggleMessage",
+          "sourceSha256": "825c569818bad79e3383e64e97835c6da59ac3dd9d3c835ec7e72627ecb2e34b"
+        }
+      ]
+    },
+    {
+      "id": "assault-operation",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "fb124b0ae72a967464ad6bcab0712dc7655c119498429634cdbc0471fae9e5fd",
+      "evidence": [
+        {
+          "id": "Assault",
+          "sourceSha256": "6447692277958d05938f72b0992b6df7236ee1f2451bcf86c0fc41fd260c6e36"
+        },
+        {
+          "id": "StartTheAssault",
+          "sourceSha256": "825f3f276491cc394cd8be4f239b400d445e1233d8c9ba5d6aac8dc97b81a4ee"
+        },
+        {
+          "id": "ClimaxTutorialText2",
+          "sourceSha256": "88e3beaa10e4be1a23ef3eed1993f99742a52d6c484320b85c2c40ec078f6c03"
+        },
+        {
+          "id": "ClimaxTutorialText3",
+          "sourceSha256": "115506f4728685a4f53d0d8e7a6a213ec0fe4d99ef3741099b94ce566c87f1a3"
+        },
+        {
+          "id": "ClimaxTutorialText5",
+          "sourceSha256": "83908153e6cf551cb83cc8bdc93e7a8d0b51adec4d33858733c971e2665da88f"
+        }
+      ]
+    },
+    {
+      "id": "assaulter",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "905f99278351890a3cc997f3a78f1223dd3b5d434826d7708c34efdb084e9643",
+      "evidence": [
+        {
+          "id": "ClimaxAssault",
+          "sourceSha256": "0096768f27174c6b2e38d99cba7d865e36b3c7510bab35d58d4234eb37f795cd"
+        }
+      ]
+    },
+    {
+      "id": "breacher",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "884b8517901ae39c4bb473d062d4abb21d8e7298bb9531acf0c9b104a454dba3",
+      "evidence": [
+        {
+          "id": "ClimaxBreacher",
+          "sourceSha256": "3297512f2f4f78353a0d44ae6389accdd086b94569af148b0b08c08f6ce45dd8"
+        }
+      ]
+    },
+    {
+      "id": "water-assaulter",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "c1a4334738b18d5406e80df2728ac5ca81eefff338d2df5cd102fe80d102e6e7",
+      "evidence": [
+        {
+          "id": "ClimaxWaterAssault",
+          "sourceSha256": "b90974a608abf16ca4679cb12be60f187e0448b35903f9f5bfc4b31601972fdf"
+        }
+      ]
+    },
+    {
+      "id": "mercutio-pond",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "9691abdb1675ebc3b967616cb9a8c193567bde629d1ee220c6ed44f7b2357447",
+      "evidence": [
+        {
+          "id": "ClimaxPond",
+          "sourceSha256": "d2216068da1a4619e38fc57a5d38cfc4098415a5bce3220744ceea276102d7c7"
+        }
+      ]
+    },
+    {
+      "id": "iago-stadium",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "d0d3fdd1c976321e33bf84c5536ef37680f7b8bdb6e0e7faf2ce1c7c0f8a9802",
+      "evidence": [
+        {
+          "id": "ClimaxStadium",
+          "sourceSha256": "dad5a71d9696cffa742c41e12cee479d33ffad9136875ac5b783bdc6381a4ce4"
+        }
+      ]
+    },
+    {
+      "id": "chaffee-house",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "e027221f83cf790502c13aae2c9f5aaa385496c57f9db8f517acb274c943f729",
+      "evidence": [
+        {
+          "id": "ClimaxBuildingRestaurant",
+          "sourceSha256": "fc1a32bf2084c09822b9723d9b67ee7fb08c9abab86fea59fc0ee4a974878f27"
+        },
+        {
+          "id": "NewspaperFreeburgTribune179Rogers",
+          "sourceSha256": "f496e2a244719f0e47c0f0e8a02fddcbe62b43e4685e9690b8a0bbc47bbb9a1e"
+        }
+      ]
+    },
+    {
+      "id": "st-johns-cathedral",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "2a3e155ba7957fc67c5d80698798aa48c3b06e7d8df241657380667ce823da33",
+      "evidence": [
+        {
+          "id": "ClimaxCathedral",
+          "sourceSha256": "a91b5cd8556233cf8b73f0b4b72e529a30a5971a481e14a67d377b44b22c5275"
+        },
+        {
+          "id": "LOCATION0069_NAME",
+          "sourceSha256": "a91b5cd8556233cf8b73f0b4b72e529a30a5971a481e14a67d377b44b22c5275"
+        }
+      ]
+    },
+    {
+      "id": "university-of-freeburg",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "22343035673e789e55f153aa847ccf015bcb45ad5ed55e21e04ec7dea2075522",
+      "evidence": [
+        {
+          "id": "ClimaxUniversity",
+          "sourceSha256": "177f9ef2d78ff9a15f3bb073701e440d8b0e58ef94ffb421f9ddd4f1727b4dca"
+        },
+        {
+          "id": "LOCATION0071_NAME",
+          "sourceSha256": "177f9ef2d78ff9a15f3bb073701e440d8b0e58ef94ffb421f9ddd4f1727b4dca"
+        }
+      ]
+    },
+    {
+      "id": "museum-of-feelings",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "c8fe1fa113119bbac38ff5379c24fac1414eb2654a11572767a88d864c1847b9",
+      "evidence": [
+        {
+          "id": "ClimaxMuseum",
+          "sourceSha256": "0a5123c51394e3e5b9e1fdcfb203deca7ed84c6c320560b2b87acde91803bb35"
+        },
+        {
+          "id": "LOCATION2007_NAME",
+          "sourceSha256": "0a5123c51394e3e5b9e1fdcfb203deca7ed84c6c320560b2b87acde91803bb35"
+        }
+      ]
+    },
+    {
+      "id": "corn-monument",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "d08923c55a7a9e1a3ec3f94fa12c3672afac84d894fa3955e37332878b510375",
+      "evidence": [
+        {
+          "id": "LOCATION0005_NAME",
+          "sourceSha256": "2d5075e99374d9cdd87deae32e35ad239efc816a9f037042343c63f09498a934"
+        },
+        {
+          "id": "SIDE0004_TEXT",
+          "sourceSha256": "fd6a948e9d6016f9ad0678ddaca51134f64ddd9ec13d6c7b1bb6a86ee21dc0ae"
+        }
+      ]
+    },
+    {
+      "id": "atticus-tower",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "a52cff328ac25414eca7a15e4a273692ec963869d0dd3c73435547aba581bc71",
+      "evidence": [
+        {
+          "id": "LOCATION0027_NAME",
+          "sourceSha256": "9a3bcd6675c372b0c38e7da870673f2eb046e1ba4a8f04ba3ae6c90d622f1361"
+        }
+      ]
+    },
+    {
+      "id": "bank-of-freeburg",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "12672805fd4fdb7300e3ded883dfa479493e39b3e5ebb7db6c980443b08fd5ee",
+      "evidence": [
+        {
+          "id": "LOCATION0011_NAME",
+          "sourceSha256": "af0ea4fda4df335e4d7bdc2ad02bd3de5d9ef796ed020aa7c83e6b104c9f0132"
+        }
+      ]
+    },
+    {
+      "id": "rubinovich-casino",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "ca9e8e3e9549b86c92972ed0a023d29b04d7a501ef886e215c0021ad691afd85",
+      "evidence": [
+        {
+          "id": "LOCATION0031_NAME",
+          "sourceSha256": "1cafb7c6b9d4f33e90f7618ab213f9c76814fb94553428a327338830abfa891e"
+        }
+      ]
+    },
+    {
+      "id": "brodvell-asylum",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "7ec78c924f1d81d862ea66e932a3f9ba9bf8f02060f2479521da91d1db4307ad",
+      "evidence": [
+        {
+          "id": "LOCATION0054_NAME",
+          "sourceSha256": "a65e17a39a86098df627892ddb2976a022928023c86c2360ec50f6cd4ac5dc82"
+        }
+      ]
+    },
+    {
+      "id": "desire-park",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "0c83c2c55231b375c23a09d190677054ab83f36d5262db8a8be1538076d119d0",
+      "evidence": [
+        {
+          "id": "LOCATION0016_NAME",
+          "sourceSha256": "4baccbf1d5b92b33cb94543c9ccb1100c6bba2e85248e1435b31a22238ef92ce"
+        }
+      ]
+    },
+    {
+      "id": "diamond-dogs",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "53db5dcb97b472290b93498ac585ac27817cbce4120a42319d29b59322ebcf8e",
+      "evidence": [
+        {
+          "id": "LOCATION0070_NAME",
+          "sourceSha256": "a7532fc51b90efcffd311450d50af1d51c05554af3bcb77888cbec0c6681fe22"
+        }
+      ]
+    },
+    {
+      "id": "freeburg-tribune",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "b1e82421a37d086d5db8a47222f7541ecfdce4efc37837f681260e7f75f45f75",
+      "evidence": [
+        {
+          "id": "NewspaperFreeburgTribune179Rogers",
+          "sourceSha256": "f496e2a244719f0e47c0f0e8a02fddcbe62b43e4685e9690b8a0bbc47bbb9a1e"
+        }
+      ]
+    },
+    {
+      "id": "red-masks",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "dc434886cbdac5973d6784474a3180bc6ade27a1e790b8c8caa0a4ef298a658b",
+      "evidence": [
+        {
+          "id": "GANG0001_NAME",
+          "sourceSha256": "1caad72187c52b241bb337c22762571a3a175d4594dc4d1b8745f24f6d146cbb"
+        }
+      ]
+    },
+    {
+      "id": "atala-funeral-home",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "a4a6dacc2137fbee0049be590ee43c40bda18726de1e72423f6afc8f2da8f9b4",
+      "evidence": [
+        {
+          "id": "GANG0002_NAME",
+          "sourceSha256": "a8c1f50d79df84be4b4d0b1a6c15326b2fbda833e0a2e275d94b00704e7acfec"
+        },
+        {
+          "id": "LOCATION3006_NAME",
+          "sourceSha256": "a8c1f50d79df84be4b4d0b1a6c15326b2fbda833e0a2e275d94b00704e7acfec"
+        }
+      ]
+    },
+    {
+      "id": "keylesses",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "d48e3153ebc6759f41833f576a98c6e48a1318340e7171107a626211c893f4e3",
+      "evidence": [
+        {
+          "id": "GANG0003_NAME",
+          "sourceSha256": "2094352f06c8eade21eb82d3e1119ec6853b5eec359d3f1f2000a89afa0a0d1e"
+        }
+      ]
+    },
+    {
+      "id": "the-church-gang",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "a8dacc5837a39936532e45d93da81116a160de90c1b44ec05c8b8e0a4e697ccd",
+      "evidence": [
+        {
+          "id": "GANG0004_NAME",
+          "sourceSha256": "cefece11e8ba2754bfeef04b30a9182071a2c861e135f547717370a4eb8145ea"
+        }
+      ]
+    },
+    {
+      "id": "snow-warriors",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "0c2196b2a2fccf3613039baf6f5831ee274e9bfc75f7cc35358a070cecc755c4",
+      "evidence": [
+        {
+          "id": "GANG0007_NAME",
+          "sourceSha256": "c0752b7e9e1e5bb7ad10db9a20a3c339e718ab43807f0d2b3cbda65246abcf3b"
+        }
+      ]
+    },
+    {
+      "id": "pagangsters",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "3345bcc7411116a2e21b4030a2ff0d77ef060b7abef402d1cf42caec1e727542",
+      "evidence": [
+        {
+          "id": "GANG0008_NAME",
+          "sourceSha256": "e69088f28bb6bc62ff55c5f9104ccb24cae453e3b97a9d70b06d5bc3b650af96"
+        }
+      ]
+    },
+    {
+      "id": "wheels-of-empire",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "808eb4f387319323baa4ddb7d26adf7cac6f14372ba98f1d3f91c065abfd6412",
+      "evidence": [
+        {
+          "id": "GANG0009_NAME",
+          "sourceSha256": "fc452e4a9fcf9f6c38d95bc0282778c6a16f9d49e002d7b6d3ef9978d79dcc8c"
+        }
+      ]
+    },
+    {
+      "id": "uterus-magna",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "144b7ef56f24359f6535bcbeccc707ad2c0ba2f50bd72d6d21dd5fc7ebfd2d2f",
+      "evidence": [
+        {
+          "id": "GANG0010_NAME",
+          "sourceSha256": "1749832ceff98b344f82b46911aa75a0684c13af5fa23fe8992b82b74c65a2f8"
+        }
+      ]
+    },
+    {
+      "id": "traveling-circus",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "b393be6f5b69b6b90d661c60ec581930ffc9f69becf119370b1e248709a21e01",
+      "evidence": [
+        {
+          "id": "GANG0011_NAME",
+          "sourceSha256": "ceb1ee75f65cca28cc94505c6070fa5c3f925cb38b8b444a9557f267d6dee911"
+        }
+      ]
+    },
+    {
+      "id": "guardian-angels",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "b5cddd71effea875a5dd05d04f1b424060192a30d05981280634fe45f0fd3e5f",
+      "evidence": [
+        {
+          "id": "GANG0012_NAME",
+          "sourceSha256": "65bae18290ffe59dbca927e8acb76d03e99155bd52152575d1e7caf3fd1cdd9b"
+        }
+      ]
+    },
+    {
+      "id": "flesh-and-bone",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "fe3cde2db5422d7bd550155e19573e1571a526956e00027bd899868330162cdd",
+      "evidence": [
+        {
+          "id": "GANG0013_NAME",
+          "sourceSha256": "ee9a5d4a38eb09584aa124d8f2ff08478efd4fcce9c2fcf2dc54c7808d77bf6e"
+        }
+      ]
+    },
+    {
+      "id": "emma",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "c0bb30a9630b0b91a9aeebfa7351436dd20a23feeb79a96f140a497c026a676e",
+      "evidence": [
+        {
+          "id": "SCENE1252_TEXT",
+          "sourceSha256": "73b984b8cca1f0b8273aaf3a36472edf2ca15478527bd04e399220df5ed0735f"
+        },
+        {
+          "id": "SCENE1574_TEXT",
+          "sourceSha256": "7172959d202a99ca680062037b3259729ae90fad7ca4a1d58c5026fe6d9fbd24"
+        }
+      ]
+    },
+    {
+      "id": "martin-stett",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "e127c31a90a7348f8cb941127a17226383eedbad35386a359512a38d929cbb32",
+      "evidence": [
+        {
+          "id": "SCENE1429_TEXT",
+          "sourceSha256": "8e6191c2ec9fb19312eae86796603e7d00cf8fb0049fb847d8b42fc6c67e4382"
+        },
+        {
+          "id": "DeputyServicesTutorial1",
+          "sourceSha256": "d990dbb7a6319ebb635495534b8a6e590a4cc15df2dafffc9bf446ac702eb2d9"
+        }
+      ]
+    },
+    {
+      "id": "ethan-palmer",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "196404ac77fb52bbdbaee75e154ecd95611ea4f00b13622a5daa51e78b2f9974",
+      "evidence": [
+        {
+          "id": "SCENE0829_TEXT",
+          "sourceSha256": "b0c14d52e218a1942ee965961b971916ed8d0af8b3ce988a4e47dd44087be786"
+        },
+        {
+          "id": "SCENE0850_TEXT",
+          "sourceSha256": "0012e2d58a196a6f7b0d23a5c842dabe429f5107537e87d2e90541892a8f982c"
+        },
+        {
+          "id": "SCENE0973_TEXT",
+          "sourceSha256": "015903f27db4044226b7d08190a45660e9e382f54c81823d7dd7290719d111fb"
+        },
+        {
+          "id": "SCENE0976_TEXT",
+          "sourceSha256": "949133e6ffa3295eea5a6400bbb0c03c9cd5653b9073755dfc8ed1b91a87f637"
+        }
+      ]
+    },
+    {
+      "id": "kruchinsky",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "5c5b133115b48e61742000ca5f182dda0908cddf48d68ee30076b728cc4664f2",
+      "evidence": [
+        {
+          "id": "SCENE0621_TEXT",
+          "sourceSha256": "d56d926f8de031fcd8f5be296b3b9c57ca19a21dc0c3dc83fd3d4eb8f95ac88b"
+        },
+        {
+          "id": "SCENE0628_TEXT",
+          "sourceSha256": "51ea281bf410ef0e2500555c2f4dfe81b6f730e21b9ae722cf5eb937165bbc8d"
+        }
+      ]
+    },
+    {
+      "id": "steve",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "5e0b3c76978626b9b0b53e1b60bb9d55660f7650422cbfc9581879c7ad533f67",
+      "evidence": [
+        {
+          "id": "SCENE0138_TEXT",
+          "sourceSha256": "24543903bb9430959ce0bd76edd4771c6f7eb8da62f3bbfb176ce6efd310ca50"
+        },
+        {
+          "id": "SCENE0145_TEXT",
+          "sourceSha256": "7dc23edaec23befb68006c9e0c05ba7e0c6147edba8cfc67e439635a4ff4f74c"
+        }
+      ]
+    },
+    {
+      "id": "agent-avrahami",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "a1c194b9f60c655972b4c5e7e6fe7b6f312470d1cef07c8fcf13ea7681fe30c6",
+      "evidence": [
+        {
+          "id": "SCENE0820_TEXT",
+          "sourceSha256": "d9335412cf05d19fe96b0003da77116b5511772bd176e0e9533adbc449a490a9"
+        },
+        {
+          "id": "SCENE0825_TEXT",
+          "sourceSha256": "1db49f7723a635f6b38f413c9f61de9309e34560bc9e7d4f5fbb34cf36e0513b"
+        }
+      ]
+    },
+    {
+      "id": "agent-roberts",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "861e88d729a7047123e1bc4bb7372fcfffef120b0f19129f57ca5a3e0f35801d",
+      "evidence": [
+        {
+          "id": "SCENE0820_TEXT",
+          "sourceSha256": "d9335412cf05d19fe96b0003da77116b5511772bd176e0e9533adbc449a490a9"
+        },
+        {
+          "id": "SCENE0822_TEXT",
+          "sourceSha256": "762d062f7205feaa7992d9c770f22b56f2a8f32b86d8d751780ed6d05132fba9"
+        },
+        {
+          "id": "SCENE0825_TEXT",
+          "sourceSha256": "1db49f7723a635f6b38f413c9f61de9309e34560bc9e7d4f5fbb34cf36e0513b"
+        }
+      ]
+    },
+    {
+      "id": "original-dentist",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "3fbd66b5cdc38cf9d1f510c5a99b0ca41a0785d82ebc6573c6fca59bc8473138",
+      "evidence": [
+        {
+          "id": "SCENE1127_TEXT",
+          "sourceSha256": "d7e1818db5e1e5c0bd871126cdc15beb132c58c654057478f323eab637ab1667"
+        },
+        {
+          "id": "SCENE1128_TEXT",
+          "sourceSha256": "3d8d7b910d4767163b1818b1ead11ef28ff5bce264d0380f21b97b3cbd53a7bb"
+        }
+      ]
+    },
+    {
+      "id": "jordan-dawson",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "774686756823e5c2da0c6ca90e4b6820d83a1d98360d839514c839b7d405b43d",
+      "evidence": [
+        {
+          "id": "SerialKillerDescription",
+          "sourceSha256": "d1e33a6a38e12336f374d77f226282fb84ab351b0bc3bc69a69e30d4aae53a30"
+        },
+        {
+          "id": "SerialKillerWitnessText4",
+          "sourceSha256": "f35755f9759549b6757fe081fb82e82fbf3e8a597b1c5ed4f1b3013a796f99db"
+        },
+        {
+          "id": "SCENE1135_TEXT",
+          "sourceSha256": "5de83a9a41574eed814bb8305de9dea4fe165f4b4dbdaa809dc651375db82551"
+        },
+        {
+          "id": "SCENE1136_TEXT",
+          "sourceSha256": "b4a1efdf9efc0c26620ae98a9ade44578deee23a1bc65d09657e39a4bea57f47"
+        },
+        {
+          "id": "SCENE1144_TEXT",
+          "sourceSha256": "b036b4a97368a87cdfe8af5bfecc502a63bad080922d2509e97e68758f659de8"
+        }
+      ]
+    },
+    {
+      "id": "ron-atticus",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "017f897ccef9262054489dd0e84d3c10f11ffc522c811378694eb996b957d66d",
+      "evidence": [
+        {
+          "id": "AtticusBoss",
+          "sourceSha256": "43e781b3eae700a21493a3efcd066d252bb4da914c5335c8bfd3c2f170f68282"
+        },
+        {
+          "id": "AtticusCorp",
+          "sourceSha256": "2ddd96cf894661db69f9a2546d59c159a3f437e913a1bd942698a6c61671af55"
+        }
+      ]
+    },
+    {
+      "id": "bishop-of-freeburg",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "43f55ae5845d80758557a728f31edc16d2c9d82e272edb191680ed2fb3945b7b",
+      "evidence": [
+        {
+          "id": "ChurchBishopName",
+          "sourceSha256": "bab0ec994d7f17a15cf4f745f2b70e355e28eccb910bd5bf4bfa293e853545a3"
+        },
+        {
+          "id": "ChurchServiceBlessDescription",
+          "sourceSha256": "ac89603fa95a0331045761f3d84e427faad08cb1fe99b52ec4ef3eb3580b23e1"
+        },
+        {
+          "id": "CHURCH0003_TEXT",
+          "sourceSha256": "5ae5f73e1dee598f2577fb23eb49e839566ed66236ecd51414ba06e5a055ad01"
+        }
+      ]
+    },
+    {
+      "id": "atticus-corp",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "d61e203df59229d96f25eda47a046accf116761db49223e1cfab954a0df89bc2",
+      "evidence": [
+        {
+          "id": "AtticusCorp",
+          "sourceSha256": "2ddd96cf894661db69f9a2546d59c159a3f437e913a1bd942698a6c61671af55"
+        },
+        {
+          "id": "AtticusServiceOfficerSlotDescription",
+          "sourceSha256": "7bf20aa52433a8179f4f870303a198597beef22109f528e5eb0ebf8349c8cb9e"
+        },
+        {
+          "id": "AtticusServiceSafeFiringDescription",
+          "sourceSha256": "25f32eedf2e16c6c5fd23bd872f8d8516dd053dad75bb60a5309c2ecd78ffae2"
+        }
+      ]
+    },
+    {
+      "id": "labor-union",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "2cdabfff7e7aa6f7d09462f3fab108af839ae2f49f095fb19d7ea2e4a230c0d9",
+      "evidence": [
+        {
+          "id": "LabourUnion",
+          "sourceSha256": "c66e772467ab5af7297e4d62bbcc5a05cb486df79f1284548918b7450478b707"
+        },
+        {
+          "id": "LabourUnionServicePoliticalViewsDescription",
+          "sourceSha256": "deffb9727bba6053bddd55e6519d265a00192e8b5b76396bfd676b4565bea05d"
+        }
+      ]
+    },
+    {
+      "id": "church-institution",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "b5ff26ed83fb860fa77ed9e181a7b20869921c8fa0e949d6bb11785e8c109b5c",
+      "evidence": [
+        {
+          "id": "Church",
+          "sourceSha256": "cefece11e8ba2754bfeef04b30a9182071a2c861e135f547717370a4eb8145ea"
+        },
+        {
+          "id": "ChurchBishopName",
+          "sourceSha256": "bab0ec994d7f17a15cf4f745f2b70e355e28eccb910bd5bf4bfa293e853545a3"
+        },
+        {
+          "id": "ChurchServiceBlessDescription",
+          "sourceSha256": "ac89603fa95a0331045761f3d84e427faad08cb1fe99b52ec4ef3eb3580b23e1"
+        }
+      ]
+    },
+    {
+      "id": "copcake",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "01eba7fa6e76ad9c021e5f617c2981420d401fac8d540a67c14e7b274f738361",
+      "evidence": [
+        {
+          "id": "SCENE0486_TEXT",
+          "sourceSha256": "20e820a1cfd701e3de2c21834f7500e905cd1ae98cdd28c31fc38c5249fe81bd"
+        },
+        {
+          "id": "SCENE0748_TEXT",
+          "sourceSha256": "92f472980c73c7a2c009fa2c27e353e40975ae1994a4ca7a300e31cc9681c661"
+        },
+        {
+          "id": "SCENE1325_TEXT",
+          "sourceSha256": "76823e2b6bb7c46c887fa852f97ed312e4b73e863182d00638c4f53be65a4afc"
+        }
+      ]
+    },
+    {
+      "id": "jackass-comic",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "0201e253655610c63ca0a7fae377864db180782edcaf499c6aab764a40a6dd32",
+      "evidence": [
+        {
+          "id": "JackassMesage",
+          "sourceSha256": "fdcd005c2beddb1d9e66bb4a91e183b9e2637a50c9358722e3d88529a66bc46f"
+        }
+      ]
+    },
+    {
+      "id": "eleonora-waterbury",
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "entryContentSha256": "82d2347c16b31cc70d5a480c7b846cbbe9a7b414f4916a412a32d9d507159252",
+      "evidence": [
+        {
+          "id": "NEWS0018_TEXT",
+          "sourceSha256": "e65114515a29dac7167e7acae045b93c20c2d9f364cb62ed83fa2d1fd390227c"
+        },
+        {
+          "id": "PsychoTestMessageText",
+          "sourceSha256": "b17462aae2e18cac5b8452c474d26374e930c782878f13427a8d7d348c185106"
+        },
+        {
+          "id": "PsychoTestBadResultMessageText",
+          "sourceSha256": "5869bc055b6031f0a4ddfa207da366f801ec07d97beeb2fe9408a24d38631e6e"
+        },
+        {
+          "id": "PsychoTestTherapistName",
+          "sourceSha256": "ce8ea4d2db888bf65587b0b0865257c61c11245a9cd8f7f0cdd2f1df06788cae"
+        },
+        {
+          "id": "PsychoTestHintText",
+          "sourceSha256": "8332fce09ca2f03dd3c76f9a2ff70d760150e6ce3ed35480d903be8a93360746"
+        },
+        {
+          "id": "PsychoTestEndText",
+          "sourceSha256": "cf102a7ecde88fcaabda08110c507bab66f634cf554b9255a0fe58c4240ac64b"
+        },
+        {
+          "id": "PsychoTestGoodResultMessageText",
+          "sourceSha256": "03f4dc7ed95a234eced35d94bdb82731ae0dc4909ab55a5b64655d85440be095"
+        }
+      ]
+    }
+  ],
+  "semanticFindings": [],
+  "evidenceFindings": [
+    {
+      "entry": "ethan-palmer",
+      "historicalReference": "source/scene-roster-findings-20261020.md:21",
+      "rejectedClaim": "SCENE0830 he supports Ethan Palmer pronouns",
+      "reason": "Palmer is the speaker; He is such a joker refers to Jack following Jack joke. SCENE0973 names Palmer and0976 Jack says when he got here, supporting Palmer he/him in actual exchange.",
+      "wordingImpact": "None; canonical meaning remains supported."
+    }
+  ],
+  "conclusions": [
+    "No canonical wording change required by this layer.",
+    "Descriptions preserve unknown gender versus known pronouns, hidden serial-killer identity and institution/gang distinctions.",
+    "Mechanic descriptions avoid reproducing unnecessary effect tables.",
+    "Remaining source-corpus/UI completeness and runtime gates are separate."
+  ],
+  "layerStatus": "clean-for-pinned80-entry-source-scope",
+  "layer2": "pending actual complete second read; no copied acceptance",
+  "independentReview": "not available under current direct-authoring permissions; no reviewer dispatched",
+  "tokenSize": {
+    "encoding": "o200k_base",
+    "compactReferenceTokens": 2148,
+    "rawFileTokens": 4314,
+    "scope": "local fixed-encoding measurement from glossary work; not request usage"
+  },
+  "requestUsage": "not exposed per request; unknown, not estimated"
+}

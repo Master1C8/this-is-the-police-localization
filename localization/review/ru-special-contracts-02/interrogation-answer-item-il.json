@@ -1,0 +1,331 @@
+{
+  "target": "body:GangInterrogationAnswerItem",
+  "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "matches": [
+    {
+      "type": "GangInterrogationAnswerItem",
+      "method": "System.Void GangInterrogationAnswerItem::.ctor()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "call",
+          "operand": "System.Void UnityEngine.MonoBehaviour::.ctor()"
+        },
+        {
+          "offset": 6,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "GangInterrogationAnswerItem",
+      "method": "System.Void GangInterrogationAnswerItem::Awake()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 2,
+          "op": "call",
+          "operand": "!!0 UnityEngine.Component::GetComponent\u003CUnityEngine.Animator\u003E()"
+        },
+        {
+          "offset": 7,
+          "op": "stfld",
+          "operand": "UnityEngine.Animator GangInterrogationAnswerItem::animator"
+        },
+        {
+          "offset": 12,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "GangInterrogationAnswerItem",
+      "method": "System.Void GangInterrogationAnswerItem::Show(System.String)",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldfld",
+          "operand": "System.Boolean GangInterrogationAnswerItem::isVisible"
+        },
+        {
+          "offset": 6,
+          "op": "brfalse",
+          "operand": "IL_001e: ldarg.0"
+        },
+        {
+          "offset": 11,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 12,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 13,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 14,
+          "op": "call",
+          "operand": "System.Collections.IEnumerator GangInterrogationAnswerItem::ShowNewText(System.String)"
+        },
+        {
+          "offset": 19,
+          "op": "call",
+          "operand": "UnityEngine.Coroutine UnityEngine.MonoBehaviour::StartCoroutine(System.Collections.IEnumerator)"
+        },
+        {
+          "offset": 24,
+          "op": "pop",
+          "operand": null
+        },
+        {
+          "offset": 25,
+          "op": "br",
+          "operand": "IL_0053: ret"
+        },
+        {
+          "offset": 30,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 31,
+          "op": "ldfld",
+          "operand": "TMPro.TextMeshProUGUI GangInterrogationAnswerItem::Text"
+        },
+        {
+          "offset": 36,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 37,
+          "op": "callvirt",
+          "operand": "System.Void TMPro.TMP_Text::set_text(System.String)"
+        },
+        {
+          "offset": 42,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 43,
+          "op": "ldfld",
+          "operand": "UnityEngine.Animator GangInterrogationAnswerItem::animator"
+        },
+        {
+          "offset": 48,
+          "op": "ldstr",
+          "operand": "TextIsVisible"
+        },
+        {
+          "offset": 53,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 54,
+          "op": "callvirt",
+          "operand": "System.Void UnityEngine.Animator::SetBool(System.String,System.Boolean)"
+        },
+        {
+          "offset": 59,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 60,
+          "op": "ldfld",
+          "operand": "UnityEngine.Animator GangInterrogationAnswerItem::animator"
+        },
+        {
+          "offset": 65,
+          "op": "ldstr",
+          "operand": "IsVisible"
+        },
+        {
+          "offset": 70,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 71,
+          "op": "callvirt",
+          "operand": "System.Void UnityEngine.Animator::SetBool(System.String,System.Boolean)"
+        },
+        {
+          "offset": 76,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 77,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 78,
+          "op": "stfld",
+          "operand": "System.Boolean GangInterrogationAnswerItem::isVisible"
+        },
+        {
+          "offset": 83,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "GangInterrogationAnswerItem",
+      "method": "System.Void GangInterrogationAnswerItem::Hide()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 2,
+          "op": "stfld",
+          "operand": "System.Boolean GangInterrogationAnswerItem::isVisible"
+        },
+        {
+          "offset": 7,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 8,
+          "op": "ldfld",
+          "operand": "UnityEngine.Animator GangInterrogationAnswerItem::animator"
+        },
+        {
+          "offset": 13,
+          "op": "ldstr",
+          "operand": "IsVisible"
+        },
+        {
+          "offset": 18,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 19,
+          "op": "callvirt",
+          "operand": "System.Void UnityEngine.Animator::SetBool(System.String,System.Boolean)"
+        },
+        {
+          "offset": 24,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "GangInterrogationAnswerItem",
+      "method": "System.Collections.IEnumerator GangInterrogationAnswerItem::ShowNewText(System.String)",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "newobj",
+          "operand": "System.Void GangInterrogationAnswerItem/\u003CShowNewText\u003Ec__Iterator48::.ctor()"
+        },
+        {
+          "offset": 5,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 6,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 7,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 8,
+          "op": "stfld",
+          "operand": "System.String GangInterrogationAnswerItem/\u003CShowNewText\u003Ec__Iterator48::text"
+        },
+        {
+          "offset": 13,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 14,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 15,
+          "op": "stfld",
+          "operand": "System.String GangInterrogationAnswerItem/\u003CShowNewText\u003Ec__Iterator48::\u003C$\u003Etext"
+        },
+        {
+          "offset": 20,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 21,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 22,
+          "op": "stfld",
+          "operand": "GangInterrogationAnswerItem GangInterrogationAnswerItem/\u003CShowNewText\u003Ec__Iterator48::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 27,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 28,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    }
+  ]
+}

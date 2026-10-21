@@ -1,0 +1,10 @@
+{
+  "status": "pass",
+  "exactAppPids": [
+    17601
+  ],
+  "recordedPid": 17601,
+  "registrationInventoryBeforeAttachment": true,
+  "fullPathUsedAfterAmbiguousBundleId": true,
+  "newProcessCreatedByAttachment": false
+}

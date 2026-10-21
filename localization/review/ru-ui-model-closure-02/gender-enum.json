@@ -1,0 +1,27 @@
+[
+  {
+    "name": "GenderTypes",
+    "parent": "System.Enum",
+    "fields": [
+      {
+        "name": "value__",
+        "type": "System.Int32",
+        "access": "Public, SpecialName, RTSpecialName",
+        "constant": null
+      },
+      {
+        "name": "Male",
+        "type": "GenderTypes",
+        "access": "Public, Static, Literal, HasDefault",
+        "constant": 0
+      },
+      {
+        "name": "Female",
+        "type": "GenderTypes",
+        "access": "Public, Static, Literal, HasDefault",
+        "constant": 1
+      }
+    ],
+    "methods": []
+  }
+]

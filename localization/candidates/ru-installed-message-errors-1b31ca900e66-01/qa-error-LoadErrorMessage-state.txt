@@ -1,0 +1,4 @@
+fixture=LoadErrorMessage
+MessageText=Не удалось загрузить игру.
+Option1Text=Повторить
+Option2Text=ПРОДОЛЖИТЬ

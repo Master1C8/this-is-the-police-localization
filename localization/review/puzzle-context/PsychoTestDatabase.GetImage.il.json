@@ -1,0 +1,33 @@
+{
+  "target": "body:PsychoTestDatabase::GetImage",
+  "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "matches": [
+    {
+      "type": "PsychoTestDatabase",
+      "method": "SVGImporter.SVGAsset PsychoTestDatabase::GetImage(System.String)",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "call",
+          "operand": "System.String PsychoTestDatabase::GetImagePath(System.String)"
+        },
+        {
+          "offset": 6,
+          "op": "call",
+          "operand": "!!0 UnityEngine.Resources::Load\u003CSVGImporter.SVGAsset\u003E(System.String)"
+        },
+        {
+          "offset": 11,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    }
+  ]
+}

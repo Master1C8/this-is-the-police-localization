@@ -1,0 +1,300 @@
+{
+  "target": "GangInterrogationMessageWindow::Show",
+  "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "matches": [
+    {
+      "type": "GangTortureScreen/\u003CDeathCoroutine\u003Ec__Iterator56",
+      "method": "System.Boolean GangTortureScreen/\u003CDeathCoroutine\u003Ec__Iterator56::MoveNext()",
+      "hits": [
+        184
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldfld",
+          "operand": "System.Int32 GangTortureScreen/\u003CDeathCoroutine\u003Ec__Iterator56::$PC"
+        },
+        {
+          "offset": 6,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 7,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 8,
+          "op": "ldc.i4.m1",
+          "operand": null
+        },
+        {
+          "offset": 9,
+          "op": "stfld",
+          "operand": "System.Int32 GangTortureScreen/\u003CDeathCoroutine\u003Ec__Iterator56::$PC"
+        },
+        {
+          "offset": 14,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 15,
+          "op": "switch",
+          "operand": "IL_0025,IL_0067,IL_008e"
+        },
+        {
+          "offset": 32,
+          "op": "br",
+          "operand": "IL_00c4: ldc.i4.0"
+        },
+        {
+          "offset": 37,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 38,
+          "op": "ldfld",
+          "operand": "GangTortureScreen GangTortureScreen/\u003CDeathCoroutine\u003Ec__Iterator56::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 43,
+          "op": "ldfld",
+          "operand": "UnityEngine.UI.Button GangTortureScreen::StopTortureButton"
+        },
+        {
+          "offset": 48,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 49,
+          "op": "callvirt",
+          "operand": "System.Void UnityEngine.UI.Selectable::set_interactable(System.Boolean)"
+        },
+        {
+          "offset": 54,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 55,
+          "op": "ldfld",
+          "operand": "GangTortureScreen GangTortureScreen/\u003CDeathCoroutine\u003Ec__Iterator56::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 60,
+          "op": "ldfld",
+          "operand": "UnityEngine.Animator GangTortureScreen::BackgroundAnimator"
+        },
+        {
+          "offset": 65,
+          "op": "ldstr",
+          "operand": "TurnOffLamp"
+        },
+        {
+          "offset": 70,
+          "op": "callvirt",
+          "operand": "System.Void UnityEngine.Animator::SetTrigger(System.String)"
+        },
+        {
+          "offset": 75,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 76,
+          "op": "ldc.r4",
+          "operand": "1"
+        },
+        {
+          "offset": 81,
+          "op": "newobj",
+          "operand": "System.Void UnityEngine.WaitForSeconds::.ctor(System.Single)"
+        },
+        {
+          "offset": 86,
+          "op": "stfld",
+          "operand": "System.Object GangTortureScreen/\u003CDeathCoroutine\u003Ec__Iterator56::$current"
+        },
+        {
+          "offset": 91,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 92,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 93,
+          "op": "stfld",
+          "operand": "System.Int32 GangTortureScreen/\u003CDeathCoroutine\u003Ec__Iterator56::$PC"
+        },
+        {
+          "offset": 98,
+          "op": "br",
+          "operand": "IL_00c6: ldc.i4.1"
+        },
+        {
+          "offset": 103,
+          "op": "call",
+          "operand": "ScreenBlurEffect MapWindowManager::get_OverlayScreenBlurEffect()"
+        },
+        {
+          "offset": 108,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 109,
+          "op": "callvirt",
+          "operand": "System.Void ScreenBlurEffect::set_IsBlurred(System.Boolean)"
+        },
+        {
+          "offset": 114,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 115,
+          "op": "ldc.r4",
+          "operand": "1"
+        },
+        {
+          "offset": 120,
+          "op": "newobj",
+          "operand": "System.Void UnityEngine.WaitForSeconds::.ctor(System.Single)"
+        },
+        {
+          "offset": 125,
+          "op": "stfld",
+          "operand": "System.Object GangTortureScreen/\u003CDeathCoroutine\u003Ec__Iterator56::$current"
+        },
+        {
+          "offset": 130,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 131,
+          "op": "ldc.i4.2",
+          "operand": null
+        },
+        {
+          "offset": 132,
+          "op": "stfld",
+          "operand": "System.Int32 GangTortureScreen/\u003CDeathCoroutine\u003Ec__Iterator56::$PC"
+        },
+        {
+          "offset": 137,
+          "op": "br",
+          "operand": "IL_00c6: ldc.i4.1"
+        },
+        {
+          "offset": 142,
+          "op": "call",
+          "operand": "T BaseWindowSingleton\u00601\u003CGangInterrogationMessageWindow\u003E::get_Instance()"
+        },
+        {
+          "offset": 147,
+          "op": "ldstr",
+          "operand": "TortureDeadTitle"
+        },
+        {
+          "offset": 152,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 157,
+          "op": "ldstr",
+          "operand": "TortureDeadMessage"
+        },
+        {
+          "offset": 162,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 167,
+          "op": "ldstr",
+          "operand": "Messages/Gangs/TortureDeath"
+        },
+        {
+          "offset": 172,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 173,
+          "op": "ldftn",
+          "operand": "System.Void GangTortureScreen/\u003CDeathCoroutine\u003Ec__Iterator56::\u003C\u003Em__1E3()"
+        },
+        {
+          "offset": 179,
+          "op": "newobj",
+          "operand": "System.Void System.Action::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 184,
+          "op": "callvirt",
+          "operand": "System.Void GangInterrogationMessageWindow::Show(System.String,System.String,System.String,System.Action)"
+        },
+        {
+          "offset": 189,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 190,
+          "op": "ldc.i4.m1",
+          "operand": null
+        },
+        {
+          "offset": 191,
+          "op": "stfld",
+          "operand": "System.Int32 GangTortureScreen/\u003CDeathCoroutine\u003Ec__Iterator56::$PC"
+        },
+        {
+          "offset": 196,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 197,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 198,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 199,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 200,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 201,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    }
+  ]
+}

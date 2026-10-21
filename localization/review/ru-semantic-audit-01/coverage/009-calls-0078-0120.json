@@ -1,0 +1,142 @@
+{
+  "kind": "actual-source-target-semantic-read-receipt",
+  "reviewer": "assigned assistant; original author; not independent",
+  "auditManifestSha256": "5fbf56045003a449c1781ef51b34a369d580f8b8ffb24583a32c37ec8c0ec978",
+  "batch": "localization/ru/batches/009-calls-0078-0120.jsonl",
+  "batchSha256": "c60c4d7aa38bd9d0293bffcc06fe68c46b03825107324e72d6bd49a701453e17",
+  "range": [
+    0,
+    45
+  ],
+  "reviewedFields": [
+    "complete English source",
+    "complete Russian target"
+  ],
+  "reviewedUids": [
+    "TextDatabase/01820",
+    "TextDatabase/01822",
+    "TextDatabase/01824",
+    "TextDatabase/01826",
+    "TextDatabase/01827",
+    "TextDatabase/01828",
+    "TextDatabase/01830",
+    "TextDatabase/01832",
+    "TextDatabase/01834",
+    "TextDatabase/01836",
+    "TextDatabase/01837",
+    "TextDatabase/01838",
+    "TextDatabase/01840",
+    "TextDatabase/01842",
+    "TextDatabase/01844",
+    "TextDatabase/01846",
+    "TextDatabase/01848",
+    "TextDatabase/01850",
+    "TextDatabase/01851",
+    "TextDatabase/01852",
+    "TextDatabase/01854",
+    "TextDatabase/01856",
+    "TextDatabase/01858",
+    "TextDatabase/01860",
+    "TextDatabase/01862",
+    "TextDatabase/01864",
+    "TextDatabase/01866",
+    "TextDatabase/01868",
+    "TextDatabase/01870",
+    "TextDatabase/01872",
+    "TextDatabase/01874",
+    "TextDatabase/01876",
+    "TextDatabase/01878",
+    "TextDatabase/01880",
+    "TextDatabase/01882",
+    "TextDatabase/01884",
+    "TextDatabase/01886",
+    "TextDatabase/01888",
+    "TextDatabase/01890",
+    "TextDatabase/01892",
+    "TextDatabase/01894",
+    "TextDatabase/01896",
+    "TextDatabase/01898",
+    "TextDatabase/01900",
+    "TextDatabase/01902",
+    "TextDatabase/01904"
+  ],
+  "fieldsRead": 46,
+  "findings": [
+    {
+      "id": "CRIME0082_DESC",
+      "type": "weapon-specificity",
+      "reason": "Generic gun is narrowed to pistol without source support.",
+      "proposedReplacements": [
+        {
+          "before": "достала из сумочки пистолет",
+          "after": "достала из сумочки огнестрельное оружие"
+        }
+      ],
+      "uid": "TextDatabase/01828",
+      "observedTarget": "Две женщины попытались незаметно присвоить дорогие украшения в бутике. Охранник всё увидел, остановил их и потребовал вывернуть карманы. Тогда одна из женщин достала из сумочки пистолет и начала угрожать сотрудникам магазина.",
+      "proposedTarget": "Две женщины попытались незаметно присвоить дорогие украшения в бутике. Охранник всё увидел, остановил их и потребовал вывернуть карманы. Тогда одна из женщин достала из сумочки огнестрельное оружие и начала угрожать сотрудникам магазина.",
+      "status": "queued; apply after complete audit findings collected"
+    },
+    {
+      "id": "CRIME0088_DESC",
+      "type": "certainty",
+      "reason": "It seems marks the alleged repeated teasing as uncertain; target asserts it as established.",
+      "proposedReplacements": [
+        {
+          "before": "Сын миссис Кляйн часто дразнит",
+          "after": "Похоже, сын миссис Кляйн часто дразнит"
+        }
+      ],
+      "uid": "TextDatabase/01840",
+      "observedTarget": "Директор школы Рианна Смит сообщает: прямо в её кабинете подрались две матери. Она пригласила их обсудить поведение детей. Сын миссис Кляйн часто дразнит дочь миссис Мастерс. Девочка в конце концов не выдержала издевательств и воткнула мальчику карандаш в руку.",
+      "proposedTarget": "Директор школы Рианна Смит сообщает: прямо в её кабинете подрались две матери. Она пригласила их обсудить поведение детей. Похоже, сын миссис Кляйн часто дразнит дочь миссис Мастерс. Девочка в конце концов не выдержала издевательств и воткнула мальчику карандаш в руку.",
+      "status": "queued; apply after complete audit findings collected"
+    },
+    {
+      "id": "CRIME0120_DESC",
+      "type": "hit-versus-shooting",
+      "reason": "Shot a couple establishes that the couple were hit; opened fire at them leaves the hit unstated. Preserve unspecified survival outcome.",
+      "proposedReplacements": [
+        {
+          "before": "пожилой мужчина открыл огонь по паре, целовавшейся в соседнем ряду",
+          "after": "пожилой мужчина выстрелил в двух человек, целовавшихся в соседнем ряду, и попал в обоих"
+        }
+      ],
+      "uid": "TextDatabase/01904",
+      "observedTarget": "Во время сеанса фильма «Безумные руки» пожилой мужчина открыл огонь по паре, целовавшейся в соседнем ряду. По словам вызвавшего полицию администратора, преступник велел всем оставаться на местах и потребовал продолжить показ.",
+      "proposedTarget": "Во время сеанса фильма «Безумные руки» пожилой мужчина выстрелил в двух человек, целовавшихся в соседнем ряду, и попал в обоих. По словам вызвавшего полицию администратора, преступник велел всем оставаться на местах и потребовал продолжить показ.",
+      "status": "queued; apply after complete audit findings collected"
+    },
+    {
+      "id": "CRIME0107_DESC",
+      "type": "unestablished-caller-gender",
+      "reason": "Secondary reference explicitly leaves Maria Serpentine gender/pronouns unestablished. Feminine first-person hearing verb must not be inferred from name or parishioner role.",
+      "proposedReplacements": [
+        {
+          "before": "а через минуту я услышала несколько выстрелов",
+          "after": "а через минуту раздалось несколько выстрелов"
+        }
+      ],
+      "uid": "TextDatabase/01878",
+      "observedTarget": "Мария Серпентайн ходит в эту церковь и сообщает о выстрелах внутри: «Бородатый мужчина в шляпе вошёл в исповедальню, а через минуту я услышала несколько выстрелов. Потом он спокойно вышел из кабинки, снял шляпу, перекрестился и сел на скамью. Кажется, молится».",
+      "proposedTarget": "Мария Серпентайн ходит в эту церковь и сообщает о выстрелах внутри: «Бородатый мужчина в шляпе вошёл в исповедальню, а через минуту раздалось несколько выстрелов. Потом он спокойно вышел из кабинки, снял шляпу, перекрестился и сел на скамью. Кажется, молится».",
+      "status": "queued; apply after complete audit findings collected"
+    }
+  ],
+  "reviewNotes": [
+    "Complete English/Russian pairs read in two bounded views, all 46 rows.",
+    "Preserve the English Cynthia Jason/Jackson inconsistency rather than silently unifying surnames.",
+    "Explicit revolver remains revolver. Four rescuing cats, two stolen-jewelry offenders, four minimum booths, two-month outage and four concealed T-shirts retained.",
+    "Leboko gender is supported by the linked REPORT; nurse gender in CRIME0089 is supported by her. Other proper-name gender dependencies remain subject to related-family closure.",
+    "No existing Russian localization consulted. No target changed."
+  ],
+  "runtimeLayout": "not established by this read",
+  "coverageMeaning": "46 actual source-target reads; not whole-corpus acceptance",
+  "contextFollowups": [
+    {
+      "evidence": "localization/review/ru-semantic-audit-01/evidence/calls-5061-5100-gender-context.json",
+      "previousReceiptSha256": "5449b20d2f0afffef805962de33cd0c07b9aad1463c8ec1e5eea1a014bbbe09f",
+      "reason": "Resolve pending named-caller gender dependency during batch026 context review; no new occurrence coverage credited."
+    }
+  ]
+}

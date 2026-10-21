@@ -1,0 +1,128 @@
+{
+  "kind": "targeted-author-draft-check-not-complete-semantic-audit",
+  "batches": [
+    {
+      "authoredFile": "localization/ru/batches/051-location-3028.targets.json",
+      "authoredSha256": "383449dcb520c581e773c360160749abd7d180d944015a31193169d5062045da",
+      "boundFile": "localization/ru/batches/051-location-3028.jsonl",
+      "boundSha256": "117801560a5d1389658754083e4022173b7c8bb3116109c03e8403e4cc5b021f",
+      "occurrences": 1,
+      "keys": 1
+    },
+    {
+      "authoredFile": "localization/ru/batches/052-investigations-0001-0004.targets.json",
+      "authoredSha256": "6bd2c9d63b96467784aff2c9ec141915d75733694148c11b672250381a773f95",
+      "boundFile": "localization/ru/batches/052-investigations-0001-0004.jsonl",
+      "boundSha256": "14c915e1c9f91789c8ced3f8bcf0be8974b8ad2423e3898851d5e9a264cabd18",
+      "occurrences": 65,
+      "keys": 65
+    },
+    {
+      "authoredFile": "localization/ru/batches/053-investigations-0005-0008.targets.json",
+      "authoredSha256": "0575dca73b538a8ed803f65f1140ac4749cc13d10bcdacf085a1a270add58160",
+      "boundFile": "localization/ru/batches/053-investigations-0005-0008.jsonl",
+      "boundSha256": "b73e6b2801a2f2dd7d8311d8c5523012930326d7b0f315c53cfc421b2c673779",
+      "occurrences": 61,
+      "keys": 61
+    },
+    {
+      "authoredFile": "localization/ru/batches/054-investigations-0009-0012.targets.json",
+      "authoredSha256": "735eca03a26fd291b4723671cebd2d1a43eb162f7656851a4f6218f0ed29f3bd",
+      "boundFile": "localization/ru/batches/054-investigations-0009-0012.jsonl",
+      "boundSha256": "fc1c81410cfb311269fc1c7093b4411a17851f8ff6c267caad1a60e3a8d7fa20",
+      "occurrences": 58,
+      "keys": 58
+    },
+    {
+      "authoredFile": "localization/ru/batches/055-investigations-0013-0016.targets.json",
+      "authoredSha256": "002f076963d88cbe68252b7227fb5781835ddd2415826b36819d0dc37dec8acb",
+      "boundFile": "localization/ru/batches/055-investigations-0013-0016.jsonl",
+      "boundSha256": "5df09a11a79b932dc0d936d71e659cc34182a06c1375abd097a46aecc7651525",
+      "occurrences": 61,
+      "keys": 61
+    },
+    {
+      "authoredFile": "localization/ru/batches/056-investigations-0017-0020.targets.json",
+      "authoredSha256": "937961e56866bda4133cddbd552e4eaaab94230a2d18355e369f670a43b2f203",
+      "boundFile": "localization/ru/batches/056-investigations-0017-0020.jsonl",
+      "boundSha256": "7a58123593f785de32c7ba388f4d149938c69cb96e55de21f32579cfb908a168",
+      "occurrences": 64,
+      "keys": 64
+    }
+  ],
+  "findingsApplied": [
+    {
+      "id": "INVEST0002_DESC",
+      "repair": "Keep the family surname consistent without adding an unprovided feminine variant."
+    },
+    {
+      "id": "INVEST0004_CLUE3",
+      "repair": "Close target quotation; English source remains exact."
+    },
+    {
+      "id": "INVEST0006_CLUE3",
+      "repair": "Keep ongoing deal, not merely a plan; timing ambiguity remains explicit."
+    },
+    {
+      "id": "INVEST0014_CLUE4",
+      "repair": "Use neutral historical-present narration."
+    },
+    {
+      "id": "INVEST0017_CLUE2",
+      "repair": "Keep hands, not unspecified arm injuries."
+    }
+  ],
+  "contextDecisions": [
+    {
+      "ids": [
+        "INVEST0001_CLUE1",
+        "INVEST0001_CLUE2",
+        "INVEST0001_CLUE4"
+      ],
+      "decision": "Preserve incompatible car/noise/shots accounts without adding a solution."
+    },
+    {
+      "ids": [
+        "INVEST0008_CLUE1",
+        "INVEST0008_CLUE2",
+        "INVEST0008_CLUE3",
+        "INVEST0009_CLUE5"
+      ],
+      "decision": "Keep timings, amounts and illness/insurance testimony separate; camera time stays exact."
+    },
+    {
+      "ids": [
+        "INVEST0010_CLUE1",
+        "INVEST0010_CLUE5"
+      ],
+      "decision": "Keep severed hand, behind-knee injuries and live-victim timing."
+    },
+    {
+      "ids": [
+        "INVEST0010_CLUE3",
+        "INVEST0010_CLUE4"
+      ],
+      "decision": "Derogatory witness speech and uncertain identity/guilt remain attributed, not narrator-confirmed."
+    },
+    {
+      "ids": [
+        "INVEST0016_CLUE2",
+        "INVEST0016_CLUE5"
+      ],
+      "decision": "Keep cyclist distraction and exterior glass shards without added explanation."
+    },
+    {
+      "ids": [
+        "INVEST0019_CLUE4",
+        "INVEST0020_CLUE1",
+        "INVEST0020_CLUE3"
+      ],
+      "decision": "Keep camera blind area, 05:56/four-minute claim, and blue/yellow/green clue."
+    }
+  ],
+  "structuralEvidence": "localization/checks/ru-draft-investigations-0020.json",
+  "workingDecisions": "localization/review/ru-investigation-decisions.draft.json",
+  "authoringTransport": "Python UTF-8 stdin parse failure and a later orchestration JS syntax error both occurred before their mutations. Reconciled file absence/progress, saved batch054 via direct UTF-8 patch, and assembled successfully. A quote guard initially rejected valid final punctuation; corrected the guard to check actual quotation closure. README now specifies direct target file patches for long UTF-8 payloads.",
+  "fullSemanticAudit": "pending",
+  "independentReview": "not run; no independent reviewer dispatched"
+}

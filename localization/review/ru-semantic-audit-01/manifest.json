@@ -1,0 +1,1018 @@
+{
+  "kind": "immutable-input-snapshot-for-one-complete-Russian-semantic-audit",
+  "status": "in-progress; no semantic acceptance inferred",
+  "files": [
+    {
+      "path": "localization/ru/text.ru.draft.jsonl",
+      "sha256": "177fb524f90004c9d1c1e9fc9f50d2154a9c708f3d69d15fbd5e0df32acd7123",
+      "bytes": 3256582
+    },
+    {
+      "path": "source/glossary-ru.json",
+      "sha256": "43624bb87654f84143e6e7db4516a96e11e200a6fb08895f1dd6a441aef01e15",
+      "bytes": 15489
+    },
+    {
+      "path": "localization/checks/ru-confirmation-corrections-structure-01.json",
+      "sha256": "79910821af0c42fd383bb3dc6ae0ca37a960231c6b89b1ae8b159ef2b87c9314",
+      "bytes": 663
+    },
+    {
+      "path": "localization/assets/text/source.en.jsonl",
+      "sha256": "06345d938d61582b97c96e7a076156afbfe40092d2e9208eb6b792dc316efe85",
+      "bytes": 2039879
+    },
+    {
+      "path": "localization/assets/text/extensions/ui-source.en.jsonl",
+      "sha256": "e3ec511c28dc76d2169fd9d005088d5f68ea9cf9d2327ce149ee43b4479c39ce",
+      "bytes": 19220
+    },
+    {
+      "path": "localization/assets/text/extensions/code-source.en.jsonl",
+      "sha256": "b9413508fdb5fe7be593bc709b39a93af0fcf47898fe946cb4f5c1de1c05a152",
+      "bytes": 9365
+    },
+    {
+      "path": "localization/ru/batches/001-interface.jsonl",
+      "sha256": "ed4c2fe74c2512ae9d0237002cdf72fb0fe81dea0fb45b773c6337a4b9c98a8a",
+      "bytes": 29810
+    },
+    {
+      "path": "localization/ru/batches/002-services-personnel.jsonl",
+      "sha256": "c9e6fecebcc7a5814f0c5ae2fc08c85f1ed8892af76cbba51472b9f5b0b65edf",
+      "bytes": 55391
+    },
+    {
+      "path": "localization/ru/batches/003-tutorials-management.jsonl",
+      "sha256": "44c830e9a3afc371a996bbc35dbd81ae7f018e963fcf6a836147253449e50465",
+      "bytes": 64180
+    },
+    {
+      "path": "localization/ru/batches/004-investigation-organizations.jsonl",
+      "sha256": "306591ac3ec59ffc2ff0b492002193fcc2abc7397731f9a0bc641cfb37b8a397",
+      "bytes": 60746
+    },
+    {
+      "path": "localization/ru/batches/005-assault-system.jsonl",
+      "sha256": "c67544270b403b1b6e515ec24a59eca76a7d8a97429ab39d99587e903e350601",
+      "bytes": 63638
+    },
+    {
+      "path": "localization/ru/batches/006-sandbox.jsonl",
+      "sha256": "8399b5cac8a5d053dd4ac42e77ca5d638c296031edf5eb0231d69324aff32fa0",
+      "bytes": 11828
+    },
+    {
+      "path": "localization/ru/batches/007-calls-0001-0040.jsonl",
+      "sha256": "4162f9d6e4fa95d17067b52ca4e2aaf89b92f65c60def5d032d4ac28331e5017",
+      "bytes": 29942
+    },
+    {
+      "path": "localization/ru/batches/008-calls-0041-0077.jsonl",
+      "sha256": "7f91a3ef559f73102467074338d9690aa3438eb62d20a2a9c8b94a60d53477af",
+      "bytes": 28514
+    },
+    {
+      "path": "localization/ru/batches/009-calls-0078-0120.jsonl",
+      "sha256": "c60c4d7aa38bd9d0293bffcc06fe68c46b03825107324e72d6bd49a701453e17",
+      "bytes": 34221
+    },
+    {
+      "path": "localization/ru/batches/010-calls-0121-0160.jsonl",
+      "sha256": "c7282110b2e9e8c4fa6d19bf4af896eebecce8bcf59b9231887090ae16fa37d7",
+      "bytes": 32957
+    },
+    {
+      "path": "localization/ru/batches/011-calls-0161-0200.jsonl",
+      "sha256": "254ff5e59d85ed0c6635c8581565dd604715f418ef895597e9cbb8429491aee7",
+      "bytes": 38453
+    },
+    {
+      "path": "localization/ru/batches/012-calls-0201-0240.jsonl",
+      "sha256": "c00490db6dab280c24f43a7ff3549eef2c8a4fd6608419e9937ae7a179a07b2a",
+      "bytes": 41021
+    },
+    {
+      "path": "localization/ru/batches/013-calls-0241-0280.jsonl",
+      "sha256": "1cef4de533ea94f0f2045091ffebd47e9982d4906d9c9c4275719ea89bc07f22",
+      "bytes": 36825
+    },
+    {
+      "path": "localization/ru/batches/014-calls-0281-0320.jsonl",
+      "sha256": "5267fc02af2c171e7c5fa660023135c980906511622d6fc4212067c348e31579",
+      "bytes": 40120
+    },
+    {
+      "path": "localization/ru/batches/015-calls-0321-0360.jsonl",
+      "sha256": "74f0ce8344457241257066932b67c5fd3e25f14f42ab5f47a33a6fb2f3b726f6",
+      "bytes": 33821
+    },
+    {
+      "path": "localization/ru/batches/016-calls-0361-0400.jsonl",
+      "sha256": "5d585c831778e673d6f48968bb4a9cf4181c8e5366d8841e247cba8000f5d679",
+      "bytes": 40307
+    },
+    {
+      "path": "localization/ru/batches/017-calls-0401-0440.jsonl",
+      "sha256": "5e0e5178d8483a52113df517635fc9be891d4f939e3e6e5b0849b7459f042a89",
+      "bytes": 31247
+    },
+    {
+      "path": "localization/ru/batches/018-calls-0441-0480.jsonl",
+      "sha256": "825ba7294896b60977d97c6b8d3ab3d340296019c2a8d55525f97bc53b184202",
+      "bytes": 33215
+    },
+    {
+      "path": "localization/ru/batches/019-calls-0481-0520.jsonl",
+      "sha256": "e2dc1030ba2ee4c701a9f88fa72a8b17834768171888113d954e934117f74155",
+      "bytes": 34126
+    },
+    {
+      "path": "localization/ru/batches/020-calls-0521-0560.jsonl",
+      "sha256": "b3a5382ef6ba278de19bad00afe6188d3a4dc2d2699b6ee981330a7427ef96f2",
+      "bytes": 30035
+    },
+    {
+      "path": "localization/ru/batches/021-calls-0561-0600.jsonl",
+      "sha256": "c8c739e511021a9c897c7f09b680586c0ae29c6386d23fd36bd042d1b53daa10",
+      "bytes": 28189
+    },
+    {
+      "path": "localization/ru/batches/022-calls-0601-0640.jsonl",
+      "sha256": "bcc43d2676ed7c77f240490b10a652d9ffa5d7711966b9bbb92035a017af707e",
+      "bytes": 32300
+    },
+    {
+      "path": "localization/ru/batches/023-calls-0641-0680.jsonl",
+      "sha256": "fb1a27aa954a484513892bd15a887d02ff307d0349baf11b2a463963c2f26049",
+      "bytes": 25407
+    },
+    {
+      "path": "localization/ru/batches/024-calls-0681-0700-and-5001-5020.jsonl",
+      "sha256": "6a91595c96cf983656e2c6d3b2e2efb42b32f4fee90206f2eaa02df4ca79fcee",
+      "bytes": 27683
+    },
+    {
+      "path": "localization/ru/batches/025-calls-5021-5060.jsonl",
+      "sha256": "51344e77721e22cd12d3666d63061b8463580ae8d1bd820fbe71ba02e634368f",
+      "bytes": 28943
+    },
+    {
+      "path": "localization/ru/batches/026-calls-5061-5100.jsonl",
+      "sha256": "fb9d2816dfd1445906f86624509425edcfb38756377ae3ff35b305b18d2d2439",
+      "bytes": 30503
+    },
+    {
+      "path": "localization/ru/batches/027-calls-5101-5140.jsonl",
+      "sha256": "1800ce3ac20ddc06bd8314e9a0e7a6090defd49a8c515e94bbde04cb9e6e5d6a",
+      "bytes": 32143
+    },
+    {
+      "path": "localization/ru/batches/028-calls-5141-5180.jsonl",
+      "sha256": "672a116e51a08baa983342d9b53b58c260c885fc6ba853b9b09f18743f7a5ed2",
+      "bytes": 29056
+    },
+    {
+      "path": "localization/ru/batches/029-calls-5181-5200.jsonl",
+      "sha256": "7ef6d552790141dba013b430d647bfbbad42d3d2666d7b119db329528624c664",
+      "bytes": 13621
+    },
+    {
+      "path": "localization/ru/batches/030-quests-5001-5005.jsonl",
+      "sha256": "d434c84ef615065fb4a125e2dd7a77063f3d16862698c2456e25d0038f00c078",
+      "bytes": 11857
+    },
+    {
+      "path": "localization/ru/batches/031-quests-5006-5017.jsonl",
+      "sha256": "3b45cd1271d2eec1856ea43847dea0c416ac49ab724f2454c322fbdd4d90f258",
+      "bytes": 24350
+    },
+    {
+      "path": "localization/ru/batches/032-quests-5017-5030.jsonl",
+      "sha256": "6f534fa502920f52d91704b497319aac8e3dc9a20a0771b9a2ecad4a5e01ec81",
+      "bytes": 22007
+    },
+    {
+      "path": "localization/ru/batches/033-quests-5030-5043.jsonl",
+      "sha256": "ac85696ca5e369f419158c84ed65eb62648c08ccd71f94639cde3e80c13060dc",
+      "bytes": 21896
+    },
+    {
+      "path": "localization/ru/batches/034-quests-5044-5056.jsonl",
+      "sha256": "360b7d8853d3a55d0603794314fa60191d3882109644196d3b13f75056980c44",
+      "bytes": 22837
+    },
+    {
+      "path": "localization/ru/batches/035-quests-5057-5070.jsonl",
+      "sha256": "97754db94b037e797e0aac287cac0a25fed8ee57dc734aede63b9fe6aff850a0",
+      "bytes": 22088
+    },
+    {
+      "path": "localization/ru/batches/036-quests-5071-5084.jsonl",
+      "sha256": "9b2a2dbd2043a65e0182b3a2ff72d24791ae7e690ec4a1e2678e185fec093a3e",
+      "bytes": 21937
+    },
+    {
+      "path": "localization/ru/batches/037-quests-5085-5098.jsonl",
+      "sha256": "bb3f1a5de093763e36125d655ea8a7b6521bb56f1d3a0ab3ea15327902b76a26",
+      "bytes": 21796
+    },
+    {
+      "path": "localization/ru/batches/038-quests-5098-5103.jsonl",
+      "sha256": "c013960629a98c61b02c8ae3c71ae05e88b44ad22a4c6d45ab065ffcac69d04a",
+      "bytes": 11444
+    },
+    {
+      "path": "localization/ru/batches/039-quests-5104-5116.jsonl",
+      "sha256": "396e3c7b954e2c462db1eaf038603c008bdd56d273fbc77426c19ffabe3d8f09",
+      "bytes": 23175
+    },
+    {
+      "path": "localization/ru/batches/040-quests-5117-5129.jsonl",
+      "sha256": "65ff4caa0db7f097fd381d087d48f35df56babaa5cbb3d8fcd16827b76866d7b",
+      "bytes": 23513
+    },
+    {
+      "path": "localization/ru/batches/041-quests-5131-5145.jsonl",
+      "sha256": "1184cb56d7c510fddd4ac34a9941282a39fc065a802e6d7498bb4902f2572341",
+      "bytes": 25916
+    },
+    {
+      "path": "localization/ru/batches/042-quests-5145-5155.jsonl",
+      "sha256": "b222118d4e548418a8e64d0bd9cb72f4a371f14f0eb1318f1d7515c20da98958",
+      "bytes": 21886
+    },
+    {
+      "path": "localization/ru/batches/043-quests-5156-5170.jsonl",
+      "sha256": "1a8e821a9af1a815420a88b71ccb2a8bad0dfb004e1e843956ad6ca44dab5bb8",
+      "bytes": 22659
+    },
+    {
+      "path": "localization/ru/batches/044-quests-5170-5182.jsonl",
+      "sha256": "1a195faded5ce24f91efb3467666fc6bc465943d95918a98551f5cfa33029340",
+      "bytes": 21155
+    },
+    {
+      "path": "localization/ru/batches/045-quests-5182-5195.jsonl",
+      "sha256": "9ff4743bbfad41f72ea464033df513ee215942c55f167cae8de5c9cc0e9056ea",
+      "bytes": 23794
+    },
+    {
+      "path": "localization/ru/batches/046-quests-5196-5200.jsonl",
+      "sha256": "c265e19efc439fd8f5e6a01f88679f64869e27c611ba6996eaa0cfa01ffddb05",
+      "bytes": 8581
+    },
+    {
+      "path": "localization/ru/batches/047-loot.jsonl",
+      "sha256": "15d76e24fa51420c0159c6d7900a256ecfe6be9b89181c990d22aa564b2d64f0",
+      "bytes": 1713
+    },
+    {
+      "path": "localization/ru/batches/048-locations-0001-0043.jsonl",
+      "sha256": "3ede771b24635433780be1426a45798988cf7e867a39b0552a40ef0f7db72cfb",
+      "bytes": 6939
+    },
+    {
+      "path": "localization/ru/batches/049-locations-0044-0123.jsonl",
+      "sha256": "6ffeee79709f89a14df83cf24885706ded5908e43a9a10b66f3bd10467def5d0",
+      "bytes": 13273
+    },
+    {
+      "path": "localization/ru/batches/050-locations-0124-3027.jsonl",
+      "sha256": "faa4f6ac2989c1c57ccb3c754b7b2c163cc64cafc2ff7451c2429d6cea9ed44c",
+      "bytes": 14012
+    },
+    {
+      "path": "localization/ru/batches/051-location-3028.jsonl",
+      "sha256": "117801560a5d1389658754083e4022173b7c8bb3116109c03e8403e4cc5b021f",
+      "bytes": 216
+    },
+    {
+      "path": "localization/ru/batches/052-investigations-0001-0004.jsonl",
+      "sha256": "14c915e1c9f91789c8ced3f8bcf0be8974b8ad2423e3898851d5e9a264cabd18",
+      "bytes": 22400
+    },
+    {
+      "path": "localization/ru/batches/053-investigations-0005-0008.jsonl",
+      "sha256": "b73e6b2801a2f2dd7d8311d8c5523012930326d7b0f315c53cfc421b2c673779",
+      "bytes": 21546
+    },
+    {
+      "path": "localization/ru/batches/054-investigations-0009-0012.jsonl",
+      "sha256": "fc1c81410cfb311269fc1c7093b4411a17851f8ff6c267caad1a60e3a8d7fa20",
+      "bytes": 25252
+    },
+    {
+      "path": "localization/ru/batches/055-investigations-0013-0016.jsonl",
+      "sha256": "5df09a11a79b932dc0d936d71e659cc34182a06c1375abd097a46aecc7651525",
+      "bytes": 29474
+    },
+    {
+      "path": "localization/ru/batches/056-investigations-0017-0020.jsonl",
+      "sha256": "7a58123593f785de32c7ba388f4d149938c69cb96e55de21f32579cfb908a168",
+      "bytes": 23465
+    },
+    {
+      "path": "localization/ru/batches/057-investigations-0021-0024.jsonl",
+      "sha256": "c09b8a6d84420fb51480451f67f768fc7b813ebee6adfba37957cf9a3452fbda",
+      "bytes": 21281
+    },
+    {
+      "path": "localization/ru/batches/058-investigations-0025-0028.jsonl",
+      "sha256": "9e10bb48c749d70537a5a37ea82f40ec348711f68e0466c80bc24d7ed7cf3893",
+      "bytes": 20592
+    },
+    {
+      "path": "localization/ru/batches/059-investigations-0029-0032.jsonl",
+      "sha256": "1716c4e1682382ce26a7c7a0fce5f6c852eeeb986ff3ca56887f9304c8e98fba",
+      "bytes": 20498
+    },
+    {
+      "path": "localization/ru/batches/060-investigations-0033-0036.jsonl",
+      "sha256": "d7307790a71b97f6992a50edb0666ca65a4ef91dd526a7a4b8b7656bf362f09c",
+      "bytes": 20573
+    },
+    {
+      "path": "localization/ru/batches/061-investigations-0037-0040.jsonl",
+      "sha256": "dc9bf48b6c6d588a8a396f98ebd76309293d32264fe5e86ae45a1a70d3cf02d3",
+      "bytes": 21687
+    },
+    {
+      "path": "localization/ru/batches/062-investigations-0041-0044.jsonl",
+      "sha256": "7627fca4be8d1df925fdf8b1e0e594824c3be8e70bd99539f38da155d8c62629",
+      "bytes": 28298
+    },
+    {
+      "path": "localization/ru/batches/063-investigations-0046-0049.jsonl",
+      "sha256": "2575a3f5b489be54f9007d78b9eabac4e53285e737f187708dfd3a34b794c33a",
+      "bytes": 18317
+    },
+    {
+      "path": "localization/ru/batches/064-investigations-0050-0053.jsonl",
+      "sha256": "ec4f5d04b5d3d7b5b07f30bf38f20075330835b3035a74591ae454688b5b5d79",
+      "bytes": 29307
+    },
+    {
+      "path": "localization/ru/batches/065-investigations-0054-0057.jsonl",
+      "sha256": "f6cc0c1956ad6dca71029576f246ed1f94b6521ac48fd64ab6db7bbf8febb7cf",
+      "bytes": 23785
+    },
+    {
+      "path": "localization/ru/batches/066-investigations-0058-0061.jsonl",
+      "sha256": "feca79c31b796340ed513a48a14e86d3ec98f155d68c38255514bbe4ff5f37b2",
+      "bytes": 17008
+    },
+    {
+      "path": "localization/ru/batches/067-investigations-0062-0064.jsonl",
+      "sha256": "1342f0c71635137a3fb80471fcac88b195fa768a0566d04da01ef6dfd40b3e02",
+      "bytes": 2303
+    },
+    {
+      "path": "localization/ru/batches/068-gangs-0001-0002.jsonl",
+      "sha256": "e0770b2c4e569acf4818352f09709e5ab9851bfd09660adb979f3ddac20fcd74",
+      "bytes": 5142
+    },
+    {
+      "path": "localization/ru/batches/069-gangs-0003-0008.jsonl",
+      "sha256": "04df3c52a86f9627c298c6310e9f3d133597081cffe9129955dd4cccfcae53f1",
+      "bytes": 20495
+    },
+    {
+      "path": "localization/ru/batches/070-gangs-0009-0013.jsonl",
+      "sha256": "0c66b66952d18b1ebafcc041b0798bbebe7d8fdbafaf5c58100bdb7984e78c5a",
+      "bytes": 3235
+    },
+    {
+      "path": "localization/ru/batches/071-crime-category-labels.jsonl",
+      "sha256": "08bd310a322b7b90b699df059f28143c4e655fa6095888a16f6c705878f41914",
+      "bytes": 11125
+    },
+    {
+      "path": "localization/ru/batches/072-sidejobs-0001-0015.jsonl",
+      "sha256": "126d5ff8c6c83067d0612b5bfe5dc4572c99d27aa7ca9964b9cc85209b80a5fd",
+      "bytes": 29119
+    },
+    {
+      "path": "localization/ru/batches/073-sidejobs-0016-0025.jsonl",
+      "sha256": "9141169982ac15f0c72a38f816de22c8acc64480a2633331df701cfcbc0ac05d",
+      "bytes": 23544
+    },
+    {
+      "path": "localization/ru/batches/074-sidejobs-0026-0032.jsonl",
+      "sha256": "c0ec67f6c1f8252dfc2fe8252942a9c8d616e49a4ff6b94f0aecab4d24e1b960",
+      "bytes": 14999
+    },
+    {
+      "path": "localization/ru/batches/075-mafia-war-0001-0040.jsonl",
+      "sha256": "a1d474abcd75862d6d72a756ba8c185b6fcd1cb21574e5244f53c75afebf8785",
+      "bytes": 30086
+    },
+    {
+      "path": "localization/ru/batches/076-mafia-war-0041-0060.jsonl",
+      "sha256": "4c8d42b197804c1b10f8bdddfe017a8d1097b3482de7bf6625e17c264c114ce5",
+      "bytes": 15347
+    },
+    {
+      "path": "localization/ru/batches/077-city-hall-requests-0001-0020.jsonl",
+      "sha256": "66edca2aa8f32e7d538f0ff257cbeffccf6a345262291542f97ade65e4efc534",
+      "bytes": 12183
+    },
+    {
+      "path": "localization/ru/batches/078-city-and-mafia-requests-0021-0048.jsonl",
+      "sha256": "47aa117d32a86762de4d1810c4ef6142ee2b9c785c94f2c1054b54700c342601",
+      "bytes": 16475
+    },
+    {
+      "path": "localization/ru/batches/079-special-orders-0001-0008.jsonl",
+      "sha256": "52113d14e12a8556aebf1e1d2c2b45eb984b298963eb5f13d9a9c3f3bc6e3403",
+      "bytes": 11801
+    },
+    {
+      "path": "localization/ru/batches/080-events-0001-0004.jsonl",
+      "sha256": "8449ddd0c48b2179ebcfe5760bbb8091a695430a7bbb7f6a6f4bf8ccff590e86",
+      "bytes": 21883
+    },
+    {
+      "path": "localization/ru/batches/081-events-0005-0006.jsonl",
+      "sha256": "662508949403242e432447d9910c956f7038a085433a28e040e474db607680b0",
+      "bytes": 6570
+    },
+    {
+      "path": "localization/ru/batches/082-hearings-0001-0005.jsonl",
+      "sha256": "adcb17d37546b1ef36a692056e0e189611795d96d87bc8e64aa3bb1e92790dcb",
+      "bytes": 11553
+    },
+    {
+      "path": "localization/ru/batches/083-hearings-0006-0012.jsonl",
+      "sha256": "7664199ceeeec197419614c211dbf1daec502a46949492d2e80defd113bc8031",
+      "bytes": 14989
+    },
+    {
+      "path": "localization/ru/batches/084-hearings-0013-0019.jsonl",
+      "sha256": "582963f9ef2473f7a2bd222e16b580f0d97ea986c6c450d39f526802bb4662aa",
+      "bytes": 13425
+    },
+    {
+      "path": "localization/ru/batches/085-hearings-0020-0026.jsonl",
+      "sha256": "2fc0a9f81083d8306281556b84aecd7ea44bef4d0f0f04ad2b1bd6a5742df6b8",
+      "bytes": 12255
+    },
+    {
+      "path": "localization/ru/batches/086-hearings-0027-0030.jsonl",
+      "sha256": "15cce034f1eb041761ca9a2f7168330926a806a5680216b5a0f40b23dcb29f38",
+      "bytes": 6458
+    },
+    {
+      "path": "localization/ru/batches/087-press-0001-0003.jsonl",
+      "sha256": "3c3f2339d01c7e806060c1db2bebfd92b63ab0d13739cb138fb1e67b85beffbd",
+      "bytes": 5352
+    },
+    {
+      "path": "localization/ru/batches/088-press-0004-0010.jsonl",
+      "sha256": "8441d38f7029be791fe500db101b9a0b7d2d974cd25419fc156c07a47bed10d7",
+      "bytes": 12890
+    },
+    {
+      "path": "localization/ru/batches/089-press-0011-0017.jsonl",
+      "sha256": "2b336a87d21f93fbf56d52a696478dbe1da2170f2598b5d508786407cea38e7f",
+      "bytes": 10378
+    },
+    {
+      "path": "localization/ru/batches/090-press-0018-0024.jsonl",
+      "sha256": "2577520ecf954d12a2e3b9da1515468fe6865ede2b3abd3c1e5fc38b1aa1bb0d",
+      "bytes": 9154
+    },
+    {
+      "path": "localization/ru/batches/091-press-0025-0031.jsonl",
+      "sha256": "8c3a3cf35a203411648e532fc59a9a12158ee6c528e0bd05b8ac389cc2f1afa1",
+      "bytes": 10372
+    },
+    {
+      "path": "localization/ru/batches/092-press-0032-0038.jsonl",
+      "sha256": "efe718d4ef1d216c8464535f1fddf0cbbe1fa341167ce8b7e91e184e64517bcf",
+      "bytes": 6156
+    },
+    {
+      "path": "localization/ru/batches/093-news-0001-0060.jsonl",
+      "sha256": "41c0bca944ffc1742531f0fd4cbd17310fac858aeeababf509b6ef5f05e3c1bc",
+      "bytes": 16120
+    },
+    {
+      "path": "localization/ru/batches/094-news-0061-0120.jsonl",
+      "sha256": "a397e3c4d14fb75d320aec23b091296f6a1eff34269426a288b2ec23eb12bf3d",
+      "bytes": 15244
+    },
+    {
+      "path": "localization/ru/batches/095-news-0121-0180.jsonl",
+      "sha256": "9bb1806ca010eceace6e12f53333896e5792c0c0497655d89dbd4757cab1af78",
+      "bytes": 15293
+    },
+    {
+      "path": "localization/ru/batches/096-news-0181-0240.jsonl",
+      "sha256": "e89a81e44b1101aeec8689fb9d258f2ae22a8383bbe6b50335436b24dd544940",
+      "bytes": 16200
+    },
+    {
+      "path": "localization/ru/batches/097-news-0241-0300.jsonl",
+      "sha256": "a0d7806c7e4f7d2dd1af82dde211fbfd7c35d94f1cf2b4a089a8ab60c14db136",
+      "bytes": 15752
+    },
+    {
+      "path": "localization/ru/batches/098-news-0301-0360.jsonl",
+      "sha256": "e68897569bf92d23b94b1b0a6644cf99bd215e922d0a3e950456b49e4d5a6228",
+      "bytes": 15187
+    },
+    {
+      "path": "localization/ru/batches/099-news-0361-0419.jsonl",
+      "sha256": "c33996fc1acc9a6793caca737486c623faf788be572542e6bf8129c725b8cbee",
+      "bytes": 16166
+    },
+    {
+      "path": "localization/ru/batches/100-vinyl-0001-0014.jsonl",
+      "sha256": "4b0c6a0c027290211a98f96429036cc3584b4287cced0fb66111d6a21c7f17ad",
+      "bytes": 10410
+    },
+    {
+      "path": "localization/ru/batches/101-vinyl-0019-0036.jsonl",
+      "sha256": "3b13714baf53446d27fd2361dc352269e1c07f8b2c67f770e27a990492057518",
+      "bytes": 11782
+    },
+    {
+      "path": "localization/ru/batches/102-vinyl-0037-0049.jsonl",
+      "sha256": "4c91dba015a44b4112623042a6ccaec65371994795268cd6fc34605e114f8fa0",
+      "bytes": 4929
+    },
+    {
+      "path": "localization/ru/batches/103-psychological-test.jsonl",
+      "sha256": "c63935b558711b97aa48382cccd1079c80a71b3efb242d88e632b068ce6506fd",
+      "bytes": 6048
+    },
+    {
+      "path": "localization/ru/batches/104-time-off-reasons-0001-0022.jsonl",
+      "sha256": "c44bd4ec09e71b0fe69f09a2cb81220e5eb4aa7e25d31b1aaa5e055c73a0c7af",
+      "bytes": 10724
+    },
+    {
+      "path": "localization/ru/batches/105-time-off-reasons-0023-0043.jsonl",
+      "sha256": "6289c46dee02633ce10f9e803fc711723cbc204619571d2f497082706b4d33d1",
+      "bytes": 10594
+    },
+    {
+      "path": "localization/ru/batches/106-story-0002-0080.jsonl",
+      "sha256": "5f5722dc8e3e18b7b29cfcb7af2b27f654b7aa06317589f4d099258dbe886cc7",
+      "bytes": 15487
+    },
+    {
+      "path": "localization/ru/batches/107-story-0083-0157.jsonl",
+      "sha256": "c123e82f771b75b9dd3fc223a849f84cb4e215b37f1c6a3cc63f8b2eb2aa939d",
+      "bytes": 23706
+    },
+    {
+      "path": "localization/ru/batches/108-story-0161-0223.jsonl",
+      "sha256": "5fde17f9847137746d14de73f0e75ff972ea00d7b2e703b2e6c8f433b37c41fa",
+      "bytes": 19430
+    },
+    {
+      "path": "localization/ru/batches/109-story-0227-0285.jsonl",
+      "sha256": "21880427bfd543731bc09716876874284a4fcd5340854e401eb67b1338121e78",
+      "bytes": 18378
+    },
+    {
+      "path": "localization/ru/batches/110-story-0287-0320.jsonl",
+      "sha256": "a8ec6f9587b7e963430ad7a10e748d71312c4dc2a784247e98ad02e6641fb610",
+      "bytes": 12265
+    },
+    {
+      "path": "localization/ru/batches/111-story-0322-0341.jsonl",
+      "sha256": "4dfb14bfc8c18620f305cbe009fd781735d18b44d17d50766504d1abba160426",
+      "bytes": 7613
+    },
+    {
+      "path": "localization/ru/batches/112-story-0343-0426.jsonl",
+      "sha256": "ddaadd1ada03db5294bd4d384093d706f1d2880a7bf16b5d98afea04f8bfac71",
+      "bytes": 23036
+    },
+    {
+      "path": "localization/ru/batches/113-story-0428-0450.jsonl",
+      "sha256": "2b308c3e35ee5b450c2c69817acc6181a19ec45061838006d5518804c2a8a0f0",
+      "bytes": 6206
+    },
+    {
+      "path": "localization/ru/batches/114-story-0452-0489.jsonl",
+      "sha256": "7c53b58be5170bfd6f408b33652ee1d52485ff16d7dd021b7ee8fcb9c5a6107c",
+      "bytes": 13704
+    },
+    {
+      "path": "localization/ru/batches/115-story-0491-0526.jsonl",
+      "sha256": "eeb9b43100455aba886347f88a0d611975a6402b1028606f05bf33c79962d1d0",
+      "bytes": 12757
+    },
+    {
+      "path": "localization/ru/batches/116-story-0532-0543.jsonl",
+      "sha256": "1234f0a00b71a9a7413d49570bc0207e8d322e9f50f3d7b140c3802875f51c41",
+      "bytes": 4076
+    },
+    {
+      "path": "localization/ru/batches/117-story-0546-0619.jsonl",
+      "sha256": "9a9951ac86f28bd3f9ef125b2ed15b980af742a53fb4657d318a60303641b79c",
+      "bytes": 19722
+    },
+    {
+      "path": "localization/ru/batches/118-story-0621-0658.jsonl",
+      "sha256": "3d376dcce592bab897ebf49f32dc10f1faee9d75d384b2181a30b297112aaefb",
+      "bytes": 12289
+    },
+    {
+      "path": "localization/ru/batches/119-story-0663-0695.jsonl",
+      "sha256": "3ecb2f8b6dffd2790455629fadf3e02d129e5b02d7062c48a1d9ce075cc57a8c",
+      "bytes": 9753
+    },
+    {
+      "path": "localization/ru/batches/120-story-0699-0752.jsonl",
+      "sha256": "0720851602226d1ae272c44932805adb89fead0f1553da541189fe490c748e90",
+      "bytes": 16468
+    },
+    {
+      "path": "localization/ru/batches/121-newspaper-fallback.jsonl",
+      "sha256": "761be774c117b1a9cf40b677303da7659d671c59a0dd949093ae26830601352f",
+      "bytes": 663
+    },
+    {
+      "path": "localization/ru/batches/122-story-0756-0801.jsonl",
+      "sha256": "5a4568626203a454bcd77f46531689437ba93b626f6425ca619aa073be40b0d3",
+      "bytes": 11761
+    },
+    {
+      "path": "localization/ru/batches/123-story-0820-0863.jsonl",
+      "sha256": "8708e97fcfa5d7ee4adaf6805c4e0ac14109aa2208a0bbdbbe216cc5ea11ef68",
+      "bytes": 12426
+    },
+    {
+      "path": "localization/ru/batches/124-story-0866-0904.jsonl",
+      "sha256": "0c1eb0069349905d1895e431566f55ed46edbf0b4ad30766b3376dc569b71f64",
+      "bytes": 13349
+    },
+    {
+      "path": "localization/ru/batches/125-story-0906-0927.jsonl",
+      "sha256": "106bd852925f8752f7e90eb38f6c05dd98fccc71a98cf536b3c9bc0686a0177b",
+      "bytes": 7949
+    },
+    {
+      "path": "localization/ru/batches/126-story-0930-0967.jsonl",
+      "sha256": "32cffd884e72ff222b982fd7d5374db4530300473a5290f6d7ffb924adf3776f",
+      "bytes": 10334
+    },
+    {
+      "path": "localization/ru/batches/127-story-0973-1020.jsonl",
+      "sha256": "dcde2c84b9c7a0cc20b42f3f0c038ba4c15a913a12a5bf463f406743c8bfa6ed",
+      "bytes": 13356
+    },
+    {
+      "path": "localization/ru/batches/128-story-1022-1069.jsonl",
+      "sha256": "5250e80077f719ceceef43e284f5467752a3ae27dfd34c0ba4ce5616a8038975",
+      "bytes": 12620
+    },
+    {
+      "path": "localization/ru/batches/129-story-1072-1097.jsonl",
+      "sha256": "cab2f58cc92352c5a41b39ae78c1b870588ef80fa1e3dc5158ac97feebe7de69",
+      "bytes": 6085
+    },
+    {
+      "path": "localization/ru/batches/130-story-1100-1174.jsonl",
+      "sha256": "385f26c78c594790f4547f77e8ea3b5fa737a9241b816b4207cd8a0e4308e6dc",
+      "bytes": 23731
+    },
+    {
+      "path": "localization/ru/batches/131-story-1177-1223.jsonl",
+      "sha256": "5e9a5dbc99a7c5b683960ca4e3eb177832bdff296c0e6eeba05c31e9141d2175",
+      "bytes": 9974
+    },
+    {
+      "path": "localization/ru/batches/132-story-1227-1272.jsonl",
+      "sha256": "be999427010548a431f4620e2b240d5d10dbb01132ce85df752058a6ddaaf355",
+      "bytes": 8898
+    },
+    {
+      "path": "localization/ru/batches/133-story-1279-1306.jsonl",
+      "sha256": "182fcaa67962bc86d2fdf2ae9893b974785ce15da125fd936f00e91d482fe9e2",
+      "bytes": 8518
+    },
+    {
+      "path": "localization/ru/batches/134-story-1308-1391.jsonl",
+      "sha256": "4cf2c1b314f88618a4eae557cbb3831d054ab7a292fc1fca4b92929588ecfe9d",
+      "bytes": 16902
+    },
+    {
+      "path": "localization/ru/batches/135-story-1397-1443.jsonl",
+      "sha256": "f907512fa205a7ae1a4f9e9eb4ad701b97900034faf7f06bbe8c5845ad5e33c2",
+      "bytes": 8528
+    },
+    {
+      "path": "localization/ru/batches/136-story-1448-1489.jsonl",
+      "sha256": "6411482271e46b3c8bb065a5099f85b90450a5ea355232f0821b5240f5a03635",
+      "bytes": 12078
+    },
+    {
+      "path": "localization/ru/batches/137-story-1495-1533.jsonl",
+      "sha256": "9e70b9cf04ad372db12e73e1305c13b9061154f4268cab601465c0de3f9ae6ce",
+      "bytes": 11551
+    },
+    {
+      "path": "localization/ru/batches/138-story-1537-1566.jsonl",
+      "sha256": "53d9697b50ca79719c02de4fee88abb9138316b1869b62a2f66d5908efdad6ae",
+      "bytes": 6538
+    },
+    {
+      "path": "localization/ru/batches/139-story-1569-1619.jsonl",
+      "sha256": "df857c628bc6955ce44f598401859d22023b3eefb219f1ae8bd50956729c4362",
+      "bytes": 16521
+    },
+    {
+      "path": "localization/ru/batches/140-story-1621-1682.jsonl",
+      "sha256": "ad1ae6b495b778e40596b247e6158c8a709d892dacc85e60ea91a3787939f76b",
+      "bytes": 13434
+    },
+    {
+      "path": "localization/ru/batches/141-personnel-cop-0001-0090.jsonl",
+      "sha256": "393f208656ff364febc487cca5e4029db5e60ed3c7fc378a267e4474844b18df",
+      "bytes": 24727
+    },
+    {
+      "path": "localization/ru/batches/142-personnel-cop-0091-0150.jsonl",
+      "sha256": "532d8f1f48aeef476ea08ddc47a2c857c062f927105f6e500ca7f4da021dace7",
+      "bytes": 16664
+    },
+    {
+      "path": "localization/ru/batches/143-personnel-cop-0151-1063.jsonl",
+      "sha256": "12b889a9307685b367a6a40ef00ac3297978141f13827c2f939bd4788e5a1ab5",
+      "bytes": 25191
+    },
+    {
+      "path": "localization/ru/batches/144-personnel-detectives.jsonl",
+      "sha256": "c48b60de63d2529dec496a7a8109a8f588c32d03cb15640e5c597995e9244ead",
+      "bytes": 20098
+    },
+    {
+      "path": "localization/ru/batches/145-interrogations-0001-0026.jsonl",
+      "sha256": "edc48cc6e83729d85fddf47df567253197b8ab917ca0baae885d8620265c9768",
+      "bytes": 16591
+    },
+    {
+      "path": "localization/ru/batches/146-interrogations-0027-0052.jsonl",
+      "sha256": "5abd278f66f5014da056f3532ae163638a74bb8ffe2b513f44cc2295c341817d",
+      "bytes": 15113
+    },
+    {
+      "path": "localization/ru/batches/147-generated-investigation-labels.jsonl",
+      "sha256": "edaddea8fb06a4d4599ca1582f4d6969d2799dc4e6f69ddcb7e12faa15592467",
+      "bytes": 17334
+    },
+    {
+      "path": "localization/ru/batches/148-dentist-messages.jsonl",
+      "sha256": "38e716beb7a6ef3cd2bf5cf2355053d8c4522b69d74105f89c16704b5b5702f5",
+      "bytes": 8671
+    },
+    {
+      "path": "localization/ru/batches/149-unusual-offers.jsonl",
+      "sha256": "8f8c076558c19cc17be842b20ec3125804e6359463f8bcbd89a8d583cc17b111",
+      "bytes": 17879
+    },
+    {
+      "path": "localization/ru/batches/150-jackass-dialogue.jsonl",
+      "sha256": "d63e883f8f88f23229df36bc6092739b91b9b0d1a362add532822690407b2a4f",
+      "bytes": 13721
+    },
+    {
+      "path": "localization/ru/batches/151-atticus-offers.jsonl",
+      "sha256": "5f9f4e0e399a57c28f51628db83b8f6bcfb6aba703439b20716938dbd5fd642f",
+      "bytes": 13528
+    },
+    {
+      "path": "localization/ru/batches/152-union-church-offers.jsonl",
+      "sha256": "d1abe090a850ddfb46238375612936f5f889563bd339e106c04bbb841739abb0",
+      "bytes": 19241
+    },
+    {
+      "path": "localization/ru/batches/153-climax-chaffee-informants.jsonl",
+      "sha256": "0af7eeb639da6774e5f8f8a7d64272af31643d4aff521a5f677b0f795abcb7e1",
+      "bytes": 38369
+    },
+    {
+      "path": "localization/ru/batches/154-climax-city-hall-informants.jsonl",
+      "sha256": "b25e55390336dc23caf86bca95e883991c1e0cca1d1980b20f81b1bf51cc9115",
+      "bytes": 31357
+    },
+    {
+      "path": "localization/ru/batches/155-shared-ui-code-extensions.jsonl",
+      "sha256": "6c07cc94908cbd3baf28f1d909031c531dfbd67d228c15293883be6425dd0fc3",
+      "bytes": 30043
+    },
+    {
+      "path": "source/glossary.draft.json",
+      "sha256": "f763ac1a3cc869a123464834b35687c1d3e1d23b37758eb98b7579b8043e28cd",
+      "bytes": 14859
+    },
+    {
+      "path": "localization/ru/progress.json",
+      "sha256": "13050c22d278f5323e65eff760fce65155d638a5d2714cb0261da532693daeca",
+      "bytes": 63794
+    },
+    {
+      "path": "localization/review/mandatory-regressions.json",
+      "sha256": "f97b6e3eee7e268a0a2795f640d71f54abffc472e8cbd6e8f9e8ee820aa16427",
+      "bytes": 11311
+    },
+    {
+      "path": "localization/review/intentional-source-preservation.json",
+      "sha256": "029396a3b7f0adedc18831195224c6fc33212a29d35100bf717fb8c1f357c976",
+      "bytes": 2199
+    },
+    {
+      "path": "localization/ru/special-scene-decisions.json",
+      "sha256": "89cecd3eb8031da82ad15b8086932296373a922991e66716ff53aa95e1a55ac3",
+      "bytes": 17498
+    },
+    {
+      "path": "localization/review/ui-source-role-reconciliation-01.json",
+      "sha256": "5b34a5e04192c92c76039ebf236caf40314d2a700e97c5f6bc3d38d46aa2814f",
+      "bytes": 559142
+    },
+    {
+      "path": "localization/review/ru-contextual-repeat-decisions.draft.json",
+      "sha256": "de0e31c30fe2aebe6560e705489d80292550c0244feac9222a82a534f37dcf5b",
+      "bytes": 2805
+    }
+  ],
+  "candidate": "localization/ru/text.ru.draft.jsonl",
+  "candidateSha256": "177fb524f90004c9d1c1e9fc9f50d2154a9c708f3d69d15fbd5e0df32acd7123",
+  "sourceOccurrences": 10297,
+  "batchOrder": [
+    "localization/ru/batches/001-interface.jsonl",
+    "localization/ru/batches/002-services-personnel.jsonl",
+    "localization/ru/batches/003-tutorials-management.jsonl",
+    "localization/ru/batches/004-investigation-organizations.jsonl",
+    "localization/ru/batches/005-assault-system.jsonl",
+    "localization/ru/batches/006-sandbox.jsonl",
+    "localization/ru/batches/007-calls-0001-0040.jsonl",
+    "localization/ru/batches/008-calls-0041-0077.jsonl",
+    "localization/ru/batches/009-calls-0078-0120.jsonl",
+    "localization/ru/batches/010-calls-0121-0160.jsonl",
+    "localization/ru/batches/011-calls-0161-0200.jsonl",
+    "localization/ru/batches/012-calls-0201-0240.jsonl",
+    "localization/ru/batches/013-calls-0241-0280.jsonl",
+    "localization/ru/batches/014-calls-0281-0320.jsonl",
+    "localization/ru/batches/015-calls-0321-0360.jsonl",
+    "localization/ru/batches/016-calls-0361-0400.jsonl",
+    "localization/ru/batches/017-calls-0401-0440.jsonl",
+    "localization/ru/batches/018-calls-0441-0480.jsonl",
+    "localization/ru/batches/019-calls-0481-0520.jsonl",
+    "localization/ru/batches/020-calls-0521-0560.jsonl",
+    "localization/ru/batches/021-calls-0561-0600.jsonl",
+    "localization/ru/batches/022-calls-0601-0640.jsonl",
+    "localization/ru/batches/023-calls-0641-0680.jsonl",
+    "localization/ru/batches/024-calls-0681-0700-and-5001-5020.jsonl",
+    "localization/ru/batches/025-calls-5021-5060.jsonl",
+    "localization/ru/batches/026-calls-5061-5100.jsonl",
+    "localization/ru/batches/027-calls-5101-5140.jsonl",
+    "localization/ru/batches/028-calls-5141-5180.jsonl",
+    "localization/ru/batches/029-calls-5181-5200.jsonl",
+    "localization/ru/batches/030-quests-5001-5005.jsonl",
+    "localization/ru/batches/031-quests-5006-5017.jsonl",
+    "localization/ru/batches/032-quests-5017-5030.jsonl",
+    "localization/ru/batches/033-quests-5030-5043.jsonl",
+    "localization/ru/batches/034-quests-5044-5056.jsonl",
+    "localization/ru/batches/035-quests-5057-5070.jsonl",
+    "localization/ru/batches/036-quests-5071-5084.jsonl",
+    "localization/ru/batches/037-quests-5085-5098.jsonl",
+    "localization/ru/batches/038-quests-5098-5103.jsonl",
+    "localization/ru/batches/039-quests-5104-5116.jsonl",
+    "localization/ru/batches/040-quests-5117-5129.jsonl",
+    "localization/ru/batches/041-quests-5131-5145.jsonl",
+    "localization/ru/batches/042-quests-5145-5155.jsonl",
+    "localization/ru/batches/043-quests-5156-5170.jsonl",
+    "localization/ru/batches/044-quests-5170-5182.jsonl",
+    "localization/ru/batches/045-quests-5182-5195.jsonl",
+    "localization/ru/batches/046-quests-5196-5200.jsonl",
+    "localization/ru/batches/047-loot.jsonl",
+    "localization/ru/batches/048-locations-0001-0043.jsonl",
+    "localization/ru/batches/049-locations-0044-0123.jsonl",
+    "localization/ru/batches/050-locations-0124-3027.jsonl",
+    "localization/ru/batches/051-location-3028.jsonl",
+    "localization/ru/batches/052-investigations-0001-0004.jsonl",
+    "localization/ru/batches/053-investigations-0005-0008.jsonl",
+    "localization/ru/batches/054-investigations-0009-0012.jsonl",
+    "localization/ru/batches/055-investigations-0013-0016.jsonl",
+    "localization/ru/batches/056-investigations-0017-0020.jsonl",
+    "localization/ru/batches/057-investigations-0021-0024.jsonl",
+    "localization/ru/batches/058-investigations-0025-0028.jsonl",
+    "localization/ru/batches/059-investigations-0029-0032.jsonl",
+    "localization/ru/batches/060-investigations-0033-0036.jsonl",
+    "localization/ru/batches/061-investigations-0037-0040.jsonl",
+    "localization/ru/batches/062-investigations-0041-0044.jsonl",
+    "localization/ru/batches/063-investigations-0046-0049.jsonl",
+    "localization/ru/batches/064-investigations-0050-0053.jsonl",
+    "localization/ru/batches/065-investigations-0054-0057.jsonl",
+    "localization/ru/batches/066-investigations-0058-0061.jsonl",
+    "localization/ru/batches/067-investigations-0062-0064.jsonl",
+    "localization/ru/batches/068-gangs-0001-0002.jsonl",
+    "localization/ru/batches/069-gangs-0003-0008.jsonl",
+    "localization/ru/batches/070-gangs-0009-0013.jsonl",
+    "localization/ru/batches/071-crime-category-labels.jsonl",
+    "localization/ru/batches/072-sidejobs-0001-0015.jsonl",
+    "localization/ru/batches/073-sidejobs-0016-0025.jsonl",
+    "localization/ru/batches/074-sidejobs-0026-0032.jsonl",
+    "localization/ru/batches/075-mafia-war-0001-0040.jsonl",
+    "localization/ru/batches/076-mafia-war-0041-0060.jsonl",
+    "localization/ru/batches/077-city-hall-requests-0001-0020.jsonl",
+    "localization/ru/batches/078-city-and-mafia-requests-0021-0048.jsonl",
+    "localization/ru/batches/079-special-orders-0001-0008.jsonl",
+    "localization/ru/batches/080-events-0001-0004.jsonl",
+    "localization/ru/batches/081-events-0005-0006.jsonl",
+    "localization/ru/batches/082-hearings-0001-0005.jsonl",
+    "localization/ru/batches/083-hearings-0006-0012.jsonl",
+    "localization/ru/batches/084-hearings-0013-0019.jsonl",
+    "localization/ru/batches/085-hearings-0020-0026.jsonl",
+    "localization/ru/batches/086-hearings-0027-0030.jsonl",
+    "localization/ru/batches/087-press-0001-0003.jsonl",
+    "localization/ru/batches/088-press-0004-0010.jsonl",
+    "localization/ru/batches/089-press-0011-0017.jsonl",
+    "localization/ru/batches/090-press-0018-0024.jsonl",
+    "localization/ru/batches/091-press-0025-0031.jsonl",
+    "localization/ru/batches/092-press-0032-0038.jsonl",
+    "localization/ru/batches/093-news-0001-0060.jsonl",
+    "localization/ru/batches/094-news-0061-0120.jsonl",
+    "localization/ru/batches/095-news-0121-0180.jsonl",
+    "localization/ru/batches/096-news-0181-0240.jsonl",
+    "localization/ru/batches/097-news-0241-0300.jsonl",
+    "localization/ru/batches/098-news-0301-0360.jsonl",
+    "localization/ru/batches/099-news-0361-0419.jsonl",
+    "localization/ru/batches/100-vinyl-0001-0014.jsonl",
+    "localization/ru/batches/101-vinyl-0019-0036.jsonl",
+    "localization/ru/batches/102-vinyl-0037-0049.jsonl",
+    "localization/ru/batches/103-psychological-test.jsonl",
+    "localization/ru/batches/104-time-off-reasons-0001-0022.jsonl",
+    "localization/ru/batches/105-time-off-reasons-0023-0043.jsonl",
+    "localization/ru/batches/106-story-0002-0080.jsonl",
+    "localization/ru/batches/107-story-0083-0157.jsonl",
+    "localization/ru/batches/108-story-0161-0223.jsonl",
+    "localization/ru/batches/109-story-0227-0285.jsonl",
+    "localization/ru/batches/110-story-0287-0320.jsonl",
+    "localization/ru/batches/111-story-0322-0341.jsonl",
+    "localization/ru/batches/112-story-0343-0426.jsonl",
+    "localization/ru/batches/113-story-0428-0450.jsonl",
+    "localization/ru/batches/114-story-0452-0489.jsonl",
+    "localization/ru/batches/115-story-0491-0526.jsonl",
+    "localization/ru/batches/116-story-0532-0543.jsonl",
+    "localization/ru/batches/117-story-0546-0619.jsonl",
+    "localization/ru/batches/118-story-0621-0658.jsonl",
+    "localization/ru/batches/119-story-0663-0695.jsonl",
+    "localization/ru/batches/120-story-0699-0752.jsonl",
+    "localization/ru/batches/121-newspaper-fallback.jsonl",
+    "localization/ru/batches/122-story-0756-0801.jsonl",
+    "localization/ru/batches/123-story-0820-0863.jsonl",
+    "localization/ru/batches/124-story-0866-0904.jsonl",
+    "localization/ru/batches/125-story-0906-0927.jsonl",
+    "localization/ru/batches/126-story-0930-0967.jsonl",
+    "localization/ru/batches/127-story-0973-1020.jsonl",
+    "localization/ru/batches/128-story-1022-1069.jsonl",
+    "localization/ru/batches/129-story-1072-1097.jsonl",
+    "localization/ru/batches/130-story-1100-1174.jsonl",
+    "localization/ru/batches/131-story-1177-1223.jsonl",
+    "localization/ru/batches/132-story-1227-1272.jsonl",
+    "localization/ru/batches/133-story-1279-1306.jsonl",
+    "localization/ru/batches/134-story-1308-1391.jsonl",
+    "localization/ru/batches/135-story-1397-1443.jsonl",
+    "localization/ru/batches/136-story-1448-1489.jsonl",
+    "localization/ru/batches/137-story-1495-1533.jsonl",
+    "localization/ru/batches/138-story-1537-1566.jsonl",
+    "localization/ru/batches/139-story-1569-1619.jsonl",
+    "localization/ru/batches/140-story-1621-1682.jsonl",
+    "localization/ru/batches/141-personnel-cop-0001-0090.jsonl",
+    "localization/ru/batches/142-personnel-cop-0091-0150.jsonl",
+    "localization/ru/batches/143-personnel-cop-0151-1063.jsonl",
+    "localization/ru/batches/144-personnel-detectives.jsonl",
+    "localization/ru/batches/145-interrogations-0001-0026.jsonl",
+    "localization/ru/batches/146-interrogations-0027-0052.jsonl",
+    "localization/ru/batches/147-generated-investigation-labels.jsonl",
+    "localization/ru/batches/148-dentist-messages.jsonl",
+    "localization/ru/batches/149-unusual-offers.jsonl",
+    "localization/ru/batches/150-jackass-dialogue.jsonl",
+    "localization/ru/batches/151-atticus-offers.jsonl",
+    "localization/ru/batches/152-union-church-offers.jsonl",
+    "localization/ru/batches/153-climax-chaffee-informants.jsonl",
+    "localization/ru/batches/154-climax-city-hall-informants.jsonl",
+    "localization/ru/batches/155-shared-ui-code-extensions.jsonl"
+  ],
+  "preflight": {
+    "status": "reuse-unchanged-verified-candidate",
+    "path": "localization/checks/ru-confirmation-corrections-structure-01.json",
+    "sha256": "79910821af0c42fd383bb3dc6ae0ca37a960231c6b89b1ae8b159ef2b87c9314",
+    "candidateSha256": "177fb524f90004c9d1c1e9fc9f50d2154a9c708f3d69d15fbd5e0df32acd7123"
+  },
+  "sourceUi": "All 2178 UI objects have recorded origins; upstream qualifications remain recorded. No source gate silently accepted.",
+  "specialScenes": "Three case groups prepared; remaining case decisions and source ambiguities must be closed in the full review.",
+  "execution": "Read complete source-target fields with related source/gameplay context. Collect all objective findings before applying one correction batch. Record exact changed/dependency closure and review correction deltas.",
+  "independentReview": "unavailable; no independent reviewer dispatched",
+  "coverage": "Read coverage belongs in separate incremental receipts. Snapshot creation counts as zero reviewed rows.",
+  "runtime": "Final wording untested in game; synthetic earlier probes do not establish final runtime acceptance."
+}

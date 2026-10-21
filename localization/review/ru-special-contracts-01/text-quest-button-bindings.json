@@ -1,0 +1,32 @@
+{
+  "sourceResourcesSha256": "79e8b1fb2158655ed4f221629e3c41c87d1a821ed842d98d470cada0449e7c9c",
+  "controllerPathId": 53491,
+  "controllerRawSha256": "1499444aef175643665e01f6d195d9f4b9aeb85b0c4be8b78df3cfbee87d9659",
+  "bindings": [
+    {
+      "displayIndex": 0,
+      "textPathId": 51675,
+      "buttonPathId": 40819,
+      "method": "OnOptionSelected",
+      "intArgument": 0,
+      "buttonRawSha256": "d99d12f88b7a39e9b0a8e4403ed87b932c32fbcc35dca44a0832adb5ca506f22"
+    },
+    {
+      "displayIndex": 1,
+      "textPathId": 47617,
+      "buttonPathId": 46772,
+      "method": "OnOptionSelected",
+      "intArgument": 1,
+      "buttonRawSha256": "b7876ed8d94380c4b14ce9d98fbdbc273ff584ed22cd3eabae9a7b054f0c69df"
+    },
+    {
+      "displayIndex": 2,
+      "textPathId": 48367,
+      "buttonPathId": 40998,
+      "method": "OnOptionSelected",
+      "intArgument": 2,
+      "buttonRawSha256": "ad1b18ed3f957467b17973be835821cb39abb828622cfffc20f1a33399ea298f"
+    }
+  ],
+  "status": "three serialized native button arguments match OptionTexts indices; static only"
+}

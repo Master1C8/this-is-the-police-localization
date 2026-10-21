@@ -1,0 +1,67 @@
+{
+  "kind": "explicit-author-context-decision-not-full-semantic-acceptance",
+  "exceptions": [
+    {
+      "source": "JACK: That's it?",
+      "cases": [
+        {
+          "id": "SCENE0360_TEXT",
+          "uid": "TextDatabase/08467",
+          "sourceSha256": "4dbcdaed6f6b0898d6fa922dc17a5197c5c2d4a23b6047a76664a5e1ebd98b5c",
+          "targetSha256": "fa294b6fab3aded83ea475d613964f947b7f390816699db95159cb393dc6a7ff",
+          "reading": "Asks whether work is the only destination, before driver reveals a ranch stop.",
+          "context": [
+            {
+              "id": "SCENE0358_TEXT",
+              "sourceSha256": "c95f61701a9dfa3cb8ccf5057081940c4057c574da9ecb56da3b3c05b76f1519"
+            },
+            {
+              "id": "SCENE0359_TEXT",
+              "sourceSha256": "a522c9ae3f5978e9bc8cea1981d9292504650f56c3d08187190d112c2f5deb95"
+            },
+            {
+              "id": "SCENE0361_TEXT",
+              "sourceSha256": "7cac4caac299d3398c6de2e70db6246472c30552c6cf92738311050e00806e98"
+            },
+            {
+              "id": "SCENE0363_TEXT",
+              "sourceSha256": "aebaaedf1b39a01e106493f0399e804e12bd7200d5bb5ffc316fffb93ba1d1cb"
+            }
+          ]
+        },
+        {
+          "id": "SCENE1191_TEXT",
+          "uid": "TextDatabase/09298",
+          "sourceSha256": "4dbcdaed6f6b0898d6fa922dc17a5197c5c2d4a23b6047a76664a5e1ebd98b5c",
+          "targetSha256": "d4fb155ff67a12d2d0760c7671bdd6c2c166d4e0e35ef2886b0de882780cde3e",
+          "reading": "Asks whether the envelope is the expected private-detective delivery; Emma asks what it refers to.",
+          "context": [
+            {
+              "id": "SCENE1190_TEXT",
+              "sourceSha256": "aa3e79d4df68f1abd6214a6187274390a32a327036b7a2d6d1e732c35ed92856"
+            },
+            {
+              "id": "SCENE1192_TEXT",
+              "sourceSha256": "09dc5d5b51e8c6c6448c516e761e69b6feee5794341aafdbe046b8eb8576e628"
+            },
+            {
+              "id": "SCENE1193_TEXT",
+              "sourceSha256": "f1f6b3f07bcadaf2102f4ccbdf34681b5e09ca273a24805edc990b9c0f1df238"
+            },
+            {
+              "id": "SCENE1195_TEXT",
+              "sourceSha256": "68ea4ffb9f7479a5d4d87eaadc439120a22c7212fa91679d96b5904aa78f5862"
+            },
+            {
+              "id": "SCENE1196_TEXT",
+              "sourceSha256": "a50dc81ed994caadd32c04d2793727f89d909016002e0a3c16b59185dde108fd"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "policy": "Only these exact IDs, source/context hashes and target hashes are allowed to differ. All unexplained repeat variants still fail. Same-ID duplicate source records remain governed by the unchanged assembler contract.",
+  "fullSemanticAudit": "pending",
+  "independentReview": "not run"
+}

@@ -1,0 +1,279 @@
+{
+  "kind": "requirement-by-requirement-current-russian-localization-acceptance",
+  "candidateSha256": "1b31ca900e66a14fcb8bed6070f1863e869293e189692b649eb9788c8e3c6259",
+  "status": "localization-and-local-delivery-verified-canonical-git-integration-pending",
+  "rules": [
+    {
+      "id": "R01",
+      "surface": "Owner exclusions",
+      "requirements": [
+        "Five opening-credit values stay exact English.",
+        "All credits databases and raster/SVG artwork remain exact; no image translation assignments."
+      ],
+      "assessment": "satisfied-by-composed-source-semantic-structural-and-bounded-runtime-evidence",
+      "evidence": [
+        "localization/checks/ru-final-structure-04.json",
+        "localization/checks/ru-final-original-installation-04.json"
+      ]
+    },
+    {
+      "id": "R02",
+      "surface": "Shared inventory and last-wins IDs",
+      "requirements": [
+        "10297 occurrence UIDs in exact source order; no null targets.",
+        "Duplicate IDs retain identical targets, including empty duplicates.",
+        "Every started locale uses the same source inventory."
+      ],
+      "assessment": "satisfied-by-composed-source-semantic-structural-and-bounded-runtime-evidence",
+      "evidence": [
+        "localization/checks/ru-final-structure-04.json",
+        "localization/review/ru-source-gate-consolidation-02.json",
+        "localization/multilingual/manifest.json"
+      ]
+    },
+    {
+      "id": "R03",
+      "surface": "Ninth locale and originals",
+      "requirements": [
+        "RussianVNRevival1000 is a distinct selectable persistent locale.",
+        "Eight shipped slots remain binary exact, including Russian.",
+        "Original application and owner saves remain untouched."
+      ],
+      "assessment": "satisfied-by-composed-source-semantic-structural-and-bounded-runtime-evidence",
+      "evidence": [
+        "localization/candidates/ru-metadata-fixed-qa-1b31ca900e66-03/native-test-review.json",
+        "localization/checks/ru-final-original-installation-04.json"
+      ]
+    },
+    {
+      "id": "R04",
+      "surface": "Character agreement and address",
+      "requirements": [
+        "Trace actual subjects,addressees,possessors and pronoun antecedents.",
+        "Known facts,known pronouns,unknown gender and required neutral reference remain distinct.",
+        "No gender inference from names,occupations,appearance,voice or relationships."
+      ],
+      "assessment": "satisfied-by-composed-source-semantic-structural-and-bounded-runtime-evidence",
+      "evidence": [
+        "localization/review/ru-correction-cycle-03/author-delta-review.json",
+        "localization/review/ru-correction-cycle-02/author-delta-review.json"
+      ]
+    },
+    {
+      "id": "R05",
+      "surface": "Hidden identities and information state",
+      "requirements": [
+        "Preserve anonymous Lana caller before introduction.",
+        "Keep original Dentist distinct from Jordan copycat, including mistaken male profile before reveal.",
+        "Preserve Chaffee/Robespierre reveal timing and proposed cover stories versus completed deaths."
+      ],
+      "assessment": "satisfied-by-composed-source-semantic-structural-and-bounded-runtime-evidence",
+      "evidence": [
+        "localization/review/ru-special-contracts-02/preparation-coverage.json"
+      ]
+    },
+    {
+      "id": "R06",
+      "surface": "Protected syntax and display labels",
+      "requirements": [
+        "Exact placeholders,markup grammar,commands and non-display operands.",
+        "Source speaker labels are identity evidence; localized visible labels follow StoryTextField parsing.",
+        "Keep explicit PALME alias and whitespace variants; all source fields remain exact."
+      ],
+      "assessment": "satisfied-by-composed-source-semantic-structural-and-bounded-runtime-evidence",
+      "evidence": [
+        "localization/checks/ru-final-structure-04.json",
+        "localization/review/ru-correction-cycle-01/consumer-format-outputs-03.json"
+      ]
+    },
+    {
+      "id": "R07",
+      "surface": "Message employee-card serialization",
+      "requirements": [
+        "No unreviewed literal square brackets in source/target message text.",
+        "Appended employee IDs remain technical and parse as cards,not visible prose.",
+        "Check actual consumer Trim,backlog reopening and close-label queue behavior; do not claim runtime from a Python scan."
+      ],
+      "assessment": "satisfied-by-composed-source-semantic-structural-and-bounded-runtime-evidence",
+      "evidence": [
+        "localization/checks/ru-final-message-brackets-04.json",
+        "localization/candidates/ru-installed-message-errors-1b31ca900e66-01/native-test-review.json"
+      ]
+    },
+    {
+      "id": "R08",
+      "surface": "Quantities,conditions and dynamic names",
+      "requirements": [
+        "Keep money,counts,time,weapon specificity and injury/death severity.",
+        "Validate grammatical joins with real generated surnames and variable actor counts.",
+        "Character claims,medical assertions,threats,hypotheses and outcomes preserve attribution and modality."
+      ],
+      "assessment": "satisfied-by-composed-source-semantic-structural-and-bounded-runtime-evidence",
+      "evidence": [
+        "localization/review/ru-correction-cycle-01/consumer-format-fixtures-03.json",
+        "localization/review/ru-correction-cycle-01/consumer-format-outputs-03.json"
+      ]
+    },
+    {
+      "id": "R09",
+      "surface": "Glossary use and callbacks",
+      "requirements": [
+        "Inflect approved terms naturally without collapsing distinct concepts.",
+        "Preserve copcake pun,comic title function and named locations.",
+        "Dependency selectors include aliases,inflections and indirect referents,not only literal matches."
+      ],
+      "assessment": "satisfied-by-composed-source-semantic-structural-and-bounded-runtime-evidence",
+      "evidence": [
+        "source/glossary.draft.json",
+        "source/glossary-ru.json"
+      ]
+    },
+    {
+      "id": "R10",
+      "surface": "Save/load and navigation",
+      "requirements": [
+        "Retain corruption/save/load distinctions and retry/continue callback direction.",
+        "Check menus,locale selector,input prompts and save/load UI in actual game."
+      ],
+      "assessment": "satisfied-by-composed-source-semantic-structural-and-bounded-runtime-evidence",
+      "evidence": [
+        "localization/candidates/ru-installed-message-errors-1b31ca900e66-01/native-test-review.json",
+        "localization/candidates/ru-installed-error-renderer-isolation-1b31ca900e66-01/native-test-review.json",
+        "localization/checks/ru-error-png-pixel-reconciliation-04.json"
+      ]
+    },
+    {
+      "id": "R11",
+      "surface": "Scene branches and tactical clues",
+      "requirements": [
+        "Review complete exchanges in actual playback order and branch context.",
+        "Keep IsRight,PackIndex,GangId,assault choices and generated keys exact.",
+        "Retain trap evidence,doors,windows,stairs,positions and capacities that change gameplay."
+      ],
+      "assessment": "satisfied-by-composed-source-semantic-structural-and-bounded-runtime-evidence",
+      "evidence": [
+        "localization/review/ru-special-contracts-02/preparation-coverage.json",
+        "localization/candidates/ru-metadata-fixed-qa-1b31ca900e66-03/native-test-review.json",
+        "localization/candidates/ru-installed-textquest-1b31ca900e66-01/native-test-review.json"
+      ]
+    },
+    {
+      "id": "R12",
+      "surface": "Repeated wording",
+      "requirements": [
+        "Same-ID duplicates must match; equal English in different contexts may differ only with reviewed evidence.",
+        "Scope S40 reuse to verified pairs; never copy first-branch gift lines into S41."
+      ],
+      "assessment": "satisfied-by-composed-source-semantic-structural-and-bounded-runtime-evidence",
+      "evidence": [
+        "localization/review/ru-own-reuse-S40-2.json",
+        "localization/checks/ru-final-structure-04.json"
+      ]
+    },
+    {
+      "id": "R13",
+      "surface": "Font roles and compact displays",
+      "requirements": [
+        "Both LCD mode labels contain exactly7 characters.",
+        "Check actual Cyrillic,punctuation,fallbacks,weights,wrapping and handwritten/pixel/world-space roles.",
+        "Synthetic probes do not accept final wording."
+      ],
+      "assessment": "satisfied-by-composed-source-semantic-structural-and-bounded-runtime-evidence",
+      "evidence": [
+        "localization/checks/ru-font-corpus-1b31ca900e66-01.json",
+        "localization/checks/ru-installed-native-pixel-04.json",
+        "localization/checks/ru-installed-native-review-04.json",
+        "localization/checks/ru-vizor-native-acceptance-04.json",
+        "localization/candidates/ru-installed-vizor-errors-1b31ca900e66-02/qa-lcd-open.txt",
+        "localization/candidates/ru-installed-vizor-errors-1b31ca900e66-02/qa-lcd-play.txt"
+      ]
+    },
+    {
+      "id": "R14",
+      "surface": "Shared serialized/code extensions",
+      "requirements": [
+        "All47 UI fields and15 code templates bind only the custom locale.",
+        "Display templates retain original prefix-concat semantics,currency markers and numeric values.",
+        "Resolve legacy/editor-only reachability explicitly rather than silently dropping source text."
+      ],
+      "assessment": "satisfied-by-composed-source-semantic-structural-and-bounded-runtime-evidence",
+      "evidence": [
+        "localization/review/ru-source-gate-consolidation-02.json",
+        "localization/candidates/ru-metadata-fixed-qa-1b31ca900e66-01/native-test-review.json"
+      ]
+    },
+    {
+      "id": "R15",
+      "surface": "Newspaper clue mechanism",
+      "requirements": [
+        "Column decorations are verified text-free only in inspected pinned subtrees.",
+        "Resolve actual promised hidden-message owner and any linguistic clue contract.",
+        "Keep localized fallback binding and final visible headlines valid."
+      ],
+      "assessment": "satisfied-by-composed-source-semantic-structural-and-bounded-runtime-evidence",
+      "evidence": [
+        "localization/checks/ru-vizor-native-acceptance-04.json",
+        "localization/review/newspaper-message-boundary.json"
+      ]
+    }
+  ],
+  "commonEvidence": [
+    "localization/review/ru-final-semantic-coverage-04.json",
+    "localization/review/ru-independent-diff-02/review.json",
+    "localization/review/ru-source-gate-consolidation-02.json",
+    "localization/checks/ru-current-package-final-04.json"
+  ],
+  "evidenceSha256": {
+    "localization/candidates/ru-installed-error-renderer-isolation-1b31ca900e66-01/native-test-review.json": "afa904e6c7373af58193daccd80ce202613c7c20835d7d34d207ea3764c25e7a",
+    "localization/candidates/ru-installed-message-errors-1b31ca900e66-01/native-test-review.json": "cf8dbd6596960780597bf4695b7c9a1bb0d44d2aa040be0722d2436ce6e92840",
+    "localization/candidates/ru-installed-textquest-1b31ca900e66-01/native-test-review.json": "0bc02bcc74bf56a4ac8f732e10fe50540f26f4900f270fe227a4185dbaa3e703",
+    "localization/candidates/ru-installed-vizor-errors-1b31ca900e66-02/qa-lcd-open.txt": "7dfcb1080642ec370d05ed32854493fcaacd37d153b7e26c2b71d3c1954bb544",
+    "localization/candidates/ru-installed-vizor-errors-1b31ca900e66-02/qa-lcd-play.txt": "90f121e13ca8d052e601882901e8805841efda77d75a87ee1e79c6763775bf35",
+    "localization/candidates/ru-metadata-fixed-qa-1b31ca900e66-01/native-test-review.json": "af0f2f17eac4177352db5c6aad8114042e9e56f9d214a57e3975a57de67489b5",
+    "localization/candidates/ru-metadata-fixed-qa-1b31ca900e66-03/native-test-review.json": "ded0de2b2263ad68995ef1fc2f6405f4772a71ae7f0094dd0a5d4ebcec77be26",
+    "localization/checks/ru-current-package-final-04.json": "13d2bcfd0b9fc6aba48d4e0de960d479e176ea7a4b44de996409355c401f4111",
+    "localization/checks/ru-error-png-pixel-reconciliation-04.json": "83303b30f47ee25fba6204fd40a4cabbffb138dc3b01da5318ace3bb70f3fcef",
+    "localization/checks/ru-final-message-brackets-04.json": "384f904d77bc000fff1487e48f10c58520680ee1faaafc8a75c78eabef71a8f9",
+    "localization/checks/ru-final-original-installation-04.json": "157747a060dae7cec2caf973355638433bfb6974ef40bd20505e45144787ec7f",
+    "localization/checks/ru-final-structure-04.json": "79910821af0c42fd383bb3dc6ae0ca37a960231c6b89b1ae8b159ef2b87c9314",
+    "localization/checks/ru-font-corpus-1b31ca900e66-01.json": "50d524772bd672c213142f3bb7f677bffbdb199b0de71b28d01250d5bb7193a1",
+    "localization/checks/ru-installed-native-pixel-04.json": "c9f0418e970c2e293216c0c52853c1581090c5b19117196888c98cf49f22408d",
+    "localization/checks/ru-installed-native-review-04.json": "511d373f897c00b5af31d2e224c152566f6c7001ed82116489eea3422caab865",
+    "localization/checks/ru-vizor-native-acceptance-04.json": "1a5f4a006129ba21331f561698317679211acd19911d134b822fbcd3b21be1d3",
+    "localization/multilingual/manifest.json": "b795014cbc0c6ad3c78f15a8e5628ee1633b824d57260137de4521304a67ea57",
+    "localization/review/newspaper-message-boundary.json": "b57d94eab878209fc91e4a4a6012eb4378621b735ef5ed8ada760c74db40a65a",
+    "localization/review/ru-correction-cycle-01/consumer-format-fixtures-03.json": "ebc2cdebfce731c450b1cc0ccd01ad197c3ab0fd5667d87f66602688567f6e07",
+    "localization/review/ru-correction-cycle-01/consumer-format-outputs-03.json": "5de4a99afcdff0cae0566f2f843a98870a96f634de4888b1d2ce6a2dec64e024",
+    "localization/review/ru-correction-cycle-02/author-delta-review.json": "8cbd0b2dbea517eb67a301c7f6c898093d2f4878a0f44240e27e4b5c8915522a",
+    "localization/review/ru-correction-cycle-03/author-delta-review.json": "14f5dceacb8b396d2d02feca11077093af4a66eecaa2cc91c7c34d71d6787457",
+    "localization/review/ru-final-semantic-coverage-04.json": "f5861ad18b9b9a896a0dd6c7688c751c27c81e1e0b6b3989f1bf0c43261dcbae",
+    "localization/review/ru-independent-diff-02/review.json": "0e6b2371565bfc7e201aa0a6e39f0fa9b3ab799316bb605d5e124578c1fdfce9",
+    "localization/review/ru-own-reuse-S40-2.json": "c778c61bf165b1952be6d947ed780e7cccd0c314f86f20a0b7b8a265fae663e3",
+    "localization/review/ru-source-gate-consolidation-02.json": "3249cea8047161b76058bd4f5f1b42528b45bb62ef609c219f72bf07e2bae677",
+    "localization/review/ru-special-contracts-02/preparation-coverage.json": "81ddfa467c4b6b1536bdb00fb793e278b4db9ad44257aeda2024bcfdbf0ad146",
+    "source/glossary-ru.json": "43624bb87654f84143e6e7db4516a96e11e200a6fb08895f1dd6a441aef01e15",
+    "source/glossary.draft.json": "f763ac1a3cc869a123464834b35687c1d3e1d23b37758eb98b7579b8043e28cd"
+  },
+  "nativeScope": [
+    "actual menus and persistent custom ninth locale, original eight locales preserved",
+    "actual S05 choice callbacks and corresponding branch subtitles, not entire cutscenes/campaign traversal",
+    "one native text quest shown in distinct randomized permutations and all three semantic callback values",
+    "actual message card parser/Trim, in-memory backlog, queued caption behavior and stored-message reopening; direct native handler boundary, not physical backlog list click",
+    "actual save/load/corruption captions and both choice handlers; storage operations replaced by safe callbacks",
+    "native TMP_UI/3D/pixel/handwritten examples; all32 font roles statically covered, runtime provider/extension contracts checked on native engine",
+    "actual native note chronology predicate, random authored proverb and longest authored proverb layout, known/unknown ratings and eliminated-mafia state"
+  ],
+  "limits": [
+    "No claim of exhaustive whole-campaign or every-screen native traversal.",
+    "No actual disk-corruption/retry I/O; original game/storage algorithms unchanged.",
+    "Old owner backlog entries retain previously rendered saved text; they are not retrotranslated.",
+    "LCD mode branches create exact authored seven-character values through actual UpdateLCD; small blinking screenshot readability is not credited as a full playback demonstration.",
+    "Full author semantic read retained for unchanged targets;211 changed occurrence targets all lie in accepted1736-row independent dependency closure. No fresh whole-corpus semantic-read credit from validators.",
+    "Independent reviewer identity is identifiable in retained report; model/reasoning/token telemetry unavailable and not invented."
+  ],
+  "deliveryManifest": "dist/ru-local-delivery-manifest.json",
+  "remainingRequiredWork": [
+    "Canonical Git integration per owner instruction: canonical folder is not a repository and no author name/email is configured. Owner identity or explicit exception question remains pending."
+  ],
+  "publication": "not authorized or performed"
+}

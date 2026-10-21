@@ -1,0 +1,109 @@
+{
+  "kind": "complete-draft-structural-coverage-not-semantic-or-runtime-acceptance",
+  "sourceInputs": [
+    {
+      "path": "text/source.en.jsonl",
+      "kind": "game-text",
+      "sourceLocale": "en",
+      "occurrences": 10235,
+      "sha256": "06345d938d61582b97c96e7a076156afbfe40092d2e9208eb6b792dc316efe85"
+    },
+    {
+      "path": "text/extensions/ui-source.en.jsonl",
+      "kind": "serialized-logical-text",
+      "occurrences": 47,
+      "sha256": "e3ec511c28dc76d2169fd9d005088d5f68ea9cf9d2327ce149ee43b4479c39ce",
+      "sourceLocale": "en"
+    },
+    {
+      "path": "text/extensions/code-source.en.jsonl",
+      "kind": "code-visible-text",
+      "occurrences": 15,
+      "sha256": "b9413508fdb5fe7be593bc709b39a93af0fcf47898fe946cb4f5c1de1c05a152",
+      "sourceLocale": "en"
+    }
+  ],
+  "glossarySha256": "43624bb87654f84143e6e7db4516a96e11e200a6fb08895f1dd6a441aef01e15",
+  "draftSha256": "7be57ceb744320ae6a56af5aaf911ae32817124cd54e6a70a122c5b305a26656",
+  "translatedOnlySha256": "ce1394f0db80854b0a744615f812c22520257b64c018504f439b8c43e1cd9854",
+  "batches": [
+    {
+      "authoredFile": "localization/ru/batches/151-atticus-offers.targets.json",
+      "authoredSha256": "aeca521f72437a6b4b5782011baa26b79211d8d7940b9625cf0a0f406ffe4c74",
+      "boundFile": "localization/ru/batches/151-atticus-offers.jsonl",
+      "boundSha256": "5f9f4e0e399a57c28f51628db83b8f6bcfb6aba703439b20716938dbd5fd642f",
+      "occurrences": 9,
+      "keys": 9
+    },
+    {
+      "authoredFile": "localization/ru/batches/152-union-church-offers.targets.json",
+      "authoredSha256": "c82b09ede78e46e67c8f6351ebf0ae8678ce5e9b0375bae1f4bfbb45a271ad88",
+      "boundFile": "localization/ru/batches/152-union-church-offers.jsonl",
+      "boundSha256": "d1abe090a850ddfb46238375612936f5f889563bd339e106c04bbb841739abb0",
+      "occurrences": 11,
+      "keys": 11
+    },
+    {
+      "authoredFile": "localization/ru/batches/153-climax-chaffee-informants.targets.json",
+      "authoredSha256": "f354338083525997a6c0db12fad1d43fe3a13ace2dfb38533e5e6a973bac17e0",
+      "boundFile": "localization/ru/batches/153-climax-chaffee-informants.jsonl",
+      "boundSha256": "0af7eeb639da6774e5f8f8a7d64272af31643d4aff521a5f677b0f795abcb7e1",
+      "occurrences": 69,
+      "keys": 68
+    },
+    {
+      "authoredFile": "localization/ru/batches/154-climax-city-hall-informants.targets.json",
+      "authoredSha256": "2336f606f0ac3f01d9f12093f9eef01400669ffcf08f5b3ba49f2d571450a763",
+      "boundFile": "localization/ru/batches/154-climax-city-hall-informants.jsonl",
+      "boundSha256": "b25e55390336dc23caf86bca95e883991c1e0cca1d1980b20f81b1bf51cc9115",
+      "occurrences": 64,
+      "keys": 64
+    },
+    {
+      "authoredFile": "localization/ru/batches/155-shared-ui-code-extensions.targets.json",
+      "authoredSha256": "4d9cd935575c06384883c339061413485000b64b995ace957ec49014c4dda64b",
+      "boundFile": "localization/ru/batches/155-shared-ui-code-extensions.jsonl",
+      "boundSha256": "6c07cc94908cbd3baf28f1d909031c531dfbd67d228c15293883be6425dd0fc3",
+      "occurrences": 61,
+      "keys": 61
+    }
+  ],
+  "all10297OccurrencesHaveStringTargets": true,
+  "authoredNonemptyOccurrences": 8233,
+  "authoredOccurrences": 8235,
+  "emptySourcePreserved": 2059,
+  "creditOccurrencesPreserved": 5,
+  "untranslatedOccurrences": 0,
+  "climaxOccurrences": 133,
+  "climaxDistinctKeys": 132,
+  "lcdSevenCharacterTargets": true,
+  "currencyTemplateRestored": true,
+  "completeValidator": {
+    "path": "localization/checks/ru-complete-draft-structure.json",
+    "sha256": "79910821af0c42fd383bb3dc6ae0ca37a960231c6b89b1ae8b159ef2b87c9314",
+    "result": {
+      "status": "passed",
+      "excludedImagesAndCredits": "passed",
+      "checkedOutputFiles": 6143,
+      "checkedInstallationFiles": 90,
+      "textOccurrences": 10235,
+      "uniqueTextKeys": 10210,
+      "contextScalarsExactlyCompared": 50494,
+      "pngIntegrityDimensionsAndModes": 2467,
+      "allEightLanguageSlotsBinaryEquality": true,
+      "priorEnglishExtractionEquality": true,
+      "candidate": "passed-structure-only",
+      "semanticReview": "not-run",
+      "runtime": "not-run",
+      "containerReinsertion": "not-run",
+      "additionalWorldSpaceUiObjectsExactlyCompared": 8,
+      "translationSourceOccurrences": 10297,
+      "translationSourceFiles": 3,
+      "mainTableOpeningCreditsPreservedByPolicy": 5
+    }
+  },
+  "assemblyHelperSha256": "02d7525462a068b773671abe29e08324104a72dadb29255c02fd161236d70805",
+  "fullSemanticAudit": "pending",
+  "runtimeFinalWording": "not tested",
+  "productionPackage": "not built"
+}

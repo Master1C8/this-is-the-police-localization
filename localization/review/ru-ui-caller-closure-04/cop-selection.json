@@ -1,0 +1,1269 @@
+{
+  "target": "CopSelectionWindow::Show",
+  "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "matches": [
+    {
+      "type": "InYourFaceMission/\u003CStartTheDay\u003Ec__AnonStoreyD9",
+      "method": "System.Void InYourFaceMission/\u003CStartTheDay\u003Ec__AnonStoreyD9::\u003C\u003Em__BE(System.Boolean)",
+      "hits": [
+        83
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldfld",
+          "operand": "InYourFaceMission InYourFaceMission/\u003CStartTheDay\u003Ec__AnonStoreyD9::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 6,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 7,
+          "op": "call",
+          "operand": "System.Void InYourFaceMission::set_IsDone(System.Boolean)"
+        },
+        {
+          "offset": 12,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 13,
+          "op": "brfalse",
+          "operand": "IL_0058: ret"
+        },
+        {
+          "offset": 18,
+          "op": "call",
+          "operand": "T BaseWindowSingleton\u00601\u003CCopSelectionWindow\u003E::get_Instance()"
+        },
+        {
+          "offset": 23,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 24,
+          "op": "ldfld",
+          "operand": "InYourFaceMission InYourFaceMission/\u003CStartTheDay\u003Ec__AnonStoreyD9::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 29,
+          "op": "call",
+          "operand": "System.String InYourFaceMission::get_Title()"
+        },
+        {
+          "offset": 34,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 35,
+          "op": "ldfld",
+          "operand": "System.String InYourFaceMission/\u003CStartTheDay\u003Ec__AnonStoreyD9::message"
+        },
+        {
+          "offset": 40,
+          "op": "ldc.i4.3",
+          "operand": null
+        },
+        {
+          "offset": 41,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 42,
+          "op": "ldsfld",
+          "operand": "System.Func\u00602\u003CEmployee,System.Boolean\u003E InYourFaceMission/\u003CStartTheDay\u003Ec__AnonStoreyD9::\u003C\u003Ef__am$cache4"
+        },
+        {
+          "offset": 47,
+          "op": "brtrue.s",
+          "operand": "IL_0042: ldsfld System.Func\u00602\u003CEmployee,System.Boolean\u003E InYourFaceMission/\u003CStartTheDay\u003Ec__AnonStoreyD9::\u003C\u003Ef__am$cache4"
+        },
+        {
+          "offset": 49,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 50,
+          "op": "ldftn",
+          "operand": "System.Boolean InYourFaceMission/\u003CStartTheDay\u003Ec__AnonStoreyD9::\u003C\u003Em__BF(Employee)"
+        },
+        {
+          "offset": 56,
+          "op": "newobj",
+          "operand": "System.Void System.Func\u00602\u003CEmployee,System.Boolean\u003E::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 61,
+          "op": "stsfld",
+          "operand": "System.Func\u00602\u003CEmployee,System.Boolean\u003E InYourFaceMission/\u003CStartTheDay\u003Ec__AnonStoreyD9::\u003C\u003Ef__am$cache4"
+        },
+        {
+          "offset": 66,
+          "op": "ldsfld",
+          "operand": "System.Func\u00602\u003CEmployee,System.Boolean\u003E InYourFaceMission/\u003CStartTheDay\u003Ec__AnonStoreyD9::\u003C\u003Ef__am$cache4"
+        },
+        {
+          "offset": 71,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 72,
+          "op": "ldftn",
+          "operand": "System.Void InYourFaceMission/\u003CStartTheDay\u003Ec__AnonStoreyD9::\u003C\u003Em__C0(System.Collections.Generic.List\u00601\u003CEmployee\u003E)"
+        },
+        {
+          "offset": 78,
+          "op": "newobj",
+          "operand": "System.Void System.Action\u00601\u003CSystem.Collections.Generic.List\u00601\u003CEmployee\u003E\u003E::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 83,
+          "op": "callvirt",
+          "operand": "System.Void CopSelectionWindow::Show(System.String,System.String,System.Int32,System.Boolean,System.Func\u00602\u003CEmployee,System.Boolean\u003E,System.Action\u00601\u003CSystem.Collections.Generic.List\u00601\u003CEmployee\u003E\u003E)"
+        },
+        {
+          "offset": 88,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "AtticusServiceCard",
+      "method": "System.Void AtticusServiceCard::OnYesClicked()",
+      "hits": [
+        108,
+        188
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldfld",
+          "operand": "AtticusServices AtticusServiceCard::Service"
+        },
+        {
+          "offset": 6,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 7,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 8,
+          "op": "switch",
+          "operand": "IL_0026,IL_0076,IL_00c6,IL_00eb,IL_0110"
+        },
+        {
+          "offset": 33,
+          "op": "br",
+          "operand": "IL_011f: ldstr \u0022Invalid service: \u0022"
+        },
+        {
+          "offset": 38,
+          "op": "call",
+          "operand": "T BaseWindowSingleton\u00601\u003CCopSelectionWindow\u003E::get_Instance()"
+        },
+        {
+          "offset": 43,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 44,
+          "op": "ldfld",
+          "operand": "AtticusServices AtticusServiceCard::Service"
+        },
+        {
+          "offset": 49,
+          "op": "call",
+          "operand": "System.String AtticusServicesExtensions::GetTitle(AtticusServices)"
+        },
+        {
+          "offset": 54,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 55,
+          "op": "ldfld",
+          "operand": "AtticusServices AtticusServiceCard::Service"
+        },
+        {
+          "offset": 60,
+          "op": "call",
+          "operand": "System.String AtticusServicesExtensions::GetHint(AtticusServices)"
+        },
+        {
+          "offset": 65,
+          "op": "ldc.i4.8",
+          "operand": null
+        },
+        {
+          "offset": 66,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 67,
+          "op": "ldsfld",
+          "operand": "System.Func\u00602\u003CEmployee,System.Boolean\u003E AtticusServiceCard::\u003C\u003Ef__am$cache1"
+        },
+        {
+          "offset": 72,
+          "op": "brtrue.s",
+          "operand": "IL_005b: ldsfld System.Func\u00602\u003CEmployee,System.Boolean\u003E AtticusServiceCard::\u003C\u003Ef__am$cache1"
+        },
+        {
+          "offset": 74,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 75,
+          "op": "ldftn",
+          "operand": "System.Boolean AtticusServiceCard::\u003COnYesClicked\u003Em__140(Employee)"
+        },
+        {
+          "offset": 81,
+          "op": "newobj",
+          "operand": "System.Void System.Func\u00602\u003CEmployee,System.Boolean\u003E::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 86,
+          "op": "stsfld",
+          "operand": "System.Func\u00602\u003CEmployee,System.Boolean\u003E AtticusServiceCard::\u003C\u003Ef__am$cache1"
+        },
+        {
+          "offset": 91,
+          "op": "ldsfld",
+          "operand": "System.Func\u00602\u003CEmployee,System.Boolean\u003E AtticusServiceCard::\u003C\u003Ef__am$cache1"
+        },
+        {
+          "offset": 96,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 97,
+          "op": "ldftn",
+          "operand": "System.Void AtticusServiceCard::\u003COnYesClicked\u003Em__141(System.Collections.Generic.List\u00601\u003CEmployee\u003E)"
+        },
+        {
+          "offset": 103,
+          "op": "newobj",
+          "operand": "System.Void System.Action\u00601\u003CSystem.Collections.Generic.List\u00601\u003CEmployee\u003E\u003E::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 108,
+          "op": "callvirt",
+          "operand": "System.Void CopSelectionWindow::Show(System.String,System.String,System.Int32,System.Boolean,System.Func\u00602\u003CEmployee,System.Boolean\u003E,System.Action\u00601\u003CSystem.Collections.Generic.List\u00601\u003CEmployee\u003E\u003E)"
+        },
+        {
+          "offset": 113,
+          "op": "br",
+          "operand": "IL_013a: ret"
+        },
+        {
+          "offset": 118,
+          "op": "call",
+          "operand": "T BaseWindowSingleton\u00601\u003CCopSelectionWindow\u003E::get_Instance()"
+        },
+        {
+          "offset": 123,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 124,
+          "op": "ldfld",
+          "operand": "AtticusServices AtticusServiceCard::Service"
+        },
+        {
+          "offset": 129,
+          "op": "call",
+          "operand": "System.String AtticusServicesExtensions::GetTitle(AtticusServices)"
+        },
+        {
+          "offset": 134,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 135,
+          "op": "ldfld",
+          "operand": "AtticusServices AtticusServiceCard::Service"
+        },
+        {
+          "offset": 140,
+          "op": "call",
+          "operand": "System.String AtticusServicesExtensions::GetHint(AtticusServices)"
+        },
+        {
+          "offset": 145,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 146,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 147,
+          "op": "ldsfld",
+          "operand": "System.Func\u00602\u003CEmployee,System.Boolean\u003E AtticusServiceCard::\u003C\u003Ef__am$cache2"
+        },
+        {
+          "offset": 152,
+          "op": "brtrue.s",
+          "operand": "IL_00ab: ldsfld System.Func\u00602\u003CEmployee,System.Boolean\u003E AtticusServiceCard::\u003C\u003Ef__am$cache2"
+        },
+        {
+          "offset": 154,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 155,
+          "op": "ldftn",
+          "operand": "System.Boolean AtticusServiceCard::\u003COnYesClicked\u003Em__142(Employee)"
+        },
+        {
+          "offset": 161,
+          "op": "newobj",
+          "operand": "System.Void System.Func\u00602\u003CEmployee,System.Boolean\u003E::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 166,
+          "op": "stsfld",
+          "operand": "System.Func\u00602\u003CEmployee,System.Boolean\u003E AtticusServiceCard::\u003C\u003Ef__am$cache2"
+        },
+        {
+          "offset": 171,
+          "op": "ldsfld",
+          "operand": "System.Func\u00602\u003CEmployee,System.Boolean\u003E AtticusServiceCard::\u003C\u003Ef__am$cache2"
+        },
+        {
+          "offset": 176,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 177,
+          "op": "ldftn",
+          "operand": "System.Void AtticusServiceCard::\u003COnYesClicked\u003Em__143(System.Collections.Generic.List\u00601\u003CEmployee\u003E)"
+        },
+        {
+          "offset": 183,
+          "op": "newobj",
+          "operand": "System.Void System.Action\u00601\u003CSystem.Collections.Generic.List\u00601\u003CEmployee\u003E\u003E::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 188,
+          "op": "callvirt",
+          "operand": "System.Void CopSelectionWindow::Show(System.String,System.String,System.Int32,System.Boolean,System.Func\u00602\u003CEmployee,System.Boolean\u003E,System.Action\u00601\u003CSystem.Collections.Generic.List\u00601\u003CEmployee\u003E\u003E)"
+        },
+        {
+          "offset": 193,
+          "op": "br",
+          "operand": "IL_013a: ret"
+        },
+        {
+          "offset": 198,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 199,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 200,
+          "op": "ldfld",
+          "operand": "AtticusServices AtticusServiceCard::Service"
+        },
+        {
+          "offset": 205,
+          "op": "call",
+          "operand": "System.String AtticusServicesExtensions::GetBuyMessage(AtticusServices)"
+        },
+        {
+          "offset": 210,
+          "op": "call",
+          "operand": "System.Void ServiceCardBase::ShowMessage(System.String)"
+        },
+        {
+          "offset": 215,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 220,
+          "op": "callvirt",
+          "operand": "Atticus GameState::get_Atticus()"
+        },
+        {
+          "offset": 225,
+          "op": "callvirt",
+          "operand": "System.Void Atticus::BuyOfficerSlot()"
+        },
+        {
+          "offset": 230,
+          "op": "br",
+          "operand": "IL_013a: ret"
+        },
+        {
+          "offset": 235,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 236,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 237,
+          "op": "ldfld",
+          "operand": "AtticusServices AtticusServiceCard::Service"
+        },
+        {
+          "offset": 242,
+          "op": "call",
+          "operand": "System.String AtticusServicesExtensions::GetBuyMessage(AtticusServices)"
+        },
+        {
+          "offset": 247,
+          "op": "call",
+          "operand": "System.Void ServiceCardBase::ShowMessage(System.String)"
+        },
+        {
+          "offset": 252,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 257,
+          "op": "callvirt",
+          "operand": "Atticus GameState::get_Atticus()"
+        },
+        {
+          "offset": 262,
+          "op": "callvirt",
+          "operand": "System.Void Atticus::BuyDetectiveSlot()"
+        },
+        {
+          "offset": 267,
+          "op": "br",
+          "operand": "IL_013a: ret"
+        },
+        {
+          "offset": 272,
+          "op": "call",
+          "operand": "T BaseWindowSingleton\u00601\u003CSecretAccountWindow\u003E::get_Instance()"
+        },
+        {
+          "offset": 277,
+          "op": "callvirt",
+          "operand": "System.Void SecretAccountWindow::Open()"
+        },
+        {
+          "offset": 282,
+          "op": "br",
+          "operand": "IL_013a: ret"
+        },
+        {
+          "offset": 287,
+          "op": "ldstr",
+          "operand": "Invalid service: "
+        },
+        {
+          "offset": 292,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 293,
+          "op": "ldfld",
+          "operand": "AtticusServices AtticusServiceCard::Service"
+        },
+        {
+          "offset": 298,
+          "op": "box",
+          "operand": "AtticusServices"
+        },
+        {
+          "offset": 303,
+          "op": "call",
+          "operand": "System.String System.String::Concat(System.Object,System.Object)"
+        },
+        {
+          "offset": 308,
+          "op": "newobj",
+          "operand": "System.Void System.ApplicationException::.ctor(System.String)"
+        },
+        {
+          "offset": 313,
+          "op": "throw",
+          "operand": null
+        },
+        {
+          "offset": 314,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "CopSelectionWindow",
+      "method": "System.Void CopSelectionWindow::ShowTest()",
+      "hits": [
+        15
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldstr",
+          "operand": "Test"
+        },
+        {
+          "offset": 6,
+          "op": "ldstr",
+          "operand": "Test Hint"
+        },
+        {
+          "offset": 11,
+          "op": "ldc.i4.3",
+          "operand": null
+        },
+        {
+          "offset": 12,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 13,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 14,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 15,
+          "op": "call",
+          "operand": "System.Void CopSelectionWindow::Show(System.String,System.String,System.Int32,System.Boolean,System.Func\u00602\u003CEmployee,System.Boolean\u003E,System.Action\u00601\u003CSystem.Collections.Generic.List\u00601\u003CEmployee\u003E\u003E)"
+        },
+        {
+          "offset": 20,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "DeputyServiceCard",
+      "method": "System.Void DeputyServiceCard::OnYesClicked()",
+      "hits": [
+        112,
+        190,
+        268
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldfld",
+          "operand": "DeputyServices DeputyServiceCard::Service"
+        },
+        {
+          "offset": 6,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 7,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 8,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 9,
+          "op": "sub",
+          "operand": null
+        },
+        {
+          "offset": 10,
+          "op": "switch",
+          "operand": "IL_002c,IL_007a,IL_00c8,IL_0116,IL_013a,IL_015e"
+        },
+        {
+          "offset": 39,
+          "op": "br",
+          "operand": "IL_0182: ldstr \u0022Invalid service: \u0022"
+        },
+        {
+          "offset": 44,
+          "op": "call",
+          "operand": "T BaseWindowSingleton\u00601\u003CCopSelectionWindow\u003E::get_Instance()"
+        },
+        {
+          "offset": 49,
+          "op": "ldstr",
+          "operand": "PoliceAcademyTitle"
+        },
+        {
+          "offset": 54,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 59,
+          "op": "ldstr",
+          "operand": "PoliceAcademyHint"
+        },
+        {
+          "offset": 64,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 69,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 70,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 71,
+          "op": "ldsfld",
+          "operand": "System.Func\u00602\u003CEmployee,System.Boolean\u003E DeputyServiceCard::\u003C\u003Ef__am$cache1"
+        },
+        {
+          "offset": 76,
+          "op": "brtrue.s",
+          "operand": "IL_005f: ldsfld System.Func\u00602\u003CEmployee,System.Boolean\u003E DeputyServiceCard::\u003C\u003Ef__am$cache1"
+        },
+        {
+          "offset": 78,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 79,
+          "op": "ldftn",
+          "operand": "System.Boolean DeputyServiceCard::\u003COnYesClicked\u003Em__1B7(Employee)"
+        },
+        {
+          "offset": 85,
+          "op": "newobj",
+          "operand": "System.Void System.Func\u00602\u003CEmployee,System.Boolean\u003E::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 90,
+          "op": "stsfld",
+          "operand": "System.Func\u00602\u003CEmployee,System.Boolean\u003E DeputyServiceCard::\u003C\u003Ef__am$cache1"
+        },
+        {
+          "offset": 95,
+          "op": "ldsfld",
+          "operand": "System.Func\u00602\u003CEmployee,System.Boolean\u003E DeputyServiceCard::\u003C\u003Ef__am$cache1"
+        },
+        {
+          "offset": 100,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 101,
+          "op": "ldftn",
+          "operand": "System.Void DeputyServiceCard::\u003COnYesClicked\u003Em__1B8(System.Collections.Generic.List\u00601\u003CEmployee\u003E)"
+        },
+        {
+          "offset": 107,
+          "op": "newobj",
+          "operand": "System.Void System.Action\u00601\u003CSystem.Collections.Generic.List\u00601\u003CEmployee\u003E\u003E::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 112,
+          "op": "callvirt",
+          "operand": "System.Void CopSelectionWindow::Show(System.String,System.String,System.Int32,System.Boolean,System.Func\u00602\u003CEmployee,System.Boolean\u003E,System.Action\u00601\u003CSystem.Collections.Generic.List\u00601\u003CEmployee\u003E\u003E)"
+        },
+        {
+          "offset": 117,
+          "op": "br",
+          "operand": "IL_019d: ret"
+        },
+        {
+          "offset": 122,
+          "op": "call",
+          "operand": "T BaseWindowSingleton\u00601\u003CCopSelectionWindow\u003E::get_Instance()"
+        },
+        {
+          "offset": 127,
+          "op": "ldstr",
+          "operand": "BarbecueTitle"
+        },
+        {
+          "offset": 132,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 137,
+          "op": "ldstr",
+          "operand": "BarbecueHint"
+        },
+        {
+          "offset": 142,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 147,
+          "op": "ldc.i4.3",
+          "operand": null
+        },
+        {
+          "offset": 148,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 149,
+          "op": "ldsfld",
+          "operand": "System.Func\u00602\u003CEmployee,System.Boolean\u003E DeputyServiceCard::\u003C\u003Ef__am$cache2"
+        },
+        {
+          "offset": 154,
+          "op": "brtrue.s",
+          "operand": "IL_00ad: ldsfld System.Func\u00602\u003CEmployee,System.Boolean\u003E DeputyServiceCard::\u003C\u003Ef__am$cache2"
+        },
+        {
+          "offset": 156,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 157,
+          "op": "ldftn",
+          "operand": "System.Boolean DeputyServiceCard::\u003COnYesClicked\u003Em__1B9(Employee)"
+        },
+        {
+          "offset": 163,
+          "op": "newobj",
+          "operand": "System.Void System.Func\u00602\u003CEmployee,System.Boolean\u003E::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 168,
+          "op": "stsfld",
+          "operand": "System.Func\u00602\u003CEmployee,System.Boolean\u003E DeputyServiceCard::\u003C\u003Ef__am$cache2"
+        },
+        {
+          "offset": 173,
+          "op": "ldsfld",
+          "operand": "System.Func\u00602\u003CEmployee,System.Boolean\u003E DeputyServiceCard::\u003C\u003Ef__am$cache2"
+        },
+        {
+          "offset": 178,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 179,
+          "op": "ldftn",
+          "operand": "System.Void DeputyServiceCard::\u003COnYesClicked\u003Em__1BA(System.Collections.Generic.List\u00601\u003CEmployee\u003E)"
+        },
+        {
+          "offset": 185,
+          "op": "newobj",
+          "operand": "System.Void System.Action\u00601\u003CSystem.Collections.Generic.List\u00601\u003CEmployee\u003E\u003E::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 190,
+          "op": "callvirt",
+          "operand": "System.Void CopSelectionWindow::Show(System.String,System.String,System.Int32,System.Boolean,System.Func\u00602\u003CEmployee,System.Boolean\u003E,System.Action\u00601\u003CSystem.Collections.Generic.List\u00601\u003CEmployee\u003E\u003E)"
+        },
+        {
+          "offset": 195,
+          "op": "br",
+          "operand": "IL_019d: ret"
+        },
+        {
+          "offset": 200,
+          "op": "call",
+          "operand": "T BaseWindowSingleton\u00601\u003CCopSelectionWindow\u003E::get_Instance()"
+        },
+        {
+          "offset": 205,
+          "op": "ldstr",
+          "operand": "HireSnitchTitle"
+        },
+        {
+          "offset": 210,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 215,
+          "op": "ldstr",
+          "operand": "HireSnitchHint"
+        },
+        {
+          "offset": 220,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 225,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 226,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 227,
+          "op": "ldsfld",
+          "operand": "System.Func\u00602\u003CEmployee,System.Boolean\u003E DeputyServiceCard::\u003C\u003Ef__am$cache3"
+        },
+        {
+          "offset": 232,
+          "op": "brtrue.s",
+          "operand": "IL_00fb: ldsfld System.Func\u00602\u003CEmployee,System.Boolean\u003E DeputyServiceCard::\u003C\u003Ef__am$cache3"
+        },
+        {
+          "offset": 234,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 235,
+          "op": "ldftn",
+          "operand": "System.Boolean DeputyServiceCard::\u003COnYesClicked\u003Em__1BB(Employee)"
+        },
+        {
+          "offset": 241,
+          "op": "newobj",
+          "operand": "System.Void System.Func\u00602\u003CEmployee,System.Boolean\u003E::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 246,
+          "op": "stsfld",
+          "operand": "System.Func\u00602\u003CEmployee,System.Boolean\u003E DeputyServiceCard::\u003C\u003Ef__am$cache3"
+        },
+        {
+          "offset": 251,
+          "op": "ldsfld",
+          "operand": "System.Func\u00602\u003CEmployee,System.Boolean\u003E DeputyServiceCard::\u003C\u003Ef__am$cache3"
+        },
+        {
+          "offset": 256,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 257,
+          "op": "ldftn",
+          "operand": "System.Void DeputyServiceCard::\u003COnYesClicked\u003Em__1BC(System.Collections.Generic.List\u00601\u003CEmployee\u003E)"
+        },
+        {
+          "offset": 263,
+          "op": "newobj",
+          "operand": "System.Void System.Action\u00601\u003CSystem.Collections.Generic.List\u00601\u003CEmployee\u003E\u003E::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 268,
+          "op": "callvirt",
+          "operand": "System.Void CopSelectionWindow::Show(System.String,System.String,System.Int32,System.Boolean,System.Func\u00602\u003CEmployee,System.Boolean\u003E,System.Action\u00601\u003CSystem.Collections.Generic.List\u00601\u003CEmployee\u003E\u003E)"
+        },
+        {
+          "offset": 273,
+          "op": "br",
+          "operand": "IL_019d: ret"
+        },
+        {
+          "offset": 278,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 279,
+          "op": "ldstr",
+          "operand": "DeputyBuyNamesMessage"
+        },
+        {
+          "offset": 284,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 289,
+          "op": "call",
+          "operand": "System.Void ServiceCardBase::ShowMessage(System.String)"
+        },
+        {
+          "offset": 294,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 299,
+          "op": "callvirt",
+          "operand": "Deputy GameState::get_Deputy()"
+        },
+        {
+          "offset": 304,
+          "op": "callvirt",
+          "operand": "System.Void Deputy::BuyNames()"
+        },
+        {
+          "offset": 309,
+          "op": "br",
+          "operand": "IL_019d: ret"
+        },
+        {
+          "offset": 314,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 315,
+          "op": "ldstr",
+          "operand": "DeputyBuySilenceMessage"
+        },
+        {
+          "offset": 320,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 325,
+          "op": "call",
+          "operand": "System.Void ServiceCardBase::ShowMessage(System.String)"
+        },
+        {
+          "offset": 330,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 335,
+          "op": "callvirt",
+          "operand": "Deputy GameState::get_Deputy()"
+        },
+        {
+          "offset": 340,
+          "op": "callvirt",
+          "operand": "System.Void Deputy::BuySilence()"
+        },
+        {
+          "offset": 345,
+          "op": "br",
+          "operand": "IL_019d: ret"
+        },
+        {
+          "offset": 350,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 351,
+          "op": "ldstr",
+          "operand": "ConsultingDetectiveMessage"
+        },
+        {
+          "offset": 356,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 361,
+          "op": "call",
+          "operand": "System.Void ServiceCardBase::ShowMessage(System.String)"
+        },
+        {
+          "offset": 366,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 371,
+          "op": "callvirt",
+          "operand": "Deputy GameState::get_Deputy()"
+        },
+        {
+          "offset": 376,
+          "op": "callvirt",
+          "operand": "System.Void Deputy::BuyConsultingDetective()"
+        },
+        {
+          "offset": 381,
+          "op": "br",
+          "operand": "IL_019d: ret"
+        },
+        {
+          "offset": 386,
+          "op": "ldstr",
+          "operand": "Invalid service: "
+        },
+        {
+          "offset": 391,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 392,
+          "op": "ldfld",
+          "operand": "DeputyServices DeputyServiceCard::Service"
+        },
+        {
+          "offset": 397,
+          "op": "box",
+          "operand": "DeputyServices"
+        },
+        {
+          "offset": 402,
+          "op": "call",
+          "operand": "System.String System.String::Concat(System.Object,System.Object)"
+        },
+        {
+          "offset": 407,
+          "op": "newobj",
+          "operand": "System.Void System.ApplicationException::.ctor(System.String)"
+        },
+        {
+          "offset": 412,
+          "op": "throw",
+          "operand": null
+        },
+        {
+          "offset": 413,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "LabourUnionServiceCard",
+      "method": "System.Void LabourUnionServiceCard::OnYesClicked()",
+      "hits": [
+        80
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldfld",
+          "operand": "LabourUnionServices LabourUnionServiceCard::Service"
+        },
+        {
+          "offset": 6,
+          "op": "ldc.i4.3",
+          "operand": null
+        },
+        {
+          "offset": 7,
+          "op": "bne.un",
+          "operand": "IL_005a: call GameState GameManager::get_State()"
+        },
+        {
+          "offset": 12,
+          "op": "call",
+          "operand": "T BaseWindowSingleton\u00601\u003CCopSelectionWindow\u003E::get_Instance()"
+        },
+        {
+          "offset": 17,
+          "op": "ldstr",
+          "operand": "HireSnitchTitle"
+        },
+        {
+          "offset": 22,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 27,
+          "op": "ldstr",
+          "operand": "HireSnitchHint"
+        },
+        {
+          "offset": 32,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 37,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 38,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 39,
+          "op": "ldsfld",
+          "operand": "System.Func\u00602\u003CEmployee,System.Boolean\u003E LabourUnionServiceCard::\u003C\u003Ef__am$cache1"
+        },
+        {
+          "offset": 44,
+          "op": "brtrue.s",
+          "operand": "IL_003f: ldsfld System.Func\u00602\u003CEmployee,System.Boolean\u003E LabourUnionServiceCard::\u003C\u003Ef__am$cache1"
+        },
+        {
+          "offset": 46,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 47,
+          "op": "ldftn",
+          "operand": "System.Boolean LabourUnionServiceCard::\u003COnYesClicked\u003Em__1EF(Employee)"
+        },
+        {
+          "offset": 53,
+          "op": "newobj",
+          "operand": "System.Void System.Func\u00602\u003CEmployee,System.Boolean\u003E::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 58,
+          "op": "stsfld",
+          "operand": "System.Func\u00602\u003CEmployee,System.Boolean\u003E LabourUnionServiceCard::\u003C\u003Ef__am$cache1"
+        },
+        {
+          "offset": 63,
+          "op": "ldsfld",
+          "operand": "System.Func\u00602\u003CEmployee,System.Boolean\u003E LabourUnionServiceCard::\u003C\u003Ef__am$cache1"
+        },
+        {
+          "offset": 68,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 69,
+          "op": "ldftn",
+          "operand": "System.Void LabourUnionServiceCard::\u003COnYesClicked\u003Em__1F0(System.Collections.Generic.List\u00601\u003CEmployee\u003E)"
+        },
+        {
+          "offset": 75,
+          "op": "newobj",
+          "operand": "System.Void System.Action\u00601\u003CSystem.Collections.Generic.List\u00601\u003CEmployee\u003E\u003E::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 80,
+          "op": "callvirt",
+          "operand": "System.Void CopSelectionWindow::Show(System.String,System.String,System.Int32,System.Boolean,System.Func\u00602\u003CEmployee,System.Boolean\u003E,System.Action\u00601\u003CSystem.Collections.Generic.List\u00601\u003CEmployee\u003E\u003E)"
+        },
+        {
+          "offset": 85,
+          "op": "br",
+          "operand": "IL_0080: ret"
+        },
+        {
+          "offset": 90,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 95,
+          "op": "callvirt",
+          "operand": "LabourUnion GameState::get_LabourUnion()"
+        },
+        {
+          "offset": 100,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 101,
+          "op": "ldfld",
+          "operand": "LabourUnionServices LabourUnionServiceCard::Service"
+        },
+        {
+          "offset": 106,
+          "op": "callvirt",
+          "operand": "System.Void LabourUnion::BuyService(LabourUnionServices)"
+        },
+        {
+          "offset": 111,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 112,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 113,
+          "op": "ldfld",
+          "operand": "LabourUnionServices LabourUnionServiceCard::Service"
+        },
+        {
+          "offset": 118,
+          "op": "call",
+          "operand": "System.String LabourUnionServicesExtensions::GetBuyMessage(LabourUnionServices)"
+        },
+        {
+          "offset": 123,
+          "op": "call",
+          "operand": "System.Void ServiceCardBase::ShowMessage(System.String)"
+        },
+        {
+          "offset": 128,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    }
+  ]
+}

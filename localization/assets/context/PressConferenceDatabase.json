@@ -1,0 +1,633 @@
+{
+  "assetPathId": 39281,
+  "data": {
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+      "m_FileID": 16777216,
+      "m_PathID": 12683575296
+    },
+    "m_Name": "PressConferenceDatabase",
+    "Items": [
+      {
+        "Id": "PRESS0001",
+        "Day": 1,
+        "PressId": "",
+        "Duration": 0,
+        "Answers": []
+      },
+      {
+        "Id": "PRESS0002",
+        "Day": 1,
+        "PressId": "",
+        "Duration": 0,
+        "Answers": [
+          {
+            "CHL": -5,
+            "ML": 0
+          },
+          {
+            "CHL": 5,
+            "ML": 0
+          },
+          {
+            "CHL": -20,
+            "ML": 0
+          },
+          {
+            "CHL": 0,
+            "ML": 0
+          }
+        ]
+      },
+      {
+        "Id": "PRESS0003",
+        "Day": 1,
+        "PressId": "",
+        "Duration": 0,
+        "Answers": [
+          {
+            "CHL": -3,
+            "ML": 0
+          },
+          {
+            "CHL": 3,
+            "ML": 0
+          },
+          {
+            "CHL": -3,
+            "ML": 0
+          },
+          {
+            "CHL": 0,
+            "ML": 0
+          }
+        ]
+      },
+      {
+        "Id": "PRESS0004",
+        "Day": 1,
+        "PressId": "",
+        "Duration": 0,
+        "Answers": [
+          {
+            "CHL": 0,
+            "ML": 0
+          },
+          {
+            "CHL": 0,
+            "ML": 0
+          },
+          {
+            "CHL": -3,
+            "ML": 0
+          },
+          {
+            "CHL": 0,
+            "ML": 0
+          }
+        ]
+      },
+      {
+        "Id": "PRESS0005",
+        "Day": 1,
+        "PressId": "",
+        "Duration": 0,
+        "Answers": [
+          {
+            "CHL": 0,
+            "ML": -10
+          },
+          {
+            "CHL": -5,
+            "ML": 0
+          },
+          {
+            "CHL": -10,
+            "ML": -10
+          },
+          {
+            "CHL": 3,
+            "ML": 0
+          }
+        ]
+      },
+      {
+        "Id": "PRESS0006",
+        "Day": 1,
+        "PressId": "",
+        "Duration": 0,
+        "Answers": [
+          {
+            "CHL": -5,
+            "ML": 0
+          },
+          {
+            "CHL": 10,
+            "ML": 0
+          },
+          {
+            "CHL": -3,
+            "ML": 0
+          },
+          {
+            "CHL": 0,
+            "ML": 0
+          }
+        ]
+      },
+      {
+        "Id": "PRESS0007",
+        "Day": 1,
+        "PressId": "",
+        "Duration": 0,
+        "Answers": []
+      },
+      {
+        "Id": "PRESS0008",
+        "Day": 0,
+        "PressId": "MANIACSTART",
+        "Duration": 0,
+        "Answers": []
+      },
+      {
+        "Id": "PRESS0009",
+        "Day": 0,
+        "PressId": "MANIACSTART",
+        "Duration": 0,
+        "Answers": [
+          {
+            "CHL": 0,
+            "ML": 0
+          },
+          {
+            "CHL": 0,
+            "ML": 0
+          },
+          {
+            "CHL": 0,
+            "ML": 0
+          }
+        ]
+      },
+      {
+        "Id": "PRESS0010",
+        "Day": 0,
+        "PressId": "MANIACSTART",
+        "Duration": 0,
+        "Answers": [
+          {
+            "CHL": 0,
+            "ML": 0
+          },
+          {
+            "CHL": -10,
+            "ML": 0
+          },
+          {
+            "CHL": 0,
+            "ML": 0
+          }
+        ]
+      },
+      {
+        "Id": "PRESS0011",
+        "Day": 0,
+        "PressId": "MANIACSTART",
+        "Duration": 0,
+        "Answers": [
+          {
+            "CHL": 0,
+            "ML": 0
+          },
+          {
+            "CHL": 0,
+            "ML": 0
+          },
+          {
+            "CHL": 0,
+            "ML": 0
+          }
+        ]
+      },
+      {
+        "Id": "PRESS0012",
+        "Day": 0,
+        "PressId": "MANIACSTART",
+        "Duration": 0,
+        "Answers": [
+          {
+            "CHL": 0,
+            "ML": 0
+          },
+          {
+            "CHL": 0,
+            "ML": 0
+          },
+          {
+            "CHL": 0,
+            "ML": 0
+          }
+        ]
+      },
+      {
+        "Id": "PRESS0013",
+        "Day": 0,
+        "PressId": "MANIACSTART",
+        "Duration": 0,
+        "Answers": [
+          {
+            "CHL": 0,
+            "ML": 0
+          },
+          {
+            "CHL": 0,
+            "ML": 0
+          },
+          {
+            "CHL": 0,
+            "ML": 0
+          }
+        ]
+      },
+      {
+        "Id": "PRESS0014",
+        "Day": 0,
+        "PressId": "MANIACSTART",
+        "Duration": 0,
+        "Answers": []
+      },
+      {
+        "Id": "PRESS0015",
+        "Day": 0,
+        "PressId": "MANIACFAIL",
+        "Duration": 0,
+        "Answers": []
+      },
+      {
+        "Id": "PRESS0016",
+        "Day": 0,
+        "PressId": "MANIACFAIL",
+        "Duration": 0,
+        "Answers": [
+          {
+            "CHL": 0,
+            "ML": 0
+          },
+          {
+            "CHL": 0,
+            "ML": 0
+          },
+          {
+            "CHL": 0,
+            "ML": 0
+          }
+        ]
+      },
+      {
+        "Id": "PRESS0017",
+        "Day": 0,
+        "PressId": "MANIACFAIL",
+        "Duration": 0,
+        "Answers": [
+          {
+            "CHL": 0,
+            "ML": 0
+          },
+          {
+            "CHL": 0,
+            "ML": 0
+          },
+          {
+            "CHL": 0,
+            "ML": 0
+          }
+        ]
+      },
+      {
+        "Id": "PRESS0018",
+        "Day": 0,
+        "PressId": "MANIACFAIL",
+        "Duration": 0,
+        "Answers": [
+          {
+            "CHL": 0,
+            "ML": 0
+          },
+          {
+            "CHL": 0,
+            "ML": 0
+          },
+          {
+            "CHL": 0,
+            "ML": 0
+          }
+        ]
+      },
+      {
+        "Id": "PRESS0019",
+        "Day": 0,
+        "PressId": "MANIACFAIL",
+        "Duration": 0,
+        "Answers": [
+          {
+            "CHL": 20,
+            "ML": 0
+          },
+          {
+            "CHL": -20,
+            "ML": 0
+          },
+          {
+            "CHL": 0,
+            "ML": 0
+          }
+        ]
+      },
+      {
+        "Id": "PRESS0020",
+        "Day": 0,
+        "PressId": "MANIACFAIL",
+        "Duration": 0,
+        "Answers": []
+      },
+      {
+        "Id": "PRESS0021",
+        "Day": 0,
+        "PressId": "MANIACSUCCESS",
+        "Duration": 0,
+        "Answers": []
+      },
+      {
+        "Id": "PRESS0022",
+        "Day": 0,
+        "PressId": "MANIACSUCCESS",
+        "Duration": 0,
+        "Answers": [
+          {
+            "CHL": 0,
+            "ML": 0
+          },
+          {
+            "CHL": 0,
+            "ML": 0
+          },
+          {
+            "CHL": 0,
+            "ML": 0
+          }
+        ]
+      },
+      {
+        "Id": "PRESS0023",
+        "Day": 0,
+        "PressId": "MANIACSUCCESS",
+        "Duration": 0,
+        "Answers": [
+          {
+            "CHL": 0,
+            "ML": 0
+          },
+          {
+            "CHL": 0,
+            "ML": 0
+          },
+          {
+            "CHL": 10,
+            "ML": 0
+          }
+        ]
+      },
+      {
+        "Id": "PRESS0024",
+        "Day": 0,
+        "PressId": "MANIACSUCCESS",
+        "Duration": 0,
+        "Answers": [
+          {
+            "CHL": 0,
+            "ML": 0
+          },
+          {
+            "CHL": 0,
+            "ML": 0
+          },
+          {
+            "CHL": 0,
+            "ML": 0
+          }
+        ]
+      },
+      {
+        "Id": "PRESS0025",
+        "Day": 0,
+        "PressId": "MANIACSUCCESS",
+        "Duration": 0,
+        "Answers": [
+          {
+            "CHL": 20,
+            "ML": 0
+          },
+          {
+            "CHL": -20,
+            "ML": 0
+          },
+          {
+            "CHL": 0,
+            "ML": 0
+          }
+        ]
+      },
+      {
+        "Id": "PRESS0026",
+        "Day": 0,
+        "PressId": "MANIACSUCCESS",
+        "Duration": 0,
+        "Answers": []
+      },
+      {
+        "Id": "PRESS0027",
+        "Day": 0,
+        "PressId": "MANIACSUCCESS2",
+        "Duration": 0,
+        "Answers": []
+      },
+      {
+        "Id": "PRESS0028",
+        "Day": 0,
+        "PressId": "MANIACSUCCESS2",
+        "Duration": 0,
+        "Answers": [
+          {
+            "CHL": 0,
+            "ML": 0
+          },
+          {
+            "CHL": 0,
+            "ML": 0
+          },
+          {
+            "CHL": 0,
+            "ML": 0
+          }
+        ]
+      },
+      {
+        "Id": "PRESS0029",
+        "Day": 0,
+        "PressId": "MANIACSUCCESS2",
+        "Duration": 0,
+        "Answers": [
+          {
+            "CHL": 0,
+            "ML": 0
+          },
+          {
+            "CHL": 0,
+            "ML": 0
+          },
+          {
+            "CHL": 0,
+            "ML": 0
+          }
+        ]
+      },
+      {
+        "Id": "PRESS0030",
+        "Day": 0,
+        "PressId": "MANIACSUCCESS2",
+        "Duration": 0,
+        "Answers": [
+          {
+            "CHL": 0,
+            "ML": 0
+          },
+          {
+            "CHL": 0,
+            "ML": 0
+          },
+          {
+            "CHL": 0,
+            "ML": 0
+          }
+        ]
+      },
+      {
+        "Id": "PRESS0031",
+        "Day": 0,
+        "PressId": "MANIACSUCCESS2",
+        "Duration": 0,
+        "Answers": [
+          {
+            "CHL": 20,
+            "ML": 0
+          },
+          {
+            "CHL": -20,
+            "ML": 0
+          },
+          {
+            "CHL": 0,
+            "ML": 0
+          }
+        ]
+      },
+      {
+        "Id": "PRESS0032",
+        "Day": 0,
+        "PressId": "MANIACSUCCESS2",
+        "Duration": 0,
+        "Answers": []
+      },
+      {
+        "Id": "PRESS0033",
+        "Day": 58,
+        "PressId": "",
+        "Duration": 0,
+        "Answers": []
+      },
+      {
+        "Id": "PRESS0034",
+        "Day": 58,
+        "PressId": "",
+        "Duration": 0,
+        "Answers": [
+          {
+            "CHL": 0,
+            "ML": 0
+          },
+          {
+            "CHL": 0,
+            "ML": 0
+          },
+          {
+            "CHL": 0,
+            "ML": 0
+          }
+        ]
+      },
+      {
+        "Id": "PRESS0035",
+        "Day": 58,
+        "PressId": "",
+        "Duration": 0,
+        "Answers": [
+          {
+            "CHL": 0,
+            "ML": 0
+          },
+          {
+            "CHL": 0,
+            "ML": 0
+          },
+          {
+            "CHL": 0,
+            "ML": 0
+          }
+        ]
+      },
+      {
+        "Id": "PRESS0036",
+        "Day": 58,
+        "PressId": "",
+        "Duration": 0,
+        "Answers": [
+          {
+            "CHL": -5,
+            "ML": 0
+          },
+          {
+            "CHL": -10,
+            "ML": 0
+          },
+          {
+            "CHL": -20,
+            "ML": 0
+          }
+        ]
+      },
+      {
+        "Id": "PRESS0037",
+        "Day": 58,
+        "PressId": "",
+        "Duration": 0,
+        "Answers": [
+          {
+            "CHL": 0,
+            "ML": 0
+          }
+        ]
+      },
+      {
+        "Id": "PRESS0038",
+        "Day": 58,
+        "PressId": "",
+        "Duration": 0,
+        "Answers": []
+      }
+    ]
+  }
+}

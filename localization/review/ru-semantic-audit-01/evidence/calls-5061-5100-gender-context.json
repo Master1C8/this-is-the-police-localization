@@ -1,0 +1,31 @@
+{
+  "referencePath": "source/reference-list.json",
+  "referenceSha256": "3c1ccbb533d3e3f092513c8e6aa27d72b8e0aeea8a97fec31eb183b7852ba4ff",
+  "entries": [
+    {
+      "id": "maria-serpentine",
+      "priority": "P2",
+      "term": "Maria Serpentine",
+      "meaning": "Gender/pronouns unestablished; neutral wording.",
+      "category": "Characters"
+    },
+    {
+      "id": "carolina-cunningham",
+      "priority": "P2",
+      "term": "Carolina Cunningham",
+      "meaning": "Gender/pronouns unestablished; neutral wording.",
+      "category": "Characters"
+    }
+  ],
+  "priorCoverage": "localization/review/ru-semantic-audit-01/coverage/009-calls-0078-0120.json",
+  "priorCoverageSha256": "5449b20d2f0afffef805962de33cd0c07b9aad1463c8ec1e5eea1a014bbbe09f",
+  "sourceTarget": {
+    "uid": "TextDatabase/01878",
+    "ordinal": 1878,
+    "id": "CRIME0107_DESC",
+    "source": "Parishioner Maria Serpentine reported the sounds of gunshots inside the church: \"A bearded man in a hat entered the confessional, and then a minute later I heard a few gunshots. Then the man calmly left the booth, took off his hat and crossed himself, and sat down on a pew. I think he's praying.\"",
+    "target": "Мария Серпентайн ходит в эту церковь и сообщает о выстрелах внутри: «Бородатый мужчина в шляпе вошёл в исповедальню, а через минуту я услышала несколько выстрелов. Потом он спокойно вышел из кабинки, снял шляпу, перекрестился и сел на скамью. Кажется, молится».",
+    "protectedTokens": []
+  },
+  "decision": "Neutral wording required for both unknown-gender named actors. Maria follow-up appended to batch009 findings without adding read coverage."
+}

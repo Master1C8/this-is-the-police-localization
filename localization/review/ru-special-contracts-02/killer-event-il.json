@@ -1,0 +1,4483 @@
+{
+  "target": "body:SerialKillerEvent",
+  "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "matches": [
+    {
+      "type": "SerialKillerEvent",
+      "method": "System.Void SerialKillerEvent::.ctor()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "call",
+          "operand": "System.Void System.Object::.ctor()"
+        },
+        {
+          "offset": 6,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 7,
+          "op": "newobj",
+          "operand": "System.Void System.Collections.Generic.List\u00601\u003CSerialKillerMurder\u003E::.ctor()"
+        },
+        {
+          "offset": 12,
+          "op": "call",
+          "operand": "System.Void SerialKillerEvent::set_Murders(System.Collections.Generic.List\u00601\u003CSerialKillerMurder\u003E)"
+        },
+        {
+          "offset": 17,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 18,
+          "op": "ldstr",
+          "operand": "SerialKillerWitnessName"
+        },
+        {
+          "offset": 23,
+          "op": "newobj",
+          "operand": "System.Void LocalizedTextCollection::.ctor(System.String)"
+        },
+        {
+          "offset": 28,
+          "op": "call",
+          "operand": "System.Void SerialKillerEvent::set_ExpertNames(LocalizedTextCollection)"
+        },
+        {
+          "offset": 33,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 34,
+          "op": "ldstr",
+          "operand": "SerialKillerWitnessText"
+        },
+        {
+          "offset": 39,
+          "op": "newobj",
+          "operand": "System.Void LocalizedTextCollection::.ctor(System.String)"
+        },
+        {
+          "offset": 44,
+          "op": "call",
+          "operand": "System.Void SerialKillerEvent::set_ExpertMessages(LocalizedTextCollection)"
+        },
+        {
+          "offset": 49,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 50,
+          "op": "newobj",
+          "operand": "System.Void System.Collections.Generic.List\u00601\u003CSystem.String\u003E::.ctor()"
+        },
+        {
+          "offset": 55,
+          "op": "call",
+          "operand": "System.Void SerialKillerEvent::set_DetectiveIds(System.Collections.Generic.List\u00601\u003CSystem.String\u003E)"
+        },
+        {
+          "offset": 60,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 61,
+          "op": "newobj",
+          "operand": "System.Void System.Collections.Generic.List\u00601\u003CSystem.Int32\u003E::.ctor()"
+        },
+        {
+          "offset": 66,
+          "op": "call",
+          "operand": "System.Void SerialKillerEvent::set_DetectiveXPs(System.Collections.Generic.List\u00601\u003CSystem.Int32\u003E)"
+        },
+        {
+          "offset": 71,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 72,
+          "op": "newobj",
+          "operand": "System.Void System.Collections.Generic.List\u00601\u003CEmployee\u003E::.ctor()"
+        },
+        {
+          "offset": 77,
+          "op": "call",
+          "operand": "System.Void SerialKillerEvent::set_Detectives(System.Collections.Generic.List\u00601\u003CEmployee\u003E)"
+        },
+        {
+          "offset": 82,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "SerialKillerEvent",
+      "method": "System.Boolean SerialKillerEvent::get_StartedInvestigation()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldfld",
+          "operand": "System.Boolean SerialKillerEvent::\u003CStartedInvestigation\u003Ek__BackingField"
+        },
+        {
+          "offset": 6,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "SerialKillerEvent",
+      "method": "System.Void SerialKillerEvent::set_StartedInvestigation(System.Boolean)",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 2,
+          "op": "stfld",
+          "operand": "System.Boolean SerialKillerEvent::\u003CStartedInvestigation\u003Ek__BackingField"
+        },
+        {
+          "offset": 7,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "SerialKillerEvent",
+      "method": "System.Boolean SerialKillerEvent::get_FinishedInvestigation()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldfld",
+          "operand": "System.Boolean SerialKillerEvent::\u003CFinishedInvestigation\u003Ek__BackingField"
+        },
+        {
+          "offset": 6,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "SerialKillerEvent",
+      "method": "System.Void SerialKillerEvent::set_FinishedInvestigation(System.Boolean)",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 2,
+          "op": "stfld",
+          "operand": "System.Boolean SerialKillerEvent::\u003CFinishedInvestigation\u003Ek__BackingField"
+        },
+        {
+          "offset": 7,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "SerialKillerEvent",
+      "method": "System.Boolean SerialKillerEvent::get_IsInvestigating()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "call",
+          "operand": "System.Boolean SerialKillerEvent::get_StartedInvestigation()"
+        },
+        {
+          "offset": 6,
+          "op": "brfalse",
+          "operand": "IL_0016: ldc.i4.0"
+        },
+        {
+          "offset": 11,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 12,
+          "op": "call",
+          "operand": "System.Boolean SerialKillerEvent::get_FinishedInvestigation()"
+        },
+        {
+          "offset": 17,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 18,
+          "op": "ceq",
+          "operand": null
+        },
+        {
+          "offset": 20,
+          "op": "br.s",
+          "operand": "IL_0017: ret"
+        },
+        {
+          "offset": 22,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 23,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "SerialKillerEvent",
+      "method": "System.Collections.Generic.List\u00601\u003CSerialKillerMurder\u003E SerialKillerEvent::get_Murders()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldfld",
+          "operand": "System.Collections.Generic.List\u00601\u003CSerialKillerMurder\u003E SerialKillerEvent::\u003CMurders\u003Ek__BackingField"
+        },
+        {
+          "offset": 6,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "SerialKillerEvent",
+      "method": "System.Void SerialKillerEvent::set_Murders(System.Collections.Generic.List\u00601\u003CSerialKillerMurder\u003E)",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 2,
+          "op": "stfld",
+          "operand": "System.Collections.Generic.List\u00601\u003CSerialKillerMurder\u003E SerialKillerEvent::\u003CMurders\u003Ek__BackingField"
+        },
+        {
+          "offset": 7,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "SerialKillerEvent",
+      "method": "System.String SerialKillerEvent::get_RatCop()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldfld",
+          "operand": "System.String SerialKillerEvent::\u003CRatCop\u003Ek__BackingField"
+        },
+        {
+          "offset": 6,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "SerialKillerEvent",
+      "method": "System.Void SerialKillerEvent::set_RatCop(System.String)",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 2,
+          "op": "stfld",
+          "operand": "System.String SerialKillerEvent::\u003CRatCop\u003Ek__BackingField"
+        },
+        {
+          "offset": 7,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "SerialKillerEvent",
+      "method": "System.Boolean SerialKillerEvent::get_IsCollaboaratingWithFeds()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldfld",
+          "operand": "System.Boolean SerialKillerEvent::\u003CIsCollaboaratingWithFeds\u003Ek__BackingField"
+        },
+        {
+          "offset": 6,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "SerialKillerEvent",
+      "method": "System.Void SerialKillerEvent::set_IsCollaboaratingWithFeds(System.Boolean)",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 2,
+          "op": "stfld",
+          "operand": "System.Boolean SerialKillerEvent::\u003CIsCollaboaratingWithFeds\u003Ek__BackingField"
+        },
+        {
+          "offset": 7,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "SerialKillerEvent",
+      "method": "System.Boolean SerialKillerEvent::get_SuspectFound()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldfld",
+          "operand": "System.Boolean SerialKillerEvent::\u003CSuspectFound\u003Ek__BackingField"
+        },
+        {
+          "offset": 6,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "SerialKillerEvent",
+      "method": "System.Void SerialKillerEvent::set_SuspectFound(System.Boolean)",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 2,
+          "op": "stfld",
+          "operand": "System.Boolean SerialKillerEvent::\u003CSuspectFound\u003Ek__BackingField"
+        },
+        {
+          "offset": 7,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "SerialKillerEvent",
+      "method": "System.Boolean SerialKillerEvent::get_MustSendSwat()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldfld",
+          "operand": "System.Boolean SerialKillerEvent::\u003CMustSendSwat\u003Ek__BackingField"
+        },
+        {
+          "offset": 6,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "SerialKillerEvent",
+      "method": "System.Void SerialKillerEvent::set_MustSendSwat(System.Boolean)",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 2,
+          "op": "stfld",
+          "operand": "System.Boolean SerialKillerEvent::\u003CMustSendSwat\u003Ek__BackingField"
+        },
+        {
+          "offset": 7,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "SerialKillerEvent",
+      "method": "System.Int32 SerialKillerEvent::get_NumCollectedFrames()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 2,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 3,
+          "op": "stloc.1",
+          "operand": null
+        },
+        {
+          "offset": 4,
+          "op": "br",
+          "operand": "IL_0027: ldloc.1"
+        },
+        {
+          "offset": 9,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 10,
+          "op": "call",
+          "operand": "System.Collections.Generic.List\u00601\u003CSerialKillerMurder\u003E SerialKillerEvent::get_Murders()"
+        },
+        {
+          "offset": 15,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 16,
+          "op": "callvirt",
+          "operand": "!0 System.Collections.Generic.List\u00601\u003CSerialKillerMurder\u003E::get_Item(System.Int32)"
+        },
+        {
+          "offset": 21,
+          "op": "callvirt",
+          "operand": "System.Boolean SerialKillerMurder::get_FramesFound()"
+        },
+        {
+          "offset": 26,
+          "op": "brfalse",
+          "operand": "IL_0023: ldloc.1"
+        },
+        {
+          "offset": 31,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 32,
+          "op": "ldc.i4.3",
+          "operand": null
+        },
+        {
+          "offset": 33,
+          "op": "add",
+          "operand": null
+        },
+        {
+          "offset": 34,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 35,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 36,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 37,
+          "op": "add",
+          "operand": null
+        },
+        {
+          "offset": 38,
+          "op": "stloc.1",
+          "operand": null
+        },
+        {
+          "offset": 39,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 40,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 41,
+          "op": "call",
+          "operand": "System.Collections.Generic.List\u00601\u003CSerialKillerMurder\u003E SerialKillerEvent::get_Murders()"
+        },
+        {
+          "offset": 46,
+          "op": "callvirt",
+          "operand": "System.Int32 System.Collections.Generic.List\u00601\u003CSerialKillerMurder\u003E::get_Count()"
+        },
+        {
+          "offset": 51,
+          "op": "blt",
+          "operand": "IL_0009: ldarg.0"
+        },
+        {
+          "offset": 56,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 57,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "SerialKillerEvent",
+      "method": "System.Boolean SerialKillerEvent::get_CollectedAllFrames()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "call",
+          "operand": "System.Int32 SerialKillerEvent::get_NumCollectedFrames()"
+        },
+        {
+          "offset": 6,
+          "op": "ldc.i4.s",
+          "operand": "15"
+        },
+        {
+          "offset": 8,
+          "op": "ceq",
+          "operand": null
+        },
+        {
+          "offset": 10,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "SerialKillerEvent",
+      "method": "System.Int32 SerialKillerEvent::get_NumSelectedFrames()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 2,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 3,
+          "op": "stloc.1",
+          "operand": null
+        },
+        {
+          "offset": 4,
+          "op": "br",
+          "operand": "IL_0027: ldloc.1"
+        },
+        {
+          "offset": 9,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 10,
+          "op": "call",
+          "operand": "System.Collections.Generic.List\u00601\u003CSerialKillerMurder\u003E SerialKillerEvent::get_Murders()"
+        },
+        {
+          "offset": 15,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 16,
+          "op": "callvirt",
+          "operand": "!0 System.Collections.Generic.List\u00601\u003CSerialKillerMurder\u003E::get_Item(System.Int32)"
+        },
+        {
+          "offset": 21,
+          "op": "callvirt",
+          "operand": "System.Int32 SerialKillerMurder::get_SelectedFrameIndex()"
+        },
+        {
+          "offset": 26,
+          "op": "brfalse",
+          "operand": "IL_0023: ldloc.1"
+        },
+        {
+          "offset": 31,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 32,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 33,
+          "op": "add",
+          "operand": null
+        },
+        {
+          "offset": 34,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 35,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 36,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 37,
+          "op": "add",
+          "operand": null
+        },
+        {
+          "offset": 38,
+          "op": "stloc.1",
+          "operand": null
+        },
+        {
+          "offset": 39,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 40,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 41,
+          "op": "call",
+          "operand": "System.Collections.Generic.List\u00601\u003CSerialKillerMurder\u003E SerialKillerEvent::get_Murders()"
+        },
+        {
+          "offset": 46,
+          "op": "callvirt",
+          "operand": "System.Int32 System.Collections.Generic.List\u00601\u003CSerialKillerMurder\u003E::get_Count()"
+        },
+        {
+          "offset": 51,
+          "op": "blt",
+          "operand": "IL_0009: ldarg.0"
+        },
+        {
+          "offset": 56,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 57,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "SerialKillerEvent",
+      "method": "System.Boolean SerialKillerEvent::get_SelectedAllFrames()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "call",
+          "operand": "System.Int32 SerialKillerEvent::get_NumSelectedFrames()"
+        },
+        {
+          "offset": 6,
+          "op": "ldc.i4.5",
+          "operand": null
+        },
+        {
+          "offset": 7,
+          "op": "ceq",
+          "operand": null
+        },
+        {
+          "offset": 9,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "SerialKillerEvent",
+      "method": "System.Boolean SerialKillerEvent::get_SequenceStarted()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldfld",
+          "operand": "System.Boolean SerialKillerEvent::\u003CSequenceStarted\u003Ek__BackingField"
+        },
+        {
+          "offset": 6,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "SerialKillerEvent",
+      "method": "System.Void SerialKillerEvent::set_SequenceStarted(System.Boolean)",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 2,
+          "op": "stfld",
+          "operand": "System.Boolean SerialKillerEvent::\u003CSequenceStarted\u003Ek__BackingField"
+        },
+        {
+          "offset": 7,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "SerialKillerEvent",
+      "method": "System.Int32 SerialKillerEvent::get_EventDayIndex()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 5,
+          "op": "callvirt",
+          "operand": "System.Int32 GameState::get_Day()"
+        },
+        {
+          "offset": 10,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 15,
+          "op": "ldfld",
+          "operand": "System.Int32 GameParametersDatabase::SerialKillerStartDay"
+        },
+        {
+          "offset": 20,
+          "op": "sub",
+          "operand": null
+        },
+        {
+          "offset": 21,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 22,
+          "op": "add",
+          "operand": null
+        },
+        {
+          "offset": 23,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "SerialKillerEvent",
+      "method": "LocalizedTextCollection SerialKillerEvent::get_ExpertNames()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldfld",
+          "operand": "LocalizedTextCollection SerialKillerEvent::\u003CExpertNames\u003Ek__BackingField"
+        },
+        {
+          "offset": 6,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "SerialKillerEvent",
+      "method": "System.Void SerialKillerEvent::set_ExpertNames(LocalizedTextCollection)",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 2,
+          "op": "stfld",
+          "operand": "LocalizedTextCollection SerialKillerEvent::\u003CExpertNames\u003Ek__BackingField"
+        },
+        {
+          "offset": 7,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "SerialKillerEvent",
+      "method": "LocalizedTextCollection SerialKillerEvent::get_ExpertMessages()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldfld",
+          "operand": "LocalizedTextCollection SerialKillerEvent::\u003CExpertMessages\u003Ek__BackingField"
+        },
+        {
+          "offset": 6,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "SerialKillerEvent",
+      "method": "System.Void SerialKillerEvent::set_ExpertMessages(LocalizedTextCollection)",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 2,
+          "op": "stfld",
+          "operand": "LocalizedTextCollection SerialKillerEvent::\u003CExpertMessages\u003Ek__BackingField"
+        },
+        {
+          "offset": 7,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "SerialKillerEvent",
+      "method": "System.Collections.Generic.List\u00601\u003CSystem.String\u003E SerialKillerEvent::get_DetectiveIds()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldfld",
+          "operand": "System.Collections.Generic.List\u00601\u003CSystem.String\u003E SerialKillerEvent::\u003CDetectiveIds\u003Ek__BackingField"
+        },
+        {
+          "offset": 6,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "SerialKillerEvent",
+      "method": "System.Void SerialKillerEvent::set_DetectiveIds(System.Collections.Generic.List\u00601\u003CSystem.String\u003E)",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 2,
+          "op": "stfld",
+          "operand": "System.Collections.Generic.List\u00601\u003CSystem.String\u003E SerialKillerEvent::\u003CDetectiveIds\u003Ek__BackingField"
+        },
+        {
+          "offset": 7,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "SerialKillerEvent",
+      "method": "System.Collections.Generic.List\u00601\u003CSystem.Int32\u003E SerialKillerEvent::get_DetectiveXPs()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldfld",
+          "operand": "System.Collections.Generic.List\u00601\u003CSystem.Int32\u003E SerialKillerEvent::\u003CDetectiveXPs\u003Ek__BackingField"
+        },
+        {
+          "offset": 6,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "SerialKillerEvent",
+      "method": "System.Void SerialKillerEvent::set_DetectiveXPs(System.Collections.Generic.List\u00601\u003CSystem.Int32\u003E)",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 2,
+          "op": "stfld",
+          "operand": "System.Collections.Generic.List\u00601\u003CSystem.Int32\u003E SerialKillerEvent::\u003CDetectiveXPs\u003Ek__BackingField"
+        },
+        {
+          "offset": 7,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "SerialKillerEvent",
+      "method": "System.Collections.Generic.List\u00601\u003CEmployee\u003E SerialKillerEvent::get_Detectives()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldfld",
+          "operand": "System.Collections.Generic.List\u00601\u003CEmployee\u003E SerialKillerEvent::\u003CDetectives\u003Ek__BackingField"
+        },
+        {
+          "offset": 6,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "SerialKillerEvent",
+      "method": "System.Void SerialKillerEvent::set_Detectives(System.Collections.Generic.List\u00601\u003CEmployee\u003E)",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 2,
+          "op": "stfld",
+          "operand": "System.Collections.Generic.List\u00601\u003CEmployee\u003E SerialKillerEvent::\u003CDetectives\u003Ek__BackingField"
+        },
+        {
+          "offset": 7,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "SerialKillerEvent",
+      "method": "System.Boolean SerialKillerEvent::get_NewItemFound()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldfld",
+          "operand": "System.Boolean SerialKillerEvent::\u003CNewItemFound\u003Ek__BackingField"
+        },
+        {
+          "offset": 6,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "SerialKillerEvent",
+      "method": "System.Void SerialKillerEvent::set_NewItemFound(System.Boolean)",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 2,
+          "op": "stfld",
+          "operand": "System.Boolean SerialKillerEvent::\u003CNewItemFound\u003Ek__BackingField"
+        },
+        {
+          "offset": 7,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "SerialKillerEvent",
+      "method": "System.Void SerialKillerEvent::InitializeNewDay()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 5,
+          "op": "callvirt",
+          "operand": "System.Boolean GameState::get_IsSandbox()"
+        },
+        {
+          "offset": 10,
+          "op": "brtrue",
+          "operand": "IL_0033: ret"
+        },
+        {
+          "offset": 15,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 16,
+          "op": "call",
+          "operand": "System.Boolean SerialKillerEvent::get_FinishedInvestigation()"
+        },
+        {
+          "offset": 21,
+          "op": "brtrue",
+          "operand": "IL_0033: ret"
+        },
+        {
+          "offset": 26,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 31,
+          "op": "callvirt",
+          "operand": "System.Int32 GameState::get_Day()"
+        },
+        {
+          "offset": 36,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 41,
+          "op": "ldfld",
+          "operand": "System.Int32 GameParametersDatabase::SerialKillerStartDay"
+        },
+        {
+          "offset": 46,
+          "op": "bge",
+          "operand": "IL_0034: ldarg.0"
+        },
+        {
+          "offset": 51,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 52,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 53,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 54,
+          "op": "stfld",
+          "operand": "System.Boolean SerialKillerEvent::shownRatMessage"
+        },
+        {
+          "offset": 59,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 60,
+          "op": "call",
+          "operand": "System.Boolean SerialKillerEvent::get_StartedInvestigation()"
+        },
+        {
+          "offset": 65,
+          "op": "brtrue",
+          "operand": "IL_004c: ret"
+        },
+        {
+          "offset": 70,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 71,
+          "op": "call",
+          "operand": "System.Void SerialKillerEvent::CreateFiestMurder()"
+        },
+        {
+          "offset": 76,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "SerialKillerEvent",
+      "method": "System.Void SerialKillerEvent::StartTheDay()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 5,
+          "op": "callvirt",
+          "operand": "System.Boolean GameState::get_IsSandbox()"
+        },
+        {
+          "offset": 10,
+          "op": "brtrue",
+          "operand": "IL_0033: ret"
+        },
+        {
+          "offset": 15,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 16,
+          "op": "call",
+          "operand": "System.Boolean SerialKillerEvent::get_FinishedInvestigation()"
+        },
+        {
+          "offset": 21,
+          "op": "brtrue",
+          "operand": "IL_0033: ret"
+        },
+        {
+          "offset": 26,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 31,
+          "op": "callvirt",
+          "operand": "System.Int32 GameState::get_Day()"
+        },
+        {
+          "offset": 36,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 41,
+          "op": "ldfld",
+          "operand": "System.Int32 GameParametersDatabase::SerialKillerStartDay"
+        },
+        {
+          "offset": 46,
+          "op": "bge",
+          "operand": "IL_0034: call GameState GameManager::get_State()"
+        },
+        {
+          "offset": 51,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 52,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 57,
+          "op": "callvirt",
+          "operand": "System.Int32 GameState::get_Day()"
+        },
+        {
+          "offset": 62,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 67,
+          "op": "ldfld",
+          "operand": "System.Int32 GameParametersDatabase::SerialKillerDeadline"
+        },
+        {
+          "offset": 72,
+          "op": "bgt",
+          "operand": "IL_0122: ldarg.0"
+        },
+        {
+          "offset": 77,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 78,
+          "op": "call",
+          "operand": "System.Boolean SerialKillerEvent::get_StartedInvestigation()"
+        },
+        {
+          "offset": 83,
+          "op": "brtrue",
+          "operand": "IL_00ab: ldarg.0"
+        },
+        {
+          "offset": 88,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 93,
+          "op": "callvirt",
+          "operand": "System.Int32 GameState::get_Day()"
+        },
+        {
+          "offset": 98,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 103,
+          "op": "ldfld",
+          "operand": "System.Int32 GameParametersDatabase::SerialKillerStartDay"
+        },
+        {
+          "offset": 108,
+          "op": "bne.un",
+          "operand": "IL_009f: ldarg.0"
+        },
+        {
+          "offset": 113,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 114,
+          "op": "ldfld",
+          "operand": "SerialKillerMurder SerialKillerEvent::firstMurder"
+        },
+        {
+          "offset": 119,
+          "op": "brtrue",
+          "operand": "IL_0082: ldarg.0"
+        },
+        {
+          "offset": 124,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 125,
+          "op": "call",
+          "operand": "System.Void SerialKillerEvent::CreateFiestMurder()"
+        },
+        {
+          "offset": 130,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 131,
+          "op": "call",
+          "operand": "System.Collections.Generic.List\u00601\u003CSerialKillerMurder\u003E SerialKillerEvent::get_Murders()"
+        },
+        {
+          "offset": 136,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 137,
+          "op": "ldfld",
+          "operand": "SerialKillerMurder SerialKillerEvent::firstMurder"
+        },
+        {
+          "offset": 142,
+          "op": "callvirt",
+          "operand": "System.Void System.Collections.Generic.List\u00601\u003CSerialKillerMurder\u003E::Add(!0)"
+        },
+        {
+          "offset": 147,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 148,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 149,
+          "op": "call",
+          "operand": "System.Void SerialKillerEvent::set_StartedInvestigation(System.Boolean)"
+        },
+        {
+          "offset": 154,
+          "op": "br",
+          "operand": "IL_00a6: br IL_00b1"
+        },
+        {
+          "offset": 159,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 160,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 161,
+          "op": "call",
+          "operand": "System.Void SerialKillerEvent::set_FinishedInvestigation(System.Boolean)"
+        },
+        {
+          "offset": 166,
+          "op": "br",
+          "operand": "IL_00b1: ldarg.0"
+        },
+        {
+          "offset": 171,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 172,
+          "op": "call",
+          "operand": "System.Void SerialKillerEvent::SpawnPinsOnMap()"
+        },
+        {
+          "offset": 177,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 178,
+          "op": "call",
+          "operand": "System.Int32 SerialKillerEvent::get_EventDayIndex()"
+        },
+        {
+          "offset": 183,
+          "op": "ldc.i4.3",
+          "operand": null
+        },
+        {
+          "offset": 184,
+          "op": "bne.un",
+          "operand": "IL_00d6: ldarg.0"
+        },
+        {
+          "offset": 189,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 194,
+          "op": "callvirt",
+          "operand": "PressConference GameState::get_PressConference()"
+        },
+        {
+          "offset": 199,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 204,
+          "op": "ldfld",
+          "operand": "System.String GameParametersDatabase::SerialKillerStartPressConference"
+        },
+        {
+          "offset": 209,
+          "op": "callvirt",
+          "operand": "System.Void PressConference::SchedulePressConference(System.String)"
+        },
+        {
+          "offset": 214,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 215,
+          "op": "call",
+          "operand": "System.Boolean SerialKillerEvent::get_SuspectFound()"
+        },
+        {
+          "offset": 220,
+          "op": "brtrue",
+          "operand": "IL_011d: br IL_013f"
+        },
+        {
+          "offset": 225,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 226,
+          "op": "call",
+          "operand": "System.Collections.Generic.List\u00601\u003CSerialKillerMurder\u003E SerialKillerEvent::get_Murders()"
+        },
+        {
+          "offset": 231,
+          "op": "callvirt",
+          "operand": "System.Collections.Generic.List\u00601/Enumerator\u003C!0\u003E System.Collections.Generic.List\u00601\u003CSerialKillerMurder\u003E::GetEnumerator()"
+        },
+        {
+          "offset": 236,
+          "op": "stloc.1",
+          "operand": null
+        },
+        {
+          "offset": 237,
+          "op": "br",
+          "operand": "IL_0100: ldloca.s V_1"
+        },
+        {
+          "offset": 242,
+          "op": "ldloca.s",
+          "operand": "V_1"
+        },
+        {
+          "offset": 244,
+          "op": "call",
+          "operand": "!0 System.Collections.Generic.List\u00601/Enumerator\u003CSerialKillerMurder\u003E::get_Current()"
+        },
+        {
+          "offset": 249,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 250,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 251,
+          "op": "callvirt",
+          "operand": "System.Void SerialKillerMurder::StartTheDay()"
+        },
+        {
+          "offset": 256,
+          "op": "ldloca.s",
+          "operand": "V_1"
+        },
+        {
+          "offset": 258,
+          "op": "call",
+          "operand": "System.Boolean System.Collections.Generic.List\u00601/Enumerator\u003CSerialKillerMurder\u003E::MoveNext()"
+        },
+        {
+          "offset": 263,
+          "op": "brtrue",
+          "operand": "IL_00f2: ldloca.s V_1"
+        },
+        {
+          "offset": 268,
+          "op": "leave",
+          "operand": "IL_011d: br IL_013f"
+        },
+        {
+          "offset": 273,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 274,
+          "op": "box",
+          "operand": "System.Collections.Generic.List\u00601/Enumerator\u003CSerialKillerMurder\u003E"
+        },
+        {
+          "offset": 279,
+          "op": "callvirt",
+          "operand": "System.Void System.IDisposable::Dispose()"
+        },
+        {
+          "offset": 284,
+          "op": "endfinally",
+          "operand": null
+        },
+        {
+          "offset": 285,
+          "op": "br",
+          "operand": "IL_013f: ret"
+        },
+        {
+          "offset": 290,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 291,
+          "op": "call",
+          "operand": "System.Boolean SerialKillerEvent::get_StartedInvestigation()"
+        },
+        {
+          "offset": 296,
+          "op": "brfalse",
+          "operand": "IL_0138: ldarg.0"
+        },
+        {
+          "offset": 301,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 302,
+          "op": "call",
+          "operand": "System.Void SerialKillerEvent::FinishTheInvestigation()"
+        },
+        {
+          "offset": 307,
+          "op": "br",
+          "operand": "IL_013f: ret"
+        },
+        {
+          "offset": 312,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 313,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 314,
+          "op": "call",
+          "operand": "System.Void SerialKillerEvent::set_FinishedInvestigation(System.Boolean)"
+        },
+        {
+          "offset": 319,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "SerialKillerEvent",
+      "method": "System.Void SerialKillerEvent::OnDeserialization()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 5,
+          "op": "callvirt",
+          "operand": "System.Boolean GameState::get_IsSandbox()"
+        },
+        {
+          "offset": 10,
+          "op": "brtrue",
+          "operand": "IL_0025: ret"
+        },
+        {
+          "offset": 15,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 16,
+          "op": "call",
+          "operand": "System.Boolean SerialKillerEvent::get_StartedInvestigation()"
+        },
+        {
+          "offset": 21,
+          "op": "brfalse",
+          "operand": "IL_0025: ret"
+        },
+        {
+          "offset": 26,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 27,
+          "op": "call",
+          "operand": "System.Boolean SerialKillerEvent::get_FinishedInvestigation()"
+        },
+        {
+          "offset": 32,
+          "op": "brfalse",
+          "operand": "IL_0026: ldarg.0"
+        },
+        {
+          "offset": 37,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 38,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 39,
+          "op": "call",
+          "operand": "System.Collections.Generic.List\u00601\u003CSerialKillerMurder\u003E SerialKillerEvent::get_Murders()"
+        },
+        {
+          "offset": 44,
+          "op": "callvirt",
+          "operand": "System.Collections.Generic.List\u00601/Enumerator\u003C!0\u003E System.Collections.Generic.List\u00601\u003CSerialKillerMurder\u003E::GetEnumerator()"
+        },
+        {
+          "offset": 49,
+          "op": "stloc.1",
+          "operand": null
+        },
+        {
+          "offset": 50,
+          "op": "br",
+          "operand": "IL_0045: ldloca.s V_1"
+        },
+        {
+          "offset": 55,
+          "op": "ldloca.s",
+          "operand": "V_1"
+        },
+        {
+          "offset": 57,
+          "op": "call",
+          "operand": "!0 System.Collections.Generic.List\u00601/Enumerator\u003CSerialKillerMurder\u003E::get_Current()"
+        },
+        {
+          "offset": 62,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 63,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 64,
+          "op": "callvirt",
+          "operand": "System.Void SerialKillerMurder::OnDeserialization()"
+        },
+        {
+          "offset": 69,
+          "op": "ldloca.s",
+          "operand": "V_1"
+        },
+        {
+          "offset": 71,
+          "op": "call",
+          "operand": "System.Boolean System.Collections.Generic.List\u00601/Enumerator\u003CSerialKillerMurder\u003E::MoveNext()"
+        },
+        {
+          "offset": 76,
+          "op": "brtrue",
+          "operand": "IL_0037: ldloca.s V_1"
+        },
+        {
+          "offset": 81,
+          "op": "leave",
+          "operand": "IL_0062: ldarg.0"
+        },
+        {
+          "offset": 86,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 87,
+          "op": "box",
+          "operand": "System.Collections.Generic.List\u00601/Enumerator\u003CSerialKillerMurder\u003E"
+        },
+        {
+          "offset": 92,
+          "op": "callvirt",
+          "operand": "System.Void System.IDisposable::Dispose()"
+        },
+        {
+          "offset": 97,
+          "op": "endfinally",
+          "operand": null
+        },
+        {
+          "offset": 98,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 99,
+          "op": "call",
+          "operand": "System.String SerialKillerEvent::get_RatCop()"
+        },
+        {
+          "offset": 104,
+          "op": "call",
+          "operand": "System.Boolean System.String::IsNullOrEmpty(System.String)"
+        },
+        {
+          "offset": 109,
+          "op": "brtrue",
+          "operand": "IL_008d: ldarg.0"
+        },
+        {
+          "offset": 114,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 115,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 120,
+          "op": "callvirt",
+          "operand": "EmployeeCollection GameState::get_Employees()"
+        },
+        {
+          "offset": 125,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 126,
+          "op": "call",
+          "operand": "System.String SerialKillerEvent::get_RatCop()"
+        },
+        {
+          "offset": 131,
+          "op": "callvirt",
+          "operand": "Employee EmployeeCollection::get_Item(System.String)"
+        },
+        {
+          "offset": 136,
+          "op": "stfld",
+          "operand": "Employee SerialKillerEvent::ratCop"
+        },
+        {
+          "offset": 141,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 142,
+          "op": "call",
+          "operand": "System.Collections.Generic.List\u00601\u003CEmployee\u003E SerialKillerEvent::get_Detectives()"
+        },
+        {
+          "offset": 147,
+          "op": "callvirt",
+          "operand": "System.Void System.Collections.Generic.List\u00601\u003CEmployee\u003E::Clear()"
+        },
+        {
+          "offset": 152,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 153,
+          "op": "call",
+          "operand": "System.Collections.Generic.List\u00601\u003CSystem.String\u003E SerialKillerEvent::get_DetectiveIds()"
+        },
+        {
+          "offset": 158,
+          "op": "callvirt",
+          "operand": "System.Collections.Generic.List\u00601/Enumerator\u003C!0\u003E System.Collections.Generic.List\u00601\u003CSystem.String\u003E::GetEnumerator()"
+        },
+        {
+          "offset": 163,
+          "op": "stloc.3",
+          "operand": null
+        },
+        {
+          "offset": 164,
+          "op": "br",
+          "operand": "IL_00d7: ldloca.s V_3"
+        },
+        {
+          "offset": 169,
+          "op": "ldloca.s",
+          "operand": "V_3"
+        },
+        {
+          "offset": 171,
+          "op": "call",
+          "operand": "!0 System.Collections.Generic.List\u00601/Enumerator\u003CSystem.String\u003E::get_Current()"
+        },
+        {
+          "offset": 176,
+          "op": "stloc.2",
+          "operand": null
+        },
+        {
+          "offset": 177,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 182,
+          "op": "callvirt",
+          "operand": "EmployeeCollection GameState::get_Employees()"
+        },
+        {
+          "offset": 187,
+          "op": "ldloc.2",
+          "operand": null
+        },
+        {
+          "offset": 188,
+          "op": "callvirt",
+          "operand": "Employee EmployeeCollection::get_Item(System.String)"
+        },
+        {
+          "offset": 193,
+          "op": "stloc.s",
+          "operand": "V_4"
+        },
+        {
+          "offset": 195,
+          "op": "ldloc.s",
+          "operand": "V_4"
+        },
+        {
+          "offset": 197,
+          "op": "brfalse",
+          "operand": "IL_00d7: ldloca.s V_3"
+        },
+        {
+          "offset": 202,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 203,
+          "op": "call",
+          "operand": "System.Collections.Generic.List\u00601\u003CEmployee\u003E SerialKillerEvent::get_Detectives()"
+        },
+        {
+          "offset": 208,
+          "op": "ldloc.s",
+          "operand": "V_4"
+        },
+        {
+          "offset": 210,
+          "op": "callvirt",
+          "operand": "System.Void System.Collections.Generic.List\u00601\u003CEmployee\u003E::Add(!0)"
+        },
+        {
+          "offset": 215,
+          "op": "ldloca.s",
+          "operand": "V_3"
+        },
+        {
+          "offset": 217,
+          "op": "call",
+          "operand": "System.Boolean System.Collections.Generic.List\u00601/Enumerator\u003CSystem.String\u003E::MoveNext()"
+        },
+        {
+          "offset": 222,
+          "op": "brtrue",
+          "operand": "IL_00a9: ldloca.s V_3"
+        },
+        {
+          "offset": 227,
+          "op": "leave",
+          "operand": "IL_00f4: ret"
+        },
+        {
+          "offset": 232,
+          "op": "ldloc.3",
+          "operand": null
+        },
+        {
+          "offset": 233,
+          "op": "box",
+          "operand": "System.Collections.Generic.List\u00601/Enumerator\u003CSystem.String\u003E"
+        },
+        {
+          "offset": 238,
+          "op": "callvirt",
+          "operand": "System.Void System.IDisposable::Dispose()"
+        },
+        {
+          "offset": 243,
+          "op": "endfinally",
+          "operand": null
+        },
+        {
+          "offset": 244,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "SerialKillerEvent",
+      "method": "System.Void SerialKillerEvent::SelectARatCop()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 6,
+          "op": "callvirt",
+          "operand": "EmployeeCollection GameState::get_Employees()"
+        },
+        {
+          "offset": 11,
+          "op": "callvirt",
+          "operand": "System.Collections.Generic.List\u00601\u003CEmployee\u003E EmployeeCollection::get_CurrentShiftCops()"
+        },
+        {
+          "offset": 16,
+          "op": "ldsfld",
+          "operand": "System.Predicate\u00601\u003CEmployee\u003E SerialKillerEvent::\u003C\u003Ef__am$cache12"
+        },
+        {
+          "offset": 21,
+          "op": "brtrue.s",
+          "operand": "IL_0028: ldsfld System.Predicate\u00601\u003CEmployee\u003E SerialKillerEvent::\u003C\u003Ef__am$cache12"
+        },
+        {
+          "offset": 23,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 24,
+          "op": "ldftn",
+          "operand": "System.Boolean SerialKillerEvent::\u003CSelectARatCop\u003Em__118(Employee)"
+        },
+        {
+          "offset": 30,
+          "op": "newobj",
+          "operand": "System.Void System.Predicate\u00601\u003CEmployee\u003E::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 35,
+          "op": "stsfld",
+          "operand": "System.Predicate\u00601\u003CEmployee\u003E SerialKillerEvent::\u003C\u003Ef__am$cache12"
+        },
+        {
+          "offset": 40,
+          "op": "ldsfld",
+          "operand": "System.Predicate\u00601\u003CEmployee\u003E SerialKillerEvent::\u003C\u003Ef__am$cache12"
+        },
+        {
+          "offset": 45,
+          "op": "callvirt",
+          "operand": "System.Collections.Generic.List\u00601\u003C!0\u003E System.Collections.Generic.List\u00601\u003CEmployee\u003E::FindAll(System.Predicate\u00601\u003C!0\u003E)"
+        },
+        {
+          "offset": 50,
+          "op": "call",
+          "operand": "!!0 ListExtensions::GetRandomItem\u003CEmployee\u003E(System.Collections.Generic.List\u00601\u003C!!0\u003E)"
+        },
+        {
+          "offset": 55,
+          "op": "stfld",
+          "operand": "Employee SerialKillerEvent::ratCop"
+        },
+        {
+          "offset": 60,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 61,
+          "op": "ldfld",
+          "operand": "Employee SerialKillerEvent::ratCop"
+        },
+        {
+          "offset": 66,
+          "op": "brfalse",
+          "operand": "IL_00b9: ret"
+        },
+        {
+          "offset": 71,
+          "op": "newobj",
+          "operand": "System.Void SerialKillerEvent/\u003CSelectARatCop\u003Ec__AnonStoreyF1::.ctor()"
+        },
+        {
+          "offset": 76,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 77,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 78,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 79,
+          "op": "stfld",
+          "operand": "SerialKillerEvent SerialKillerEvent/\u003CSelectARatCop\u003Ec__AnonStoreyF1::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 84,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 85,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 86,
+          "op": "ldfld",
+          "operand": "Employee SerialKillerEvent::ratCop"
+        },
+        {
+          "offset": 91,
+          "op": "callvirt",
+          "operand": "System.String Employee::get_Id()"
+        },
+        {
+          "offset": 96,
+          "op": "call",
+          "operand": "System.Void SerialKillerEvent::set_RatCop(System.String)"
+        },
+        {
+          "offset": 101,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 102,
+          "op": "ldstr",
+          "operand": "SerialKillerDeputyMessageTitle"
+        },
+        {
+          "offset": 107,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 112,
+          "op": "stfld",
+          "operand": "System.String SerialKillerEvent/\u003CSelectARatCop\u003Ec__AnonStoreyF1::title"
+        },
+        {
+          "offset": 117,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 118,
+          "op": "ldstr",
+          "operand": "Deputy"
+        },
+        {
+          "offset": 123,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 128,
+          "op": "stfld",
+          "operand": "System.String SerialKillerEvent/\u003CSelectARatCop\u003Ec__AnonStoreyF1::from"
+        },
+        {
+          "offset": 133,
+          "op": "call",
+          "operand": "MessageList MessageList::get_Instance()"
+        },
+        {
+          "offset": 138,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 139,
+          "op": "ldfld",
+          "operand": "System.String SerialKillerEvent/\u003CSelectARatCop\u003Ec__AnonStoreyF1::title"
+        },
+        {
+          "offset": 144,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 145,
+          "op": "ldfld",
+          "operand": "System.String SerialKillerEvent/\u003CSelectARatCop\u003Ec__AnonStoreyF1::from"
+        },
+        {
+          "offset": 150,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 151,
+          "op": "ldftn",
+          "operand": "System.Void SerialKillerEvent/\u003CSelectARatCop\u003Ec__AnonStoreyF1::\u003C\u003Em__119()"
+        },
+        {
+          "offset": 157,
+          "op": "newobj",
+          "operand": "System.Void System.Action::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 162,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 163,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 168,
+          "op": "callvirt",
+          "operand": "System.Single GameState::get_HoursPassed()"
+        },
+        {
+          "offset": 173,
+          "op": "ldc.r4",
+          "operand": "3"
+        },
+        {
+          "offset": 178,
+          "op": "add",
+          "operand": null
+        },
+        {
+          "offset": 179,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 180,
+          "op": "callvirt",
+          "operand": "System.Void MessageList::ScheduleNewMessage(System.String,System.String,System.Action,System.Action,System.Single,System.Func\u00601\u003CSystem.Boolean\u003E)"
+        },
+        {
+          "offset": 185,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "SerialKillerEvent",
+      "method": "System.Void SerialKillerEvent::Update(System.Single)",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 5,
+          "op": "callvirt",
+          "operand": "System.Boolean GameState::get_IsSandbox()"
+        },
+        {
+          "offset": 10,
+          "op": "brtrue",
+          "operand": "IL_0025: ret"
+        },
+        {
+          "offset": 15,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 16,
+          "op": "call",
+          "operand": "System.Boolean SerialKillerEvent::get_StartedInvestigation()"
+        },
+        {
+          "offset": 21,
+          "op": "brfalse",
+          "operand": "IL_0025: ret"
+        },
+        {
+          "offset": 26,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 27,
+          "op": "call",
+          "operand": "System.Boolean SerialKillerEvent::get_FinishedInvestigation()"
+        },
+        {
+          "offset": 32,
+          "op": "brfalse",
+          "operand": "IL_0026: ldarg.0"
+        },
+        {
+          "offset": 37,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 38,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 39,
+          "op": "call",
+          "operand": "System.Int32 SerialKillerEvent::get_EventDayIndex()"
+        },
+        {
+          "offset": 44,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 45,
+          "op": "bne.un",
+          "operand": "IL_005c: ldarg.0"
+        },
+        {
+          "offset": 50,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 55,
+          "op": "callvirt",
+          "operand": "System.Single GameState::get_HoursPassed()"
+        },
+        {
+          "offset": 60,
+          "op": "ldc.r4",
+          "operand": "5"
+        },
+        {
+          "offset": 65,
+          "op": "ble.un",
+          "operand": "IL_005c: ldarg.0"
+        },
+        {
+          "offset": 70,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 71,
+          "op": "ldfld",
+          "operand": "SerialKillerMurder SerialKillerEvent::firstMurder"
+        },
+        {
+          "offset": 76,
+          "op": "callvirt",
+          "operand": "System.Boolean SerialKillerMurder::get_ClueFound()"
+        },
+        {
+          "offset": 81,
+          "op": "brtrue",
+          "operand": "IL_005c: ldarg.0"
+        },
+        {
+          "offset": 86,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 87,
+          "op": "call",
+          "operand": "System.Void SerialKillerEvent::DoSerialKillerForcedMessage()"
+        },
+        {
+          "offset": 92,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 93,
+          "op": "call",
+          "operand": "System.Int32 SerialKillerEvent::get_EventDayIndex()"
+        },
+        {
+          "offset": 98,
+          "op": "ldc.i4.3",
+          "operand": null
+        },
+        {
+          "offset": 99,
+          "op": "bne.un",
+          "operand": "IL_007d: ret"
+        },
+        {
+          "offset": 104,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 109,
+          "op": "callvirt",
+          "operand": "System.Boolean GameState::get_ShiftFinished()"
+        },
+        {
+          "offset": 114,
+          "op": "brfalse",
+          "operand": "IL_007d: ret"
+        },
+        {
+          "offset": 119,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 120,
+          "op": "call",
+          "operand": "System.Void SerialKillerEvent::ForceCollaborationIfRatIsAlive()"
+        },
+        {
+          "offset": 125,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "SerialKillerEvent",
+      "method": "System.Void SerialKillerEvent::CreateFiestMurder()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "call",
+          "operand": "SerialKillerDatabase SerialKillerDatabase::get_Instance()"
+        },
+        {
+          "offset": 5,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 10,
+          "op": "callvirt",
+          "operand": "System.Int32 GameState::get_Day()"
+        },
+        {
+          "offset": 15,
+          "op": "callvirt",
+          "operand": "SerialKillerData SerialKillerDatabase::GetItemForDay(System.Int32)"
+        },
+        {
+          "offset": 20,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 21,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 22,
+          "op": "brtrue",
+          "operand": "IL_001c: ldarg.0"
+        },
+        {
+          "offset": 27,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 28,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 29,
+          "op": "newobj",
+          "operand": "System.Void SerialKillerMurder::.ctor()"
+        },
+        {
+          "offset": 34,
+          "op": "stfld",
+          "operand": "SerialKillerMurder SerialKillerEvent::firstMurder"
+        },
+        {
+          "offset": 39,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 40,
+          "op": "ldfld",
+          "operand": "SerialKillerMurder SerialKillerEvent::firstMurder"
+        },
+        {
+          "offset": 45,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 46,
+          "op": "callvirt",
+          "operand": "System.Void SerialKillerMurder::Initialize(SerialKillerData)"
+        },
+        {
+          "offset": 51,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 52,
+          "op": "ldfld",
+          "operand": "SerialKillerMurder SerialKillerEvent::firstMurder"
+        },
+        {
+          "offset": 57,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 58,
+          "op": "callvirt",
+          "operand": "System.Void SerialKillerMurder::set_Number(System.Int32)"
+        },
+        {
+          "offset": 63,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 64,
+          "op": "ldfld",
+          "operand": "SerialKillerMurder SerialKillerEvent::firstMurder"
+        },
+        {
+          "offset": 69,
+          "op": "callvirt",
+          "operand": "System.Void SerialKillerMurder::PreloadAssets()"
+        },
+        {
+          "offset": 74,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "SerialKillerEvent",
+      "method": "System.Void SerialKillerEvent::DoSerialKillerForcedMessage()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "call",
+          "operand": "System.Boolean GameManager::get_IsPaused()"
+        },
+        {
+          "offset": 5,
+          "op": "brtrue",
+          "operand": "IL_001f: ret"
+        },
+        {
+          "offset": 10,
+          "op": "call",
+          "operand": "System.Boolean WindowManager::get_AnyWindowOpen()"
+        },
+        {
+          "offset": 15,
+          "op": "brtrue",
+          "operand": "IL_001f: ret"
+        },
+        {
+          "offset": 20,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 21,
+          "op": "ldfld",
+          "operand": "System.Boolean SerialKillerEvent::showingFirstMessage"
+        },
+        {
+          "offset": 26,
+          "op": "brfalse",
+          "operand": "IL_0020: ldarg.0"
+        },
+        {
+          "offset": 31,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 32,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 33,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 34,
+          "op": "stfld",
+          "operand": "System.Boolean SerialKillerEvent::showingFirstMessage"
+        },
+        {
+          "offset": 39,
+          "op": "call",
+          "operand": "T BaseWindowSingleton\u00601\u003CSerialKillerMessageWindow\u003E::get_Instance()"
+        },
+        {
+          "offset": 44,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 45,
+          "op": "ldfld",
+          "operand": "SerialKillerMurder SerialKillerEvent::firstMurder"
+        },
+        {
+          "offset": 50,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 51,
+          "op": "ldftn",
+          "operand": "System.Void SerialKillerEvent::\u003CDoSerialKillerForcedMessage\u003Em__11A()"
+        },
+        {
+          "offset": 57,
+          "op": "newobj",
+          "operand": "System.Void System.Action::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 62,
+          "op": "callvirt",
+          "operand": "System.Void SerialKillerMessageWindow::Show(SerialKillerMurder,System.Action)"
+        },
+        {
+          "offset": 67,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "SerialKillerEvent",
+      "method": "System.Void SerialKillerEvent::ForceCollaborationIfRatIsAlive()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldfld",
+          "operand": "System.Boolean SerialKillerEvent::shownRatMessage"
+        },
+        {
+          "offset": 6,
+          "op": "brfalse",
+          "operand": "IL_000c: ldarg.0"
+        },
+        {
+          "offset": 11,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 12,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 13,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 14,
+          "op": "stfld",
+          "operand": "System.Boolean SerialKillerEvent::shownRatMessage"
+        },
+        {
+          "offset": 19,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 20,
+          "op": "call",
+          "operand": "System.Int32 SerialKillerEvent::get_EventDayIndex()"
+        },
+        {
+          "offset": 25,
+          "op": "ldc.i4.3",
+          "operand": null
+        },
+        {
+          "offset": 26,
+          "op": "bne.un",
+          "operand": "IL_0095: ret"
+        },
+        {
+          "offset": 31,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 32,
+          "op": "call",
+          "operand": "System.Boolean SerialKillerEvent::get_IsCollaboaratingWithFeds()"
+        },
+        {
+          "offset": 37,
+          "op": "brtrue",
+          "operand": "IL_0095: ret"
+        },
+        {
+          "offset": 42,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 43,
+          "op": "ldfld",
+          "operand": "Employee SerialKillerEvent::ratCop"
+        },
+        {
+          "offset": 48,
+          "op": "brfalse",
+          "operand": "IL_0095: ret"
+        },
+        {
+          "offset": 53,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 54,
+          "op": "ldfld",
+          "operand": "Employee SerialKillerEvent::ratCop"
+        },
+        {
+          "offset": 59,
+          "op": "callvirt",
+          "operand": "System.Boolean Employee::get_IsDead()"
+        },
+        {
+          "offset": 64,
+          "op": "brtrue",
+          "operand": "IL_0095: ret"
+        },
+        {
+          "offset": 69,
+          "op": "newobj",
+          "operand": "System.Void SerialKillerEvent/\u003CForceCollaborationIfRatIsAlive\u003Ec__AnonStoreyF2::.ctor()"
+        },
+        {
+          "offset": 74,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 75,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 76,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 77,
+          "op": "stfld",
+          "operand": "SerialKillerEvent SerialKillerEvent/\u003CForceCollaborationIfRatIsAlive\u003Ec__AnonStoreyF2::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 82,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 83,
+          "op": "ldstr",
+          "operand": "CityHall"
+        },
+        {
+          "offset": 88,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 93,
+          "op": "stfld",
+          "operand": "System.String SerialKillerEvent/\u003CForceCollaborationIfRatIsAlive\u003Ec__AnonStoreyF2::from"
+        },
+        {
+          "offset": 98,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 99,
+          "op": "ldstr",
+          "operand": "SerialKillerCHRatTitle"
+        },
+        {
+          "offset": 104,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 109,
+          "op": "stfld",
+          "operand": "System.String SerialKillerEvent/\u003CForceCollaborationIfRatIsAlive\u003Ec__AnonStoreyF2::title"
+        },
+        {
+          "offset": 114,
+          "op": "call",
+          "operand": "MessageList MessageList::get_Instance()"
+        },
+        {
+          "offset": 119,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 120,
+          "op": "ldfld",
+          "operand": "System.String SerialKillerEvent/\u003CForceCollaborationIfRatIsAlive\u003Ec__AnonStoreyF2::title"
+        },
+        {
+          "offset": 125,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 126,
+          "op": "ldfld",
+          "operand": "System.String SerialKillerEvent/\u003CForceCollaborationIfRatIsAlive\u003Ec__AnonStoreyF2::from"
+        },
+        {
+          "offset": 131,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 132,
+          "op": "ldftn",
+          "operand": "System.Void SerialKillerEvent/\u003CForceCollaborationIfRatIsAlive\u003Ec__AnonStoreyF2::\u003C\u003Em__11B()"
+        },
+        {
+          "offset": 138,
+          "op": "newobj",
+          "operand": "System.Void System.Action::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 143,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 144,
+          "op": "callvirt",
+          "operand": "System.Void MessageList::AddNewMessage(System.String,System.String,System.Action,System.Func\u00601\u003CSystem.Boolean\u003E)"
+        },
+        {
+          "offset": 149,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "SerialKillerEvent",
+      "method": "System.Void SerialKillerEvent::ScheduleEndPressConference()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "call",
+          "operand": "System.Boolean SerialKillerEvent::get_IsCollaboaratingWithFeds()"
+        },
+        {
+          "offset": 6,
+          "op": "brfalse",
+          "operand": "IL_0017: ldarg.0"
+        },
+        {
+          "offset": 11,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 12,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 13,
+          "op": "call",
+          "operand": "System.Boolean SerialKillerEvent::get_CollectedAllFrames()"
+        },
+        {
+          "offset": 18,
+          "op": "call",
+          "operand": "System.Void SerialKillerEvent::set_SuspectFound(System.Boolean)"
+        },
+        {
+          "offset": 23,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 24,
+          "op": "call",
+          "operand": "System.Boolean SerialKillerEvent::get_SuspectFound()"
+        },
+        {
+          "offset": 29,
+          "op": "brfalse",
+          "operand": "IL_0069: call GameState GameManager::get_State()"
+        },
+        {
+          "offset": 34,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 35,
+          "op": "call",
+          "operand": "System.Boolean SerialKillerEvent::get_IsCollaboaratingWithFeds()"
+        },
+        {
+          "offset": 40,
+          "op": "brfalse",
+          "operand": "IL_004b: call GameState GameManager::get_State()"
+        },
+        {
+          "offset": 45,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 50,
+          "op": "callvirt",
+          "operand": "PressConference GameState::get_PressConference()"
+        },
+        {
+          "offset": 55,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 60,
+          "op": "ldfld",
+          "operand": "System.String GameParametersDatabase::SerialKillerSuccessPressConference2"
+        },
+        {
+          "offset": 65,
+          "op": "callvirt",
+          "operand": "System.Void PressConference::SchedulePressConference(System.String)"
+        },
+        {
+          "offset": 70,
+          "op": "br",
+          "operand": "IL_0064: br IL_0082"
+        },
+        {
+          "offset": 75,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 80,
+          "op": "callvirt",
+          "operand": "PressConference GameState::get_PressConference()"
+        },
+        {
+          "offset": 85,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 90,
+          "op": "ldfld",
+          "operand": "System.String GameParametersDatabase::SerialKillerSuccessPressConference"
+        },
+        {
+          "offset": 95,
+          "op": "callvirt",
+          "operand": "System.Void PressConference::SchedulePressConference(System.String)"
+        },
+        {
+          "offset": 100,
+          "op": "br",
+          "operand": "IL_0082: ret"
+        },
+        {
+          "offset": 105,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 110,
+          "op": "callvirt",
+          "operand": "PressConference GameState::get_PressConference()"
+        },
+        {
+          "offset": 115,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 120,
+          "op": "ldfld",
+          "operand": "System.String GameParametersDatabase::SerialKillerFailPressConference"
+        },
+        {
+          "offset": 125,
+          "op": "callvirt",
+          "operand": "System.Void PressConference::SchedulePressConference(System.String)"
+        },
+        {
+          "offset": 130,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "SerialKillerEvent",
+      "method": "System.Void SerialKillerEvent::AddDetective(Employee)",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "call",
+          "operand": "System.Collections.Generic.List\u00601\u003CSystem.String\u003E SerialKillerEvent::get_DetectiveIds()"
+        },
+        {
+          "offset": 6,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 7,
+          "op": "callvirt",
+          "operand": "System.String Employee::get_Id()"
+        },
+        {
+          "offset": 12,
+          "op": "callvirt",
+          "operand": "System.Int32 System.Collections.Generic.List\u00601\u003CSystem.String\u003E::IndexOf(!0)"
+        },
+        {
+          "offset": 17,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 18,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 19,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 20,
+          "op": "bge",
+          "operand": "IL_0050: ldarg.0"
+        },
+        {
+          "offset": 25,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 26,
+          "op": "call",
+          "operand": "System.Collections.Generic.List\u00601\u003CEmployee\u003E SerialKillerEvent::get_Detectives()"
+        },
+        {
+          "offset": 31,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 32,
+          "op": "callvirt",
+          "operand": "System.Void System.Collections.Generic.List\u00601\u003CEmployee\u003E::Add(!0)"
+        },
+        {
+          "offset": 37,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 38,
+          "op": "call",
+          "operand": "System.Collections.Generic.List\u00601\u003CSystem.String\u003E SerialKillerEvent::get_DetectiveIds()"
+        },
+        {
+          "offset": 43,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 44,
+          "op": "callvirt",
+          "operand": "System.String Employee::get_Id()"
+        },
+        {
+          "offset": 49,
+          "op": "callvirt",
+          "operand": "System.Void System.Collections.Generic.List\u00601\u003CSystem.String\u003E::Add(!0)"
+        },
+        {
+          "offset": 54,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 55,
+          "op": "call",
+          "operand": "System.Collections.Generic.List\u00601\u003CSystem.Int32\u003E SerialKillerEvent::get_DetectiveXPs()"
+        },
+        {
+          "offset": 60,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 61,
+          "op": "callvirt",
+          "operand": "System.Void System.Collections.Generic.List\u00601\u003CSystem.Int32\u003E::Add(!0)"
+        },
+        {
+          "offset": 66,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 67,
+          "op": "call",
+          "operand": "System.Collections.Generic.List\u00601\u003CSystem.String\u003E SerialKillerEvent::get_DetectiveIds()"
+        },
+        {
+          "offset": 72,
+          "op": "callvirt",
+          "operand": "System.Int32 System.Collections.Generic.List\u00601\u003CSystem.String\u003E::get_Count()"
+        },
+        {
+          "offset": 77,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 78,
+          "op": "sub",
+          "operand": null
+        },
+        {
+          "offset": 79,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 80,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 81,
+          "op": "call",
+          "operand": "System.Collections.Generic.List\u00601\u003CSystem.Int32\u003E SerialKillerEvent::get_DetectiveXPs()"
+        },
+        {
+          "offset": 86,
+          "op": "dup",
+          "operand": null
+        },
+        {
+          "offset": 87,
+          "op": "stloc.1",
+          "operand": null
+        },
+        {
+          "offset": 88,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 89,
+          "op": "dup",
+          "operand": null
+        },
+        {
+          "offset": 90,
+          "op": "stloc.2",
+          "operand": null
+        },
+        {
+          "offset": 91,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 92,
+          "op": "ldloc.2",
+          "operand": null
+        },
+        {
+          "offset": 93,
+          "op": "callvirt",
+          "operand": "!0 System.Collections.Generic.List\u00601\u003CSystem.Int32\u003E::get_Item(System.Int32)"
+        },
+        {
+          "offset": 98,
+          "op": "stloc.2",
+          "operand": null
+        },
+        {
+          "offset": 99,
+          "op": "ldloc.2",
+          "operand": null
+        },
+        {
+          "offset": 100,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 105,
+          "op": "ldfld",
+          "operand": "System.Int32 GameParametersDatabase::SerialKillerDetectiveXP"
+        },
+        {
+          "offset": 110,
+          "op": "add",
+          "operand": null
+        },
+        {
+          "offset": 111,
+          "op": "callvirt",
+          "operand": "System.Void System.Collections.Generic.List\u00601\u003CSystem.Int32\u003E::set_Item(System.Int32,!0)"
+        },
+        {
+          "offset": 116,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "SerialKillerEvent",
+      "method": "System.Void SerialKillerEvent::SpawnPinsOnMap()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 5,
+          "op": "ldfld",
+          "operand": "System.Int32 GameParametersDatabase::SerialKillerStartDay"
+        },
+        {
+          "offset": 10,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 11,
+          "op": "br",
+          "operand": "IL_0095: ldloc.0"
+        },
+        {
+          "offset": 16,
+          "op": "newobj",
+          "operand": "System.Void SerialKillerEvent/\u003CSpawnPinsOnMap\u003Ec__AnonStoreyF3::.ctor()"
+        },
+        {
+          "offset": 21,
+          "op": "stloc.2",
+          "operand": null
+        },
+        {
+          "offset": 22,
+          "op": "ldloc.2",
+          "operand": null
+        },
+        {
+          "offset": 23,
+          "op": "call",
+          "operand": "SerialKillerDatabase SerialKillerDatabase::get_Instance()"
+        },
+        {
+          "offset": 28,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 33,
+          "op": "callvirt",
+          "operand": "System.Int32 GameState::get_Day()"
+        },
+        {
+          "offset": 38,
+          "op": "callvirt",
+          "operand": "SerialKillerData SerialKillerDatabase::GetItemForDay(System.Int32)"
+        },
+        {
+          "offset": 43,
+          "op": "stfld",
+          "operand": "SerialKillerData SerialKillerEvent/\u003CSpawnPinsOnMap\u003Ec__AnonStoreyF3::murderData"
+        },
+        {
+          "offset": 48,
+          "op": "ldloc.2",
+          "operand": null
+        },
+        {
+          "offset": 49,
+          "op": "ldfld",
+          "operand": "SerialKillerData SerialKillerEvent/\u003CSpawnPinsOnMap\u003Ec__AnonStoreyF3::murderData"
+        },
+        {
+          "offset": 54,
+          "op": "brfalse",
+          "operand": "IL_0057: br IL_0091"
+        },
+        {
+          "offset": 59,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 60,
+          "op": "call",
+          "operand": "System.Collections.Generic.List\u00601\u003CSerialKillerMurder\u003E SerialKillerEvent::get_Murders()"
+        },
+        {
+          "offset": 65,
+          "op": "ldloc.2",
+          "operand": null
+        },
+        {
+          "offset": 66,
+          "op": "ldftn",
+          "operand": "System.Boolean SerialKillerEvent/\u003CSpawnPinsOnMap\u003Ec__AnonStoreyF3::\u003C\u003Em__11C(SerialKillerMurder)"
+        },
+        {
+          "offset": 72,
+          "op": "newobj",
+          "operand": "System.Void System.Predicate\u00601\u003CSerialKillerMurder\u003E::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 77,
+          "op": "callvirt",
+          "operand": "System.Boolean System.Collections.Generic.List\u00601\u003CSerialKillerMurder\u003E::Exists(System.Predicate\u00601\u003C!0\u003E)"
+        },
+        {
+          "offset": 82,
+          "op": "brfalse",
+          "operand": "IL_005c: newobj System.Void SerialKillerMurder::.ctor()"
+        },
+        {
+          "offset": 87,
+          "op": "br",
+          "operand": "IL_0091: ldloc.0"
+        },
+        {
+          "offset": 92,
+          "op": "newobj",
+          "operand": "System.Void SerialKillerMurder::.ctor()"
+        },
+        {
+          "offset": 97,
+          "op": "stloc.1",
+          "operand": null
+        },
+        {
+          "offset": 98,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 99,
+          "op": "ldloc.2",
+          "operand": null
+        },
+        {
+          "offset": 100,
+          "op": "ldfld",
+          "operand": "SerialKillerData SerialKillerEvent/\u003CSpawnPinsOnMap\u003Ec__AnonStoreyF3::murderData"
+        },
+        {
+          "offset": 105,
+          "op": "callvirt",
+          "operand": "System.Void SerialKillerMurder::Initialize(SerialKillerData)"
+        },
+        {
+          "offset": 110,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 111,
+          "op": "callvirt",
+          "operand": "System.Void SerialKillerMurder::PreloadAssets()"
+        },
+        {
+          "offset": 116,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 117,
+          "op": "call",
+          "operand": "System.Collections.Generic.List\u00601\u003CSerialKillerMurder\u003E SerialKillerEvent::get_Murders()"
+        },
+        {
+          "offset": 122,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 123,
+          "op": "callvirt",
+          "operand": "System.Void System.Collections.Generic.List\u00601\u003CSerialKillerMurder\u003E::Add(!0)"
+        },
+        {
+          "offset": 128,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 129,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 130,
+          "op": "call",
+          "operand": "System.Collections.Generic.List\u00601\u003CSerialKillerMurder\u003E SerialKillerEvent::get_Murders()"
+        },
+        {
+          "offset": 135,
+          "op": "callvirt",
+          "operand": "System.Int32 System.Collections.Generic.List\u00601\u003CSerialKillerMurder\u003E::get_Count()"
+        },
+        {
+          "offset": 140,
+          "op": "callvirt",
+          "operand": "System.Void SerialKillerMurder::set_Number(System.Int32)"
+        },
+        {
+          "offset": 145,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 146,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 147,
+          "op": "add",
+          "operand": null
+        },
+        {
+          "offset": 148,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 149,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 150,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 155,
+          "op": "callvirt",
+          "operand": "System.Int32 GameState::get_Day()"
+        },
+        {
+          "offset": 160,
+          "op": "ble",
+          "operand": "IL_0010: newobj System.Void SerialKillerEvent/\u003CSpawnPinsOnMap\u003Ec__AnonStoreyF3::.ctor()"
+        },
+        {
+          "offset": 165,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "SerialKillerEvent",
+      "method": "System.Void SerialKillerEvent::FinishTheInvestigation()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "call",
+          "operand": "System.Boolean SerialKillerEvent::get_IsCollaboaratingWithFeds()"
+        },
+        {
+          "offset": 6,
+          "op": "brfalse",
+          "operand": "IL_0036: ldarg.0"
+        },
+        {
+          "offset": 11,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 12,
+          "op": "call",
+          "operand": "System.Boolean SerialKillerEvent::get_SuspectFound()"
+        },
+        {
+          "offset": 17,
+          "op": "brfalse",
+          "operand": "IL_0026: ldarg.0"
+        },
+        {
+          "offset": 22,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 23,
+          "op": "ldc.r4",
+          "operand": "0,5"
+        },
+        {
+          "offset": 28,
+          "op": "call",
+          "operand": "System.Void SerialKillerEvent::GiveBonus(System.Single)"
+        },
+        {
+          "offset": 33,
+          "op": "br",
+          "operand": "IL_0031: br IL_005c"
+        },
+        {
+          "offset": 38,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 39,
+          "op": "ldc.r4",
+          "operand": "0,5"
+        },
+        {
+          "offset": 44,
+          "op": "call",
+          "operand": "System.Void SerialKillerEvent::GiveFines(System.Single)"
+        },
+        {
+          "offset": 49,
+          "op": "br",
+          "operand": "IL_005c: ldarg.0"
+        },
+        {
+          "offset": 54,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 55,
+          "op": "call",
+          "operand": "System.Boolean SerialKillerEvent::get_SuspectFound()"
+        },
+        {
+          "offset": 60,
+          "op": "brfalse",
+          "operand": "IL_0051: ldarg.0"
+        },
+        {
+          "offset": 65,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 66,
+          "op": "ldc.r4",
+          "operand": "1"
+        },
+        {
+          "offset": 71,
+          "op": "call",
+          "operand": "System.Void SerialKillerEvent::GiveBonus(System.Single)"
+        },
+        {
+          "offset": 76,
+          "op": "br",
+          "operand": "IL_005c: ldarg.0"
+        },
+        {
+          "offset": 81,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 82,
+          "op": "ldc.r4",
+          "operand": "1"
+        },
+        {
+          "offset": 87,
+          "op": "call",
+          "operand": "System.Void SerialKillerEvent::GiveFines(System.Single)"
+        },
+        {
+          "offset": 92,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 93,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 94,
+          "op": "call",
+          "operand": "System.Void SerialKillerEvent::set_FinishedInvestigation(System.Boolean)"
+        },
+        {
+          "offset": 99,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "SerialKillerEvent",
+      "method": "System.Void SerialKillerEvent::GiveBonus(System.Single)",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "newobj",
+          "operand": "System.Void SerialKillerEvent/\u003CGiveBonus\u003Ec__AnonStoreyF4::.ctor()"
+        },
+        {
+          "offset": 5,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 6,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 7,
+          "op": "ldstr",
+          "operand": "CityHall"
+        },
+        {
+          "offset": 12,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 17,
+          "op": "stfld",
+          "operand": "System.String SerialKillerEvent/\u003CGiveBonus\u003Ec__AnonStoreyF4::sender"
+        },
+        {
+          "offset": 22,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 23,
+          "op": "ldstr",
+          "operand": "SerialKillerSuccessTitle"
+        },
+        {
+          "offset": 28,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 33,
+          "op": "stfld",
+          "operand": "System.String SerialKillerEvent/\u003CGiveBonus\u003Ec__AnonStoreyF4::title"
+        },
+        {
+          "offset": 38,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 39,
+          "op": "ldstr",
+          "operand": "SerialKillerSuccessMessage"
+        },
+        {
+          "offset": 44,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 49,
+          "op": "stfld",
+          "operand": "System.String SerialKillerEvent/\u003CGiveBonus\u003Ec__AnonStoreyF4::messsage"
+        },
+        {
+          "offset": 54,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 55,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 60,
+          "op": "ldfld",
+          "operand": "System.Int32 GameParametersDatabase::SerialKillerSuccessBonus"
+        },
+        {
+          "offset": 65,
+          "op": "conv.r4",
+          "operand": null
+        },
+        {
+          "offset": 66,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 67,
+          "op": "mul",
+          "operand": null
+        },
+        {
+          "offset": 68,
+          "op": "call",
+          "operand": "System.Int32 UnityEngine.Mathf::RoundToInt(System.Single)"
+        },
+        {
+          "offset": 73,
+          "op": "stfld",
+          "operand": "System.Int32 SerialKillerEvent/\u003CGiveBonus\u003Ec__AnonStoreyF4::money"
+        },
+        {
+          "offset": 78,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 83,
+          "op": "callvirt",
+          "operand": "Jack GameState::get_Jack()"
+        },
+        {
+          "offset": 88,
+          "op": "dup",
+          "operand": null
+        },
+        {
+          "offset": 89,
+          "op": "callvirt",
+          "operand": "System.Int32 Jack::get_Money()"
+        },
+        {
+          "offset": 94,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 95,
+          "op": "ldfld",
+          "operand": "System.Int32 SerialKillerEvent/\u003CGiveBonus\u003Ec__AnonStoreyF4::money"
+        },
+        {
+          "offset": 100,
+          "op": "add",
+          "operand": null
+        },
+        {
+          "offset": 101,
+          "op": "callvirt",
+          "operand": "System.Void Jack::set_Money(System.Int32)"
+        },
+        {
+          "offset": 106,
+          "op": "call",
+          "operand": "DayManager DayManager::get_Instance()"
+        },
+        {
+          "offset": 111,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 112,
+          "op": "ldftn",
+          "operand": "System.Void SerialKillerEvent/\u003CGiveBonus\u003Ec__AnonStoreyF4::\u003C\u003Em__11D(System.Action)"
+        },
+        {
+          "offset": 118,
+          "op": "newobj",
+          "operand": "System.Void System.Action\u00601\u003CSystem.Action\u003E::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 123,
+          "op": "callvirt",
+          "operand": "System.Void DayManager::DoActionWhenStartingDay(System.Action\u00601\u003CSystem.Action\u003E)"
+        },
+        {
+          "offset": 128,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "SerialKillerEvent",
+      "method": "System.Void SerialKillerEvent::GiveFines(System.Single)",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "newobj",
+          "operand": "System.Void SerialKillerEvent/\u003CGiveFines\u003Ec__AnonStoreyF5::.ctor()"
+        },
+        {
+          "offset": 5,
+          "op": "stloc.3",
+          "operand": null
+        },
+        {
+          "offset": 6,
+          "op": "ldloc.3",
+          "operand": null
+        },
+        {
+          "offset": 7,
+          "op": "ldstr",
+          "operand": "CityHall"
+        },
+        {
+          "offset": 12,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 17,
+          "op": "stfld",
+          "operand": "System.String SerialKillerEvent/\u003CGiveFines\u003Ec__AnonStoreyF5::sender"
+        },
+        {
+          "offset": 22,
+          "op": "ldloc.3",
+          "operand": null
+        },
+        {
+          "offset": 23,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 28,
+          "op": "ldfld",
+          "operand": "System.Int32 GameParametersDatabase::SerialKillerSalaryPenaltyPercent"
+        },
+        {
+          "offset": 33,
+          "op": "conv.r4",
+          "operand": null
+        },
+        {
+          "offset": 34,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 35,
+          "op": "mul",
+          "operand": null
+        },
+        {
+          "offset": 36,
+          "op": "call",
+          "operand": "System.Int32 UnityEngine.Mathf::RoundToInt(System.Single)"
+        },
+        {
+          "offset": 41,
+          "op": "stfld",
+          "operand": "System.Int32 SerialKillerEvent/\u003CGiveFines\u003Ec__AnonStoreyF5::salaryPenalty"
+        },
+        {
+          "offset": 46,
+          "op": "ldloc.3",
+          "operand": null
+        },
+        {
+          "offset": 47,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 52,
+          "op": "ldfld",
+          "operand": "System.Int32 GameParametersDatabase::SerialKillerFailMoneyPenalty"
+        },
+        {
+          "offset": 57,
+          "op": "conv.r4",
+          "operand": null
+        },
+        {
+          "offset": 58,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 59,
+          "op": "mul",
+          "operand": null
+        },
+        {
+          "offset": 60,
+          "op": "call",
+          "operand": "System.Int32 UnityEngine.Mathf::RoundToInt(System.Single)"
+        },
+        {
+          "offset": 65,
+          "op": "stfld",
+          "operand": "System.Int32 SerialKillerEvent/\u003CGiveFines\u003Ec__AnonStoreyF5::moneyPenalty"
+        },
+        {
+          "offset": 70,
+          "op": "ldloc.3",
+          "operand": null
+        },
+        {
+          "offset": 71,
+          "op": "ldstr",
+          "operand": "SerialKillerFailureTitle"
+        },
+        {
+          "offset": 76,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 81,
+          "op": "stfld",
+          "operand": "System.String SerialKillerEvent/\u003CGiveFines\u003Ec__AnonStoreyF5::title"
+        },
+        {
+          "offset": 86,
+          "op": "ldloc.3",
+          "operand": null
+        },
+        {
+          "offset": 87,
+          "op": "ldstr",
+          "operand": "SerialKillerFailureMessage"
+        },
+        {
+          "offset": 92,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 97,
+          "op": "ldloc.3",
+          "operand": null
+        },
+        {
+          "offset": 98,
+          "op": "ldfld",
+          "operand": "System.Int32 SerialKillerEvent/\u003CGiveFines\u003Ec__AnonStoreyF5::salaryPenalty"
+        },
+        {
+          "offset": 103,
+          "op": "call",
+          "operand": "System.Int32 UnityEngine.Mathf::Abs(System.Int32)"
+        },
+        {
+          "offset": 108,
+          "op": "box",
+          "operand": "System.Int32"
+        },
+        {
+          "offset": 113,
+          "op": "call",
+          "operand": "System.String System.String::Format(System.String,System.Object)"
+        },
+        {
+          "offset": 118,
+          "op": "stfld",
+          "operand": "System.String SerialKillerEvent/\u003CGiveFines\u003Ec__AnonStoreyF5::messsage"
+        },
+        {
+          "offset": 123,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 128,
+          "op": "callvirt",
+          "operand": "EmployeeCollection GameState::get_Employees()"
+        },
+        {
+          "offset": 133,
+          "op": "callvirt",
+          "operand": "System.Collections.Generic.List\u00601\u003CEmployee\u003E EmployeeCollection::ReduceStaff()"
+        },
+        {
+          "offset": 138,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 139,
+          "op": "ldloc.3",
+          "operand": null
+        },
+        {
+          "offset": 140,
+          "op": "newobj",
+          "operand": "System.Void System.Collections.Generic.List\u00601\u003CSystem.String\u003E::.ctor()"
+        },
+        {
+          "offset": 145,
+          "op": "stfld",
+          "operand": "System.Collections.Generic.List\u00601\u003CSystem.String\u003E SerialKillerEvent/\u003CGiveFines\u003Ec__AnonStoreyF5::ids"
+        },
+        {
+          "offset": 150,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 151,
+          "op": "callvirt",
+          "operand": "System.Collections.Generic.List\u00601/Enumerator\u003C!0\u003E System.Collections.Generic.List\u00601\u003CEmployee\u003E::GetEnumerator()"
+        },
+        {
+          "offset": 156,
+          "op": "stloc.2",
+          "operand": null
+        },
+        {
+          "offset": 157,
+          "op": "br",
+          "operand": "IL_00bb: ldloca.s V_2"
+        },
+        {
+          "offset": 162,
+          "op": "ldloca.s",
+          "operand": "V_2"
+        },
+        {
+          "offset": 164,
+          "op": "call",
+          "operand": "!0 System.Collections.Generic.List\u00601/Enumerator\u003CEmployee\u003E::get_Current()"
+        },
+        {
+          "offset": 169,
+          "op": "stloc.1",
+          "operand": null
+        },
+        {
+          "offset": 170,
+          "op": "ldloc.3",
+          "operand": null
+        },
+        {
+          "offset": 171,
+          "op": "ldfld",
+          "operand": "System.Collections.Generic.List\u00601\u003CSystem.String\u003E SerialKillerEvent/\u003CGiveFines\u003Ec__AnonStoreyF5::ids"
+        },
+        {
+          "offset": 176,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 177,
+          "op": "callvirt",
+          "operand": "System.String Employee::get_Id()"
+        },
+        {
+          "offset": 182,
+          "op": "callvirt",
+          "operand": "System.Void System.Collections.Generic.List\u00601\u003CSystem.String\u003E::Add(!0)"
+        },
+        {
+          "offset": 187,
+          "op": "ldloca.s",
+          "operand": "V_2"
+        },
+        {
+          "offset": 189,
+          "op": "call",
+          "operand": "System.Boolean System.Collections.Generic.List\u00601/Enumerator\u003CEmployee\u003E::MoveNext()"
+        },
+        {
+          "offset": 194,
+          "op": "brtrue",
+          "operand": "IL_00a2: ldloca.s V_2"
+        },
+        {
+          "offset": 199,
+          "op": "leave",
+          "operand": "IL_00d8: call DayManager DayManager::get_Instance()"
+        },
+        {
+          "offset": 204,
+          "op": "ldloc.2",
+          "operand": null
+        },
+        {
+          "offset": 205,
+          "op": "box",
+          "operand": "System.Collections.Generic.List\u00601/Enumerator\u003CEmployee\u003E"
+        },
+        {
+          "offset": 210,
+          "op": "callvirt",
+          "operand": "System.Void System.IDisposable::Dispose()"
+        },
+        {
+          "offset": 215,
+          "op": "endfinally",
+          "operand": null
+        },
+        {
+          "offset": 216,
+          "op": "call",
+          "operand": "DayManager DayManager::get_Instance()"
+        },
+        {
+          "offset": 221,
+          "op": "ldloc.3",
+          "operand": null
+        },
+        {
+          "offset": 222,
+          "op": "ldftn",
+          "operand": "System.Void SerialKillerEvent/\u003CGiveFines\u003Ec__AnonStoreyF5::\u003C\u003Em__11E(System.Action)"
+        },
+        {
+          "offset": 228,
+          "op": "newobj",
+          "operand": "System.Void System.Action\u00601\u003CSystem.Action\u003E::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 233,
+          "op": "callvirt",
+          "operand": "System.Void DayManager::DoActionWhenStartingDay(System.Action\u00601\u003CSystem.Action\u003E)"
+        },
+        {
+          "offset": 238,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "SerialKillerEvent",
+      "method": "System.Boolean SerialKillerEvent::\u003CSelectARatCop\u003Em__118(Employee)",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "callvirt",
+          "operand": "System.Boolean Employee::get_IsDead()"
+        },
+        {
+          "offset": 6,
+          "op": "brtrue",
+          "operand": "IL_0016: ldc.i4.0"
+        },
+        {
+          "offset": 11,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 12,
+          "op": "callvirt",
+          "operand": "System.Boolean Employee::get_IsFired()"
+        },
+        {
+          "offset": 17,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 18,
+          "op": "ceq",
+          "operand": null
+        },
+        {
+          "offset": 20,
+          "op": "br.s",
+          "operand": "IL_0017: ret"
+        },
+        {
+          "offset": 22,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 23,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "SerialKillerEvent",
+      "method": "System.Void SerialKillerEvent::\u003CDoSerialKillerForcedMessage\u003Em__11A()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 2,
+          "op": "stfld",
+          "operand": "System.Boolean SerialKillerEvent::showingFirstMessage"
+        },
+        {
+          "offset": 7,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 8,
+          "op": "ldfld",
+          "operand": "SerialKillerMurder SerialKillerEvent::firstMurder"
+        },
+        {
+          "offset": 13,
+          "op": "callvirt",
+          "operand": "System.Void SerialKillerMurder::OnMessageRecieved()"
+        },
+        {
+          "offset": 18,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    }
+  ]
+}

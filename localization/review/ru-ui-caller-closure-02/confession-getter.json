@@ -1,0 +1,48 @@
+{
+  "target": "body:GangInterrogation::get_Confession",
+  "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "matches": [
+    {
+      "type": "GangInterrogation",
+      "method": "System.String GangInterrogation::get_Confession()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldfld",
+          "operand": "GangData GangInterrogation::gangData"
+        },
+        {
+          "offset": 6,
+          "op": "ldfld",
+          "operand": "System.String BaseData::Id"
+        },
+        {
+          "offset": 11,
+          "op": "ldstr",
+          "operand": "_CONFESSION"
+        },
+        {
+          "offset": 16,
+          "op": "call",
+          "operand": "System.String System.String::Concat(System.String,System.String)"
+        },
+        {
+          "offset": 21,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 26,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    }
+  ]
+}

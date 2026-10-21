@@ -1,0 +1,9 @@
+{
+  "noOpExactBytes": true,
+  "allRowsAndAllLanguageValuesCompared": true,
+  "bytes": 7566764,
+  "rawSha256": "84415331e1f4b264caee565eecffed3b20d9010efde6fd4ed6e31f51637b8154",
+  "syntheticUtf8BinaryReadBack": true,
+  "containerReinsertion": "not-run",
+  "runtime": "not-run"
+}

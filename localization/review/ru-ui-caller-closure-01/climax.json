@@ -1,0 +1,750 @@
+{
+  "target": "ClimaxLetterWindow::Show",
+  "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "matches": [
+    {
+      "type": "AssaultSuccessScreen/\u003CSuccessCoroutine\u003Ec__Iterator33",
+      "method": "System.Boolean AssaultSuccessScreen/\u003CSuccessCoroutine\u003Ec__Iterator33::MoveNext()",
+      "hits": [
+        458
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldfld",
+          "operand": "System.Int32 AssaultSuccessScreen/\u003CSuccessCoroutine\u003Ec__Iterator33::$PC"
+        },
+        {
+          "offset": 6,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 7,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 8,
+          "op": "ldc.i4.m1",
+          "operand": null
+        },
+        {
+          "offset": 9,
+          "op": "stfld",
+          "operand": "System.Int32 AssaultSuccessScreen/\u003CSuccessCoroutine\u003Ec__Iterator33::$PC"
+        },
+        {
+          "offset": 14,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 15,
+          "op": "switch",
+          "operand": "IL_0029,IL_005a,IL_0140,IL_01f2"
+        },
+        {
+          "offset": 36,
+          "op": "br",
+          "operand": "IL_0205: ldc.i4.0"
+        },
+        {
+          "offset": 41,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 42,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 47,
+          "op": "callvirt",
+          "operand": "ClimaxEvent GameState::get_Climax()"
+        },
+        {
+          "offset": 52,
+          "op": "callvirt",
+          "operand": "AssaultPlans ClimaxEvent::get_AssaultPlan()"
+        },
+        {
+          "offset": 57,
+          "op": "stfld",
+          "operand": "AssaultPlans AssaultSuccessScreen/\u003CSuccessCoroutine\u003Ec__Iterator33::\u003Cplan\u003E__0"
+        },
+        {
+          "offset": 62,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 63,
+          "op": "ldc.r4",
+          "operand": "4"
+        },
+        {
+          "offset": 68,
+          "op": "newobj",
+          "operand": "System.Void UnityEngine.WaitForSeconds::.ctor(System.Single)"
+        },
+        {
+          "offset": 73,
+          "op": "stfld",
+          "operand": "System.Object AssaultSuccessScreen/\u003CSuccessCoroutine\u003Ec__Iterator33::$current"
+        },
+        {
+          "offset": 78,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 79,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 80,
+          "op": "stfld",
+          "operand": "System.Int32 AssaultSuccessScreen/\u003CSuccessCoroutine\u003Ec__Iterator33::$PC"
+        },
+        {
+          "offset": 85,
+          "op": "br",
+          "operand": "IL_0207: ldc.i4.1"
+        },
+        {
+          "offset": 90,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 91,
+          "op": "ldsfld",
+          "operand": "System.String System.String::Empty"
+        },
+        {
+          "offset": 96,
+          "op": "stfld",
+          "operand": "System.String AssaultSuccessScreen/\u003CSuccessCoroutine\u003Ec__Iterator33::\u003Ctitle\u003E__1"
+        },
+        {
+          "offset": 101,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 102,
+          "op": "ldsfld",
+          "operand": "System.String System.String::Empty"
+        },
+        {
+          "offset": 107,
+          "op": "stfld",
+          "operand": "System.String AssaultSuccessScreen/\u003CSuccessCoroutine\u003Ec__Iterator33::\u003Cmessage\u003E__2"
+        },
+        {
+          "offset": 112,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 113,
+          "op": "ldsfld",
+          "operand": "System.String System.String::Empty"
+        },
+        {
+          "offset": 118,
+          "op": "stfld",
+          "operand": "System.String AssaultSuccessScreen/\u003CSuccessCoroutine\u003Ec__Iterator33::\u003Cimage\u003E__3"
+        },
+        {
+          "offset": 123,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 124,
+          "op": "ldfld",
+          "operand": "AssaultPlans AssaultSuccessScreen/\u003CSuccessCoroutine\u003Ec__Iterator33::\u003Cplan\u003E__0"
+        },
+        {
+          "offset": 129,
+          "op": "brtrue",
+          "operand": "IL_00b6: ldarg.0"
+        },
+        {
+          "offset": 134,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 135,
+          "op": "ldstr",
+          "operand": "ClimaxCityHallSuccessTilte"
+        },
+        {
+          "offset": 140,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 145,
+          "op": "stfld",
+          "operand": "System.String AssaultSuccessScreen/\u003CSuccessCoroutine\u003Ec__Iterator33::\u003Ctitle\u003E__1"
+        },
+        {
+          "offset": 150,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 151,
+          "op": "ldstr",
+          "operand": "ClimaxCityHallSuccessMessage"
+        },
+        {
+          "offset": 156,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 161,
+          "op": "stfld",
+          "operand": "System.String AssaultSuccessScreen/\u003CSuccessCoroutine\u003Ec__Iterator33::\u003Cmessage\u003E__2"
+        },
+        {
+          "offset": 166,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 167,
+          "op": "ldstr",
+          "operand": "Messages/Climax/CityHall"
+        },
+        {
+          "offset": 172,
+          "op": "stfld",
+          "operand": "System.String AssaultSuccessScreen/\u003CSuccessCoroutine\u003Ec__Iterator33::\u003Cimage\u003E__3"
+        },
+        {
+          "offset": 177,
+          "op": "br",
+          "operand": "IL_00e1: ldarg.0"
+        },
+        {
+          "offset": 182,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 183,
+          "op": "ldstr",
+          "operand": "ClimaxSlaughterHouseSuccessTilte"
+        },
+        {
+          "offset": 188,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 193,
+          "op": "stfld",
+          "operand": "System.String AssaultSuccessScreen/\u003CSuccessCoroutine\u003Ec__Iterator33::\u003Ctitle\u003E__1"
+        },
+        {
+          "offset": 198,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 199,
+          "op": "ldstr",
+          "operand": "ClimaxSlaughterHouseSuccessMessage"
+        },
+        {
+          "offset": 204,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 209,
+          "op": "stfld",
+          "operand": "System.String AssaultSuccessScreen/\u003CSuccessCoroutine\u003Ec__Iterator33::\u003Cmessage\u003E__2"
+        },
+        {
+          "offset": 214,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 215,
+          "op": "ldstr",
+          "operand": "Messages/Climax/SlaughterHouse"
+        },
+        {
+          "offset": 220,
+          "op": "stfld",
+          "operand": "System.String AssaultSuccessScreen/\u003CSuccessCoroutine\u003Ec__Iterator33::\u003Cimage\u003E__3"
+        },
+        {
+          "offset": 225,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 226,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 227,
+          "op": "stfld",
+          "operand": "System.Boolean AssaultSuccessScreen/\u003CSuccessCoroutine\u003Ec__Iterator33::\u003Cwaiting\u003E__4"
+        },
+        {
+          "offset": 232,
+          "op": "call",
+          "operand": "T BaseWindowSingleton\u00601\u003CGenericMessageWindow\u003E::get_Instance()"
+        },
+        {
+          "offset": 237,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 238,
+          "op": "ldfld",
+          "operand": "System.String AssaultSuccessScreen/\u003CSuccessCoroutine\u003Ec__Iterator33::\u003Ctitle\u003E__1"
+        },
+        {
+          "offset": 243,
+          "op": "ldsfld",
+          "operand": "System.String System.String::Empty"
+        },
+        {
+          "offset": 248,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 249,
+          "op": "ldfld",
+          "operand": "System.String AssaultSuccessScreen/\u003CSuccessCoroutine\u003Ec__Iterator33::\u003Cmessage\u003E__2"
+        },
+        {
+          "offset": 254,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 255,
+          "op": "ldfld",
+          "operand": "System.String AssaultSuccessScreen/\u003CSuccessCoroutine\u003Ec__Iterator33::\u003Cimage\u003E__3"
+        },
+        {
+          "offset": 260,
+          "op": "ldsfld",
+          "operand": "System.String System.String::Empty"
+        },
+        {
+          "offset": 265,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 266,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 267,
+          "op": "ldftn",
+          "operand": "System.Void AssaultSuccessScreen/\u003CSuccessCoroutine\u003Ec__Iterator33::\u003C\u003Em__15E()"
+        },
+        {
+          "offset": 273,
+          "op": "newobj",
+          "operand": "System.Void System.Action::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 278,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 279,
+          "op": "callvirt",
+          "operand": "System.Int32 GenericMessageWindow::Show(System.String,System.String,System.String,System.String,System.String,System.Boolean,System.Action,System.String)"
+        },
+        {
+          "offset": 284,
+          "op": "pop",
+          "operand": null
+        },
+        {
+          "offset": 285,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 286,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 287,
+          "op": "ldftn",
+          "operand": "System.Boolean AssaultSuccessScreen/\u003CSuccessCoroutine\u003Ec__Iterator33::\u003C\u003Em__15F()"
+        },
+        {
+          "offset": 293,
+          "op": "newobj",
+          "operand": "System.Void System.Func\u00601\u003CSystem.Boolean\u003E::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 298,
+          "op": "newobj",
+          "operand": "System.Void UnityEngine.WaitWhile::.ctor(System.Func\u00601\u003CSystem.Boolean\u003E)"
+        },
+        {
+          "offset": 303,
+          "op": "stfld",
+          "operand": "System.Object AssaultSuccessScreen/\u003CSuccessCoroutine\u003Ec__Iterator33::$current"
+        },
+        {
+          "offset": 308,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 309,
+          "op": "ldc.i4.2",
+          "operand": null
+        },
+        {
+          "offset": 310,
+          "op": "stfld",
+          "operand": "System.Int32 AssaultSuccessScreen/\u003CSuccessCoroutine\u003Ec__Iterator33::$PC"
+        },
+        {
+          "offset": 315,
+          "op": "br",
+          "operand": "IL_0207: ldc.i4.1"
+        },
+        {
+          "offset": 320,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 321,
+          "op": "ldsfld",
+          "operand": "System.String System.String::Empty"
+        },
+        {
+          "offset": 326,
+          "op": "stfld",
+          "operand": "System.String AssaultSuccessScreen/\u003CSuccessCoroutine\u003Ec__Iterator33::\u003Csender\u003E__5"
+        },
+        {
+          "offset": 331,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 332,
+          "op": "ldsfld",
+          "operand": "System.String System.String::Empty"
+        },
+        {
+          "offset": 337,
+          "op": "stfld",
+          "operand": "System.String AssaultSuccessScreen/\u003CSuccessCoroutine\u003Ec__Iterator33::\u003CletterMessage\u003E__6"
+        },
+        {
+          "offset": 342,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 343,
+          "op": "ldfld",
+          "operand": "AssaultPlans AssaultSuccessScreen/\u003CSuccessCoroutine\u003Ec__Iterator33::\u003Cplan\u003E__0"
+        },
+        {
+          "offset": 348,
+          "op": "brtrue",
+          "operand": "IL_0186: ldarg.0"
+        },
+        {
+          "offset": 353,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 354,
+          "op": "ldstr",
+          "operand": "ClimaxCityHallSuccessSender"
+        },
+        {
+          "offset": 359,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 364,
+          "op": "stfld",
+          "operand": "System.String AssaultSuccessScreen/\u003CSuccessCoroutine\u003Ec__Iterator33::\u003Csender\u003E__5"
+        },
+        {
+          "offset": 369,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 370,
+          "op": "ldstr",
+          "operand": "ClimaxCityHallSuccessMessage2"
+        },
+        {
+          "offset": 375,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 380,
+          "op": "stfld",
+          "operand": "System.String AssaultSuccessScreen/\u003CSuccessCoroutine\u003Ec__Iterator33::\u003CletterMessage\u003E__6"
+        },
+        {
+          "offset": 385,
+          "op": "br",
+          "operand": "IL_01a6: ldarg.0"
+        },
+        {
+          "offset": 390,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 391,
+          "op": "ldstr",
+          "operand": "ClimaxSlaughterHouseSuccessSender"
+        },
+        {
+          "offset": 396,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 401,
+          "op": "stfld",
+          "operand": "System.String AssaultSuccessScreen/\u003CSuccessCoroutine\u003Ec__Iterator33::\u003Csender\u003E__5"
+        },
+        {
+          "offset": 406,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 407,
+          "op": "ldstr",
+          "operand": "ClimaxSlaughterHouseSuccessMessage2"
+        },
+        {
+          "offset": 412,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 417,
+          "op": "stfld",
+          "operand": "System.String AssaultSuccessScreen/\u003CSuccessCoroutine\u003Ec__Iterator33::\u003CletterMessage\u003E__6"
+        },
+        {
+          "offset": 422,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 423,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 424,
+          "op": "stfld",
+          "operand": "System.Boolean AssaultSuccessScreen/\u003CSuccessCoroutine\u003Ec__Iterator33::\u003Cwaiting\u003E__4"
+        },
+        {
+          "offset": 429,
+          "op": "call",
+          "operand": "T BaseWindowSingleton\u00601\u003CClimaxLetterWindow\u003E::get_Instance()"
+        },
+        {
+          "offset": 434,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 435,
+          "op": "ldfld",
+          "operand": "System.String AssaultSuccessScreen/\u003CSuccessCoroutine\u003Ec__Iterator33::\u003CletterMessage\u003E__6"
+        },
+        {
+          "offset": 440,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 441,
+          "op": "ldfld",
+          "operand": "System.String AssaultSuccessScreen/\u003CSuccessCoroutine\u003Ec__Iterator33::\u003Csender\u003E__5"
+        },
+        {
+          "offset": 446,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 447,
+          "op": "ldftn",
+          "operand": "System.Void AssaultSuccessScreen/\u003CSuccessCoroutine\u003Ec__Iterator33::\u003C\u003Em__160()"
+        },
+        {
+          "offset": 453,
+          "op": "newobj",
+          "operand": "System.Void System.Action::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 458,
+          "op": "callvirt",
+          "operand": "System.Void ClimaxLetterWindow::Show(System.String,System.String,System.Action)"
+        },
+        {
+          "offset": 463,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 464,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 465,
+          "op": "ldftn",
+          "operand": "System.Boolean AssaultSuccessScreen/\u003CSuccessCoroutine\u003Ec__Iterator33::\u003C\u003Em__161()"
+        },
+        {
+          "offset": 471,
+          "op": "newobj",
+          "operand": "System.Void System.Func\u00601\u003CSystem.Boolean\u003E::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 476,
+          "op": "newobj",
+          "operand": "System.Void UnityEngine.WaitWhile::.ctor(System.Func\u00601\u003CSystem.Boolean\u003E)"
+        },
+        {
+          "offset": 481,
+          "op": "stfld",
+          "operand": "System.Object AssaultSuccessScreen/\u003CSuccessCoroutine\u003Ec__Iterator33::$current"
+        },
+        {
+          "offset": 486,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 487,
+          "op": "ldc.i4.3",
+          "operand": null
+        },
+        {
+          "offset": 488,
+          "op": "stfld",
+          "operand": "System.Int32 AssaultSuccessScreen/\u003CSuccessCoroutine\u003Ec__Iterator33::$PC"
+        },
+        {
+          "offset": 493,
+          "op": "br",
+          "operand": "IL_0207: ldc.i4.1"
+        },
+        {
+          "offset": 498,
+          "op": "ldstr",
+          "operand": "DayStart"
+        },
+        {
+          "offset": 503,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 504,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 505,
+          "op": "call",
+          "operand": "System.Void GameLevelManager::LoadLevel(System.String,System.Boolean,System.Action)"
+        },
+        {
+          "offset": 510,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 511,
+          "op": "ldc.i4.m1",
+          "operand": null
+        },
+        {
+          "offset": 512,
+          "op": "stfld",
+          "operand": "System.Int32 AssaultSuccessScreen/\u003CSuccessCoroutine\u003Ec__Iterator33::$PC"
+        },
+        {
+          "offset": 517,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 518,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 519,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 520,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 521,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 522,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    }
+  ]
+}

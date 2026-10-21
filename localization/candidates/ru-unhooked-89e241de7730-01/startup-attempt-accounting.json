@@ -1,0 +1,12 @@
+{
+  "launches": 1,
+  "pid": 12210,
+  "firstCaptureAttempt": {
+    "result": "guard-rejected-before-focus",
+    "reason": "Settings-language readiness marker absent during original GOG initialization",
+    "imageCreated": false
+  },
+  "readinessRecovery": "Observed same live process until native settings and font-locale markers appeared; no duplicate game launched, no product startup code changed",
+  "captureAdapter": "Explicit --unhooked mode preserves strict QA IPC default; unhooked mode records latest font-locale event before/after capture and requires subsequent visual locale confirmation",
+  "regression": "Initial startup Russian line alone never establishes current locale; visible own Russian wording required alongside latest native font event"
+}

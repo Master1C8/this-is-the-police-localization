@@ -1,0 +1,42 @@
+{
+  "kind": "actual-source-target-semantic-read-receipt",
+  "reviewer": "assigned assistant; original author; not independent",
+  "auditManifestSha256": "5fbf56045003a449c1781ef51b34a369d580f8b8ffb24583a32c37ec8c0ec978",
+  "batch": "localization/ru/batches/111-story-0322-0341.jsonl",
+  "batchSha256": "4dfb14bfc8c18620f305cbe009fd781735d18b44d17d50766504d1abba160426",
+  "range": [
+    0,
+    15
+  ],
+  "reviewedFields": [
+    "complete English source",
+    "complete Russian target"
+  ],
+  "reviewedUids": [
+    "TextDatabase/08429",
+    "TextDatabase/08430",
+    "TextDatabase/08431",
+    "TextDatabase/08432",
+    "TextDatabase/08434",
+    "TextDatabase/08435",
+    "TextDatabase/08436",
+    "TextDatabase/08437",
+    "TextDatabase/08438",
+    "TextDatabase/08439",
+    "TextDatabase/08440",
+    "TextDatabase/08441",
+    "TextDatabase/08444",
+    "TextDatabase/08445",
+    "TextDatabase/08447",
+    "TextDatabase/08448"
+  ],
+  "fieldsRead": 16,
+  "findings": [],
+  "reviewNotes": [
+    "All16 complete pairs read without truncation. Varga criminal rise, one-month power, social reputation, old-boss comparison, manners wordplay, toilet/vomit confrontation, city friendships, phone exchange and drugged bravado retained.",
+    "Jack/Varga formal mutual address consistent. Written arm number anchors next-scene reminder; no invented encounter outcome. No objective correction found.",
+    "No existing Russian localization consulted. Target unchanged."
+  ],
+  "runtimeLayout": "not established by this read",
+  "coverageMeaning": "16 actual source-target reads; not whole-corpus acceptance"
+}

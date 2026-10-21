@@ -1,0 +1,703 @@
+{
+  "assetPathId": 39293,
+  "data": {
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+      "m_FileID": 16777216,
+      "m_PathID": 5804916736
+    },
+    "m_Name": "VinylDatabase",
+    "Items": [
+      {
+        "Id": "VINYL0001",
+        "Preset": 0,
+        "Color": {
+          "r": 1.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "IssueStart": 0,
+        "IssueEnd": 0,
+        "Price": 250,
+        "IsPsycho": 0
+      },
+      {
+        "Id": "VINYL0002",
+        "Preset": 0,
+        "Color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "IssueStart": 0,
+        "IssueEnd": 0,
+        "Price": 250,
+        "IsPsycho": 1
+      },
+      {
+        "Id": "VINYL0003",
+        "Preset": 0,
+        "Color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "IssueStart": 1,
+        "IssueEnd": 2,
+        "Price": 250,
+        "IsPsycho": 1
+      },
+      {
+        "Id": "VINYL0004",
+        "Preset": 0,
+        "Color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "IssueStart": 0,
+        "IssueEnd": 0,
+        "Price": 250,
+        "IsPsycho": 0
+      },
+      {
+        "Id": "VINYL0005",
+        "Preset": 0,
+        "Color": {
+          "r": 0.2666666805744171,
+          "g": 0.2666666805744171,
+          "b": 0.2666666805744171,
+          "a": 1.0
+        },
+        "IssueStart": 3,
+        "IssueEnd": 4,
+        "Price": 199,
+        "IsPsycho": 0
+      },
+      {
+        "Id": "VINYL0006",
+        "Preset": 0,
+        "Color": {
+          "r": 0.2666666805744171,
+          "g": 0.2666666805744171,
+          "b": 0.2666666805744171,
+          "a": 1.0
+        },
+        "IssueStart": 4,
+        "IssueEnd": 4,
+        "Price": 280,
+        "IsPsycho": 0
+      },
+      {
+        "Id": "VINYL0007",
+        "Preset": 0,
+        "Color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "IssueStart": 0,
+        "IssueEnd": 0,
+        "Price": 250,
+        "IsPsycho": 0
+      },
+      {
+        "Id": "VINYL0008",
+        "Preset": 0,
+        "Color": {
+          "r": 0.2666666805744171,
+          "g": 0.2666666805744171,
+          "b": 0.2666666805744171,
+          "a": 1.0
+        },
+        "IssueStart": 0,
+        "IssueEnd": 0,
+        "Price": 250,
+        "IsPsycho": 0
+      },
+      {
+        "Id": "VINYL0009",
+        "Preset": 0,
+        "Color": {
+          "r": 1.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "IssueStart": 0,
+        "IssueEnd": 0,
+        "Price": 250,
+        "IsPsycho": 0
+      },
+      {
+        "Id": "VINYL0010",
+        "Preset": 0,
+        "Color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "IssueStart": 0,
+        "IssueEnd": 0,
+        "Price": 250,
+        "IsPsycho": 0
+      },
+      {
+        "Id": "VINYL0011",
+        "Preset": 0,
+        "Color": {
+          "r": 0.2666666805744171,
+          "g": 0.2666666805744171,
+          "b": 0.2666666805744171,
+          "a": 1.0
+        },
+        "IssueStart": 0,
+        "IssueEnd": 0,
+        "Price": 250,
+        "IsPsycho": 0
+      },
+      {
+        "Id": "VINYL0012",
+        "Preset": 0,
+        "Color": {
+          "r": 0.2666666805744171,
+          "g": 0.2666666805744171,
+          "b": 0.2666666805744171,
+          "a": 1.0
+        },
+        "IssueStart": 0,
+        "IssueEnd": 0,
+        "Price": 250,
+        "IsPsycho": 0
+      },
+      {
+        "Id": "VINYL0013",
+        "Preset": 0,
+        "Color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "IssueStart": 0,
+        "IssueEnd": 0,
+        "Price": 250,
+        "IsPsycho": 0
+      },
+      {
+        "Id": "VINYL0014",
+        "Preset": 1,
+        "Color": {
+          "r": 1.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "IssueStart": 0,
+        "IssueEnd": 0,
+        "Price": 0,
+        "IsPsycho": 0
+      },
+      {
+        "Id": "VINYL0015",
+        "Preset": 0,
+        "Color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "IssueStart": 0,
+        "IssueEnd": 0,
+        "Price": 0,
+        "IsPsycho": 0
+      },
+      {
+        "Id": "VINYL0016",
+        "Preset": 0,
+        "Color": {
+          "r": 0.2666666805744171,
+          "g": 0.2666666805744171,
+          "b": 0.2666666805744171,
+          "a": 1.0
+        },
+        "IssueStart": 0,
+        "IssueEnd": 0,
+        "Price": 0,
+        "IsPsycho": 0
+      },
+      {
+        "Id": "VINYL0017",
+        "Preset": 0,
+        "Color": {
+          "r": 0.2666666805744171,
+          "g": 0.2666666805744171,
+          "b": 0.2666666805744171,
+          "a": 1.0
+        },
+        "IssueStart": 0,
+        "IssueEnd": 0,
+        "Price": 0,
+        "IsPsycho": 0
+      },
+      {
+        "Id": "VINYL0018",
+        "Preset": 0,
+        "Color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "IssueStart": 0,
+        "IssueEnd": 0,
+        "Price": 0,
+        "IsPsycho": 0
+      },
+      {
+        "Id": "VINYL0019",
+        "Preset": 2,
+        "Color": {
+          "r": 1.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "IssueStart": 0,
+        "IssueEnd": 0,
+        "Price": 0,
+        "IsPsycho": 0
+      },
+      {
+        "Id": "VINYL0020",
+        "Preset": 0,
+        "Color": {
+          "r": 0.2666666805744171,
+          "g": 0.2666666805744171,
+          "b": 0.2666666805744171,
+          "a": 1.0
+        },
+        "IssueStart": 3,
+        "IssueEnd": 4,
+        "Price": 399,
+        "IsPsycho": 0
+      },
+      {
+        "Id": "VINYL0021",
+        "Preset": 0,
+        "Color": {
+          "r": 0.2666666805744171,
+          "g": 0.2666666805744171,
+          "b": 0.2666666805744171,
+          "a": 1.0
+        },
+        "IssueStart": 3,
+        "IssueEnd": 4,
+        "Price": 259,
+        "IsPsycho": 0
+      },
+      {
+        "Id": "VINYL0022",
+        "Preset": 0,
+        "Color": {
+          "r": 1.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "IssueStart": 3,
+        "IssueEnd": 4,
+        "Price": 279,
+        "IsPsycho": 0
+      },
+      {
+        "Id": "VINYL0023",
+        "Preset": 2,
+        "Color": {
+          "r": 1.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "IssueStart": 0,
+        "IssueEnd": 0,
+        "Price": 0,
+        "IsPsycho": 0
+      },
+      {
+        "Id": "VINYL0024",
+        "Preset": 0,
+        "Color": {
+          "r": 0.2666666805744171,
+          "g": 0.2666666805744171,
+          "b": 0.2666666805744171,
+          "a": 1.0
+        },
+        "IssueStart": 4,
+        "IssueEnd": 4,
+        "Price": 899,
+        "IsPsycho": 0
+      },
+      {
+        "Id": "VINYL0025",
+        "Preset": 0,
+        "Color": {
+          "r": 0.2666666805744171,
+          "g": 0.2666666805744171,
+          "b": 0.2666666805744171,
+          "a": 1.0
+        },
+        "IssueStart": 4,
+        "IssueEnd": 4,
+        "Price": 340,
+        "IsPsycho": 0
+      },
+      {
+        "Id": "VINYL0026",
+        "Preset": 0,
+        "Color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "IssueStart": 4,
+        "IssueEnd": 4,
+        "Price": 599,
+        "IsPsycho": 0
+      },
+      {
+        "Id": "VINYL0027",
+        "Preset": 2,
+        "Color": {
+          "r": 1.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "IssueStart": 0,
+        "IssueEnd": 0,
+        "Price": 0,
+        "IsPsycho": 0
+      },
+      {
+        "Id": "VINYL0028",
+        "Preset": 0,
+        "Color": {
+          "r": 0.2666666805744171,
+          "g": 0.2666666805744171,
+          "b": 0.3176470696926117,
+          "a": 1.0
+        },
+        "IssueStart": 2,
+        "IssueEnd": 2,
+        "Price": 199,
+        "IsPsycho": 0
+      },
+      {
+        "Id": "VINYL0029",
+        "Preset": 0,
+        "Color": {
+          "r": 0.2666666805744171,
+          "g": 0.2666666805744171,
+          "b": 0.2666666805744171,
+          "a": 1.0
+        },
+        "IssueStart": 1,
+        "IssueEnd": 2,
+        "Price": 100,
+        "IsPsycho": 0
+      },
+      {
+        "Id": "VINYL0030",
+        "Preset": 0,
+        "Color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "IssueStart": 2,
+        "IssueEnd": 2,
+        "Price": 180,
+        "IsPsycho": 0
+      },
+      {
+        "Id": "VINYL0031",
+        "Preset": 1,
+        "Color": {
+          "r": 0.2666666805744171,
+          "g": 0.2666666805744171,
+          "b": 0.2666666805744171,
+          "a": 1.0
+        },
+        "IssueStart": 0,
+        "IssueEnd": 0,
+        "Price": 0,
+        "IsPsycho": 0
+      },
+      {
+        "Id": "VINYL0032",
+        "Preset": 1,
+        "Color": {
+          "r": 1.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "IssueStart": 0,
+        "IssueEnd": 0,
+        "Price": 0,
+        "IsPsycho": 0
+      },
+      {
+        "Id": "VINYL0033",
+        "Preset": 1,
+        "Color": {
+          "r": 0.2666666805744171,
+          "g": 0.2666666805744171,
+          "b": 0.2666666805744171,
+          "a": 1.0
+        },
+        "IssueStart": 0,
+        "IssueEnd": 0,
+        "Price": 0,
+        "IsPsycho": 0
+      },
+      {
+        "Id": "VINYL0034",
+        "Preset": 0,
+        "Color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "IssueStart": 1,
+        "IssueEnd": 2,
+        "Price": 310,
+        "IsPsycho": 0
+      },
+      {
+        "Id": "VINYL0035",
+        "Preset": 0,
+        "Color": {
+          "r": 0.2666666805744171,
+          "g": 0.2666666805744171,
+          "b": 0.2666666805744171,
+          "a": 1.0
+        },
+        "IssueStart": 1,
+        "IssueEnd": 2,
+        "Price": 520,
+        "IsPsycho": 0
+      },
+      {
+        "Id": "VINYL0036",
+        "Preset": 0,
+        "Color": {
+          "r": 1.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "IssueStart": 2,
+        "IssueEnd": 2,
+        "Price": 699,
+        "IsPsycho": 0
+      },
+      {
+        "Id": "VINYL0037",
+        "Preset": 2,
+        "Color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "IssueStart": 0,
+        "IssueEnd": 0,
+        "Price": 0,
+        "IsPsycho": 0
+      },
+      {
+        "Id": "VINYL0038",
+        "Preset": 3,
+        "Color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "IssueStart": 0,
+        "IssueEnd": 0,
+        "Price": 0,
+        "IsPsycho": 0
+      },
+      {
+        "Id": "VINYL0039",
+        "Preset": 3,
+        "Color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "IssueStart": 0,
+        "IssueEnd": 0,
+        "Price": 0,
+        "IsPsycho": 0
+      },
+      {
+        "Id": "VINYL0040",
+        "Preset": 0,
+        "Color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "IssueStart": 5,
+        "IssueEnd": 6,
+        "Price": 250,
+        "IsPsycho": 0
+      },
+      {
+        "Id": "VINYL0041",
+        "Preset": 0,
+        "Color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "IssueStart": 5,
+        "IssueEnd": 6,
+        "Price": 250,
+        "IsPsycho": 0
+      },
+      {
+        "Id": "VINYL0042",
+        "Preset": 2,
+        "Color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "IssueStart": 0,
+        "IssueEnd": 0,
+        "Price": 0,
+        "IsPsycho": 0
+      },
+      {
+        "Id": "VINYL0043",
+        "Preset": 1,
+        "Color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "IssueStart": 0,
+        "IssueEnd": 0,
+        "Price": 0,
+        "IsPsycho": 0
+      },
+      {
+        "Id": "VINYL0044",
+        "Preset": 3,
+        "Color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "IssueStart": 0,
+        "IssueEnd": 0,
+        "Price": 0,
+        "IsPsycho": 0
+      },
+      {
+        "Id": "VINYL0045",
+        "Preset": 2,
+        "Color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "IssueStart": 0,
+        "IssueEnd": 0,
+        "Price": 0,
+        "IsPsycho": 0
+      },
+      {
+        "Id": "VINYL0046",
+        "Preset": 1,
+        "Color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "IssueStart": 0,
+        "IssueEnd": 0,
+        "Price": 0,
+        "IsPsycho": 0
+      },
+      {
+        "Id": "VINYL0047",
+        "Preset": 3,
+        "Color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "IssueStart": 0,
+        "IssueEnd": 0,
+        "Price": 0,
+        "IsPsycho": 0
+      },
+      {
+        "Id": "VINYL0048",
+        "Preset": 2,
+        "Color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "IssueStart": 0,
+        "IssueEnd": 0,
+        "Price": 0,
+        "IsPsycho": 0
+      },
+      {
+        "Id": "VINYL0049",
+        "Preset": 3,
+        "Color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "IssueStart": 0,
+        "IssueEnd": 0,
+        "Price": 0,
+        "IsPsycho": 0
+      }
+    ]
+  }
+}

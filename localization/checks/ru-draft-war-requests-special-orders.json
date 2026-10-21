@@ -1,0 +1,50 @@
+{
+  "kind": "structural-draft-verification-not-semantic-acceptance",
+  "sourceInputs": [
+    {
+      "path": "text/source.en.jsonl",
+      "kind": "game-text",
+      "sourceLocale": "en",
+      "occurrences": 10235,
+      "sha256": "06345d938d61582b97c96e7a076156afbfe40092d2e9208eb6b792dc316efe85"
+    },
+    {
+      "path": "text/extensions/ui-source.en.jsonl",
+      "kind": "serialized-logical-text",
+      "occurrences": 47,
+      "sha256": "e3ec511c28dc76d2169fd9d005088d5f68ea9cf9d2327ce149ee43b4479c39ce",
+      "sourceLocale": "en"
+    },
+    {
+      "path": "text/extensions/code-source.en.jsonl",
+      "kind": "code-visible-text",
+      "occurrences": 15,
+      "sha256": "b9413508fdb5fe7be593bc709b39a93af0fcf47898fe946cb4f5c1de1c05a152",
+      "sourceLocale": "en"
+    }
+  ],
+  "glossarySha256": "43624bb87654f84143e6e7db4516a96e11e200a6fb08895f1dd6a441aef01e15",
+  "draftSha256": "61dfa314308aa8a661a6f969b022ba29f111b5e4ddffd57c5ed15244a6165ea3",
+  "translatedOnlySha256": "2756a9fe9055f450db75dd9eaf2b97b7be76e501739c3ad91bcd177763cff15d",
+  "coverage": {
+    "WAR": {
+      "sourceOccurrences": 60,
+      "nonemptyTranslated": 60,
+      "emptyPreserved": 0
+    },
+    "SEND": {
+      "sourceOccurrences": 48,
+      "nonemptyTranslated": 48,
+      "emptyPreserved": 0
+    },
+    "SPECIAL": {
+      "sourceOccurrences": 45,
+      "nonemptyTranslated": 24,
+      "emptyPreserved": 21
+    }
+  },
+  "allBatchHashesVerified": true,
+  "protectedContracts": "Assembler passed exact source fields, placeholders, tags, duplicate IDs and story-colon checks on authored rows.",
+  "fullSemanticAudit": "pending",
+  "runtimeFinalWording": "not tested"
+}

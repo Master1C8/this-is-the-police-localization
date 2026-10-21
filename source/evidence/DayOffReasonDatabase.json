@@ -1,0 +1,189 @@
+{
+  "assetPathId": 39264,
+  "data": {
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+      "m_FileID": 16777216,
+      "m_PathID": 5419040768
+    },
+    "m_Name": "DayOffReasonDatabase",
+    "Items": [
+      {
+        "Id": "REASON0001",
+        "Severity": 1
+      },
+      {
+        "Id": "REASON0002",
+        "Severity": 1
+      },
+      {
+        "Id": "REASON0003",
+        "Severity": 1
+      },
+      {
+        "Id": "REASON0004",
+        "Severity": 1
+      },
+      {
+        "Id": "REASON0005",
+        "Severity": 1
+      },
+      {
+        "Id": "REASON0006",
+        "Severity": 1
+      },
+      {
+        "Id": "REASON0007",
+        "Severity": 1
+      },
+      {
+        "Id": "REASON0008",
+        "Severity": 1
+      },
+      {
+        "Id": "REASON0009",
+        "Severity": 1
+      },
+      {
+        "Id": "REASON0010",
+        "Severity": 1
+      },
+      {
+        "Id": "REASON0011",
+        "Severity": 1
+      },
+      {
+        "Id": "REASON0012",
+        "Severity": 1
+      },
+      {
+        "Id": "REASON0013",
+        "Severity": 1
+      },
+      {
+        "Id": "REASON0014",
+        "Severity": 1
+      },
+      {
+        "Id": "REASON0015",
+        "Severity": 1
+      },
+      {
+        "Id": "REASON0016",
+        "Severity": 1
+      },
+      {
+        "Id": "REASON0017",
+        "Severity": 1
+      },
+      {
+        "Id": "REASON0018",
+        "Severity": 1
+      },
+      {
+        "Id": "REASON0019",
+        "Severity": 1
+      },
+      {
+        "Id": "REASON0020",
+        "Severity": 2
+      },
+      {
+        "Id": "REASON0021",
+        "Severity": 2
+      },
+      {
+        "Id": "REASON0022",
+        "Severity": 2
+      },
+      {
+        "Id": "REASON0023",
+        "Severity": 2
+      },
+      {
+        "Id": "REASON0024",
+        "Severity": 2
+      },
+      {
+        "Id": "REASON0025",
+        "Severity": 2
+      },
+      {
+        "Id": "REASON0026",
+        "Severity": 2
+      },
+      {
+        "Id": "REASON0027",
+        "Severity": 2
+      },
+      {
+        "Id": "REASON0028",
+        "Severity": 2
+      },
+      {
+        "Id": "REASON0029",
+        "Severity": 2
+      },
+      {
+        "Id": "REASON0030",
+        "Severity": 2
+      },
+      {
+        "Id": "REASON0031",
+        "Severity": 2
+      },
+      {
+        "Id": "REASON0032",
+        "Severity": 3
+      },
+      {
+        "Id": "REASON0033",
+        "Severity": 3
+      },
+      {
+        "Id": "REASON0034",
+        "Severity": 3
+      },
+      {
+        "Id": "REASON0035",
+        "Severity": 3
+      },
+      {
+        "Id": "REASON0036",
+        "Severity": 3
+      },
+      {
+        "Id": "REASON0037",
+        "Severity": 3
+      },
+      {
+        "Id": "REASON0038",
+        "Severity": 3
+      },
+      {
+        "Id": "REASON0039",
+        "Severity": 3
+      },
+      {
+        "Id": "REASON0040",
+        "Severity": 3
+      },
+      {
+        "Id": "REASON0041",
+        "Severity": 3
+      },
+      {
+        "Id": "REASON0042",
+        "Severity": 3
+      },
+      {
+        "Id": "REASON0043",
+        "Severity": 3
+      }
+    ]
+  }
+}

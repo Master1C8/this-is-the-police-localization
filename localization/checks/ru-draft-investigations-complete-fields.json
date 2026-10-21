@@ -1,0 +1,32 @@
+{
+  "status": "passed-structure-not-semantic-acceptance",
+  "family": "all INVEST numbered text rows",
+  "sourceOccurrences": 1365,
+  "distinctCasePrefixes": 64,
+  "runtimeDefinitions": 62,
+  "nonemptyAuthoredOccurrences": 905,
+  "exactEmptyFieldsPreserved": 460,
+  "missingOrNullTargets": [],
+  "absentCaseNumber45": "Absent from English text and runtime definitions; no invented case.",
+  "textOnlyCasePrefixes": [
+    "INVEST0064",
+    "INVEST0065"
+  ],
+  "duplicateEmptyCase65Occurrences": 42,
+  "firstTwoGangDossiers": {
+    "sourceFields": 18,
+    "nonemptyAuthoredFields": 11
+  },
+  "namedSurfaceControls": {
+    "INVEST0043_CLUE1": [
+      "8",
+      "2"
+    ],
+    "INVEST0046_CLUE1": [
+      "36"
+    ]
+  },
+  "riverBankIdentityRegression": "LOCATION0046 is linked to bank incidents and now exactly uses the existing authored bank brand; both nominative investigation and genitive incident references agree.",
+  "draftSha256": "07a47f0305b89e3a86300a30005b3d62b86cd2b0a234cf11d48b85d8c186d87d",
+  "limits": "Proves field coverage and named consistency controls. Full semantic/chronology review, all special-scene decisions, actual clue-image alignment and final wording runtime remain pending."
+}

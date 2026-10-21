@@ -1,0 +1,47 @@
+{
+  "assetPathId": 39282,
+  "data": {
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+      "m_FileID": 16777216,
+      "m_PathID": 15435038720
+    },
+    "m_Name": "PsychoTestDatabase",
+    "Items": [
+      {
+        "Id": "PSYCHO0001"
+      },
+      {
+        "Id": "PSYCHO0002"
+      },
+      {
+        "Id": "PSYCHO0003"
+      },
+      {
+        "Id": "PSYCHO0004"
+      },
+      {
+        "Id": "PSYCHO0005"
+      },
+      {
+        "Id": "PSYCHO0006"
+      },
+      {
+        "Id": "PSYCHO0007"
+      },
+      {
+        "Id": "PSYCHO0008"
+      },
+      {
+        "Id": "PSYCHO0009"
+      },
+      {
+        "Id": "PSYCHO0010"
+      }
+    ]
+  }
+}

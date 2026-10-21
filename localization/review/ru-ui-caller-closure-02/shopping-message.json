@@ -1,0 +1,459 @@
+{
+  "target": "ShoppingItemMessageWindow::Show",
+  "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "matches": [
+    {
+      "type": "BuyGlassesWindow",
+      "method": "System.Void BuyGlassesWindow::Buy()",
+      "hits": [
+        76
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "callvirt",
+          "operand": "System.Void BaseWindow::Close()"
+        },
+        {
+          "offset": 6,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 7,
+          "op": "ldfld",
+          "operand": "ShoppingItemMessageWindow BuyGlassesWindow::BoughtMessageWindowPrefab"
+        },
+        {
+          "offset": 12,
+          "op": "call",
+          "operand": "!!0 UnityEngine.Object::Instantiate\u003CShoppingItemMessageWindow\u003E(!!0)"
+        },
+        {
+          "offset": 17,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 18,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 19,
+          "op": "callvirt",
+          "operand": "UnityEngine.Transform UnityEngine.Component::get_transform()"
+        },
+        {
+          "offset": 24,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 25,
+          "op": "call",
+          "operand": "System.Void DayStartScreen::PutOnOverlayCanvas(UnityEngine.Transform,System.Boolean)"
+        },
+        {
+          "offset": 30,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 31,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 32,
+          "op": "ldfld",
+          "operand": "SVGImporter.SVGAsset BuyGlassesWindow::BoughtGlassesBox"
+        },
+        {
+          "offset": 37,
+          "op": "ldstr",
+          "operand": "GlassesBoughtMessage"
+        },
+        {
+          "offset": 42,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 47,
+          "op": "ldsfld",
+          "operand": "System.Action BuyGlassesWindow::\u003C\u003Ef__am$cache8"
+        },
+        {
+          "offset": 52,
+          "op": "brtrue.s",
+          "operand": "IL_0047: ldsfld System.Action BuyGlassesWindow::\u003C\u003Ef__am$cache8"
+        },
+        {
+          "offset": 54,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 55,
+          "op": "ldftn",
+          "operand": "System.Void BuyGlassesWindow::\u003CBuy\u003Em__144()"
+        },
+        {
+          "offset": 61,
+          "op": "newobj",
+          "operand": "System.Void System.Action::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 66,
+          "op": "stsfld",
+          "operand": "System.Action BuyGlassesWindow::\u003C\u003Ef__am$cache8"
+        },
+        {
+          "offset": 71,
+          "op": "ldsfld",
+          "operand": "System.Action BuyGlassesWindow::\u003C\u003Ef__am$cache8"
+        },
+        {
+          "offset": 76,
+          "op": "callvirt",
+          "operand": "System.Void ShoppingItemMessageWindow::Show(SVGImporter.SVGAsset,System.String,System.Action)"
+        },
+        {
+          "offset": 81,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "ShoppingDayScreen",
+      "method": "System.Void ShoppingDayScreen::ShowMessage(System.Int32)",
+      "hits": [
+        144
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "newobj",
+          "operand": "System.Void ShoppingDayScreen/\u003CShowMessage\u003Ec__AnonStoreyFC::.ctor()"
+        },
+        {
+          "offset": 5,
+          "op": "stloc.2",
+          "operand": null
+        },
+        {
+          "offset": 6,
+          "op": "ldloc.2",
+          "operand": null
+        },
+        {
+          "offset": 7,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 8,
+          "op": "stfld",
+          "operand": "System.Int32 ShoppingDayScreen/\u003CShowMessage\u003Ec__AnonStoreyFC::item"
+        },
+        {
+          "offset": 13,
+          "op": "ldloc.2",
+          "operand": null
+        },
+        {
+          "offset": 14,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 15,
+          "op": "stfld",
+          "operand": "ShoppingDayScreen ShoppingDayScreen/\u003CShowMessage\u003Ec__AnonStoreyFC::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 20,
+          "op": "ldloc.2",
+          "operand": null
+        },
+        {
+          "offset": 21,
+          "op": "ldfld",
+          "operand": "System.Int32 ShoppingDayScreen/\u003CShowMessage\u003Ec__AnonStoreyFC::item"
+        },
+        {
+          "offset": 26,
+          "op": "ldc.i4.5",
+          "operand": null
+        },
+        {
+          "offset": 27,
+          "op": "bge",
+          "operand": "IL_009a: ldarg.0"
+        },
+        {
+          "offset": 32,
+          "op": "ldstr",
+          "operand": "ShoppingDayItem{0}Description"
+        },
+        {
+          "offset": 37,
+          "op": "ldloc.2",
+          "operand": null
+        },
+        {
+          "offset": 38,
+          "op": "ldfld",
+          "operand": "System.Int32 ShoppingDayScreen/\u003CShowMessage\u003Ec__AnonStoreyFC::item"
+        },
+        {
+          "offset": 43,
+          "op": "box",
+          "operand": "System.Int32"
+        },
+        {
+          "offset": 48,
+          "op": "call",
+          "operand": "System.String System.String::Format(System.String,System.Object)"
+        },
+        {
+          "offset": 53,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 58,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 59,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 60,
+          "op": "ldfld",
+          "operand": "ShoppingItemMessageWindow ShoppingDayScreen::shoppingWindow"
+        },
+        {
+          "offset": 65,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 66,
+          "op": "call",
+          "operand": "System.Boolean UnityEngine.Object::op_Equality(UnityEngine.Object,UnityEngine.Object)"
+        },
+        {
+          "offset": 71,
+          "op": "brfalse",
+          "operand": "IL_006e: ldarg.0"
+        },
+        {
+          "offset": 76,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 77,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 78,
+          "op": "ldfld",
+          "operand": "ShoppingItemMessageWindow ShoppingDayScreen::ShoppingWindowPrefab"
+        },
+        {
+          "offset": 83,
+          "op": "call",
+          "operand": "!!0 UnityEngine.Object::Instantiate\u003CShoppingItemMessageWindow\u003E(!!0)"
+        },
+        {
+          "offset": 88,
+          "op": "stfld",
+          "operand": "ShoppingItemMessageWindow ShoppingDayScreen::shoppingWindow"
+        },
+        {
+          "offset": 93,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 94,
+          "op": "ldfld",
+          "operand": "ShoppingItemMessageWindow ShoppingDayScreen::shoppingWindow"
+        },
+        {
+          "offset": 99,
+          "op": "callvirt",
+          "operand": "UnityEngine.Transform UnityEngine.Component::get_transform()"
+        },
+        {
+          "offset": 104,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 105,
+          "op": "call",
+          "operand": "System.Void DayStartScreen::PutOnOverlayCanvas(UnityEngine.Transform,System.Boolean)"
+        },
+        {
+          "offset": 110,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 111,
+          "op": "ldfld",
+          "operand": "ShoppingItemMessageWindow ShoppingDayScreen::shoppingWindow"
+        },
+        {
+          "offset": 116,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 117,
+          "op": "ldfld",
+          "operand": "SVGImporter.SVGAsset[] ShoppingDayScreen::ItemImages"
+        },
+        {
+          "offset": 122,
+          "op": "ldloc.2",
+          "operand": null
+        },
+        {
+          "offset": 123,
+          "op": "ldfld",
+          "operand": "System.Int32 ShoppingDayScreen/\u003CShowMessage\u003Ec__AnonStoreyFC::item"
+        },
+        {
+          "offset": 128,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 129,
+          "op": "sub",
+          "operand": null
+        },
+        {
+          "offset": 130,
+          "op": "ldelem.ref",
+          "operand": null
+        },
+        {
+          "offset": 131,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 132,
+          "op": "ldloc.2",
+          "operand": null
+        },
+        {
+          "offset": 133,
+          "op": "ldftn",
+          "operand": "System.Void ShoppingDayScreen/\u003CShowMessage\u003Ec__AnonStoreyFC::\u003C\u003Em__14A()"
+        },
+        {
+          "offset": 139,
+          "op": "newobj",
+          "operand": "System.Void System.Action::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 144,
+          "op": "callvirt",
+          "operand": "System.Void ShoppingItemMessageWindow::Show(SVGImporter.SVGAsset,System.String,System.Action)"
+        },
+        {
+          "offset": 149,
+          "op": "br",
+          "operand": "IL_00c4: ret"
+        },
+        {
+          "offset": 154,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 155,
+          "op": "ldfld",
+          "operand": "ShoppingMessageWindow ShoppingDayScreen::ShoppingMessageWindowPrefab"
+        },
+        {
+          "offset": 160,
+          "op": "call",
+          "operand": "!!0 UnityEngine.Object::Instantiate\u003CShoppingMessageWindow\u003E(!!0)"
+        },
+        {
+          "offset": 165,
+          "op": "stloc.1",
+          "operand": null
+        },
+        {
+          "offset": 166,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 167,
+          "op": "callvirt",
+          "operand": "UnityEngine.Transform UnityEngine.Component::get_transform()"
+        },
+        {
+          "offset": 172,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 173,
+          "op": "call",
+          "operand": "System.Void DayStartScreen::PutOnOverlayCanvas(UnityEngine.Transform,System.Boolean)"
+        },
+        {
+          "offset": 178,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 179,
+          "op": "ldloc.2",
+          "operand": null
+        },
+        {
+          "offset": 180,
+          "op": "ldftn",
+          "operand": "System.Void ShoppingDayScreen/\u003CShowMessage\u003Ec__AnonStoreyFC::\u003C\u003Em__14B()"
+        },
+        {
+          "offset": 186,
+          "op": "newobj",
+          "operand": "System.Void System.Action::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 191,
+          "op": "callvirt",
+          "operand": "System.Void ShoppingMessageWindow::Show(System.Action)"
+        },
+        {
+          "offset": 196,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    }
+  ]
+}

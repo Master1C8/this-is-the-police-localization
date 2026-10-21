@@ -1,0 +1,25 @@
+[
+  {
+    "case": "interruption-between-source-writes",
+    "status": "passed",
+    "rejection": "Source extension commit manifest is missing",
+    "boundary": "real producer writes UI source, fails before code/manifest; consumer rejects the partial directory"
+  },
+  {
+    "case": "committed-source-positive-control",
+    "status": "passed",
+    "boundary": "actual completed two-file source export accepted"
+  },
+  {
+    "case": "changed-file-after-manifest",
+    "status": "passed",
+    "rejection": "Source extension file hash mismatch: code-source.en.jsonl",
+    "boundary": "manifest exists and UI file passes; changed code file is rejected"
+  },
+  {
+    "case": "combined-inventory-positive-control",
+    "status": "passed",
+    "occurrences": 10297,
+    "boundary": "main table plus both committed source extensions, no UID collision"
+  }
+]

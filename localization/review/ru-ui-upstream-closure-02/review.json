@@ -1,0 +1,86 @@
+{
+  "kind": "bounded-actual-source-dataflow-review",
+  "candidateSha256": "1b31ca900e66a14fcb8bed6070f1863e869293e189692b649eb9788c8e3c6259",
+  "status": "five-upstream-controller-dependencies-reviewed-not-full-source-gate",
+  "groups": [
+    17,
+    23,
+    29,
+    30,
+    36
+  ],
+  "actualReads": {
+    "CSharp": {
+      "localization/review/ui-code/Newspaper.cs": "59ea6957bc4e84c58d68ca62f6566e4dff98bc0b79d637759b14f23c06645f76",
+      "localization/review/evidence/newspaper-display/NewspaperScreen.cs": "f2dedb9c2c8cae86e011a7b51252b1aa28439c999ce104d90679c628d67ceb6a",
+      "localization/review/ui-code/NewspaperManager.cs": "1781ec95a725e638119d54868d9b603d01d14fb3398b00daa60d88e7a7f978c9",
+      "localization/review/ui-code/Riot.cs": "af8fa4ddaeead83ca811c896da505e06235e88d74f68f8053d5a150d32c2303a",
+      "localization/review/ui-code/RiotTextQuestWindow.cs": "bd888a6c7cc55cf69683ac2c18f8bd6f676494c5e80aeb0d66cacfcbb03c082c",
+      "localization/review/ui-code/SpecialEvent.cs": "d23c6f9ce83f0aa6acaae03e2e4625fc157ec02bf58f3d1eb214a9cd2d4d65ed",
+      "localization/review/ui-code/CandidateCard.cs": "2469369c7c1ec268e8cb1ac0d8a79d1759604af13a0677a33ba538e9e844c084",
+      "localization/review/ui-code/EmployeeInfoWindow.cs": "fedde4ec57d17f9d9d90e77292b7c3b0d14dacb489d5949b098b208b89fdbdbc",
+      "localization/review/ui-code/ReasonToFireItem.cs": "990829449c4a7f98e28d31d43e1119324ae83b39f52c639d7d1212fad51dfefb",
+      "localization/assets/code/Employee.cs": "36414f2761f69347a87db47e578718fbf348ed4a45a29ad973be6bb760795bdd"
+    },
+    "IL": {
+      "localization/review/ru-ui-upstream-closure-02/date-short.json": "833c69c185bc0e9dd779c9d9a077d5058d02845409bf6898c1ea24db71a9957f",
+      "localization/review/ru-ui-upstream-closure-02/fire-reasons.json": "e8143ca0c0f40568a00b3076b4e7924196835b51c4070426b64cc3174afc12c0",
+      "localization/review/ru-ui-upstream-closure-02/political-views.json": "40131340c262540b569148a7362f74f8cca655108cae45a6ec9570433b30ec4a",
+      "localization/review/ru-ui-upstream-closure-02/resource-enum.json": "1712168e4cb7a1ad926eef9d5143645935314b35dc570a76c7d125dffee2c770",
+      "localization/review/ru-ui-upstream-closure-02/resource-types.json": "bf29dbf5f6a5b83fec73f03bbe0b861830479aa901bb4af59409c8b82e2a975b",
+      "localization/review/ru-ui-upstream-closure-02/date-long.json": "84a36cf0b97881e9918347b317cb8b23a3019fa04936aa27797577d07ec9d310"
+    }
+  },
+  "modelKeyCoverage": {
+    "EmployeeDatabase": {
+      "modelRows": 314,
+      "keysChecked": 628,
+      "allPresentInCurrentDraft": true,
+      "dataSha256": "aace5f0fbbc0e84ad8262c81a0464cb752318837ed7b2d274f6c931daf4f22cf"
+    },
+    "NewspaperDatabase": {
+      "modelRows": 419,
+      "keysChecked": 419,
+      "allPresentInCurrentDraft": true,
+      "dataSha256": "8a6578f2141b79bde306aebd80f376ee4d4815db106e1ae75bb0b847dc9a7d91"
+    },
+    "SpecialEventDatabase": {
+      "modelRows": 6,
+      "keysChecked": 24,
+      "allPresentInCurrentDraft": true,
+      "dataSha256": "096473174e7e12c7bd885eff3c0b5413317047112498c17e2de7013deaa398cf"
+    }
+  },
+  "fixedKeysChecked": [
+    "ReasonDidntComeToWork",
+    "ReasonCameToWorkDrunk",
+    "ReasonTooOld",
+    "ReasonFailed3Assignments",
+    "PoliticalViewUnknow",
+    "PoliticalView1",
+    "PoliticalView2",
+    "EmployeeWorksSince",
+    "EmployeeSnitchSince",
+    "ResourceTypesOfficer",
+    "ResourceTypesDetective",
+    "ResourceTypesSwat",
+    "ResourceTypesPaddyWagon",
+    "NewspaperTheFact179Rogers",
+    "NewspaperTheFact179Chaffe",
+    "NewspaperGoldenBird179Rogers",
+    "NewspaperGoldenBird179Chaffe",
+    "NewspaperFreeburgTribune179Rogers",
+    "NewspaperFreeburgTribune179Chaffe"
+  ],
+  "decisions": {
+    "17": "NewspaperScreen.Start supplies GameManager.State.Newspapers.GetNewspaperTitle. NewspaperManager.InitializeNewDay derives normal/news-event titles through GetText(data.Id+_TEXT), six final-day main-table keys, or explicit code fallback already in 15-key custom helper inventory. No new source wording. Newspaper column images remain excluded artwork.",
+    "23,29": "Employee.Name/Surname use ID_NAME/ID_SURNAME, except owner-controlled sandbox rename values; FullName combines them. PoliticalViewTypesExtension.GetText resolves three existing keys; ResourceTypesExtension maps all four enums to ResourceTypes+enum. Numeric counts and dates are dynamic. Long/short date IL uses CultureInfo.CurrentCulture; culture renderer acceptance remains separately evidenced.",
+    "30": "All four ReasonsToFire branches use existing main-table keys; failed-assignment count is a formatted integer. Invalid enum is an exception, not normal UI. No firing operations executed.",
+    "36": "Riot.QuestText uses ID_QUEST; Title uses SpecialEvent.ID_TITLE; GetAnswerText uses ID_OPTION+(index+1). Window permutes [0,1] and OnClose returns answers[selectedIndex]. Callback0 obeys CityHall and callback1 disobeys; no missions sent or outcomes executed."
+  },
+  "newSemanticTranslationReadsCredited": 0,
+  "limits": [
+    "Key equality/source dataflow is not full native scene coverage.",
+    "This bounded five-group review does not close remaining controller/caller dependencies or total source/UI acceptance."
+  ]
+}

@@ -1,0 +1,11 @@
+{
+    "status": "fail",
+    "languages": 0,
+    "codeChecks": 0,
+    "uiChecks": 0,
+    "codeFixtures": 0,
+    "uiFixtures": 0,
+    "error": "NullReferenceException: Object reference not set to an instance of an object",
+    "restoredLanguage": true,
+    "boundary": "Real generated helpers and UITextLocalizer executed in Unity Mono. Temporary inactive TMP objects test behavior; serialized prefab association is separately verified by binary readback. No original developer/network operations or campaign progression executed."
+}

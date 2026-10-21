@@ -1,0 +1,90 @@
+{"uid": "TextDatabase/10145", "ordinal": 10145, "id": "RGI0001_TITLE", "source": "Armed robbery", "target": "Вооружённое ограбление", "protectedTokens": []}
+{"uid": "TextDatabase/10146", "ordinal": 10146, "id": "RGI0001_DESC", "source": "There was a daring armed robbery. The criminals grabbed a load of cash and fled the scene.", "target": "Совершено дерзкое вооружённое ограбление. Преступники забрали крупную сумму наличных и скрылись с места преступления.", "protectedTokens": []}
+{"uid": "TextDatabase/10147", "ordinal": 10147, "id": "RGI0001_FRAME01", "source": "Van", "target": "Фургон", "protectedTokens": []}
+{"uid": "TextDatabase/10148", "ordinal": 10148, "id": "RGI0001_FRAME02", "source": "Uzi", "target": "Узи", "protectedTokens": []}
+{"uid": "TextDatabase/10149", "ordinal": 10149, "id": "RGI0001_FRAME03", "source": "Sports bag filled with money", "target": "Спортивная сумка с деньгами", "protectedTokens": []}
+{"uid": "TextDatabase/10150", "ordinal": 10150, "id": "RGI0001_FRAME04", "source": "Robber wearing a hockey mask", "target": "Грабитель в хоккейной маске", "protectedTokens": []}
+{"uid": "TextDatabase/10151", "ordinal": 10151, "id": "RGI0001_FRAME05", "source": "A woman with her hands behind her head", "target": "Женщина с руками за головой", "protectedTokens": []}
+{"uid": "TextDatabase/10152", "ordinal": 10152, "id": "RGI0001_FRAME06", "source": "A dead woman in a pool of blood", "target": "Мёртвая женщина в луже крови", "protectedTokens": []}
+{"uid": "TextDatabase/10153", "ordinal": 10153, "id": "RGI0001_FRAME07", "source": "A shot-up surveillance camera", "target": "Расстрелянная камера наблюдения", "protectedTokens": []}
+{"uid": "TextDatabase/10154", "ordinal": 10154, "id": "RGI0001_FRAME08", "source": "Black leather gloves", "target": "Чёрные кожаные перчатки", "protectedTokens": []}
+{"uid": "TextDatabase/10155", "ordinal": 10155, "id": "RGI0001_FRAME09", "source": "Jeep", "target": "Джип", "protectedTokens": []}
+{"uid": "TextDatabase/10156", "ordinal": 10156, "id": "RGI0001_FRAME10", "source": "Shotgun", "target": "Дробовик", "protectedTokens": []}
+{"uid": "TextDatabase/10157", "ordinal": 10157, "id": "RGI0001_FRAME11", "source": "Backpack filled with money", "target": "Рюкзак с деньгами", "protectedTokens": []}
+{"uid": "TextDatabase/10158", "ordinal": 10158, "id": "RGI0001_FRAME12", "source": "Robber in a hood and sunglasses", "target": "Грабитель в капюшоне и тёмных очках", "protectedTokens": []}
+{"uid": "TextDatabase/10159", "ordinal": 10159, "id": "RGI0001_FRAME13", "source": "A man with his hands behind his head", "target": "Мужчина с руками за головой", "protectedTokens": []}
+{"uid": "TextDatabase/10160", "ordinal": 10160, "id": "RGI0001_FRAME14", "source": "A dead man in a pool of blood", "target": "Мёртвый мужчина в луже крови", "protectedTokens": []}
+{"uid": "TextDatabase/10161", "ordinal": 10161, "id": "RGI0001_FRAME15", "source": "Surveillance Camera", "target": "Камера наблюдения", "protectedTokens": []}
+{"uid": "TextDatabase/10162", "ordinal": 10162, "id": "RGI0001_FRAME16", "source": "White medical gloves", "target": "Белые медицинские перчатки", "protectedTokens": []}
+{"uid": "TextDatabase/10163", "ordinal": 10163, "id": "RGI0002_TITLE", "source": "Massive riot", "target": "Массовые беспорядки", "protectedTokens": []}
+{"uid": "TextDatabase/10164", "ordinal": 10164, "id": "RGI0002_DESC", "source": "A riot is rocking the streets. The instigator of the riot has escaped.", "target": "На улицах бушуют массовые беспорядки. Зачинщик скрылся.", "protectedTokens": []}
+{"uid": "TextDatabase/10165", "ordinal": 10165, "id": "RGI0002_FRAME01", "source": "Brick", "target": "Кирпич", "protectedTokens": []}
+{"uid": "TextDatabase/10166", "ordinal": 10166, "id": "RGI0002_FRAME02", "source": "A rally leader with a scarf over his his face", "target": "Лидер митинга с лицом, закрытым шарфом", "protectedTokens": []}
+{"uid": "TextDatabase/10167", "ordinal": 10167, "id": "RGI0002_FRAME03", "source": "Protester kicking a SWAT shield", "target": "Протестующий бьёт ногой в щит спецназовца", "protectedTokens": []}
+{"uid": "TextDatabase/10168", "ordinal": 10168, "id": "RGI0002_FRAME04", "source": "Burning barrel", "target": "Горящая бочка", "protectedTokens": []}
+{"uid": "TextDatabase/10169", "ordinal": 10169, "id": "RGI0002_FRAME05", "source": "Broken storefront", "target": "Разбитая витрина", "protectedTokens": []}
+{"uid": "TextDatabase/10170", "ordinal": 10170, "id": "RGI0002_FRAME06", "source": "Looter carrying a TV", "target": "Мародёр с телевизором", "protectedTokens": []}
+{"uid": "TextDatabase/10171", "ordinal": 10171, "id": "RGI0002_FRAME07", "source": "Protesters overturning a police car", "target": "Протестующие переворачивают полицейскую машину", "protectedTokens": []}
+{"uid": "TextDatabase/10172", "ordinal": 10172, "id": "RGI0002_FRAME08", "source": "Poster with an anarchy symbol", "target": "Плакат с символом анархии", "protectedTokens": []}
+{"uid": "TextDatabase/10173", "ordinal": 10173, "id": "RGI0002_FRAME09", "source": "Molotov cocktail", "target": "Коктейль Молотова", "protectedTokens": []}
+{"uid": "TextDatabase/10174", "ordinal": 10174, "id": "RGI0002_FRAME10", "source": "A rally leader with an open face", "target": "Лидер митинга с открытым лицом", "protectedTokens": []}
+{"uid": "TextDatabase/10175", "ordinal": 10175, "id": "RGI0002_FRAME11", "source": "Protester hitting a SWAT shield with a baseball bat", "target": "Протестующий бьёт бейсбольной битой в щит спецназовца", "protectedTokens": []}
+{"uid": "TextDatabase/10176", "ordinal": 10176, "id": "RGI0002_FRAME12", "source": "Burning tires", "target": "Горящие шины", "protectedTokens": []}
+{"uid": "TextDatabase/10177", "ordinal": 10177, "id": "RGI0002_FRAME13", "source": "Broken office-building window", "target": "Разбитое окно офисного здания", "protectedTokens": []}
+{"uid": "TextDatabase/10178", "ordinal": 10178, "id": "RGI0002_FRAME14", "source": "Looter with a cart", "target": "Мародёр с тележкой", "protectedTokens": []}
+{"uid": "TextDatabase/10179", "ordinal": 10179, "id": "RGI0002_FRAME15", "source": "Protesters overturning a pickup truck", "target": "Протестующие переворачивают пикап", "protectedTokens": []}
+{"uid": "TextDatabase/10180", "ordinal": 10180, "id": "RGI0002_FRAME16", "source": "Poster with a crosshair symbol", "target": "Плакат с символом прицела", "protectedTokens": []}
+{"uid": "TextDatabase/10181", "ordinal": 10181, "id": "RGI0003_TITLE", "source": "Murder", "target": "Убийство", "protectedTokens": []}
+{"uid": "TextDatabase/10182", "ordinal": 10182, "id": "RGI0003_DESC", "source": "A neighbor discovered a man's mutilated corpse. No one witnessed the crime.", "target": "Кто-то из соседей обнаружил изуродованный труп мужчины. Свидетелей преступления нет.", "protectedTokens": []}
+{"uid": "TextDatabase/10183", "ordinal": 10183, "id": "RGI0003_FRAME01", "source": "Pistol", "target": "Пистолет", "protectedTokens": []}
+{"uid": "TextDatabase/10184", "ordinal": 10184, "id": "RGI0003_FRAME02", "source": "Knife", "target": "Нож", "protectedTokens": []}
+{"uid": "TextDatabase/10185", "ordinal": 10185, "id": "RGI0003_FRAME03", "source": "Rope", "target": "Верёвка", "protectedTokens": []}
+{"uid": "TextDatabase/10186", "ordinal": 10186, "id": "RGI0003_FRAME04", "source": "A person wearing a ski mask", "target": "Человек в лыжной маске", "protectedTokens": []}
+{"uid": "TextDatabase/10187", "ordinal": 10187, "id": "RGI0003_FRAME05", "source": "Closed door", "target": "Закрытая дверь", "protectedTokens": []}
+{"uid": "TextDatabase/10188", "ordinal": 10188, "id": "RGI0003_FRAME06", "source": "Male corpse on the carpet", "target": "Труп мужчины на ковре", "protectedTokens": []}
+{"uid": "TextDatabase/10189", "ordinal": 10189, "id": "RGI0003_FRAME07", "source": "A fleeing man", "target": "Убегающий мужчина", "protectedTokens": []}
+{"uid": "TextDatabase/10190", "ordinal": 10190, "id": "RGI0003_FRAME08", "source": "Scattered casings from pistol rounds", "target": "Разбросанные гильзы пистолетных патронов", "protectedTokens": []}
+{"uid": "TextDatabase/10191", "ordinal": 10191, "id": "RGI0003_FRAME09", "source": "Pistol with a silencer", "target": "Пистолет с глушителем", "protectedTokens": []}
+{"uid": "TextDatabase/10192", "ordinal": 10192, "id": "RGI0003_FRAME10", "source": "Screwdriver", "target": "Отвёртка", "protectedTokens": []}
+{"uid": "TextDatabase/10193", "ordinal": 10193, "id": "RGI0003_FRAME11", "source": "Electrical tape", "target": "Изолента", "protectedTokens": []}
+{"uid": "TextDatabase/10194", "ordinal": 10194, "id": "RGI0003_FRAME12", "source": "A person in a stocking mask", "target": "Человек с чулком на голове", "protectedTokens": []}
+{"uid": "TextDatabase/10195", "ordinal": 10195, "id": "RGI0003_FRAME13", "source": "A broken door", "target": "Сломанная дверь", "protectedTokens": []}
+{"uid": "TextDatabase/10196", "ordinal": 10196, "id": "RGI0003_FRAME14", "source": "A naked man's corpse on the carpet", "target": "Труп обнажённого мужчины на ковре", "protectedTokens": []}
+{"uid": "TextDatabase/10197", "ordinal": 10197, "id": "RGI0003_FRAME15", "source": "A man in a defenseless posture", "target": "Мужчина в беззащитной позе", "protectedTokens": []}
+{"uid": "TextDatabase/10198", "ordinal": 10198, "id": "RGI0003_FRAME16", "source": "Scattered pistol bullets", "target": "Разбросанные пистолетные пули", "protectedTokens": []}
+{"uid": "TextDatabase/10199", "ordinal": 10199, "id": "RGI0004_TITLE", "source": "Terrorism", "target": "Терроризм", "protectedTokens": []}
+{"uid": "TextDatabase/10200", "ordinal": 10200, "id": "RGI0004_DESC", "source": "A distraught man threw a few grenades onto the street and disappeared. There were casualties.", "target": "Обезумевший мужчина бросил на улицу несколько гранат и скрылся. Есть жертвы.", "protectedTokens": []}
+{"uid": "TextDatabase/10201", "ordinal": 10201, "id": "RGI0004_FRAME01", "source": "A crowded area", "target": "Людное место", "protectedTokens": []}
+{"uid": "TextDatabase/10202", "ordinal": 10202, "id": "RGI0004_FRAME02", "source": "A pickup truck", "target": "Пикап", "protectedTokens": []}
+{"uid": "TextDatabase/10203", "ordinal": 10203, "id": "RGI0004_FRAME03", "source": "A man wearing a forward-turned cap", "target": "Мужчина в кепке козырьком вперёд", "protectedTokens": []}
+{"uid": "TextDatabase/10204", "ordinal": 10204, "id": "RGI0004_FRAME04", "source": "A bundle tied with twine", "target": "Свёрток, перевязанный бечёвкой", "protectedTokens": []}
+{"uid": "TextDatabase/10205", "ordinal": 10205, "id": "RGI0004_FRAME05", "source": "The man throwing his cap away", "target": "Мужчина выбрасывает свою кепку", "protectedTokens": []}
+{"uid": "TextDatabase/10206", "ordinal": 10206, "id": "RGI0004_FRAME06", "source": "Pineapple grenade", "target": "Ребристая граната", "protectedTokens": []}
+{"uid": "TextDatabase/10207", "ordinal": 10207, "id": "RGI0004_FRAME07", "source": "A broken traffic light", "target": "Сломанный светофор", "protectedTokens": []}
+{"uid": "TextDatabase/10208", "ordinal": 10208, "id": "RGI0004_FRAME08", "source": "Two female corpses", "target": "Два женских трупа", "protectedTokens": []}
+{"uid": "TextDatabase/10209", "ordinal": 10209, "id": "RGI0004_FRAME09", "source": "A thinly populated area", "target": "Малолюдное место", "protectedTokens": []}
+{"uid": "TextDatabase/10210", "ordinal": 10210, "id": "RGI0004_FRAME10", "source": "A sports bike", "target": "Спортивный мотоцикл", "protectedTokens": []}
+{"uid": "TextDatabase/10211", "ordinal": 10211, "id": "RGI0004_FRAME11", "source": "A man wearing a cap turned backwards", "target": "Мужчина в кепке козырьком назад", "protectedTokens": []}
+{"uid": "TextDatabase/10212", "ordinal": 10212, "id": "RGI0004_FRAME12", "source": "A bundle, tied with a ribbon", "target": "Свёрток, перевязанный лентой", "protectedTokens": []}
+{"uid": "TextDatabase/10213", "ordinal": 10213, "id": "RGI0004_FRAME13", "source": "The man putting his cap on a boy", "target": "Мужчина надевает свою кепку на мальчика", "protectedTokens": []}
+{"uid": "TextDatabase/10214", "ordinal": 10214, "id": "RGI0004_FRAME14", "source": "Stick grenade", "target": "Граната с рукояткой", "protectedTokens": []}
+{"uid": "TextDatabase/10215", "ordinal": 10215, "id": "RGI0004_FRAME15", "source": "A broken fire hydrant", "target": "Сломанный пожарный гидрант", "protectedTokens": []}
+{"uid": "TextDatabase/10216", "ordinal": 10216, "id": "RGI0004_FRAME16", "source": "Two male corpses", "target": "Два мужских трупа", "protectedTokens": []}
+{"uid": "TextDatabase/10217", "ordinal": 10217, "id": "RGI0005_TITLE", "source": "Theft", "target": "Кража", "protectedTokens": []}
+{"uid": "TextDatabase/10218", "ordinal": 10218, "id": "RGI0005_DESC", "source": "The owner reported a theft. Witnesses have come forward.", "target": "Владелец сообщил о краже. Объявились свидетели.", "protectedTokens": []}
+{"uid": "TextDatabase/10219", "ordinal": 10219, "id": "RGI0005_FRAME01", "source": "A car with a spoiler", "target": "Машина со спойлером", "protectedTokens": []}
+{"uid": "TextDatabase/10220", "ordinal": 10220, "id": "RGI0005_FRAME02", "source": "An adjustable wrench", "target": "Разводной ключ", "protectedTokens": []}
+{"uid": "TextDatabase/10221", "ordinal": 10221, "id": "RGI0005_FRAME03", "source": "Broken driver's window", "target": "Разбитое стекло водительской двери", "protectedTokens": []}
+{"uid": "TextDatabase/10222", "ordinal": 10222, "id": "RGI0005_FRAME04", "source": "Thief in a hat", "target": "Вор в шляпе", "protectedTokens": []}
+{"uid": "TextDatabase/10223", "ordinal": 10223, "id": "RGI0005_FRAME05", "source": "Wires pulled out of the dashboard", "target": "Провода, выдернутые из приборной панели", "protectedTokens": []}
+{"uid": "TextDatabase/10224", "ordinal": 10224, "id": "RGI0005_FRAME06", "source": "Hands without gloves", "target": "Руки без перчаток", "protectedTokens": []}
+{"uid": "TextDatabase/10225", "ordinal": 10225, "id": "RGI0005_FRAME07", "source": "Trash can", "target": "Мусорный бак", "protectedTokens": []}
+{"uid": "TextDatabase/10226", "ordinal": 10226, "id": "RGI0005_FRAME08", "source": "Red traffic light", "target": "Красный сигнал светофора", "protectedTokens": []}
+{"uid": "TextDatabase/10227", "ordinal": 10227, "id": "RGI0005_FRAME09", "source": "A car without a spoiler", "target": "Машина без спойлера", "protectedTokens": []}
+{"uid": "TextDatabase/10228", "ordinal": 10228, "id": "RGI0005_FRAME10", "source": "A crowbar", "target": "Лом", "protectedTokens": []}
+{"uid": "TextDatabase/10229", "ordinal": 10229, "id": "RGI0005_FRAME11", "source": "Broken sunroof", "target": "Разбитый люк в крыше", "protectedTokens": []}
+{"uid": "TextDatabase/10230", "ordinal": 10230, "id": "RGI0005_FRAME12", "source": "Thief wearing a cap", "target": "Вор в кепке", "protectedTokens": []}
+{"uid": "TextDatabase/10231", "ordinal": 10231, "id": "RGI0005_FRAME13", "source": "Keys in the ignition", "target": "Ключи в замке зажигания", "protectedTokens": []}
+{"uid": "TextDatabase/10232", "ordinal": 10232, "id": "RGI0005_FRAME14", "source": "Hands wearing gloves", "target": "Руки в перчатках", "protectedTokens": []}
+{"uid": "TextDatabase/10233", "ordinal": 10233, "id": "RGI0005_FRAME15", "source": "Mailbox", "target": "Почтовый ящик", "protectedTokens": []}
+{"uid": "TextDatabase/10234", "ordinal": 10234, "id": "RGI0005_FRAME16", "source": "Green traffic light", "target": "Зелёный сигнал светофора", "protectedTokens": []}

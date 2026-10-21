@@ -1,0 +1,94 @@
+{
+  "kind": "targeted-author-draft-check-not-complete-semantic-audit",
+  "batches": [
+    {
+      "authoredFile": "localization/ru/batches/075-mafia-war-0001-0040.targets.json",
+      "authoredSha256": "c263c5f913df4a11667275f66ebf7032be7613593f5b474c3ecf6194550e2fbe",
+      "boundFile": "localization/ru/batches/075-mafia-war-0001-0040.jsonl",
+      "boundSha256": "a1d474abcd75862d6d72a756ba8c185b6fcd1cb21574e5244f53c75afebf8785",
+      "occurrences": 40,
+      "keys": 40
+    },
+    {
+      "authoredFile": "localization/ru/batches/076-mafia-war-0041-0060.targets.json",
+      "authoredSha256": "3dfec3342fcbd2af72472f97a2079724d29682281051ae638424d52c6be0bdce",
+      "boundFile": "localization/ru/batches/076-mafia-war-0041-0060.jsonl",
+      "boundSha256": "4c8d42b197804c1b10f8bdddfe017a8d1097b3482de7bf6625e17c264c114ce5",
+      "occurrences": 20,
+      "keys": 20
+    },
+    {
+      "authoredFile": "localization/ru/batches/077-city-hall-requests-0001-0020.targets.json",
+      "authoredSha256": "0ae54973be66321785a25a2c3a7a99379aea163ef94a41206d6465fe6300b3f7",
+      "boundFile": "localization/ru/batches/077-city-hall-requests-0001-0020.jsonl",
+      "boundSha256": "66edca2aa8f32e7d538f0ff257cbeffccf6a345262291542f97ade65e4efc534",
+      "occurrences": 20,
+      "keys": 20
+    },
+    {
+      "authoredFile": "localization/ru/batches/078-city-and-mafia-requests-0021-0048.targets.json",
+      "authoredSha256": "0923dff26fcdd3893df47a708fa144997c540055b96a5b754c57b8bcc568d8ee",
+      "boundFile": "localization/ru/batches/078-city-and-mafia-requests-0021-0048.jsonl",
+      "boundSha256": "47aa117d32a86762de4d1810c4ef6142ee2b9c785c94f2c1054b54700c342601",
+      "occurrences": 28,
+      "keys": 28
+    },
+    {
+      "authoredFile": "localization/ru/batches/079-special-orders-0001-0008.targets.json",
+      "authoredSha256": "9de6b304a34924d6d037ec33e51752e4e1fab45abb117c40c1ce543c65e2d512",
+      "boundFile": "localization/ru/batches/079-special-orders-0001-0008.jsonl",
+      "boundSha256": "52113d14e12a8556aebf1e1d2c2b45eb984b298963eb5f13d9a9c3f3bc6e3403",
+      "occurrences": 24,
+      "keys": 24
+    }
+  ],
+  "contextDecisions": [
+    {
+      "id": "WAR0048_MESSAGE",
+      "decision": "Four couriers and two money bags; ambush and disposal remain a possibility rather than established deaths."
+    },
+    {
+      "id": "WAR0050_MESSAGE",
+      "decision": "Binocular observers may be operatives or passers-by; source threat preserved without inventing a method."
+    },
+    {
+      "id": "WAR0053_MESSAGE",
+      "decision": "Fourth attempt, valuables and the safe itself preserved; survival of the safe remains the caller assumption."
+    },
+    {
+      "id": "WAR0054_MESSAGE",
+      "decision": "Information attributed to the escaped captive, with two remaining captives and prevention of disclosure."
+    },
+    {
+      "id": "WAR0058_MESSAGE",
+      "decision": "Two sent, one returned with tongue cut out; fate of the second remains unknown."
+    },
+    {
+      "id": "SEND0031_MESSAGE",
+      "decision": "Two deaths at last year event retained, not reduced to injuries."
+    },
+    {
+      "id": "SEND0038_MESSAGE",
+      "decision": "Attempted rape, confinement and threat to expose the organization remain distinct; accountant gender not inferred."
+    },
+    {
+      "id": "SPECIAL0002_MESSAGE",
+      "decision": "Explicit male variant mirrors the previously authored female variant and uses identical senator spelling and placeholders."
+    },
+    {
+      "ids": [
+        "SPECIAL0001_MESSAGE",
+        "SPECIAL0003_MESSAGE",
+        "SPECIAL0004_MESSAGE",
+        "SPECIAL0005_MESSAGE",
+        "SPECIAL0006_MESSAGE",
+        "SPECIAL0007_MESSAGE",
+        "SPECIAL0008_MESSAGE"
+      ],
+      "decision": "Keep discriminatory fictional orders and exact deadlines, minimum counts, staff proportions and age-reduction requirement."
+    }
+  ],
+  "structuralEvidence": "localization/checks/ru-draft-war-requests-special-orders.json",
+  "fullSemanticAudit": "pending",
+  "independentReview": "not run; no independent reviewer dispatched"
+}

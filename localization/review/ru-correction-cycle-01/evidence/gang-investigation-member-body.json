@@ -1,0 +1,148 @@
+{
+  "target": "body:Gang::GetInvestigationMember",
+  "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "matches": [
+    {
+      "type": "Gang",
+      "method": "GangMember Gang::GetInvestigationMember(System.String)",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 2,
+          "op": "br",
+          "operand": "IL_0034: ldloc.0"
+        },
+        {
+          "offset": 7,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 8,
+          "op": "call",
+          "operand": "System.Collections.Generic.List\u00601\u003CGangMember\u003E Gang::get_Members()"
+        },
+        {
+          "offset": 13,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 14,
+          "op": "callvirt",
+          "operand": "!0 System.Collections.Generic.List\u00601\u003CGangMember\u003E::get_Item(System.Int32)"
+        },
+        {
+          "offset": 19,
+          "op": "callvirt",
+          "operand": "System.String GangMember::get_InvestigationId()"
+        },
+        {
+          "offset": 24,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 25,
+          "op": "call",
+          "operand": "System.Boolean System.String::op_Equality(System.String,System.String)"
+        },
+        {
+          "offset": 30,
+          "op": "brfalse",
+          "operand": "IL_0030: ldloc.0"
+        },
+        {
+          "offset": 35,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 36,
+          "op": "call",
+          "operand": "System.Collections.Generic.List\u00601\u003CGangMember\u003E Gang::get_Members()"
+        },
+        {
+          "offset": 41,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 42,
+          "op": "callvirt",
+          "operand": "!0 System.Collections.Generic.List\u00601\u003CGangMember\u003E::get_Item(System.Int32)"
+        },
+        {
+          "offset": 47,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 48,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 49,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 50,
+          "op": "add",
+          "operand": null
+        },
+        {
+          "offset": 51,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 52,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 53,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 54,
+          "op": "call",
+          "operand": "System.Collections.Generic.List\u00601\u003CGangMember\u003E Gang::get_Members()"
+        },
+        {
+          "offset": 59,
+          "op": "callvirt",
+          "operand": "System.Int32 System.Collections.Generic.List\u00601\u003CGangMember\u003E::get_Count()"
+        },
+        {
+          "offset": 64,
+          "op": "blt",
+          "operand": "IL_0007: ldarg.0"
+        },
+        {
+          "offset": 69,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 70,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    }
+  ]
+}

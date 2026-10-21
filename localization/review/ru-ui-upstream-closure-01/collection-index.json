@@ -1,0 +1,58 @@
+{
+  "target": "body:LocalizedTextCollection::get_Item",
+  "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "matches": [
+    {
+      "type": "LocalizedTextCollection",
+      "method": "System.String LocalizedTextCollection::get_Item(System.Int32)",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldfld",
+          "operand": "System.String LocalizedTextCollection::prefix"
+        },
+        {
+          "offset": 6,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 7,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 8,
+          "op": "add",
+          "operand": null
+        },
+        {
+          "offset": 9,
+          "op": "box",
+          "operand": "System.Int32"
+        },
+        {
+          "offset": 14,
+          "op": "call",
+          "operand": "System.String System.String::Concat(System.Object,System.Object)"
+        },
+        {
+          "offset": 19,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 24,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    }
+  ]
+}

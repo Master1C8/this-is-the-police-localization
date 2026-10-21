@@ -1,0 +1,6372 @@
+{
+  "jack-boyd": [
+    "SCENE0003_TEXT",
+    "SCENE1400_TEXT",
+    "SCENE1402_TEXT"
+  ],
+  "stewart-rogers": [
+    "SCENE0041_TEXT",
+    "ClimaxCityHallSuccessMessage"
+  ],
+  "francis-kendrick": [
+    "SCENE0087_TEXT",
+    "SCENE0094_TEXT"
+  ],
+  "christopher-sand": [
+    "OldMafiaBossName",
+    "SCENE0117_TEXT",
+    "SCENE0403_TEXT",
+    "GANG0006_MEMBER1"
+  ],
+  "vicus-varga": [
+    "NewMafiaBossName",
+    "SCENE0319_TEXT",
+    "SCENE0320_TEXT",
+    "GANG0005_MEMBER1"
+  ],
+  "laura-boyd": [
+    "SCENE0136_TEXT"
+  ],
+  "sally-markham": [
+    "SCENE0150_TEXT",
+    "SCENE0155_TEXT",
+    "SCENE0162_TEXT",
+    "SCENE0168_TEXT"
+  ],
+  "lana-berman": [
+    "SCENE0788_TEXT",
+    "SCENE0789_TEXT",
+    "ClimaxCityHallSuccessMessage2",
+    "SCENE0773_TEXT",
+    "SCENE0913_TEXT"
+  ],
+  "troy-starr": [
+    "SCENE0066_TEXT"
+  ],
+  "kevin-paulsen": [
+    "SCENE0579_TEXT",
+    "ClimaxCityHallSuccessMessage2"
+  ],
+  "eugene-chaffee": [
+    "SCENE1442_TEXT",
+    "SCENE1443_TEXT",
+    "PoliticalView1",
+    "NewspaperGoldenBird179Rogers",
+    "SCENE0751_TEXT",
+    "SCENE1441_TEXT",
+    "FinalMessageChaffee"
+  ],
+  "mr-fry": [
+    "SCENE0702_TEXT",
+    "SCENE1233_TEXT"
+  ],
+  "freeburg": [
+    "SCENE0004_TEXT"
+  ],
+  "city-hall": [
+    "CityHall",
+    "ClimaxCityHall"
+  ],
+  "sands": [
+    "OldMafiaFamilyName",
+    "OldMafiaBossName"
+  ],
+  "vargas": [
+    "NewMafiaFamilyName",
+    "NewMafiaBossName"
+  ],
+  "mafia": [
+    "Mafia",
+    "MafiaAssignmentTitle",
+    "MafiaServicesWindowTitle"
+  ],
+  "prosecutors-office": [
+    "ProsecutorOffice"
+  ],
+  "professionalism": [
+    "Professionalism",
+    "EmployeeCardTutorial2"
+  ],
+  "stripes": [
+    "Badges",
+    "PromotionTutorial2"
+  ],
+  "officer": [
+    "ResourceTypesOfficer",
+    "ResourceTypesDetective"
+  ],
+  "detective": [
+    "ResourceTypesDetective",
+    "InvestigationReportFromField"
+  ],
+  "swat": [
+    "ResourceTypesSwat",
+    "DispatchRequirementSwat"
+  ],
+  "paddy-wagon": [
+    "ResourceTypesPaddyWagon"
+  ],
+  "shift": [
+    "ShiftTitle",
+    "HireForShiftA",
+    "HireForShiftB"
+  ],
+  "job-slot": [
+    "CityHallRequestVacancyOfficerTitle",
+    "CityHallRequestVacancyDetectiveTitle"
+  ],
+  "reinforcements": [
+    "CrimeReinforcementMessage",
+    "ReinforcementTutorial"
+  ],
+  "false-alarm": [
+    "CrimeFalseAlarmTitle"
+  ],
+  "investigation": [
+    "Investigation",
+    "InvestigationReportNewFrames",
+    "SuspectListMessageSigular"
+  ],
+  "frame": [
+    "InvestigationTutorial4",
+    "InvestigationTutorial6"
+  ],
+  "suspect": [
+    "SuspectListMessageSigular",
+    "OffenderCaughtReportText"
+  ],
+  "offender": [
+    "OffenderCaughtReportText"
+  ],
+  "lead-investigator": [
+    "DispatchRequirementArrestLeadDetective"
+  ],
+  "snitch": [
+    "SnitchMessageFrom",
+    "SnitchPayDayMessage"
+  ],
+  "informant": [
+    "ClimaxTutorialTitle1",
+    "GangInformers"
+  ],
+  "municipal-assignment": [
+    "MunicipalAssignmentTitle"
+  ],
+  "mafia-assignment": [
+    "MafiaAssignmentTitle"
+  ],
+  "crime-trap": [
+    "MafiaCrimeTrapTitle"
+  ],
+  "investigation-trap": [
+    "MafiaInvestigationTrapTitle"
+  ],
+  "hearing": [
+    "SpecialEventHearingReminderMessage",
+    "SpecialEventHearingDate"
+  ],
+  "political-views": [
+    "PoliticalViews",
+    "PoliticalStruggleMessage"
+  ],
+  "assault-operation": [
+    "Assault",
+    "StartTheAssault"
+  ],
+  "assaulter": [
+    "ClimaxAssault"
+  ],
+  "breacher": [
+    "ClimaxBreacher"
+  ],
+  "sniper": [
+    "ClimaxSniper"
+  ],
+  "water-assaulter": [
+    "ClimaxWaterAssault"
+  ],
+  "team-leader": [
+    "ClimaxTeamLead"
+  ],
+  "armored-vehicle": [
+    "ClimaxArmoredVehicle"
+  ],
+  "mercutio-pond": [
+    "ClimaxPond"
+  ],
+  "iago-stadium": [
+    "ClimaxStadium"
+  ],
+  "chaffee-house": [
+    "ClimaxBuildingRestaurant",
+    "NewspaperFreeburgTribune179Rogers"
+  ],
+  "st-johns-cathedral": [
+    "ClimaxCathedral",
+    "LOCATION0069_NAME"
+  ],
+  "university-of-freeburg": [
+    "ClimaxUniversity",
+    "LOCATION0071_NAME"
+  ],
+  "museum-of-feelings": [
+    "ClimaxMuseum",
+    "LOCATION2007_NAME"
+  ],
+  "corn-monument": [
+    "LOCATION0005_NAME",
+    "SIDE0004_TEXT"
+  ],
+  "atticus-tower": [
+    "LOCATION0027_NAME"
+  ],
+  "bank-of-freeburg": [
+    "LOCATION0011_NAME"
+  ],
+  "rubinovich-casino": [
+    "LOCATION0031_NAME"
+  ],
+  "brodvell-asylum": [
+    "LOCATION0054_NAME"
+  ],
+  "desire-park": [
+    "LOCATION0016_NAME"
+  ],
+  "diamond-dogs": [
+    "LOCATION0070_NAME"
+  ],
+  "freeburg-tribune": [
+    "NewspaperFreeburgTribune179Rogers"
+  ],
+  "red-masks": [
+    "GANG0001_NAME"
+  ],
+  "atala-funeral-home": [
+    "GANG0002_NAME",
+    "LOCATION3006_NAME"
+  ],
+  "keylesses": [
+    "GANG0003_NAME"
+  ],
+  "the-church-gang": [
+    "GANG0004_NAME"
+  ],
+  "snow-warriors": [
+    "GANG0007_NAME"
+  ],
+  "pagangsters": [
+    "GANG0008_NAME"
+  ],
+  "wheels-of-empire": [
+    "GANG0009_NAME"
+  ],
+  "uterus-magna": [
+    "GANG0010_NAME"
+  ],
+  "traveling-circus": [
+    "GANG0011_NAME"
+  ],
+  "guardian-angels": [
+    "GANG0012_NAME"
+  ],
+  "flesh-and-bone": [
+    "GANG0013_NAME"
+  ],
+  "story-mode": [
+    "Campaign"
+  ],
+  "sandbox": [
+    "Sandbox",
+    "SandboxWindowHint"
+  ],
+  "cop0001": {
+    "textKeys": [
+      "COP0001_NAME",
+      "COP0001_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0001",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0002": {
+    "textKeys": [
+      "COP0002_NAME",
+      "COP0002_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0002",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0003": {
+    "textKeys": [
+      "COP0003_NAME",
+      "COP0003_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0003",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0004": {
+    "textKeys": [
+      "COP0004_NAME",
+      "COP0004_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0004",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0005": {
+    "textKeys": [
+      "COP0005_NAME",
+      "COP0005_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0005",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0006": {
+    "textKeys": [
+      "COP0006_NAME",
+      "COP0006_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0006",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0007": {
+    "textKeys": [
+      "COP0007_NAME",
+      "COP0007_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0007",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0008": {
+    "textKeys": [
+      "COP0008_NAME",
+      "COP0008_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0008",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0009": {
+    "textKeys": [
+      "COP0009_NAME",
+      "COP0009_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0009",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0010": {
+    "textKeys": [
+      "COP0010_NAME",
+      "COP0010_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0010",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0011": {
+    "textKeys": [
+      "COP0011_NAME",
+      "COP0011_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0011",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0012": {
+    "textKeys": [
+      "COP0012_NAME",
+      "COP0012_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0012",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0013": {
+    "textKeys": [
+      "COP0013_NAME",
+      "COP0013_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0013",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0014": {
+    "textKeys": [
+      "COP0014_NAME",
+      "COP0014_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0014",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0015": {
+    "textKeys": [
+      "COP0015_NAME",
+      "COP0015_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0015",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0016": {
+    "textKeys": [
+      "COP0016_NAME",
+      "COP0016_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0016",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0017": {
+    "textKeys": [
+      "COP0017_NAME",
+      "COP0017_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0017",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0018": {
+    "textKeys": [
+      "COP0018_NAME",
+      "COP0018_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0018",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0019": {
+    "textKeys": [
+      "COP0019_NAME",
+      "COP0019_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0019",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0020": {
+    "textKeys": [
+      "COP0020_NAME",
+      "COP0020_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0020",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0021": {
+    "textKeys": [
+      "COP0021_NAME",
+      "COP0021_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0021",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0022": {
+    "textKeys": [
+      "COP0022_NAME",
+      "COP0022_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0022",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0023": {
+    "textKeys": [
+      "COP0023_NAME",
+      "COP0023_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0023",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0024": {
+    "textKeys": [
+      "COP0024_NAME",
+      "COP0024_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0024",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0025": {
+    "textKeys": [
+      "COP0025_NAME",
+      "COP0025_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0025",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0026": {
+    "textKeys": [
+      "COP0026_NAME",
+      "COP0026_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0026",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0027": {
+    "textKeys": [
+      "COP0027_NAME",
+      "COP0027_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0027",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0028": {
+    "textKeys": [
+      "COP0028_NAME",
+      "COP0028_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0028",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0029": {
+    "textKeys": [
+      "COP0029_NAME",
+      "COP0029_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0029",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0030": {
+    "textKeys": [
+      "COP0030_NAME",
+      "COP0030_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0030",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0031": {
+    "textKeys": [
+      "COP0031_NAME",
+      "COP0031_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0031",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0032": {
+    "textKeys": [
+      "COP0032_NAME",
+      "COP0032_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0032",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0033": {
+    "textKeys": [
+      "COP0033_NAME",
+      "COP0033_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0033",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0034": {
+    "textKeys": [
+      "COP0034_NAME",
+      "COP0034_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0034",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0035": {
+    "textKeys": [
+      "COP0035_NAME",
+      "COP0035_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0035",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0036": {
+    "textKeys": [
+      "COP0036_NAME",
+      "COP0036_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0036",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0037": {
+    "textKeys": [
+      "COP0037_NAME",
+      "COP0037_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0037",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0038": {
+    "textKeys": [
+      "COP0038_NAME",
+      "COP0038_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0038",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0039": {
+    "textKeys": [
+      "COP0039_NAME",
+      "COP0039_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0039",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0040": {
+    "textKeys": [
+      "COP0040_NAME",
+      "COP0040_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0040",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0041": {
+    "textKeys": [
+      "COP0041_NAME",
+      "COP0041_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0041",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0042": {
+    "textKeys": [
+      "COP0042_NAME",
+      "COP0042_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0042",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0043": {
+    "textKeys": [
+      "COP0043_NAME",
+      "COP0043_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0043",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0044": {
+    "textKeys": [
+      "COP0044_NAME",
+      "COP0044_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0044",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0045": {
+    "textKeys": [
+      "COP0045_NAME",
+      "COP0045_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0045",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0046": {
+    "textKeys": [
+      "COP0046_NAME",
+      "COP0046_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0046",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0047": {
+    "textKeys": [
+      "COP0047_NAME",
+      "COP0047_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0047",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0048": {
+    "textKeys": [
+      "COP0048_NAME",
+      "COP0048_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0048",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0049": {
+    "textKeys": [
+      "COP0049_NAME",
+      "COP0049_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0049",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0050": {
+    "textKeys": [
+      "COP0050_NAME",
+      "COP0050_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0050",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0051": {
+    "textKeys": [
+      "COP0051_NAME",
+      "COP0051_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0051",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0052": {
+    "textKeys": [
+      "COP0052_NAME",
+      "COP0052_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0052",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0053": {
+    "textKeys": [
+      "COP0053_NAME",
+      "COP0053_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0053",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0054": {
+    "textKeys": [
+      "COP0054_NAME",
+      "COP0054_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0054",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0055": {
+    "textKeys": [
+      "COP0055_NAME",
+      "COP0055_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0055",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0056": {
+    "textKeys": [
+      "COP0056_NAME",
+      "COP0056_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0056",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0057": {
+    "textKeys": [
+      "COP0057_NAME",
+      "COP0057_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0057",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0058": {
+    "textKeys": [
+      "COP0058_NAME",
+      "COP0058_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0058",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0059": {
+    "textKeys": [
+      "COP0059_NAME",
+      "COP0059_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0059",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0060": {
+    "textKeys": [
+      "COP0060_NAME",
+      "COP0060_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0060",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0061": {
+    "textKeys": [
+      "COP0061_NAME",
+      "COP0061_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0061",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0062": {
+    "textKeys": [
+      "COP0062_NAME",
+      "COP0062_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0062",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0063": {
+    "textKeys": [
+      "COP0063_NAME",
+      "COP0063_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0063",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0064": {
+    "textKeys": [
+      "COP0064_NAME",
+      "COP0064_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0064",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0065": {
+    "textKeys": [
+      "COP0065_NAME",
+      "COP0065_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0065",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0066": {
+    "textKeys": [
+      "COP0066_NAME",
+      "COP0066_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0066",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0067": {
+    "textKeys": [
+      "COP0067_NAME",
+      "COP0067_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0067",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0068": {
+    "textKeys": [
+      "COP0068_NAME",
+      "COP0068_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0068",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0069": {
+    "textKeys": [
+      "COP0069_NAME",
+      "COP0069_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0069",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0070": {
+    "textKeys": [
+      "COP0070_NAME",
+      "COP0070_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0070",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0071": {
+    "textKeys": [
+      "COP0071_NAME",
+      "COP0071_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0071",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0072": {
+    "textKeys": [
+      "COP0072_NAME",
+      "COP0072_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0072",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0073": {
+    "textKeys": [
+      "COP0073_NAME",
+      "COP0073_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0073",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0074": {
+    "textKeys": [
+      "COP0074_NAME",
+      "COP0074_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0074",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0075": {
+    "textKeys": [
+      "COP0075_NAME",
+      "COP0075_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0075",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0076": {
+    "textKeys": [
+      "COP0076_NAME",
+      "COP0076_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0076",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0077": {
+    "textKeys": [
+      "COP0077_NAME",
+      "COP0077_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0077",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0078": {
+    "textKeys": [
+      "COP0078_NAME",
+      "COP0078_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0078",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0079": {
+    "textKeys": [
+      "COP0079_NAME",
+      "COP0079_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0079",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0080": {
+    "textKeys": [
+      "COP0080_NAME",
+      "COP0080_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0080",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0081": {
+    "textKeys": [
+      "COP0081_NAME",
+      "COP0081_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0081",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0082": {
+    "textKeys": [
+      "COP0082_NAME",
+      "COP0082_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0082",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0083": {
+    "textKeys": [
+      "COP0083_NAME",
+      "COP0083_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0083",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0084": {
+    "textKeys": [
+      "COP0084_NAME",
+      "COP0084_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0084",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0085": {
+    "textKeys": [
+      "COP0085_NAME",
+      "COP0085_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0085",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0086": {
+    "textKeys": [
+      "COP0086_NAME",
+      "COP0086_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0086",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0087": {
+    "textKeys": [
+      "COP0087_NAME",
+      "COP0087_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0087",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0088": {
+    "textKeys": [
+      "COP0088_NAME",
+      "COP0088_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0088",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0089": {
+    "textKeys": [
+      "COP0089_NAME",
+      "COP0089_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0089",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0090": {
+    "textKeys": [
+      "COP0090_NAME",
+      "COP0090_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0090",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0091": {
+    "textKeys": [
+      "COP0091_NAME",
+      "COP0091_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0091",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0092": {
+    "textKeys": [
+      "COP0092_NAME",
+      "COP0092_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0092",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0093": {
+    "textKeys": [
+      "COP0093_NAME",
+      "COP0093_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0093",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0094": {
+    "textKeys": [
+      "COP0094_NAME",
+      "COP0094_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0094",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0095": {
+    "textKeys": [
+      "COP0095_NAME",
+      "COP0095_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0095",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0096": {
+    "textKeys": [
+      "COP0096_NAME",
+      "COP0096_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0096",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0097": {
+    "textKeys": [
+      "COP0097_NAME",
+      "COP0097_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0097",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0098": {
+    "textKeys": [
+      "COP0098_NAME",
+      "COP0098_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0098",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0099": {
+    "textKeys": [
+      "COP0099_NAME",
+      "COP0099_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0099",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0100": {
+    "textKeys": [
+      "COP0100_NAME",
+      "COP0100_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0100",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0101": {
+    "textKeys": [
+      "COP0101_NAME",
+      "COP0101_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0101",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0102": {
+    "textKeys": [
+      "COP0102_NAME",
+      "COP0102_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0102",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0103": {
+    "textKeys": [
+      "COP0103_NAME",
+      "COP0103_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0103",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0104": {
+    "textKeys": [
+      "COP0104_NAME",
+      "COP0104_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0104",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0105": {
+    "textKeys": [
+      "COP0105_NAME",
+      "COP0105_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0105",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0106": {
+    "textKeys": [
+      "COP0106_NAME",
+      "COP0106_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0106",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0107": {
+    "textKeys": [
+      "COP0107_NAME",
+      "COP0107_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0107",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0108": {
+    "textKeys": [
+      "COP0108_NAME",
+      "COP0108_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0108",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0109": {
+    "textKeys": [
+      "COP0109_NAME",
+      "COP0109_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0109",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0110": {
+    "textKeys": [
+      "COP0110_NAME",
+      "COP0110_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0110",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0111": {
+    "textKeys": [
+      "COP0111_NAME",
+      "COP0111_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0111",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0112": {
+    "textKeys": [
+      "COP0112_NAME",
+      "COP0112_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0112",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0113": {
+    "textKeys": [
+      "COP0113_NAME",
+      "COP0113_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0113",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0114": {
+    "textKeys": [
+      "COP0114_NAME",
+      "COP0114_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0114",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0115": {
+    "textKeys": [
+      "COP0115_NAME",
+      "COP0115_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0115",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0116": {
+    "textKeys": [
+      "COP0116_NAME",
+      "COP0116_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0116",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0117": {
+    "textKeys": [
+      "COP0117_NAME",
+      "COP0117_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0117",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0118": {
+    "textKeys": [
+      "COP0118_NAME",
+      "COP0118_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0118",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0119": {
+    "textKeys": [
+      "COP0119_NAME",
+      "COP0119_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0119",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0120": {
+    "textKeys": [
+      "COP0120_NAME",
+      "COP0120_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0120",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0121": {
+    "textKeys": [
+      "COP0121_NAME",
+      "COP0121_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0121",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0122": {
+    "textKeys": [
+      "COP0122_NAME",
+      "COP0122_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0122",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0123": {
+    "textKeys": [
+      "COP0123_NAME",
+      "COP0123_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0123",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0124": {
+    "textKeys": [
+      "COP0124_NAME",
+      "COP0124_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0124",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0125": {
+    "textKeys": [
+      "COP0125_NAME",
+      "COP0125_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0125",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0126": {
+    "textKeys": [
+      "COP0126_NAME",
+      "COP0126_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0126",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0127": {
+    "textKeys": [
+      "COP0127_NAME",
+      "COP0127_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0127",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0128": {
+    "textKeys": [
+      "COP0128_NAME",
+      "COP0128_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0128",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0129": {
+    "textKeys": [
+      "COP0129_NAME",
+      "COP0129_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0129",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0130": {
+    "textKeys": [
+      "COP0130_NAME",
+      "COP0130_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0130",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0131": {
+    "textKeys": [
+      "COP0131_NAME",
+      "COP0131_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0131",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0132": {
+    "textKeys": [
+      "COP0132_NAME",
+      "COP0132_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0132",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0133": {
+    "textKeys": [
+      "COP0133_NAME",
+      "COP0133_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0133",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0134": {
+    "textKeys": [
+      "COP0134_NAME",
+      "COP0134_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0134",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0135": {
+    "textKeys": [
+      "COP0135_NAME",
+      "COP0135_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0135",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0136": {
+    "textKeys": [
+      "COP0136_NAME",
+      "COP0136_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0136",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0137": {
+    "textKeys": [
+      "COP0137_NAME",
+      "COP0137_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0137",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0138": {
+    "textKeys": [
+      "COP0138_NAME",
+      "COP0138_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0138",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0139": {
+    "textKeys": [
+      "COP0139_NAME",
+      "COP0139_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0139",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0140": {
+    "textKeys": [
+      "COP0140_NAME",
+      "COP0140_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0140",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0141": {
+    "textKeys": [
+      "COP0141_NAME",
+      "COP0141_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0141",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0142": {
+    "textKeys": [
+      "COP0142_NAME",
+      "COP0142_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0142",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0143": {
+    "textKeys": [
+      "COP0143_NAME",
+      "COP0143_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0143",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0144": {
+    "textKeys": [
+      "COP0144_NAME",
+      "COP0144_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0144",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0145": {
+    "textKeys": [
+      "COP0145_NAME",
+      "COP0145_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0145",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0146": {
+    "textKeys": [
+      "COP0146_NAME",
+      "COP0146_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0146",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0147": {
+    "textKeys": [
+      "COP0147_NAME",
+      "COP0147_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0147",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0148": {
+    "textKeys": [
+      "COP0148_NAME",
+      "COP0148_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0148",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0149": {
+    "textKeys": [
+      "COP0149_NAME",
+      "COP0149_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0149",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0150": {
+    "textKeys": [
+      "COP0150_NAME",
+      "COP0150_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0150",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0151": {
+    "textKeys": [
+      "COP0151_NAME",
+      "COP0151_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0151",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0152": {
+    "textKeys": [
+      "COP0152_NAME",
+      "COP0152_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0152",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0153": {
+    "textKeys": [
+      "COP0153_NAME",
+      "COP0153_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0153",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0154": {
+    "textKeys": [
+      "COP0154_NAME",
+      "COP0154_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0154",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0155": {
+    "textKeys": [
+      "COP0155_NAME",
+      "COP0155_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0155",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0156": {
+    "textKeys": [
+      "COP0156_NAME",
+      "COP0156_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0156",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0157": {
+    "textKeys": [
+      "COP0157_NAME",
+      "COP0157_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0157",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0158": {
+    "textKeys": [
+      "COP0158_NAME",
+      "COP0158_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0158",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0159": {
+    "textKeys": [
+      "COP0159_NAME",
+      "COP0159_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0159",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0160": {
+    "textKeys": [
+      "COP0160_NAME",
+      "COP0160_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0160",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0161": {
+    "textKeys": [
+      "COP0161_NAME",
+      "COP0161_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0161",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0162": {
+    "textKeys": [
+      "COP0162_NAME",
+      "COP0162_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0162",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0163": {
+    "textKeys": [
+      "COP0163_NAME",
+      "COP0163_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0163",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0164": {
+    "textKeys": [
+      "COP0164_NAME",
+      "COP0164_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0164",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0165": {
+    "textKeys": [
+      "COP0165_NAME",
+      "COP0165_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0165",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0166": {
+    "textKeys": [
+      "COP0166_NAME",
+      "COP0166_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0166",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0167": {
+    "textKeys": [
+      "COP0167_NAME",
+      "COP0167_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0167",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0168": {
+    "textKeys": [
+      "COP0168_NAME",
+      "COP0168_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0168",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0169": {
+    "textKeys": [
+      "COP0169_NAME",
+      "COP0169_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0169",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0170": {
+    "textKeys": [
+      "COP0170_NAME",
+      "COP0170_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0170",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0171": {
+    "textKeys": [
+      "COP0171_NAME",
+      "COP0171_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0171",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0172": {
+    "textKeys": [
+      "COP0172_NAME",
+      "COP0172_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0172",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0173": {
+    "textKeys": [
+      "COP0173_NAME",
+      "COP0173_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0173",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0174": {
+    "textKeys": [
+      "COP0174_NAME",
+      "COP0174_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0174",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0175": {
+    "textKeys": [
+      "COP0175_NAME",
+      "COP0175_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0175",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0176": {
+    "textKeys": [
+      "COP0176_NAME",
+      "COP0176_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0176",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0177": {
+    "textKeys": [
+      "COP0177_NAME",
+      "COP0177_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0177",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop0178": {
+    "textKeys": [
+      "COP0178_NAME",
+      "COP0178_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP0178",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0001": {
+    "textKeys": [
+      "DET0001_NAME",
+      "DET0001_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0001",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0002": {
+    "textKeys": [
+      "DET0002_NAME",
+      "DET0002_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0002",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0003": {
+    "textKeys": [
+      "DET0003_NAME",
+      "DET0003_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0003",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0004": {
+    "textKeys": [
+      "DET0004_NAME",
+      "DET0004_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0004",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0005": {
+    "textKeys": [
+      "DET0005_NAME",
+      "DET0005_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0005",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0006": {
+    "textKeys": [
+      "DET0006_NAME",
+      "DET0006_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0006",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0007": {
+    "textKeys": [
+      "DET0007_NAME",
+      "DET0007_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0007",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0008": {
+    "textKeys": [
+      "DET0008_NAME",
+      "DET0008_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0008",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0009": {
+    "textKeys": [
+      "DET0009_NAME",
+      "DET0009_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0009",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0010": {
+    "textKeys": [
+      "DET0010_NAME",
+      "DET0010_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0010",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0011": {
+    "textKeys": [
+      "DET0011_NAME",
+      "DET0011_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0011",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0012": {
+    "textKeys": [
+      "DET0012_NAME",
+      "DET0012_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0012",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0013": {
+    "textKeys": [
+      "DET0013_NAME",
+      "DET0013_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0013",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0014": {
+    "textKeys": [
+      "DET0014_NAME",
+      "DET0014_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0014",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0015": {
+    "textKeys": [
+      "DET0015_NAME",
+      "DET0015_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0015",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0016": {
+    "textKeys": [
+      "DET0016_NAME",
+      "DET0016_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0016",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0017": {
+    "textKeys": [
+      "DET0017_NAME",
+      "DET0017_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0017",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0018": {
+    "textKeys": [
+      "DET0018_NAME",
+      "DET0018_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0018",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0019": {
+    "textKeys": [
+      "DET0019_NAME",
+      "DET0019_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0019",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0020": {
+    "textKeys": [
+      "DET0020_NAME",
+      "DET0020_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0020",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0021": {
+    "textKeys": [
+      "DET0021_NAME",
+      "DET0021_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0021",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0022": {
+    "textKeys": [
+      "DET0022_NAME",
+      "DET0022_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0022",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0023": {
+    "textKeys": [
+      "DET0023_NAME",
+      "DET0023_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0023",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0024": {
+    "textKeys": [
+      "DET0024_NAME",
+      "DET0024_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0024",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0025": {
+    "textKeys": [
+      "DET0025_NAME",
+      "DET0025_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0025",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0026": {
+    "textKeys": [
+      "DET0026_NAME",
+      "DET0026_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0026",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0027": {
+    "textKeys": [
+      "DET0027_NAME",
+      "DET0027_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0027",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0028": {
+    "textKeys": [
+      "DET0028_NAME",
+      "DET0028_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0028",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0029": {
+    "textKeys": [
+      "DET0029_NAME",
+      "DET0029_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0029",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0030": {
+    "textKeys": [
+      "DET0030_NAME",
+      "DET0030_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0030",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0031": {
+    "textKeys": [
+      "DET0031_NAME",
+      "DET0031_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0031",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0032": {
+    "textKeys": [
+      "DET0032_NAME",
+      "DET0032_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0032",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0033": {
+    "textKeys": [
+      "DET0033_NAME",
+      "DET0033_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0033",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0034": {
+    "textKeys": [
+      "DET0034_NAME",
+      "DET0034_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0034",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0035": {
+    "textKeys": [
+      "DET0035_NAME",
+      "DET0035_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0035",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0036": {
+    "textKeys": [
+      "DET0036_NAME",
+      "DET0036_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0036",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0037": {
+    "textKeys": [
+      "DET0037_NAME",
+      "DET0037_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0037",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0038": {
+    "textKeys": [
+      "DET0038_NAME",
+      "DET0038_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0038",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0039": {
+    "textKeys": [
+      "DET0039_NAME",
+      "DET0039_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0039",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0040": {
+    "textKeys": [
+      "DET0040_NAME",
+      "DET0040_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0040",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0041": {
+    "textKeys": [
+      "DET0041_NAME",
+      "DET0041_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0041",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0042": {
+    "textKeys": [
+      "DET0042_NAME",
+      "DET0042_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0042",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0043": {
+    "textKeys": [
+      "DET0043_NAME",
+      "DET0043_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0043",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0044": {
+    "textKeys": [
+      "DET0044_NAME",
+      "DET0044_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0044",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0045": {
+    "textKeys": [
+      "DET0045_NAME",
+      "DET0045_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0045",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0046": {
+    "textKeys": [
+      "DET0046_NAME",
+      "DET0046_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0046",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0047": {
+    "textKeys": [
+      "DET0047_NAME",
+      "DET0047_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0047",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0048": {
+    "textKeys": [
+      "DET0048_NAME",
+      "DET0048_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0048",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0049": {
+    "textKeys": [
+      "DET0049_NAME",
+      "DET0049_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0049",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0050": {
+    "textKeys": [
+      "DET0050_NAME",
+      "DET0050_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0050",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0051": {
+    "textKeys": [
+      "DET0051_NAME",
+      "DET0051_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0051",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0052": {
+    "textKeys": [
+      "DET0052_NAME",
+      "DET0052_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0052",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0053": {
+    "textKeys": [
+      "DET0053_NAME",
+      "DET0053_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0053",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0054": {
+    "textKeys": [
+      "DET0054_NAME",
+      "DET0054_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0054",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0055": {
+    "textKeys": [
+      "DET0055_NAME",
+      "DET0055_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0055",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0056": {
+    "textKeys": [
+      "DET0056_NAME",
+      "DET0056_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0056",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0057": {
+    "textKeys": [
+      "DET0057_NAME",
+      "DET0057_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0057",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0058": {
+    "textKeys": [
+      "DET0058_NAME",
+      "DET0058_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0058",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0059": {
+    "textKeys": [
+      "DET0059_NAME",
+      "DET0059_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0059",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0060": {
+    "textKeys": [
+      "DET0060_NAME",
+      "DET0060_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0060",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0061": {
+    "textKeys": [
+      "DET0061_NAME",
+      "DET0061_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0061",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0062": {
+    "textKeys": [
+      "DET0062_NAME",
+      "DET0062_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0062",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0063": {
+    "textKeys": [
+      "DET0063_NAME",
+      "DET0063_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0063",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0064": {
+    "textKeys": [
+      "DET0064_NAME",
+      "DET0064_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0064",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0065": {
+    "textKeys": [
+      "DET0065_NAME",
+      "DET0065_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0065",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0066": {
+    "textKeys": [
+      "DET0066_NAME",
+      "DET0066_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0066",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0067": {
+    "textKeys": [
+      "DET0067_NAME",
+      "DET0067_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0067",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0068": {
+    "textKeys": [
+      "DET0068_NAME",
+      "DET0068_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0068",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0069": {
+    "textKeys": [
+      "DET0069_NAME",
+      "DET0069_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0069",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0070": {
+    "textKeys": [
+      "DET0070_NAME",
+      "DET0070_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0070",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0071": {
+    "textKeys": [
+      "DET0071_NAME",
+      "DET0071_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0071",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0072": {
+    "textKeys": [
+      "DET0072_NAME",
+      "DET0072_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0072",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "det0073": {
+    "textKeys": [
+      "DET0073_NAME",
+      "DET0073_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "DET0073",
+    "field": "Gender",
+    "value": 1,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1001": {
+    "textKeys": [
+      "COP1001_NAME",
+      "COP1001_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1001",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1002": {
+    "textKeys": [
+      "COP1002_NAME",
+      "COP1002_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1002",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1003": {
+    "textKeys": [
+      "COP1003_NAME",
+      "COP1003_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1003",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1004": {
+    "textKeys": [
+      "COP1004_NAME",
+      "COP1004_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1004",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1005": {
+    "textKeys": [
+      "COP1005_NAME",
+      "COP1005_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1005",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1006": {
+    "textKeys": [
+      "COP1006_NAME",
+      "COP1006_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1006",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1007": {
+    "textKeys": [
+      "COP1007_NAME",
+      "COP1007_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1007",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1008": {
+    "textKeys": [
+      "COP1008_NAME",
+      "COP1008_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1008",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1009": {
+    "textKeys": [
+      "COP1009_NAME",
+      "COP1009_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1009",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1010": {
+    "textKeys": [
+      "COP1010_NAME",
+      "COP1010_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1010",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1011": {
+    "textKeys": [
+      "COP1011_NAME",
+      "COP1011_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1011",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1012": {
+    "textKeys": [
+      "COP1012_NAME",
+      "COP1012_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1012",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1013": {
+    "textKeys": [
+      "COP1013_NAME",
+      "COP1013_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1013",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1014": {
+    "textKeys": [
+      "COP1014_NAME",
+      "COP1014_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1014",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1015": {
+    "textKeys": [
+      "COP1015_NAME",
+      "COP1015_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1015",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1016": {
+    "textKeys": [
+      "COP1016_NAME",
+      "COP1016_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1016",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1017": {
+    "textKeys": [
+      "COP1017_NAME",
+      "COP1017_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1017",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1018": {
+    "textKeys": [
+      "COP1018_NAME",
+      "COP1018_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1018",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1019": {
+    "textKeys": [
+      "COP1019_NAME",
+      "COP1019_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1019",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1020": {
+    "textKeys": [
+      "COP1020_NAME",
+      "COP1020_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1020",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1021": {
+    "textKeys": [
+      "COP1021_NAME",
+      "COP1021_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1021",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1022": {
+    "textKeys": [
+      "COP1022_NAME",
+      "COP1022_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1022",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1023": {
+    "textKeys": [
+      "COP1023_NAME",
+      "COP1023_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1023",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1024": {
+    "textKeys": [
+      "COP1024_NAME",
+      "COP1024_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1024",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1025": {
+    "textKeys": [
+      "COP1025_NAME",
+      "COP1025_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1025",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1026": {
+    "textKeys": [
+      "COP1026_NAME",
+      "COP1026_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1026",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1027": {
+    "textKeys": [
+      "COP1027_NAME",
+      "COP1027_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1027",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1028": {
+    "textKeys": [
+      "COP1028_NAME",
+      "COP1028_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1028",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1029": {
+    "textKeys": [
+      "COP1029_NAME",
+      "COP1029_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1029",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1030": {
+    "textKeys": [
+      "COP1030_NAME",
+      "COP1030_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1030",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1031": {
+    "textKeys": [
+      "COP1031_NAME",
+      "COP1031_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1031",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1032": {
+    "textKeys": [
+      "COP1032_NAME",
+      "COP1032_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1032",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1033": {
+    "textKeys": [
+      "COP1033_NAME",
+      "COP1033_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1033",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1034": {
+    "textKeys": [
+      "COP1034_NAME",
+      "COP1034_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1034",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1035": {
+    "textKeys": [
+      "COP1035_NAME",
+      "COP1035_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1035",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1036": {
+    "textKeys": [
+      "COP1036_NAME",
+      "COP1036_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1036",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1037": {
+    "textKeys": [
+      "COP1037_NAME",
+      "COP1037_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1037",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1038": {
+    "textKeys": [
+      "COP1038_NAME",
+      "COP1038_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1038",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1039": {
+    "textKeys": [
+      "COP1039_NAME",
+      "COP1039_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1039",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1040": {
+    "textKeys": [
+      "COP1040_NAME",
+      "COP1040_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1040",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1041": {
+    "textKeys": [
+      "COP1041_NAME",
+      "COP1041_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1041",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1042": {
+    "textKeys": [
+      "COP1042_NAME",
+      "COP1042_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1042",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1043": {
+    "textKeys": [
+      "COP1043_NAME",
+      "COP1043_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1043",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1044": {
+    "textKeys": [
+      "COP1044_NAME",
+      "COP1044_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1044",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1045": {
+    "textKeys": [
+      "COP1045_NAME",
+      "COP1045_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1045",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1046": {
+    "textKeys": [
+      "COP1046_NAME",
+      "COP1046_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1046",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1047": {
+    "textKeys": [
+      "COP1047_NAME",
+      "COP1047_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1047",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1048": {
+    "textKeys": [
+      "COP1048_NAME",
+      "COP1048_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1048",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1049": {
+    "textKeys": [
+      "COP1049_NAME",
+      "COP1049_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1049",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1050": {
+    "textKeys": [
+      "COP1050_NAME",
+      "COP1050_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1050",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1051": {
+    "textKeys": [
+      "COP1051_NAME",
+      "COP1051_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1051",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1052": {
+    "textKeys": [
+      "COP1052_NAME",
+      "COP1052_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1052",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1053": {
+    "textKeys": [
+      "COP1053_NAME",
+      "COP1053_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1053",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1054": {
+    "textKeys": [
+      "COP1054_NAME",
+      "COP1054_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1054",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1055": {
+    "textKeys": [
+      "COP1055_NAME",
+      "COP1055_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1055",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1056": {
+    "textKeys": [
+      "COP1056_NAME",
+      "COP1056_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1056",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1057": {
+    "textKeys": [
+      "COP1057_NAME",
+      "COP1057_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1057",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1058": {
+    "textKeys": [
+      "COP1058_NAME",
+      "COP1058_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1058",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1059": {
+    "textKeys": [
+      "COP1059_NAME",
+      "COP1059_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1059",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1060": {
+    "textKeys": [
+      "COP1060_NAME",
+      "COP1060_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1060",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1061": {
+    "textKeys": [
+      "COP1061_NAME",
+      "COP1061_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1061",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1062": {
+    "textKeys": [
+      "COP1062_NAME",
+      "COP1062_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1062",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "cop1063": {
+    "textKeys": [
+      "COP1063_NAME",
+      "COP1063_SURNAME"
+    ],
+    "database": "EmployeeDatabase",
+    "pathId": 39265,
+    "recordId": "COP1063",
+    "field": "Gender",
+    "value": 0,
+    "enum": "GenderTypes: Male=0; Female=1",
+    "pronouns": "No individual pronoun claim made; investigate runtime gendered templates separately."
+  },
+  "emma": [
+    "SCENE1252_TEXT",
+    "SCENE1574_TEXT"
+  ],
+  "martin-stett": [
+    "SCENE1429_TEXT",
+    "DeputyServicesTutorial1"
+  ],
+  "ethan-palmer": [
+    "SCENE0829_TEXT",
+    "SCENE0850_TEXT"
+  ],
+  "kruchinsky": [
+    "SCENE0621_TEXT",
+    "SCENE0628_TEXT"
+  ],
+  "steve": [
+    "SCENE0138_TEXT",
+    "SCENE0145_TEXT"
+  ],
+  "sand-driver": [
+    "SCENE0352_TEXT",
+    "SCENE0357_TEXT",
+    "SCENE0363_TEXT"
+  ],
+  "waitress-scene": [
+    "SCENE0728_TEXT",
+    "SCENE0732_TEXT",
+    "SCENE0733_TEXT"
+  ],
+  "agent-avrahami": [
+    "SCENE0820_TEXT",
+    "SCENE0825_TEXT"
+  ],
+  "agent-roberts": [
+    "SCENE0820_TEXT",
+    "SCENE0822_TEXT",
+    "SCENE0825_TEXT"
+  ],
+  "hospital-nurse": [
+    "SCENE1399_TEXT",
+    "SCENE1401_TEXT"
+  ],
+  "news-anchor": [
+    "SCENE1441_TEXT"
+  ],
+  "security-officer": [
+    "SCENE1537_TEXT"
+  ],
+  "maitre": [
+    "SCENE1658_TEXT",
+    "SCENE1660_TEXT"
+  ],
+  "original-dentist": [
+    "SCENE1127_TEXT",
+    "SCENE1128_TEXT"
+  ],
+  "jordan-dawson": [
+    "SerialKillerDescription",
+    "SerialKillerWitnessText4",
+    "SCENE1135_TEXT",
+    "SCENE1136_TEXT",
+    "SCENE1144_TEXT"
+  ],
+  "ron-atticus": [
+    "AtticusBoss",
+    "AtticusCorp"
+  ],
+  "bishop-of-freeburg": [
+    "ChurchBishopName",
+    "ChurchServiceBlessDescription",
+    "CHURCH0003_TEXT"
+  ],
+  "avi-carlos": [
+    "LabourUnionChiefName",
+    "LabourUnion"
+  ],
+  "atticus-corp": [
+    "AtticusCorp",
+    "AtticusServiceOfficerSlotDescription",
+    "AtticusServiceSafeFiringDescription"
+  ],
+  "labor-union": [
+    "LabourUnion",
+    "LabourUnionServicePoliticalViewsDescription"
+  ],
+  "church-institution": [
+    "Church",
+    "ChurchBishopName",
+    "ChurchServiceBlessDescription"
+  ],
+  "church-thirteenth-coming": [
+    "CLIMAX0013_DESC",
+    "CRIME0398_DESC"
+  ],
+  "copcake": [
+    "SCENE0486_TEXT",
+    "SCENE0748_TEXT",
+    "SCENE1325_TEXT"
+  ],
+  "jackass-comic": [
+    "JackassMesage"
+  ],
+  "super-magdalene": [
+    "SIDE0003_TEXT"
+  ],
+  "hell-fighter": [
+    "SIDE0003_RESULT"
+  ],
+  "golden-beast-hunt": [
+    "SIDE0005_TEXT"
+  ],
+  "justice-for-all": [
+    "SIDE0021_TEXT",
+    "SIDE0022_TEXT"
+  ],
+  "sexy-uniform": [
+    "SIDE0026_TEXT"
+  ],
+  "genaro-crespo": [
+    "SIDE0015_RESULT"
+  ],
+  "manuel-torreblanca": [
+    "SIDE0023_TEXT"
+  ],
+  "ebisawa-sukeyasu": [
+    "SIDE0029_TEXT",
+    "SIDE0029_RESULT"
+  ],
+  "emeraldwalls": [
+    "CLIMAX0015_DESC",
+    "CLIMAX0016_DESC",
+    "CLIMAX0016_INFO"
+  ],
+  "view-wizards": [
+    "CLIMAX1009_DESC"
+  ],
+  "jesus-got-your-back": [
+    "INVEST0052_CLUE3",
+    "INVEST0052_CLUE5"
+  ],
+  "deprazikaps": [
+    "INVEST0008_CLUE5"
+  ],
+  "side0001": [
+    "SIDE0001_NAME",
+    "SIDE0001_TEXT"
+  ],
+  "side0002": [
+    "SIDE0002_NAME",
+    "SIDE0002_TEXT"
+  ],
+  "side0003": [
+    "SIDE0003_NAME",
+    "SIDE0003_TEXT"
+  ],
+  "side0004": [
+    "SIDE0004_NAME",
+    "SIDE0004_TEXT"
+  ],
+  "side0005": [
+    "SIDE0005_NAME",
+    "SIDE0005_TEXT",
+    "SIDE0005_RESULT"
+  ],
+  "side0006": [
+    "SIDE0006_NAME",
+    "SIDE0006_TEXT",
+    "SIDE0006_RESULT",
+    "INVEST0013_WITNESS4",
+    "INVEST0013_CLUE4"
+  ],
+  "side0007": [
+    "SIDE0007_NAME",
+    "SIDE0007_TEXT"
+  ],
+  "side0008": [
+    "SIDE0008_NAME",
+    "SIDE0008_TEXT"
+  ],
+  "side0009": [
+    "SIDE0009_NAME",
+    "SIDE0009_TEXT",
+    "SIDE0009_RESULT"
+  ],
+  "side0010": [
+    "SIDE0010_NAME",
+    "SIDE0010_TEXT"
+  ],
+  "side0011": [
+    "SIDE0011_NAME",
+    "SIDE0011_TEXT"
+  ],
+  "side0012": [
+    "SIDE0012_NAME",
+    "SIDE0012_TEXT"
+  ],
+  "side0013": [
+    "SIDE0013_NAME",
+    "SIDE0013_TEXT"
+  ],
+  "side0014": [
+    "SIDE0014_NAME",
+    "SIDE0014_TEXT"
+  ],
+  "side0015": [
+    "SIDE0015_NAME",
+    "SIDE0015_TEXT",
+    "SIDE0015_RESULT"
+  ],
+  "side0017": [
+    "SIDE0017_NAME",
+    "SIDE0017_TEXT"
+  ],
+  "side0018": [
+    "SIDE0018_NAME",
+    "SIDE0018_TEXT"
+  ],
+  "side0019": [
+    "SIDE0019_NAME",
+    "SIDE0019_TEXT"
+  ],
+  "side0020": [
+    "SIDE0020_NAME",
+    "SIDE0020_TEXT"
+  ],
+  "side0021": [
+    "SIDE0021_NAME",
+    "SIDE0021_TEXT"
+  ],
+  "side0023": [
+    "SIDE0023_NAME",
+    "SIDE0023_TEXT"
+  ],
+  "side0024": [
+    "SIDE0024_NAME",
+    "SIDE0024_TEXT"
+  ],
+  "side0025": [
+    "SIDE0025_NAME",
+    "SIDE0025_TEXT",
+    "SIDE0028_RESULT",
+    "SandboxShootingSender",
+    "SandboxShootingMessage"
+  ],
+  "side0026": [
+    "SIDE0026_NAME",
+    "SIDE0026_TEXT"
+  ],
+  "side0027": [
+    "SIDE0027_NAME",
+    "SIDE0027_TEXT"
+  ],
+  "side0029": [
+    "SIDE0029_NAME",
+    "SIDE0029_TEXT"
+  ],
+  "side0030": [
+    "SIDE0030_NAME",
+    "SIDE0030_TEXT"
+  ],
+  "side0031": [
+    "SIDE0031_NAME",
+    "SIDE0031_TEXT"
+  ],
+  "side0032": [
+    "SIDE0032_NAME",
+    "SIDE0032_TEXT"
+  ],
+  "climax0001": [
+    "CLIMAX0001_NAME",
+    "CLIMAX0001_INFO"
+  ],
+  "climax0002": [
+    "CLIMAX0002_NAME",
+    "CLIMAX0002_INFO"
+  ],
+  "climax0003": [
+    "CLIMAX0003_NAME",
+    "CLIMAX0003_INFO"
+  ],
+  "climax0004": [
+    "CLIMAX0004_NAME",
+    "CLIMAX0004_INFO"
+  ],
+  "climax0005": [
+    "CLIMAX0005_NAME",
+    "CLIMAX0005_INFO"
+  ],
+  "climax0006": [
+    "CLIMAX0006_NAME",
+    "CLIMAX0006_INFO",
+    "CLIMAX0004_INFO"
+  ],
+  "climax0007": [
+    "CLIMAX0007_NAME",
+    "CLIMAX0007_INFO"
+  ],
+  "climax0008": [
+    "CLIMAX0008_NAME",
+    "CLIMAX0008_INFO"
+  ],
+  "climax0009": [
+    "CLIMAX0009_NAME",
+    "CLIMAX0009_INFO"
+  ],
+  "climax0010": [
+    "CLIMAX0010_NAME",
+    "CLIMAX0010_INFO"
+  ],
+  "climax0011": [
+    "CLIMAX0011_NAME",
+    "CLIMAX0011_INFO"
+  ],
+  "climax0012": [
+    "CLIMAX0012_NAME",
+    "CLIMAX0012_INFO"
+  ],
+  "climax0013": [
+    "CLIMAX0013_NAME",
+    "CLIMAX0013_INFO"
+  ],
+  "climax0014": [
+    "CLIMAX0014_NAME",
+    "CLIMAX0014_INFO"
+  ],
+  "climax0015": [
+    "CLIMAX0015_NAME",
+    "CLIMAX0015_INFO",
+    "CLIMAX0016_INFO"
+  ],
+  "climax0016": [
+    "CLIMAX0016_NAME",
+    "CLIMAX0016_INFO"
+  ],
+  "climax0017": [
+    "CLIMAX0017_NAME",
+    "CLIMAX0017_INFO"
+  ],
+  "climax1001": [
+    "CLIMAX1001_NAME",
+    "CLIMAX1001_INFO"
+  ],
+  "climax1002": [
+    "CLIMAX1002_NAME",
+    "CLIMAX1002_INFO"
+  ],
+  "climax1003": [
+    "CLIMAX1003_NAME",
+    "CLIMAX1003_INFO"
+  ],
+  "climax1004": [
+    "CLIMAX1004_NAME",
+    "CLIMAX1004_INFO",
+    "CLIMAX1009_INFO"
+  ],
+  "climax1005": [
+    "CLIMAX1005_NAME",
+    "CLIMAX1005_INFO"
+  ],
+  "climax1006": [
+    "CLIMAX1006_NAME",
+    "CLIMAX1006_INFO",
+    "CLIMAX1006_DESC"
+  ],
+  "climax1007": [
+    "CLIMAX1007_NAME",
+    "CLIMAX1007_INFO"
+  ],
+  "climax1008": [
+    "CLIMAX1008_NAME",
+    "CLIMAX1008_INFO"
+  ],
+  "climax1009": [
+    "CLIMAX1009_NAME",
+    "CLIMAX1009_INFO"
+  ],
+  "climax1010": [
+    "CLIMAX1010_NAME",
+    "CLIMAX1010_INFO"
+  ],
+  "climax1011": [
+    "CLIMAX1011_NAME",
+    "CLIMAX1011_INFO"
+  ],
+  "climax1012": [
+    "CLIMAX1012_NAME",
+    "CLIMAX1012_INFO",
+    "CLIMAX1012_DESC"
+  ],
+  "climax1013": [
+    "CLIMAX1013_NAME",
+    "CLIMAX1013_INFO",
+    "CLIMAX1013_DESC"
+  ],
+  "climax1014": [
+    "CLIMAX1014_NAME",
+    "CLIMAX1014_INFO"
+  ],
+  "climax1015": [
+    "CLIMAX1015_NAME",
+    "CLIMAX1015_INFO"
+  ],
+  "climax1016": [
+    "CLIMAX1016_NAME",
+    "CLIMAX1016_INFO"
+  ],
+  "invest0001-witness1": [
+    "INVEST0001_WITNESS1",
+    "INVEST0001_CLUE1"
+  ],
+  "invest0001-witness2": [
+    "INVEST0001_WITNESS2",
+    "INVEST0001_CLUE2"
+  ],
+  "invest0001-witness3": [
+    "INVEST0001_WITNESS3",
+    "INVEST0001_CLUE3"
+  ],
+  "invest0001-witness4": [
+    "INVEST0001_WITNESS4",
+    "INVEST0001_CLUE4"
+  ],
+  "invest0001-witness5": [
+    "INVEST0001_WITNESS5",
+    "INVEST0001_CLUE5"
+  ],
+  "invest0002-witness1": [
+    "INVEST0002_WITNESS1",
+    "INVEST0002_CLUE1"
+  ],
+  "invest0002-witness2": [
+    "INVEST0002_WITNESS2",
+    "INVEST0002_CLUE2"
+  ],
+  "invest0002-witness3": [
+    "INVEST0002_WITNESS3",
+    "INVEST0002_CLUE3"
+  ],
+  "invest0002-witness4": [
+    "INVEST0002_WITNESS4",
+    "INVEST0002_CLUE4"
+  ],
+  "invest0002-witness5": [
+    "INVEST0002_WITNESS5",
+    "INVEST0002_CLUE5"
+  ],
+  "invest0003-witness1": [
+    "INVEST0003_WITNESS1",
+    "INVEST0003_CLUE1"
+  ],
+  "invest0003-witness2": [
+    "INVEST0003_WITNESS2",
+    "INVEST0003_CLUE2"
+  ],
+  "invest0003-witness3": [
+    "INVEST0003_WITNESS3",
+    "INVEST0003_CLUE3"
+  ],
+  "invest0003-witness4": [
+    "INVEST0003_WITNESS4",
+    "INVEST0003_CLUE4"
+  ],
+  "invest0003-witness5": [
+    "INVEST0003_WITNESS5",
+    "INVEST0003_CLUE5"
+  ],
+  "invest0004-witness1": [
+    "INVEST0004_WITNESS1",
+    "INVEST0004_CLUE1"
+  ],
+  "invest0004-witness2": [
+    "INVEST0004_WITNESS2",
+    "INVEST0004_CLUE2"
+  ],
+  "invest0004-witness3": [
+    "INVEST0004_WITNESS3",
+    "INVEST0004_CLUE3"
+  ],
+  "invest0004-witness4": [
+    "INVEST0004_WITNESS4",
+    "INVEST0004_CLUE4"
+  ],
+  "invest0005-witness1": [
+    "INVEST0005_WITNESS1",
+    "INVEST0005_CLUE1"
+  ],
+  "invest0005-witness2": [
+    "INVEST0005_WITNESS2",
+    "INVEST0005_CLUE2"
+  ],
+  "invest0005-witness3": [
+    "INVEST0005_WITNESS3",
+    "INVEST0005_CLUE3"
+  ],
+  "invest0005-witness4": [
+    "INVEST0005_WITNESS4",
+    "INVEST0005_CLUE4"
+  ],
+  "invest0005-witness5": [
+    "INVEST0005_WITNESS5",
+    "INVEST0005_CLUE5"
+  ],
+  "invest0008-witness1": [
+    "INVEST0008_WITNESS1",
+    "INVEST0008_CLUE1",
+    "INVEST0008_CLUE3"
+  ],
+  "invest0008-witness2": [
+    "INVEST0008_WITNESS2",
+    "INVEST0008_CLUE2"
+  ],
+  "invest0008-witness3": [
+    "INVEST0008_WITNESS3",
+    "INVEST0008_CLUE3"
+  ],
+  "invest0008-witness4": [
+    "INVEST0008_WITNESS4",
+    "INVEST0008_CLUE4"
+  ],
+  "invest0008-witness5": [
+    "INVEST0008_WITNESS5",
+    "INVEST0008_CLUE5"
+  ],
+  "invest0009-witness1": [
+    "INVEST0009_WITNESS1",
+    "INVEST0009_CLUE1"
+  ],
+  "invest0009-witness2": [
+    "INVEST0009_WITNESS2",
+    "INVEST0009_CLUE2",
+    "INVEST0009_CLUE3",
+    "INVEST0009_LOCATIONDESC1"
+  ],
+  "invest0009-witness3": [
+    "INVEST0009_WITNESS3",
+    "INVEST0009_CLUE3",
+    "INVEST0009_CLUE2"
+  ],
+  "invest0009-witness4": [
+    "INVEST0009_WITNESS4",
+    "INVEST0009_CLUE4"
+  ],
+  "invest0010-witness2": [
+    "INVEST0010_WITNESS2",
+    "INVEST0010_CLUE2"
+  ],
+  "invest0010-witness3": [
+    "INVEST0010_WITNESS3",
+    "INVEST0010_CLUE3"
+  ],
+  "invest0010-witness4": [
+    "INVEST0010_WITNESS4",
+    "INVEST0010_CLUE4"
+  ],
+  "invest0011-witness1": [
+    "INVEST0011_WITNESS1",
+    "INVEST0011_CLUE1"
+  ],
+  "invest0011-witness3": [
+    "INVEST0011_WITNESS3",
+    "INVEST0011_CLUE3"
+  ],
+  "invest0012-witness1": [
+    "INVEST0012_WITNESS1",
+    "INVEST0012_CLUE1"
+  ],
+  "invest0012-witness2": [
+    "INVEST0012_WITNESS2",
+    "INVEST0012_CLUE2"
+  ],
+  "invest0012-witness3": [
+    "INVEST0012_WITNESS3",
+    "INVEST0012_CLUE3"
+  ],
+  "invest0013-witness1": [
+    "INVEST0013_WITNESS1",
+    "INVEST0013_CLUE1",
+    "INVEST0013_CLUE1"
+  ],
+  "invest0013-witness5": [
+    "INVEST0013_WITNESS5",
+    "INVEST0013_CLUE5"
+  ],
+  "invest0014-witness1": [
+    "INVEST0014_WITNESS1",
+    "INVEST0014_CLUE1",
+    "INVEST0014_CLUE2"
+  ],
+  "invest0014-witness2": [
+    "INVEST0014_WITNESS2",
+    "INVEST0014_CLUE2",
+    "INVEST0014_CLUE3"
+  ],
+  "invest0014-witness3": [
+    "INVEST0014_WITNESS3",
+    "INVEST0014_CLUE3",
+    "INVEST0014_CLUE2"
+  ],
+  "invest0014-witness5": [
+    "INVEST0014_WITNESS5",
+    "INVEST0014_CLUE5"
+  ],
+  "invest0015-witness3": [
+    "INVEST0015_WITNESS3",
+    "INVEST0015_CLUE3"
+  ],
+  "invest0015-witness5": [
+    "INVEST0015_WITNESS5",
+    "INVEST0015_CLUE5",
+    "INVEST0015_CLUE3",
+    "INVEST0015_LOCATIONDESC1"
+  ],
+  "invest0016-witness1": [
+    "INVEST0016_WITNESS1",
+    "INVEST0016_CLUE1"
+  ],
+  "invest0016-witness3": [
+    "INVEST0016_WITNESS3",
+    "INVEST0016_CLUE3",
+    "INVEST0016_CLUE4"
+  ],
+  "invest0016-witness4": [
+    "INVEST0016_WITNESS4",
+    "INVEST0016_CLUE4"
+  ],
+  "invest0017-witness5": [
+    "INVEST0017_WITNESS5",
+    "INVEST0017_CLUE5"
+  ],
+  "invest0019-witness1": [
+    "INVEST0019_WITNESS1",
+    "INVEST0019_CLUE1"
+  ],
+  "invest0019-witness3": [
+    "INVEST0019_WITNESS3",
+    "INVEST0019_CLUE3"
+  ],
+  "invest0019-witness5": [
+    "INVEST0019_WITNESS5",
+    "INVEST0019_CLUE5"
+  ],
+  "invest0021-witness1": [
+    "INVEST0021_WITNESS1",
+    "INVEST0021_CLUE1"
+  ],
+  "invest0021-witness4": [
+    "INVEST0021_WITNESS4",
+    "INVEST0021_CLUE4"
+  ],
+  "invest0021-witness5": [
+    "INVEST0021_WITNESS5",
+    "INVEST0021_CLUE5"
+  ],
+  "invest0024-witness2": [
+    "INVEST0024_WITNESS2",
+    "INVEST0024_CLUE2"
+  ],
+  "invest0024-witness3": [
+    "INVEST0024_WITNESS3",
+    "INVEST0024_CLUE3"
+  ],
+  "invest0024-witness4": [
+    "INVEST0024_WITNESS4",
+    "INVEST0024_CLUE4"
+  ],
+  "invest0024-witness5": [
+    "INVEST0024_WITNESS5",
+    "INVEST0024_CLUE5"
+  ],
+  "invest0025-witness2": [
+    "INVEST0025_WITNESS2",
+    "INVEST0025_CLUE2"
+  ],
+  "invest0025-witness3": [
+    "INVEST0025_WITNESS3",
+    "INVEST0025_CLUE3"
+  ],
+  "invest0025-witness4": [
+    "INVEST0025_WITNESS4",
+    "INVEST0025_CLUE4"
+  ],
+  "invest0025-witness5": [
+    "INVEST0025_WITNESS5",
+    "INVEST0025_CLUE5"
+  ],
+  "invest0026-witness1": [
+    "INVEST0026_WITNESS1",
+    "INVEST0026_CLUE1"
+  ],
+  "invest0026-witness2": [
+    "INVEST0026_WITNESS2",
+    "INVEST0026_CLUE2"
+  ],
+  "invest0026-witness5": [
+    "INVEST0026_WITNESS5",
+    "INVEST0026_CLUE5"
+  ],
+  "invest0030-witness2": [
+    "INVEST0030_WITNESS2",
+    "INVEST0030_CLUE2"
+  ],
+  "invest0030-witness5": [
+    "INVEST0030_WITNESS5",
+    "INVEST0030_CLUE5"
+  ],
+  "invest0037-witness1": [
+    "INVEST0037_WITNESS1",
+    "INVEST0037_CLUE1"
+  ],
+  "invest0037-witness2": [
+    "INVEST0037_WITNESS2",
+    "INVEST0037_CLUE2",
+    "INVEST0037_CLUE1"
+  ],
+  "invest0037-witness5": [
+    "INVEST0037_WITNESS5",
+    "INVEST0037_CLUE5"
+  ],
+  "invest0041-witness1": [
+    "INVEST0041_WITNESS1",
+    "INVEST0041_CLUE1",
+    "INVEST0041_CLUE2"
+  ],
+  "invest0041-witness2": [
+    "INVEST0041_WITNESS2",
+    "INVEST0041_CLUE2",
+    "INVEST0041_CLUE1"
+  ],
+  "invest0041-witness3": [
+    "INVEST0041_WITNESS3",
+    "INVEST0041_CLUE3",
+    "INVEST0041_CLUE1"
+  ],
+  "invest0042-witness1": [
+    "INVEST0042_WITNESS1",
+    "INVEST0042_CLUE1"
+  ],
+  "invest0046-witness1": [
+    "INVEST0046_WITNESS1",
+    "INVEST0046_CLUE1"
+  ],
+  "invest0046-witness2": [
+    "INVEST0046_WITNESS2",
+    "INVEST0046_CLUE2",
+    "INVEST0046_CLUE3"
+  ],
+  "invest0046-witness3": [
+    "INVEST0046_WITNESS3",
+    "INVEST0046_CLUE3"
+  ],
+  "invest0049-witness2": [
+    "INVEST0049_WITNESS2",
+    "INVEST0049_CLUE2"
+  ],
+  "invest0052-witness1": [
+    "INVEST0052_WITNESS1",
+    "INVEST0052_CLUE1",
+    "INVEST0052_CLUE3",
+    "INVEST0052_CLUE5"
+  ],
+  "invest0052-witness2": [
+    "INVEST0052_WITNESS2",
+    "INVEST0052_CLUE2"
+  ],
+  "invest0052-witness3": [
+    "INVEST0052_WITNESS3",
+    "INVEST0052_CLUE3"
+  ],
+  "invest0052-witness4": [
+    "INVEST0052_WITNESS4",
+    "INVEST0052_CLUE4",
+    "INVEST0052_CLUE4"
+  ],
+  "invest0052-witness5": [
+    "INVEST0052_WITNESS5",
+    "INVEST0052_CLUE5"
+  ],
+  "invest0055-witness1": [
+    "INVEST0055_WITNESS1",
+    "INVEST0055_CLUE1",
+    "INVEST0055_CLUE2"
+  ],
+  "invest0058-witness1": [
+    "INVEST0058_WITNESS1",
+    "INVEST0058_CLUE1",
+    "INVEST0058_CLUE3",
+    "INVEST0058_CLUE2"
+  ],
+  "invest0058-witness2": [
+    "INVEST0058_WITNESS2",
+    "INVEST0058_CLUE2"
+  ],
+  "invest0058-witness3": [
+    "INVEST0058_WITNESS3",
+    "INVEST0058_CLUE3"
+  ],
+  "gang0001-member1": [
+    "GANG0001_MEMBER1",
+    "INVEST0007_CLUE3"
+  ],
+  "gang0001-member2": [
+    "GANG0001_MEMBER2",
+    "INVEST0006_CLUE1"
+  ],
+  "gang0001-member3": [
+    "GANG0001_MEMBER3",
+    "INVEST0005_LOCATIONDESC1"
+  ],
+  "gang0002-member1": [
+    "GANG0002_MEMBER1",
+    "INVEST0022_CLUE5"
+  ],
+  "gang0002-member2": [
+    "GANG0002_MEMBER2",
+    "INVEST0022_CLUE1",
+    "INVEST0022_CLUE5"
+  ],
+  "gang0002-member3": [
+    "GANG0002_MEMBER3",
+    "INVEST0021_LOCATIONDESC1"
+  ],
+  "gang0003-member1": [
+    "GANG0003_MEMBER1",
+    "INVEST0029_CLUE1"
+  ],
+  "gang0003-member2": [
+    "GANG0003_MEMBER2",
+    "INVEST0028_CLUE1"
+  ],
+  "gang0003-member3": [
+    "GANG0003_MEMBER3",
+    "INVEST0027_CLUE1"
+  ],
+  "gang0003-member4": [
+    "GANG0003_MEMBER4",
+    "INVEST0026_LOCATIONDESC2"
+  ],
+  "gang0004-member1": [
+    "GANG0004_MEMBER1",
+    "INVEST0032_CLUE1"
+  ],
+  "gang0004-member2": [
+    "GANG0004_MEMBER2",
+    "INVEST0031_LOCATIONDESC1"
+  ],
+  "gang0004-member3": [
+    "GANG0004_MEMBER3",
+    "INVEST0030_LOCATIONDESC1",
+    "INVEST0030_CLUE1"
+  ],
+  "gang0005-member2": [
+    "GANG0005_MEMBER2",
+    "INVEST0019_LOCATIONDESC1"
+  ],
+  "gang0005-member3": [
+    "GANG0005_MEMBER3",
+    "INVEST0018_DESC"
+  ],
+  "gang0005-member4": [
+    "GANG0005_MEMBER4",
+    "INVEST0017_LOCATIONDESC1"
+  ],
+  "gang0005-member5": [
+    "GANG0005_MEMBER5",
+    "INVEST0013_LOCATIONDESC1",
+    "GANG0005_MEDICAL",
+    "GANG0005_ADDITIONAL",
+    "INTERQ0041_ANSWER",
+    "INTERQ0049_ANSWER"
+  ],
+  "gang0006-member2": [
+    "GANG0006_MEMBER2",
+    "INVEST0035_CLUE1"
+  ],
+  "gang0006-member3": [
+    "GANG0006_MEMBER3",
+    "INVEST0034_CLUE1"
+  ],
+  "gang0006-member4": [
+    "GANG0006_MEMBER4",
+    "INVEST0033_CLUE1"
+  ],
+  "gang0006-member5": [
+    "GANG0006_MEMBER5",
+    "INVEST0011_LOCATIONDESC1"
+  ],
+  "gang0007-member1": [
+    "GANG0007_MEMBER1",
+    "INVEST0040_CLUE1"
+  ],
+  "gang0007-member2": [
+    "GANG0007_MEMBER2",
+    "INVEST0039_CLUE1"
+  ],
+  "gang0007-member3": [
+    "GANG0007_MEMBER3",
+    "INVEST0038_CLUE1"
+  ],
+  "gang0007-member4": [
+    "GANG0007_MEMBER4",
+    "INVEST0037_LOCATIONDESC1"
+  ],
+  "gang0008-member1": [
+    "GANG0008_MEMBER1",
+    "INVEST0044_CLUE3"
+  ],
+  "gang0008-member2": [
+    "GANG0008_MEMBER2",
+    "INVEST0043_DESC",
+    "INVEST0043_CLUE3"
+  ],
+  "gang0008-member3": [
+    "GANG0008_MEMBER3",
+    "INVEST0042_LOCATIONDESC1"
+  ],
+  "gang0009-member1": [
+    "GANG0009_MEMBER1",
+    "INVEST0048_CLUE1"
+  ],
+  "gang0009-member2": [
+    "GANG0009_MEMBER2",
+    "INVEST0047_CLUE4"
+  ],
+  "gang0009-member3": [
+    "GANG0009_MEMBER3",
+    "INVEST0046_LOCATIONDESC1"
+  ],
+  "gang0010-member1": [
+    "GANG0010_MEMBER1",
+    "INVEST0051_CLUE1"
+  ],
+  "gang0010-member2": [
+    "GANG0010_MEMBER2",
+    "INVEST0050_CLUE1"
+  ],
+  "gang0010-member3": [
+    "GANG0010_MEMBER3",
+    "INVEST0049_LOCATIONDESC1"
+  ],
+  "gang0011-member1": [
+    "GANG0011_MEMBER1",
+    "INVEST0053_CLUE1"
+  ],
+  "gang0011-member2": [
+    "GANG0011_MEMBER2",
+    "INVEST0053_DESC"
+  ],
+  "gang0011-member3": [
+    "GANG0011_MEMBER3",
+    "INVEST0052_LOCATIONDESC1"
+  ],
+  "gang0012-member1": [
+    "GANG0012_MEMBER1",
+    "INVEST0057_CLUE1"
+  ],
+  "gang0012-member2": [
+    "GANG0012_MEMBER2",
+    "INVEST0056_CLUE1"
+  ],
+  "gang0012-member3": [
+    "GANG0012_MEMBER3",
+    "INVEST0055_LOCATIONDESC1"
+  ],
+  "gang0013-member1": [
+    "GANG0013_MEMBER1",
+    "INVEST0060_CLUE1"
+  ],
+  "gang0013-member2": [
+    "GANG0013_MEMBER2",
+    "INVEST0059_CLUE1"
+  ],
+  "gang0013-member3": [
+    "GANG0013_MEMBER3",
+    "INVEST0058_LOCATIONDESC1"
+  ],
+  "invest0014-witness4": [
+    "INVEST0014_WITNESS4",
+    "INVEST0014_CLUE4"
+  ],
+  "invest0015-witness1": [
+    "INVEST0015_WITNESS1",
+    "INVEST0015_CLUE1",
+    "INVEST0015_CLUE3",
+    "INVEST0015_CLUE4",
+    "INVEST0015_LOCATIONDESC1"
+  ],
+  "invest0030-witness1": [
+    "INVEST0030_WITNESS1",
+    "INVEST0030_CLUE1",
+    "INVEST0030_DESC",
+    "INVEST0030_CLUE2",
+    "INVEST0030_CLUE5"
+  ],
+  "invest0010-witness5": [
+    "INVEST0010_WITNESS5",
+    "INVEST0010_CLUE5"
+  ],
+  "invest0011-witness2": [
+    "INVEST0011_WITNESS2",
+    "INVEST0011_CLUE2"
+  ],
+  "invest0013-witness2": [
+    "INVEST0013_WITNESS2",
+    "INVEST0013_CLUE2"
+  ],
+  "invest0015-witness2": [
+    "INVEST0015_WITNESS2",
+    "INVEST0015_CLUE2",
+    "INVEST0015_DESC"
+  ],
+  "invest0015-witness4": [
+    "INVEST0015_WITNESS4",
+    "INVEST0015_CLUE4",
+    "INVEST0015_DESC"
+  ],
+  "invest0017-witness1": [
+    "INVEST0017_WITNESS1",
+    "INVEST0017_CLUE1"
+  ],
+  "invest0017-witness2": [
+    "INVEST0017_WITNESS2",
+    "INVEST0017_CLUE2"
+  ],
+  "invest0017-witness3": [
+    "INVEST0017_WITNESS3",
+    "INVEST0017_CLUE3"
+  ],
+  "invest0019-witness2": [
+    "INVEST0019_WITNESS2",
+    "INVEST0019_CLUE2"
+  ],
+  "invest0021-witness2": [
+    "INVEST0021_WITNESS2",
+    "INVEST0021_CLUE2"
+  ],
+  "invest0025-witness1": [
+    "INVEST0025_WITNESS1",
+    "INVEST0025_CLUE1"
+  ],
+  "invest0030-witness3": [
+    "INVEST0030_WITNESS3",
+    "INVEST0030_CLUE3",
+    "INVEST0030_DESC"
+  ],
+  "invest0037-witness3": [
+    "INVEST0037_WITNESS3",
+    "INVEST0037_CLUE3",
+    "INVEST0037_CLUE1",
+    "INVEST0037_CLUE2"
+  ],
+  "invest0038-witness3": [
+    "INVEST0038_WITNESS3",
+    "INVEST0038_CLUE3",
+    "INVEST0038_CLUE2"
+  ],
+  "invest0040-witness4": [
+    "INVEST0040_WITNESS4",
+    "INVEST0040_CLUE4"
+  ],
+  "invest0041-witness4": [
+    "INVEST0041_WITNESS4",
+    "INVEST0041_CLUE4",
+    "INVEST0041_CLUE1",
+    "INVEST0041_CLUE2"
+  ],
+  "invest0042-witness3": [
+    "INVEST0042_WITNESS3",
+    "INVEST0042_CLUE3",
+    "INVEST0042_CLUE1"
+  ],
+  "invest0050-witness3": [
+    "INVEST0050_WITNESS3",
+    "INVEST0050_CLUE3"
+  ],
+  "invest0055-witness2": [
+    "INVEST0055_WITNESS2",
+    "INVEST0055_CLUE2",
+    "INVEST0055_CLUE1"
+  ],
+  "inface001-messenger": [
+    "INFACE001_TEXT"
+  ],
+  "chef-mastroianni": [
+    "INFACE002_SENDER",
+    "INFACE002_TEXT"
+  ],
+  "blake-cage": [
+    "INFACE003_SENDER",
+    "INFACE003_TEXT"
+  ],
+  "inface004-garage-owner": [
+    "INFACE004_SENDER",
+    "INFACE004_TEXT"
+  ],
+  "cornelius-blunt": [
+    "INFACE005_SENDER",
+    "INFACE005_TEXT"
+  ],
+  "mark-reewy": [
+    "INFACE006_SENDER",
+    "INFACE006_TEXT"
+  ],
+  "maestro-ribletto": [
+    "INFACE008_SENDER",
+    "INFACE008_TEXT",
+    "INFACE008_RESULT"
+  ],
+  "eleonora-waterbury": [
+    "NEWS0018_TEXT",
+    "PsychoTestMessageText",
+    "PsychoTestBadResultMessageText",
+    "PsychoTestTherapistName",
+    "PsychoTestHintText",
+    "PsychoTestEndText",
+    "PsychoTestGoodResultMessageText"
+  ],
+  "yan-kuzovlev": [
+    "MusicReviewTitle",
+    "WhatsNewSubtitle",
+    "VINYL0019_REVIEW",
+    "VINYL0036_REVIEW",
+    "VINYL0040_REVIEW"
+  ],
+  "glasses-saleswoman": [
+    "Saleswoman",
+    "BuyingGlassesGreetings",
+    "BuyingGlassesQuestion",
+    "GlassesComment1",
+    "GlassesComment2",
+    "GlassesComment3"
+  ],
+  "dentist-case-detectives": [
+    "SerialKillerWitnessName1",
+    "SerialKillerWitnessText1"
+  ],
+  "dentist-case-medical-examiner": [
+    "SerialKillerWitnessName2",
+    "SerialKillerWitnessText2"
+  ],
+  "dentist-case-blood-expert": [
+    "SerialKillerWitnessName3",
+    "SerialKillerWitnessText3"
+  ],
+  "dentist-case-criminal-profiler": [
+    "SerialKillerWitnessName4",
+    "SerialKillerWitnessText4"
+  ],
+  "anonymous-body-requester": [
+    "MadDoctorName",
+    "MadDoctorMessageText1",
+    "MadDoctorMessageText2"
+  ],
+  "consulting-detective": [
+    "ConsultingDetectiveTitle",
+    "ConsultingDetectiveDescription",
+    "ConsultingDetectiveMessage",
+    "ConsultantHaveAllFrames",
+    "ConsultantDontHaveAllFrames"
+  ],
+  "harley-jones": [
+    "CRIME0032_DESC",
+    "CRIME0032_REPORT"
+  ],
+  "sarah-wilkinson": [
+    "CRIME0035_DESC",
+    "CRIME0035_REPORT"
+  ],
+  "gordon-booker": [
+    "CRIME0036_DESC",
+    "CRIME0036_REPORT"
+  ],
+  "betty-sanchez": [
+    "CRIME0046_DESC",
+    "CRIME0046_REPORT"
+  ],
+  "takara-montez": [
+    "CRIME0050_DESC",
+    "CRIME0050_REPORT"
+  ],
+  "carl-carder": [
+    "CRIME0058_DESC",
+    "CRIME0058_REPORT"
+  ],
+  "roland-sleyton": [
+    "CRIME0063_DESC",
+    "CRIME0063_REPORT"
+  ],
+  "sonia-franco": [
+    "CRIME0078_DESC",
+    "CRIME0078_REPORT"
+  ],
+  "cynthia-jason": [
+    "CRIME0081_DESC",
+    "CRIME0081_REPORT"
+  ],
+  "viola-corley": [
+    "CRIME0083_DESC",
+    "CRIME0083_REPORT"
+  ],
+  "rhianna-smith": [
+    "CRIME0088_DESC",
+    "CRIME0088_REPORT"
+  ],
+  "marisa-brown": [
+    "CRIME0092_DESC",
+    "CRIME0092_REPORT"
+  ],
+  "leboko-clark": [
+    "CRIME0093_DESC",
+    "CRIME0093_REPORT"
+  ],
+  "ernest-irwin": [
+    "CRIME0094_DESC",
+    "CRIME0094_REPORT"
+  ],
+  "dolores-ponder": [
+    "CRIME0103_DESC",
+    "CRIME0103_REPORT"
+  ],
+  "yang-yang-hu": [
+    "CRIME0105_DESC",
+    "CRIME0105_REPORT"
+  ],
+  "abigail-jones": [
+    "CRIME0106_DESC",
+    "CRIME0106_REPORT"
+  ],
+  "maria-serpentine": [
+    "CRIME0107_DESC",
+    "CRIME0107_REPORT"
+  ],
+  "hilda-hutchinson": [
+    "CRIME0111_DESC",
+    "CRIME0111_REPORT"
+  ],
+  "peggy-smith": [
+    "CRIME0133_DESC",
+    "CRIME0133_REPORT"
+  ],
+  "klim-yuriev": [
+    "CRIME0135_DESC",
+    "CRIME0135_REPORT"
+  ],
+  "amanda-price": [
+    "CRIME0154_DESC",
+    "CRIME0154_REPORT"
+  ],
+  "anna-gruz": [
+    "CRIME0155_DESC",
+    "CRIME0155_REPORT"
+  ],
+  "thomas-baxter": [
+    "CRIME0157_DESC",
+    "CRIME0157_REPORT"
+  ],
+  "roberta-lynn": [
+    "CRIME0170_DESC",
+    "CRIME0170_REPORT"
+  ],
+  "paul-herges": [
+    "CRIME0171_DESC",
+    "CRIME0171_REPORT"
+  ],
+  "martha-mier": [
+    "CRIME0173_DESC",
+    "CRIME0173_REPORT"
+  ],
+  "roberto-morales": [
+    "CRIME0173_DESC",
+    "CRIME0173_REPORT"
+  ],
+  "morris-queen": [
+    "CRIME0176_DESC",
+    "CRIME0176_REPORT"
+  ],
+  "emmet-brooks": [
+    "CRIME0180_DESC",
+    "CRIME0180_REPORT"
+  ],
+  "betty-davis": [
+    "CRIME0182_DESC",
+    "CRIME0182_REPORT"
+  ],
+  "dollores-parks": [
+    "CRIME0187_DESC",
+    "CRIME0187_REPORT"
+  ],
+  "frank-seter": [
+    "CRIME0191_DESC",
+    "CRIME0191_REPORT"
+  ],
+  "lily-austen": [
+    "CRIME0193_DESC",
+    "CRIME0193_REPORT"
+  ],
+  "eleanor-compton": [
+    "CRIME0195_DESC",
+    "CRIME0195_REPORT"
+  ],
+  "bill-buckler": [
+    "CRIME0015_DESC",
+    "CRIME0196_DESC",
+    "CRIME5003_DESC",
+    "CRIME5003_REPORT",
+    "QUEST5196_1_DESC"
+  ],
+  "sigmund-hamerling": [
+    "CRIME0203_DESC",
+    "CRIME0203_REPORT"
+  ],
+  "miguel-marquinhos": [
+    "CRIME0204_DESC",
+    "CRIME0204_REPORT"
+  ],
+  "emma-hadzic": [
+    "CRIME0204_DESC",
+    "CRIME0204_REPORT"
+  ],
+  "joseph-lowery": [
+    "CRIME0212_DESC",
+    "CRIME0212_REPORT"
+  ],
+  "daniel-crockett": [
+    "CRIME0216_DESC",
+    "CRIME0216_REPORT"
+  ],
+  "theodore-deramus": [
+    "CRIME0218_DESC",
+    "CRIME0218_REPORT"
+  ],
+  "cornella-davis": [
+    "CRIME0222_DESC",
+    "CRIME0222_REPORT"
+  ],
+  "alana-moraes": [
+    "CRIME0224_DESC",
+    "CRIME0224_REPORT",
+    "CRIME5094_DESC",
+    "CRIME5094_REPORT"
+  ],
+  "mana-bush": [
+    "CRIME0229_DESC",
+    "CRIME0229_REPORT"
+  ],
+  "aaron-griggs": [
+    "CRIME0230_DESC",
+    "CRIME0230_REPORT"
+  ],
+  "janet-salazar-guerrero": [
+    "CRIME0236_DESC",
+    "CRIME0236_REPORT"
+  ],
+  "erin-fredette": [
+    "CRIME0237_DESC",
+    "CRIME0237_REPORT"
+  ],
+  "john-hockensmith": [
+    "CRIME0238_DESC",
+    "CRIME0238_REPORT"
+  ],
+  "donnie-husted": [
+    "CRIME0239_DESC",
+    "CRIME0239_REPORT"
+  ],
+  "patricia-buckler": [
+    "CRIME0244_DESC",
+    "CRIME0244_REPORT"
+  ],
+  "ralph-ingle": [
+    "CRIME0245_DESC",
+    "CRIME0245_REPORT"
+  ],
+  "john-whitman": [
+    "CRIME0251_DESC",
+    "CRIME0251_REPORT"
+  ],
+  "crystal-herrington": [
+    "CRIME0252_DESC",
+    "CRIME0252_REPORT"
+  ],
+  "clara-jenkins": [
+    "CRIME0255_DESC",
+    "CRIME0255_REPORT"
+  ],
+  "phyllis-emery": [
+    "CRIME0258_DESC",
+    "CRIME0258_REPORT"
+  ],
+  "morris-brown": [
+    "CRIME0261_DESC",
+    "CRIME0261_REPORT"
+  ],
+  "leroy-everett": [
+    "CRIME0262_DESC",
+    "CRIME0262_REPORT"
+  ],
+  "linda-howard": [
+    "CRIME0266_DESC",
+    "CRIME0266_REPORT"
+  ],
+  "betty-medina": [
+    "CRIME0272_DESC",
+    "CRIME0272_REPORT"
+  ],
+  "julko-grobler": [
+    "CRIME0275_DESC",
+    "CRIME0275_REPORT"
+  ],
+  "jose-sugg": [
+    "CRIME0279_DESC",
+    "CRIME0279_REPORT"
+  ],
+  "russell-slifer": [
+    "CRIME0280_DESC",
+    "CRIME0280_REPORT"
+  ],
+  "lorie-knauer": [
+    "CRIME0286_DESC",
+    "CRIME0286_REPORT"
+  ],
+  "michael-may": [
+    "CRIME0292_DESC",
+    "CRIME0292_REPORT"
+  ],
+  "robert-wilson": [
+    "CRIME0293_DESC",
+    "CRIME0293_REPORT"
+  ],
+  "aayan-kazmi": [
+    "CRIME0295_DESC",
+    "CRIME0295_REPORT"
+  ],
+  "naomi-rutherford": [
+    "CRIME0298_DESC",
+    "CRIME0298_REPORT"
+  ],
+  "sherry-miller": [
+    "CRIME0299_DESC",
+    "CRIME0299_REPORT"
+  ],
+  "martin-coker": [
+    "CRIME0301_DESC",
+    "CRIME0301_REPORT"
+  ],
+  "shuang-mao": [
+    "CRIME0302_DESC",
+    "CRIME0302_REPORT"
+  ],
+  "frank-zucker": [
+    "CRIME0308_DESC",
+    "CRIME0308_REPORT"
+  ],
+  "mr-norris": [
+    "CRIME0309_DESC",
+    "CRIME0348_DESC",
+    "CRIME0348_REPORT",
+    "CRIME0482_DESC",
+    "CRIME0660_DESC"
+  ],
+  "eugene-ward": [
+    "CRIME0312_DESC",
+    "CRIME0312_REPORT"
+  ],
+  "mr-adams": [
+    "CRIME0314_DESC",
+    "CRIME0314_REPORT"
+  ],
+  "lisa-guillen": [
+    "CRIME0318_DESC",
+    "CRIME0318_REPORT"
+  ],
+  "mrs-kent": [
+    "CRIME0321_DESC",
+    "CRIME0321_REPORT"
+  ],
+  "mrs-magat": [
+    "CRIME0328_DESC",
+    "CRIME0328_REPORT"
+  ],
+  "mrs-kazorla": [
+    "CRIME0330_DESC",
+    "CRIME0330_REPORT"
+  ],
+  "mrs-richardson": [
+    "CRIME0331_DESC",
+    "CRIME0331_REPORT"
+  ],
+  "mrs-adams": [
+    "CRIME0334_DESC",
+    "CRIME0334_REPORT"
+  ],
+  "georgina-miller": [
+    "CRIME0338_DESC",
+    "CRIME0338_REPORT"
+  ],
+  "clark-mcclellan": [
+    "CRIME0339_DESC",
+    "CRIME0339_REPORT"
+  ],
+  "mr-conelly": [
+    "CRIME0343_DESC",
+    "CRIME0343_REPORT"
+  ],
+  "joseph-hopper": [
+    "CRIME0345_DESC",
+    "CRIME0345_REPORT"
+  ],
+  "sharon-roberts": [
+    "CRIME0345_DESC",
+    "CRIME0345_REPORT"
+  ],
+  "mr-mordeev": [
+    "CRIME0349_DESC",
+    "CRIME0349_REPORT"
+  ],
+  "mrs-lombardi": [
+    "CRIME0352_DESC",
+    "CRIME0352_REPORT"
+  ],
+  "alice-hawthorne": [
+    "CRIME0355_DESC",
+    "CRIME0355_REPORT"
+  ],
+  "mr-sahin": [
+    "CRIME0356_DESC",
+    "CRIME0356_REPORT"
+  ],
+  "beth-fouch": [
+    "CRIME0357_DESC",
+    "CRIME0357_REPORT"
+  ],
+  "vanessa-gantt": [
+    "CRIME0359_DESC",
+    "CRIME0359_REPORT"
+  ],
+  "stanley-gower": [
+    "CRIME0364_DESC",
+    "CRIME0364_REPORT"
+  ],
+  "judith-webb": [
+    "CRIME0366_DESC",
+    "CRIME0366_REPORT"
+  ],
+  "mrs-gunderson": [
+    "CRIME0367_DESC",
+    "CRIME0367_REPORT"
+  ],
+  "pavel-holub": [
+    "CRIME0370_DESC",
+    "CRIME0370_REPORT"
+  ],
+  "jeanette-allen": [
+    "CRIME0378_DESC",
+    "CRIME0378_REPORT"
+  ],
+  "leonard-rodriguez": [
+    "CRIME0381_DESC",
+    "CRIME0381_REPORT"
+  ],
+  "mrs-anderson": [
+    "CRIME0383_DESC",
+    "CRIME0383_REPORT"
+  ],
+  "carrie-martin": [
+    "CRIME0386_DESC",
+    "CRIME0386_REPORT"
+  ],
+  "mrs-ferguson": [
+    "CRIME0392_DESC",
+    "CRIME0392_REPORT",
+    "CRIME5151_DESC",
+    "CRIME5151_REPORT"
+  ],
+  "mrs-hatch": [
+    "CRIME0403_DESC",
+    "CRIME0403_REPORT"
+  ],
+  "mrs-maldonado": [
+    "CRIME0408_DESC",
+    "CRIME0408_REPORT"
+  ],
+  "mrs-cronkite": [
+    "CRIME0410_DESC",
+    "CRIME0410_REPORT"
+  ],
+  "mr-jakobsky": [
+    "CRIME0414_DESC",
+    "CRIME0414_REPORT"
+  ],
+  "mr-portman": [
+    "CRIME0421_DESC",
+    "CRIME0421_REPORT"
+  ],
+  "mr-soldado": [
+    "CRIME0432_DESC",
+    "CRIME0432_REPORT"
+  ],
+  "ms-dunbar": [
+    "CRIME0435_DESC",
+    "CRIME0435_REPORT"
+  ],
+  "cynthia-yaeger": [
+    "CRIME0445_DESC",
+    "CRIME0445_REPORT"
+  ],
+  "mrs-majeed": [
+    "CRIME0450_DESC",
+    "CRIME0450_REPORT"
+  ],
+  "mrs-bukovsky": [
+    "CRIME0454_DESC",
+    "CRIME0454_REPORT"
+  ],
+  "mrs-abbott": [
+    "CRIME0457_DESC",
+    "CRIME0457_REPORT"
+  ],
+  "mrs-mozley": [
+    "CRIME0458_DESC",
+    "CRIME0458_REPORT"
+  ],
+  "ola-padgett": [
+    "CRIME0460_DESC",
+    "CRIME0460_REPORT"
+  ],
+  "mrs-kaba": [
+    "CRIME0462_DESC",
+    "CRIME0462_REPORT"
+  ],
+  "mrs-poultry": [
+    "CRIME0465_DESC",
+    "CRIME0465_REPORT"
+  ],
+  "brenda-largas": [
+    "CRIME0476_DESC",
+    "CRIME0476_REPORT"
+  ],
+  "mrs-ocallaghan": [
+    "CRIME0477_DESC",
+    "CRIME0477_REPORT"
+  ],
+  "mrs-wright": [
+    "CRIME0479_DESC",
+    "CRIME0479_REPORT"
+  ],
+  "mrs-brooks": [
+    "CRIME0480_DESC",
+    "CRIME0480_REPORT"
+  ],
+  "li-bo": [
+    "CRIME0484_DESC",
+    "CRIME0484_REPORT"
+  ],
+  "mrs-sanford": [
+    "CRIME0485_DESC",
+    "CRIME0485_REPORT"
+  ],
+  "mr-popescu": [
+    "CRIME0486_DESC",
+    "CRIME0486_REPORT"
+  ],
+  "mr-qureshi": [
+    "CRIME0489_DESC",
+    "CRIME0514_DESC",
+    "CRIME0570_DESC"
+  ],
+  "debra-sewell": [
+    "CRIME0490_DESC",
+    "CRIME0490_REPORT"
+  ],
+  "mrs-dumitru": [
+    "CRIME0494_DESC",
+    "CRIME0494_REPORT"
+  ],
+  "mrs-barnes": [
+    "CRIME0502_DESC",
+    "CRIME0502_REPORT"
+  ],
+  "mrs-caputo": [
+    "CRIME0507_DESC",
+    "CRIME0507_REPORT"
+  ],
+  "tommy-bill": [
+    "CRIME0510_DESC",
+    "CRIME0510_REPORT"
+  ],
+  "mrs-bangazao": [
+    "CRIME0513_DESC",
+    "CRIME0513_REPORT"
+  ],
+  "mr-turner": [
+    "CRIME0516_DESC",
+    "CRIME0516_REPORT"
+  ],
+  "mrs-torres": [
+    "CRIME0518_DESC",
+    "CRIME0518_REPORT"
+  ],
+  "sister-ratched": [
+    "CRIME0519_DESC",
+    "CRIME0519_REPORT"
+  ],
+  "miss-lupe": [
+    "CRIME0520_DESC",
+    "CRIME0520_REPORT"
+  ],
+  "deborah-cheatham": [
+    "CRIME0522_DESC",
+    "CRIME0522_REPORT"
+  ],
+  "frances-fry": [
+    "CRIME0523_DESC",
+    "CRIME0523_REPORT"
+  ],
+  "mr-santos": [
+    "CRIME0524_DESC",
+    "CRIME0524_REPORT"
+  ],
+  "virginia-hyde": [
+    "CRIME0533_DESC",
+    "CRIME0533_REPORT"
+  ],
+  "miss-memphis": [
+    "CRIME0537_DESC",
+    "CRIME0537_REPORT"
+  ],
+  "mr-cocu": [
+    "CRIME0538_DESC",
+    "CRIME0538_REPORT"
+  ],
+  "leah-pipes": [
+    "CRIME0540_DESC",
+    "CRIME0540_REPORT"
+  ],
+  "patrick-banks": [
+    "CRIME0541_DESC",
+    "CRIME0541_REPORT"
+  ],
+  "mrs-pearson": [
+    "CRIME0545_DESC",
+    "CRIME0545_REPORT"
+  ],
+  "mrs-asamoah": [
+    "CRIME0548_DESC",
+    "CRIME0548_REPORT"
+  ],
+  "george-edwards": [
+    "CRIME0555_DESC",
+    "CRIME0555_REPORT"
+  ],
+  "mrs-clark": [
+    "CRIME0559_DESC",
+    "CRIME0559_REPORT"
+  ],
+  "mrs-barson": [
+    "CRIME0565_DESC",
+    "CRIME0565_REPORT"
+  ],
+  "mrs-montgomery": [
+    "CRIME0567_DESC",
+    "CRIME0567_REPORT"
+  ],
+  "mrs-antonio": [
+    "CRIME0574_DESC",
+    "CRIME0574_REPORT"
+  ],
+  "florence-jones": [
+    "CRIME0578_DESC",
+    "CRIME0578_REPORT"
+  ],
+  "sheryl-crow": [
+    "CRIME0580_DESC",
+    "CRIME0580_REPORT"
+  ],
+  "clara-harper": [
+    "CRIME0581_DESC",
+    "CRIME0581_REPORT"
+  ],
+  "ray-bloomfield": [
+    "CRIME0582_DESC",
+    "CRIME0582_REPORT"
+  ],
+  "alana-shearer": [
+    "CRIME0588_DESC",
+    "CRIME0588_REPORT"
+  ],
+  "amy-fowler": [
+    "CRIME0604_DESC",
+    "CRIME0604_REPORT"
+  ],
+  "mrs-peterson": [
+    "CRIME0620_DESC",
+    "CRIME0620_REPORT"
+  ],
+  "marcus-fitzgerald": [
+    "CRIME0655_DESC",
+    "CRIME0655_REPORT"
+  ],
+  "debbie-alfaro": [
+    "CRIME0695_DESC",
+    "CRIME0695_REPORT"
+  ],
+  "camilla-capps": [
+    "CRIME0698_DESC",
+    "CRIME0698_REPORT"
+  ],
+  "lillian-singleton": [
+    "CRIME0699_DESC",
+    "CRIME0699_REPORT"
+  ],
+  "dylan-burns": [
+    "CRIME5013_DESC"
+  ],
+  "grisham-frank": [
+    "CRIME5032_DESC"
+  ],
+  "tiffany-lee": [
+    "CRIME5033_DESC"
+  ],
+  "felipe-santos": [
+    "CRIME5039_DESC"
+  ],
+  "clark-mitchell": [
+    "CRIME5041_DESC"
+  ],
+  "bruno-boyce": [
+    "CRIME5042_DESC"
+  ],
+  "harry-tipton": [
+    "CRIME5043_DESC"
+  ],
+  "e-moody": [
+    "CRIME5049_DESC"
+  ],
+  "henry-harker": [
+    "CRIME5051_DESC"
+  ],
+  "betty-belli": [
+    "CRIME5053_DESC",
+    "QUEST5053_1_DESC"
+  ],
+  "rasul-hadat": [
+    "CRIME5060_DESC"
+  ],
+  "jasper-redmond": [
+    "CRIME5060_DESC"
+  ],
+  "spencer-nettles": [
+    "CRIME5063_DESC"
+  ],
+  "lindy-bryant": [
+    "CRIME5067_DESC"
+  ],
+  "jose-mumaw": [
+    "CRIME5070_DESC"
+  ],
+  "nicole-shelton": [
+    "CRIME5075_DESC"
+  ],
+  "carolina-cunningham": [
+    "CRIME5077_DESC"
+  ],
+  "alevtina-vassilieva": [
+    "CRIME5077_DESC"
+  ],
+  "shanon-waldroup": [
+    "CRIME5079_DESC"
+  ],
+  "marzena-pawlak": [
+    "CRIME5080_DESC"
+  ],
+  "richard-lester": [
+    "CRIME5081_DESC"
+  ],
+  "jezabel-escalante": [
+    "CRIME5083_DESC"
+  ],
+  "tony-bingham": [
+    "CRIME5089_DESC"
+  ],
+  "christopher-rhodes": [
+    "CRIME5090_DESC"
+  ],
+  "linda-hill": [
+    "CRIME5092_DESC"
+  ],
+  "tamara-postogna": [
+    "CRIME5092_DESC"
+  ],
+  "kenya-anderson": [
+    "CRIME5096_DESC"
+  ],
+  "otis-adams": [
+    "CRIME5098_DESC"
+  ],
+  "cathleen-bethune": [
+    "CRIME5103_DESC"
+  ],
+  "gladys-schell": [
+    "CRIME5106_DESC"
+  ],
+  "jason-prewitt": [
+    "CRIME5107_DESC"
+  ],
+  "robert-childress": [
+    "CRIME5109_DESC"
+  ],
+  "kathleen-campos": [
+    "CRIME5114_DESC"
+  ],
+  "adair-ortiz": [
+    "CRIME5116_DESC",
+    "QUEST5116_1_DESC"
+  ],
+  "dennis-chapman": [
+    "CRIME5120_DESC"
+  ],
+  "wanda-parker": [
+    "CRIME5123_DESC"
+  ],
+  "tanya-rodrigues": [
+    "CRIME5124_DESC",
+    "QUEST5124_2_DESC",
+    "QUEST5124_2_RIGHT"
+  ],
+  "veronica-long": [
+    "CRIME5125_DESC"
+  ],
+  "clara-long": [
+    "CRIME5125_DESC",
+    "QUEST5125_1_DESC",
+    "QUEST5125_1_RIGHT"
+  ],
+  "brett-bryant": [
+    "CRIME5128_DESC"
+  ],
+  "marisa-gomez": [
+    "CRIME5132_DESC"
+  ],
+  "michael-gipson": [
+    "CRIME5134_DESC"
+  ],
+  "emilio-montez-medrano": [
+    "CRIME5137_DESC"
+  ],
+  "ivan-bykov": [
+    "CRIME0564_DESC",
+    "CRIME5139_DESC",
+    "CRIME5150_DESC"
+  ],
+  "april-alston": [
+    "CRIME5140_DESC"
+  ],
+  "kimberly-adams": [
+    "CRIME5146_DESC"
+  ],
+  "vitaly-samsonov": [
+    "CRIME5149_DESC"
+  ],
+  "mrs-kazmi": [
+    "CRIME5152_DESC"
+  ],
+  "mikolaj": [
+    "CRIME5158_DESC",
+    "QUEST5158_1_DESC"
+  ],
+  "fluty-fanny-armed-clown": [
+    "CRIME5158_DESC",
+    "QUEST5158_1_DESC"
+  ],
+  "mrs-house": [
+    "CRIME5165_DESC"
+  ],
+  "mr-coleman": [
+    "CRIME5166_DESC"
+  ],
+  "ida-martinez": [
+    "CRIME5168_DESC"
+  ],
+  "aydamir-akhtakhanov": [
+    "CRIME5170_DESC"
+  ],
+  "michael-boutte": [
+    "CRIME5170_DESC",
+    "QUEST5170_1_DESC",
+    "QUEST5170_1_RIGHT",
+    "QUEST5170_2_DESC"
+  ],
+  "sierra-bitner": [
+    "CRIME5173_DESC"
+  ],
+  "mrs-mirren": [
+    "CRIME5183_DESC"
+  ],
+  "drew-bogdanovich": [
+    "CRIME5184_DESC"
+  ],
+  "stephanie-aguilar": [
+    "CRIME5191_DESC"
+  ],
+  "viola-ester": [
+    "CRIME5193_DESC"
+  ],
+  "debby": [
+    "QUEST5038_1_DESC",
+    "NEWS0131_TEXT"
+  ]
+}

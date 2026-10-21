@@ -1,0 +1,77 @@
+{
+  "referencePath": "source/reference-list.json",
+  "referenceSha256": "3c1ccbb533d3e3f092513c8e6aa27d72b8e0aeea8a97fec31eb183b7852ba4ff",
+  "entries": [
+    {
+      "id": "cathleen-bethune",
+      "priority": "P2",
+      "term": "Cathleen Bethune",
+      "meaning": "Gender/pronouns unestablished; neutral wording.",
+      "category": "Characters"
+    },
+    {
+      "id": "veronica-long",
+      "priority": "P2",
+      "term": "Veronica Long",
+      "meaning": "Gender/pronouns unestablished; neutral wording. Jewellery owner, distinct from Clara Long.",
+      "category": "Characters"
+    },
+    {
+      "id": "clara-long",
+      "priority": "P2",
+      "term": "Clara Long",
+      "meaning": "Female; she/her. Veronica Long's friend; no family relationship established.",
+      "category": "Characters"
+    },
+    {
+      "id": "brett-bryant",
+      "priority": "P2",
+      "term": "Brett Bryant",
+      "meaning": "Gender/pronouns unestablished; neutral wording.",
+      "category": "Characters"
+    },
+    {
+      "id": "marisa-gomez",
+      "priority": "P2",
+      "term": "Marisa Gomez",
+      "meaning": "Gender/pronouns unestablished; neutral wording.",
+      "category": "Characters"
+    },
+    {
+      "id": "april-alston",
+      "priority": "P2",
+      "term": "April Alston",
+      "meaning": "Gender/pronouns unestablished; neutral wording.",
+      "category": "Characters"
+    }
+  ],
+  "englishSourcePath": "localization/review/ru-semantic-audit-01/inputs/localization/assets/text/source.en.jsonl",
+  "englishSourceSha256": "06345d938d61582b97c96e7a076156afbfe40092d2e9208eb6b792dc316efe85",
+  "familySourceRows": [
+    {
+      "uid": "TextDatabase/02555",
+      "ordinal": 2555,
+      "id": "CRIME0445_REPORT",
+      "source": "They were shooting action scenes for the new Hard Boiled Women thriller.",
+      "target": null,
+      "protectedTokens": []
+    },
+    {
+      "uid": "TextDatabase/02792",
+      "ordinal": 2792,
+      "id": "CRIME0564_DESC",
+      "source": "Elderly writer Ivan Bykov went to cash a check from his publisher, but the check turned out to be invalid. The writer roared, lashed out at the cashier, and started strangling her.",
+      "target": null,
+      "protectedTokens": []
+    },
+    {
+      "uid": "TextDatabase/03306",
+      "ordinal": 3306,
+      "id": "CRIME5121_DESC",
+      "source": "A group of angry women came to protest the premiere of the action film \"Hard Boiled Women 2\". They're demanding that the cinema's management cancel the premiere. The situation is heating up.",
+      "target": null,
+      "protectedTokens": []
+    }
+  ],
+  "decision": "Neutral unknown-gender speakers; Clara explicitly female. Align sequel title with previous authored translation; preserve established elderly writer characterization."
+}

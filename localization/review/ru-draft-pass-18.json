@@ -1,0 +1,130 @@
+{
+  "kind": "targeted-author-draft-check-not-complete-semantic-audit",
+  "batches": [
+    {
+      "authoredFile": "localization/ru/batches/094-news-0061-0120.targets.json",
+      "authoredSha256": "ca0209ec21198fe2ac4f029ad0c0d4ec6a1d238585929615b8dee60121818f1a",
+      "boundFile": "localization/ru/batches/094-news-0061-0120.jsonl",
+      "boundSha256": "a397e3c4d14fb75d320aec23b091296f6a1eff34269426a288b2ec23eb12bf3d",
+      "occurrences": 60,
+      "keys": 60
+    },
+    {
+      "authoredFile": "localization/ru/batches/095-news-0121-0180.targets.json",
+      "authoredSha256": "3222e5bc14c3f3280e6b859b6dd8a57517f0ec8203d7aef0b0bf21d30bef1557",
+      "boundFile": "localization/ru/batches/095-news-0121-0180.jsonl",
+      "boundSha256": "9bb1806ca010eceace6e12f53333896e5792c0c0497655d89dbd4757cab1af78",
+      "occurrences": 60,
+      "keys": 60
+    },
+    {
+      "authoredFile": "localization/ru/batches/096-news-0181-0240.targets.json",
+      "authoredSha256": "0d080e4a0f7a3261b4167bb25dfbdd9b76a41cb1b77b85f4b7232015215faf66",
+      "boundFile": "localization/ru/batches/096-news-0181-0240.jsonl",
+      "boundSha256": "e89a81e44b1101aeec8689fb9d258f2ae22a8383bbe6b50335436b24dd544940",
+      "occurrences": 60,
+      "keys": 60
+    },
+    {
+      "authoredFile": "localization/ru/batches/097-news-0241-0300.targets.json",
+      "authoredSha256": "ecd254a1bb8989162a50c956dbc8a2d055721811f43a3df35d61fb059c51e390",
+      "boundFile": "localization/ru/batches/097-news-0241-0300.jsonl",
+      "boundSha256": "a0d7806c7e4f7d2dd1af82dde211fbfd7c35d94f1cf2b4a089a8ab60c14db136",
+      "occurrences": 60,
+      "keys": 60
+    },
+    {
+      "authoredFile": "localization/ru/batches/098-news-0301-0360.targets.json",
+      "authoredSha256": "41660e25096a4cfe784d24ac764147c98936f35ffdd44c520a395b3cbe2401d3",
+      "boundFile": "localization/ru/batches/098-news-0301-0360.jsonl",
+      "boundSha256": "e68897569bf92d23b94b1b0a6644cf99bd215e922d0a3e950456b49e4d5a6228",
+      "occurrences": 60,
+      "keys": 60
+    },
+    {
+      "authoredFile": "localization/ru/batches/099-news-0361-0419.targets.json",
+      "authoredSha256": "f37781ac745a8bb3c092c4f0590b6b2323a24e030f7076f5577991980953d409",
+      "boundFile": "localization/ru/batches/099-news-0361-0419.jsonl",
+      "boundSha256": "c33996fc1acc9a6793caca737486c623faf788be572542e6bf8129c725b8cbee",
+      "occurrences": 59,
+      "keys": 59
+    }
+  ],
+  "contextDecisions": [
+    {
+      "ids": [
+        "NEWS0088_TEXT",
+        "NEWS0105_TEXT",
+        "NEWS0109_TEXT",
+        "NEWS0115_TEXT",
+        "NEWS0193_TEXT",
+        "NEWS0362_TEXT"
+      ],
+      "decision": "Historical present or impersonal wording avoids adding gender to unnamed employees, a gymnast, photographer, pupil or pilot."
+    },
+    {
+      "ids": [
+        "NEWS0025_TEXT",
+        "NEWS0417_TEXT"
+      ],
+      "decision": "Consistent Shea Broom spelling; neutral reelection/death constructions do not infer gender from a name or office."
+    },
+    {
+      "ids": [
+        "NEWS0143_TEXT",
+        "NEWS0155_TEXT",
+        "NEWS0159_TEXT",
+        "NEWS0161_TEXT",
+        "NEWS0181_TEXT"
+      ],
+      "decision": "No gender inferred solely from dancers, victims names or the mayor favorite stripper. Generic professional nouns are grammatical labels."
+    },
+    {
+      "id": "NEWS0258_TEXT",
+      "decision": "Removed invented named exhibition: source invites people to show their own sportscars."
+    },
+    {
+      "ids": [
+        "NEWS0210_TEXT",
+        "NEWS0211_TEXT"
+      ],
+      "decision": "Alternative headlines about federal arrest without/with local assistance remain separate."
+    },
+    {
+      "ids": [
+        "NEWS0241_TEXT",
+        "NEWS0253_TEXT"
+      ],
+      "decision": "Bloody Shirt fictional franchise translated consistently; sequel numbers five versus three retained."
+    },
+    {
+      "ids": [
+        "NEWS0271_TEXT",
+        "NEWS0290_TEXT",
+        "NEWS0339_TEXT",
+        "NEWS0369_TEXT",
+        "NEWS0395_TEXT",
+        "NEWS0416_TEXT"
+      ],
+      "decision": "Fictional attributed research and product-risk claims preserved without added medical advice."
+    },
+    {
+      "id": "NEWS0129_TEXT",
+      "decision": "Working bi-annual reading is a six-month report; ambiguous interval pending full editorial acceptance."
+    },
+    {
+      "id": "NEWS0189_TEXT",
+      "decision": "Restaurant-manager favor and once relation retained; restaurant ownership not established, wording requires final ambiguity review."
+    },
+    {
+      "ids": [
+        "NEWS0142_TEXT",
+        "NEWS0208_TEXT"
+      ],
+      "decision": "Working fictional film titles authored from English; final title/wordplay review pending."
+    }
+  ],
+  "structuralEvidence": "localization/checks/ru-draft-news-complete.json",
+  "fullSemanticAudit": "pending",
+  "independentReview": "not run; no independent reviewer dispatched"
+}

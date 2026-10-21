@@ -1,0 +1,43 @@
+{
+  "target": "body:HearingQuestion::.ctor",
+  "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "matches": [
+    {
+      "type": "HearingQuestion",
+      "method": "System.Void HearingQuestion::.ctor(HearingData)",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "call",
+          "operand": "System.Void System.Object::.ctor()"
+        },
+        {
+          "offset": 6,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 7,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 8,
+          "op": "stfld",
+          "operand": "HearingData HearingQuestion::data"
+        },
+        {
+          "offset": 13,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    }
+  ]
+}

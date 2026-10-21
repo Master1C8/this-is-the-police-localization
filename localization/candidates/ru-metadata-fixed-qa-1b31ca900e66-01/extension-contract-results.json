@@ -1,0 +1,11 @@
+{
+    "status": "pass",
+    "languages": 9,
+    "codeChecks": 171,
+    "uiChecks": 2961,
+    "codeFixtures": 15,
+    "uiFixtures": 47,
+    "error": "",
+    "restoredLanguage": true,
+    "boundary": "Real generated helpers and UITextLocalizer executed in Unity Mono. Temporary inactive TMP objects test behavior; serialized prefab association is separately verified by binary readback. No original developer/network operations or campaign progression executed."
+}

@@ -1,0 +1,1174 @@
+{
+  "target": "Investigation::set_WitnessNames",
+  "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "matches": [
+    {
+      "type": "StaticInvestigation",
+      "method": "System.Void StaticInvestigation::Initialize(InvestigationData)",
+      "hits": [
+        36
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 2,
+          "op": "call",
+          "operand": "System.Void Assignment::Initialize(CallData)"
+        },
+        {
+          "offset": 7,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 8,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 9,
+          "op": "stfld",
+          "operand": "InvestigationData StaticInvestigation::data"
+        },
+        {
+          "offset": 14,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 15,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 16,
+          "op": "ldfld",
+          "operand": "System.String BaseData::Id"
+        },
+        {
+          "offset": 21,
+          "op": "ldstr",
+          "operand": "_WITNESS"
+        },
+        {
+          "offset": 26,
+          "op": "call",
+          "operand": "System.String System.String::Concat(System.String,System.String)"
+        },
+        {
+          "offset": 31,
+          "op": "newobj",
+          "operand": "System.Void LocalizedTextCollection::.ctor(System.String)"
+        },
+        {
+          "offset": 36,
+          "op": "call",
+          "operand": "System.Void Investigation::set_WitnessNames(LocalizedTextCollection)"
+        },
+        {
+          "offset": 41,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 42,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 43,
+          "op": "ldfld",
+          "operand": "System.String BaseData::Id"
+        },
+        {
+          "offset": 48,
+          "op": "ldstr",
+          "operand": "_CLUE"
+        },
+        {
+          "offset": 53,
+          "op": "call",
+          "operand": "System.String System.String::Concat(System.String,System.String)"
+        },
+        {
+          "offset": 58,
+          "op": "newobj",
+          "operand": "System.Void LocalizedTextCollection::.ctor(System.String)"
+        },
+        {
+          "offset": 63,
+          "op": "call",
+          "operand": "System.Void Investigation::set_Clues(LocalizedTextCollection)"
+        },
+        {
+          "offset": 68,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 69,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 70,
+          "op": "ldfld",
+          "operand": "System.String BaseData::Id"
+        },
+        {
+          "offset": 75,
+          "op": "ldstr",
+          "operand": "_SUSPECTNAME"
+        },
+        {
+          "offset": 80,
+          "op": "call",
+          "operand": "System.String System.String::Concat(System.String,System.String)"
+        },
+        {
+          "offset": 85,
+          "op": "newobj",
+          "operand": "System.Void LocalizedTextCollection::.ctor(System.String)"
+        },
+        {
+          "offset": 90,
+          "op": "call",
+          "operand": "System.Void Investigation::set_SuspectNames(LocalizedTextCollection)"
+        },
+        {
+          "offset": 95,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 96,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 97,
+          "op": "ldfld",
+          "operand": "System.Int32 InvestigationData::NumSuspects"
+        },
+        {
+          "offset": 102,
+          "op": "call",
+          "operand": "System.Void Investigation::set_NumSuspects(System.Int32)"
+        },
+        {
+          "offset": 107,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 108,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 109,
+          "op": "ldfld",
+          "operand": "System.String BaseData::Id"
+        },
+        {
+          "offset": 114,
+          "op": "ldstr",
+          "operand": "_SUSPECTDESC"
+        },
+        {
+          "offset": 119,
+          "op": "call",
+          "operand": "System.String System.String::Concat(System.String,System.String)"
+        },
+        {
+          "offset": 124,
+          "op": "newobj",
+          "operand": "System.Void LocalizedTextCollection::.ctor(System.String)"
+        },
+        {
+          "offset": 129,
+          "op": "call",
+          "operand": "System.Void Investigation::set_SuspectDescriptions(LocalizedTextCollection)"
+        },
+        {
+          "offset": 134,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 135,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 136,
+          "op": "ldfld",
+          "operand": "System.Int32 InvestigationData::NumFrames"
+        },
+        {
+          "offset": 141,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 142,
+          "op": "ldfld",
+          "operand": "System.Int32[] InvestigationData::CorrectOrder"
+        },
+        {
+          "offset": 147,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 148,
+          "op": "ldfld",
+          "operand": "System.Int32[] CallData::Scores"
+        },
+        {
+          "offset": 153,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 154,
+          "op": "ldfld",
+          "operand": "InvestigationData/InvestigationArrestData[] InvestigationData::Arrests"
+        },
+        {
+          "offset": 159,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 160,
+          "op": "ldfld",
+          "operand": "System.Boolean InvestigationData::DetectiveCanDie"
+        },
+        {
+          "offset": 165,
+          "op": "call",
+          "operand": "System.Void Investigation::Initialize(System.Int32,System.Int32[],System.Int32[],InvestigationData/InvestigationArrestData[],System.Boolean)"
+        },
+        {
+          "offset": 170,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 171,
+          "op": "ldfld",
+          "operand": "System.String InvestigationData::GangId"
+        },
+        {
+          "offset": 176,
+          "op": "call",
+          "operand": "System.Boolean System.String::IsNullOrEmpty(System.String)"
+        },
+        {
+          "offset": 181,
+          "op": "brtrue",
+          "operand": "IL_00fc: ret"
+        },
+        {
+          "offset": 186,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 187,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 192,
+          "op": "callvirt",
+          "operand": "GangCollection GameState::get_Gangs()"
+        },
+        {
+          "offset": 197,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 198,
+          "op": "ldfld",
+          "operand": "System.String InvestigationData::GangId"
+        },
+        {
+          "offset": 203,
+          "op": "callvirt",
+          "operand": "Gang GangCollection::get_Item(System.String)"
+        },
+        {
+          "offset": 208,
+          "op": "call",
+          "operand": "System.Void Investigation::set_Gang(Gang)"
+        },
+        {
+          "offset": 213,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 214,
+          "op": "call",
+          "operand": "Gang Investigation::get_Gang()"
+        },
+        {
+          "offset": 219,
+          "op": "brtrue",
+          "operand": "IL_00fc: ret"
+        },
+        {
+          "offset": 224,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 225,
+          "op": "newobj",
+          "operand": "System.Void Gang::.ctor()"
+        },
+        {
+          "offset": 230,
+          "op": "call",
+          "operand": "System.Void Investigation::set_Gang(Gang)"
+        },
+        {
+          "offset": 235,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 236,
+          "op": "call",
+          "operand": "Gang Investigation::get_Gang()"
+        },
+        {
+          "offset": 241,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 242,
+          "op": "ldfld",
+          "operand": "System.String InvestigationData::GangId"
+        },
+        {
+          "offset": 247,
+          "op": "callvirt",
+          "operand": "System.Void Gang::Initialize(System.String)"
+        },
+        {
+          "offset": 252,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "RGInvestigation",
+      "method": "System.Void RGInvestigation::Initialize()",
+      "hits": [
+        11
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldstr",
+          "operand": "RGIClueTitle"
+        },
+        {
+          "offset": 6,
+          "op": "newobj",
+          "operand": "System.Void LocalizedTextCollectionPattern::.ctor(System.String)"
+        },
+        {
+          "offset": 11,
+          "op": "call",
+          "operand": "System.Void Investigation::set_WitnessNames(LocalizedTextCollection)"
+        },
+        {
+          "offset": 16,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 17,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 18,
+          "op": "newobj",
+          "operand": "System.Void RGInvestigationClueTexts::.ctor(RGInvestigation)"
+        },
+        {
+          "offset": 23,
+          "op": "call",
+          "operand": "System.Void Investigation::set_Clues(LocalizedTextCollection)"
+        },
+        {
+          "offset": 28,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 29,
+          "op": "ldstr",
+          "operand": "RGISuspectName"
+        },
+        {
+          "offset": 34,
+          "op": "newobj",
+          "operand": "System.Void LocalizedTextCollectionPattern::.ctor(System.String)"
+        },
+        {
+          "offset": 39,
+          "op": "call",
+          "operand": "System.Void Investigation::set_SuspectNames(LocalizedTextCollection)"
+        },
+        {
+          "offset": 44,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 45,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 46,
+          "op": "call",
+          "operand": "System.Collections.Generic.List\u00601\u003CSystem.Int32\u003E RGInvestigation::get_Locations()"
+        },
+        {
+          "offset": 51,
+          "op": "callvirt",
+          "operand": "System.Int32 System.Collections.Generic.List\u00601\u003CSystem.Int32\u003E::get_Count()"
+        },
+        {
+          "offset": 56,
+          "op": "newarr",
+          "operand": "InvestigationData/InvestigationArrestData"
+        },
+        {
+          "offset": 61,
+          "op": "stfld",
+          "operand": "InvestigationData/InvestigationArrestData[] RGInvestigation::arrests"
+        },
+        {
+          "offset": 66,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 67,
+          "op": "call",
+          "operand": "System.Int32[] RGInvestigation::get_Scores()"
+        },
+        {
+          "offset": 72,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 73,
+          "op": "ldelem.i4",
+          "operand": null
+        },
+        {
+          "offset": 74,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 75,
+          "op": "call",
+          "operand": "System.Int32[] RGInvestigation::get_Scores()"
+        },
+        {
+          "offset": 80,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 81,
+          "op": "ldelem.i4",
+          "operand": null
+        },
+        {
+          "offset": 82,
+          "op": "add",
+          "operand": null
+        },
+        {
+          "offset": 83,
+          "op": "ldc.i4.2",
+          "operand": null
+        },
+        {
+          "offset": 84,
+          "op": "div",
+          "operand": null
+        },
+        {
+          "offset": 85,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 86,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 87,
+          "op": "stloc.1",
+          "operand": null
+        },
+        {
+          "offset": 88,
+          "op": "br",
+          "operand": "IL_015d: ldloc.1"
+        },
+        {
+          "offset": 93,
+          "op": "newobj",
+          "operand": "System.Void InvestigationData/InvestigationArrestData::.ctor()"
+        },
+        {
+          "offset": 98,
+          "op": "stloc.2",
+          "operand": null
+        },
+        {
+          "offset": 99,
+          "op": "ldloc.2",
+          "operand": null
+        },
+        {
+          "offset": 100,
+          "op": "ldstr",
+          "operand": "LOCATION{0:0000}"
+        },
+        {
+          "offset": 105,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 106,
+          "op": "call",
+          "operand": "System.Collections.Generic.List\u00601\u003CSystem.Int32\u003E RGInvestigation::get_Locations()"
+        },
+        {
+          "offset": 111,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 112,
+          "op": "callvirt",
+          "operand": "!0 System.Collections.Generic.List\u00601\u003CSystem.Int32\u003E::get_Item(System.Int32)"
+        },
+        {
+          "offset": 117,
+          "op": "box",
+          "operand": "System.Int32"
+        },
+        {
+          "offset": 122,
+          "op": "call",
+          "operand": "System.String System.String::Format(System.String,System.Object)"
+        },
+        {
+          "offset": 127,
+          "op": "stfld",
+          "operand": "System.String InvestigationData/InvestigationArrestData::LocationId"
+        },
+        {
+          "offset": 132,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 133,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 134,
+          "op": "call",
+          "operand": "System.Int32 Investigation::get_NumSuspects()"
+        },
+        {
+          "offset": 139,
+          "op": "bge",
+          "operand": "IL_010b: ldloc.2"
+        },
+        {
+          "offset": 144,
+          "op": "ldloc.2",
+          "operand": null
+        },
+        {
+          "offset": 145,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 146,
+          "op": "newarr",
+          "operand": "System.Int32"
+        },
+        {
+          "offset": 151,
+          "op": "dup",
+          "operand": null
+        },
+        {
+          "offset": 152,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 153,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 154,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 155,
+          "op": "add",
+          "operand": null
+        },
+        {
+          "offset": 156,
+          "op": "stelem.i4",
+          "operand": null
+        },
+        {
+          "offset": 157,
+          "op": "stfld",
+          "operand": "System.Int32[] InvestigationData/InvestigationArrestData::ActualOffenders"
+        },
+        {
+          "offset": 162,
+          "op": "ldloc.2",
+          "operand": null
+        },
+        {
+          "offset": 163,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 164,
+          "op": "call",
+          "operand": "System.Collections.Generic.List\u00601\u003CSystem.Int32\u003E RGInvestigation::get_Locations()"
+        },
+        {
+          "offset": 169,
+          "op": "callvirt",
+          "operand": "System.Int32 System.Collections.Generic.List\u00601\u003CSystem.Int32\u003E::get_Count()"
+        },
+        {
+          "offset": 174,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 175,
+          "op": "sub",
+          "operand": null
+        },
+        {
+          "offset": 176,
+          "op": "newarr",
+          "operand": "System.Int32"
+        },
+        {
+          "offset": 181,
+          "op": "stfld",
+          "operand": "System.Int32[] InvestigationData/InvestigationArrestData::PossibleOffenders"
+        },
+        {
+          "offset": 186,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 187,
+          "op": "stloc.3",
+          "operand": null
+        },
+        {
+          "offset": 188,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 189,
+          "op": "stloc.s",
+          "operand": "V_4"
+        },
+        {
+          "offset": 191,
+          "op": "br",
+          "operand": "IL_00f9: ldloc.s V_4"
+        },
+        {
+          "offset": 196,
+          "op": "ldloc.s",
+          "operand": "V_4"
+        },
+        {
+          "offset": 198,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 199,
+          "op": "add",
+          "operand": null
+        },
+        {
+          "offset": 200,
+          "op": "stloc.s",
+          "operand": "V_5"
+        },
+        {
+          "offset": 202,
+          "op": "ldloc.s",
+          "operand": "V_5"
+        },
+        {
+          "offset": 204,
+          "op": "ldloc.2",
+          "operand": null
+        },
+        {
+          "offset": 205,
+          "op": "ldfld",
+          "operand": "System.Int32[] InvestigationData/InvestigationArrestData::ActualOffenders"
+        },
+        {
+          "offset": 210,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 211,
+          "op": "ldelem.i4",
+          "operand": null
+        },
+        {
+          "offset": 212,
+          "op": "bne.un",
+          "operand": "IL_00de: ldloc.2"
+        },
+        {
+          "offset": 217,
+          "op": "br",
+          "operand": "IL_00f3: ldloc.s V_4"
+        },
+        {
+          "offset": 222,
+          "op": "ldloc.2",
+          "operand": null
+        },
+        {
+          "offset": 223,
+          "op": "ldfld",
+          "operand": "System.Int32[] InvestigationData/InvestigationArrestData::PossibleOffenders"
+        },
+        {
+          "offset": 228,
+          "op": "ldloc.3",
+          "operand": null
+        },
+        {
+          "offset": 229,
+          "op": "ldloc.s",
+          "operand": "V_5"
+        },
+        {
+          "offset": 231,
+          "op": "stelem.i4",
+          "operand": null
+        },
+        {
+          "offset": 232,
+          "op": "ldloc.2",
+          "operand": null
+        },
+        {
+          "offset": 233,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 234,
+          "op": "stfld",
+          "operand": "System.Int32 InvestigationData/InvestigationArrestData::Score"
+        },
+        {
+          "offset": 239,
+          "op": "ldloc.3",
+          "operand": null
+        },
+        {
+          "offset": 240,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 241,
+          "op": "add",
+          "operand": null
+        },
+        {
+          "offset": 242,
+          "op": "stloc.3",
+          "operand": null
+        },
+        {
+          "offset": 243,
+          "op": "ldloc.s",
+          "operand": "V_4"
+        },
+        {
+          "offset": 245,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 246,
+          "op": "add",
+          "operand": null
+        },
+        {
+          "offset": 247,
+          "op": "stloc.s",
+          "operand": "V_4"
+        },
+        {
+          "offset": 249,
+          "op": "ldloc.s",
+          "operand": "V_4"
+        },
+        {
+          "offset": 251,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 252,
+          "op": "call",
+          "operand": "System.Int32 Investigation::get_NumSuspects()"
+        },
+        {
+          "offset": 257,
+          "op": "blt",
+          "operand": "IL_00c4: ldloc.s V_4"
+        },
+        {
+          "offset": 262,
+          "op": "br",
+          "operand": "IL_0150: ldarg.0"
+        },
+        {
+          "offset": 267,
+          "op": "ldloc.2",
+          "operand": null
+        },
+        {
+          "offset": 268,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 269,
+          "op": "newarr",
+          "operand": "System.Int32"
+        },
+        {
+          "offset": 274,
+          "op": "stfld",
+          "operand": "System.Int32[] InvestigationData/InvestigationArrestData::ActualOffenders"
+        },
+        {
+          "offset": 279,
+          "op": "ldloc.2",
+          "operand": null
+        },
+        {
+          "offset": 280,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 281,
+          "op": "call",
+          "operand": "System.Int32 Investigation::get_NumSuspects()"
+        },
+        {
+          "offset": 286,
+          "op": "newarr",
+          "operand": "System.Int32"
+        },
+        {
+          "offset": 291,
+          "op": "stfld",
+          "operand": "System.Int32[] InvestigationData/InvestigationArrestData::PossibleOffenders"
+        },
+        {
+          "offset": 296,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 297,
+          "op": "stloc.s",
+          "operand": "V_6"
+        },
+        {
+          "offset": 299,
+          "op": "br",
+          "operand": "IL_0143: ldloc.s V_6"
+        },
+        {
+          "offset": 304,
+          "op": "ldloc.2",
+          "operand": null
+        },
+        {
+          "offset": 305,
+          "op": "ldfld",
+          "operand": "System.Int32[] InvestigationData/InvestigationArrestData::PossibleOffenders"
+        },
+        {
+          "offset": 310,
+          "op": "ldloc.s",
+          "operand": "V_6"
+        },
+        {
+          "offset": 312,
+          "op": "ldloc.s",
+          "operand": "V_6"
+        },
+        {
+          "offset": 314,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 315,
+          "op": "add",
+          "operand": null
+        },
+        {
+          "offset": 316,
+          "op": "stelem.i4",
+          "operand": null
+        },
+        {
+          "offset": 317,
+          "op": "ldloc.s",
+          "operand": "V_6"
+        },
+        {
+          "offset": 319,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 320,
+          "op": "add",
+          "operand": null
+        },
+        {
+          "offset": 321,
+          "op": "stloc.s",
+          "operand": "V_6"
+        },
+        {
+          "offset": 323,
+          "op": "ldloc.s",
+          "operand": "V_6"
+        },
+        {
+          "offset": 325,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 326,
+          "op": "call",
+          "operand": "System.Int32 Investigation::get_NumSuspects()"
+        },
+        {
+          "offset": 331,
+          "op": "blt",
+          "operand": "IL_0130: ldloc.2"
+        },
+        {
+          "offset": 336,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 337,
+          "op": "ldfld",
+          "operand": "InvestigationData/InvestigationArrestData[] RGInvestigation::arrests"
+        },
+        {
+          "offset": 342,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 343,
+          "op": "ldloc.2",
+          "operand": null
+        },
+        {
+          "offset": 344,
+          "op": "stelem.ref",
+          "operand": null
+        },
+        {
+          "offset": 345,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 346,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 347,
+          "op": "add",
+          "operand": null
+        },
+        {
+          "offset": 348,
+          "op": "stloc.1",
+          "operand": null
+        },
+        {
+          "offset": 349,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 350,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 351,
+          "op": "ldfld",
+          "operand": "InvestigationData/InvestigationArrestData[] RGInvestigation::arrests"
+        },
+        {
+          "offset": 356,
+          "op": "ldlen",
+          "operand": null
+        },
+        {
+          "offset": 357,
+          "op": "conv.i4",
+          "operand": null
+        },
+        {
+          "offset": 358,
+          "op": "blt",
+          "operand": "IL_005d: newobj System.Void InvestigationData/InvestigationArrestData::.ctor()"
+        },
+        {
+          "offset": 363,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 364,
+          "op": "ldc.i4.s",
+          "operand": "16"
+        },
+        {
+          "offset": 366,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 367,
+          "op": "call",
+          "operand": "System.Int32[] RGInvestigation::get_CorrectOrder()"
+        },
+        {
+          "offset": 372,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 373,
+          "op": "call",
+          "operand": "System.Int32[] RGInvestigation::get_Scores()"
+        },
+        {
+          "offset": 378,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 379,
+          "op": "ldfld",
+          "operand": "InvestigationData/InvestigationArrestData[] RGInvestigation::arrests"
+        },
+        {
+          "offset": 384,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 385,
+          "op": "call",
+          "operand": "System.Boolean RGInvestigation::get_DetectiveCanDie()"
+        },
+        {
+          "offset": 390,
+          "op": "call",
+          "operand": "System.Void Investigation::Initialize(System.Int32,System.Int32[],System.Int32[],InvestigationData/InvestigationArrestData[],System.Boolean)"
+        },
+        {
+          "offset": 395,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    }
+  ]
+}

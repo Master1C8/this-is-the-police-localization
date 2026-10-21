@@ -1,0 +1,39 @@
+[
+  {
+    "name": "ArrestReasons",
+    "parent": "System.Enum",
+    "fields": [
+      {
+        "name": "value__",
+        "type": "System.Int32",
+        "access": "Public, SpecialName, RTSpecialName",
+        "constant": null
+      },
+      {
+        "name": "None",
+        "type": "ArrestReasons",
+        "access": "Public, Static, Literal, HasDefault",
+        "constant": 0
+      },
+      {
+        "name": "TooManyWarnings",
+        "type": "ArrestReasons",
+        "access": "Public, Static, Literal, HasDefault",
+        "constant": 1
+      },
+      {
+        "name": "UnderScrutiny",
+        "type": "ArrestReasons",
+        "access": "Public, Static, Literal, HasDefault",
+        "constant": 2
+      },
+      {
+        "name": "TooFewCops",
+        "type": "ArrestReasons",
+        "access": "Public, Static, Literal, HasDefault",
+        "constant": 3
+      }
+    ],
+    "methods": []
+  }
+]

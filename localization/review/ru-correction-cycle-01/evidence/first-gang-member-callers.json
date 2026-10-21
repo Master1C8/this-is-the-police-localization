@@ -1,0 +1,165 @@
+{
+  "target": "FirstGangMemberCaughtWindow",
+  "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "matches": [
+    {
+      "type": "InvestigationCollection",
+      "method": "System.Void InvestigationCollection::\u003CStartTheDay\u003Em__54(System.Action)",
+      "hits": [
+        53,
+        60
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "call",
+          "operand": "System.Collections.Generic.List\u00601\u003CSystem.String\u003E InvestigationCollection::get_GangInvestigationsToOpen()"
+        },
+        {
+          "offset": 6,
+          "op": "callvirt",
+          "operand": "System.Int32 System.Collections.Generic.List\u00601\u003CSystem.String\u003E::get_Count()"
+        },
+        {
+          "offset": 11,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 12,
+          "op": "ble",
+          "operand": "IL_0046: ldarg.1"
+        },
+        {
+          "offset": 17,
+          "op": "newobj",
+          "operand": "System.Void Gang::.ctor()"
+        },
+        {
+          "offset": 22,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 23,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 24,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 25,
+          "op": "call",
+          "operand": "System.Collections.Generic.List\u00601\u003CSystem.String\u003E InvestigationCollection::get_GangInvestigationsToOpen()"
+        },
+        {
+          "offset": 30,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 31,
+          "op": "callvirt",
+          "operand": "!0 System.Collections.Generic.List\u00601\u003CSystem.String\u003E::get_Item(System.Int32)"
+        },
+        {
+          "offset": 36,
+          "op": "callvirt",
+          "operand": "System.Void Gang::Initialize(System.String)"
+        },
+        {
+          "offset": 41,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 42,
+          "op": "call",
+          "operand": "System.Collections.Generic.List\u00601\u003CSystem.String\u003E InvestigationCollection::get_GangInvestigationsToOpen()"
+        },
+        {
+          "offset": 47,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 48,
+          "op": "callvirt",
+          "operand": "System.Void System.Collections.Generic.List\u00601\u003CSystem.String\u003E::RemoveAt(System.Int32)"
+        },
+        {
+          "offset": 53,
+          "op": "call",
+          "operand": "T BaseWindowSingleton\u00601\u003CFirstGangMemberCaughtWindow\u003E::get_Instance()"
+        },
+        {
+          "offset": 58,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 59,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 60,
+          "op": "callvirt",
+          "operand": "System.Void FirstGangMemberCaughtWindow::Show(Gang,System.Action)"
+        },
+        {
+          "offset": 65,
+          "op": "br",
+          "operand": "IL_004c: ret"
+        },
+        {
+          "offset": 70,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 71,
+          "op": "callvirt",
+          "operand": "System.Void System.Action::Invoke()"
+        },
+        {
+          "offset": 76,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "FirstGangMemberCaughtWindow",
+      "method": "System.Void FirstGangMemberCaughtWindow::.ctor()",
+      "hits": [
+        1
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "call",
+          "operand": "System.Void BaseWindowSingleton\u00601\u003CFirstGangMemberCaughtWindow\u003E::.ctor()"
+        },
+        {
+          "offset": 6,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    }
+  ]
+}

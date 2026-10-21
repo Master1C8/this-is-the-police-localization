@@ -1,0 +1,80 @@
+{
+  "assetPathId": 39259,
+  "data": {
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+      "m_FileID": 16777216,
+      "m_PathID": 12180258816
+    },
+    "m_Name": "ChurchDatabase",
+    "Items": [
+      {
+        "Id": "CHURCH0001",
+        "LocationId": "LOCATION0001",
+        "Day": 0,
+        "Time": 0.0,
+        "Duration": 0.0,
+        "NumCops": 5,
+        "Money": 75
+      },
+      {
+        "Id": "CHURCH0002",
+        "LocationId": "LOCATION0049",
+        "Day": 95,
+        "Time": 17.33333396911621,
+        "Duration": 60.0,
+        "NumCops": 6,
+        "Money": 55
+      },
+      {
+        "Id": "CHURCH0003",
+        "LocationId": "LOCATION3025",
+        "Day": 100,
+        "Time": 9.25,
+        "Duration": 60.0,
+        "NumCops": 4,
+        "Money": 50
+      },
+      {
+        "Id": "CHURCH0004",
+        "LocationId": "LOCATION0075",
+        "Day": 102,
+        "Time": 9.666666984558105,
+        "Duration": 60.0,
+        "NumCops": 3,
+        "Money": 42
+      },
+      {
+        "Id": "CHURCH0005",
+        "LocationId": "LOCATION0014",
+        "Day": 157,
+        "Time": 14.25,
+        "Duration": 60.0,
+        "NumCops": 5,
+        "Money": 72
+      },
+      {
+        "Id": "CHURCH0006",
+        "LocationId": "LOCATION0069",
+        "Day": 163,
+        "Time": 15.833333015441895,
+        "Duration": 60.0,
+        "NumCops": 4,
+        "Money": 49
+      },
+      {
+        "Id": "CHURCH0007",
+        "LocationId": "LOCATION2014",
+        "Day": 169,
+        "Time": 15.0,
+        "Duration": 60.0,
+        "NumCops": 6,
+        "Money": 66
+      }
+    ]
+  }
+}

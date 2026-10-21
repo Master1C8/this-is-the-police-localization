@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "excludedImagesAndCredits": "passed",
+  "checkedOutputFiles": 6140,
+  "checkedInstallationFiles": 90,
+  "textOccurrences": 10235,
+  "uniqueTextKeys": 10210,
+  "contextScalarsExactlyCompared": 50494,
+  "pngIntegrityDimensionsAndModes": 2467,
+  "allEightLanguageSlotsBinaryEquality": true,
+  "priorEnglishExtractionEquality": true,
+  "candidate": "not-supplied",
+  "semanticReview": "not-run",
+  "runtime": "not-run",
+  "containerReinsertion": "not-run",
+  "additionalWorldSpaceUiObjectsExactlyCompared": 8
+}

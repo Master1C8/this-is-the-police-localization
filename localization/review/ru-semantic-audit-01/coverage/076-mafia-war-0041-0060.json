@@ -1,0 +1,45 @@
+{
+  "kind": "actual-source-target-semantic-read-receipt",
+  "reviewer": "assigned assistant; original author; not independent",
+  "auditManifestSha256": "5fbf56045003a449c1781ef51b34a369d580f8b8ffb24583a32c37ec8c0ec978",
+  "batch": "localization/ru/batches/076-mafia-war-0041-0060.jsonl",
+  "batchSha256": "4c8d42b197804c1b10f8bdddfe017a8d1097b3482de7bf6625e17c264c114ce5",
+  "range": [
+    0,
+    19
+  ],
+  "reviewedFields": [
+    "complete English source",
+    "complete Russian target"
+  ],
+  "reviewedUids": [
+    "TextDatabase/06625",
+    "TextDatabase/06626",
+    "TextDatabase/06627",
+    "TextDatabase/06628",
+    "TextDatabase/06629",
+    "TextDatabase/06630",
+    "TextDatabase/06631",
+    "TextDatabase/06632",
+    "TextDatabase/06633",
+    "TextDatabase/06634",
+    "TextDatabase/06635",
+    "TextDatabase/06636",
+    "TextDatabase/06637",
+    "TextDatabase/06638",
+    "TextDatabase/06639",
+    "TextDatabase/06640",
+    "TextDatabase/06641",
+    "TextDatabase/06642",
+    "TextDatabase/06643",
+    "TextDatabase/06644"
+  ],
+  "fieldsRead": 20,
+  "findings": [],
+  "reviewNotes": [
+    "All 20 complete pairs read in two bounded untruncated views. Documents, stage bomb, uncertain body-parts parcel, bar raid, sewers, vehicle collision, lawyer, four missing couriers, office-opening hit, corpse dumping, false cop, boat attack, helicopter safe, hostage torture, psych ward, horse-dragged Clapper, courier chase, tongue-cut returnee, gamekeeper and final ranch assault retain requests and clues. No objective correction found.",
+    "No existing Russian localization consulted. Target unchanged."
+  ],
+  "runtimeLayout": "not established by this read",
+  "coverageMeaning": "20 actual source-target reads; not whole-corpus acceptance"
+}

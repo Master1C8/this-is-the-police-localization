@@ -1,0 +1,79 @@
+[
+  {
+    "uid": "TextDatabase/00630",
+    "id": "Continue",
+    "reasons": [
+      "R10: Save/load and navigation"
+    ]
+  },
+  {
+    "uid": "TextDatabase/00685",
+    "id": "Close",
+    "reasons": [
+      "R10: Save/load and navigation"
+    ]
+  },
+  {
+    "uid": "TextDatabase/00937",
+    "id": "Proceed",
+    "reasons": [
+      "R10: Save/load and navigation"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01537",
+    "id": "Retry",
+    "reasons": [
+      "R10: Save/load and navigation"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01575",
+    "id": "SaveErrorMessage",
+    "reasons": [
+      "R10: Save/load and navigation"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01576",
+    "id": "SaveErrorMessagePS4",
+    "reasons": [
+      "R10: Save/load and navigation"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01577",
+    "id": "ContinueWithoutSave",
+    "reasons": [
+      "R10: Save/load and navigation"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01578",
+    "id": "LoadErrorMessage",
+    "reasons": [
+      "R10: Save/load and navigation"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01579",
+    "id": "LoadErrorMessageCorrupt",
+    "reasons": [
+      "R10: Save/load and navigation"
+    ]
+  },
+  {
+    "uid": "code:CDPlayer.UpdateLCD/open",
+    "id": "VNR_CODE_CDPlayer_UpdateLCD_open",
+    "reasons": [
+      "R13: Font roles and compact displays"
+    ]
+  },
+  {
+    "uid": "code:CDPlayer.UpdateLCD/playing-start",
+    "id": "VNR_CODE_CDPlayer_UpdateLCD_playing_start",
+    "reasons": [
+      "R13: Font roles and compact displays"
+    ]
+  }
+]

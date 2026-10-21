@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "status": "source-exported; full source/editorial/renderer acceptance remains separate",
+  "sourceLocale": "en",
+  "files": [
+    {
+      "path": "ui-source.en.jsonl",
+      "kind": "serialized-logical-text",
+      "occurrences": 47,
+      "sha256": "e3ec511c28dc76d2169fd9d005088d5f68ea9cf9d2327ce149ee43b4479c39ce"
+    },
+    {
+      "path": "code-source.en.jsonl",
+      "kind": "code-visible-text",
+      "occurrences": 15,
+      "sha256": "b9413508fdb5fe7be593bc709b39a93af0fcf47898fe946cb4f5c1de1c05a152"
+    }
+  ],
+  "inputHashes": {
+    "localization/review/ui-extra-source-candidates.json": "a041c5d67640d7e4b4d19946ed35842f288814122cb29a0ff879d355e3e2e7ae",
+    "localization/review/code-extra-source-candidates.json": "8ebaefee902304ae7715af73f54fc290e27a1e000060bccc041b38c4d92b8710",
+    "localization/assets/text/source.en.jsonl": "06345d938d61582b97c96e7a076156afbfe40092d2e9208eb6b792dc316efe85"
+  },
+  "generatorSha256": "75708385068525d0c2ef642511439a283a4322b939360e508548bf93a8ca5963",
+  "commitBoundary": "Manifest written last; incomplete directories must not be assigned to translators. No targets authored; original installation untouched."
+}

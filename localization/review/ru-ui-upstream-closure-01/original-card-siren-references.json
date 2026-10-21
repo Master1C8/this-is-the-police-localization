@@ -1,0 +1,127 @@
+{
+  "kind": "source-only-nontext-prefab-pointer-diagnostic",
+  "sourceResourceSha256": "79e8b1fb2158655ed4f221629e3c41c87d1a821ed842d98d470cada0449e7c9c",
+  "rows": [
+    {
+      "pathId": 43208,
+      "rawSha256": "92a80244ed6b6c911bf3bafa7f4ee8d1a550cb330310c3f3e06f1b84a2ebd727",
+      "sirenPointer": {
+        "m_FileID": 0,
+        "m_PathID": 42090
+      },
+      "cardHierarchy": [
+        {
+          "pathId": 15079,
+          "name": "ResourceCardSwat"
+        }
+      ],
+      "sirenHierarchy": [
+        {
+          "pathId": 8307,
+          "name": "Siren"
+        },
+        {
+          "pathId": 12499,
+          "name": "Root"
+        },
+        {
+          "pathId": 15079,
+          "name": "ResourceCardSwat"
+        }
+      ],
+      "sirenIsInsideCardHierarchy": true
+    },
+    {
+      "pathId": 45444,
+      "rawSha256": "866f45a4a2799339d2d0713f5fc8bb5355ad4333b3c34f881271011b7a0158bf",
+      "sirenPointer": {
+        "m_FileID": 0,
+        "m_PathID": 52538
+      },
+      "cardHierarchy": [
+        {
+          "pathId": 9256,
+          "name": "ResourceCardEmployee"
+        }
+      ],
+      "sirenHierarchy": [
+        {
+          "pathId": 11681,
+          "name": "Siren"
+        },
+        {
+          "pathId": 13537,
+          "name": "Root"
+        },
+        {
+          "pathId": 9256,
+          "name": "ResourceCardEmployee"
+        }
+      ],
+      "sirenIsInsideCardHierarchy": true
+    },
+    {
+      "pathId": 49652,
+      "rawSha256": "c5d2a12d7fef3965f105e2401dca2eb1ab07b0cf67a68d2b02d85962a519403c",
+      "sirenPointer": {
+        "m_FileID": 0,
+        "m_PathID": 41893
+      },
+      "cardHierarchy": [
+        {
+          "pathId": 9549,
+          "name": "LeadDetective"
+        },
+        {
+          "pathId": 8374,
+          "name": "Slots"
+        },
+        {
+          "pathId": 13926,
+          "name": "Mission"
+        },
+        {
+          "pathId": 7608,
+          "name": "Window"
+        },
+        {
+          "pathId": 7405,
+          "name": "ArrestDispatchWindow"
+        }
+      ],
+      "sirenHierarchy": [
+        {
+          "pathId": 9450,
+          "name": "Siren"
+        },
+        {
+          "pathId": 15538,
+          "name": "Root"
+        },
+        {
+          "pathId": 9549,
+          "name": "LeadDetective"
+        },
+        {
+          "pathId": 8374,
+          "name": "Slots"
+        },
+        {
+          "pathId": 13926,
+          "name": "Mission"
+        },
+        {
+          "pathId": 7608,
+          "name": "Window"
+        },
+        {
+          "pathId": 7405,
+          "name": "ArrestDispatchWindow"
+        }
+      ],
+      "sirenIsInsideCardHierarchy": true
+    }
+  ],
+  "scriptSha256": "7848207758db02741024f55ab9a7ea6607dbe9faa9f56c41e6295cb68f43b8b0",
+  "scope": "Original nontext ResourceCard/Siren/GameObject/Transform records only; no localized text table read."
+}

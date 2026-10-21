@@ -1,0 +1,126 @@
+[
+  {
+    "name": "Gang",
+    "parent": "System.Object",
+    "fields": [
+      {
+        "name": "\u003CId\u003Ek__BackingField",
+        "type": "System.String",
+        "access": "Private",
+        "constant": null
+      },
+      {
+        "name": "\u003CMembers\u003Ek__BackingField",
+        "type": "System.Collections.Generic.List\u00601\u003CGangMember\u003E",
+        "access": "Private",
+        "constant": null
+      },
+      {
+        "name": "\u003CIsBeingInvestigated\u003Ek__BackingField",
+        "type": "System.Boolean",
+        "access": "Private",
+        "constant": null
+      },
+      {
+        "name": "\u003CIsClosed\u003Ek__BackingField",
+        "type": "System.Boolean",
+        "access": "Private",
+        "constant": null
+      }
+    ],
+    "methods": [
+      {
+        "name": "System.Void Gang::.ctor()",
+        "access": "Public, HideBySig, SpecialName, RTSpecialName"
+      },
+      {
+        "name": "System.String Gang::get_Id()",
+        "access": "Public, HideBySig, SpecialName"
+      },
+      {
+        "name": "System.Void Gang::set_Id(System.String)",
+        "access": "Public, HideBySig, SpecialName"
+      },
+      {
+        "name": "System.String Gang::get_Name()",
+        "access": "Public, HideBySig, SpecialName"
+      },
+      {
+        "name": "UnityEngine.Sprite Gang::get_Logo()",
+        "access": "Public, HideBySig, SpecialName"
+      },
+      {
+        "name": "System.Collections.Generic.List\u00601\u003CGangMember\u003E Gang::get_Members()",
+        "access": "Public, HideBySig, SpecialName"
+      },
+      {
+        "name": "System.Void Gang::set_Members(System.Collections.Generic.List\u00601\u003CGangMember\u003E)",
+        "access": "Public, HideBySig, SpecialName"
+      },
+      {
+        "name": "System.Int32 Gang::get_NumInformers()",
+        "access": "Public, HideBySig, SpecialName"
+      },
+      {
+        "name": "System.Int32 Gang::get_NumAllMembers()",
+        "access": "Public, HideBySig, SpecialName"
+      },
+      {
+        "name": "System.Int32 Gang::get_Reward()",
+        "access": "Public, HideBySig, SpecialName"
+      },
+      {
+        "name": "System.Boolean Gang::get_HasInterrogation()",
+        "access": "Public, HideBySig, SpecialName"
+      },
+      {
+        "name": "System.Boolean Gang::get_IsBeingInvestigated()",
+        "access": "Public, HideBySig, SpecialName"
+      },
+      {
+        "name": "System.Void Gang::set_IsBeingInvestigated(System.Boolean)",
+        "access": "Public, HideBySig, SpecialName"
+      },
+      {
+        "name": "System.Boolean Gang::get_IsFailed()",
+        "access": "Public, HideBySig, SpecialName"
+      },
+      {
+        "name": "System.Boolean Gang::get_IsEliminated()",
+        "access": "Public, HideBySig, SpecialName"
+      },
+      {
+        "name": "System.Boolean Gang::get_IsClosed()",
+        "access": "Public, HideBySig, SpecialName"
+      },
+      {
+        "name": "System.Void Gang::set_IsClosed(System.Boolean)",
+        "access": "Public, HideBySig, SpecialName"
+      },
+      {
+        "name": "System.Void Gang::OnDeserialization()",
+        "access": "Public, HideBySig"
+      },
+      {
+        "name": "System.Void Gang::Initialize(System.String)",
+        "access": "Public, HideBySig"
+      },
+      {
+        "name": "GangMember Gang::GetInvestigationMember(System.String)",
+        "access": "Public, HideBySig"
+      },
+      {
+        "name": "System.Void Gang::OnInvestigationSuccessful(Investigation)",
+        "access": "Public, HideBySig"
+      },
+      {
+        "name": "System.Void Gang::OnInvestigationFailed(Investigation)",
+        "access": "Public, HideBySig"
+      },
+      {
+        "name": "System.Void Gang::Close()",
+        "access": "Public, HideBySig"
+      }
+    ]
+  }
+]

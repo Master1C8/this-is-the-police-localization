@@ -1,0 +1,80 @@
+{
+  "kind": "actual-source-target-semantic-read-receipt",
+  "reviewer": "assigned assistant; original author; not independent",
+  "auditManifestSha256": "5fbf56045003a449c1781ef51b34a369d580f8b8ffb24583a32c37ec8c0ec978",
+  "batch": "localization/ru/batches/074-sidejobs-0026-0032.jsonl",
+  "batchSha256": "c0ec67f6c1f8252dfc2fe8252942a9c8d616e49a4ff6b94f0aecab4d24e1b960",
+  "range": [
+    0,
+    21
+  ],
+  "reviewedFields": [
+    "complete English source",
+    "complete Russian target"
+  ],
+  "reviewedUids": [
+    "TextDatabase/06557",
+    "TextDatabase/06558",
+    "TextDatabase/06559",
+    "TextDatabase/06561",
+    "TextDatabase/06562",
+    "TextDatabase/06563",
+    "TextDatabase/06565",
+    "TextDatabase/06566",
+    "TextDatabase/06567",
+    "TextDatabase/06568",
+    "TextDatabase/06569",
+    "TextDatabase/06570",
+    "TextDatabase/06571",
+    "TextDatabase/06572",
+    "TextDatabase/06573",
+    "TextDatabase/06574",
+    "TextDatabase/06575",
+    "TextDatabase/06577",
+    "TextDatabase/06578",
+    "TextDatabase/06579",
+    "TextDatabase/06581",
+    "TextDatabase/06582"
+  ],
+  "fieldsRead": 22,
+  "findings": [
+    {
+      "id": "SIDE0027_TEXT",
+      "type": "unsupported-speaker-gender",
+      "reason": "Approved secondary reference side0027 records gender/pronouns unknown; male first-person past tense is unsupported.",
+      "uid": "TextDatabase/06562",
+      "observedTarget": "«Джек, только что написал новый хит, нужны копы на бэк-вокал. Ищу самых брутальных ребят. Тебе подкину денег, им — выпивка без ограничений. Хочу стопроцентную натуральность, сечёшь?»",
+      "proposedTarget": "«Джек, у меня только что появился новый хит, нужны копы на бэк-вокал. Ищу самых брутальных ребят. Тебе подкину денег, им — выпивка без ограничений. Хочу стопроцентную натуральность, сечёшь?»",
+      "proposedReplacements": [
+        {
+          "before": "только что написал новый хит",
+          "after": "у меня только что появился новый хит"
+        }
+      ],
+      "status": "queued; not applied"
+    },
+    {
+      "id": "SIDE0027_RESULT",
+      "type": "unsupported-speaker-gender",
+      "reason": "Said/decided are attributed to MC Drumpf whose reference requires neutral wording. The later male pronouns refer to the dynamically selected officer, not MC.",
+      "uid": "TextDatabase/06563",
+      "observedTarget": "«Шеф, спасибо, отлично провели время. После всего выпитого этот трек у меня аж до дыр затёрся! МС Друмпф сказал, что <RandomSurname> выдаёт классный вайб, и решил записать вместе целый альбом. Больше на работе не увидим, только на сцене».",
+      "proposedTarget": "«Шеф, спасибо, отлично провели время. После всего выпитого этот трек у меня аж до дыр затёрся! МС Друмпф считает, что <RandomSurname> выдаёт классный вайб: решено записать вместе целый альбом. Больше на работе не увидим, только на сцене».",
+      "proposedReplacements": [
+        {
+          "before": "МС Друмпф сказал, что <RandomSurname> выдаёт классный вайб, и решил записать вместе целый альбом.",
+          "after": "МС Друмпф считает, что <RandomSurname> выдаёт классный вайб: решено записать вместе целый альбом."
+        }
+      ],
+      "status": "queued; not applied"
+    }
+  ],
+  "reviewNotes": [
+    "All 22 complete pairs read in two bounded untruncated views. Model agency/rapper album resignations, ranch intimidation and five promised versus two funded jobs, Japanese star and training, academy retraining, firefighter memorial rugby tie and candy-factory proposal retained.",
+    "Approved source/reference-list.json entries side0027/0029/0030/0031 read for actual unresolved speaker evidence. MC Drumpf is unknown gender/pronouns; two explicit masculine speaker agreements queued for neutral repair. Cop pronouns are not mistaken for rapper pronouns.",
+    "SIDE0029_SPECIAL dynamic Asian-officer dependency belongs to earlier same-ID correction context; current target avoids gendered finite agreement. No new duplicate finding.",
+    "No existing Russian localization consulted. Target unchanged."
+  ],
+  "runtimeLayout": "not established by this read",
+  "coverageMeaning": "22 actual source-target reads; not whole-corpus acceptance"
+}

@@ -1,0 +1,4 @@
+locale=RussianVNRevival
+scene=Startup
+languageCount=9
+label=HoldToSkip; object=Text

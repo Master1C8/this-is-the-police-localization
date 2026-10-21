@@ -1,0 +1,81 @@
+{
+  "status": "bounded-menu-probe-completed-font-repair-pending",
+  "sourceSha256": "79e8b1fb2158655ed4f221629e3c41c87d1a821ed842d98d470cada0449e7c9c",
+  "patchedSha256": "5a4979a9ffc35b6a4582bad3e035ba10c7b7b814875dc28aa3430d8a926f2f6e",
+  "objectsCompared": 55732,
+  "changedObjectIds": [
+    39290
+  ],
+  "noopContainerAllObjectsExact": true,
+  "allEightOriginalLanguageSlotsExact": true,
+  "appendedSlot": 8,
+  "runtimeLocale": "RussianVNRevival",
+  "syntheticProbeRows": 10235,
+  "adapter": {
+    "status": "static-adapter-passed-runtime-pending",
+    "runtimeLocale": "RussianVNRevival",
+    "runtimeValue": 1000,
+    "publishingLocale": "ru",
+    "displayName": "Русский (VN Revival)",
+    "originalLanguagesPreserved": true,
+    "enumXmlRoundtrip": true,
+    "methodsCompared": 12986,
+    "changedMethods": [
+      "System.Boolean InvestigationDatabase::CheckForLanguageExclusivity(InvestigationData)",
+      "System.Void TextDatabase::ChangeCulture(UnityEngine.SystemLanguage)"
+    ],
+    "files": [
+      {
+        "path": "UnityEngine.dll",
+        "sourceSha256": "5f3c9fdb48d95220acb924bc129eb56b4cff16757d1dcd68fdb8503af7eca51e",
+        "outputSha256": "4073c9dc0953fc16af914b975040f7343f33f6a2ff1835beabce886466b10364"
+      },
+      {
+        "path": "Assembly-CSharp.dll",
+        "sourceSha256": "cea2625276f2503b77c0b2d620f284288c3dce6d54726f8b38c184c3a81171b6",
+        "outputSha256": "6461a5988d70e574bb5412d4390c63cf76fdb6d90c02a8108aaf526b626f19d6"
+      }
+    ]
+  },
+  "officialRussianWordingConsulted": false,
+  "samples": {
+    "LocalizedLanguageName": "Русский (VN Revival)",
+    "NewGame": "ЁЖИК — «ЩУКА»",
+    "Continue": "ЙЦУКЕН 0123456789",
+    "Options": "ёЁ йЙ ъЪ ыЫ ьЬ",
+    "Exit": "ЖЩЦЧШ ЭЮЯ"
+  },
+  "app": "/Users/antonkrutov/Desktop/This is police/localization/probes/ru-20261021-02/Police RU Probe.app",
+  "profile": "/Users/antonkrutov/Library/Application Support/VNRevivalQA/PoliceRUProbe20261021V2",
+  "profilePrepared": true,
+  "originalInstallationModified": false,
+  "screenshots": [
+    {
+      "path": "raw/menu-cyrillic.png",
+      "sha256": "04e66a77a535cbb846124ff865a43c581fc9355573734f2db3f821c18a66d40c",
+      "scope": "raw CUA window capture including titlebar; technical review only, not publication screenshot"
+    }
+  ],
+  "builderSha256": "91a90f75f8a5b57370bf100510f95bb8fc4373a3860bcabcf2fe2d083ba2a964",
+  "pid": 62915,
+  "runtime": {
+    "customLocaleLoaded": true,
+    "profileIsolationVerifiedInLog": true,
+    "menuCyrillic": "visible including Ё/ё, Й/й, hard/soft signs; menu forces uppercase",
+    "missingGlyphs": [
+      {
+        "codepoint": 8212,
+        "status": "failed; replaced with space by TMP; font fallback repair pending"
+      }
+    ],
+    "progression": "Intro skip to title and Story/options submenus verified; dialogue/choices not yet tested",
+    "languagePicker": "not-tested",
+    "nextProbe": "Temporary QA bridge to invoke actual game UI callbacks; synthesized pointer events were not accepted reliably"
+  },
+  "automationFallback": {
+    "preferred": "Oculix adapted from Stardew",
+    "failure": "Oculix Mouse.init: Mouse not useable (blocked) after game activation; smoke captures previously succeeded",
+    "used": "CUA attached to exact task-owned game bundle; no owner browser controlled"
+  },
+  "termination": "Verified task-owned PID 62915 sent SIGTERM for next immutable probe; confirmation pending"
+}

@@ -1,0 +1,970 @@
+{
+  "target": "body:VizorRating",
+  "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "matches": [
+    {
+      "type": "VizorRating",
+      "method": "System.Void VizorRating::.ctor()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "call",
+          "operand": "System.Void UnityEngine.MonoBehaviour::.ctor()"
+        },
+        {
+          "offset": 6,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "VizorRating",
+      "method": "System.Void VizorRating::Initialize()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "call",
+          "operand": "System.Int32 VizorRating::GetRating()"
+        },
+        {
+          "offset": 6,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 7,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 8,
+          "op": "ldc.i4.m1",
+          "operand": null
+        },
+        {
+          "offset": 9,
+          "op": "bne.un",
+          "operand": "IL_006d: ldarg.0"
+        },
+        {
+          "offset": 14,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 15,
+          "op": "ldfld",
+          "operand": "UnityEngine.GameObject VizorRating::QuestionMark"
+        },
+        {
+          "offset": 20,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 21,
+          "op": "callvirt",
+          "operand": "System.Void UnityEngine.GameObject::SetActive(System.Boolean)"
+        },
+        {
+          "offset": 26,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 27,
+          "op": "stloc.1",
+          "operand": null
+        },
+        {
+          "offset": 28,
+          "op": "br",
+          "operand": "IL_0033: ldloc.1"
+        },
+        {
+          "offset": 33,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 34,
+          "op": "ldfld",
+          "operand": "UnityEngine.GameObject[] VizorRating::ThumbsUp"
+        },
+        {
+          "offset": 39,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 40,
+          "op": "ldelem.ref",
+          "operand": null
+        },
+        {
+          "offset": 41,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 42,
+          "op": "callvirt",
+          "operand": "System.Void UnityEngine.GameObject::SetActive(System.Boolean)"
+        },
+        {
+          "offset": 47,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 48,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 49,
+          "op": "add",
+          "operand": null
+        },
+        {
+          "offset": 50,
+          "op": "stloc.1",
+          "operand": null
+        },
+        {
+          "offset": 51,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 52,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 53,
+          "op": "ldfld",
+          "operand": "UnityEngine.GameObject[] VizorRating::ThumbsUp"
+        },
+        {
+          "offset": 58,
+          "op": "ldlen",
+          "operand": null
+        },
+        {
+          "offset": 59,
+          "op": "conv.i4",
+          "operand": null
+        },
+        {
+          "offset": 60,
+          "op": "blt",
+          "operand": "IL_0021: ldarg.0"
+        },
+        {
+          "offset": 65,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 66,
+          "op": "stloc.2",
+          "operand": null
+        },
+        {
+          "offset": 67,
+          "op": "br",
+          "operand": "IL_005a: ldloc.2"
+        },
+        {
+          "offset": 72,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 73,
+          "op": "ldfld",
+          "operand": "UnityEngine.GameObject[] VizorRating::ThumbsDown"
+        },
+        {
+          "offset": 78,
+          "op": "ldloc.2",
+          "operand": null
+        },
+        {
+          "offset": 79,
+          "op": "ldelem.ref",
+          "operand": null
+        },
+        {
+          "offset": 80,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 81,
+          "op": "callvirt",
+          "operand": "System.Void UnityEngine.GameObject::SetActive(System.Boolean)"
+        },
+        {
+          "offset": 86,
+          "op": "ldloc.2",
+          "operand": null
+        },
+        {
+          "offset": 87,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 88,
+          "op": "add",
+          "operand": null
+        },
+        {
+          "offset": 89,
+          "op": "stloc.2",
+          "operand": null
+        },
+        {
+          "offset": 90,
+          "op": "ldloc.2",
+          "operand": null
+        },
+        {
+          "offset": 91,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 92,
+          "op": "ldfld",
+          "operand": "UnityEngine.GameObject[] VizorRating::ThumbsDown"
+        },
+        {
+          "offset": 97,
+          "op": "ldlen",
+          "operand": null
+        },
+        {
+          "offset": 98,
+          "op": "conv.i4",
+          "operand": null
+        },
+        {
+          "offset": 99,
+          "op": "blt",
+          "operand": "IL_0048: ldarg.0"
+        },
+        {
+          "offset": 104,
+          "op": "br",
+          "operand": "IL_00d5: ret"
+        },
+        {
+          "offset": 109,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 110,
+          "op": "ldfld",
+          "operand": "UnityEngine.GameObject VizorRating::QuestionMark"
+        },
+        {
+          "offset": 115,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 116,
+          "op": "callvirt",
+          "operand": "System.Void UnityEngine.GameObject::SetActive(System.Boolean)"
+        },
+        {
+          "offset": 121,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 122,
+          "op": "stloc.3",
+          "operand": null
+        },
+        {
+          "offset": 123,
+          "op": "br",
+          "operand": "IL_0095: ldloc.3"
+        },
+        {
+          "offset": 128,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 129,
+          "op": "ldfld",
+          "operand": "UnityEngine.GameObject[] VizorRating::ThumbsUp"
+        },
+        {
+          "offset": 134,
+          "op": "ldloc.3",
+          "operand": null
+        },
+        {
+          "offset": 135,
+          "op": "ldelem.ref",
+          "operand": null
+        },
+        {
+          "offset": 136,
+          "op": "ldloc.3",
+          "operand": null
+        },
+        {
+          "offset": 137,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 138,
+          "op": "clt",
+          "operand": null
+        },
+        {
+          "offset": 140,
+          "op": "callvirt",
+          "operand": "System.Void UnityEngine.GameObject::SetActive(System.Boolean)"
+        },
+        {
+          "offset": 145,
+          "op": "ldloc.3",
+          "operand": null
+        },
+        {
+          "offset": 146,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 147,
+          "op": "add",
+          "operand": null
+        },
+        {
+          "offset": 148,
+          "op": "stloc.3",
+          "operand": null
+        },
+        {
+          "offset": 149,
+          "op": "ldloc.3",
+          "operand": null
+        },
+        {
+          "offset": 150,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 151,
+          "op": "ldfld",
+          "operand": "UnityEngine.GameObject[] VizorRating::ThumbsUp"
+        },
+        {
+          "offset": 156,
+          "op": "ldlen",
+          "operand": null
+        },
+        {
+          "offset": 157,
+          "op": "conv.i4",
+          "operand": null
+        },
+        {
+          "offset": 158,
+          "op": "blt",
+          "operand": "IL_0080: ldarg.0"
+        },
+        {
+          "offset": 163,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 164,
+          "op": "stloc.s",
+          "operand": "V_4"
+        },
+        {
+          "offset": 166,
+          "op": "br",
+          "operand": "IL_00c6: ldloc.s V_4"
+        },
+        {
+          "offset": 171,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 172,
+          "op": "ldfld",
+          "operand": "UnityEngine.GameObject[] VizorRating::ThumbsDown"
+        },
+        {
+          "offset": 177,
+          "op": "ldloc.s",
+          "operand": "V_4"
+        },
+        {
+          "offset": 179,
+          "op": "ldelem.ref",
+          "operand": null
+        },
+        {
+          "offset": 180,
+          "op": "ldloc.s",
+          "operand": "V_4"
+        },
+        {
+          "offset": 182,
+          "op": "ldc.i4.3",
+          "operand": null
+        },
+        {
+          "offset": 183,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 184,
+          "op": "sub",
+          "operand": null
+        },
+        {
+          "offset": 185,
+          "op": "clt",
+          "operand": null
+        },
+        {
+          "offset": 187,
+          "op": "callvirt",
+          "operand": "System.Void UnityEngine.GameObject::SetActive(System.Boolean)"
+        },
+        {
+          "offset": 192,
+          "op": "ldloc.s",
+          "operand": "V_4"
+        },
+        {
+          "offset": 194,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 195,
+          "op": "add",
+          "operand": null
+        },
+        {
+          "offset": 196,
+          "op": "stloc.s",
+          "operand": "V_4"
+        },
+        {
+          "offset": 198,
+          "op": "ldloc.s",
+          "operand": "V_4"
+        },
+        {
+          "offset": 200,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 201,
+          "op": "ldfld",
+          "operand": "UnityEngine.GameObject[] VizorRating::ThumbsDown"
+        },
+        {
+          "offset": 206,
+          "op": "ldlen",
+          "operand": null
+        },
+        {
+          "offset": 207,
+          "op": "conv.i4",
+          "operand": null
+        },
+        {
+          "offset": 208,
+          "op": "blt",
+          "operand": "IL_00ab: ldarg.0"
+        },
+        {
+          "offset": 213,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "VizorRating",
+      "method": "System.Int32 VizorRating::GetRating()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldfld",
+          "operand": "VizorRatingTypes VizorRating::Type"
+        },
+        {
+          "offset": 6,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 7,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 8,
+          "op": "switch",
+          "operand": "IL_001e,IL_0025,IL_002c"
+        },
+        {
+          "offset": 25,
+          "op": "br",
+          "operand": "IL_0033: ldstr \u0022Invalid rating type: \u0022"
+        },
+        {
+          "offset": 30,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 31,
+          "op": "call",
+          "operand": "System.Int32 VizorRating::GetCityHallRating()"
+        },
+        {
+          "offset": 36,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 37,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 38,
+          "op": "call",
+          "operand": "System.Int32 VizorRating::GetMafiaRating()"
+        },
+        {
+          "offset": 43,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 44,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 45,
+          "op": "call",
+          "operand": "System.Int32 VizorRating::GetPoliceStationRating()"
+        },
+        {
+          "offset": 50,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 51,
+          "op": "ldstr",
+          "operand": "Invalid rating type: "
+        },
+        {
+          "offset": 56,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 57,
+          "op": "ldfld",
+          "operand": "VizorRatingTypes VizorRating::Type"
+        },
+        {
+          "offset": 62,
+          "op": "box",
+          "operand": "VizorRatingTypes"
+        },
+        {
+          "offset": 67,
+          "op": "call",
+          "operand": "System.String System.String::Concat(System.Object,System.Object)"
+        },
+        {
+          "offset": 72,
+          "op": "newobj",
+          "operand": "System.Void System.ApplicationException::.ctor(System.String)"
+        },
+        {
+          "offset": 77,
+          "op": "throw",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "VizorRating",
+      "method": "System.Int32 VizorRating::GetCityHallRating()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 6,
+          "op": "callvirt",
+          "operand": "CityHall GameState::get_CityHall()"
+        },
+        {
+          "offset": 11,
+          "op": "callvirt",
+          "operand": "System.Int32 CityHall::get_Loyalty()"
+        },
+        {
+          "offset": 16,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 21,
+          "op": "ldfld",
+          "operand": "System.Int32 GameParametersDatabase::VizorCityHallRating1"
+        },
+        {
+          "offset": 26,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 31,
+          "op": "ldfld",
+          "operand": "System.Int32 GameParametersDatabase::VizorCityHallRating2"
+        },
+        {
+          "offset": 36,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 41,
+          "op": "ldfld",
+          "operand": "System.Int32 GameParametersDatabase::VizorCityHallRating3"
+        },
+        {
+          "offset": 46,
+          "op": "call",
+          "operand": "System.Int32 VizorRating::GetRating(System.Int32,System.Int32,System.Int32,System.Int32)"
+        },
+        {
+          "offset": 51,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "VizorRating",
+      "method": "System.Int32 VizorRating::GetMafiaRating()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 6,
+          "op": "callvirt",
+          "operand": "Mafia GameState::get_Mafia()"
+        },
+        {
+          "offset": 11,
+          "op": "callvirt",
+          "operand": "System.Int32 Mafia::get_Loyalty()"
+        },
+        {
+          "offset": 16,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 21,
+          "op": "ldfld",
+          "operand": "System.Int32 GameParametersDatabase::VizorMafiaRating1"
+        },
+        {
+          "offset": 26,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 31,
+          "op": "ldfld",
+          "operand": "System.Int32 GameParametersDatabase::VizorMafiaRating2"
+        },
+        {
+          "offset": 36,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 41,
+          "op": "ldfld",
+          "operand": "System.Int32 GameParametersDatabase::VizorMafiaRating3"
+        },
+        {
+          "offset": 46,
+          "op": "call",
+          "operand": "System.Int32 VizorRating::GetRating(System.Int32,System.Int32,System.Int32,System.Int32)"
+        },
+        {
+          "offset": 51,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "VizorRating",
+      "method": "System.Int32 VizorRating::GetPoliceStationRating()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 5,
+          "op": "callvirt",
+          "operand": "EmployeeCollection GameState::get_Employees()"
+        },
+        {
+          "offset": 10,
+          "op": "callvirt",
+          "operand": "Snitch EmployeeCollection::get_Snitch()"
+        },
+        {
+          "offset": 15,
+          "op": "callvirt",
+          "operand": "System.Boolean Snitch::get_CanHireNewSnitch()"
+        },
+        {
+          "offset": 20,
+          "op": "brfalse",
+          "operand": "IL_001b: ldarg.0"
+        },
+        {
+          "offset": 25,
+          "op": "ldc.i4.m1",
+          "operand": null
+        },
+        {
+          "offset": 26,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 27,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 28,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 33,
+          "op": "callvirt",
+          "operand": "EmployeeCollection GameState::get_Employees()"
+        },
+        {
+          "offset": 38,
+          "op": "callvirt",
+          "operand": "System.Int32 EmployeeCollection::get_TeamLoyalty()"
+        },
+        {
+          "offset": 43,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 48,
+          "op": "ldfld",
+          "operand": "System.Int32 GameParametersDatabase::VizorPoliceStationRating1"
+        },
+        {
+          "offset": 53,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 58,
+          "op": "ldfld",
+          "operand": "System.Int32 GameParametersDatabase::VizorPoliceStationRating2"
+        },
+        {
+          "offset": 63,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 68,
+          "op": "ldfld",
+          "operand": "System.Int32 GameParametersDatabase::VizorPoliceStationRating3"
+        },
+        {
+          "offset": 73,
+          "op": "call",
+          "operand": "System.Int32 VizorRating::GetRating(System.Int32,System.Int32,System.Int32,System.Int32)"
+        },
+        {
+          "offset": 78,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "VizorRating",
+      "method": "System.Int32 VizorRating::GetRating(System.Int32,System.Int32,System.Int32,System.Int32)",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldarg.s",
+          "operand": "rating3"
+        },
+        {
+          "offset": 3,
+          "op": "blt",
+          "operand": "IL_000a: ldarg.1"
+        },
+        {
+          "offset": 8,
+          "op": "ldc.i4.3",
+          "operand": null
+        },
+        {
+          "offset": 9,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 10,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 11,
+          "op": "ldarg.3",
+          "operand": null
+        },
+        {
+          "offset": 12,
+          "op": "blt",
+          "operand": "IL_0013: ldarg.1"
+        },
+        {
+          "offset": 17,
+          "op": "ldc.i4.2",
+          "operand": null
+        },
+        {
+          "offset": 18,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 19,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 20,
+          "op": "ldarg.2",
+          "operand": null
+        },
+        {
+          "offset": 21,
+          "op": "blt",
+          "operand": "IL_001c: ldc.i4.0"
+        },
+        {
+          "offset": 26,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 27,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 28,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 29,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1010 @@
+{
+  "target": "PsychoTestButton::Initialize",
+  "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "matches": [
+    {
+      "type": "PsychoTestScreen/\u003CShowPicture\u003Ec__Iterator7D",
+      "method": "System.Boolean PsychoTestScreen/\u003CShowPicture\u003Ec__Iterator7D::MoveNext()",
+      "hits": [
+        308
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldfld",
+          "operand": "System.Int32 PsychoTestScreen/\u003CShowPicture\u003Ec__Iterator7D::$PC"
+        },
+        {
+          "offset": 6,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 7,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 8,
+          "op": "ldc.i4.m1",
+          "operand": null
+        },
+        {
+          "offset": 9,
+          "op": "stfld",
+          "operand": "System.Int32 PsychoTestScreen/\u003CShowPicture\u003Ec__Iterator7D::$PC"
+        },
+        {
+          "offset": 14,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 15,
+          "op": "switch",
+          "operand": "IL_0031,IL_0155,IL_018b,IL_01c9,IL_0238,IL_0275"
+        },
+        {
+          "offset": 44,
+          "op": "br",
+          "operand": "IL_02a6: ldc.i4.0"
+        },
+        {
+          "offset": 49,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 50,
+          "op": "ldfld",
+          "operand": "System.Int32 PsychoTestScreen/\u003CShowPicture\u003Ec__Iterator7D::index"
+        },
+        {
+          "offset": 55,
+          "op": "call",
+          "operand": "PsychoTestDatabase PsychoTestDatabase::get_Instance()"
+        },
+        {
+          "offset": 60,
+          "op": "ldfld",
+          "operand": "TData[] BaseDatabase\u00602\u003CPsychoTestDatabase,PsychoTestData\u003E::Items"
+        },
+        {
+          "offset": 65,
+          "op": "ldlen",
+          "operand": null
+        },
+        {
+          "offset": 66,
+          "op": "conv.i4",
+          "operand": null
+        },
+        {
+          "offset": 67,
+          "op": "blt",
+          "operand": "IL_006e: ldarg.0"
+        },
+        {
+          "offset": 72,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 73,
+          "op": "ldfld",
+          "operand": "PsychoTestScreen PsychoTestScreen/\u003CShowPicture\u003Ec__Iterator7D::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 78,
+          "op": "ldfld",
+          "operand": "UnityEngine.Transform PsychoTestScreen::AnswerRoot"
+        },
+        {
+          "offset": 83,
+          "op": "callvirt",
+          "operand": "UnityEngine.GameObject UnityEngine.Component::get_gameObject()"
+        },
+        {
+          "offset": 88,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 89,
+          "op": "callvirt",
+          "operand": "System.Void UnityEngine.GameObject::SetActive(System.Boolean)"
+        },
+        {
+          "offset": 94,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 95,
+          "op": "ldfld",
+          "operand": "PsychoTestScreen PsychoTestScreen/\u003CShowPicture\u003Ec__Iterator7D::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 100,
+          "op": "call",
+          "operand": "System.Void PsychoTestScreen::ShowGoHomeWindow()"
+        },
+        {
+          "offset": 105,
+          "op": "br",
+          "operand": "IL_02a6: ldc.i4.0"
+        },
+        {
+          "offset": 110,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 111,
+          "op": "call",
+          "operand": "PsychoTestDatabase PsychoTestDatabase::get_Instance()"
+        },
+        {
+          "offset": 116,
+          "op": "ldfld",
+          "operand": "TData[] BaseDatabase\u00602\u003CPsychoTestDatabase,PsychoTestData\u003E::Items"
+        },
+        {
+          "offset": 121,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 122,
+          "op": "ldfld",
+          "operand": "System.Int32 PsychoTestScreen/\u003CShowPicture\u003Ec__Iterator7D::index"
+        },
+        {
+          "offset": 127,
+          "op": "ldelem.ref",
+          "operand": null
+        },
+        {
+          "offset": 128,
+          "op": "stfld",
+          "operand": "PsychoTestData PsychoTestScreen/\u003CShowPicture\u003Ec__Iterator7D::\u003Cdata\u003E__0"
+        },
+        {
+          "offset": 133,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 134,
+          "op": "ldfld",
+          "operand": "PsychoTestScreen PsychoTestScreen/\u003CShowPicture\u003Ec__Iterator7D::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 139,
+          "op": "ldfld",
+          "operand": "SVGImporter.SVGImage PsychoTestScreen::Picture"
+        },
+        {
+          "offset": 144,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 145,
+          "op": "ldfld",
+          "operand": "PsychoTestData PsychoTestScreen/\u003CShowPicture\u003Ec__Iterator7D::\u003Cdata\u003E__0"
+        },
+        {
+          "offset": 150,
+          "op": "ldfld",
+          "operand": "System.String BaseData::Id"
+        },
+        {
+          "offset": 155,
+          "op": "call",
+          "operand": "SVGImporter.SVGAsset PsychoTestDatabase::GetImage(System.String)"
+        },
+        {
+          "offset": 160,
+          "op": "callvirt",
+          "operand": "System.Void SVGImporter.SVGImage::set_vectorGraphics(SVGImporter.SVGAsset)"
+        },
+        {
+          "offset": 165,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 166,
+          "op": "ldfld",
+          "operand": "PsychoTestScreen PsychoTestScreen/\u003CShowPicture\u003Ec__Iterator7D::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 171,
+          "op": "ldfld",
+          "operand": "UnityEngine.Animator PsychoTestScreen::PictureAnimator"
+        },
+        {
+          "offset": 176,
+          "op": "ldstr",
+          "operand": "IsVisible"
+        },
+        {
+          "offset": 181,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 182,
+          "op": "callvirt",
+          "operand": "System.Void UnityEngine.Animator::SetBool(System.String,System.Boolean)"
+        },
+        {
+          "offset": 187,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 188,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 189,
+          "op": "ldfld",
+          "operand": "PsychoTestData PsychoTestScreen/\u003CShowPicture\u003Ec__Iterator7D::\u003Cdata\u003E__0"
+        },
+        {
+          "offset": 194,
+          "op": "newobj",
+          "operand": "System.Void PsychoTestQuestion::.ctor(PsychoTestData)"
+        },
+        {
+          "offset": 199,
+          "op": "stfld",
+          "operand": "PsychoTestQuestion PsychoTestScreen/\u003CShowPicture\u003Ec__Iterator7D::\u003Cquestion\u003E__1"
+        },
+        {
+          "offset": 204,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 205,
+          "op": "ldfld",
+          "operand": "PsychoTestScreen PsychoTestScreen/\u003CShowPicture\u003Ec__Iterator7D::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 210,
+          "op": "ldfld",
+          "operand": "UnityEngine.Transform PsychoTestScreen::AnswerRoot"
+        },
+        {
+          "offset": 215,
+          "op": "callvirt",
+          "operand": "UnityEngine.GameObject UnityEngine.Component::get_gameObject()"
+        },
+        {
+          "offset": 220,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 221,
+          "op": "callvirt",
+          "operand": "System.Void UnityEngine.GameObject::SetActive(System.Boolean)"
+        },
+        {
+          "offset": 226,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 227,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 228,
+          "op": "stfld",
+          "operand": "PsychoTestButton PsychoTestScreen/\u003CShowPicture\u003Ec__Iterator7D::\u003Cselected\u003E__2"
+        },
+        {
+          "offset": 233,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 234,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 235,
+          "op": "stfld",
+          "operand": "System.Int32 PsychoTestScreen/\u003CShowPicture\u003Ec__Iterator7D::\u003Ci\u003E__3"
+        },
+        {
+          "offset": 240,
+          "op": "br",
+          "operand": "IL_0163: ldarg.0"
+        },
+        {
+          "offset": 245,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 246,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 247,
+          "op": "ldfld",
+          "operand": "PsychoTestScreen PsychoTestScreen/\u003CShowPicture\u003Ec__Iterator7D::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 252,
+          "op": "call",
+          "operand": "PsychoTestButton PsychoTestScreen::IntializeAnswer()"
+        },
+        {
+          "offset": 257,
+          "op": "stfld",
+          "operand": "PsychoTestButton PsychoTestScreen/\u003CShowPicture\u003Ec__Iterator7D::\u003Canswer\u003E__4"
+        },
+        {
+          "offset": 262,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 263,
+          "op": "ldfld",
+          "operand": "PsychoTestButton PsychoTestScreen/\u003CShowPicture\u003Ec__Iterator7D::\u003Canswer\u003E__4"
+        },
+        {
+          "offset": 268,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 269,
+          "op": "ldfld",
+          "operand": "System.Int32 PsychoTestScreen/\u003CShowPicture\u003Ec__Iterator7D::\u003Ci\u003E__3"
+        },
+        {
+          "offset": 274,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 275,
+          "op": "ldfld",
+          "operand": "PsychoTestQuestion PsychoTestScreen/\u003CShowPicture\u003Ec__Iterator7D::\u003Cquestion\u003E__1"
+        },
+        {
+          "offset": 280,
+          "op": "callvirt",
+          "operand": "System.Collections.Generic.List\u00601\u003CSystem.String\u003E PsychoTestQuestion::get_Answers()"
+        },
+        {
+          "offset": 285,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 286,
+          "op": "ldfld",
+          "operand": "System.Int32 PsychoTestScreen/\u003CShowPicture\u003Ec__Iterator7D::\u003Ci\u003E__3"
+        },
+        {
+          "offset": 291,
+          "op": "callvirt",
+          "operand": "!0 System.Collections.Generic.List\u00601\u003CSystem.String\u003E::get_Item(System.Int32)"
+        },
+        {
+          "offset": 296,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 297,
+          "op": "ldftn",
+          "operand": "System.Void PsychoTestScreen/\u003CShowPicture\u003Ec__Iterator7D::\u003C\u003Em__249(PsychoTestButton)"
+        },
+        {
+          "offset": 303,
+          "op": "newobj",
+          "operand": "System.Void System.Action\u00601\u003CPsychoTestButton\u003E::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 308,
+          "op": "callvirt",
+          "operand": "System.Void PsychoTestButton::Initialize(System.Int32,System.String,System.Action\u00601\u003CPsychoTestButton\u003E)"
+        },
+        {
+          "offset": 313,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 314,
+          "op": "ldc.r4",
+          "operand": "0,1"
+        },
+        {
+          "offset": 319,
+          "op": "newobj",
+          "operand": "System.Void UnityEngine.WaitForSeconds::.ctor(System.Single)"
+        },
+        {
+          "offset": 324,
+          "op": "stfld",
+          "operand": "System.Object PsychoTestScreen/\u003CShowPicture\u003Ec__Iterator7D::$current"
+        },
+        {
+          "offset": 329,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 330,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 331,
+          "op": "stfld",
+          "operand": "System.Int32 PsychoTestScreen/\u003CShowPicture\u003Ec__Iterator7D::$PC"
+        },
+        {
+          "offset": 336,
+          "op": "br",
+          "operand": "IL_02a8: ldc.i4.1"
+        },
+        {
+          "offset": 341,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 342,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 343,
+          "op": "ldfld",
+          "operand": "System.Int32 PsychoTestScreen/\u003CShowPicture\u003Ec__Iterator7D::\u003Ci\u003E__3"
+        },
+        {
+          "offset": 348,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 349,
+          "op": "add",
+          "operand": null
+        },
+        {
+          "offset": 350,
+          "op": "stfld",
+          "operand": "System.Int32 PsychoTestScreen/\u003CShowPicture\u003Ec__Iterator7D::\u003Ci\u003E__3"
+        },
+        {
+          "offset": 355,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 356,
+          "op": "ldfld",
+          "operand": "System.Int32 PsychoTestScreen/\u003CShowPicture\u003Ec__Iterator7D::\u003Ci\u003E__3"
+        },
+        {
+          "offset": 361,
+          "op": "ldc.i4.3",
+          "operand": null
+        },
+        {
+          "offset": 362,
+          "op": "blt",
+          "operand": "IL_00f5: ldarg.0"
+        },
+        {
+          "offset": 367,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 368,
+          "op": "ldc.r4",
+          "operand": "0,5"
+        },
+        {
+          "offset": 373,
+          "op": "newobj",
+          "operand": "System.Void UnityEngine.WaitForSeconds::.ctor(System.Single)"
+        },
+        {
+          "offset": 378,
+          "op": "stfld",
+          "operand": "System.Object PsychoTestScreen/\u003CShowPicture\u003Ec__Iterator7D::$current"
+        },
+        {
+          "offset": 383,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 384,
+          "op": "ldc.i4.2",
+          "operand": null
+        },
+        {
+          "offset": 385,
+          "op": "stfld",
+          "operand": "System.Int32 PsychoTestScreen/\u003CShowPicture\u003Ec__Iterator7D::$PC"
+        },
+        {
+          "offset": 390,
+          "op": "br",
+          "operand": "IL_02a8: ldc.i4.1"
+        },
+        {
+          "offset": 395,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 396,
+          "op": "ldfld",
+          "operand": "PsychoTestScreen PsychoTestScreen/\u003CShowPicture\u003Ec__Iterator7D::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 401,
+          "op": "ldfld",
+          "operand": "ListHint PsychoTestScreen::Hint"
+        },
+        {
+          "offset": 406,
+          "op": "callvirt",
+          "operand": "System.Void ListHint::ShowSelectHint()"
+        },
+        {
+          "offset": 411,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 412,
+          "op": "ldfld",
+          "operand": "PsychoTestScreen PsychoTestScreen/\u003CShowPicture\u003Ec__Iterator7D::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 417,
+          "op": "ldfld",
+          "operand": "UIGroupNavigation PsychoTestScreen::Navigation"
+        },
+        {
+          "offset": 422,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 423,
+          "op": "callvirt",
+          "operand": "System.Void UIGroupNavigation::Activate(System.Boolean)"
+        },
+        {
+          "offset": 428,
+          "op": "br",
+          "operand": "IL_01c9: ldarg.0"
+        },
+        {
+          "offset": 433,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 434,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 435,
+          "op": "box",
+          "operand": "System.Int32"
+        },
+        {
+          "offset": 440,
+          "op": "stfld",
+          "operand": "System.Object PsychoTestScreen/\u003CShowPicture\u003Ec__Iterator7D::$current"
+        },
+        {
+          "offset": 445,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 446,
+          "op": "ldc.i4.3",
+          "operand": null
+        },
+        {
+          "offset": 447,
+          "op": "stfld",
+          "operand": "System.Int32 PsychoTestScreen/\u003CShowPicture\u003Ec__Iterator7D::$PC"
+        },
+        {
+          "offset": 452,
+          "op": "br",
+          "operand": "IL_02a8: ldc.i4.1"
+        },
+        {
+          "offset": 457,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 458,
+          "op": "ldfld",
+          "operand": "PsychoTestButton PsychoTestScreen/\u003CShowPicture\u003Ec__Iterator7D::\u003Cselected\u003E__2"
+        },
+        {
+          "offset": 463,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 464,
+          "op": "call",
+          "operand": "System.Boolean UnityEngine.Object::op_Equality(UnityEngine.Object,UnityEngine.Object)"
+        },
+        {
+          "offset": 469,
+          "op": "brtrue",
+          "operand": "IL_01b1: ldarg.0"
+        },
+        {
+          "offset": 474,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 475,
+          "op": "ldfld",
+          "operand": "PsychoTestScreen PsychoTestScreen/\u003CShowPicture\u003Ec__Iterator7D::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 480,
+          "op": "ldfld",
+          "operand": "ListHint PsychoTestScreen::Hint"
+        },
+        {
+          "offset": 485,
+          "op": "callvirt",
+          "operand": "System.Void ListHint::HideHints()"
+        },
+        {
+          "offset": 490,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 491,
+          "op": "ldfld",
+          "operand": "PsychoTestQuestion PsychoTestScreen/\u003CShowPicture\u003Ec__Iterator7D::\u003Cquestion\u003E__1"
+        },
+        {
+          "offset": 496,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 497,
+          "op": "ldfld",
+          "operand": "PsychoTestButton PsychoTestScreen/\u003CShowPicture\u003Ec__Iterator7D::\u003Cselected\u003E__2"
+        },
+        {
+          "offset": 502,
+          "op": "callvirt",
+          "operand": "System.Int32 PsychoTestButton::get_AnswerIndex()"
+        },
+        {
+          "offset": 507,
+          "op": "callvirt",
+          "operand": "System.Boolean PsychoTestQuestion::IsBadAnswer(System.Int32)"
+        },
+        {
+          "offset": 512,
+          "op": "brtrue",
+          "operand": "IL_021c: ldarg.0"
+        },
+        {
+          "offset": 517,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 522,
+          "op": "callvirt",
+          "operand": "Jack GameState::get_Jack()"
+        },
+        {
+          "offset": 527,
+          "op": "dup",
+          "operand": null
+        },
+        {
+          "offset": 528,
+          "op": "callvirt",
+          "operand": "System.Int32 Jack::get_PsychoTestScore()"
+        },
+        {
+          "offset": 533,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 534,
+          "op": "add",
+          "operand": null
+        },
+        {
+          "offset": 535,
+          "op": "callvirt",
+          "operand": "System.Void Jack::set_PsychoTestScore(System.Int32)"
+        },
+        {
+          "offset": 540,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 541,
+          "op": "ldc.r4",
+          "operand": "1"
+        },
+        {
+          "offset": 546,
+          "op": "newobj",
+          "operand": "System.Void UnityEngine.WaitForSeconds::.ctor(System.Single)"
+        },
+        {
+          "offset": 551,
+          "op": "stfld",
+          "operand": "System.Object PsychoTestScreen/\u003CShowPicture\u003Ec__Iterator7D::$current"
+        },
+        {
+          "offset": 556,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 557,
+          "op": "ldc.i4.4",
+          "operand": null
+        },
+        {
+          "offset": 558,
+          "op": "stfld",
+          "operand": "System.Int32 PsychoTestScreen/\u003CShowPicture\u003Ec__Iterator7D::$PC"
+        },
+        {
+          "offset": 563,
+          "op": "br",
+          "operand": "IL_02a8: ldc.i4.1"
+        },
+        {
+          "offset": 568,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 569,
+          "op": "ldfld",
+          "operand": "PsychoTestScreen PsychoTestScreen/\u003CShowPicture\u003Ec__Iterator7D::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 574,
+          "op": "ldfld",
+          "operand": "UnityEngine.Animator PsychoTestScreen::PictureAnimator"
+        },
+        {
+          "offset": 579,
+          "op": "ldstr",
+          "operand": "IsVisible"
+        },
+        {
+          "offset": 584,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 585,
+          "op": "callvirt",
+          "operand": "System.Void UnityEngine.Animator::SetBool(System.String,System.Boolean)"
+        },
+        {
+          "offset": 590,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 591,
+          "op": "ldfld",
+          "operand": "PsychoTestButton PsychoTestScreen/\u003CShowPicture\u003Ec__Iterator7D::\u003Cselected\u003E__2"
+        },
+        {
+          "offset": 596,
+          "op": "callvirt",
+          "operand": "System.Void PsychoTestButton::Exit()"
+        },
+        {
+          "offset": 601,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 602,
+          "op": "ldc.r4",
+          "operand": "1"
+        },
+        {
+          "offset": 607,
+          "op": "newobj",
+          "operand": "System.Void UnityEngine.WaitForSeconds::.ctor(System.Single)"
+        },
+        {
+          "offset": 612,
+          "op": "stfld",
+          "operand": "System.Object PsychoTestScreen/\u003CShowPicture\u003Ec__Iterator7D::$current"
+        },
+        {
+          "offset": 617,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 618,
+          "op": "ldc.i4.5",
+          "operand": null
+        },
+        {
+          "offset": 619,
+          "op": "stfld",
+          "operand": "System.Int32 PsychoTestScreen/\u003CShowPicture\u003Ec__Iterator7D::$PC"
+        },
+        {
+          "offset": 624,
+          "op": "br",
+          "operand": "IL_02a8: ldc.i4.1"
+        },
+        {
+          "offset": 629,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 630,
+          "op": "ldfld",
+          "operand": "PsychoTestScreen PsychoTestScreen/\u003CShowPicture\u003Ec__Iterator7D::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 635,
+          "op": "call",
+          "operand": "System.Void PsychoTestScreen::ClearAnswers()"
+        },
+        {
+          "offset": 640,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 641,
+          "op": "ldfld",
+          "operand": "PsychoTestScreen PsychoTestScreen/\u003CShowPicture\u003Ec__Iterator7D::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 646,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 647,
+          "op": "ldfld",
+          "operand": "PsychoTestScreen PsychoTestScreen/\u003CShowPicture\u003Ec__Iterator7D::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 652,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 653,
+          "op": "ldfld",
+          "operand": "System.Int32 PsychoTestScreen/\u003CShowPicture\u003Ec__Iterator7D::index"
+        },
+        {
+          "offset": 658,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 659,
+          "op": "add",
+          "operand": null
+        },
+        {
+          "offset": 660,
+          "op": "call",
+          "operand": "System.Collections.IEnumerator PsychoTestScreen::ShowPicture(System.Int32)"
+        },
+        {
+          "offset": 665,
+          "op": "call",
+          "operand": "UnityEngine.Coroutine UnityEngine.MonoBehaviour::StartCoroutine(System.Collections.IEnumerator)"
+        },
+        {
+          "offset": 670,
+          "op": "pop",
+          "operand": null
+        },
+        {
+          "offset": 671,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 672,
+          "op": "ldc.i4.m1",
+          "operand": null
+        },
+        {
+          "offset": 673,
+          "op": "stfld",
+          "operand": "System.Int32 PsychoTestScreen/\u003CShowPicture\u003Ec__Iterator7D::$PC"
+        },
+        {
+          "offset": 678,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 679,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 680,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 681,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 682,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 683,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    }
+  ]
+}

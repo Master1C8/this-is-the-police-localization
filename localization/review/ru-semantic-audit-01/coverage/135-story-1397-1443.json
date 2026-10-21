@@ -1,0 +1,84 @@
+{
+  "kind": "actual-source-target-semantic-read-receipt",
+  "reviewer": "assigned assistant; original author; not independent",
+  "auditManifestSha256": "5fbf56045003a449c1781ef51b34a369d580f8b8ffb24583a32c37ec8c0ec978",
+  "batch": "localization/ru/batches/135-story-1397-1443.jsonl",
+  "batchSha256": "f907512fa205a7ae1a4f9e9eb4ad701b97900034faf7f06bbe8c5845ad5e33c2",
+  "range": [
+    0,
+    22
+  ],
+  "reviewedFields": [
+    "complete English source",
+    "complete Russian target"
+  ],
+  "reviewedUids": [
+    "TextDatabase/09504",
+    "TextDatabase/09506",
+    "TextDatabase/09507",
+    "TextDatabase/09508",
+    "TextDatabase/09509",
+    "TextDatabase/09517",
+    "TextDatabase/09520",
+    "TextDatabase/09522",
+    "TextDatabase/09524",
+    "TextDatabase/09527",
+    "TextDatabase/09529",
+    "TextDatabase/09530",
+    "TextDatabase/09531",
+    "TextDatabase/09532",
+    "TextDatabase/09533",
+    "TextDatabase/09536",
+    "TextDatabase/09537",
+    "TextDatabase/09543",
+    "TextDatabase/09545",
+    "TextDatabase/09546",
+    "TextDatabase/09548",
+    "TextDatabase/09549",
+    "TextDatabase/09550"
+  ],
+  "fieldsRead": 23,
+  "findings": [
+    {
+      "id": "SCENE1399_TEXT",
+      "type": "singular-speaker-label",
+      "reason": "NURSE is one speaker, not a collective department. Use a natural generic occupation label without inventing gender.",
+      "uid": "TextDatabase/09506",
+      "observedTarget": "СЕСТРИНСКИЙ ПЕРСОНАЛ: Джек Бойд очнулся.",
+      "proposedTarget": "МЕДРАБОТНИК: Джек Бойд очнулся.",
+      "proposedReplacements": [
+        {
+          "before": "СЕСТРИНСКИЙ ПЕРСОНАЛ:",
+          "after": "МЕДРАБОТНИК:"
+        }
+      ],
+      "status": "queued; not applied"
+    },
+    {
+      "id": "SCENE1401_TEXT",
+      "type": "speaker-label-and-register",
+      "reason": "NURSE is one speaker. The panicked spoken line also needs natural medpersonal rather than bureaucratic sestrinskiy personal; preserve the nursing-staff referent in context without guessing sex.",
+      "uid": "TextDatabase/09508",
+      "observedTarget": "СЕСТРИНСКИЙ ПЕРСОНАЛ: Говорит? Да он орёт, пытается сбежать из палаты. С сестринским персоналом дерётся!",
+      "proposedTarget": "МЕДРАБОТНИК: Говорит? Да он орёт, пытается сбежать из палаты. С медперсоналом дерётся!",
+      "proposedReplacements": [
+        {
+          "before": "СЕСТРИНСКИЙ ПЕРСОНАЛ:",
+          "after": "МЕДРАБОТНИК:"
+        },
+        {
+          "before": "С сестринским персоналом дерётся!",
+          "after": "С медперсоналом дерётся!"
+        }
+      ],
+      "status": "queued; not applied"
+    }
+  ],
+  "reviewNotes": [
+    "All23 complete pairs read without truncation. Hospital awakening, deputy missing two weeks, Rogers restoring access and Chaffee public candidacy/acceptance of future punishment retained. Two nursing-speaker wording findings queued.",
+    "3114 telephone literal untouched. Nurse singular label uses neutral generic occupational noun; no sex inferred. Prefix safety must be included in correction preflight/runtime line check.",
+    "No existing Russian localization consulted. Target unchanged."
+  ],
+  "runtimeLayout": "not established by this read",
+  "coverageMeaning": "23 actual source-target reads; not whole-corpus acceptance"
+}

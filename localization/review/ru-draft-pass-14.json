@@ -1,0 +1,131 @@
+{
+  "kind": "targeted-author-draft-check-not-complete-semantic-audit",
+  "batches": [
+    {
+      "authoredFile": "localization/ru/batches/069-gangs-0003-0008.targets.json",
+      "authoredSha256": "8f78e7419ed5dd89d423b86c9aa27c141b27534f39de42c195ee851fe98c7ce9",
+      "boundFile": "localization/ru/batches/069-gangs-0003-0008.jsonl",
+      "boundSha256": "04df3c52a86f9627c298c6310e9f3d133597081cffe9129955dd4cccfcae53f1",
+      "occurrences": 42,
+      "keys": 42
+    },
+    {
+      "authoredFile": "localization/ru/batches/070-gangs-0009-0013.targets.json",
+      "authoredSha256": "ef6707968b46d29e72f2e2741cff0a9e9889612161ff8934e70eb7fd600e1adf",
+      "boundFile": "localization/ru/batches/070-gangs-0009-0013.jsonl",
+      "boundSha256": "0c66b66952d18b1ebafcc041b0798bbebe7d8fdbafaf5c58100bdb7984e78c5a",
+      "occurrences": 20,
+      "keys": 20
+    },
+    {
+      "authoredFile": "localization/ru/batches/071-crime-category-labels.targets.json",
+      "authoredSha256": "60245f8757fe29da3ffe6c8fe68ea144dae2473879abc74cdbccea161ec81966",
+      "boundFile": "localization/ru/batches/071-crime-category-labels.jsonl",
+      "boundSha256": "08bd310a322b7b90b699df059f28143c4e655fa6095888a16f6c705878f41914",
+      "occurrences": 68,
+      "keys": 68
+    },
+    {
+      "authoredFile": "localization/ru/batches/072-sidejobs-0001-0015.targets.json",
+      "authoredSha256": "de173c2b9e2548e272e15198d0cf8c9bb0d884e3b406c070c1603c5f31395f29",
+      "boundFile": "localization/ru/batches/072-sidejobs-0001-0015.jsonl",
+      "boundSha256": "126d5ff8c6c83067d0612b5bfe5dc4572c99d27aa7ca9964b9cc85209b80a5fd",
+      "occurrences": 45,
+      "keys": 45
+    },
+    {
+      "authoredFile": "localization/ru/batches/073-sidejobs-0016-0025.targets.json",
+      "authoredSha256": "4f98f5cb24309ab5eefef1eddf58b72bc0f06e11abf2310c537bfcd510a94102",
+      "boundFile": "localization/ru/batches/073-sidejobs-0016-0025.jsonl",
+      "boundSha256": "9141169982ac15f0c72a38f816de22c8acc64480a2633331df701cfcbc0ac05d",
+      "occurrences": 32,
+      "keys": 32
+    },
+    {
+      "authoredFile": "localization/ru/batches/074-sidejobs-0026-0032.targets.json",
+      "authoredSha256": "c0cd3a8986a316087b6903290c426c9825d0a42761a7f9db1a77f8f72be66d42",
+      "boundFile": "localization/ru/batches/074-sidejobs-0026-0032.jsonl",
+      "boundSha256": "c0ec67f6c1f8252dfc2fe8252942a9c8d616e49a4ff6b94f0aecab4d24e1b960",
+      "occurrences": 22,
+      "keys": 22
+    }
+  ],
+  "priorBatchCorrections": [
+    {
+      "authoredFile": "localization/ru/batches/005-assault-system.targets.json",
+      "authoredSha256": "d58be72f7be77b5c702735e9d690e8e0abeb69ee2b02d8359a5473fd915cde90",
+      "boundFile": "localization/ru/batches/005-assault-system.jsonl",
+      "boundSha256": "7c5650b581068bb1eabb540f62a4af5b006f0e89977cc6cbb84712f6e1302a23",
+      "occurrences": 201,
+      "keys": 201
+    }
+  ],
+  "findingsApplied": [
+    {
+      "ids": [
+        "SIDE0020_RESULT",
+        "SIDE0020_RESULT_FEMALE"
+      ],
+      "repair": "Consistent surname for the same caller."
+    },
+    {
+      "ids": [
+        "SIDE0017_RESULT",
+        "SIDE0017_RESULT_FEMALE"
+      ],
+      "repair": "Foot pain, not unspecified legs."
+    },
+    {
+      "ids": [
+        "SIDE0026_RESULT",
+        "SIDE0029_SPECIAL_FEMALE"
+      ],
+      "repair": "Nominative placeholders instead of case-governing prepositions."
+    },
+    {
+      "id": "SIDE0027_RESULT",
+      "repair": "Keep the drinking/track remark personal, not an unintended plural."
+    },
+    {
+      "ids": [
+        "SIDE0019_TEXT",
+        "SIDE0030_RESULT",
+        "SIDE0032_TEXT"
+      ],
+      "repair": "Avoid unproven caller/captain gender from adjective/past-tense forms."
+    }
+  ],
+  "contextDecisions": [
+    {
+      "id": "SIDE0003_RESULT",
+      "decision": "Winning a named fighting game, not inventing a physical assault on children."
+    },
+    {
+      "ids": [
+        "SIDE0017_TEXT",
+        "SIDE0017_RESULT"
+      ],
+      "decision": "Retain fictional experiment claims and outcome; no added pharmacology."
+    },
+    {
+      "ids": [
+        "SIDE0028_TEXT",
+        "SIDE0028_SPECIAL"
+      ],
+      "decision": "Five promised slots versus two allowed is intentional source contrast."
+    },
+    {
+      "id": "SIDE0029_TEXT",
+      "decision": "Keep actor/star/athlete labels without unsupported real-person identification."
+    },
+    {
+      "id": "GANG0006_ADDITIONAL",
+      "decision": "Keep near-drowning, later cardiac event, debt and alleged loyalty distinct."
+    }
+  ],
+  "validationCorrection": "Initial blanket category-reference guard mistook eight exact blank category values for missing text IDs. Revised guard separately verifies their descriptions/reports are exact empty while still rejecting any unresolved nonempty code. No target omission was excused.",
+  "structuralEvidence": "localization/checks/ru-draft-gangs-categories-sidejobs.json",
+  "workingDecisions": "localization/review/ru-gang-and-side-decisions.draft.json",
+  "fullSemanticAudit": "pending",
+  "independentReview": "not run; no independent reviewer dispatched"
+}

@@ -1,0 +1,45 @@
+{
+  "kind": "actual-source-target-semantic-read-receipt",
+  "reviewer": "assigned assistant; original author; not independent",
+  "auditManifestSha256": "5fbf56045003a449c1781ef51b34a369d580f8b8ffb24583a32c37ec8c0ec978",
+  "batch": "localization/ru/batches/070-gangs-0009-0013.jsonl",
+  "batchSha256": "0c66b66952d18b1ebafcc041b0798bbebe7d8fdbafaf5c58100bdb7984e78c5a",
+  "range": [
+    0,
+    19
+  ],
+  "reviewedFields": [
+    "complete English source",
+    "complete Russian target"
+  ],
+  "reviewedUids": [
+    "TextDatabase/06344",
+    "TextDatabase/06345",
+    "TextDatabase/06346",
+    "TextDatabase/06347",
+    "TextDatabase/06353",
+    "TextDatabase/06354",
+    "TextDatabase/06355",
+    "TextDatabase/06356",
+    "TextDatabase/06362",
+    "TextDatabase/06363",
+    "TextDatabase/06364",
+    "TextDatabase/06365",
+    "TextDatabase/06371",
+    "TextDatabase/06372",
+    "TextDatabase/06373",
+    "TextDatabase/06374",
+    "TextDatabase/06380",
+    "TextDatabase/06381",
+    "TextDatabase/06382",
+    "TextDatabase/06383"
+  ],
+  "fieldsRead": 20,
+  "findings": [],
+  "reviewNotes": [
+    "All 20 complete roster pairs read without truncation. Five gang names and member names consistent with previously read investigation families. Uterus Magna displayed roster is Dominique Givry, Marie Rochefort and Louise Roulet; their explicit female source pronouns are established in investigations 0049-0051. This resolves batch 63 provisional group wording in the bounded game roster context; retain feminine group noun. No inference from names or ideology.",
+    "No existing Russian localization consulted. No target changes."
+  ],
+  "runtimeLayout": "not established by this read",
+  "coverageMeaning": "20 actual source-target reads; not whole-corpus acceptance"
+}

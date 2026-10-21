@@ -1,0 +1,227 @@
+{
+  "assetPathId": 39269,
+  "data": {
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+      "m_FileID": 16777216,
+      "m_PathID": 16978542592
+    },
+    "m_Name": "GangTortureDatabase",
+    "Items": [
+      {
+        "Id": "TOR0001",
+        "GangId": "GANG0002",
+        "Type": 0,
+        "HP": -4,
+        "WP": -1
+      },
+      {
+        "Id": "TOR0002",
+        "GangId": "GANG0002",
+        "Type": 1,
+        "HP": -1,
+        "WP": -5
+      },
+      {
+        "Id": "TOR0003",
+        "GangId": "GANG0002",
+        "Type": 2,
+        "HP": -4,
+        "WP": -4
+      },
+      {
+        "Id": "TOR0004",
+        "GangId": "GANG0002",
+        "Type": 3,
+        "HP": -6,
+        "WP": -2
+      },
+      {
+        "Id": "TOR0005",
+        "GangId": "GANG0002",
+        "Type": 4,
+        "HP": -6,
+        "WP": -2
+      },
+      {
+        "Id": "TOR0006",
+        "GangId": "GANG0002",
+        "Type": 5,
+        "HP": 0,
+        "WP": -3
+      },
+      {
+        "Id": "TOR0007",
+        "GangId": "GANG0003",
+        "Type": 0,
+        "HP": -5,
+        "WP": -4
+      },
+      {
+        "Id": "TOR0008",
+        "GangId": "GANG0003",
+        "Type": 1,
+        "HP": 0,
+        "WP": 0
+      },
+      {
+        "Id": "TOR0009",
+        "GangId": "GANG0003",
+        "Type": 2,
+        "HP": -4,
+        "WP": -3
+      },
+      {
+        "Id": "TOR0010",
+        "GangId": "GANG0003",
+        "Type": 3,
+        "HP": -6,
+        "WP": -4
+      },
+      {
+        "Id": "TOR0011",
+        "GangId": "GANG0003",
+        "Type": 4,
+        "HP": -4,
+        "WP": -6
+      },
+      {
+        "Id": "TOR0012",
+        "GangId": "GANG0003",
+        "Type": 5,
+        "HP": -2,
+        "WP": -1
+      },
+      {
+        "Id": "TOR0013",
+        "GangId": "GANG0004",
+        "Type": 0,
+        "HP": -3,
+        "WP": -2
+      },
+      {
+        "Id": "TOR0014",
+        "GangId": "GANG0004",
+        "Type": 1,
+        "HP": 0,
+        "WP": 0
+      },
+      {
+        "Id": "TOR0015",
+        "GangId": "GANG0004",
+        "Type": 2,
+        "HP": -4,
+        "WP": -3
+      },
+      {
+        "Id": "TOR0016",
+        "GangId": "GANG0004",
+        "Type": 3,
+        "HP": -4,
+        "WP": -2
+      },
+      {
+        "Id": "TOR0017",
+        "GangId": "GANG0004",
+        "Type": 4,
+        "HP": -7,
+        "WP": -5
+      },
+      {
+        "Id": "TOR0018",
+        "GangId": "GANG0004",
+        "Type": 5,
+        "HP": -2,
+        "WP": -6
+      },
+      {
+        "Id": "TOR0019",
+        "GangId": "GANG0005",
+        "Type": 0,
+        "HP": -8,
+        "WP": -2
+      },
+      {
+        "Id": "TOR0020",
+        "GangId": "GANG0005",
+        "Type": 1,
+        "HP": 0,
+        "WP": -2
+      },
+      {
+        "Id": "TOR0021",
+        "GangId": "GANG0005",
+        "Type": 2,
+        "HP": -2,
+        "WP": -3
+      },
+      {
+        "Id": "TOR0022",
+        "GangId": "GANG0005",
+        "Type": 3,
+        "HP": -2,
+        "WP": -3
+      },
+      {
+        "Id": "TOR0023",
+        "GangId": "GANG0005",
+        "Type": 4,
+        "HP": -2,
+        "WP": -4
+      },
+      {
+        "Id": "TOR0024",
+        "GangId": "GANG0005",
+        "Type": 5,
+        "HP": -1,
+        "WP": -3
+      },
+      {
+        "Id": "TOR0025",
+        "GangId": "GANG0006",
+        "Type": 0,
+        "HP": -3,
+        "WP": -6
+      },
+      {
+        "Id": "TOR0026",
+        "GangId": "GANG0006",
+        "Type": 1,
+        "HP": 0,
+        "WP": 0
+      },
+      {
+        "Id": "TOR0027",
+        "GangId": "GANG0006",
+        "Type": 2,
+        "HP": -8,
+        "WP": -4
+      },
+      {
+        "Id": "TOR0028",
+        "GangId": "GANG0006",
+        "Type": 3,
+        "HP": -1,
+        "WP": 0
+      },
+      {
+        "Id": "TOR0029",
+        "GangId": "GANG0006",
+        "Type": 4,
+        "HP": -2,
+        "WP": -1
+      },
+      {
+        "Id": "TOR0030",
+        "GangId": "GANG0006",
+        "Type": 5,
+        "HP": -1,
+        "WP": 0
+      }
+    ]
+  }
+}

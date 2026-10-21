@@ -1,0 +1,12 @@
+{
+  "reviewerIdentity": "/root/ru_independent_delta_review",
+  "model": "exact runtime model not exposed to reviewer; inherited Codex GPT-6-family identity only",
+  "reasoning": "not exposed",
+  "inputTokens": "unknown",
+  "cachedInputTokens": "unknown",
+  "outputTokens": "unknown",
+  "reasoningTokens": "unknown subset of output",
+  "totalTokens": "unknown",
+  "measurement": "No keyed per-agent request telemetry exposed. Counts are not inferred from text size, row counts, parent goal counters or parent mixed work. No delegates or descendant agents.",
+  "reportingTail": "This report and subsequent handoff are unmeasured; no monetary cost claimed."
+}

@@ -1,0 +1,188 @@
+{
+  "target": "body:GangInterrogationDossier::Initialize",
+  "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "matches": [
+    {
+      "type": "GangInterrogationDossier",
+      "method": "System.Void GangInterrogationDossier::Initialize(GangInterrogation)",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldfld",
+          "operand": "UnityEngine.UI.Image GangInterrogationDossier::Portrait"
+        },
+        {
+          "offset": 6,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 7,
+          "op": "callvirt",
+          "operand": "UnityEngine.Sprite GangInterrogation::get_Portrait()"
+        },
+        {
+          "offset": 12,
+          "op": "callvirt",
+          "operand": "System.Void UnityEngine.UI.Image::set_sprite(UnityEngine.Sprite)"
+        },
+        {
+          "offset": 17,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 18,
+          "op": "ldfld",
+          "operand": "TMPro.TextMeshProUGUI GangInterrogationDossier::Name"
+        },
+        {
+          "offset": 23,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 24,
+          "op": "callvirt",
+          "operand": "System.String GangInterrogation::get_Name()"
+        },
+        {
+          "offset": 29,
+          "op": "callvirt",
+          "operand": "System.Void TMPro.TMP_Text::set_text(System.String)"
+        },
+        {
+          "offset": 34,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 35,
+          "op": "ldfld",
+          "operand": "TMPro.TextMeshProUGUI GangInterrogationDossier::Gender"
+        },
+        {
+          "offset": 40,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 41,
+          "op": "callvirt",
+          "operand": "GenderTypes GangInterrogation::get_Gender()"
+        },
+        {
+          "offset": 46,
+          "op": "call",
+          "operand": "System.String GenderTypesExtensions::GetText(GenderTypes)"
+        },
+        {
+          "offset": 51,
+          "op": "callvirt",
+          "operand": "System.Void TMPro.TMP_Text::set_text(System.String)"
+        },
+        {
+          "offset": 56,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 57,
+          "op": "ldfld",
+          "operand": "TMPro.TextMeshProUGUI GangInterrogationDossier::Age"
+        },
+        {
+          "offset": 62,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 63,
+          "op": "callvirt",
+          "operand": "System.Int32 GangInterrogation::get_Age()"
+        },
+        {
+          "offset": 68,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 69,
+          "op": "ldloca.s",
+          "operand": "V_0"
+        },
+        {
+          "offset": 71,
+          "op": "call",
+          "operand": "System.String System.Int32::ToString()"
+        },
+        {
+          "offset": 76,
+          "op": "callvirt",
+          "operand": "System.Void TMPro.TMP_Text::set_text(System.String)"
+        },
+        {
+          "offset": 81,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 82,
+          "op": "ldfld",
+          "operand": "TMPro.TextMeshProUGUI GangInterrogationDossier::MedicalExamination"
+        },
+        {
+          "offset": 87,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 88,
+          "op": "callvirt",
+          "operand": "System.String GangInterrogation::get_MedicalExamination()"
+        },
+        {
+          "offset": 93,
+          "op": "callvirt",
+          "operand": "System.Void TMPro.TMP_Text::set_text(System.String)"
+        },
+        {
+          "offset": 98,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 99,
+          "op": "ldfld",
+          "operand": "TMPro.TextMeshProUGUI GangInterrogationDossier::AdditionalInfo"
+        },
+        {
+          "offset": 104,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 105,
+          "op": "callvirt",
+          "operand": "System.String GangInterrogation::get_AdditionalInfo()"
+        },
+        {
+          "offset": 110,
+          "op": "callvirt",
+          "operand": "System.Void TMPro.TMP_Text::set_text(System.String)"
+        },
+        {
+          "offset": 115,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "target": "GangInterrogationButton::Initialize",
+  "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "matches": [
+    {
+      "type": "InterrogationOptions",
+      "method": "System.Void InterrogationOptions::AddNewButton(System.String,System.Action)",
+      "hits": [
+        42
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldfld",
+          "operand": "GangInterrogationButton InterrogationOptions::QuestionItemTemplate"
+        },
+        {
+          "offset": 6,
+          "op": "callvirt",
+          "operand": "UnityEngine.GameObject UnityEngine.Component::get_gameObject()"
+        },
+        {
+          "offset": 11,
+          "op": "call",
+          "operand": "!!0 UnityEngine.Object::Instantiate\u003CUnityEngine.GameObject\u003E(!!0)"
+        },
+        {
+          "offset": 16,
+          "op": "callvirt",
+          "operand": "!!0 UnityEngine.GameObject::GetComponent\u003CGangInterrogationButton\u003E()"
+        },
+        {
+          "offset": 21,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 22,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 23,
+          "op": "callvirt",
+          "operand": "UnityEngine.Transform UnityEngine.Component::get_transform()"
+        },
+        {
+          "offset": 28,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 29,
+          "op": "ldfld",
+          "operand": "UnityEngine.Transform InterrogationOptions::QuestionList"
+        },
+        {
+          "offset": 34,
+          "op": "callvirt",
+          "operand": "System.Void UnityEngine.Transform::SetParent(UnityEngine.Transform)"
+        },
+        {
+          "offset": 39,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 40,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 41,
+          "op": "ldarg.2",
+          "operand": null
+        },
+        {
+          "offset": 42,
+          "op": "callvirt",
+          "operand": "System.Void GangInterrogationButton::Initialize(System.String,System.Action)"
+        },
+        {
+          "offset": 47,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 48,
+          "op": "ldfld",
+          "operand": "System.Collections.Generic.List\u00601\u003CGangInterrogationButton\u003E InterrogationOptions::buttons"
+        },
+        {
+          "offset": 53,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 54,
+          "op": "callvirt",
+          "operand": "System.Void System.Collections.Generic.List\u00601\u003CGangInterrogationButton\u003E::Add(!0)"
+        },
+        {
+          "offset": 59,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    }
+  ]
+}

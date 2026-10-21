@@ -1,0 +1,163 @@
+{
+  "kind": "author-written source reconciliation; not editorial acceptance",
+  "base_raw_sha256": "e958dddf1ab9efad7b85032b2ec75eb8a3a3c0e6775b31e77bf2f6d017c9b997",
+  "additions": [
+    {
+      "entry": {
+        "id": "eleonora-waterbury",
+        "priority": "P1",
+        "term": "Dr. Eleonora Waterbury",
+        "meaning": "Gender unestablished; she/her. Psychologist conducting Jack's test; retain Dr.",
+        "category": "Characters"
+      },
+      "evidence": [
+        "NEWS0018_TEXT",
+        "PsychoTestMessageText",
+        "PsychoTestBadResultMessageText",
+        "PsychoTestTherapistName",
+        "PsychoTestHintText",
+        "PsychoTestEndText",
+        "PsychoTestGoodResultMessageText"
+      ]
+    },
+    {
+      "entry": {
+        "id": "yan-kuzovlev",
+        "priority": "P2",
+        "term": "Yan Kuzovlev",
+        "meaning": "Gender/pronouns unestablished; neutral wording. Music reviewer.",
+        "category": "Characters"
+      },
+      "evidence": [
+        "MusicReviewTitle",
+        "WhatsNewSubtitle",
+        "VINYL0019_REVIEW",
+        "VINYL0036_REVIEW",
+        "VINYL0040_REVIEW"
+      ]
+    },
+    {
+      "entry": {
+        "id": "glasses-saleswoman",
+        "priority": "P2",
+        "term": "Saleswoman",
+        "meaning": "Female; pronouns unestablished; neutral wording. Sells Jack glasses.",
+        "category": "Characters"
+      },
+      "evidence": [
+        "Saleswoman",
+        "BuyingGlassesGreetings",
+        "BuyingGlassesQuestion",
+        "GlassesComment1",
+        "GlassesComment2",
+        "GlassesComment3"
+      ]
+    },
+    {
+      "entry": {
+        "id": "dentist-case-detectives",
+        "priority": "P2",
+        "term": "Detectives",
+        "meaning": "Collective speakers; preserve plurality. Individual gender/pronouns unestablished; neutral wording.",
+        "category": "Characters"
+      },
+      "evidence": [
+        "SerialKillerWitnessName1",
+        "SerialKillerWitnessText1"
+      ]
+    },
+    {
+      "entry": {
+        "id": "dentist-case-medical-examiner",
+        "priority": "P2",
+        "term": "Medical Examiner",
+        "meaning": "Gender/pronouns unestablished; neutral wording.",
+        "category": "Characters"
+      },
+      "evidence": [
+        "SerialKillerWitnessName2",
+        "SerialKillerWitnessText2"
+      ]
+    },
+    {
+      "entry": {
+        "id": "dentist-case-blood-expert",
+        "priority": "P2",
+        "term": "Blood Expert",
+        "meaning": "Gender/pronouns unestablished; neutral wording.",
+        "category": "Characters"
+      },
+      "evidence": [
+        "SerialKillerWitnessName3",
+        "SerialKillerWitnessText3"
+      ]
+    },
+    {
+      "entry": {
+        "id": "dentist-case-criminal-profiler",
+        "priority": "P2",
+        "term": "Criminal Profiler",
+        "meaning": "Gender/pronouns unestablished; neutral wording. The male-killer profile is provisional, not a fact about Jordan Dawson.",
+        "category": "Characters"
+      },
+      "evidence": [
+        "SerialKillerWitnessName4",
+        "SerialKillerWitnessText4"
+      ]
+    },
+    {
+      "entry": {
+        "id": "anonymous-body-requester",
+        "priority": "P2",
+        "term": "???",
+        "meaning": "Anonymous requester of officers' bodies. Gender/pronouns unestablished; neutral wording.",
+        "category": "Characters"
+      },
+      "evidence": [
+        "MadDoctorName",
+        "MadDoctorMessageText1",
+        "MadDoctorMessageText2"
+      ]
+    },
+    {
+      "entry": {
+        "id": "robert-devlin",
+        "priority": "P2",
+        "term": "Robert Devlin",
+        "meaning": "Gender/pronouns unestablished; neutral wording.",
+        "category": "Characters"
+      },
+      "evidence": [
+        "SandboxShootingSender",
+        "SandboxShootingMessage"
+      ]
+    },
+    {
+      "entry": {
+        "id": "consulting-detective",
+        "priority": "P2",
+        "term": "Consulting detective",
+        "meaning": "Unnamed retired detective. Gender/pronouns unestablished; neutral wording.",
+        "category": "Characters"
+      },
+      "evidence": [
+        "ConsultingDetectiveTitle",
+        "ConsultingDetectiveDescription",
+        "ConsultingDetectiveMessage",
+        "ConsultantHaveAllFrames",
+        "ConsultantDontHaveAllFrames"
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "id": "eugene-chaffee",
+      "meaning": "Male; he/him. Political challenger to Rogers; initially known as Robespierre. Preserve the later identity reveal.",
+      "add_evidence": [
+        "SCENE0751_TEXT",
+        "SCENE1441_TEXT",
+        "FinalMessageChaffee"
+      ]
+    }
+  ]
+}

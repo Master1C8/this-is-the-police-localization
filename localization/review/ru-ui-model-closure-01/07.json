@@ -1,0 +1,43 @@
+{
+  "target": "body:SerialKillerMurder::get_Message",
+  "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "matches": [
+    {
+      "type": "SerialKillerMurder",
+      "method": "System.String SerialKillerMurder::get_Message()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "call",
+          "operand": "System.String SerialKillerMurder::get_Id()"
+        },
+        {
+          "offset": 6,
+          "op": "ldstr",
+          "operand": "_MESSAGE"
+        },
+        {
+          "offset": 11,
+          "op": "call",
+          "operand": "System.String System.String::Concat(System.String,System.String)"
+        },
+        {
+          "offset": 16,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 21,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    }
+  ]
+}

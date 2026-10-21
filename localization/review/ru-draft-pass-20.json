@@ -1,0 +1,67 @@
+{
+  "kind": "targeted-author-draft-check-not-complete-semantic-audit",
+  "batches": [
+    {
+      "authoredFile": "localization/ru/batches/106-story-0002-0080.targets.json",
+      "authoredSha256": "657c8067e47be489690d563e1f5ffd78344a02b143ebeeb848ef4abf67e52302",
+      "boundFile": "localization/ru/batches/106-story-0002-0080.jsonl",
+      "boundSha256": "5f5722dc8e3e18b7b29cfcb7af2b27f654b7aa06317589f4d099258dbe886cc7",
+      "occurrences": 41,
+      "keys": 41
+    },
+    {
+      "authoredFile": "localization/ru/batches/107-story-0083-0157.targets.json",
+      "authoredSha256": "0d52c3fe40464794da5d7a449466c1bfce5404e33923043fb177ae7b79dca51b",
+      "boundFile": "localization/ru/batches/107-story-0083-0157.jsonl",
+      "boundSha256": "c123e82f771b75b9dd3fc223a849f84cb4e215b37f1c6a3cc63f8b2eb2aa939d",
+      "occurrences": 54,
+      "keys": 54
+    },
+    {
+      "authoredFile": "localization/ru/batches/108-story-0161-0223.targets.json",
+      "authoredSha256": "129d0007daece3d4429ebb9ff12e177d4182c97e47f0177d95869c26e5d607d9",
+      "boundFile": "localization/ru/batches/108-story-0161-0223.jsonl",
+      "boundSha256": "5fde17f9847137746d14de73f0e75ff972ea00d7b2e703b2e6c8f433b37c41fa",
+      "occurrences": 47,
+      "keys": 47
+    },
+    {
+      "authoredFile": "localization/ru/batches/109-story-0227-0285.targets.json",
+      "authoredSha256": "c7535bdc255765d877a50a25535cd3e8737abc272e3eebb665db34e1707c985e",
+      "boundFile": "localization/ru/batches/109-story-0227-0285.jsonl",
+      "boundSha256": "1714ad10b6ba2ffa14c685df26134a66f5359cf2535b77030738f7e901639e24",
+      "occurrences": 48,
+      "keys": 48
+    },
+    {
+      "authoredFile": "localization/ru/batches/110-story-0287-0320.targets.json",
+      "authoredSha256": "36db455f0213a617b7c404a649e0b1e080277b58322ea8c214af1282238b3d42",
+      "boundFile": "localization/ru/batches/110-story-0287-0320.jsonl",
+      "boundSha256": "a8ec6f9587b7e963430ad7a10e748d71312c4dc2a784247e98ad02e6641fb610",
+      "occurrences": 26,
+      "keys": 26
+    }
+  ],
+  "findingsApplied": [
+    {
+      "id": "SCENE0010_TEXT",
+      "repair": "Natural Russian idiom for inability to know how far narrator will go."
+    },
+    {
+      "id": "SCENE0088_TEXT",
+      "repair": "Natural evidence/accusation phrasing without changing lack-of-evidence assertion."
+    },
+    {
+      "id": "SCENE0098_TEXT",
+      "repair": "Use internal-investigations service wording; no unverified organizational proper name added to the canonical glossary."
+    },
+    {
+      "id": "SCENE0106_TEXT",
+      "repair": "Restore expected rather than guaranteed small favors."
+    }
+  ],
+  "storyDecisions": "localization/review/ru-story-decisions.draft.json",
+  "structuralEvidence": "localization/checks/ru-draft-story-0001-0320.json",
+  "fullSemanticAudit": "pending",
+  "independentReview": "not run; no independent reviewer dispatched"
+}

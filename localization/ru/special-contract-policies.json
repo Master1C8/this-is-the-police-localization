@@ -1,0 +1,28 @@
+{
+  "kind": "author-decisions-for-remaining-registry-consumer-families",
+  "locale": "ru",
+  "interrogation": {
+    "decision": "Keep each question paired with its answer and original IsRight/PackIndex. Preserve deliberately false accusations, denials and tactical claims rather than rewriting them into biographical facts. Localized wording is display-only.",
+    "speakerContract": "Questions are player-selected interrogation tactics. AddQuestion captures the same question object for ShowAnswer; the answer is prefixed with the current last gang member's name using <b>{0}:</b> {1}. This screen has no selected-employee or gender parameter. INTERQ0022 explicitly contains masculine interrogator self-description in English; retain it. The interrogator's proper name is not emitted by these methods; a separate explicit Jack name binding is not claimed.",
+    "resultContract": "IsRight advances the pack; a wrong question increments one counter shared across the whole interrogation. At two wrong questions ordinary questioning ends and the existing torture-options UI is offered. Fewer than two mistakes after all packs marks the suspect interrogated and shows the source confession. Do not equate every wrong question with immediate failure.",
+    "runtimeRequirement": "Native question/answer/name rendering, focus-and-continue guard, one correct transition, one wrong retry and the two-mistake boundary remain to be checked. Do not invoke torture as part of this contract review."
+  },
+  "psycho-test": {
+    "decision": "Keep GOOD1, GOOD2 and BAD interpretations aligned with their original picture ID, including disturbing or absurd alternatives. Preserve the Christmas narrative across cards. Retain original pictures under the artwork exclusion.",
+    "resultContract": "The native constructor uses indices0,1,2 without shuffling. GOOD1 and GOOD2 each increment Jack.PsychoTestScore by one; BAD does not. All choices continue to the next picture. A bad answer is not an immediate end or game-over branch.",
+    "runtimeRequirement": "Verify all three button indices, a score-increasing answer and a non-increasing answer with equivalent initial state; inspect picture/option alignment and natural progression to the final go-home screen."
+  },
+  "investigation": {
+    "decision": "Preserve numeric frames, source CorrectOrder, suspects, arrest locations, ActualOffenders/PossibleOffenders, scores and death flags. Translate descriptions and clues by meaning; never rename frame/resource IDs or reorder evidence to fit wording. Preserve the forged-note spelling-errors contract and all source misinformation.",
+    "resultContract": "For nonempty source solutions, with native solution slots populated, CheckSolution compares FramesOnTheWall[i] to correctOrder[i]. Positive uses the exact source sequence; negative must keep the same populated slot count and change one frame/order. The existing English/Russian/German gang family is selected for the custom locale; the eight original locale rules stay intact.",
+    "emptySourceProfileContract": "INVEST0061, INVEST0062 and INVEST0063 have zero frames, empty CorrectOrder, no locations/arrests and day/time0 in the original metadata. Retain these source profiles exactly. No fixed-order puzzle, invented solution, proven reachability or successful negative-sequence test is claimed for them.",
+    "runtimeRequirement": "Check a genuine nonempty sequence and a same-length incorrect sequence in the actual game, clue/portrait rendering and arrest identities. Zero-frame source-profile reachability is classified separately. Original images remain unchanged."
+  },
+  "serial-killer": {
+    "decision": "Preserve the five postcards, source frame indices/order, evidence locations and deadline mechanism. The active sender's identity remains concealed until the source reveal; keep the original Dentist distinct from the copycat. Do not insert the canonical identity early or change a misleading clue into a true one. Original postcards and frames remain unchanged.",
+    "resultContract": "The five filled sequence slots must each contain that murder's selected RightFrameIndex and match FrameOrder to slotIndex+1. Evidence correctness uses the source RightLocationIndex before randomized pin presentation. Meaning must guide the source location, not a fixed screen position.",
+    "sourceLocationAlignment": "The five source correct locations are Holy House Pizza, Fortune Bank, Atala Funeral Home, Wooden Horse Toy Store and Gorgon Hair Salon. The current Russian names preserve those identities and meanings. All five source/target messages and clue sentences were read with their numeric solution records; no new wording correction was found. Actual postcard recognition remains a visual requirement.",
+    "runtimeRequirement": "Use all five filled slots as the positive control, then change only a selected frame or ordering for a negative control. Check postcard-to-location recognition, evidence-day/time guards and the final reveal without altering source outcomes."
+  },
+  "independence": "Author source-consumer decisions; not an independent audit. Prior complete semantic reads are reused only after exact fingerprint/target reconciliation. Native visual and progression acceptance remain separate."
+}

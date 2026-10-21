@@ -1,0 +1,313 @@
+{
+  "assetPathId": 39273,
+  "data": {
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+      "m_FileID": 16777216,
+      "m_PathID": 14529069056
+    },
+    "m_Name": "InputIconsDatabase",
+    "Items": [
+      {
+        "Device": 0,
+        "Action": 1,
+        "Icon": {
+          "m_FileID": 2,
+          "m_PathID": 102
+        }
+      },
+      {
+        "Device": 0,
+        "Action": 2,
+        "Icon": {
+          "m_FileID": 0,
+          "m_PathID": 5883
+        }
+      },
+      {
+        "Device": 0,
+        "Action": 3,
+        "Icon": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "Device": 0,
+        "Action": 4,
+        "Icon": {
+          "m_FileID": 0,
+          "m_PathID": 4507
+        }
+      },
+      {
+        "Device": 0,
+        "Action": 5,
+        "Icon": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "Device": 0,
+        "Action": 6,
+        "Icon": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "Device": 0,
+        "Action": 7,
+        "Icon": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "Device": 0,
+        "Action": 8,
+        "Icon": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "Device": 0,
+        "Action": 9,
+        "Icon": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "Device": 0,
+        "Action": 11,
+        "Icon": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "Device": 0,
+        "Action": 12,
+        "Icon": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "Device": 1,
+        "Action": 1,
+        "Icon": {
+          "m_FileID": 2,
+          "m_PathID": 108
+        }
+      },
+      {
+        "Device": 1,
+        "Action": 2,
+        "Icon": {
+          "m_FileID": 0,
+          "m_PathID": 5074
+        }
+      },
+      {
+        "Device": 1,
+        "Action": 3,
+        "Icon": {
+          "m_FileID": 0,
+          "m_PathID": 4838
+        }
+      },
+      {
+        "Device": 1,
+        "Action": 4,
+        "Icon": {
+          "m_FileID": 0,
+          "m_PathID": 6625
+        }
+      },
+      {
+        "Device": 1,
+        "Action": 5,
+        "Icon": {
+          "m_FileID": 0,
+          "m_PathID": 4449
+        }
+      },
+      {
+        "Device": 1,
+        "Action": 6,
+        "Icon": {
+          "m_FileID": 0,
+          "m_PathID": 5875
+        }
+      },
+      {
+        "Device": 1,
+        "Action": 7,
+        "Icon": {
+          "m_FileID": 0,
+          "m_PathID": 4940
+        }
+      },
+      {
+        "Device": 1,
+        "Action": 8,
+        "Icon": {
+          "m_FileID": 0,
+          "m_PathID": 4998
+        }
+      },
+      {
+        "Device": 1,
+        "Action": 9,
+        "Icon": {
+          "m_FileID": 0,
+          "m_PathID": 5623
+        }
+      },
+      {
+        "Device": 1,
+        "Action": 10,
+        "Icon": {
+          "m_FileID": 0,
+          "m_PathID": 4868
+        }
+      },
+      {
+        "Device": 1,
+        "Action": 11,
+        "Icon": {
+          "m_FileID": 0,
+          "m_PathID": 6233
+        }
+      },
+      {
+        "Device": 1,
+        "Action": 12,
+        "Icon": {
+          "m_FileID": 0,
+          "m_PathID": 4186
+        }
+      },
+      {
+        "Device": 2,
+        "Action": 1,
+        "Icon": {
+          "m_FileID": 0,
+          "m_PathID": 4803
+        }
+      },
+      {
+        "Device": 2,
+        "Action": 2,
+        "Icon": {
+          "m_FileID": 0,
+          "m_PathID": 4983
+        }
+      },
+      {
+        "Device": 2,
+        "Action": 3,
+        "Icon": {
+          "m_FileID": 0,
+          "m_PathID": 6017
+        }
+      },
+      {
+        "Device": 2,
+        "Action": 4,
+        "Icon": {
+          "m_FileID": 0,
+          "m_PathID": 4549
+        }
+      },
+      {
+        "Device": 2,
+        "Action": 5,
+        "Icon": {
+          "m_FileID": 0,
+          "m_PathID": 5280
+        }
+      },
+      {
+        "Device": 2,
+        "Action": 6,
+        "Icon": {
+          "m_FileID": 0,
+          "m_PathID": 5875
+        }
+      },
+      {
+        "Device": 2,
+        "Action": 7,
+        "Icon": {
+          "m_FileID": 0,
+          "m_PathID": 6532
+        }
+      },
+      {
+        "Device": 2,
+        "Action": 8,
+        "Icon": {
+          "m_FileID": 0,
+          "m_PathID": 4245
+        }
+      },
+      {
+        "Device": 2,
+        "Action": 9,
+        "Icon": {
+          "m_FileID": 0,
+          "m_PathID": 4426
+        }
+      },
+      {
+        "Device": 2,
+        "Action": 10,
+        "Icon": {
+          "m_FileID": 0,
+          "m_PathID": 5530
+        }
+      },
+      {
+        "Device": 2,
+        "Action": 11,
+        "Icon": {
+          "m_FileID": 0,
+          "m_PathID": 5793
+        }
+      },
+      {
+        "Device": 2,
+        "Action": 12,
+        "Icon": {
+          "m_FileID": 0,
+          "m_PathID": 4186
+        }
+      },
+      {
+        "Device": 3,
+        "Action": 1,
+        "Icon": {
+          "m_FileID": 0,
+          "m_PathID": 4163
+        }
+      },
+      {
+        "Device": 3,
+        "Action": 4,
+        "Icon": {
+          "m_FileID": 0,
+          "m_PathID": 4214
+        }
+      }
+    ]
+  }
+}

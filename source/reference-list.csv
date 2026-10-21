@@ -1,0 +1,802 @@
+id,term,category,meaning
+mafia,Mafia,Organizations,Organized crime faction offering assignments and illicit services.
+shift,Shift,Mechanics,"Employee work group, identified as A or B."
+reinforcements,Reinforcements,Mechanics,Additional officers requested during a call.
+false-alarm,False Alarm,Mechanics,Reported incident with no actual crime requiring intervention.
+suspect,Suspect,Roles,Person suspected in a case; distinguish from a confirmed offender.
+offender,Offender,Roles,Person responsible for the reported offense.
+lead-investigator,Lead investigator,Roles,Detective leading the arrest team.
+sniper,Sniper,Roles,Long-range marksman in the assault team.
+team-leader,Team Leader,Roles,Commander of the assault squad.
+armored-vehicle,Armored Vehicle,Equipment,Armored support for the finale's assault.
+story-mode,Story,Modes,Narrative campaign mode.
+sandbox,Sandbox,Modes,Alternate game mode; employees can be renamed.
+cop0001,Victor Buttinsky,Police staff,Male; pronouns unknown; neutral reference.
+cop0002,Martin Robbins,Police staff,Male; pronouns unknown; neutral reference.
+cop0003,Buck Yancey,Police staff,Male; pronouns unknown; neutral reference.
+cop0004,Hideo Sogo,Police staff,Male; pronouns unknown; neutral reference.
+cop0005,Frances Burch,Police staff,Male; pronouns unknown; neutral reference.
+cop0006,Aliasghar Samadi,Police staff,Male; pronouns unknown; neutral reference.
+cop0007,Richard Van Dahl,Police staff,Male; pronouns unknown; neutral reference.
+cop0008,Jeffery Gardner,Police staff,Male; pronouns unknown; neutral reference.
+cop0009,Jill Austin,Police staff,Female; pronouns unknown; neutral reference.
+cop0010,Kin Tsubaki,Police staff,Female; pronouns unknown; neutral reference.
+cop0011,Lee Song,Police staff,Male; pronouns unknown; neutral reference.
+cop0012,Rick Cougaranis,Police staff,Male; pronouns unknown; neutral reference.
+cop0013,Michael Lampard,Police staff,Male; pronouns unknown; neutral reference.
+cop0014,Victor Vasques,Police staff,Male; pronouns unknown; neutral reference.
+cop0015,Sasha Strong,Police staff,Female; pronouns unknown; neutral reference.
+cop0016,Roberta Timpson,Police staff,Female; pronouns unknown; neutral reference.
+cop0017,Frances Burch Jr.,Police staff,Male; pronouns unknown; neutral reference.
+cop0018,Hideo Kojo,Police staff,Male; pronouns unknown; neutral reference.
+cop0019,Maksim Powers,Police staff,Male; pronouns unknown; neutral reference.
+cop0020,Curtis Adams,Police staff,Male; pronouns unknown; neutral reference.
+cop0021,Daniel Mefford,Police staff,Male; pronouns unknown; neutral reference.
+cop0022,Kyle Tremaine,Police staff,Male; pronouns unknown; neutral reference.
+cop0023,Aaron Stovall,Police staff,Male; pronouns unknown; neutral reference.
+cop0024,Frank Woodard,Police staff,Male; pronouns unknown; neutral reference.
+cop0025,Antonio Franco,Police staff,Male; pronouns unknown; neutral reference.
+cop0026,Linda Purdy,Police staff,Female; pronouns unknown; neutral reference.
+cop0027,Janice Grant,Police staff,Female; pronouns unknown; neutral reference.
+cop0028,Casey Cooper,Police staff,Male; pronouns unknown; neutral reference.
+cop0029,Carmen Brock,Police staff,Female; pronouns unknown; neutral reference.
+cop0030,Joan Sterling,Police staff,Female; pronouns unknown; neutral reference.
+cop0031,Donnie Coleman,Police staff,Male; pronouns unknown; neutral reference.
+cop0032,Fred Gilbert,Police staff,Male; pronouns unknown; neutral reference.
+cop0033,Bert Steele,Police staff,Male; pronouns unknown; neutral reference.
+cop0034,Jonathon Bush,Police staff,Male; pronouns unknown; neutral reference.
+cop0035,Clifton Higgins,Police staff,Male; pronouns unknown; neutral reference.
+cop0036,Nanami Kochi,Police staff,Female; pronouns unknown; neutral reference.
+cop0037,Zachary Goodwin,Police staff,Male; pronouns unknown; neutral reference.
+cop0038,Marta Roy,Police staff,Female; pronouns unknown; neutral reference.
+cop0039,Marcia Price,Police staff,Female; pronouns unknown; neutral reference.
+cop0040,Mohammed Quintana,Police staff,Male; pronouns unknown; neutral reference.
+cop0041,Bertram Prado,Police staff,Male; pronouns unknown; neutral reference.
+cop0042,Wilfredo Rocha,Police staff,Male; pronouns unknown; neutral reference.
+cop0043,Adrian Cain,Police staff,Male; pronouns unknown; neutral reference.
+cop0044,Stijn Floridor,Police staff,Male; pronouns unknown; neutral reference.
+cop0045,Colin Oscar-Peterson,Police staff,Male; pronouns unknown; neutral reference.
+cop0046,Samuel Williams,Police staff,Male; pronouns unknown; neutral reference.
+cop0047,Matthew Hollinger,Police staff,Male; pronouns unknown; neutral reference.
+cop0048,Haruyo Asano,Police staff,Female; pronouns unknown; neutral reference.
+cop0049,Eileen Curtis,Police staff,Female; pronouns unknown; neutral reference.
+cop0050,Elizabeth Frazer,Police staff,Female; pronouns unknown; neutral reference.
+cop0051,Brandi Bailey,Police staff,Female; pronouns unknown; neutral reference.
+cop0052,Elizabeth Little,Police staff,Female; pronouns unknown; neutral reference.
+cop0053,Teresa Chavez,Police staff,Female; pronouns unknown; neutral reference.
+cop0054,Sarah Millsap,Police staff,Female; pronouns unknown; neutral reference.
+cop0055,Patricia Anderson,Police staff,Female; pronouns unknown; neutral reference.
+cop0056,Shantell Middleton,Police staff,Female; pronouns unknown; neutral reference.
+cop0057,Sherry Huff,Police staff,Female; pronouns unknown; neutral reference.
+cop0058,Elisa Koenig,Police staff,Female; pronouns unknown; neutral reference.
+cop0059,Chloe Numata,Police staff,Female; pronouns unknown; neutral reference.
+cop0060,Tamae Sugiura,Police staff,Female; pronouns unknown; neutral reference.
+cop0061,Sanae Iwase,Police staff,Female; pronouns unknown; neutral reference.
+cop0062,Riyoka Murata,Police staff,Female; pronouns unknown; neutral reference.
+cop0063,Ping Chin,Police staff,Female; pronouns unknown; neutral reference.
+cop0064,Ken Oshiro,Police staff,Male; pronouns unknown; neutral reference.
+cop0065,Norito Ozaki,Police staff,Male; pronouns unknown; neutral reference.
+cop0066,Naruto Kodou,Police staff,Male; pronouns unknown; neutral reference.
+cop0067,Michiya Koizumi,Police staff,Male; pronouns unknown; neutral reference.
+cop0068,Yuji Sanu,Police staff,Male; pronouns unknown; neutral reference.
+cop0069,Leslie King,Police staff,Female; pronouns unknown; neutral reference.
+cop0070,Nika Syahovich,Police staff,Female; pronouns unknown; neutral reference.
+cop0071,George Mitchell,Police staff,Male; pronouns unknown; neutral reference.
+cop0072,Adam Gist,Police staff,Male; pronouns unknown; neutral reference.
+cop0073,Glenn Gay,Police staff,Male; pronouns unknown; neutral reference.
+cop0074,Albert Daniel,Police staff,Male; pronouns unknown; neutral reference.
+cop0075,Edward Vasilev,Police staff,Male; pronouns unknown; neutral reference.
+cop0076,Donald Stokes,Police staff,Male; pronouns unknown; neutral reference.
+cop0077,Justin Flores,Police staff,Male; pronouns unknown; neutral reference.
+cop0078,Taigo Ine,Police staff,Male; pronouns unknown; neutral reference.
+cop0079,George Gorshkov,Police staff,Male; pronouns unknown; neutral reference.
+cop0080,Adam Jensen,Police staff,Male; pronouns unknown; neutral reference.
+cop0081,Samuel Kubota,Police staff,Male; pronouns unknown; neutral reference.
+cop0082,Kitaru Hidaka,Police staff,Male; pronouns unknown; neutral reference.
+cop0083,Ling Fang,Police staff,Female; pronouns unknown; neutral reference.
+cop0084,Johny Iwamoto,Police staff,Male; pronouns unknown; neutral reference.
+cop0085,Marcin Zagrodzki,Police staff,Male; pronouns unknown; neutral reference.
+cop0086,Jonathan Roth,Police staff,Male; pronouns unknown; neutral reference.
+cop0087,Jonathan Fahl,Police staff,Male; pronouns unknown; neutral reference.
+cop0088,Maximilian Austin,Police staff,Male; pronouns unknown; neutral reference.
+cop0089,Brody Pope,Police staff,Male; pronouns unknown; neutral reference.
+cop0090,Ryan Darnell,Police staff,Male; pronouns unknown; neutral reference.
+cop0091,Alpan Yildirim,Police staff,Male; pronouns unknown; neutral reference.
+cop0092,Ricky L. Darius,Police staff,Male; pronouns unknown; neutral reference.
+cop0093,Redd Wolfe,Police staff,Male; pronouns unknown; neutral reference.
+cop0094,Max S. Feinberg,Police staff,Male; pronouns unknown; neutral reference.
+cop0095,Robert Trebor,Police staff,Male; pronouns unknown; neutral reference.
+cop0096,Mother Baker,Police staff,Female; pronouns unknown; neutral reference.
+cop0097,Brittany Alejandro,Police staff,Female; pronouns unknown; neutral reference.
+cop0098,Lisa Simpson,Police staff,Female; pronouns unknown; neutral reference.
+cop0099,Karri Hunter,Police staff,Female; pronouns unknown; neutral reference.
+cop0100,Robert Trebor,Police staff,Male; pronouns unknown; neutral reference.
+cop0101,Antonio Lazarini,Police staff,Male; pronouns unknown; neutral reference.
+cop0102,Michael G. Scott,Police staff,Male; pronouns unknown; neutral reference.
+cop0103,Marcus Nordlander,Police staff,Male; pronouns unknown; neutral reference.
+cop0104,Creed Ironrose,Police staff,Female; pronouns unknown; neutral reference.
+cop0105,Jay J-Boogie,Police staff,Male; pronouns unknown; neutral reference.
+cop0106,Marcus Krause,Police staff,Male; pronouns unknown; neutral reference.
+cop0107,Robert Magnamara Jr.,Police staff,Male; pronouns unknown; neutral reference.
+cop0108,Caleb Forney,Police staff,Male; pronouns unknown; neutral reference.
+cop0109,Sean Chivers,Police staff,Male; pronouns unknown; neutral reference.
+cop0110,Melissa Spain,Police staff,Female; pronouns unknown; neutral reference.
+cop0111,Adele Gauthier,Police staff,Female; pronouns unknown; neutral reference.
+cop0112,Tina Kennedy,Police staff,Female; pronouns unknown; neutral reference.
+cop0113,Nellie O'Sullivan,Police staff,Female; pronouns unknown; neutral reference.
+cop0114,Tina Fontenot,Police staff,Female; pronouns unknown; neutral reference.
+cop0115,Beverly Best,Police staff,Female; pronouns unknown; neutral reference.
+cop0116,Barbara Mixon,Police staff,Female; pronouns unknown; neutral reference.
+cop0117,Alice Crosby,Police staff,Female; pronouns unknown; neutral reference.
+cop0118,Gaye Castile,Police staff,Female; pronouns unknown; neutral reference.
+cop0119,Sharon Morris,Police staff,Female; pronouns unknown; neutral reference.
+cop0120,Heather Griffith,Police staff,Female; pronouns unknown; neutral reference.
+cop0121,Elysia Pavlovena,Police staff,Female; pronouns unknown; neutral reference.
+cop0122,Nicole Smith,Police staff,Female; pronouns unknown; neutral reference.
+cop0123,Kathy Mazza,Police staff,Female; pronouns unknown; neutral reference.
+cop0124,Mai Wuggles,Police staff,Female; pronouns unknown; neutral reference.
+cop0125,Mai Bastian,Police staff,Female; pronouns unknown; neutral reference.
+cop0126,Gage Hayter,Police staff,Male; pronouns unknown; neutral reference.
+cop0127,Jim Kolesar,Police staff,Male; pronouns unknown; neutral reference.
+cop0128,Mark Fischbach,Police staff,Male; pronouns unknown; neutral reference.
+cop0129,Sonny Bonds,Police staff,Male; pronouns unknown; neutral reference.
+cop0130,Samuel Read,Police staff,Male; pronouns unknown; neutral reference.
+cop0131,Ryan Hoskin,Police staff,Male; pronouns unknown; neutral reference.
+cop0132,Tim Obie,Police staff,Male; pronouns unknown; neutral reference.
+cop0133,Justin Davis,Police staff,Male; pronouns unknown; neutral reference.
+cop0134,Olivia White,Police staff,Female; pronouns unknown; neutral reference.
+cop0135,Elodie Antanashi,Police staff,Female; pronouns unknown; neutral reference.
+cop0136,Jake Rushing,Police staff,Male; pronouns unknown; neutral reference.
+cop0137,Farty McDuck,Police staff,Male; pronouns unknown; neutral reference.
+cop0138,Sam McSpankley,Police staff,Male; pronouns unknown; neutral reference.
+cop0139,Halley Orion,Police staff,Female; pronouns unknown; neutral reference.
+cop0140,Sven Yorgenson,Police staff,Male; pronouns unknown; neutral reference.
+cop0141,Peter Mun,Police staff,Male; pronouns unknown; neutral reference.
+cop0142,Gabriel Johnson,Police staff,Male; pronouns unknown; neutral reference.
+cop0143,Harold Calhoun,Police staff,Male; pronouns unknown; neutral reference.
+cop0144,Maximilian Bloomingdale,Police staff,Male; pronouns unknown; neutral reference.
+cop0145,Oleg Belozeroff,Police staff,Male; pronouns unknown; neutral reference.
+cop0146,Ricardo Megadopolous,Police staff,Male; pronouns unknown; neutral reference.
+cop0147,Hanlan O'Hanrahanan,Police staff,Male; pronouns unknown; neutral reference.
+cop0148,Tom Roy,Police staff,Male; pronouns unknown; neutral reference.
+cop0149,Julian Godbomber,Police staff,Male; pronouns unknown; neutral reference.
+cop0150,James Wilkinson,Police staff,Male; pronouns unknown; neutral reference.
+cop0151,Susie Gibbons,Police staff,Female; pronouns unknown; neutral reference.
+cop0152,Margaret Chavers,Police staff,Female; pronouns unknown; neutral reference.
+cop0153,Marguerite Barton,Police staff,Female; pronouns unknown; neutral reference.
+cop0154,Tony Baloney,Police staff,Male; pronouns unknown; neutral reference.
+cop0155,PC Playtonic,Police staff,Female; pronouns unknown; neutral reference.
+cop0156,Juhana Jaaksi,Police staff,Male; pronouns unknown; neutral reference.
+cop0157,Edith Forbes,Police staff,Female; pronouns unknown; neutral reference.
+cop0158,Jonathan Hoad,Police staff,Male; pronouns unknown; neutral reference.
+cop0159,Donna Fitzsimmons,Police staff,Female; pronouns unknown; neutral reference.
+cop0160,Scott Huang,Police staff,Male; pronouns unknown; neutral reference.
+cop0161,Crystal McCoy,Police staff,Female; pronouns unknown; neutral reference.
+cop0162,Debora Proctor,Police staff,Female; pronouns unknown; neutral reference.
+cop0163,Andre Donut,Police staff,Male; pronouns unknown; neutral reference.
+cop0164,Andrea Adams,Police staff,Female; pronouns unknown; neutral reference.
+cop0165,Luka Chovich,Police staff,Male; pronouns unknown; neutral reference.
+cop0166,Tyler Robbins,Police staff,Male; pronouns unknown; neutral reference.
+cop0167,Tim McDonald,Police staff,Male; pronouns unknown; neutral reference.
+cop0168,Jackie Kemp,Police staff,Female; pronouns unknown; neutral reference.
+cop0169,Jan Kojak,Police staff,Male; pronouns unknown; neutral reference.
+cop0170,Chris Lovasz,Police staff,Male; pronouns unknown; neutral reference.
+cop0171,Larry Petska,Police staff,Male; pronouns unknown; neutral reference.
+cop0172,James Burey,Police staff,Male; pronouns unknown; neutral reference.
+cop0173,Sebastian Sevchenko,Police staff,Male; pronouns unknown; neutral reference.
+cop0174,Phyllis Dowell,Police staff,Female; pronouns unknown; neutral reference.
+cop0175,George Crombie,Police staff,Male; pronouns unknown; neutral reference.
+cop0176,Ivan Durak,Police staff,Male; pronouns unknown; neutral reference.
+cop0177,Sharon Flowers,Police staff,Female; pronouns unknown; neutral reference.
+cop0178,Salik Persy,Police staff,Male; pronouns unknown; neutral reference.
+det0001,Johnathan Beasley,Police staff,Male; pronouns unknown; neutral reference.
+det0002,Lyndon Moser,Police staff,Male; pronouns unknown; neutral reference.
+det0003,John Davenport,Police staff,Male; pronouns unknown; neutral reference.
+det0004,Nick Hunter,Police staff,Male; pronouns unknown; neutral reference.
+det0005,Laura Mole,Police staff,Female; pronouns unknown; neutral reference.
+det0006,Tony De Britto,Police staff,Male; pronouns unknown; neutral reference.
+det0007,Jack Rositski,Police staff,Male; pronouns unknown; neutral reference.
+det0008,Phil Clements,Police staff,Male; pronouns unknown; neutral reference.
+det0009,Lyman Skinner,Police staff,Male; pronouns unknown; neutral reference.
+det0010,Anna Sandstrom,Police staff,Female; pronouns unknown; neutral reference.
+det0011,James Jackson,Police staff,Male; pronouns unknown; neutral reference.
+det0012,Peter Vickers,Police staff,Male; pronouns unknown; neutral reference.
+det0013,Sandra Nava,Police staff,Female; pronouns unknown; neutral reference.
+det0014,Tomas Sellers,Police staff,Male; pronouns unknown; neutral reference.
+det0015,Harry Hall,Police staff,Male; pronouns unknown; neutral reference.
+det0016,Todd Morgan,Police staff,Male; pronouns unknown; neutral reference.
+det0017,Keith Coleman,Police staff,Male; pronouns unknown; neutral reference.
+det0018,Mark Moody,Police staff,Male; pronouns unknown; neutral reference.
+det0019,Lyndsey Zeigler,Police staff,Female; pronouns unknown; neutral reference.
+det0020,Benny Cross,Police staff,Male; pronouns unknown; neutral reference.
+det0021,Rodolfo Armstrong,Police staff,Male; pronouns unknown; neutral reference.
+det0022,Kenneth Wise,Police staff,Male; pronouns unknown; neutral reference.
+det0023,Chauncey Newberry,Police staff,Male; pronouns unknown; neutral reference.
+det0024,Samuel Sope,Police staff,Male; pronouns unknown; neutral reference.
+det0025,Markus Yessel,Police staff,Male; pronouns unknown; neutral reference.
+det0026,Milton Walmsley,Police staff,Male; pronouns unknown; neutral reference.
+det0027,Javier Fouse,Police staff,Male; pronouns unknown; neutral reference.
+det0028,Robert Sharrow,Police staff,Male; pronouns unknown; neutral reference.
+det0029,Boris Akers,Police staff,Male; pronouns unknown; neutral reference.
+det0030,Gene Tarr,Police staff,Male; pronouns unknown; neutral reference.
+det0031,Ni Lai,Police staff,Female; pronouns unknown; neutral reference.
+det0032,Jim Kang,Police staff,Male; pronouns unknown; neutral reference.
+det0033,Dong Mai,Police staff,Male; pronouns unknown; neutral reference.
+det0034,Ryan Casey,Police staff,Male; pronouns unknown; neutral reference.
+det0035,Shirley Johnson,Police staff,Female; pronouns unknown; neutral reference.
+det0036,Adelaide Anderson,Police staff,Female; pronouns unknown; neutral reference.
+det0037,Dennis Wolf,Police staff,Male; pronouns unknown; neutral reference.
+det0038,Douglas Wolf,Police staff,Male; pronouns unknown; neutral reference.
+det0039,George Treadaway,Police staff,Male; pronouns unknown; neutral reference.
+det0040,Freddie Williams,Police staff,Male; pronouns unknown; neutral reference.
+det0041,Matthew Marlow,Police staff,Male; pronouns unknown; neutral reference.
+det0042,Sam Kodou,Police staff,Male; pronouns unknown; neutral reference.
+det0043,Suhei Kanou,Police staff,Male; pronouns unknown; neutral reference.
+det0044,Art Gordin,Police staff,Male; pronouns unknown; neutral reference.
+det0045,Johny Iron,Police staff,Male; pronouns unknown; neutral reference.
+det0046,Cecilia Soliz,Police staff,Female; pronouns unknown; neutral reference.
+det0047,Cynthia Ames,Police staff,Female; pronouns unknown; neutral reference.
+det0048,Lyra Turner,Police staff,Female; pronouns unknown; neutral reference.
+det0049,Alex Porter,Police staff,Male; pronouns unknown; neutral reference.
+det0050,Joshua E. Harr,Police staff,Male; pronouns unknown; neutral reference.
+det0051,Erik Banner,Police staff,Male; pronouns unknown; neutral reference.
+det0052,Vince Clortho,Police staff,Male; pronouns unknown; neutral reference.
+det0053,Mary Baysinger,Police staff,Female; pronouns unknown; neutral reference.
+det0054,Dr. Debbie Flagella,Police staff,Female; pronouns unknown; neutral reference.
+det0055,Bertha Billups,Police staff,Female; pronouns unknown; neutral reference.
+det0056,Ruby Simms,Police staff,Female; pronouns unknown; neutral reference.
+det0057,Margaret Belcher,Police staff,Female; pronouns unknown; neutral reference.
+det0058,Kathie Johnson,Police staff,Female; pronouns unknown; neutral reference.
+det0059,George Carson,Police staff,Male; pronouns unknown; neutral reference.
+det0060,Teresa Weaver,Police staff,Female; pronouns unknown; neutral reference.
+det0061,Frank Drebin,Police staff,Male; pronouns unknown; neutral reference.
+det0062,Bork Glasgow,Police staff,Female; pronouns unknown; neutral reference.
+det0063,Jack Papworth,Police staff,Male; pronouns unknown; neutral reference.
+det0064,Tim Luckett,Police staff,Male; pronouns unknown; neutral reference.
+det0065,Alfonso de Lózar,Police staff,Male; pronouns unknown; neutral reference.
+det0066,Piotr Kociubiński,Police staff,Male; pronouns unknown; neutral reference.
+det0067,Justin Case,Police staff,Male; pronouns unknown; neutral reference.
+det0068,James Winebarger,Police staff,Male; pronouns unknown; neutral reference.
+det0069,Oyemushan Oleho,Police staff,Male; pronouns unknown; neutral reference.
+det0070,Richard Kuzma,Police staff,Male; pronouns unknown; neutral reference.
+det0071,Helen Bowling,Police staff,Female; pronouns unknown; neutral reference.
+det0072,Tomas Schmeling,Police staff,Male; pronouns unknown; neutral reference.
+det0073,Rachel Ledesma,Police staff,Female; pronouns unknown; neutral reference.
+cop1001,William Adama,Police staff,Male; pronouns unknown; neutral reference.
+cop1002,Aric Barcelona,Police staff,Male; pronouns unknown; neutral reference.
+cop1003,Odin Beard,Police staff,Male; pronouns unknown; neutral reference.
+cop1004,Blake Lakewood,Police staff,Male; pronouns unknown; neutral reference.
+cop1005,Chand Svare Ghei,Police staff,Male; pronouns unknown; neutral reference.
+cop1006,Charles Cecil,Police staff,Male; pronouns unknown; neutral reference.
+cop1007,Chasen Chandler,Police staff,Male; pronouns unknown; neutral reference.
+cop1008,Chris Guerin,Police staff,Male; pronouns unknown; neutral reference.
+cop1009,Damon Trouve,Police staff,Male; pronouns unknown; neutral reference.
+cop1010,Dan Charleston,Police staff,Male; pronouns unknown; neutral reference.
+cop1011,Dave Hatton,Police staff,Male; pronouns unknown; neutral reference.
+cop1012,Samuel Kaen,Police staff,Male; pronouns unknown; neutral reference.
+cop1013,Dennis Klass,Police staff,Male; pronouns unknown; neutral reference.
+cop1014,Devlin Hernke,Police staff,Male; pronouns unknown; neutral reference.
+cop1015,Eamonn Glenn,Police staff,Male; pronouns unknown; neutral reference.
+cop1016,Elias Vella,Police staff,Male; pronouns unknown; neutral reference.
+cop1017,Eric Grimes,Police staff,Male; pronouns unknown; neutral reference.
+cop1018,Felix Beckmann,Police staff,Male; pronouns unknown; neutral reference.
+cop1019,Frank Scanlon,Police staff,Male; pronouns unknown; neutral reference.
+cop1020,Fredrik Aberg,Police staff,Male; pronouns unknown; neutral reference.
+cop1021,Grizzly McNally,Police staff,Male; pronouns unknown; neutral reference.
+cop1022,Haneiro Perez,Police staff,Male; pronouns unknown; neutral reference.
+cop1023,Herbert Matthews Degar,Police staff,Male; pronouns unknown; neutral reference.
+cop1024,Jamie Ellis,Police staff,Male; pronouns unknown; neutral reference.
+cop1025,Jeffrey Kingston,Police staff,Male; pronouns unknown; neutral reference.
+cop1026,Jim Kendall,Police staff,Male; pronouns unknown; neutral reference.
+cop1027,Jonathan Caddy,Police staff,Male; pronouns unknown; neutral reference.
+cop1028,Jonathan Gillette,Police staff,Male; pronouns unknown; neutral reference.
+cop1029,Joshua Smith,Police staff,Male; pronouns unknown; neutral reference.
+cop1030,Judas Drake,Police staff,Male; pronouns unknown; neutral reference.
+cop1031,Juliano Simonetti,Police staff,Male; pronouns unknown; neutral reference.
+cop1032,Justin Vermillion,Police staff,Male; pronouns unknown; neutral reference.
+cop1033,Kunihiko Ozaki,Police staff,Male; pronouns unknown; neutral reference.
+cop1034,Lake Kubilius,Police staff,Male; pronouns unknown; neutral reference.
+cop1035,Liam Dodd,Police staff,Male; pronouns unknown; neutral reference.
+cop1036,Lukas Daniel Klausner,Police staff,Male; pronouns unknown; neutral reference.
+cop1037,Michael Foxman,Police staff,Male; pronouns unknown; neutral reference.
+cop1038,Michael Shaw,Police staff,Male; pronouns unknown; neutral reference.
+cop1039,Mike Quach,Police staff,Male; pronouns unknown; neutral reference.
+cop1040,Ned Bukarica,Police staff,Male; pronouns unknown; neutral reference.
+cop1041,Nestor Aquino,Police staff,Male; pronouns unknown; neutral reference.
+cop1042,Nikos Cintron,Police staff,Male; pronouns unknown; neutral reference.
+cop1043,Nor Azman,Police staff,Male; pronouns unknown; neutral reference.
+cop1044,Paul Cook,Police staff,Male; pronouns unknown; neutral reference.
+cop1045,Poots McGillicuddy,Police staff,Male; pronouns unknown; neutral reference.
+cop1046,Roscoe Revek,Police staff,Male; pronouns unknown; neutral reference.
+cop1047,Rex Kwan-Do,Police staff,Male; pronouns unknown; neutral reference.
+cop1048,Scott Hutcheson,Police staff,Male; pronouns unknown; neutral reference.
+cop1049,Silvio Meile,Police staff,Male; pronouns unknown; neutral reference.
+cop1050,Stanislav Ca'Botta,Police staff,Male; pronouns unknown; neutral reference.
+cop1051,Stephen Maryniak,Police staff,Male; pronouns unknown; neutral reference.
+cop1052,Thomas S Chang,Police staff,Male; pronouns unknown; neutral reference.
+cop1053,Tagard McStone,Police staff,Male; pronouns unknown; neutral reference.
+cop1054,Tommy Everts,Police staff,Male; pronouns unknown; neutral reference.
+cop1055,Daniel Beardsell,Police staff,Male; pronouns unknown; neutral reference.
+cop1056,Geoffrey Silk,Police staff,Male; pronouns unknown; neutral reference.
+cop1057,Jon Shannow,Police staff,Male; pronouns unknown; neutral reference.
+cop1058,Joshua Giuliano,Police staff,Male; pronouns unknown; neutral reference.
+cop1059,Rick Dixon,Police staff,Male; pronouns unknown; neutral reference.
+cop1060,Robert Korden,Police staff,Male; pronouns unknown; neutral reference.
+cop1061,Ryan Underwood,Police staff,Male; pronouns unknown; neutral reference.
+cop1062,William Taylor,Police staff,Male; pronouns unknown; neutral reference.
+cop1063,Chankit Pongdhana,Police staff,Male; pronouns unknown; neutral reference.
+sand-driver,Man (ranch driver),Characters,Male; pronouns unknown; neutral reference. Unnamed driver taking Jack to the ranch.
+waitress-scene,Waitress,Characters,Gender/pronouns unestablished; neutral wording. Restaurant waitress addressed as Monica.
+hospital-nurse,Nurse,Characters,Gender/pronouns unknown; neutral wording. Unnamed hospital speaker.
+news-anchor,News Anchor,Characters,Gender/pronouns unknown; neutral wording.
+security-officer,Security Officer,Characters,Gender/pronouns unknown; neutral wording. Speaker announcing Jack's arrival.
+maitre,Maître,Characters,Gender/pronouns unknown; neutral wording. Speaker refusing Jack admission to a private club.
+avi-carlos,Avi Carlos,Characters,Gender/pronouns unknown; neutral wording. Labor Union contact.
+church-thirteenth-coming,Church of the 13th Coming of Christ,Organizations,Religious group referenced in local incidents and informant testimony.
+super-magdalene,Super Magdalene 3,Media,Arcade machine title.
+hell-fighter,Hell Fighter,Media,Arcade game title.
+golden-beast-hunt,Golden Beast Hunt,Events,Annual shooting competition.
+justice-for-all,Justice for All,Media,Television show produced by Derek Allen.
+sexy-uniform,Sexy Uniform,Media,Magazine title.
+genaro-crespo,Genaro Crespo,Characters,Gender/pronouns unknown; neutral wording. Recording artist named in a side-quest reward.
+manuel-torreblanca,Manuel Torreblanca,Characters,Male; he/him. Star represented by Thiago Luna.
+ebisawa-sukeyasu,Ebisawa Sukeyasu,Characters,Male; he/him. Visiting Japanese star.
+emeraldwalls,EmeraldWalls,Organizations,Company hired to reinforce Chaffee's house.
+view-wizards,View Wizards,Organizations,Window-cleaning service.
+jesus-got-your-back,Jesus Got Your Back,Organizations,Insurance company.
+deprazikaps,deprazikaps,Items,Expensive medicine stolen from a pharmacy.
+side0001,Charles Dille,Side-quest speakers,Gender/pronouns unknown; neutral wording.
+side0002,Fabrice Souplet,Side-quest speakers,Gender/pronouns unknown; neutral wording.
+side0003,Demi Grenier,Side-quest speakers,Gender/pronouns unknown; neutral wording.
+side0004,Jorge Dean,Side-quest speakers,Gender/pronouns unknown; neutral wording.
+side0005,Ernest Fitzgerald,Side-quest speakers,Male; he/him.
+side0006,Kazuki Tamura,Side-quest speakers,Male; he/him.
+side0007,Amy Marban,Side-quest speakers,Gender/pronouns unknown; neutral wording.
+side0008,Sam Sorkin,Side-quest speakers,Gender/pronouns unknown; neutral wording.
+side0009,Nancy French,Side-quest speakers,Female; she/her.
+side0010,Meng Cheng,Side-quest speakers,Gender/pronouns unknown; neutral wording.
+side0011,Joseph Oliveira,Side-quest speakers,Gender/pronouns unknown; neutral wording.
+side0012,Ariel Coyer,Side-quest speakers,Gender/pronouns unknown; neutral wording.
+side0013,Fernando Rivera,Side-quest speakers,Gender/pronouns unknown; neutral wording.
+side0014,Henry Sand,Side-quest speakers,Gender/pronouns unknown; neutral wording.
+side0015,Ulrich Bieber,Side-quest speakers,Male; he/him.
+side0017,Dr. Fiona Cieslak,Side-quest speakers,Gender/pronouns unknown; neutral wording.
+side0018,Edward Herzig,Side-quest speakers,Gender/pronouns unknown; neutral wording.
+side0019,Charlotte Keesler,Side-quest speakers,Gender/pronouns unknown; neutral wording.
+side0020,Victor Jush,Side-quest speakers,Gender/pronouns unknown; neutral wording.
+side0021,Derek Allen,Side-quest speakers,Gender/pronouns unknown; neutral wording.
+side0023,Thiago Luna,Side-quest speakers,Gender/pronouns unknown; neutral wording.
+side0024,Shawn Cottrell,Side-quest speakers,Gender/pronouns unknown; neutral wording.
+side0025,Robert Devlin,Side-quest speakers,Male; he/him.
+side0026,Christabel Grimard,Side-quest speakers,Gender/pronouns unknown; neutral wording.
+side0027,MC Drumpf,Side-quest speakers,Gender/pronouns unknown; neutral wording.
+side0029,Angela Pate,Side-quest speakers,Gender/pronouns unknown; neutral wording.
+side0030,Paul Lassart,Side-quest speakers,Gender/pronouns unknown; neutral wording.
+side0031,Fergus Slattery,Side-quest speakers,Gender/pronouns unknown; neutral wording.
+side0032,Clementine Burrows,Side-quest speakers,Gender/pronouns unknown; neutral wording.
+climax0001,Emma Bushby,Finale informants,Gender/pronouns unknown; neutral wording.
+climax0002,Maribel Saunders,Finale informants,Gender/pronouns unknown; neutral wording.
+climax0003,Richard Davis,Finale informants,Gender/pronouns unknown; neutral wording.
+climax0004,Ivan Biryukov,Finale informants,Gender/pronouns unknown; neutral wording.
+climax0005,Christopher Reyes,Finale informants,Gender/pronouns unknown; neutral wording.
+climax0006,Tuula Gustafsson,Finale informants,Male; he/him.
+climax0007,Ruth Longworth,Finale informants,Gender/pronouns unknown; neutral wording.
+climax0008,Mounir Hendrikx,Finale informants,Gender/pronouns unknown; neutral wording.
+climax0009,Chloe Leach,Finale informants,Gender/pronouns unknown; neutral wording.
+climax0010,Sylvester Deleon,Finale informants,Gender/pronouns unknown; neutral wording.
+climax0011,Evelyn Miller,Finale informants,Gender/pronouns unknown; neutral wording.
+climax0012,Quintino Mancini,Finale informants,Gender/pronouns unknown; neutral wording.
+climax0013,Dennis Hall,Finale informants,Gender/pronouns unknown; neutral wording.
+climax0014,Lazarus Kajane,Finale informants,Gender/pronouns unknown; neutral wording.
+climax0015,David Erb,Finale informants,Male; he/him.
+climax0016,Michael Crowder,Finale informants,Gender/pronouns unknown; neutral wording.
+climax0017,Robert Whittingham,Finale informants,Gender/pronouns unknown; neutral wording.
+climax1001,Aaron Coleman,Finale informants,Gender/pronouns unknown; neutral wording.
+climax1002,Aaron Jensen,Finale informants,Gender/pronouns unknown; neutral wording.
+climax1003,Adrian Paunescu,Finale informants,Gender/pronouns unknown; neutral wording.
+climax1004,Angela Payne,Finale informants,Female; pronouns unknown; neutral reference.
+climax1005,Antonio Mendez,Finale informants,Gender/pronouns unknown; neutral wording.
+climax1006,Edward Milch,Finale informants,Male; he/him.
+climax1007,Elden Nguyen,Finale informants,Gender/pronouns unknown; neutral wording.
+climax1008,Gus van der Walt,Finale informants,Gender/pronouns unknown; neutral wording.
+climax1009,Larry Cook,Finale informants,Gender/pronouns unknown; neutral wording.
+climax1010,Marek Luzar,Finale informants,Gender/pronouns unknown; neutral wording.
+climax1011,Mitchell Howell,Finale informants,Gender/pronouns unknown; neutral wording.
+climax1012,Rachel Keys,Finale informants,Female; she/her.
+climax1013,Richard Hughes,Finale informants,Male; he/him.
+climax1014,Tamara Edelstein,Finale informants,Gender/pronouns unknown; neutral wording.
+climax1015,Tara Harsh,Finale informants,Gender/pronouns unknown; neutral wording.
+climax1016,Thomas Gardner,Finale informants,Gender/pronouns unknown; neutral wording.
+invest0001-witness1,Eric Graham,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0001-witness2,Glenn Clayton,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0001-witness3,Lawrence Carr,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0001-witness4,Stacey Cobb,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0001-witness5,Daryl Carpenter,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0002-witness1,Matt Paul,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0002-witness2,Jerome Alvarez,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0002-witness3,Anna Kalinowski,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0002-witness4,Eugene Hopkins,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0002-witness5,Rolando Boone,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0003-witness1,Michael Hall,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0003-witness2,Irene Bronk,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0003-witness3,Josh Fitter,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0003-witness4,Steven Gaines,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0003-witness5,Charla Calvo,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0004-witness1,Judith Morrow,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0004-witness2,Ashton Morrow,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0004-witness3,Royce Wheeler,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0004-witness4,Gabrielle Olivares,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0005-witness1,Bao Liang,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0005-witness2,Dwayne Fishman,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0005-witness3,Anita J. Olivarez,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0005-witness4,Kathy Phillips,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0005-witness5,Thomas Patterson,Investigation witnesses,Gender/pronouns unknown; neutral wording. Label says Mrs. Patterson; testimony names Thomas Patterson.
+invest0008-witness1,James Duff,Investigation witnesses,Male; he/him.
+invest0008-witness2,Smead Roby,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0008-witness3,Kerry Duff,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0008-witness4,Slovenko Mavzer,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0008-witness5,Felicia Ding,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0009-witness1,Simona Rodriguez,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0009-witness2,Colin Marcus,Investigation witnesses,Gender unestablished; he/him.
+invest0009-witness3,Aaron Jones,Investigation witnesses,Male; he/him.
+invest0009-witness4,Laslow Bodnar,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0010-witness2,Mindy Reyes,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0010-witness3,Prince Jones,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0010-witness4,Jay Sklar,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0011-witness1,Ross Murphy,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0011-witness3,Ivan Blazikovsky,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0012-witness1,Micheal Ayers,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0012-witness2,Sylvia James,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0012-witness3,Sean Galaviz,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0013-witness1,Nona Perez,Investigation witnesses,Female; pronouns unknown; neutral reference.
+invest0013-witness5,Daisuke Nakada,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0014-witness1,Gladys McCain,Investigation witnesses,Female; she/her.
+invest0014-witness2,Gordon McCain,Investigation witnesses,Male; he/him.
+invest0014-witness3,Timothy Gallagher,Investigation witnesses,Male; he/him.
+invest0014-witness5,Rick Holmes,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0015-witness3,Mrs. Origi,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0015-witness5,Peter Anduray,Investigation witnesses,Gender unestablished; he/him.
+invest0016-witness1,Rafael Campos,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0016-witness3,Bram Van der Hoff,Investigation witnesses,Male; he/him.
+invest0016-witness4,Jeremiah Stevens,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0017-witness5,Harvey Allen,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0019-witness1,Alina Kulyk,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0019-witness3,Liam Butler,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0019-witness5,George Mason,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0021-witness1,Jim Bates,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0021-witness4,T. Gilliam,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0021-witness5,Jennifer Grosse,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0024-witness2,Silvia Arana,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0024-witness3,Mel Pape,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0024-witness4,Larry Pergola,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0024-witness5,Claire Barrett,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0025-witness2,Jerzy Kottel,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0025-witness3,David McKay,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0025-witness4,Pavel Koci,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0025-witness5,Navin Armstrong,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0026-witness1,Gary Poulsen,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0026-witness2,Alina Pogrebnjak,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0026-witness5,Quek Swee Tian,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0030-witness2,Jina Song,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0030-witness5,Jim Song,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0037-witness1,Mindy Cort,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0037-witness2,Alex Jacobs,Investigation witnesses,Male; he/him.
+invest0037-witness5,Jing Mi,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0041-witness1,Hanna Nelson,Investigation witnesses,Female; she/her.
+invest0041-witness2,Emily Carr,Investigation witnesses,Female; she/her.
+invest0041-witness3,John Zimmerman,Investigation witnesses,Male; he/him.
+invest0042-witness1,Sarah Sahak,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0046-witness1,Clara Mason,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0046-witness2,Jerome Nunez,Investigation witnesses,Male; he/him.
+invest0046-witness3,Tomas Cruz,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0049-witness2,Eli Welling,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0052-witness1,Nacho Soriano,Investigation witnesses,Male; he/him.
+invest0052-witness2,Carl Peppers,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0052-witness3,Nikolai Dougan,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0052-witness4,Dennis Oyro,Investigation witnesses,Male; pronouns unknown; neutral reference.
+invest0052-witness5,Ike Mancini,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0055-witness1,Chloe Amber,Investigation witnesses,Female; pronouns unknown; neutral reference.
+invest0058-witness1,Paula Laukkanen,Investigation witnesses,Female; she/her.
+invest0058-witness2,Stanislav Belousov,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+invest0058-witness3,Aidan Thorpe,Investigation witnesses,Gender/pronouns unknown; neutral wording.
+gang0001-member1,Jin Yang,Gang members,Female; she/her.
+gang0001-member2,Ning He,Gang members,Male; he/him.
+gang0001-member3,Kuan-Yin Lin,Gang members,Gender/pronouns unknown; neutral wording.
+gang0002-member1,Federica Laterza,Gang members,Female; she/her.
+gang0002-member2,Dante Gambino,Gang members,Male; he/him.
+gang0002-member3,Bruno Savini,Gang members,Male; he/him.
+gang0003-member1,Juan Camilo Salas,Gang members,Male; he/him.
+gang0003-member2,Stuart Hayes,Gang members,Male; he/him.
+gang0003-member3,Nina Ware,Gang members,Female; she/her.
+gang0003-member4,Tanner Scott,Gang members,Male; he/him.
+gang0004-member1,The Bishop,Gang members,Male; he/him. Criminal gang leader; identity with the Church service contact is unconfirmed.
+gang0004-member2,Joseph Costello,Gang members,Male; he/him.
+gang0004-member3,Aaron Huber,Gang members,Male; he/him.
+gang0005-member2,Andrzej Varga,Gang members,Male; he/him.
+gang0005-member3,David Vasquez,Gang members,Male; he/him.
+gang0005-member4,Samuel Bustamante,Gang members,Male; he/him.
+gang0005-member5,Conall O'Toole,Gang members,"Male; he/him. Volatile, profane interrogation speech."
+gang0006-member2,Orson Sand,Gang members,Male; he/him.
+gang0006-member3,Martin Sand,Gang members,Male; he/him.
+gang0006-member4,George Sand,Gang members,Male; he/him.
+gang0006-member5,Henry Sand,Gang members,Male; he/him. Gang record; identity with the side-quest sender Henry Sand is unconfirmed.
+gang0007-member1,Garrett Hall,Gang members,Male; he/him.
+gang0007-member2,Peter Murphy,Gang members,Gender/pronouns unknown; neutral wording.
+gang0007-member3,Margery Lump,Gang members,Female; she/her.
+gang0007-member4,Bob Farber,Gang members,Male; he/him.
+gang0008-member1,Moray Jocky,Gang members,Male; he/him.
+gang0008-member2,Kester Athol,Gang members,Gender unestablished; he/him.
+gang0008-member3,Fraser Rorie,Gang members,Male; he/him.
+gang0009-member1,Simon Gorodnichev,Gang members,Male; he/him.
+gang0009-member2,Anton Tretyakov,Gang members,Male; he/him.
+gang0009-member3,Gregory Polzin,Gang members,Gender/pronouns unknown; neutral wording.
+gang0010-member1,Dominique Givry,Gang members,Female; she/her.
+gang0010-member2,Marie Rochefort,Gang members,Female; she/her.
+gang0010-member3,Louise Roulet,Gang members,Female; she/her.
+gang0011-member1,Davi Almeida,Gang members,Male; he/him.
+gang0011-member2,Murilo Diaz,Gang members,Gender/pronouns unknown; neutral wording.
+gang0011-member3,Guilherme Alves Santos,Gang members,Male; he/him.
+gang0012-member1,Lindor Ibarra,Gang members,Male; he/him.
+gang0012-member2,Vincent Galvez,Gang members,Male; he/him.
+gang0012-member3,Michel Salgado,Gang members,Gender/pronouns unknown; neutral wording.
+gang0013-member1,Jian Kao,Gang members,Male; he/him.
+gang0013-member2,Lin Tseng,Gang members,Female; she/her.
+gang0013-member3,Sheng Hsu,Gang members,Male; he/him.
+invest0014-witness4,Adrian,Investigation witnesses,Gender/pronouns unestablished; neutral wording. Teenage witness in a corn costume; not identified with other Adrians.
+invest0015-witness1,John Kaylis,Investigation witnesses,Male; he/him. Child witness in the Fiona Kaylis case.
+invest0030-witness1,Michael Song,Investigation witnesses,Male; he/him. Eleven-year-old choir member.
+invest0010-witness5,Medical examiner,Investigation witnesses,Gender/pronouns unestablished; neutral wording. Report source in the Edgar Sanchez case.
+invest0011-witness2,Medical Examiner,Investigation witnesses,Gender/pronouns unestablished; neutral wording. Report source in the Pazzi case.
+invest0013-witness2,Medical examiner,Investigation witnesses,Gender/pronouns unestablished; neutral wording. Report source in investigation INVEST0013.
+invest0015-witness2,Medical examiner,Investigation witnesses,Gender/pronouns unestablished; neutral wording. Report source in the Fiona Kaylis case.
+invest0015-witness4,First responding officer,Investigation witnesses,Gender/pronouns unestablished; neutral wording. Witness in the Fiona Kaylis case.
+invest0017-witness1,Coast Guard,Investigation witnesses,Collective testimony using we; individual identities and gender/pronouns unestablished.
+invest0017-witness2,Medical examiner,Investigation witnesses,Gender/pronouns unestablished; neutral wording. Report source in the tugboat deaths case.
+invest0017-witness3,Fire investigator,Investigation witnesses,Gender/pronouns unestablished; neutral wording. Report source in the tugboat fire case.
+invest0019-witness2,Forensic examiner,Investigation witnesses,Gender/pronouns unestablished; neutral wording. Report source in the car-bomb case.
+invest0021-witness2,Doctor,Investigation witnesses,Gender/pronouns unestablished; neutral wording. Report source in investigation INVEST0021.
+invest0025-witness1,Theater management,Investigation witnesses,Organizational report source; no individual speaker or gender/pronouns established.
+invest0030-witness3,Medical expert,Investigation witnesses,Gender/pronouns unestablished; neutral wording. Report source in the Michael Song case.
+invest0037-witness3,Medical Examiner,Investigation witnesses,Gender/pronouns unestablished; neutral wording. Report source in the Mindy Cort and Alex Jacobs case.
+invest0038-witness3,Medical examiner,Investigation witnesses,Gender/pronouns unestablished; neutral wording. Report source in the Angela Peterson case.
+invest0040-witness4,Forensic examiner,Investigation witnesses,Gender/pronouns unestablished; neutral wording. Report source in the church bombing case.
+invest0041-witness4,Medical examiner,Investigation witnesses,Gender/pronouns unestablished; neutral wording. Report source in the Hanna Nelson case.
+invest0042-witness3,The medical examiner,Investigation witnesses,Gender/pronouns unestablished; neutral wording. Report source in the Boghos Sahak case.
+invest0050-witness3,Actors,Investigation witnesses,Collective witness label; testimony uses we. Individual identities and gender/pronouns unestablished.
+invest0055-witness2,Medical examiner,Investigation witnesses,Gender/pronouns unestablished; neutral wording. Report source in the Chloe Amber case.
+inface001-messenger,Station messenger,Characters,Gender/pronouns unestablished; neutral wording. Reports the visiting Tibetan monk.
+chef-mastroianni,Chef Mastroianni,Characters,Gender/pronouns unestablished; neutral wording. Offers a police-station feast.
+blake-cage,Blake Cage,Characters,Gender/pronouns unestablished; neutral wording. Righteous Life journalist.
+inface004-garage-owner,Garage owner,Characters,Gender/pronouns unestablished; neutral wording. Anonymous fuel requester.
+cornelius-blunt,Cornelius Blunt,Characters,Male; pronouns unestablished; neutral wording. Wealthy petitioner.
+mark-reewy,Deputy Director Mark Reewy,Characters,Gender/pronouns unestablished; neutral wording. Sends intern detectives.
+maestro-ribletto,Maestro Ribletto,Characters,Male; he/him. Hypnotist; retain the title Maestro.
+yan-kuzovlev,Yan Kuzovlev,Characters,Gender/pronouns unestablished; neutral wording. Music reviewer.
+glasses-saleswoman,Saleswoman,Characters,Gender/pronouns unestablished; neutral wording. Addressed as Saleswoman; sells Jack glasses.
+dentist-case-detectives,Detectives,Characters,Collective speakers; preserve plurality. Individual gender/pronouns unestablished; neutral wording.
+dentist-case-medical-examiner,Medical Examiner,Characters,Gender/pronouns unestablished; neutral wording.
+dentist-case-blood-expert,Blood Expert,Characters,Gender/pronouns unestablished; neutral wording.
+dentist-case-criminal-profiler,Criminal Profiler,Characters,"Gender/pronouns unestablished; neutral wording. The male-killer profile is provisional, not a fact about Jordan Dawson."
+anonymous-body-requester,???,Characters,Anonymous requester of officers' bodies. Gender/pronouns unestablished; neutral wording.
+consulting-detective,Consulting detective,Characters,Unnamed retired detective. Gender/pronouns unestablished; neutral wording.
+harley-jones,Harley Jones,Characters,Male; he/him.
+sarah-wilkinson,Sarah Wilkinson,Characters,Female; she/her.
+gordon-booker,Gordon Booker,Characters,Male; he/him.
+betty-sanchez,Betty Sanchez,Characters,Gender unestablished; she/her.
+takara-montez,Takara Montez,Characters,Gender unestablished; she/her.
+carl-carder,Dr. Carl Carder,Characters,Gender/pronouns unestablished; neutral wording. Retain Dr.
+roland-sleyton,Roland Sleyton,Characters,Gender/pronouns unestablished; neutral wording.
+sonia-franco,Sonia Franco,Characters,Gender/pronouns unestablished; neutral wording.
+cynthia-jason,Cynthia Jason,Characters,Female; she/her. Called Cynthia Jackson in the same incident's report.
+viola-corley,Viola Corley,Characters,Gender unestablished; she/her.
+rhianna-smith,Rhianna Smith,Characters,Gender unestablished; she/her.
+marisa-brown,Marisa Brown,Characters,Gender unestablished; she/her.
+leboko-clark,Leboko Clark,Characters,Male; pronouns unestablished; neutral wording.
+ernest-irwin,Ernest Irwin,Characters,Gender/pronouns unestablished; neutral wording.
+dolores-ponder,Dolores Ponder,Characters,Gender unestablished; she/her.
+yang-yang-hu,Yang Yang Hu,Characters,Gender unestablished; she/her.
+abigail-jones,Abigail Jones,Characters,Gender unestablished; she/her.
+maria-serpentine,Maria Serpentine,Characters,Gender/pronouns unestablished; neutral wording.
+hilda-hutchinson,Hilda Hutchinson,Characters,Gender/pronouns unestablished; neutral wording.
+peggy-smith,Peggy Smith,Characters,Gender unestablished; she/her.
+klim-yuriev,Mr. Klim Yuriev,Characters,Gender unestablished; he/him. Retain Mr.
+amanda-price,Amanda Price,Characters,Gender unestablished; she/her.
+anna-gruz,Mrs. Anna Gruz,Characters,Gender unestablished; she/her. Retain Mrs.
+thomas-baxter,Mr. Thomas Baxter,Characters,Gender unestablished; he/him. Retain Mr.
+roberta-lynn,Mrs. Roberta Lynn,Characters,Female; she/her. Retain Mrs.
+paul-herges,Mr. Paul Herges,Characters,Gender unestablished; he/him. Retain Mr.
+martha-mier,Martha Mier,Characters,Gender unestablished; she/her.
+roberto-morales,Roberto Morales,Characters,Gender/pronouns unestablished; neutral wording.
+morris-queen,Mr. Morris Queen,Characters,Gender unestablished; he/him. Retain Mr.
+emmet-brooks,Emmet Brooks,Characters,Gender/pronouns unestablished; neutral wording.
+betty-davis,Betty Davis,Characters,Gender unestablished; she/her.
+dollores-parks,Dollores Parks,Characters,Gender/pronouns unestablished; neutral wording.
+frank-seter,Mr. Frank Seter,Characters,Gender unestablished; he/him. Retain Mr.
+lily-austen,Lily Austen,Characters,Female; she/her. Anonymous caller whose identity is revealed in the report.
+eleanor-compton,Mrs. Eleanor Compton,Characters,Gender unestablished; she/her. Retain Mrs.
+bill-buckler,Bill Buckler,Characters,Gender unestablished; he/him. Farmer appearing in multiple incidents.
+sigmund-hamerling,Sigmund Hamerling,Characters,Male; pronouns unestablished; neutral wording. Artist whose performances can be mistaken for crimes.
+miguel-marquinhos,Miguel Marquinhos,Characters,Gender unestablished; he/him.
+emma-hadzic,Emma Hadzic,Characters,Gender unestablished; she/her.
+joseph-lowery,Joseph Lowery,Characters,Gender unestablished; he/him. Child caller; preserve the later identity reveal.
+daniel-crockett,Daniel Crockett,Characters,Gender unestablished; he/him.
+theodore-deramus,Theodore Deramus,Characters,Gender unestablished; he/him.
+cornella-davis,Cornella Davis,Characters,Gender/pronouns unestablished; neutral wording.
+alana-moraes,Alana Moraes,Characters,Female; she/her.
+mana-bush,Mana Bush,Characters,Gender unestablished; she/her.
+aaron-griggs,Aaron Griggs,Characters,Gender/pronouns unestablished; neutral wording.
+janet-salazar-guerrero,Janet Salazar Guerrero,Characters,Gender unestablished; she/her.
+erin-fredette,Erin Fredette,Characters,Gender unestablished; she/her.
+john-hockensmith,John Hockensmith,Characters,Gender/pronouns unestablished; neutral wording.
+donnie-husted,Donnie Husted,Characters,Gender/pronouns unestablished; neutral wording.
+patricia-buckler,Patricia Buckler,Characters,Gender unestablished; she/her.
+ralph-ingle,Ralph Ingle,Characters,Gender unestablished; he/him.
+john-whitman,Mr. John Whitman,Characters,Gender unestablished; he/him. Retain Mr.
+crystal-herrington,Crystal Herrington,Characters,Gender/pronouns unestablished; neutral wording.
+clara-jenkins,Clara Jenkins,Characters,Female; pronouns unestablished; neutral wording.
+phyllis-emery,Phyllis Emery,Characters,Gender unestablished; she/her.
+morris-brown,Morris Brown,Characters,Gender unestablished; he/him.
+leroy-everett,Leroy Everett,Characters,Gender/pronouns unestablished; neutral wording.
+linda-howard,Linda Howard,Characters,Female; she/her.
+betty-medina,Betty Medina,Characters,Gender/pronouns unestablished; neutral wording.
+julko-grobler,Julko Grobler,Characters,Gender unestablished; he/him. Also called Mr. Gobler and Mr. Grobler; retain Mr. where used.
+jose-sugg,Jose Sugg,Characters,Male; pronouns unestablished; neutral wording.
+russell-slifer,Russell Slifer,Characters,Gender/pronouns unestablished; neutral wording.
+lorie-knauer,Lorie Knauer,Characters,Female; she/her.
+michael-may,Michael May,Characters,Gender/pronouns unestablished; neutral wording.
+robert-wilson,Mr. Robert Wilson,Characters,Gender unestablished; he/him. Retain Mr.
+aayan-kazmi,Aayan Kazmi,Characters,Gender unestablished; he/him.
+naomi-rutherford,Naomi Rutherford,Characters,Female; pronouns unestablished; neutral wording.
+sherry-miller,Sherry Miller,Characters,Gender unestablished; she/her.
+martin-coker,Martin Coker,Characters,Gender/pronouns unestablished; neutral wording.
+shuang-mao,Mrs. Shuang Mao,Characters,Gender unestablished; she/her. Retain Mrs.
+frank-zucker,Frank Zucker,Characters,Gender unestablished; he/him.
+mr-norris,Mr. Norris,Characters,Male; he/him. Recurring elderly caller; retain Mr.
+eugene-ward,Eugene Ward,Characters,Gender unestablished; he/him.
+mr-adams,Mr. Adams,Characters,Gender unestablished; he/him. Retain Mr.; distinct from callers addressed as Mrs. Adams.
+lisa-guillen,Lisa Guillen,Characters,Female; pronouns unestablished; neutral wording.
+mrs-kent,Mrs. Kent,Characters,Gender/pronouns unestablished; neutral wording. Retain Mrs.
+mrs-magat,Mrs. Magat,Characters,Gender unestablished; she/her. Retain Mrs.
+mrs-kazorla,Mrs. Kazorla,Characters,Gender/pronouns unestablished; neutral wording. Retain Mrs.
+mrs-richardson,Mrs. Richardson,Characters,Female; she/her. Retain Mrs.
+mrs-adams,Mrs. Adams,Characters,Gender/pronouns unestablished; neutral wording. Retain Mrs.; no established identity with Kimberly Adams.
+georgina-miller,Georgina Miller,Characters,Gender unestablished; she/her.
+clark-mcclellan,Clark McClellan,Characters,Male; he/him. Anonymous caller identified in the report.
+mr-conelly,Mr. Conelly,Characters,Gender/pronouns unestablished; neutral wording. Retain Mr.
+joseph-hopper,Joseph Hopper,Characters,Gender unestablished; he/him.
+sharon-roberts,Sharon Roberts,Characters,Female; she/her.
+mr-mordeev,Mr. Mordeev,Characters,Gender unestablished; he/him. Retain Mr.
+mrs-lombardi,Mrs. Lombardi,Characters,Female; pronouns unestablished; neutral wording. Retain Mrs.
+alice-hawthorne,Alice Hawthorne,Characters,Gender/pronouns unestablished; neutral wording.
+mr-sahin,Mr. Sahin,Characters,Gender unestablished; he/him. Retain Mr.
+beth-fouch,Beth Fouch,Characters,Female; pronouns unestablished; neutral wording.
+vanessa-gantt,Vanessa Gantt,Characters,Gender unestablished; she/her.
+stanley-gower,Mr. Stanley Gower,Characters,Gender unestablished; he/him. Retain Mr.
+judith-webb,Ms. Judith Webb,Characters,Female; she/her. Retain Ms.
+mrs-gunderson,Mrs. Gunderson,Characters,Gender unestablished; she/her. Retain Mrs.
+pavel-holub,Mr. Pavel Holub,Characters,Gender unestablished; he/him. Retain Mr.
+jeanette-allen,Jeanette Allen,Characters,Gender unestablished; she/her. Nun.
+leonard-rodriguez,Leonard Rodriguez,Characters,Gender/pronouns unestablished; neutral wording.
+mrs-anderson,Mrs. Anderson,Characters,Gender/pronouns unestablished; neutral wording. Retain Mrs.
+carrie-martin,Carrie Martin,Characters,Gender/pronouns unestablished; neutral wording.
+mrs-ferguson,Mrs. Ferguson,Characters,Female; she/her. Retain Mrs.
+mrs-hatch,Mrs. Hatch,Characters,Gender/pronouns unestablished; neutral wording. Retain Mrs.
+mrs-maldonado,Mrs. Maldonado,Characters,Gender/pronouns unestablished; neutral wording. Retain Mrs.
+mrs-cronkite,Mrs. Cronkite,Characters,Gender unestablished; she/her. Retain Mrs.
+mr-jakobsky,Mr. Jakobsky,Characters,Gender unestablished; he/him. Retain Mr.
+mr-portman,Mr. Portman,Characters,Gender unestablished; he/him. Retain Mr.
+mr-soldado,Mr. Soldado,Characters,Male; he/him. Retain Mr.
+ms-dunbar,Ms. Dunbar,Characters,Gender unestablished; she/her. Retain Ms.
+cynthia-yaeger,Cynthia Yaeger,Characters,Gender/pronouns unestablished; neutral wording.
+mrs-majeed,Mrs. Majeed,Characters,Gender unestablished; she/her. Retain Mrs.
+mrs-bukovsky,Mrs. Bukovsky,Characters,Gender unestablished; she/her. Retain Mrs.
+mrs-abbott,Mrs. Abbott,Characters,Gender/pronouns unestablished; neutral wording. Retain Mrs.
+mrs-mozley,Mrs. Mozley,Characters,Gender unestablished; she/her. Retain Mrs.
+ola-padgett,Ola Padgett,Characters,Gender unestablished; she/her. Also addressed as Mrs. Padgett; retain Mrs.
+mrs-kaba,Mrs. Kaba,Characters,Gender unestablished; she/her. Retain Mrs.
+mrs-poultry,Mrs. Poultry,Characters,Gender/pronouns unestablished; neutral wording. Retain Mrs.
+brenda-largas,Brenda Largas,Characters,Gender/pronouns unestablished; neutral wording.
+mrs-ocallaghan,Mrs. O'Callaghan,Characters,Gender/pronouns unestablished; neutral wording. Retain Mrs.
+mrs-wright,Mrs. Wright,Characters,Gender/pronouns unestablished; neutral wording. Retain Mrs.
+mrs-brooks,Mrs. Brooks,Characters,Gender unestablished; she/her. Retain Mrs.
+li-bo,Ms. Li Bo,Characters,Gender unestablished; she/her. Retain Ms.
+mrs-sanford,Mrs. Sanford,Characters,Gender unestablished; she/her. Retain Mrs.
+mr-popescu,Mr. Popescu,Characters,Male; he/him. Retain Mr.
+mr-qureshi,Mr. Qureshi,Characters,Gender unestablished; he/him. Retain Mr.; recurring hot dog vendor.
+debra-sewell,Debra Sewell,Characters,Gender/pronouns unestablished; neutral wording.
+mrs-dumitru,Mrs. Dumitru,Characters,Gender unestablished; she/her. Retain Mrs.
+mrs-barnes,Mrs. Barnes,Characters,Gender/pronouns unestablished; neutral wording. Retain Mrs.
+mrs-caputo,Mrs. Caputo,Characters,Gender unestablished; she/her. Retain Mrs.
+tommy-bill,Tommy Bill,Characters,Gender/pronouns unestablished; neutral wording. CEO of Tommy the Plumber.
+mrs-bangazao,Mrs. Bangazao,Characters,Gender/pronouns unestablished; neutral wording. Retain Mrs.
+mr-turner,Mr. Turner,Characters,Gender/pronouns unestablished; neutral wording. Retain Mr.
+mrs-torres,Mrs. Torres,Characters,Gender/pronouns unestablished; neutral wording. Retain Mrs.
+sister-ratched,Sister Ratched,Characters,Gender/pronouns unestablished; neutral wording. Retain Sister.
+miss-lupe,Miss Lupe,Characters,Gender unestablished; she/her. Retain Miss.
+deborah-cheatham,Deborah Cheatham,Characters,Gender unestablished; she/her.
+frances-fry,Frances Fry,Characters,Gender/pronouns unestablished; neutral wording. Reports a bus incident; distinct from its quoted driver.
+mr-santos,Mr. Santos,Characters,Gender/pronouns unestablished; neutral wording. Retain Mr.
+virginia-hyde,Virginia Hyde,Characters,Gender unestablished; she/her.
+miss-memphis,Miss Memphis,Characters,Female; pronouns unestablished; neutral wording. Identified as a girl in the report; retain Miss.
+mr-cocu,Mr. Cocu,Characters,Gender/pronouns unestablished; neutral wording. Retain Mr.
+leah-pipes,Leah Pipes,Characters,Gender unestablished; she/her. Also addressed as Mrs. Pipes; retain Mrs.
+patrick-banks,Patrick Banks,Characters,Gender/pronouns unestablished; neutral wording.
+mrs-pearson,Mrs. Pearson,Characters,Gender/pronouns unestablished; neutral wording. Retain Mrs.
+mrs-asamoah,Mrs. Asamoah,Characters,Gender unestablished; she/her. Retain Mrs.
+george-edwards,George Edwards,Characters,Gender/pronouns unestablished; neutral wording.
+mrs-clark,Mrs. Clark,Characters,Female; pronouns unestablished; neutral wording. Retain Mrs.
+mrs-barson,Mrs. Barson,Characters,Gender unestablished; she/her. Retain Mrs.
+mrs-montgomery,Mrs. Montgomery,Characters,Female; she/her. Retain Mrs.
+mrs-antonio,Mrs. Antonio,Characters,Gender/pronouns unestablished; neutral wording. Retain Mrs.
+florence-jones,Florence Jones,Characters,Gender unestablished; she/her.
+sheryl-crow,Sheryl Crow,Characters,Female; pronouns unestablished; neutral wording. Local caller; no established identity with the real singer.
+clara-harper,Clara Harper,Characters,Female; she/her.
+ray-bloomfield,Ray Bloomfield,Characters,Gender unestablished; he/him.
+alana-shearer,Alana Shearer,Characters,Gender unestablished; she/her.
+amy-fowler,Amy Fowler,Characters,Gender unestablished; she/her.
+mrs-peterson,Mrs. Peterson,Characters,Gender unestablished; she/her. Retain Mrs.
+marcus-fitzgerald,Marcus Fitzgerald,Characters,Male; he/him. Caller identified in the report; preserve the reveal.
+debbie-alfaro,Debbie Alfaro,Characters,"Gender unestablished; she/her. Waitress, 40."
+camilla-capps,Camilla Capps,Characters,Gender unestablished; she/her. Denies parishioners' accusation; preserve attribution.
+lillian-singleton,Lillian Singleton,Characters,Gender unestablished; she/her. Also addressed as Mrs. Singleton; retain Mrs.
+dylan-burns,Dylan Burns,Characters,Gender/pronouns unestablished; neutral wording. Parking attendant; not established as the Dylan mentioned in Jack's scenes.
+grisham-frank,Grisham Frank,Characters,Gender unestablished; he/him.
+tiffany-lee,Tiffany Lee,Characters,Gender unestablished; she/her.
+felipe-santos,Felipe Santos,Characters,Male; he/him.
+clark-mitchell,Clark Mitchell,Characters,"Gender/pronouns unestablished; neutral wording. Reporting photo employee, distinct from the customer."
+bruno-boyce,Bruno Boyce,Characters,"Gender/pronouns unestablished; neutral wording. Shop owner, distinct from the employee recognizing a robber."
+harry-tipton,Harry Tipton,Characters,Gender/pronouns unestablished; neutral wording. Also addressed as Mr. Tipton; retain Mr.
+e-moody,E. Moody,Characters,Gender unestablished; he/him.
+henry-harker,Henry Harker,Characters,Gender/pronouns unestablished; neutral wording.
+betty-belli,Betty Belli,Characters,Female; she/her.
+rasul-hadat,Rasul Hadat,Characters,Gender unestablished; he/him. Described as a businessman.
+jasper-redmond,Jasper Redmond,Characters,Gender unestablished; he/him. City official.
+spencer-nettles,Spencer Nettles,Characters,Male; he/him.
+lindy-bryant,Lindy Bryant,Characters,Female; she/her. Also addressed as Ms. Bryant; retain Ms.
+jose-mumaw,Jose Mumaw,Characters,Gender unestablished; he/him.
+nicole-shelton,Nicole Shelton,Characters,Gender/pronouns unestablished; neutral wording.
+carolina-cunningham,Carolina Cunningham,Characters,Gender/pronouns unestablished; neutral wording.
+alevtina-vassilieva,Alevtina Vassilieva,Characters,Gender unestablished; she/her.
+shanon-waldroup,Shanon Waldroup,Characters,Gender unestablished; he/him.
+marzena-pawlak,Marzena Pawlak,Characters,Gender unestablished; she/her. Also addressed as Ms. Pawlak; retain Ms.
+richard-lester,Richard Lester,Characters,Gender/pronouns unestablished; neutral wording. Papa Carl's manager.
+jezabel-escalante,Jezabel Escalante,Characters,Gender/pronouns unestablished; neutral wording.
+tony-bingham,Tony Bingham,Characters,Gender/pronouns unestablished; neutral wording.
+christopher-rhodes,Christopher Rhodes,Characters,Male; pronouns unestablished; neutral wording. Distinct from the visiting man.
+linda-hill,Linda Hill,Characters,Gender/pronouns unestablished; neutral wording.
+tamara-postogna,Tamara Postogna,Characters,Gender unestablished; she/her.
+kenya-anderson,Kenya Anderson,Characters,Gender/pronouns unestablished; neutral wording.
+otis-adams,Otis Adams,Characters,Male; pronouns unestablished; neutral wording. Also spelled Admas in the source.
+cathleen-bethune,Cathleen Bethune,Characters,Gender/pronouns unestablished; neutral wording.
+gladys-schell,Gladys Schell,Characters,Gender unestablished; she/her. Also addressed as Ms. Schell; retain Ms.
+jason-prewitt,Jason Prewitt,Characters,Gender unestablished; he/him.
+robert-childress,Robert Childress,Characters,Gender unestablished; he/him.
+kathleen-campos,Kathleen Campos,Characters,Female; she/her. Schoolgirl.
+adair-ortiz,Adair Ortiz,Characters,Male; he/him. Also called Ada and Mr. Ortiz; retain Mr.
+dennis-chapman,Dennis Chapman,Characters,Gender/pronouns unestablished; neutral wording. Also addressed as Mr. Chapman; retain Mr.
+wanda-parker,Wanda Parker,Characters,Gender unestablished; she/her.
+tanya-rodrigues,Tanya Rodrigues,Characters,Female; she/her. Thirteen-year-old kidnapping victim.
+veronica-long,Veronica Long,Characters,"Gender/pronouns unestablished; neutral wording. Jewellery owner, distinct from Clara Long."
+clara-long,Clara Long,Characters,Female; she/her. Veronica Long's friend; no family relationship established.
+brett-bryant,Brett Bryant,Characters,Gender/pronouns unestablished; neutral wording.
+marisa-gomez,Marisa Gomez,Characters,Gender/pronouns unestablished; neutral wording.
+michael-gipson,Michael Gipson,Characters,Gender unestablished; he/him.
+emilio-montez-medrano,Emilio Montez Medrano,Characters,Gender unestablished; he/him. Also addressed as Mr. Medrano; retain Mr.
+ivan-bykov,Ivan Bykov,Characters,Gender unestablished; he/him. Writer.
+april-alston,April Alston,Characters,Gender/pronouns unestablished; neutral wording.
+kimberly-adams,Kimberly Adams,Characters,Gender unestablished; she/her. Also addressed as Mrs. Adams; not established as the earlier caller of that name.
+vitaly-samsonov,Vitaly Samsonov,Characters,Gender unestablished; he/him.
+mrs-kazmi,Mrs. Kazmi,Characters,Gender/pronouns unestablished; neutral wording. Retain Mrs.
+mikolaj,Mikolaj,Characters,Gender/pronouns unestablished; neutral wording. First of two clowns; preserve the later psychiatric-history reveal.
+fluty-fanny-armed-clown,Armed clown at Fluty Fanny,Characters,"Gender unestablished; he/him. Second clown, distinct from Mikolaj; preserve the later psychiatric-history reveal."
+mrs-house,Mrs. House,Characters,Gender/pronouns unestablished; neutral wording. Retain Mrs.
+mr-coleman,Mr. Coleman,Characters,Gender unestablished; he/him. Retain Mr.
+ida-martinez,Ida Martinez,Characters,Gender/pronouns unestablished; neutral wording.
+aydamir-akhtakhanov,Aydamir Akhtakhanov,Characters,Gender unestablished; he/him.
+michael-boutte,Michael Boutte,Characters,Male; he/him. Claimed fire-department rank and alleged arson remain attributed accounts.
+sierra-bitner,Sierra Bitner,Characters,Gender unestablished; she/her.
+mrs-mirren,Mrs. Mirren,Characters,Gender/pronouns unestablished; neutral wording. Retain Mrs.
+drew-bogdanovich,Drew Bogdanovich,Characters,Gender unestablished; he/him.
+stephanie-aguilar,Stephanie Aguilar,Characters,Female; she/her. Elderly caller.
+viola-ester,Viola Ester,Characters,Female; she/her.
+debby,Debby,Characters,Gender unestablished; she/her. Associated with Debby's Cafe; the news also spells the cafe Debbie's.

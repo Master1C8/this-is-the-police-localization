@@ -1,0 +1,134 @@
+{
+  "target": "body:PsychoTestDatabase",
+  "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "matches": [
+    {
+      "type": "PsychoTestDatabase",
+      "method": "System.Void PsychoTestDatabase::.ctor()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "call",
+          "operand": "System.Void BaseDatabase\u00602\u003CPsychoTestDatabase,PsychoTestData\u003E::.ctor()"
+        },
+        {
+          "offset": 6,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "PsychoTestDatabase",
+      "method": "System.String PsychoTestDatabase::GetImagePath(System.String)",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldstr",
+          "operand": "PsychoTest/"
+        },
+        {
+          "offset": 5,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 6,
+          "op": "call",
+          "operand": "System.String System.String::Concat(System.String,System.String)"
+        },
+        {
+          "offset": 11,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "PsychoTestDatabase",
+      "method": "SVGImporter.SVGAsset PsychoTestDatabase::GetImage(System.String)",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "call",
+          "operand": "System.String PsychoTestDatabase::GetImagePath(System.String)"
+        },
+        {
+          "offset": 6,
+          "op": "call",
+          "operand": "!!0 UnityEngine.Resources::Load\u003CSVGImporter.SVGAsset\u003E(System.String)"
+        },
+        {
+          "offset": 11,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "PsychoTestDatabase",
+      "method": "PsychoTestDatabase PsychoTestDatabase::get_Instance()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldsfld",
+          "operand": "PsychoTestDatabase PsychoTestDatabase::instance"
+        },
+        {
+          "offset": 5,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 6,
+          "op": "call",
+          "operand": "System.Boolean UnityEngine.Object::op_Equality(UnityEngine.Object,UnityEngine.Object)"
+        },
+        {
+          "offset": 11,
+          "op": "brfalse",
+          "operand": "IL_001f: ldsfld PsychoTestDatabase PsychoTestDatabase::instance"
+        },
+        {
+          "offset": 16,
+          "op": "ldstr",
+          "operand": "Data/PsychoTestDatabase"
+        },
+        {
+          "offset": 21,
+          "op": "call",
+          "operand": "!!0 DataAssetManager::LoadOrCreateDataAsset\u003CPsychoTestDatabase\u003E(System.String)"
+        },
+        {
+          "offset": 26,
+          "op": "stsfld",
+          "operand": "PsychoTestDatabase PsychoTestDatabase::instance"
+        },
+        {
+          "offset": 31,
+          "op": "ldsfld",
+          "operand": "PsychoTestDatabase PsychoTestDatabase::instance"
+        },
+        {
+          "offset": 36,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    }
+  ]
+}

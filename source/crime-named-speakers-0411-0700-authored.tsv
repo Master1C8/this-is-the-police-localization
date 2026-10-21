@@ -1,0 +1,57 @@
+id	term	meaning	evidence
+mr-jakobsky	Mr. Jakobsky	Gender unestablished; he/him. Retain Mr.	CRIME0414_DESC,CRIME0414_REPORT
+mr-portman	Mr. Portman	Gender unestablished; he/him. Retain Mr.	CRIME0421_DESC,CRIME0421_REPORT
+mr-soldado	Mr. Soldado	Male; he/him. Retain Mr.	CRIME0432_DESC,CRIME0432_REPORT
+ms-dunbar	Ms. Dunbar	Gender unestablished; she/her. Retain Ms.	CRIME0435_DESC,CRIME0435_REPORT
+cynthia-yaeger	Cynthia Yaeger	Gender/pronouns unestablished; neutral wording.	CRIME0445_DESC,CRIME0445_REPORT
+mrs-majeed	Mrs. Majeed	Gender unestablished; she/her. Retain Mrs.	CRIME0450_DESC,CRIME0450_REPORT
+mrs-bukovsky	Mrs. Bukovsky	Gender unestablished; she/her. Retain Mrs.	CRIME0454_DESC,CRIME0454_REPORT
+mrs-abbott	Mrs. Abbott	Gender/pronouns unestablished; neutral wording. Retain Mrs.	CRIME0457_DESC,CRIME0457_REPORT
+mrs-mozley	Mrs. Mozley	Gender unestablished; she/her. Retain Mrs.	CRIME0458_DESC,CRIME0458_REPORT
+ola-padgett	Ola Padgett	Gender unestablished; she/her. Also addressed as Mrs. Padgett; retain Mrs.	CRIME0460_DESC,CRIME0460_REPORT
+mrs-kaba	Mrs. Kaba	Gender unestablished; she/her. Retain Mrs.	CRIME0462_DESC,CRIME0462_REPORT
+mrs-poultry	Mrs. Poultry	Gender/pronouns unestablished; neutral wording. Retain Mrs.	CRIME0465_DESC,CRIME0465_REPORT
+brenda-largas	Brenda Largas	Gender/pronouns unestablished; neutral wording.	CRIME0476_DESC,CRIME0476_REPORT
+mrs-ocallaghan	Mrs. O'Callaghan	Gender/pronouns unestablished; neutral wording. Retain Mrs.	CRIME0477_DESC,CRIME0477_REPORT
+mrs-wright	Mrs. Wright	Gender/pronouns unestablished; neutral wording. Retain Mrs.	CRIME0479_DESC,CRIME0479_REPORT
+mrs-brooks	Mrs. Brooks	Gender unestablished; she/her. Retain Mrs.	CRIME0480_DESC,CRIME0480_REPORT
+li-bo	Ms. Li Bo	Gender unestablished; she/her. Retain Ms.	CRIME0484_DESC,CRIME0484_REPORT
+mrs-sanford	Mrs. Sanford	Gender unestablished; she/her. Retain Mrs.	CRIME0485_DESC,CRIME0485_REPORT
+mr-popescu	Mr. Popescu	Male; he/him. Retain Mr.	CRIME0486_DESC,CRIME0486_REPORT
+mr-qureshi	Mr. Qureshi	Gender unestablished; he/him. Retain Mr.; recurring hot dog vendor.	CRIME0489_DESC,CRIME0514_DESC,CRIME0570_DESC
+debra-sewell	Debra Sewell	Gender/pronouns unestablished; neutral wording.	CRIME0490_DESC,CRIME0490_REPORT
+mrs-dumitru	Mrs. Dumitru	Gender unestablished; she/her. Retain Mrs.	CRIME0494_DESC,CRIME0494_REPORT
+mrs-barnes	Mrs. Barnes	Gender/pronouns unestablished; neutral wording. Retain Mrs.	CRIME0502_DESC,CRIME0502_REPORT
+mrs-caputo	Mrs. Caputo	Gender unestablished; she/her. Retain Mrs.	CRIME0507_DESC,CRIME0507_REPORT
+tommy-bill	Tommy Bill	Gender/pronouns unestablished; neutral wording. CEO of Tommy the Plumber.	CRIME0510_DESC,CRIME0510_REPORT
+mrs-bangazao	Mrs. Bangazao	Gender/pronouns unestablished; neutral wording. Retain Mrs.	CRIME0513_DESC,CRIME0513_REPORT
+mr-turner	Mr. Turner	Gender/pronouns unestablished; neutral wording. Retain Mr.	CRIME0516_DESC,CRIME0516_REPORT
+mrs-torres	Mrs. Torres	Gender/pronouns unestablished; neutral wording. Retain Mrs.	CRIME0518_DESC,CRIME0518_REPORT
+sister-ratched	Sister Ratched	Gender/pronouns unestablished; neutral wording. Retain Sister.	CRIME0519_DESC,CRIME0519_REPORT
+miss-lupe	Miss Lupe	Gender unestablished; she/her. Retain Miss.	CRIME0520_DESC,CRIME0520_REPORT
+deborah-cheatham	Deborah Cheatham	Gender unestablished; she/her.	CRIME0522_DESC,CRIME0522_REPORT
+frances-fry	Frances Fry	Gender/pronouns unestablished; neutral wording. Reports a bus incident; distinct from its quoted driver.	CRIME0523_DESC,CRIME0523_REPORT
+mr-santos	Mr. Santos	Gender/pronouns unestablished; neutral wording. Retain Mr.	CRIME0524_DESC,CRIME0524_REPORT
+virginia-hyde	Virginia Hyde	Gender unestablished; she/her.	CRIME0533_DESC,CRIME0533_REPORT
+miss-memphis	Miss Memphis	Female; pronouns unestablished; neutral wording. Identified as a girl in the report; retain Miss.	CRIME0537_DESC,CRIME0537_REPORT
+mr-cocu	Mr. Cocu	Gender/pronouns unestablished; neutral wording. Retain Mr.	CRIME0538_DESC,CRIME0538_REPORT
+leah-pipes	Leah Pipes	Gender unestablished; she/her. Also addressed as Mrs. Pipes; retain Mrs.	CRIME0540_DESC,CRIME0540_REPORT
+patrick-banks	Patrick Banks	Gender/pronouns unestablished; neutral wording.	CRIME0541_DESC,CRIME0541_REPORT
+mrs-pearson	Mrs. Pearson	Gender/pronouns unestablished; neutral wording. Retain Mrs.	CRIME0545_DESC,CRIME0545_REPORT
+mrs-asamoah	Mrs. Asamoah	Gender unestablished; she/her. Retain Mrs.	CRIME0548_DESC,CRIME0548_REPORT
+george-edwards	George Edwards	Gender/pronouns unestablished; neutral wording.	CRIME0555_DESC,CRIME0555_REPORT
+mrs-clark	Mrs. Clark	Female; pronouns unestablished; neutral wording. Retain Mrs.	CRIME0559_DESC,CRIME0559_REPORT
+mrs-barson	Mrs. Barson	Gender unestablished; she/her. Retain Mrs.	CRIME0565_DESC,CRIME0565_REPORT
+mrs-montgomery	Mrs. Montgomery	Female; she/her. Retain Mrs.	CRIME0567_DESC,CRIME0567_REPORT
+mrs-antonio	Mrs. Antonio	Gender/pronouns unestablished; neutral wording. Retain Mrs.	CRIME0574_DESC,CRIME0574_REPORT
+florence-jones	Florence Jones	Gender unestablished; she/her.	CRIME0578_DESC,CRIME0578_REPORT
+sheryl-crow	Sheryl Crow	Female; pronouns unestablished; neutral wording. Local caller; no established identity with the real singer.	CRIME0580_DESC,CRIME0580_REPORT
+clara-harper	Clara Harper	Female; she/her.	CRIME0581_DESC,CRIME0581_REPORT
+ray-bloomfield	Ray Bloomfield	Gender unestablished; he/him.	CRIME0582_DESC,CRIME0582_REPORT
+alana-shearer	Alana Shearer	Gender unestablished; she/her.	CRIME0588_DESC,CRIME0588_REPORT
+amy-fowler	Amy Fowler	Gender unestablished; she/her.	CRIME0604_DESC,CRIME0604_REPORT
+mrs-peterson	Mrs. Peterson	Gender unestablished; she/her. Retain Mrs.	CRIME0620_DESC,CRIME0620_REPORT
+marcus-fitzgerald	Marcus Fitzgerald	Male; he/him. Caller identified in the report; preserve the reveal.	CRIME0655_DESC,CRIME0655_REPORT
+debbie-alfaro	Debbie Alfaro	Gender unestablished; she/her. Waitress, 40.	CRIME0695_DESC,CRIME0695_REPORT
+camilla-capps	Camilla Capps	Gender unestablished; she/her. Denies parishioners' accusation; preserve attribution.	CRIME0698_DESC,CRIME0698_REPORT
+lillian-singleton	Lillian Singleton	Gender unestablished; she/her. Also addressed as Mrs. Singleton; retain Mrs.	CRIME0699_DESC,CRIME0699_REPORT

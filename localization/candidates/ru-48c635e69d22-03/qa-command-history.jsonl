@@ -1,0 +1,25 @@
+{"payload": "b34dc2eb633e4e43b19cb539973ab458|snapshot", "pid": 6847, "result": null, "status": "pending"}
+{"payload": "f48abac70c7b4090b98ce1556bea8a81|startup:skip", "pid": 6847, "result": "PASS f48abac70c7b4090b98ce1556bea8a81|startup:skip", "status": "pass"}
+{"payload": "8300b14592b244ed9fd26931cb29f4d8|snapshot", "pid": 6847, "result": "PASS 8300b14592b244ed9fd26931cb29f4d8|snapshot", "status": "pass"}
+{"payload": "6fbe177d70864efcb91ea4fa69449d72|extensions:contracts", "pid": 6847, "result": "PASS 6fbe177d70864efcb91ea4fa69449d72|extensions:contracts", "status": "pass"}
+{"payload": "038e73b6c1ec4d51afca334f3d02fdc7|font-probe", "pid": 6847, "result": "PASS 038e73b6c1ec4d51afca334f3d02fdc7|font-probe", "status": "pass"}
+{"payload": "5d9da2275d0240a0b977a47352f8d98b|story:S05", "pid": 6847, "result": "PASS 5d9da2275d0240a0b977a47352f8d98b|story:S05", "status": "pass"}
+{"payload": "c9fd7b16ee2f4a44b5859b605683aa59|story:state", "pid": 6847, "result": "PASS c9fd7b16ee2f4a44b5859b605683aa59|story:state", "status": "pass"}
+{"payload": "bd5cf13c0e3e41f5b41627415bac6438|font-probe", "pid": 6847, "result": "PASS bd5cf13c0e3e41f5b41627415bac6438|font-probe", "status": "pass"}
+{"payload": "4efd494bc4a042c7a5debc0b7eb2a723|story:state", "pid": 6847, "result": "PASS 4efd494bc4a042c7a5debc0b7eb2a723|story:state", "status": "pass"}
+{"payload": "1c72d4f2157f4cda9a55f181875f51a3|story:skip", "pid": 6847, "result": "PASS 1c72d4f2157f4cda9a55f181875f51a3|story:skip", "status": "pass"}
+{"payload": "ec512abb66164a659b73007fba90b167|story:state", "pid": 6847, "result": "PASS ec512abb66164a659b73007fba90b167|story:state", "status": "pass"}
+{"payload": "4127a1cf19ff43d191eb2df5acf6ccdd|click:Scene05Choice1", "pid": 6847, "result": "PASS 4127a1cf19ff43d191eb2df5acf6ccdd|click:Scene05Choice1", "status": "pass"}
+{"payload": "7f48e47012fc4d04ab9baa6815910cea|story:state", "pid": 6847, "result": "PASS 7f48e47012fc4d04ab9baa6815910cea|story:state", "status": "pass"}
+{"payload": "699b5e5ee81442208e68bd95284014c6|font-probe", "pid": 6847, "result": "PASS 699b5e5ee81442208e68bd95284014c6|font-probe", "status": "pass"}
+{"payload": "ee85030cfe0146169f7ba3cc9065369e|story:state", "pid": 6847, "result": "PASS ee85030cfe0146169f7ba3cc9065369e|story:state", "status": "pass"}
+{"payload": "9d0cecb09a16489fa81231311102cf2f|story:state", "pid": 6847, "result": "PASS 9d0cecb09a16489fa81231311102cf2f|story:state", "status": "pass"}
+{"payload": "42407dc006a042b9a56c4aee33fa060d|story:S05", "pid": 6847, "result": "PASS 42407dc006a042b9a56c4aee33fa060d|story:S05", "status": "pass"}
+{"payload": "ad198705d59b402a949d934f957c166f|story:skip", "pid": 6847, "result": "PASS ad198705d59b402a949d934f957c166f|story:skip", "status": "pass"}
+{"payload": "3f6f1f0fbb2c453a859dd0c4f0bd23d7|story:state", "pid": 6847, "result": "PASS 3f6f1f0fbb2c453a859dd0c4f0bd23d7|story:state", "status": "pass"}
+{"payload": "c2a91fc597a34c93b229994dc5d3f0a1|click:Scene05Choice2", "pid": 6847, "result": "PASS c2a91fc597a34c93b229994dc5d3f0a1|click:Scene05Choice2", "status": "pass"}
+{"payload": "27880eff2db5447b9d67067745ca8f67|font-probe", "pid": 6847, "result": "PASS 27880eff2db5447b9d67067745ca8f67|font-probe", "status": "pass"}
+{"payload": "70a9e1a8df624b11a263504d2d19581c|story:state", "pid": 6847, "result": "PASS 70a9e1a8df624b11a263504d2d19581c|story:state", "status": "pass"}
+{"payload": "fa2b4bf001b84fe2972b932ecb26e06f|story:state", "pid": 6847, "result": "PASS fa2b4bf001b84fe2972b932ecb26e06f|story:state", "status": "pass"}
+{"payload": "bd3a9244dc664577a9effbf93dc55854|font-probe", "pid": 6847, "result": "PASS bd3a9244dc664577a9effbf93dc55854|font-probe", "status": "pass"}
+{"payload": "651f76bfde834d888c281a99f7cccf78|story:state", "pid": 6847, "result": "PASS 651f76bfde834d888c281a99f7cccf78|story:state", "status": "pass"}

@@ -1,0 +1,9 @@
+{"payload": "ff48282dfd5f4dd28fd9ddfc6b82f69e|font-probe", "pid": 70851, "result": "PASS ff48282dfd5f4dd28fd9ddfc6b82f69e|font-probe", "status": "pass"}
+{"payload": "c1e69c817ed446c086c241c3b7500ec0|story:S05", "pid": 70851, "result": "PASS c1e69c817ed446c086c241c3b7500ec0|story:S05", "status": "pass"}
+{"payload": "878b7017033c43abad69226bab56cf3c|font-probe", "pid": 70851, "result": "PASS 878b7017033c43abad69226bab56cf3c|font-probe", "status": "pass"}
+{"payload": "2563c80e25d74753ae4b54b3f9bedb50|story:skip", "pid": 70851, "result": "PASS 2563c80e25d74753ae4b54b3f9bedb50|story:skip", "status": "pass"}
+{"payload": "ab3f2f2520c44bbc908a0fa625f526b7|click:Scene05Choice1", "pid": 70851, "result": "PASS ab3f2f2520c44bbc908a0fa625f526b7|click:Scene05Choice1", "status": "pass"}
+{"payload": "ce05cc5343d2430eb5b786102fafd067|story:state", "pid": 70851, "result": "PASS ce05cc5343d2430eb5b786102fafd067|story:state", "status": "pass"}
+{"payload": "8ab5313a41b744a5b5b3b7c96fd3d32a|story:state", "pid": 70851, "result": "PASS 8ab5313a41b744a5b5b3b7c96fd3d32a|story:state", "status": "pass"}
+{"payload": "77ee63c984d54098a6d92429361f4edd|story:S05", "pid": 70851, "result": "FAIL 77ee63c984d54098a6d92429361f4edd|story:S05 System.Exception: Expected custom locale and no active story\n  at PoliceProbeBridge.Tick () [0x00000] in <filename unknown>:0 ", "status": "fail"}
+{"payload": "3bc6ecf0db034019a5a11bd76031069c|snapshot", "pid": 70851, "result": "PASS 3bc6ecf0db034019a5a11bd76031069c|snapshot", "status": "pass"}

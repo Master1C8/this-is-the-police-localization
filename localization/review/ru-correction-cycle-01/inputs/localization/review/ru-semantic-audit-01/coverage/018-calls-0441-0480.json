@@ -1,0 +1,201 @@
+{
+  "kind": "actual-source-target-semantic-read-receipt",
+  "reviewer": "assigned assistant; original author; not independent",
+  "auditManifestSha256": "5fbf56045003a449c1781ef51b34a369d580f8b8ffb24583a32c37ec8c0ec978",
+  "batch": "localization/ru/batches/018-calls-0441-0480.jsonl",
+  "batchSha256": "825ba7294896b60977d97c6b8d3ab3d340296019c2a8d55525f97bc53b184202",
+  "range": [
+    0,
+    47
+  ],
+  "reviewedFields": [
+    "complete English source",
+    "complete Russian target"
+  ],
+  "reviewedUids": [
+    "TextDatabase/02546",
+    "TextDatabase/02547",
+    "TextDatabase/02548",
+    "TextDatabase/02550",
+    "TextDatabase/02551",
+    "TextDatabase/02552",
+    "TextDatabase/02554",
+    "TextDatabase/02555",
+    "TextDatabase/02556",
+    "TextDatabase/02558",
+    "TextDatabase/02560",
+    "TextDatabase/02562",
+    "TextDatabase/02564",
+    "TextDatabase/02565",
+    "TextDatabase/02566",
+    "TextDatabase/02568",
+    "TextDatabase/02570",
+    "TextDatabase/02572",
+    "TextDatabase/02574",
+    "TextDatabase/02576",
+    "TextDatabase/02578",
+    "TextDatabase/02579",
+    "TextDatabase/02580",
+    "TextDatabase/02582",
+    "TextDatabase/02584",
+    "TextDatabase/02586",
+    "TextDatabase/02588",
+    "TextDatabase/02590",
+    "TextDatabase/02591",
+    "TextDatabase/02592",
+    "TextDatabase/02594",
+    "TextDatabase/02596",
+    "TextDatabase/02598",
+    "TextDatabase/02600",
+    "TextDatabase/02602",
+    "TextDatabase/02604",
+    "TextDatabase/02606",
+    "TextDatabase/02608",
+    "TextDatabase/02610",
+    "TextDatabase/02612",
+    "TextDatabase/02614",
+    "TextDatabase/02616",
+    "TextDatabase/02618",
+    "TextDatabase/02620",
+    "TextDatabase/02621",
+    "TextDatabase/02622",
+    "TextDatabase/02624",
+    "TextDatabase/02625"
+  ],
+  "fieldsRead": 48,
+  "findings": [
+    {
+      "id": "CRIME0444_DESC",
+      "type": "idiom-and-arrest-state",
+      "reason": "Have them dead to rights establishes conclusive evidence, not completed apprehension.",
+      "proposedReplacements": [
+        {
+          "before": "Наконец нашли преступников, взяли с поличным.",
+          "after": "Наконец нашли преступников. У нас есть все доказательства их вины."
+        }
+      ],
+      "uid": "TextDatabase/02552",
+      "observedTarget": "Представитель компании «СолтУолт Импорт» сообщает: в порту разгружают большую партию контрабандной соли. «Полгода наша компания несёт убытки из-за нелегального товара. Полиция ничего не делает, пришлось нанять частного детектива. Наконец нашли преступников, взяли с поличным. Но контрабандисты оказались вооружёнными громилами, так что приезжайте выполнять свою работу».",
+      "proposedTarget": "Представитель компании «СолтУолт Импорт» сообщает: в порту разгружают большую партию контрабандной соли. «Полгода наша компания несёт убытки из-за нелегального товара. Полиция ничего не делает, пришлось нанять частного детектива. Наконец нашли преступников. У нас есть все доказательства их вины. Но контрабандисты оказались вооружёнными громилами, так что приезжайте выполнять свою работу».",
+      "status": "queued; apply after complete audit findings collected"
+    },
+    {
+      "id": "CRIME0460_DESC",
+      "type": "weapon-class",
+      "reason": "Machine guns is changed to assault rifles.",
+      "proposedReplacements": [
+        {
+          "before": "опробовать новые автоматы",
+          "after": "опробовать новые пулемёты"
+        }
+      ],
+      "uid": "TextDatabase/02584",
+      "observedTarget": "Ола Паджетт сообщает: ей уже во второй раз звонит мужчина и угрожает «накормить свинцом» всю семью. «На заднем плане мужчины смеются и говорят, что не дождутся опробовать новые автоматы на живых мишенях, — говорит миссис Паджетт. — Я довольно известная политическая активистка во Фрибурге, угрозы могут быть связаны с моей деятельностью».",
+      "proposedTarget": "Ола Паджетт сообщает: ей уже во второй раз звонит мужчина и угрожает «накормить свинцом» всю семью. «На заднем плане мужчины смеются и говорят, что не дождутся опробовать новые пулемёты на живых мишенях, — говорит миссис Паджетт. — Я довольно известная политическая активистка во Фрибурге, угрозы могут быть связаны с моей деятельностью».",
+      "status": "queued; apply after complete audit findings collected"
+    },
+    {
+      "id": "CRIME0461_DESC",
+      "type": "quantifier",
+      "reason": "Only some visitors mistake the robbery for a show.",
+      "proposedReplacements": [
+        {
+          "before": "Посетители решили, что это часть представления",
+          "after": "Некоторые посетители решили, что это часть представления"
+        }
+      ],
+      "uid": "TextDatabase/02586",
+      "observedTarget": "Четверо мужчин, вооружённых до зубов, ворвались в казино и потребовали всю наличность. Посетители решили, что это часть представления, и с улыбками подошли поближе к «шоу». Грабителям внимание не понравилось, и они открыли огонь по толпе.",
+      "proposedTarget": "Четверо мужчин, вооружённых до зубов, ворвались в казино и потребовали всю наличность. Некоторые посетители решили, что это часть представления, и с улыбками подошли поближе к «шоу». Грабителям внимание не понравилось, и они открыли огонь по толпе.",
+      "status": "queued; apply after complete audit findings collected"
+    },
+    {
+      "id": "CRIME0468_DESC",
+      "type": "count",
+      "reason": "About two dozen is about 24, not about 20.",
+      "proposedReplacements": [
+        {
+          "before": "Около двух десятков человек",
+          "after": "Около двадцати четырёх человек"
+        }
+      ],
+      "uid": "TextDatabase/02600",
+      "observedTarget": "Около двух десятков человек ворвались через служебный вход, надеясь опередить остальных покупателей на распродаже.",
+      "proposedTarget": "Около двадцати четырёх человек ворвались через служебный вход, надеясь опередить остальных покупателей на распродаже.",
+      "status": "queued; apply after complete audit findings collected"
+    },
+    {
+      "id": "CRIME0469_DESC",
+      "type": "count-and-weapon",
+      "reason": "Four dozen is 48, not 40. Guns are firearms.",
+      "proposedReplacements": [
+        {
+          "before": "около четырёх десятков человек, у некоторых оружие",
+          "after": "около сорока восьми человек, у некоторых огнестрельное оружие"
+        }
+      ],
+      "uid": "TextDatabase/02602",
+      "observedTarget": "На распродаже «Чёрная пятница» покупатели подрались из-за пылесосов со «скидкой 90%». В побоище участвуют около четырёх десятков человек, у некоторых оружие.",
+      "proposedTarget": "На распродаже «Чёрная пятница» покупатели подрались из-за пылесосов со «скидкой 90%». В побоище участвуют около сорока восьми человек, у некоторых огнестрельное оружие.",
+      "status": "queued; apply after complete audit findings collected"
+    },
+    {
+      "id": "CRIME0473_DESC",
+      "type": "weapon-specificity",
+      "reason": "Generic gun is narrowed to pistol.",
+      "proposedReplacements": [
+        {
+          "before": "направила на меня пистолет",
+          "after": "направила на меня огнестрельное оружие"
+        }
+      ],
+      "uid": "TextDatabase/02610",
+      "observedTarget": "Продавщица газетного киоска сообщила, что её ограбили двое в костюмах панд. «Сначала думала, шутка. А потом одна панда направила на меня пистолет, и я чуть не обделалась. Отдала всю наличность, а они ещё потребовали последний номер „Мира животных“».",
+      "proposedTarget": "Продавщица газетного киоска сообщила, что её ограбили двое в костюмах панд. «Сначала думала, шутка. А потом одна панда направила на меня огнестрельное оружие, и я чуть не обделалась. Отдала всю наличность, а они ещё потребовали последний номер „Мира животных“».",
+      "status": "queued; apply after complete audit findings collected"
+    },
+    {
+      "id": "CRIME0475_DESC",
+      "type": "explosive-garment",
+      "reason": "Source explosive vests are changed to belts.",
+      "proposedReplacements": [
+        {
+          "before": "пояса смертников",
+          "after": "жилеты со взрывчаткой"
+        },
+        {
+          "before": "Один привёл свой в действие. У второго пояс не сработал",
+          "after": "Один подорвал свой жилет. У второго жилет не сработал"
+        }
+      ],
+      "uid": "TextDatabase/02614",
+      "observedTarget": "Двое бородатых мужчин пришли на вокзал, помолились, разошлись в разные углы и сняли куртки. Очевидцы заметили на обоих пояса смертников. Один привёл свой в действие. У второго пояс не сработал, и он в панике убежал в подсобные помещения вокзала.",
+      "proposedTarget": "Двое бородатых мужчин пришли на вокзал, помолились, разошлись в разные углы и сняли куртки. Очевидцы заметили на обоих жилеты со взрывчаткой. Один подорвал свой жилет. У второго жилет не сработал, и он в панике убежал в подсобные помещения вокзала.",
+      "status": "queued; apply after complete audit findings collected"
+    },
+    {
+      "id": "CRIME0479_DESC",
+      "type": "weapon-class",
+      "reason": "Machine guns are not assault rifles; handguns includes revolvers.",
+      "proposedReplacements": [
+        {
+          "before": "Автоматов нет, а пистолетов полно",
+          "after": "Пулемётов нет, а короткоствольного оружия полно"
+        }
+      ],
+      "uid": "TextDatabase/02622",
+      "observedTarget": "Миссис Райт сообщает: в подвале заброшенного дома торгуют незарегистрированным оружием. «Автоматов нет, а пистолетов полно. И продают мальчишкам — да, я о детях!»",
+      "proposedTarget": "Миссис Райт сообщает: в подвале заброшенного дома торгуют незарегистрированным оружием. «Пулемётов нет, а короткоствольного оружия полно. И продают мальчишкам — да, я о детях!»",
+      "status": "queued; apply after complete audit findings collected"
+    }
+  ],
+  "reviewNotes": [
+    "All 48 complete English/Russian pairs read in three bounded views without truncation.",
+    "Reviewed generic gun, machine gun, handgun and qualified ladies gun. Qualified small personal weapon in CRIME0470 is idiomatically rendered as ladies pistol.",
+    "Checked six-month losses, six masked attackers, at least five guards, second threat call, four casino robbers, five attackers, missing five-year-old, 90 percent discount, ten-year-old casting applicants, five sellers and three plant carriers.",
+    "Paired false alarms: firecrackers, car owner, filming, rent collector, first-aid demonstration, hide-and-seek, medication/snow and wrong glasses.",
+    "Medical diagnosis and protest claims remain supplied game fiction. No existing Russian localization consulted; target unchanged."
+  ],
+  "runtimeLayout": "not established by this read",
+  "coverageMeaning": "48 actual source-target reads; not whole-corpus acceptance"
+}

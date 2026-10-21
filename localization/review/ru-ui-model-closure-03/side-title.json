@@ -1,0 +1,53 @@
+{
+  "target": "body:SideQuest::get_Title",
+  "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "matches": [
+    {
+      "type": "SideQuest",
+      "method": "System.String SideQuest::get_Title()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "call",
+          "operand": "System.String SideQuest::get_Name()"
+        },
+        {
+          "offset": 6,
+          "op": "ldstr",
+          "operand": ": "
+        },
+        {
+          "offset": 11,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 12,
+          "op": "call",
+          "operand": "Location Assignment::get_Location()"
+        },
+        {
+          "offset": 17,
+          "op": "callvirt",
+          "operand": "System.String Location::get_Name()"
+        },
+        {
+          "offset": 22,
+          "op": "call",
+          "operand": "System.String System.String::Concat(System.String,System.String,System.String)"
+        },
+        {
+          "offset": 27,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "target": "body:GangMember::Initialize",
+  "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "matches": [
+    {
+      "type": "GangMember",
+      "method": "System.Void GangMember::Initialize(Gang,GangData)",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 2,
+          "op": "call",
+          "operand": "System.Void GangMember::set_Gang(Gang)"
+        },
+        {
+          "offset": 7,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 8,
+          "op": "ldarg.2",
+          "operand": null
+        },
+        {
+          "offset": 9,
+          "op": "stfld",
+          "operand": "GangData GangMember::data"
+        },
+        {
+          "offset": 14,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 15,
+          "op": "call",
+          "operand": "System.Boolean GangMember::get_IsLast()"
+        },
+        {
+          "offset": 20,
+          "op": "brfalse",
+          "operand": "IL_0020: ret"
+        },
+        {
+          "offset": 25,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 26,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 27,
+          "op": "call",
+          "operand": "System.Void GangMember::set_IsCaught(System.Boolean)"
+        },
+        {
+          "offset": 32,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "kind": "consolidated-current-source-inventory-and-role-gate",
+  "status": "source-binding-closed-for-pinned-build; semantic-runtime-release-gates-separate",
+  "candidateSha256": "1b31ca900e66a14fcb8bed6070f1863e869293e189692b649eb9788c8e3c6259",
+  "sourceInventory": {
+    "localization/assets/text/source.en.jsonl": "06345d938d61582b97c96e7a076156afbfe40092d2e9208eb6b792dc316efe85",
+    "localization/assets/text/extensions/ui-source.en.jsonl": "e3ec511c28dc76d2169fd9d005088d5f68ea9cf9d2327ce149ee43b4479c39ce",
+    "localization/assets/text/extensions/code-source.en.jsonl": "b9413508fdb5fe7be593bc709b39a93af0fcf47898fe946cb4f5c1de1c05a152"
+  },
+  "counts": {
+    "sourceOccurrences": 10297,
+    "mainOccurrences": 10235,
+    "mainUniqueIds": 10210,
+    "supplementalUI": 47,
+    "supplementalCode": 15,
+    "visibleTextObjects": 2178,
+    "controllerGroups": 137,
+    "discoveredCodeLiteralRecords": 4058,
+    "unexplainedUIObjects": 0,
+    "unclassifiedCodeRecords": 0,
+    "nonemptySourceWithEmptyTarget": 0
+  },
+  "retainedEvidence": {
+    "localization/review/ui-source-role-reconciliation-10.json": "0b6771e92d7f779f8328ae57200d1dd84fb2497bba2dadf804e5be2a47ddb116",
+    "localization/review/ui-source-decisions.json": "7da7f640e0a52915ebe308029b5650d155f2772b51ef610f6cefb84028d754d7",
+    "localization/review/code-discovery-bucket-reconciliation-01.json": "0e69931c8e278f6433f9fe5a56ea597f7be13f261c272d49dae8efa5e98cb0e8",
+    "localization/review/code-no-invocation-role-review-01.json": "89cb40c399e48edfaaaaa83c3b69be791e91d28d7778ed2813f6a9d31da40192",
+    "localization/review/text-key-role-closure-01.json": "1502a09efa8452fa723bddafe4c390543a723f7052830a58abaef264e57fc941",
+    "localization/review/ru-ui-caller-closure-01/review.json": "6849f386056c6c10d916a1c12b8fd5f0779bd612786f64ea507508306a3914b6",
+    "localization/review/ru-ui-caller-closure-02/review.json": "ab904ca96ddbffb6180ab46248a42518691dca62f0cbbb6ed5fffa5379ca600f",
+    "localization/review/ru-ui-caller-closure-03/review.json": "dfd6bb6237cb3db2f2feb790cd7fc5d747af0d912c5a9da0f55eff2f50f71aa3",
+    "localization/review/ru-ui-caller-closure-04/review-assignment-hierarchy.json": "bdfa05f27958b0c357835da6fb3fa265f79292a61990f05d97cf964e9f44d11a",
+    "localization/review/ru-ui-caller-closure-04/review-selection-death-rows.json": "5054d0a366b9738bb7600b3f7ea1e69ff3e28931b753d34a7f3fc0515378036f",
+    "localization/review/ru-ui-caller-closure-04/review-stored-and-notification-messages.json": "f58386ae02c6b9e50a530cdb3503e2883d8e517795cacfd468166068556a0ccd",
+    "localization/review/ru-ui-caller-closure-04/review-tutorial-singleton.json": "12d92e3de6a02035047fc1d6b037b14b54f4209192d2e1aec0d3470454632e00",
+    "localization/review/ru-ui-direct-binding-closure-01/review.json": "b9cff43c3af10ee0b6d8fc384c9d0715a654c266b1ea7771d3b14cd4eeb298d9",
+    "localization/review/ru-ui-editor-scope-01/review.json": "f7659e127323413371b1482ae8d952f4b68d9587b68339f7e72bdeab6639a53b",
+    "localization/review/ru-ui-model-closure-01/review.json": "ceea2e5c51349b8ad2ea39fde42b540165368a0d97a5b8e4cd4c1eefa0beac14",
+    "localization/review/ru-ui-model-closure-02/review.json": "554d1d7305578b82f735b1f242b13e03c985454402ffe247734e7f048850e453",
+    "localization/review/ru-ui-model-closure-03/review.json": "540913d8430b3cc2f35bb5318bd83d261af15462907dc99b20b270f4ad6f2a28",
+    "localization/review/ru-ui-model-closure-04/review.json": "a2b964c9fe076825eb5c6570e956bb372879482fb326eaa7745e3a35c7d25d2f",
+    "localization/review/ru-ui-upstream-closure-01/review.json": "ce554a0f78c2a567a17c7e082c2e5ba91788f28b3db86564d852a6fe4d689e40",
+    "localization/review/ru-ui-upstream-closure-02/review.json": "6809704be9dd0d3c619bc75f0873a78bedefd91118e9ff99ce6fe45b37b81184",
+    "localization/review/ru-ui-upstream-closure-02/supplemental-consolidation.json": "9b4dc757addd5019e2f7790dbffa375f88271ffa186c4eac245c62b45dd118e0"
+  },
+  "qualifications": [
+    "Closure means every exported source occurrence/object and discovered literal has an explained source role or explicit scope decision in this pinned macOS build.",
+    "Dynamic ID construction, aliases and caller paths use their bounded retained receipts; this aggregation performs no new semantic reading.",
+    "Eight original empty CrimeType codes and 29 absent optional female result keys remain classified source placeholders/fallbacks, not invented text.",
+    "Three null-target localizers retain their exact object-specific decisions; a null pointer is not silently counted as translated text.",
+    "Editor-only/unreachable test messages, user-entered text, technical symbols, excluded platforms, credits and artwork retain recorded scope decisions.",
+    "Stored historical backlog strings are preserved rendered user-save content; the base game does not retrotranslate those old strings.",
+    "Source-binding closure is not exhaustive native UI traversal, full semantic audit, renderer acceptance, independent review or release completion."
+  ],
+  "newSemanticReadsCredited": 0,
+  "recipeSha256": "f77f0d1bc3a1650340b3275816b2484b1f597e3b4ba0d4046a16bef498d2bca4"
+}

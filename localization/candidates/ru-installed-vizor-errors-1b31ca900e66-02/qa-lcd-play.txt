@@ -1,0 +1,1 @@
+branch=VNR_CODE_CDPlayer_UpdateLCD_playing_start text= ИГРАЕТ length=7 font=LCDMonoWinTT SDF VN Revival currentTime=0

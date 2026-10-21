@@ -1,0 +1,55 @@
+{
+  "kind": "actual-source-target-semantic-read-receipt",
+  "reviewer": "assigned assistant; original author; not independent",
+  "auditManifestSha256": "5fbf56045003a449c1781ef51b34a369d580f8b8ffb24583a32c37ec8c0ec978",
+  "batch": "localization/ru/batches/046-quests-5196-5200.jsonl",
+  "batchSha256": "c265e19efc439fd8f5e6a01f88679f64869e27c611ba6996eaa0cfa01ffddb05",
+  "range": [
+    0,
+    27
+  ],
+  "reviewedFields": [
+    "complete English source",
+    "complete Russian target"
+  ],
+  "reviewedUids": [
+    "TextDatabase/04666",
+    "TextDatabase/04667",
+    "TextDatabase/04668",
+    "TextDatabase/04669",
+    "TextDatabase/04670",
+    "TextDatabase/04671",
+    "TextDatabase/04672",
+    "TextDatabase/04673",
+    "TextDatabase/04674",
+    "TextDatabase/04675",
+    "TextDatabase/04676",
+    "TextDatabase/04677",
+    "TextDatabase/04678",
+    "TextDatabase/04679",
+    "TextDatabase/04680",
+    "TextDatabase/04681",
+    "TextDatabase/04682",
+    "TextDatabase/04683",
+    "TextDatabase/04684",
+    "TextDatabase/04685",
+    "TextDatabase/04686",
+    "TextDatabase/04687",
+    "TextDatabase/04688",
+    "TextDatabase/04689",
+    "TextDatabase/04690",
+    "TextDatabase/04691",
+    "TextDatabase/04692",
+    "TextDatabase/04693"
+  ],
+  "fieldsRead": 28,
+  "findings": [],
+  "reviewNotes": [
+    "All 28 complete English/Russian pairs read in one bounded view without truncation: seven complete quest steps and all three actions. No new objective findings.",
+    "Checked armed farm siege and truck ambush/crawling/noisy distraction, fleeing suspects shoot-to-kill versus surrender/pitchfork, two surviving restaurant shooters versus restaurant assault, overturned migrant van and three armed traffickers, siren/aim/truck ram, truck tires versus car/foot pursuit, garage three security guards versus four robbers and elderly woman hostage, negotiations versus leaving guards to assault, permission to approach car as a ruse and two additional women wrong option.",
+    "Source ambush and beat is rendered as tactical defeat/neutralization; no invented weapon or killing method added. Initial suspected trafficking is now explicit at the scene, without retroactively rewriting witness uncertainty.",
+    "Preserved casualty split killed/severely wounded, three guards/four robbers/one hostage, two added women and automatic weapons versus old gun. No options swapped. Runtime callbacks/rendering remain unverified. No existing Russian localization consulted; target unchanged."
+  ],
+  "runtimeLayout": "not established by this read",
+  "coverageMeaning": "28 actual source-target reads; not whole-corpus acceptance"
+}

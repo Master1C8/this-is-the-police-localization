@@ -1,0 +1,15 @@
+{
+  "name": "GiveYouGlory SDF",
+  "atlas": "resources.assets-38772.png",
+  "glyph": {
+    "id": 8212,
+    "x": 12.0,
+    "y": 14.0,
+    "width": 68.0625,
+    "height": 5.75,
+    "xOffset": 1.375,
+    "yOffset": 23.0625,
+    "xAdvance": 71.6875,
+    "scale": 1.0
+  }
+}

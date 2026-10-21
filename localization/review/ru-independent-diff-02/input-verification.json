@@ -1,0 +1,268 @@
+{
+  "hashFailures": [],
+  "checks": [
+    {
+      "path": "localization/review/ru-correction-cycle-03/closure-01/changed.json",
+      "expected": "1174dab77b070af9505c7d6fddbe54a9cba3d14f3767ce5c99d442a646c57f85",
+      "actual": "1174dab77b070af9505c7d6fddbe54a9cba3d14f3767ce5c99d442a646c57f85",
+      "match": true
+    },
+    {
+      "path": "localization/review/ru-correction-cycle-03/closure-01/owning-context.json",
+      "expected": "86404386ecab980958b30ce2eaceb9039bf233351f00fd1fd0c67486955434f5",
+      "actual": "86404386ecab980958b30ce2eaceb9039bf233351f00fd1fd0c67486955434f5",
+      "match": true
+    },
+    {
+      "path": "localization/review/ru-correction-cycle-03/closure-01/repetitions.json",
+      "expected": "07caeca138ef6cf4a7ee375d831f461dc2966e819522794b6ac56be7d72a2273",
+      "actual": "07caeca138ef6cf4a7ee375d831f461dc2966e819522794b6ac56be7d72a2273",
+      "match": true
+    },
+    {
+      "path": "localization/review/ru-correction-cycle-03/closure-01/concepts-referents.json",
+      "expected": "a509b2d4063238a759000dbb6c6a4be63d18dd81c1feb28cbfcac742a2ccf92a",
+      "actual": "a509b2d4063238a759000dbb6c6a4be63d18dd81c1feb28cbfcac742a2ccf92a",
+      "match": true
+    },
+    {
+      "path": "localization/review/ru-correction-cycle-03/closure-01/runtime-bindings.json",
+      "expected": "ed8ca5fb01baef273c9c2b53ee2ab4d86ffd36909ee2c88eaa4deaa9fd78c8c0",
+      "actual": "ed8ca5fb01baef273c9c2b53ee2ab4d86ffd36909ee2c88eaa4deaa9fd78c8c0",
+      "match": true
+    },
+    {
+      "path": "localization/review/ru-correction-cycle-03/closure-01/mandatory-regressions.json",
+      "expected": "47374f316ee63f1575f0611bd028d6d798dbaf152defd5b1a0e352a498af9f16",
+      "actual": "47374f316ee63f1575f0611bd028d6d798dbaf152defd5b1a0e352a498af9f16",
+      "match": true
+    },
+    {
+      "path": "localization/review/ru-correction-cycle-03/closure-01/prior-corrections.json",
+      "expected": "a07312bb0ff4dfe8f7c4f33f5746d5578c6919a80bcde00edb003a7ac46d2182",
+      "actual": "a07312bb0ff4dfe8f7c4f33f5746d5578c6919a80bcde00edb003a7ac46d2182",
+      "match": true
+    },
+    {
+      "path": "localization/review/ru-correction-cycle-03/closure-01/closure-ids.txt",
+      "expected": "92c332bc11c75b0cd71a67c48854457c0a75826f434507a69f9d3a5834bea330",
+      "actual": "92c332bc11c75b0cd71a67c48854457c0a75826f434507a69f9d3a5834bea330",
+      "match": true
+    },
+    {
+      "path": "localization/review/ru-correction-cycle-03/closure-01/changed-ids.txt",
+      "expected": "e08f8c5e7a5a746464671f44569f1904a010f1eaa1083bf58f17afc577402e1b",
+      "actual": "e08f8c5e7a5a746464671f44569f1904a010f1eaa1083bf58f17afc577402e1b",
+      "match": true
+    },
+    {
+      "path": "localization/review/ru-correction-cycle-03/closure-01/added-ids.txt",
+      "expected": "8a2f5271964ec1d8b0af5ebdc1cdf1700193b9799cf1f625b3a12b52d2fe7dc7",
+      "actual": "8a2f5271964ec1d8b0af5ebdc1cdf1700193b9799cf1f625b3a12b52d2fe7dc7",
+      "match": true
+    },
+    {
+      "path": "localization/review/ru-correction-cycle-03/closure-01/removed-ids.txt",
+      "expected": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "actual": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "path": "localization/review/ru-correction-cycle-03/closure-01/review-rows.jsonl",
+      "expected": "72836cc98134382448a317ded97cfd0be92fc9ad77fd132ccc7b24b428d921b0",
+      "actual": "72836cc98134382448a317ded97cfd0be92fc9ad77fd132ccc7b24b428d921b0",
+      "match": true
+    },
+    {
+      "path": "localization/review/ru-independent-diff-01/review.json",
+      "expected": "71a23c606bbd4b67420981c12f61839f24966baa68b7df10f706e577160cc7a6",
+      "actual": "71a23c606bbd4b67420981c12f61839f24966baa68b7df10f706e577160cc7a6",
+      "match": true
+    },
+    {
+      "path": "localization/review/ru-independent-diff-01/findings.json",
+      "expected": "9c61b2b04d6537802a520f16035906a8b6219cdc713ea0c2e14300400df1ce02",
+      "actual": "9c61b2b04d6537802a520f16035906a8b6219cdc713ea0c2e14300400df1ce02",
+      "match": true
+    },
+    {
+      "path": "localization/review/ru-independent-diff-01/coverage.jsonl",
+      "expected": "02ac684291ea5d8713c6e369cb87251e185b42b82fa94958a19479d004c141e4",
+      "actual": "02ac684291ea5d8713c6e369cb87251e185b42b82fa94958a19479d004c141e4",
+      "match": true
+    },
+    {
+      "path": "source/reference-list.json",
+      "expected": "3c1ccbb533d3e3f092513c8e6aa27d72b8e0aeea8a97fec31eb183b7852ba4ff",
+      "actual": "3c1ccbb533d3e3f092513c8e6aa27d72b8e0aeea8a97fec31eb183b7852ba4ff",
+      "match": true
+    },
+    {
+      "path": "source/glossary-sources.md",
+      "expected": "c013bcaf4ca0fdae68cd002c7a0daa84e9a6bdca86c99c27531c8e027393f219",
+      "actual": "c013bcaf4ca0fdae68cd002c7a0daa84e9a6bdca86c99c27531c8e027393f219",
+      "match": true
+    },
+    {
+      "path": "source/evidence/ChurchMission.cs",
+      "expected": "08961a454873e4d9f3b9292c9c157348003fac1beabe6a22e0e87eb844714961",
+      "actual": "08961a454873e4d9f3b9292c9c157348003fac1beabe6a22e0e87eb844714961",
+      "match": true
+    },
+    {
+      "path": "source/evidence/ChurchMissionDispatchWindow.cs",
+      "expected": "b39eff0949b72be8d0fffb684e40098d1fdeac11728a378ad65f5d2f0cc92eb5",
+      "actual": "b39eff0949b72be8d0fffb684e40098d1fdeac11728a378ad65f5d2f0cc92eb5",
+      "match": true
+    },
+    {
+      "path": "source/evidence/ChurchDatabase.json",
+      "expected": "1bdd617cf3ce0ea5285e86635983fc4f7180c7c02342a749fcdb5dca71b73a11",
+      "actual": "1bdd617cf3ce0ea5285e86635983fc4f7180c7c02342a749fcdb5dca71b73a11",
+      "match": true
+    },
+    {
+      "path": "localization/review/ru-correction-cycle-03/author-context-screening.json",
+      "expected": "cb79fa8e68253aa33aaf0b3b55bf0087cfc8e46e6db0bf1d3e46ff736313bba9",
+      "actual": "cb79fa8e68253aa33aaf0b3b55bf0087cfc8e46e6db0bf1d3e46ff736313bba9",
+      "match": true
+    },
+    {
+      "path": "localization/review/ru-correction-cycle-03/recipe-before/apply-ru-delta.py",
+      "expected": "a5dba0b7ffdffd896e5e46ccffeff949b548df29d12ce57a15a033b228a3aab4",
+      "actual": "a5dba0b7ffdffd896e5e46ccffeff949b548df29d12ce57a15a033b228a3aab4",
+      "match": true
+    },
+    {
+      "path": "localization/review/ru-correction-cycle-03/recipe-before/build-ru-delta-closure.py",
+      "expected": "71469679f53ae82bedbd8b001584a427db948eb655bb84a9e3edee481be7cfa3",
+      "actual": "71469679f53ae82bedbd8b001584a427db948eb655bb84a9e3edee481be7cfa3",
+      "match": true
+    },
+    {
+      "path": "localization/review/ru-correction-cycle-02/application-receipt.json",
+      "expected": "cb9806506be2c59a84ecc3957e98388c0d518a2460400180c08a50e5eb1217db",
+      "actual": "cb9806506be2c59a84ecc3957e98388c0d518a2460400180c08a50e5eb1217db",
+      "match": true
+    },
+    {
+      "path": "localization/review/ru-correction-cycle-02/closure-01/manifest.json",
+      "expected": "cc9f1332dba027ba18924b8b7dba1df0ff33b302235910e9ac5e8c25fbee1449",
+      "actual": "cc9f1332dba027ba18924b8b7dba1df0ff33b302235910e9ac5e8c25fbee1449",
+      "match": true
+    },
+    {
+      "path": "localization/review/ru-correction-cycle-02/closure-01/closure-ids.txt",
+      "expected": "046fdbfd13aae1be8dbbd529d7674d1a352df306a38ca5e51617bcd04fab715a",
+      "actual": "046fdbfd13aae1be8dbbd529d7674d1a352df306a38ca5e51617bcd04fab715a",
+      "match": true
+    },
+    {
+      "path": "source/glossary-ru.json",
+      "expected": "43624bb87654f84143e6e7db4516a96e11e200a6fb08895f1dd6a441aef01e15",
+      "actual": "43624bb87654f84143e6e7db4516a96e11e200a6fb08895f1dd6a441aef01e15",
+      "match": true
+    },
+    {
+      "path": "source/glossary.draft.json",
+      "expected": "f763ac1a3cc869a123464834b35687c1d3e1d23b37758eb98b7579b8043e28cd",
+      "actual": "f763ac1a3cc869a123464834b35687c1d3e1d23b37758eb98b7579b8043e28cd",
+      "match": true
+    },
+    {
+      "path": "localization/review/mandatory-regressions.json",
+      "expected": "f97b6e3eee7e268a0a2795f640d71f54abffc472e8cbd6e8f9e8ee820aa16427",
+      "actual": "f97b6e3eee7e268a0a2795f640d71f54abffc472e8cbd6e8f9e8ee820aa16427",
+      "match": true
+    },
+    {
+      "path": "scripts/apply-ru-delta.py",
+      "expected": "2d35b321cce69c8124bfe19d72470f61cdecb086382225574b56b6e09a0b3afb",
+      "actual": "2d35b321cce69c8124bfe19d72470f61cdecb086382225574b56b6e09a0b3afb",
+      "match": true
+    },
+    {
+      "path": "localization/assets/text/source.en.jsonl",
+      "expected": "06345d938d61582b97c96e7a076156afbfe40092d2e9208eb6b792dc316efe85",
+      "actual": "06345d938d61582b97c96e7a076156afbfe40092d2e9208eb6b792dc316efe85",
+      "match": true
+    },
+    {
+      "path": "localization/assets/text/extensions/ui-source.en.jsonl",
+      "expected": "e3ec511c28dc76d2169fd9d005088d5f68ea9cf9d2327ce149ee43b4479c39ce",
+      "actual": "e3ec511c28dc76d2169fd9d005088d5f68ea9cf9d2327ce149ee43b4479c39ce",
+      "match": true
+    },
+    {
+      "path": "localization/assets/text/extensions/code-source.en.jsonl",
+      "expected": "b9413508fdb5fe7be593bc709b39a93af0fcf47898fe946cb4f5c1de1c05a152",
+      "actual": "b9413508fdb5fe7be593bc709b39a93af0fcf47898fe946cb4f5c1de1c05a152",
+      "match": true
+    },
+    {
+      "path": "localization/review/ru-correction-cycle-03/review-delta-ids.txt",
+      "expected": "06e7f65a25ce05c6daf18f4b97060f9bc041a906682ad4e59e11342f283fd746",
+      "actual": "06e7f65a25ce05c6daf18f4b97060f9bc041a906682ad4e59e11342f283fd746",
+      "match": true
+    },
+    {
+      "path": "localization/review/ru-correction-cycle-03/review-delta-rows.jsonl",
+      "expected": "e636b0950940e08daa84accd4af4b03ad52c11f60d4cd7772c6049d073f0307b",
+      "actual": "e636b0950940e08daa84accd4af4b03ad52c11f60d4cd7772c6049d073f0307b",
+      "match": true
+    },
+    {
+      "path": "localization/review/ru-correction-cycle-03/invalidated-prior-ids.txt",
+      "expected": "bb4433ade32d03cd6f0d0c8b7eeb33fe322533d513589280d2d7c6b9c5af109b",
+      "actual": "bb4433ade32d03cd6f0d0c8b7eeb33fe322533d513589280d2d7c6b9c5af109b",
+      "match": true
+    },
+    {
+      "path": "localization/review/ru-correction-cycle-03/retained-independent-ids.txt",
+      "expected": "9f6b49769034e2a0eb30e4fcf14d460838e4329c7e7622e450bd49f9e500d44c",
+      "actual": "9f6b49769034e2a0eb30e4fcf14d460838e4329c7e7622e450bd49f9e500d44c",
+      "match": true
+    },
+    {
+      "path": "localization/ru/text.ru.draft.jsonl",
+      "expected": "1b31ca900e66a14fcb8bed6070f1863e869293e189692b649eb9788c8e3c6259",
+      "actual": "1b31ca900e66a14fcb8bed6070f1863e869293e189692b649eb9788c8e3c6259",
+      "match": true
+    },
+    {
+      "path": "scripts/build-ru-delta-closure.py",
+      "expected": "62c48fd451e99360151283aa33c05b21e0c0e551847d1b4c9bacbb9a4f7e8abe",
+      "actual": "62c48fd451e99360151283aa33c05b21e0c0e551847d1b4c9bacbb9a4f7e8abe",
+      "match": true
+    }
+  ],
+  "previousClosure": 1692,
+  "currentClosure": 1736,
+  "newClosure": 44,
+  "lost": [],
+  "corrected": [
+    "TextDatabase/09930",
+    "TextDatabase/09932",
+    "TextDatabase/09933"
+  ],
+  "actualChangedCandidateTargets": [
+    "TextDatabase/09930",
+    "TextDatabase/09932",
+    "TextDatabase/09933"
+  ],
+  "actualChangesEqualRecorded": true,
+  "invalidatedPrior": [
+    "TextDatabase/01344",
+    "TextDatabase/01345",
+    "TextDatabase/06300",
+    "TextDatabase/09932"
+  ],
+  "retainedIndependent": 1688,
+  "retainedExact": true,
+  "deltaFormulaExact": true,
+  "deltaRowsMatchLists": true,
+  "deltaRowsMatchCurrentClosure": true,
+  "candidateSourceAndProtectedFieldsUnchanged": true,
+  "sourceGlossaryPinned": true,
+  "targetGlossaryPinned": true
+}

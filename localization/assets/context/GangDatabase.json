@@ -1,0 +1,303 @@
+{
+  "assetPathId": 39267,
+  "data": {
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+      "m_FileID": 16777216,
+      "m_PathID": 9613344768
+    },
+    "m_Name": "GangDatabase",
+    "Items": [
+      {
+        "Id": "GANG0001",
+        "Members": [
+          {
+            "Reward": 20000,
+            "InvestigationId": "INVEST0007"
+          },
+          {
+            "Reward": 5000,
+            "InvestigationId": "INVEST0006"
+          },
+          {
+            "Reward": 2000,
+            "InvestigationId": "INVEST0005"
+          }
+        ],
+        "HasInterrogation": 0,
+        "Age": 22,
+        "Gender": 0
+      },
+      {
+        "Id": "GANG0002",
+        "Members": [
+          {
+            "Reward": 35000,
+            "InvestigationId": "INVEST0023"
+          },
+          {
+            "Reward": 14000,
+            "InvestigationId": "INVEST0022"
+          },
+          {
+            "Reward": 9000,
+            "InvestigationId": "INVEST0021"
+          }
+        ],
+        "HasInterrogation": 1,
+        "Age": 18,
+        "Gender": 0
+      },
+      {
+        "Id": "GANG0003",
+        "Members": [
+          {
+            "Reward": 45000,
+            "InvestigationId": "INVEST0029"
+          },
+          {
+            "Reward": 21000,
+            "InvestigationId": "INVEST0028"
+          },
+          {
+            "Reward": 7500,
+            "InvestigationId": "INVEST0027"
+          },
+          {
+            "Reward": 4000,
+            "InvestigationId": "INVEST0026"
+          }
+        ],
+        "HasInterrogation": 1,
+        "Age": 15,
+        "Gender": 0
+      },
+      {
+        "Id": "GANG0004",
+        "Members": [
+          {
+            "Reward": 75000,
+            "InvestigationId": "INVEST0032"
+          },
+          {
+            "Reward": 35000,
+            "InvestigationId": "INVEST0031"
+          },
+          {
+            "Reward": 15000,
+            "InvestigationId": "INVEST0030"
+          }
+        ],
+        "HasInterrogation": 1,
+        "Age": 31,
+        "Gender": 0
+      },
+      {
+        "Id": "GANG0005",
+        "Members": [
+          {
+            "Reward": 150000,
+            "InvestigationId": "INVEST0020"
+          },
+          {
+            "Reward": 20000,
+            "InvestigationId": "INVEST0019"
+          },
+          {
+            "Reward": 10000,
+            "InvestigationId": "INVEST0018"
+          },
+          {
+            "Reward": 5000,
+            "InvestigationId": "INVEST0017"
+          },
+          {
+            "Reward": 3000,
+            "InvestigationId": "INVEST0013"
+          }
+        ],
+        "HasInterrogation": 1,
+        "Age": 35,
+        "Gender": 0
+      },
+      {
+        "Id": "GANG0006",
+        "Members": [
+          {
+            "Reward": 200000,
+            "InvestigationId": "INVEST0036"
+          },
+          {
+            "Reward": 50000,
+            "InvestigationId": "INVEST0035"
+          },
+          {
+            "Reward": 27000,
+            "InvestigationId": "INVEST0034"
+          },
+          {
+            "Reward": 16500,
+            "InvestigationId": "INVEST0033"
+          },
+          {
+            "Reward": 12500,
+            "InvestigationId": "INVEST0011"
+          }
+        ],
+        "HasInterrogation": 1,
+        "Age": 50,
+        "Gender": 0
+      },
+      {
+        "Id": "GANG0007",
+        "Members": [
+          {
+            "Reward": 60000,
+            "InvestigationId": "INVEST0040"
+          },
+          {
+            "Reward": 40000,
+            "InvestigationId": "INVEST0039"
+          },
+          {
+            "Reward": 25000,
+            "InvestigationId": "INVEST0038"
+          },
+          {
+            "Reward": 15000,
+            "InvestigationId": "INVEST0037"
+          }
+        ],
+        "HasInterrogation": 0,
+        "Age": 0,
+        "Gender": 0
+      },
+      {
+        "Id": "GANG0008",
+        "Members": [
+          {
+            "Reward": 40000,
+            "InvestigationId": "INVEST0044"
+          },
+          {
+            "Reward": 20000,
+            "InvestigationId": "INVEST0043"
+          },
+          {
+            "Reward": 10000,
+            "InvestigationId": "INVEST0042"
+          }
+        ],
+        "HasInterrogation": 0,
+        "Age": 0,
+        "Gender": 0
+      },
+      {
+        "Id": "GANG0009",
+        "Members": [
+          {
+            "Reward": 30000,
+            "InvestigationId": "INVEST0048"
+          },
+          {
+            "Reward": 15000,
+            "InvestigationId": "INVEST0047"
+          },
+          {
+            "Reward": 10000,
+            "InvestigationId": "INVEST0046"
+          }
+        ],
+        "HasInterrogation": 0,
+        "Age": 0,
+        "Gender": 0
+      },
+      {
+        "Id": "GANG0010",
+        "Members": [
+          {
+            "Reward": 30000,
+            "InvestigationId": "INVEST0051"
+          },
+          {
+            "Reward": 15000,
+            "InvestigationId": "INVEST0050"
+          },
+          {
+            "Reward": 10000,
+            "InvestigationId": "INVEST0049"
+          }
+        ],
+        "HasInterrogation": 0,
+        "Age": 0,
+        "Gender": 0
+      },
+      {
+        "Id": "GANG0011",
+        "Members": [
+          {
+            "Reward": 30000,
+            "InvestigationId": "INVEST0054"
+          },
+          {
+            "Reward": 15000,
+            "InvestigationId": "INVEST0053"
+          },
+          {
+            "Reward": 10000,
+            "InvestigationId": "INVEST0052"
+          }
+        ],
+        "HasInterrogation": 0,
+        "Age": 0,
+        "Gender": 0
+      },
+      {
+        "Id": "GANG0012",
+        "Members": [
+          {
+            "Reward": 30000,
+            "InvestigationId": "INVEST0057"
+          },
+          {
+            "Reward": 15000,
+            "InvestigationId": "INVEST0056"
+          },
+          {
+            "Reward": 10000,
+            "InvestigationId": "INVEST0055"
+          }
+        ],
+        "HasInterrogation": 0,
+        "Age": 0,
+        "Gender": 0
+      },
+      {
+        "Id": "GANG0013",
+        "Members": [
+          {
+            "Reward": 30000,
+            "InvestigationId": "INVEST0060"
+          },
+          {
+            "Reward": 15000,
+            "InvestigationId": "INVEST0059"
+          },
+          {
+            "Reward": 10000,
+            "InvestigationId": "INVEST0058"
+          }
+        ],
+        "HasInterrogation": 0,
+        "Age": 0,
+        "Gender": 0
+      }
+    ],
+    "SandsGangId": "GANG0006",
+    "VargasGangId": "GANG0005"
+  }
+}

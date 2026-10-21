@@ -1,0 +1,127 @@
+{
+  "kind": "targeted-author-draft-check-not-complete-semantic-audit",
+  "batches": [
+    {
+      "authoredFile": "localization/ru/batches/057-investigations-0021-0024.targets.json",
+      "authoredSha256": "48dc7859d67e37067b7a198b07b9380e7ee4e50cd233665dedd18d746318e618",
+      "boundFile": "localization/ru/batches/057-investigations-0021-0024.jsonl",
+      "boundSha256": "c09b8a6d84420fb51480451f67f768fc7b813ebee6adfba37957cf9a3452fbda",
+      "occurrences": 63,
+      "keys": 63
+    },
+    {
+      "authoredFile": "localization/ru/batches/058-investigations-0025-0028.targets.json",
+      "authoredSha256": "97788a1854bfe09693043253bb69e363b6166c2e4db95289918e547666360371",
+      "boundFile": "localization/ru/batches/058-investigations-0025-0028.jsonl",
+      "boundSha256": "9e10bb48c749d70537a5a37ea82f40ec348711f68e0466c80bc24d7ed7cf3893",
+      "occurrences": 63,
+      "keys": 63
+    },
+    {
+      "authoredFile": "localization/ru/batches/059-investigations-0029-0032.targets.json",
+      "authoredSha256": "35901d2ecc18d419f64a6303200beb7ded9f9377faec4d7d29fbbed5f267dede",
+      "boundFile": "localization/ru/batches/059-investigations-0029-0032.jsonl",
+      "boundSha256": "1716c4e1682382ce26a7c7a0fce5f6c852eeeb986ff3ca56887f9304c8e98fba",
+      "occurrences": 66,
+      "keys": 66
+    },
+    {
+      "authoredFile": "localization/ru/batches/060-investigations-0033-0036.targets.json",
+      "authoredSha256": "8d53fe8d126bca0a328b69d1e985cf196ac2b95a3ee671f525a06d6fe8ca199f",
+      "boundFile": "localization/ru/batches/060-investigations-0033-0036.jsonl",
+      "boundSha256": "d7307790a71b97f6992a50edb0666ca65a4ef91dd526a7a4b8b7656bf362f09c",
+      "occurrences": 64,
+      "keys": 64
+    },
+    {
+      "authoredFile": "localization/ru/batches/061-investigations-0037-0040.targets.json",
+      "authoredSha256": "e488287bc75ef205a1094d0901a6709617aca319170ba75d100948803deb4c79",
+      "boundFile": "localization/ru/batches/061-investigations-0037-0040.jsonl",
+      "boundSha256": "dc9bf48b6c6d588a8a396f98ebd76309293d32264fe5e86ae45a1a70d3cf02d3",
+      "occurrences": 67,
+      "keys": 67
+    }
+  ],
+  "findingsApplied": [
+    {
+      "id": "INVEST0024_CLUE5",
+      "finding": "Bike was narrowed to a pedal bicycle without source proof.",
+      "repair": "Retain broad bike wording pending frame evidence."
+    },
+    {
+      "id": "INVEST0027_WITNESS5",
+      "finding": "Generic car-thief label unnecessarily stayed masculine despite explicit female subject.",
+      "repair": "Use the normal female car-thief form."
+    }
+  ],
+  "contextDecisions": [
+    {
+      "ids": [
+        "INVEST0021_DESC",
+        "INVEST0021_CLUE2"
+      ],
+      "decision": "Initial apparent overdose and later medical finding retain their different certainty levels; victim remains alive, serious but stable."
+    },
+    {
+      "ids": [
+        "INVEST0022_CLUE4",
+        "INVEST0023_CLUE2"
+      ],
+      "decision": "Twice per month and every two weeks remain distinct schedules."
+    },
+    {
+      "id": "INVEST0024_CLUE1",
+      "decision": "Six-pack quantity retained without inventing whether bottles or cans."
+    },
+    {
+      "ids": [
+        "INVEST0026_TITLE",
+        "INVEST0026_DESC"
+      ],
+      "decision": "Attempt title and successful initial theft/crash description remain as in English; no silent offence rewrite."
+    },
+    {
+      "ids": [
+        "INVEST0030_DESC",
+        "INVEST0030_CLUE3",
+        "INVEST0030_CLUE4"
+      ],
+      "decision": "Preserve allegation, limited examination finding and separately found photographic evidence; no added acts or inference that an examination disproves the allegation."
+    },
+    {
+      "ids": [
+        "INVEST0031_CLUE3",
+        "INVEST0031_CLUE5",
+        "INVEST0033_CLUE4"
+      ],
+      "decision": "Keep white vehicles, blue-only shelf and long green rifle boxes as distinct visual clues."
+    },
+    {
+      "ids": [
+        "INVEST0036_CLUE2",
+        "INVEST0036_CLUE5"
+      ],
+      "decision": "Retain animal enclosure and bleeding body without inventing a bird species or prematurely asserting a corpse."
+    },
+    {
+      "ids": [
+        "INVEST0037_CLUE4",
+        "INVEST0038_CLUE3",
+        "INVEST0039_CLUE2"
+      ],
+      "decision": "Baseball remains a ball, not a bat; no neck bruises stays negative; two boys and one girl remain distinct."
+    },
+    {
+      "ids": [
+        "INVEST0037_CLUE1",
+        "INVEST0039_SUSPECTDESC1",
+        "INVEST0040_CLUE1"
+      ],
+      "decision": "Fictional racist claims and motive remain attributed to their speakers/perpetrators, not narrator-endorsed generalizations."
+    }
+  ],
+  "structuralEvidence": "localization/checks/ru-draft-investigations-0040.json",
+  "workingDecisions": "localization/review/ru-investigation-decisions.draft.json",
+  "fullSemanticAudit": "pending",
+  "independentReview": "not run; no independent reviewer dispatched"
+}

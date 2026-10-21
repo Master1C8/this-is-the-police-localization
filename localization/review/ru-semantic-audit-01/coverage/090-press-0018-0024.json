@@ -1,0 +1,63 @@
+{
+  "kind": "actual-source-target-semantic-read-receipt",
+  "reviewer": "assigned assistant; original author; not independent",
+  "auditManifestSha256": "5fbf56045003a449c1781ef51b34a369d580f8b8ffb24583a32c37ec8c0ec978",
+  "batch": "localization/ru/batches/090-press-0018-0024.jsonl",
+  "batchSha256": "2577520ecf954d12a2e3b9da1515468fe6865ede2b3abd3c1e5fc38b1aa1bb0d",
+  "range": [
+    0,
+    36
+  ],
+  "reviewedFields": [
+    "complete English source",
+    "complete Russian target"
+  ],
+  "reviewedUids": [
+    "TextDatabase/07231",
+    "TextDatabase/07232",
+    "TextDatabase/07233",
+    "TextDatabase/07234",
+    "TextDatabase/07235",
+    "TextDatabase/07236",
+    "TextDatabase/07237",
+    "TextDatabase/07240",
+    "TextDatabase/07241",
+    "TextDatabase/07242",
+    "TextDatabase/07243",
+    "TextDatabase/07244",
+    "TextDatabase/07245",
+    "TextDatabase/07246",
+    "TextDatabase/07249",
+    "TextDatabase/07258",
+    "TextDatabase/07267",
+    "TextDatabase/07268",
+    "TextDatabase/07269",
+    "TextDatabase/07270",
+    "TextDatabase/07271",
+    "TextDatabase/07272",
+    "TextDatabase/07273",
+    "TextDatabase/07276",
+    "TextDatabase/07277",
+    "TextDatabase/07278",
+    "TextDatabase/07279",
+    "TextDatabase/07280",
+    "TextDatabase/07281",
+    "TextDatabase/07282",
+    "TextDatabase/07285",
+    "TextDatabase/07286",
+    "TextDatabase/07287",
+    "TextDatabase/07288",
+    "TextDatabase/07289",
+    "TextDatabase/07290",
+    "TextDatabase/07291"
+  ],
+  "fieldsRead": 37,
+  "findings": [],
+  "reviewNotes": [
+    "All 37 complete pairs read in two untruncated views. Two post-capture sequences preserve unexpected female reveal, federal wrong profile, five victims and Rogers allegations, Jack arrest praise, investigation methods and renewed reveal.",
+    "Male generic killer nouns and source male pronouns before the explicit reveal are not rewritten to disclose identity earlier. Original serial killer and copycat remain distinct per canonical entries. No objective correction found.",
+    "No existing Russian localization consulted. Target unchanged."
+  ],
+  "runtimeLayout": "not established by this read",
+  "coverageMeaning": "37 actual source-target reads; not whole-corpus acceptance"
+}

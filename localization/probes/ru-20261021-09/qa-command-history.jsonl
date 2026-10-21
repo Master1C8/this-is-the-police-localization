@@ -1,0 +1,13 @@
+{"payload": "48dce1d7e345477293d48a611ab87269|snapshot", "pid": 71273, "result": "PASS 48dce1d7e345477293d48a611ab87269|snapshot", "status": "pass"}
+{"payload": "df6c359ac9c14882b653a61311ebb2e7|story:S05", "pid": 71273, "result": "FAIL df6c359ac9c14882b653a61311ebb2e7|story:S05 System.Exception: Fixture requires settled MainMenu after startup/intro, with no story playing\n  at PoliceProbeBridge.RequireReadyMenu () [0x00000] in <filename unknown>:0 \n  at PoliceProbeBridge.Tick () [0x00000] in <filename unknown>:0 ", "status": "fail"}
+{"payload": "2972fce78a824e038ffdb82d2b4c3eb5|startup:skip", "pid": 71273, "result": "PASS 2972fce78a824e038ffdb82d2b4c3eb5|startup:skip", "status": "pass"}
+{"payload": "7f430c806ee446eeab324dc4a76c0d62|snapshot", "pid": 71273, "result": "PASS 7f430c806ee446eeab324dc4a76c0d62|snapshot", "status": "pass"}
+{"payload": "94a7fee2960d4d578bc70a7560bd0b72|story:S05", "pid": 71273, "result": "PASS 94a7fee2960d4d578bc70a7560bd0b72|story:S05", "status": "pass"}
+{"payload": "a1531b556a214301866531cadabb687c|font-probe", "pid": 71273, "result": "PASS a1531b556a214301866531cadabb687c|font-probe", "status": "pass"}
+{"payload": "40d6988449374205aa82e1038d86e542|story:skip", "pid": 71273, "result": "PASS 40d6988449374205aa82e1038d86e542|story:skip", "status": "pass"}
+{"payload": "afa36d97b53b4f96b93fadf1a48cddb1|click:Scene05Choice2", "pid": 71273, "result": "PASS afa36d97b53b4f96b93fadf1a48cddb1|click:Scene05Choice2", "status": "pass"}
+{"payload": "7b35f9cc772049e2b5a49818bc3aae46|font-probe", "pid": 71273, "result": "PASS 7b35f9cc772049e2b5a49818bc3aae46|font-probe", "status": "pass"}
+{"payload": "51972e783a3c41d4bee1a898c7a02b78|story:state", "pid": 71273, "result": "PASS 51972e783a3c41d4bee1a898c7a02b78|story:state", "status": "pass"}
+{"payload": "c1094bc4800045528812607bbf3678eb|story:S05", "pid": 71273, "result": "PASS c1094bc4800045528812607bbf3678eb|story:S05", "status": "pass"}
+{"payload": "22e708543d344210b59848a23395cc1b|story:skip", "pid": 71273, "result": "PASS 22e708543d344210b59848a23395cc1b|story:skip", "status": "pass"}
+{"payload": "4157387505f94dc9a8381af33e61f801|click:Scene05Choice2", "pid": 71273, "result": "PASS 4157387505f94dc9a8381af33e61f801|click:Scene05Choice2", "status": "pass"}

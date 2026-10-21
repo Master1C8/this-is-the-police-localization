@@ -1,0 +1,2890 @@
+{
+  "target": "MessageList::ScheduleNewMessage",
+  "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "matches": [
+    {
+      "type": "Riot",
+      "method": "System.Void Riot::\u003COnOfficersArrived\u003Em__55(System.Int32)",
+      "hits": [
+        216,
+        273
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "brtrue",
+          "operand": "IL_005a: ldarg.0"
+        },
+        {
+          "offset": 6,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 7,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 8,
+          "op": "stfld",
+          "operand": "System.Boolean Riot::obeyedTextQuest"
+        },
+        {
+          "offset": 13,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 18,
+          "op": "callvirt",
+          "operand": "NewspaperManager GameState::get_Newspapers()"
+        },
+        {
+          "offset": 23,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 24,
+          "op": "ldfld",
+          "operand": "SpecialEventData Riot::data"
+        },
+        {
+          "offset": 29,
+          "op": "ldfld",
+          "operand": "System.String BaseData::Id"
+        },
+        {
+          "offset": 34,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 35,
+          "op": "callvirt",
+          "operand": "System.Void NewspaperManager::OnSpecialEventAction(System.String,EventActions)"
+        },
+        {
+          "offset": 40,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 41,
+          "op": "ldfld",
+          "operand": "System.Action\u00601\u003CSystem.Boolean\u003E Riot::doneCallback"
+        },
+        {
+          "offset": 46,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 47,
+          "op": "callvirt",
+          "operand": "System.Void System.Action\u00601\u003CSystem.Boolean\u003E::Invoke(!0)"
+        },
+        {
+          "offset": 52,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 53,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 54,
+          "op": "stfld",
+          "operand": "System.Action\u00601\u003CSystem.Boolean\u003E Riot::doneCallback"
+        },
+        {
+          "offset": 59,
+          "op": "ldstr",
+          "operand": "SpecialEventObeyedCH_"
+        },
+        {
+          "offset": 64,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 65,
+          "op": "ldfld",
+          "operand": "SpecialEventData Riot::data"
+        },
+        {
+          "offset": 70,
+          "op": "ldfld",
+          "operand": "System.String BaseData::Id"
+        },
+        {
+          "offset": 75,
+          "op": "call",
+          "operand": "System.String System.String::Concat(System.String,System.String)"
+        },
+        {
+          "offset": 80,
+          "op": "call",
+          "operand": "System.Void MyAnalytics::CustomEvent(System.String)"
+        },
+        {
+          "offset": 85,
+          "op": "br",
+          "operand": "IL_008e: ldarg.0"
+        },
+        {
+          "offset": 90,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 91,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 92,
+          "op": "stfld",
+          "operand": "System.Boolean Riot::obeyedTextQuest"
+        },
+        {
+          "offset": 97,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 98,
+          "op": "ldfld",
+          "operand": "System.Action\u00601\u003CSystem.Boolean\u003E Riot::doneCallback"
+        },
+        {
+          "offset": 103,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 104,
+          "op": "callvirt",
+          "operand": "System.Void System.Action\u00601\u003CSystem.Boolean\u003E::Invoke(!0)"
+        },
+        {
+          "offset": 109,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 110,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 111,
+          "op": "stfld",
+          "operand": "System.Action\u00601\u003CSystem.Boolean\u003E Riot::doneCallback"
+        },
+        {
+          "offset": 116,
+          "op": "ldstr",
+          "operand": "SpecialEventDisobeyedCH_"
+        },
+        {
+          "offset": 121,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 122,
+          "op": "ldfld",
+          "operand": "SpecialEventData Riot::data"
+        },
+        {
+          "offset": 127,
+          "op": "ldfld",
+          "operand": "System.String BaseData::Id"
+        },
+        {
+          "offset": 132,
+          "op": "call",
+          "operand": "System.String System.String::Concat(System.String,System.String)"
+        },
+        {
+          "offset": 137,
+          "op": "call",
+          "operand": "System.Void MyAnalytics::CustomEvent(System.String)"
+        },
+        {
+          "offset": 142,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 143,
+          "op": "ldfld",
+          "operand": "System.Boolean Riot::obeyedTextQuest"
+        },
+        {
+          "offset": 148,
+          "op": "brfalse",
+          "operand": "IL_00e2: ldstr \u0022SpecialEventDisobeyFrom\u0022"
+        },
+        {
+          "offset": 153,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 154,
+          "op": "call",
+          "operand": "SpecialEvent Riot::get_SpecialEvent()"
+        },
+        {
+          "offset": 159,
+          "op": "callvirt",
+          "operand": "System.Boolean SpecialEvent::get_HasHearing()"
+        },
+        {
+          "offset": 164,
+          "op": "brfalse",
+          "operand": "IL_00dd: br IL_0116"
+        },
+        {
+          "offset": 169,
+          "op": "ldstr",
+          "operand": "ProsecutorOffice"
+        },
+        {
+          "offset": 174,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 179,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 180,
+          "op": "call",
+          "operand": "MessageList MessageList::get_Instance()"
+        },
+        {
+          "offset": 185,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 186,
+          "op": "call",
+          "operand": "SpecialEvent Riot::get_SpecialEvent()"
+        },
+        {
+          "offset": 191,
+          "op": "callvirt",
+          "operand": "System.String SpecialEvent::get_Title()"
+        },
+        {
+          "offset": 196,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 197,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 198,
+          "op": "ldftn",
+          "operand": "System.Void Riot::\u003COnOfficersArrived\u003Em__57()"
+        },
+        {
+          "offset": 204,
+          "op": "newobj",
+          "operand": "System.Void System.Action::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 209,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 210,
+          "op": "ldc.r4",
+          "operand": "13"
+        },
+        {
+          "offset": 215,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 216,
+          "op": "callvirt",
+          "operand": "System.Void MessageList::ScheduleNewMessage(System.String,System.String,System.Action,System.Action,System.Single,System.Func\u00601\u003CSystem.Boolean\u003E)"
+        },
+        {
+          "offset": 221,
+          "op": "br",
+          "operand": "IL_0116: ldarg.0"
+        },
+        {
+          "offset": 226,
+          "op": "ldstr",
+          "operand": "SpecialEventDisobeyFrom"
+        },
+        {
+          "offset": 231,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 236,
+          "op": "stloc.1",
+          "operand": null
+        },
+        {
+          "offset": 237,
+          "op": "call",
+          "operand": "MessageList MessageList::get_Instance()"
+        },
+        {
+          "offset": 242,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 243,
+          "op": "call",
+          "operand": "SpecialEvent Riot::get_SpecialEvent()"
+        },
+        {
+          "offset": 248,
+          "op": "callvirt",
+          "operand": "System.String SpecialEvent::get_Title()"
+        },
+        {
+          "offset": 253,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 254,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 255,
+          "op": "ldftn",
+          "operand": "System.Void Riot::\u003COnOfficersArrived\u003Em__58()"
+        },
+        {
+          "offset": 261,
+          "op": "newobj",
+          "operand": "System.Void System.Action::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 266,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 267,
+          "op": "ldc.r4",
+          "operand": "13"
+        },
+        {
+          "offset": 272,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 273,
+          "op": "callvirt",
+          "operand": "System.Void MessageList::ScheduleNewMessage(System.String,System.String,System.Action,System.Action,System.Single,System.Func\u00601\u003CSystem.Boolean\u003E)"
+        },
+        {
+          "offset": 278,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 279,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 280,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 281,
+          "op": "call",
+          "operand": "System.Void Assignment::FinishCall(System.Boolean,System.Boolean)"
+        },
+        {
+          "offset": 286,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "SideQuest",
+      "method": "System.Boolean SideQuest::CheckForSweetWar()",
+      "hits": [
+        251
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "call",
+          "operand": "System.String Assignment::get_Id()"
+        },
+        {
+          "offset": 6,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 11,
+          "op": "ldfld",
+          "operand": "System.String GameParametersDatabase::SweetWarQuestId"
+        },
+        {
+          "offset": 16,
+          "op": "call",
+          "operand": "System.Boolean System.String::op_Inequality(System.String,System.String)"
+        },
+        {
+          "offset": 21,
+          "op": "brfalse",
+          "operand": "IL_001c: call GameState GameManager::get_State()"
+        },
+        {
+          "offset": 26,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 27,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 28,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 33,
+          "op": "callvirt",
+          "operand": "Atticus GameState::get_Atticus()"
+        },
+        {
+          "offset": 38,
+          "op": "callvirt",
+          "operand": "System.Void Atticus::Defeat()"
+        },
+        {
+          "offset": 43,
+          "op": "call",
+          "operand": "ClickableBuildingSingleton\u00601\u003CT\u003E ClickableBuildingSingleton\u00601\u003CAtticusCorpBuildingOnTheMap\u003E::get_Instance()"
+        },
+        {
+          "offset": 48,
+          "op": "callvirt",
+          "operand": "System.Void ClickableBuilding::Disable()"
+        },
+        {
+          "offset": 53,
+          "op": "newobj",
+          "operand": "System.Void SideQuest/\u003CCheckForSweetWar\u003Ec__AnonStoreyB9::.ctor()"
+        },
+        {
+          "offset": 58,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 59,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 60,
+          "op": "ldstr",
+          "operand": "SweetWarLadyMessageTitle"
+        },
+        {
+          "offset": 65,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 70,
+          "op": "stfld",
+          "operand": "System.String SideQuest/\u003CCheckForSweetWar\u003Ec__AnonStoreyB9::title"
+        },
+        {
+          "offset": 75,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 76,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 77,
+          "op": "call",
+          "operand": "System.String SideQuest::get_Name()"
+        },
+        {
+          "offset": 82,
+          "op": "stfld",
+          "operand": "System.String SideQuest/\u003CCheckForSweetWar\u003Ec__AnonStoreyB9::from"
+        },
+        {
+          "offset": 87,
+          "op": "call",
+          "operand": "MessageList MessageList::get_Instance()"
+        },
+        {
+          "offset": 92,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 93,
+          "op": "ldfld",
+          "operand": "System.String SideQuest/\u003CCheckForSweetWar\u003Ec__AnonStoreyB9::from"
+        },
+        {
+          "offset": 98,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 99,
+          "op": "ldfld",
+          "operand": "System.String SideQuest/\u003CCheckForSweetWar\u003Ec__AnonStoreyB9::title"
+        },
+        {
+          "offset": 104,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 105,
+          "op": "ldftn",
+          "operand": "System.Void SideQuest/\u003CCheckForSweetWar\u003Ec__AnonStoreyB9::\u003C\u003Em__5E()"
+        },
+        {
+          "offset": 111,
+          "op": "newobj",
+          "operand": "System.Void System.Action::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 116,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 117,
+          "op": "callvirt",
+          "operand": "System.Void MessageList::AddNewMessage(System.String,System.String,System.Action,System.Func\u00601\u003CSystem.Boolean\u003E)"
+        },
+        {
+          "offset": 122,
+          "op": "newobj",
+          "operand": "System.Void SideQuest/\u003CCheckForSweetWar\u003Ec__AnonStoreyBA::.ctor()"
+        },
+        {
+          "offset": 127,
+          "op": "stloc.1",
+          "operand": null
+        },
+        {
+          "offset": 128,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 129,
+          "op": "ldstr",
+          "operand": "SweetWarAtticusDefeatMessageTitle"
+        },
+        {
+          "offset": 134,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 139,
+          "op": "stfld",
+          "operand": "System.String SideQuest/\u003CCheckForSweetWar\u003Ec__AnonStoreyBA::title"
+        },
+        {
+          "offset": 144,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 145,
+          "op": "ldstr",
+          "operand": "AtticusBoss"
+        },
+        {
+          "offset": 150,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 155,
+          "op": "stfld",
+          "operand": "System.String SideQuest/\u003CCheckForSweetWar\u003Ec__AnonStoreyBA::from"
+        },
+        {
+          "offset": 160,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 161,
+          "op": "ldstr",
+          "operand": "SweetWarAtticusDefeatMessageText"
+        },
+        {
+          "offset": 166,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 171,
+          "op": "stfld",
+          "operand": "System.String SideQuest/\u003CCheckForSweetWar\u003Ec__AnonStoreyBA::message"
+        },
+        {
+          "offset": 176,
+          "op": "call",
+          "operand": "MessageList MessageList::get_Instance()"
+        },
+        {
+          "offset": 181,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 182,
+          "op": "ldfld",
+          "operand": "System.String SideQuest/\u003CCheckForSweetWar\u003Ec__AnonStoreyBA::from"
+        },
+        {
+          "offset": 187,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 188,
+          "op": "ldfld",
+          "operand": "System.String SideQuest/\u003CCheckForSweetWar\u003Ec__AnonStoreyBA::title"
+        },
+        {
+          "offset": 193,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 194,
+          "op": "ldftn",
+          "operand": "System.Void SideQuest/\u003CCheckForSweetWar\u003Ec__AnonStoreyBA::\u003C\u003Em__5F()"
+        },
+        {
+          "offset": 200,
+          "op": "newobj",
+          "operand": "System.Void System.Action::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 205,
+          "op": "ldsfld",
+          "operand": "System.Action SideQuest::\u003C\u003Ef__am$cacheA"
+        },
+        {
+          "offset": 210,
+          "op": "brtrue.s",
+          "operand": "IL_00e5: ldsfld System.Action SideQuest::\u003C\u003Ef__am$cacheA"
+        },
+        {
+          "offset": 212,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 213,
+          "op": "ldftn",
+          "operand": "System.Void SideQuest::\u003CCheckForSweetWar\u003Em__60()"
+        },
+        {
+          "offset": 219,
+          "op": "newobj",
+          "operand": "System.Void System.Action::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 224,
+          "op": "stsfld",
+          "operand": "System.Action SideQuest::\u003C\u003Ef__am$cacheA"
+        },
+        {
+          "offset": 229,
+          "op": "ldsfld",
+          "operand": "System.Action SideQuest::\u003C\u003Ef__am$cacheA"
+        },
+        {
+          "offset": 234,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 239,
+          "op": "callvirt",
+          "operand": "System.Single GameState::get_HoursPassed()"
+        },
+        {
+          "offset": 244,
+          "op": "ldc.r4",
+          "operand": "0,5"
+        },
+        {
+          "offset": 249,
+          "op": "add",
+          "operand": null
+        },
+        {
+          "offset": 250,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 251,
+          "op": "callvirt",
+          "operand": "System.Void MessageList::ScheduleNewMessage(System.String,System.String,System.Action,System.Action,System.Single,System.Func\u00601\u003CSystem.Boolean\u003E)"
+        },
+        {
+          "offset": 256,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 257,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "Inspection",
+      "method": "System.Void Inspection::ScheduleCopsForQuestioning()",
+      "hits": [
+        70
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldstr",
+          "operand": "InspectionQuestioningCopsTitle"
+        },
+        {
+          "offset": 5,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 10,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 11,
+          "op": "ldstr",
+          "operand": "Inspection"
+        },
+        {
+          "offset": 16,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 21,
+          "op": "stloc.1",
+          "operand": null
+        },
+        {
+          "offset": 22,
+          "op": "call",
+          "operand": "MessageList MessageList::get_Instance()"
+        },
+        {
+          "offset": 27,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 28,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 29,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 30,
+          "op": "ldftn",
+          "operand": "System.Void Inspection::ShowMessageForQuestioning()"
+        },
+        {
+          "offset": 36,
+          "op": "newobj",
+          "operand": "System.Void System.Action::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 41,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 42,
+          "op": "ldftn",
+          "operand": "System.Void Inspection::\u003CScheduleCopsForQuestioning\u003Em__75()"
+        },
+        {
+          "offset": 48,
+          "op": "newobj",
+          "operand": "System.Void System.Action::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 53,
+          "op": "ldc.r4",
+          "operand": "15"
+        },
+        {
+          "offset": 58,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 63,
+          "op": "callvirt",
+          "operand": "System.Single GameState::get_DayStartHour()"
+        },
+        {
+          "offset": 68,
+          "op": "sub",
+          "operand": null
+        },
+        {
+          "offset": 69,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 70,
+          "op": "callvirt",
+          "operand": "System.Void MessageList::ScheduleNewMessage(System.String,System.String,System.Action,System.Action,System.Single,System.Func\u00601\u003CSystem.Boolean\u003E)"
+        },
+        {
+          "offset": 75,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "Inspection",
+      "method": "System.Void Inspection::ScheduleGoingAwayMessage()",
+      "hits": [
+        120
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "newobj",
+          "operand": "System.Void Inspection/\u003CScheduleGoingAwayMessage\u003Ec__AnonStoreyC8::.ctor()"
+        },
+        {
+          "offset": 5,
+          "op": "stloc.1",
+          "operand": null
+        },
+        {
+          "offset": 6,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 7,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 8,
+          "op": "stfld",
+          "operand": "Inspection Inspection/\u003CScheduleGoingAwayMessage\u003Ec__AnonStoreyC8::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 13,
+          "op": "ldstr",
+          "operand": "InspectionGoingAwayTitle"
+        },
+        {
+          "offset": 18,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 23,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 24,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 25,
+          "op": "ldstr",
+          "operand": "Inspection"
+        },
+        {
+          "offset": 30,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 35,
+          "op": "stfld",
+          "operand": "System.String Inspection/\u003CScheduleGoingAwayMessage\u003Ec__AnonStoreyC8::title"
+        },
+        {
+          "offset": 40,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 41,
+          "op": "ldstr",
+          "operand": "InspectionGoingAwayMessage"
+        },
+        {
+          "offset": 46,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 51,
+          "op": "stfld",
+          "operand": "System.String Inspection/\u003CScheduleGoingAwayMessage\u003Ec__AnonStoreyC8::message"
+        },
+        {
+          "offset": 56,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 57,
+          "op": "ldstr",
+          "operand": "Messages/Inspection/GoingAway"
+        },
+        {
+          "offset": 62,
+          "op": "stfld",
+          "operand": "System.String Inspection/\u003CScheduleGoingAwayMessage\u003Ec__AnonStoreyC8::image"
+        },
+        {
+          "offset": 67,
+          "op": "call",
+          "operand": "MessageList MessageList::get_Instance()"
+        },
+        {
+          "offset": 72,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 73,
+          "op": "ldfld",
+          "operand": "System.String Inspection/\u003CScheduleGoingAwayMessage\u003Ec__AnonStoreyC8::title"
+        },
+        {
+          "offset": 78,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 79,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 80,
+          "op": "ldftn",
+          "operand": "System.Void Inspection/\u003CScheduleGoingAwayMessage\u003Ec__AnonStoreyC8::\u003C\u003Em__78()"
+        },
+        {
+          "offset": 86,
+          "op": "newobj",
+          "operand": "System.Void System.Action::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 91,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 92,
+          "op": "ldftn",
+          "operand": "System.Void Inspection/\u003CScheduleGoingAwayMessage\u003Ec__AnonStoreyC8::\u003C\u003Em__79()"
+        },
+        {
+          "offset": 98,
+          "op": "newobj",
+          "operand": "System.Void System.Action::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 103,
+          "op": "ldc.r4",
+          "operand": "15"
+        },
+        {
+          "offset": 108,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 113,
+          "op": "callvirt",
+          "operand": "System.Single GameState::get_DayStartHour()"
+        },
+        {
+          "offset": 118,
+          "op": "sub",
+          "operand": null
+        },
+        {
+          "offset": 119,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 120,
+          "op": "callvirt",
+          "operand": "System.Void MessageList::ScheduleNewMessage(System.String,System.String,System.Action,System.Action,System.Single,System.Func\u00601\u003CSystem.Boolean\u003E)"
+        },
+        {
+          "offset": 125,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "Deputy",
+      "method": "System.Void Deputy::BuyNames()",
+      "hits": [
+        86
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldc.i4.4",
+          "operand": null
+        },
+        {
+          "offset": 2,
+          "op": "call",
+          "operand": "System.Void Deputy::PayForService(DeputyServices)"
+        },
+        {
+          "offset": 7,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 8,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 9,
+          "op": "call",
+          "operand": "System.Void Deputy::set_BoughtTheNames(System.Boolean)"
+        },
+        {
+          "offset": 14,
+          "op": "call",
+          "operand": "MessageList MessageList::get_Instance()"
+        },
+        {
+          "offset": 19,
+          "op": "ldstr",
+          "operand": "WitnessNamesTitle"
+        },
+        {
+          "offset": 24,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 29,
+          "op": "ldstr",
+          "operand": "Deputy"
+        },
+        {
+          "offset": 34,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 39,
+          "op": "ldsfld",
+          "operand": "System.Action Deputy::\u003C\u003Ef__am$cache8"
+        },
+        {
+          "offset": 44,
+          "op": "brtrue.s",
+          "operand": "IL_003f: ldsfld System.Action Deputy::\u003C\u003Ef__am$cache8"
+        },
+        {
+          "offset": 46,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 47,
+          "op": "ldftn",
+          "operand": "System.Void Deputy::\u003CBuyNames\u003Em__96()"
+        },
+        {
+          "offset": 53,
+          "op": "newobj",
+          "operand": "System.Void System.Action::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 58,
+          "op": "stsfld",
+          "operand": "System.Action Deputy::\u003C\u003Ef__am$cache8"
+        },
+        {
+          "offset": 63,
+          "op": "ldsfld",
+          "operand": "System.Action Deputy::\u003C\u003Ef__am$cache8"
+        },
+        {
+          "offset": 68,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 69,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 74,
+          "op": "callvirt",
+          "operand": "System.Single GameState::get_HoursPassed()"
+        },
+        {
+          "offset": 79,
+          "op": "ldc.r4",
+          "operand": "1"
+        },
+        {
+          "offset": 84,
+          "op": "add",
+          "operand": null
+        },
+        {
+          "offset": 85,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 86,
+          "op": "callvirt",
+          "operand": "System.Void MessageList::ScheduleNewMessage(System.String,System.String,System.Action,System.Action,System.Single,System.Func\u00601\u003CSystem.Boolean\u003E)"
+        },
+        {
+          "offset": 91,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "Jack",
+      "method": "System.Void Jack::DoPsychoTest()",
+      "hits": [
+        113
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 5,
+          "op": "callvirt",
+          "operand": "System.Boolean GameState::get_IsSandbox()"
+        },
+        {
+          "offset": 10,
+          "op": "brfalse",
+          "operand": "IL_0010: call GameState GameManager::get_State()"
+        },
+        {
+          "offset": 15,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 16,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 21,
+          "op": "callvirt",
+          "operand": "System.Int32 GameState::get_Day()"
+        },
+        {
+          "offset": 26,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 31,
+          "op": "ldfld",
+          "operand": "System.Int32 GameParametersDatabase::PsychoTestMessageDay"
+        },
+        {
+          "offset": 36,
+          "op": "bne.un",
+          "operand": "IL_0076: call GameState GameManager::get_State()"
+        },
+        {
+          "offset": 41,
+          "op": "call",
+          "operand": "MessageList MessageList::get_Instance()"
+        },
+        {
+          "offset": 46,
+          "op": "ldstr",
+          "operand": "PsychoTestMessageTitle"
+        },
+        {
+          "offset": 51,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 56,
+          "op": "ldstr",
+          "operand": "CityHall"
+        },
+        {
+          "offset": 61,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 66,
+          "op": "ldsfld",
+          "operand": "System.Action Jack::\u003C\u003Ef__am$cache10"
+        },
+        {
+          "offset": 71,
+          "op": "brtrue.s",
+          "operand": "IL_005a: ldsfld System.Action Jack::\u003C\u003Ef__am$cache10"
+        },
+        {
+          "offset": 73,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 74,
+          "op": "ldftn",
+          "operand": "System.Void Jack::\u003CDoPsychoTest\u003Em__CD()"
+        },
+        {
+          "offset": 80,
+          "op": "newobj",
+          "operand": "System.Void System.Action::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 85,
+          "op": "stsfld",
+          "operand": "System.Action Jack::\u003C\u003Ef__am$cache10"
+        },
+        {
+          "offset": 90,
+          "op": "ldsfld",
+          "operand": "System.Action Jack::\u003C\u003Ef__am$cache10"
+        },
+        {
+          "offset": 95,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 96,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 101,
+          "op": "callvirt",
+          "operand": "System.Single GameState::get_DayLengthInHours()"
+        },
+        {
+          "offset": 106,
+          "op": "ldc.r4",
+          "operand": "1"
+        },
+        {
+          "offset": 111,
+          "op": "sub",
+          "operand": null
+        },
+        {
+          "offset": 112,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 113,
+          "op": "callvirt",
+          "operand": "System.Void MessageList::ScheduleNewMessage(System.String,System.String,System.Action,System.Action,System.Single,System.Func\u00601\u003CSystem.Boolean\u003E)"
+        },
+        {
+          "offset": 118,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 123,
+          "op": "callvirt",
+          "operand": "System.Int32 GameState::get_Day()"
+        },
+        {
+          "offset": 128,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 133,
+          "op": "ldfld",
+          "operand": "System.Int32 GameParametersDatabase::PsychoTestResultDay"
+        },
+        {
+          "offset": 138,
+          "op": "bne.un",
+          "operand": "IL_0117: ret"
+        },
+        {
+          "offset": 143,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 144,
+          "op": "call",
+          "operand": "System.Boolean Jack::get_PsychoTestPassed()"
+        },
+        {
+          "offset": 149,
+          "op": "brfalse",
+          "operand": "IL_00db: call MessageList MessageList::get_Instance()"
+        },
+        {
+          "offset": 154,
+          "op": "call",
+          "operand": "MessageList MessageList::get_Instance()"
+        },
+        {
+          "offset": 159,
+          "op": "ldstr",
+          "operand": "PsychoTestMessageTitle"
+        },
+        {
+          "offset": 164,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 169,
+          "op": "ldstr",
+          "operand": "PsychoTestTherapistName"
+        },
+        {
+          "offset": 174,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 179,
+          "op": "ldsfld",
+          "operand": "System.Action Jack::\u003C\u003Ef__am$cache11"
+        },
+        {
+          "offset": 184,
+          "op": "brtrue.s",
+          "operand": "IL_00cb: ldsfld System.Action Jack::\u003C\u003Ef__am$cache11"
+        },
+        {
+          "offset": 186,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 187,
+          "op": "ldftn",
+          "operand": "System.Void Jack::\u003CDoPsychoTest\u003Em__CE()"
+        },
+        {
+          "offset": 193,
+          "op": "newobj",
+          "operand": "System.Void System.Action::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 198,
+          "op": "stsfld",
+          "operand": "System.Action Jack::\u003C\u003Ef__am$cache11"
+        },
+        {
+          "offset": 203,
+          "op": "ldsfld",
+          "operand": "System.Action Jack::\u003C\u003Ef__am$cache11"
+        },
+        {
+          "offset": 208,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 209,
+          "op": "callvirt",
+          "operand": "System.Void MessageList::AddNewMessage(System.String,System.String,System.Action,System.Func\u00601\u003CSystem.Boolean\u003E)"
+        },
+        {
+          "offset": 214,
+          "op": "br",
+          "operand": "IL_0117: ret"
+        },
+        {
+          "offset": 219,
+          "op": "call",
+          "operand": "MessageList MessageList::get_Instance()"
+        },
+        {
+          "offset": 224,
+          "op": "ldstr",
+          "operand": "PsychoTestMessageTitle"
+        },
+        {
+          "offset": 229,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 234,
+          "op": "ldstr",
+          "operand": "CityHall"
+        },
+        {
+          "offset": 239,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 244,
+          "op": "ldsfld",
+          "operand": "System.Action Jack::\u003C\u003Ef__am$cache12"
+        },
+        {
+          "offset": 249,
+          "op": "brtrue.s",
+          "operand": "IL_010c: ldsfld System.Action Jack::\u003C\u003Ef__am$cache12"
+        },
+        {
+          "offset": 251,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 252,
+          "op": "ldftn",
+          "operand": "System.Void Jack::\u003CDoPsychoTest\u003Em__CF()"
+        },
+        {
+          "offset": 258,
+          "op": "newobj",
+          "operand": "System.Void System.Action::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 263,
+          "op": "stsfld",
+          "operand": "System.Action Jack::\u003C\u003Ef__am$cache12"
+        },
+        {
+          "offset": 268,
+          "op": "ldsfld",
+          "operand": "System.Action Jack::\u003C\u003Ef__am$cache12"
+        },
+        {
+          "offset": 273,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 274,
+          "op": "callvirt",
+          "operand": "System.Void MessageList::AddNewMessage(System.String,System.String,System.Action,System.Func\u00601\u003CSystem.Boolean\u003E)"
+        },
+        {
+          "offset": 279,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "LabourUnion",
+      "method": "System.Void LabourUnion::DoInterrogation()",
+      "hits": [
+        141
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "call",
+          "operand": "System.Boolean LabourUnion::get_ProsecutorsThreatened()"
+        },
+        {
+          "offset": 6,
+          "op": "brtrue",
+          "operand": "IL_0021: call GameState GameManager::get_State()"
+        },
+        {
+          "offset": 11,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 12,
+          "op": "call",
+          "operand": "System.Boolean LabourUnion::get_SilenceBought()"
+        },
+        {
+          "offset": 17,
+          "op": "brtrue",
+          "operand": "IL_0021: call GameState GameManager::get_State()"
+        },
+        {
+          "offset": 22,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 23,
+          "op": "call",
+          "operand": "System.Boolean LabourUnion::GotRidOfWitnesses()"
+        },
+        {
+          "offset": 28,
+          "op": "brfalse",
+          "operand": "IL_003e: ldc.r4 0"
+        },
+        {
+          "offset": 33,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 38,
+          "op": "callvirt",
+          "operand": "Backlog GameState::get_Backlog()"
+        },
+        {
+          "offset": 43,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 44,
+          "op": "call",
+          "operand": "System.Int32 LabourUnion::get_HearingMessageBacklogId()"
+        },
+        {
+          "offset": 49,
+          "op": "ldc.i4.2",
+          "operand": null
+        },
+        {
+          "offset": 50,
+          "op": "callvirt",
+          "operand": "System.Void Backlog::SetMessageProgress(System.Int32,BacklogItemProgress)"
+        },
+        {
+          "offset": 55,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 56,
+          "op": "call",
+          "operand": "System.Void LabourUnion::ClearComplaints()"
+        },
+        {
+          "offset": 61,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 62,
+          "op": "ldc.r4",
+          "operand": "0"
+        },
+        {
+          "offset": 67,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 68,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 73,
+          "op": "callvirt",
+          "operand": "System.Int32 GameState::get_Day()"
+        },
+        {
+          "offset": 78,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 79,
+          "op": "call",
+          "operand": "System.Int32 LabourUnion::get_InterrogationDay()"
+        },
+        {
+          "offset": 84,
+          "op": "bne.un",
+          "operand": "IL_005f: ldarg.0"
+        },
+        {
+          "offset": 89,
+          "op": "ldc.r4",
+          "operand": "15"
+        },
+        {
+          "offset": 94,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 95,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 96,
+          "op": "call",
+          "operand": "System.Void LabourUnion::ClearComplaints()"
+        },
+        {
+          "offset": 101,
+          "op": "call",
+          "operand": "MessageList MessageList::get_Instance()"
+        },
+        {
+          "offset": 106,
+          "op": "ldstr",
+          "operand": "UnionComplaintTitle"
+        },
+        {
+          "offset": 111,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 116,
+          "op": "ldstr",
+          "operand": "ProsecutorOffice"
+        },
+        {
+          "offset": 121,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 126,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 127,
+          "op": "ldftn",
+          "operand": "System.Void LabourUnion::\u003CDoInterrogation\u003Em__D9()"
+        },
+        {
+          "offset": 133,
+          "op": "newobj",
+          "operand": "System.Void System.Action::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 138,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 139,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 140,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 141,
+          "op": "callvirt",
+          "operand": "System.Void MessageList::ScheduleNewMessage(System.String,System.String,System.Action,System.Action,System.Single,System.Func\u00601\u003CSystem.Boolean\u003E)"
+        },
+        {
+          "offset": 146,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "LabourUnion",
+      "method": "System.Void LabourUnion::CheckForPoker()",
+      "hits": [
+        111
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 2,
+          "op": "call",
+          "operand": "System.Void LabourUnion::set_IsPokerNight(System.Boolean)"
+        },
+        {
+          "offset": 7,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 8,
+          "op": "call",
+          "operand": "System.Boolean LabourUnion::get_IsAvailable()"
+        },
+        {
+          "offset": 13,
+          "op": "brfalse",
+          "operand": "IL_0021: ret"
+        },
+        {
+          "offset": 18,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 23,
+          "op": "callvirt",
+          "operand": "System.Boolean GameState::get_IsSandbox()"
+        },
+        {
+          "offset": 28,
+          "op": "brfalse",
+          "operand": "IL_0022: call GameState GameManager::get_State()"
+        },
+        {
+          "offset": 33,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 34,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 39,
+          "op": "callvirt",
+          "operand": "System.DateTime GameState::get_Date()"
+        },
+        {
+          "offset": 44,
+          "op": "stloc.2",
+          "operand": null
+        },
+        {
+          "offset": 45,
+          "op": "ldloca.s",
+          "operand": "V_2"
+        },
+        {
+          "offset": 47,
+          "op": "call",
+          "operand": "System.DayOfWeek System.DateTime::get_DayOfWeek()"
+        },
+        {
+          "offset": 52,
+          "op": "ldc.i4.6",
+          "operand": null
+        },
+        {
+          "offset": 53,
+          "op": "bne.un",
+          "operand": "IL_0074: ret"
+        },
+        {
+          "offset": 58,
+          "op": "ldstr",
+          "operand": "PokerMessageTitle"
+        },
+        {
+          "offset": 63,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 68,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 69,
+          "op": "ldstr",
+          "operand": "LabourUnionChiefName"
+        },
+        {
+          "offset": 74,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 79,
+          "op": "stloc.1",
+          "operand": null
+        },
+        {
+          "offset": 80,
+          "op": "call",
+          "operand": "MessageList MessageList::get_Instance()"
+        },
+        {
+          "offset": 85,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 86,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 87,
+          "op": "call",
+          "operand": "T BaseWindowSingleton\u00601\u003CPokerInvitationWindow\u003E::get_Instance()"
+        },
+        {
+          "offset": 92,
+          "op": "dup",
+          "operand": null
+        },
+        {
+          "offset": 93,
+          "op": "ldvirtftn",
+          "operand": "System.Void BaseWindow::Open()"
+        },
+        {
+          "offset": 99,
+          "op": "newobj",
+          "operand": "System.Void System.Action::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 104,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 105,
+          "op": "ldc.r4",
+          "operand": "15"
+        },
+        {
+          "offset": 110,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 111,
+          "op": "callvirt",
+          "operand": "System.Void MessageList::ScheduleNewMessage(System.String,System.String,System.Action,System.Action,System.Single,System.Func\u00601\u003CSystem.Boolean\u003E)"
+        },
+        {
+          "offset": 116,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "MadDoctor",
+      "method": "System.Void MadDoctor::StartTheDay()",
+      "hits": [
+        151
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 5,
+          "op": "callvirt",
+          "operand": "System.Boolean GameState::get_IsSandbox()"
+        },
+        {
+          "offset": 10,
+          "op": "brfalse",
+          "operand": "IL_0010: call GameState GameManager::get_State()"
+        },
+        {
+          "offset": 15,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 16,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 21,
+          "op": "callvirt",
+          "operand": "System.Int32 GameState::get_Day()"
+        },
+        {
+          "offset": 26,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 27,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 28,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 33,
+          "op": "ldfld",
+          "operand": "System.Int32 GameParametersDatabase::MadDoctorStartDay"
+        },
+        {
+          "offset": 38,
+          "op": "blt",
+          "operand": "IL_009c: ldloc.0"
+        },
+        {
+          "offset": 43,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 44,
+          "op": "call",
+          "operand": "System.Boolean MadDoctor::get_ShownFirstMessage()"
+        },
+        {
+          "offset": 49,
+          "op": "brtrue",
+          "operand": "IL_009c: ldloc.0"
+        },
+        {
+          "offset": 54,
+          "op": "newobj",
+          "operand": "System.Void MadDoctor/\u003CStartTheDay\u003Ec__AnonStoreyE2::.ctor()"
+        },
+        {
+          "offset": 59,
+          "op": "stloc.1",
+          "operand": null
+        },
+        {
+          "offset": 60,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 61,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 62,
+          "op": "call",
+          "operand": "System.Void MadDoctor::set_ShownFirstMessage(System.Boolean)"
+        },
+        {
+          "offset": 67,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 68,
+          "op": "ldstr",
+          "operand": "MadDoctorMessageTitle1"
+        },
+        {
+          "offset": 73,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 78,
+          "op": "stfld",
+          "operand": "System.String MadDoctor/\u003CStartTheDay\u003Ec__AnonStoreyE2::title"
+        },
+        {
+          "offset": 83,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 84,
+          "op": "ldstr",
+          "operand": "MadDoctorMessageText1"
+        },
+        {
+          "offset": 89,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 94,
+          "op": "stfld",
+          "operand": "System.String MadDoctor/\u003CStartTheDay\u003Ec__AnonStoreyE2::message"
+        },
+        {
+          "offset": 99,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 100,
+          "op": "ldstr",
+          "operand": "MadDoctorName"
+        },
+        {
+          "offset": 105,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 110,
+          "op": "stfld",
+          "operand": "System.String MadDoctor/\u003CStartTheDay\u003Ec__AnonStoreyE2::from"
+        },
+        {
+          "offset": 115,
+          "op": "call",
+          "operand": "MessageList MessageList::get_Instance()"
+        },
+        {
+          "offset": 120,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 121,
+          "op": "ldfld",
+          "operand": "System.String MadDoctor/\u003CStartTheDay\u003Ec__AnonStoreyE2::from"
+        },
+        {
+          "offset": 126,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 127,
+          "op": "ldfld",
+          "operand": "System.String MadDoctor/\u003CStartTheDay\u003Ec__AnonStoreyE2::title"
+        },
+        {
+          "offset": 132,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 133,
+          "op": "ldftn",
+          "operand": "System.Void MadDoctor/\u003CStartTheDay\u003Ec__AnonStoreyE2::\u003C\u003Em__DE()"
+        },
+        {
+          "offset": 139,
+          "op": "newobj",
+          "operand": "System.Void System.Action::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 144,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 145,
+          "op": "ldc.r4",
+          "operand": "3"
+        },
+        {
+          "offset": 150,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 151,
+          "op": "callvirt",
+          "operand": "System.Void MessageList::ScheduleNewMessage(System.String,System.String,System.Action,System.Action,System.Single,System.Func\u00601\u003CSystem.Boolean\u003E)"
+        },
+        {
+          "offset": 156,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 157,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 162,
+          "op": "ldfld",
+          "operand": "System.Int32 GameParametersDatabase::MadDoctorEndDay"
+        },
+        {
+          "offset": 167,
+          "op": "blt",
+          "operand": "IL_00d2: ret"
+        },
+        {
+          "offset": 172,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 173,
+          "op": "call",
+          "operand": "System.Boolean MadDoctor::get_AskedForBodies()"
+        },
+        {
+          "offset": 178,
+          "op": "brtrue",
+          "operand": "IL_00d2: ret"
+        },
+        {
+          "offset": 183,
+          "op": "call",
+          "operand": "DayManager DayManager::get_Instance()"
+        },
+        {
+          "offset": 188,
+          "op": "ldc.r4",
+          "operand": "15"
+        },
+        {
+          "offset": 193,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 194,
+          "op": "ldftn",
+          "operand": "System.Void MadDoctor::\u003CStartTheDay\u003Em__DF()"
+        },
+        {
+          "offset": 200,
+          "op": "newobj",
+          "operand": "System.Void System.Action::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 205,
+          "op": "callvirt",
+          "operand": "System.Void DayManager::ScheduleAction(System.Single,System.Action)"
+        },
+        {
+          "offset": 210,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "Mafia",
+      "method": "System.Void Mafia::AddCrimeAssignment(MafiaAssignment)",
+      "hits": [
+        99
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "newobj",
+          "operand": "System.Void Mafia/\u003CAddCrimeAssignment\u003Ec__AnonStoreyE4::.ctor()"
+        },
+        {
+          "offset": 5,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 6,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 7,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 8,
+          "op": "stfld",
+          "operand": "MafiaAssignment Mafia/\u003CAddCrimeAssignment\u003Ec__AnonStoreyE4::assignment"
+        },
+        {
+          "offset": 13,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 14,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 15,
+          "op": "stfld",
+          "operand": "Mafia Mafia/\u003CAddCrimeAssignment\u003Ec__AnonStoreyE4::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 20,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 21,
+          "op": "ldfld",
+          "operand": "MafiaAssignment Mafia/\u003CAddCrimeAssignment\u003Ec__AnonStoreyE4::assignment"
+        },
+        {
+          "offset": 26,
+          "op": "callvirt",
+          "operand": "System.Boolean MafiaAssignment::get_ShouldShowUp()"
+        },
+        {
+          "offset": 31,
+          "op": "brtrue",
+          "operand": "IL_0025: call MessageList MessageList::get_Instance()"
+        },
+        {
+          "offset": 36,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 37,
+          "op": "call",
+          "operand": "MessageList MessageList::get_Instance()"
+        },
+        {
+          "offset": 42,
+          "op": "ldstr",
+          "operand": "MafiaAssignmentMessageTitle"
+        },
+        {
+          "offset": 47,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 52,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 53,
+          "op": "ldfld",
+          "operand": "MafiaAssignment Mafia/\u003CAddCrimeAssignment\u003Ec__AnonStoreyE4::assignment"
+        },
+        {
+          "offset": 58,
+          "op": "callvirt",
+          "operand": "System.String MafiaAssignment::get_From()"
+        },
+        {
+          "offset": 63,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 64,
+          "op": "ldftn",
+          "operand": "System.Void Mafia/\u003CAddCrimeAssignment\u003Ec__AnonStoreyE4::\u003C\u003Em__E5()"
+        },
+        {
+          "offset": 70,
+          "op": "newobj",
+          "operand": "System.Void System.Action::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 75,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 76,
+          "op": "ldftn",
+          "operand": "System.Void Mafia/\u003CAddCrimeAssignment\u003Ec__AnonStoreyE4::\u003C\u003Em__E6()"
+        },
+        {
+          "offset": 82,
+          "op": "newobj",
+          "operand": "System.Void System.Action::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 87,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 88,
+          "op": "ldfld",
+          "operand": "MafiaAssignment Mafia/\u003CAddCrimeAssignment\u003Ec__AnonStoreyE4::assignment"
+        },
+        {
+          "offset": 93,
+          "op": "callvirt",
+          "operand": "System.Single MafiaAssignment::get_Time()"
+        },
+        {
+          "offset": 98,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 99,
+          "op": "callvirt",
+          "operand": "System.Void MessageList::ScheduleNewMessage(System.String,System.String,System.Action,System.Action,System.Single,System.Func\u00601\u003CSystem.Boolean\u003E)"
+        },
+        {
+          "offset": 104,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "SandboxGame",
+      "method": "System.Void SandboxGame::CheckForShootingRange()",
+      "hits": [
+        98
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "dup",
+          "operand": null
+        },
+        {
+          "offset": 2,
+          "op": "call",
+          "operand": "System.Int32 SandboxGame::get_ShootingRound()"
+        },
+        {
+          "offset": 7,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 8,
+          "op": "add",
+          "operand": null
+        },
+        {
+          "offset": 9,
+          "op": "call",
+          "operand": "System.Void SandboxGame::set_ShootingRound(System.Int32)"
+        },
+        {
+          "offset": 14,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 15,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 16,
+          "op": "call",
+          "operand": "System.Void SandboxGame::set_IsShootingNight(System.Boolean)"
+        },
+        {
+          "offset": 21,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 26,
+          "op": "callvirt",
+          "operand": "System.DateTime GameState::get_Date()"
+        },
+        {
+          "offset": 31,
+          "op": "stloc.2",
+          "operand": null
+        },
+        {
+          "offset": 32,
+          "op": "ldloca.s",
+          "operand": "V_2"
+        },
+        {
+          "offset": 34,
+          "op": "call",
+          "operand": "System.DayOfWeek System.DateTime::get_DayOfWeek()"
+        },
+        {
+          "offset": 39,
+          "op": "ldc.i4.6",
+          "operand": null
+        },
+        {
+          "offset": 40,
+          "op": "bne.un",
+          "operand": "IL_0067: ret"
+        },
+        {
+          "offset": 45,
+          "op": "ldstr",
+          "operand": "SandboxShootingTitle"
+        },
+        {
+          "offset": 50,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 55,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 56,
+          "op": "ldstr",
+          "operand": "SandboxShootingSender"
+        },
+        {
+          "offset": 61,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 66,
+          "op": "stloc.1",
+          "operand": null
+        },
+        {
+          "offset": 67,
+          "op": "call",
+          "operand": "MessageList MessageList::get_Instance()"
+        },
+        {
+          "offset": 72,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 73,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 74,
+          "op": "call",
+          "operand": "T BaseWindowSingleton\u00601\u003CShootingRangeInvitationWindow\u003E::get_Instance()"
+        },
+        {
+          "offset": 79,
+          "op": "dup",
+          "operand": null
+        },
+        {
+          "offset": 80,
+          "op": "ldvirtftn",
+          "operand": "System.Void BaseWindow::Open()"
+        },
+        {
+          "offset": 86,
+          "op": "newobj",
+          "operand": "System.Void System.Action::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 91,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 92,
+          "op": "ldc.r4",
+          "operand": "15"
+        },
+        {
+          "offset": 97,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 98,
+          "op": "callvirt",
+          "operand": "System.Void MessageList::ScheduleNewMessage(System.String,System.String,System.Action,System.Action,System.Single,System.Func\u00601\u003CSystem.Boolean\u003E)"
+        },
+        {
+          "offset": 103,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "SerialKillerEvent",
+      "method": "System.Void SerialKillerEvent::SelectARatCop()",
+      "hits": [
+        180
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 6,
+          "op": "callvirt",
+          "operand": "EmployeeCollection GameState::get_Employees()"
+        },
+        {
+          "offset": 11,
+          "op": "callvirt",
+          "operand": "System.Collections.Generic.List\u00601\u003CEmployee\u003E EmployeeCollection::get_CurrentShiftCops()"
+        },
+        {
+          "offset": 16,
+          "op": "ldsfld",
+          "operand": "System.Predicate\u00601\u003CEmployee\u003E SerialKillerEvent::\u003C\u003Ef__am$cache12"
+        },
+        {
+          "offset": 21,
+          "op": "brtrue.s",
+          "operand": "IL_0028: ldsfld System.Predicate\u00601\u003CEmployee\u003E SerialKillerEvent::\u003C\u003Ef__am$cache12"
+        },
+        {
+          "offset": 23,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 24,
+          "op": "ldftn",
+          "operand": "System.Boolean SerialKillerEvent::\u003CSelectARatCop\u003Em__118(Employee)"
+        },
+        {
+          "offset": 30,
+          "op": "newobj",
+          "operand": "System.Void System.Predicate\u00601\u003CEmployee\u003E::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 35,
+          "op": "stsfld",
+          "operand": "System.Predicate\u00601\u003CEmployee\u003E SerialKillerEvent::\u003C\u003Ef__am$cache12"
+        },
+        {
+          "offset": 40,
+          "op": "ldsfld",
+          "operand": "System.Predicate\u00601\u003CEmployee\u003E SerialKillerEvent::\u003C\u003Ef__am$cache12"
+        },
+        {
+          "offset": 45,
+          "op": "callvirt",
+          "operand": "System.Collections.Generic.List\u00601\u003C!0\u003E System.Collections.Generic.List\u00601\u003CEmployee\u003E::FindAll(System.Predicate\u00601\u003C!0\u003E)"
+        },
+        {
+          "offset": 50,
+          "op": "call",
+          "operand": "!!0 ListExtensions::GetRandomItem\u003CEmployee\u003E(System.Collections.Generic.List\u00601\u003C!!0\u003E)"
+        },
+        {
+          "offset": 55,
+          "op": "stfld",
+          "operand": "Employee SerialKillerEvent::ratCop"
+        },
+        {
+          "offset": 60,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 61,
+          "op": "ldfld",
+          "operand": "Employee SerialKillerEvent::ratCop"
+        },
+        {
+          "offset": 66,
+          "op": "brfalse",
+          "operand": "IL_00b9: ret"
+        },
+        {
+          "offset": 71,
+          "op": "newobj",
+          "operand": "System.Void SerialKillerEvent/\u003CSelectARatCop\u003Ec__AnonStoreyF1::.ctor()"
+        },
+        {
+          "offset": 76,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 77,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 78,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 79,
+          "op": "stfld",
+          "operand": "SerialKillerEvent SerialKillerEvent/\u003CSelectARatCop\u003Ec__AnonStoreyF1::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 84,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 85,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 86,
+          "op": "ldfld",
+          "operand": "Employee SerialKillerEvent::ratCop"
+        },
+        {
+          "offset": 91,
+          "op": "callvirt",
+          "operand": "System.String Employee::get_Id()"
+        },
+        {
+          "offset": 96,
+          "op": "call",
+          "operand": "System.Void SerialKillerEvent::set_RatCop(System.String)"
+        },
+        {
+          "offset": 101,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 102,
+          "op": "ldstr",
+          "operand": "SerialKillerDeputyMessageTitle"
+        },
+        {
+          "offset": 107,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 112,
+          "op": "stfld",
+          "operand": "System.String SerialKillerEvent/\u003CSelectARatCop\u003Ec__AnonStoreyF1::title"
+        },
+        {
+          "offset": 117,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 118,
+          "op": "ldstr",
+          "operand": "Deputy"
+        },
+        {
+          "offset": 123,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 128,
+          "op": "stfld",
+          "operand": "System.String SerialKillerEvent/\u003CSelectARatCop\u003Ec__AnonStoreyF1::from"
+        },
+        {
+          "offset": 133,
+          "op": "call",
+          "operand": "MessageList MessageList::get_Instance()"
+        },
+        {
+          "offset": 138,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 139,
+          "op": "ldfld",
+          "operand": "System.String SerialKillerEvent/\u003CSelectARatCop\u003Ec__AnonStoreyF1::title"
+        },
+        {
+          "offset": 144,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 145,
+          "op": "ldfld",
+          "operand": "System.String SerialKillerEvent/\u003CSelectARatCop\u003Ec__AnonStoreyF1::from"
+        },
+        {
+          "offset": 150,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 151,
+          "op": "ldftn",
+          "operand": "System.Void SerialKillerEvent/\u003CSelectARatCop\u003Ec__AnonStoreyF1::\u003C\u003Em__119()"
+        },
+        {
+          "offset": 157,
+          "op": "newobj",
+          "operand": "System.Void System.Action::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 162,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 163,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 168,
+          "op": "callvirt",
+          "operand": "System.Single GameState::get_HoursPassed()"
+        },
+        {
+          "offset": 173,
+          "op": "ldc.r4",
+          "operand": "3"
+        },
+        {
+          "offset": 178,
+          "op": "add",
+          "operand": null
+        },
+        {
+          "offset": 179,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 180,
+          "op": "callvirt",
+          "operand": "System.Void MessageList::ScheduleNewMessage(System.String,System.String,System.Action,System.Action,System.Single,System.Func\u00601\u003CSystem.Boolean\u003E)"
+        },
+        {
+          "offset": 185,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    }
+  ]
+}

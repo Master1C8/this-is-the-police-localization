@@ -1,0 +1,65 @@
+{
+  "target": "ClimaxNote::.ctor",
+  "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "matches": [
+    {
+      "type": "ClimaxEvent",
+      "method": "System.Void ClimaxEvent::UnlockNote(System.String)",
+      "hits": [
+        0
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "newobj",
+          "operand": "System.Void ClimaxNote::.ctor()"
+        },
+        {
+          "offset": 5,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 6,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 7,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 8,
+          "op": "callvirt",
+          "operand": "System.Void ClimaxNote::Initialize(System.String)"
+        },
+        {
+          "offset": 13,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 14,
+          "op": "call",
+          "operand": "System.Collections.Generic.List\u00601\u003CClimaxNote\u003E ClimaxEvent::get_Notes()"
+        },
+        {
+          "offset": 19,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 20,
+          "op": "callvirt",
+          "operand": "System.Void System.Collections.Generic.List\u00601\u003CClimaxNote\u003E::Add(!0)"
+        },
+        {
+          "offset": 25,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    }
+  ]
+}

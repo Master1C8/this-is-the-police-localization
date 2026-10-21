@@ -1,0 +1,20 @@
+{
+  "kind": "bounded-coverage-and-hash-verification-not-runtime-or-semantic-acceptance",
+  "draftSha256": "394a308c4eb4c06d8d89c6e91810f8734f1798df239c715871052f93ec2888ee",
+  "translatedOnlySha256": "39663bed3d99d11bed2f9fda245ab6adf14d8a7ecf980d339450b79987f33d7e",
+  "glossarySha256": "43624bb87654f84143e6e7db4516a96e11e200a6fb08895f1dd6a441aef01e15",
+  "events": {
+    "occurrences": 70,
+    "nonemptyTranslated": 54,
+    "exactEmptyPreserved": 16
+  },
+  "hearings": {
+    "first": 1,
+    "last": 5,
+    "nonemptyTranslated": 45
+  },
+  "allBatchHashesVerified": true,
+  "protectedContract": "Assembler passed source fields, placeholders, tags, duplicate IDs and story-colon checks for authored rows.",
+  "fullSemanticAudit": "pending",
+  "runtimeFinalWording": "not tested"
+}

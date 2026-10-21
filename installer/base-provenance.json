@@ -1,0 +1,20 @@
+{
+  "base": "/Users/antonkrutov/Desktop/StardewTranslationInstaller",
+  "head": "cb5be4e2b63c1cb16d5e7c07df019e0374fc2cbc",
+  "sourceFiles": {
+    "Sources/StardewTranslationInstaller/AppState.swift": "e617614bed9d6ba89e4d20761941aed55f045dedaf74d7cd36a4cecacd8d38ad",
+    "Sources/StardewTranslationInstaller/DependencyInstaller.swift": "8727f28cfe9f9def45e6a9995219b6f8dcf31bf48a83cb908cd3b59b9cca3399",
+    "Sources/StardewTranslationInstaller/TranslationPackage.swift": "690ad63b112c2d7a8f653a446f8810a426962920138b9e09e34b6de66a8edf1b",
+    "Sources/StardewTranslationInstaller/InstallerCore.swift": "fee8e37e03b37d5f0a19638d62f9861e9462ac2ad3614b7cbebf527704b7278f",
+    "Sources/StardewTranslationInstaller/InstallerApp.swift": "7177b82bc99043eb5a1188f199ca785f1c28246bba4e9413b40f662ca22a2ccf"
+  },
+  "adaptation": {
+    "InstallerApp.swift": "Reuse native SwiftUI flow and controls unchanged except app type name.",
+    "AppState.swift": "Retain automatic discovery/install, folder choice, retry and launch states; adapt game integration and local resource locations.",
+    "InstallerCore.swift": "Reuse owned-folder staging/backup/publish model. Unity adapter copies original app read-only, applies exact-hash BSDIFF payload in staging, publishes separate owned app. Explicit journal replaces unsafe name/mtime-based cleanup for unknown artifacts.",
+    "Dependencies": "No SMAPI/ContentPatcher required. Native locale selector1000, embedded font runtime and eight binary patches.",
+    "launch": "Launch separate patched GOG app through NSWorkspace; source game and Settings/saves untouched by installer."
+  },
+  "scope": "macOS GOG1.1.3.0 only, Russian only; no source/base changes or deployment",
+  "releaseStatus": "candidate; independent editorial and remaining runtime gates pending"
+}

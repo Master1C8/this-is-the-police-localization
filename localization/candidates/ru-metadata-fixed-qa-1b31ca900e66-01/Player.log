@@ -1,0 +1,298 @@
+Mono path[0] = '/Users/antonkrutov/Desktop/This is police/localization/candidates/ru-metadata-fixed-qa-1b31ca900e66-01/Police RU Probe.app/Contents/Resources/Data/Managed'
+Mono config path = '/Users/antonkrutov/Desktop/This is police/localization/candidates/ru-metadata-fixed-qa-1b31ca900e66-01/Police RU Probe.app/Contents/Data/Managed/etc'
+Initialize engine version: 5.4.5f1 (68943b6c8c42)
+GfxDevice: creating device client; threaded=1
+Renderer: Apple M1
+Vendor:   Apple
+Version:  4.1 Metal - 91.7
+GLES:     0
+ GL_ARB_blend_func_extended GL_ARB_draw_buffers_blend GL_ARB_draw_indirect GL_ARB_ES2_compatibility GL_ARB_explicit_attrib_location GL_ARB_gpu_shader_fp64 GL_ARB_gpu_shader5 GL_ARB_instanced_arrays GL_ARB_internalformat_query GL_ARB_occlusion_query2 GL_ARB_sample_shading GL_ARB_sampler_objects GL_ARB_separate_shader_objects GL_ARB_shader_bit_encoding GL_ARB_shader_subroutine GL_ARB_shading_language_include GL_ARB_tessellation_shader GL_ARB_texture_buffer_object_rgb32 GL_ARB_texture_cube_map_array GL_ARB_texture_gather GL_ARB_texture_query_lod GL_ARB_texture_rgb10_a2ui GL_ARB_texture_storage GL_ARB_texture_swizzle GL_ARB_timer_query GL_ARB_transform_feedback2 GL_ARB_transform_feedback3 GL_ARB_vertex_attrib_64bit GL_ARB_vertex_type_2_10_10_10_rev GL_ARB_viewport_array GL_EXT_debug_label GL_EXT_debug_marker GL_EXT_framebuffer_multisample_blit_scaled GL_EXT_texture_compression_s3tc GL_EXT_texture_filter_anisotropic GL_EXT_texture_sRGB_decode GL_APPLE_client_storage GL_APPLE_container_object_shareable GL_APPLE_fl
+ush_render GL_APPLE_rgb_422 GL_APPLE_row_bytes GL_APPLE_texture_range GL_NV_texture_barrier
+OPENGL LOG: Creating OpenGL 4.1 graphics device ; Context level  <OpenGL 4.1> ; Context handle 1670001152
+Begin MonoManager ReloadAssembly
+Platform assembly: /Users/antonkrutov/Desktop/This is police/localization/candidates/ru-metadata-fixed-qa-1b31ca900e66-01/Police RU Probe.app/Contents/Resources/Data/Managed/UnityEngine.dll (this message is harmless)
+Loading /Users/antonkrutov/Desktop/This is police/localization/candidates/ru-metadata-fixed-qa-1b31ca900e66-01/Police RU Probe.app/Contents/Resources/Data/Managed/UnityEngine.dll into Unity Child Domain
+Platform assembly: /Users/antonkrutov/Desktop/This is police/localization/candidates/ru-metadata-fixed-qa-1b31ca900e66-01/Police RU Probe.app/Contents/Resources/Data/Managed/Assembly-CSharp-firstpass.dll (this message is harmless)
+Loading /Users/antonkrutov/Desktop/This is police/localization/candidates/ru-metadata-fixed-qa-1b31ca900e66-01/Police RU Probe.app/Contents/Resources/Data/Managed/Assembly-CSharp-firstpass.dll into Unity Child Domain
+Platform assembly: /Users/antonkrutov/Desktop/This is police/localization/candidates/ru-metadata-fixed-qa-1b31ca900e66-01/Police RU Probe.app/Contents/Resources/Data/Managed/Assembly-CSharp.dll (this message is harmless)
+Loading /Users/antonkrutov/Desktop/This is police/localization/candidates/ru-metadata-fixed-qa-1b31ca900e66-01/Police RU Probe.app/Contents/Resources/Data/Managed/Assembly-CSharp.dll into Unity Child Domain
+Platform assembly: /Users/antonkrutov/Desktop/This is police/localization/candidates/ru-metadata-fixed-qa-1b31ca900e66-01/Police RU Probe.app/Contents/Resources/Data/Managed/UnityEngine.UI.dll (this message is harmless)
+Loading /Users/antonkrutov/Desktop/This is police/localization/candidates/ru-metadata-fixed-qa-1b31ca900e66-01/Police RU Probe.app/Contents/Resources/Data/Managed/UnityEngine.UI.dll into Unity Child Domain
+Platform assembly: /Users/antonkrutov/Desktop/This is police/localization/candidates/ru-metadata-fixed-qa-1b31ca900e66-01/Police RU Probe.app/Contents/Resources/Data/Managed/UnityEngine.Networking.dll (this message is harmless)
+Loading /Users/antonkrutov/Desktop/This is police/localization/candidates/ru-metadata-fixed-qa-1b31ca900e66-01/Police RU Probe.app/Contents/Resources/Data/Managed/UnityEngine.Networking.dll into Unity Child Domain
+Platform assembly: /Users/antonkrutov/Desktop/This is police/localization/candidates/ru-metadata-fixed-qa-1b31ca900e66-01/Police RU Probe.app/Contents/Resources/Data/Managed/UnityEngine.Analytics.dll (this message is harmless)
+Loading /Users/antonkrutov/Desktop/This is police/localization/candidates/ru-metadata-fixed-qa-1b31ca900e66-01/Police RU Probe.app/Contents/Resources/Data/Managed/UnityEngine.Analytics.dll into Unity Child Domain
+Platform assembly: /Users/antonkrutov/Desktop/This is police/localization/candidates/ru-metadata-fixed-qa-1b31ca900e66-01/Police RU Probe.app/Contents/Resources/Data/Managed/GalaxyCSharp.dll (this message is harmless)
+Loading /Users/antonkrutov/Desktop/This is police/localization/candidates/ru-metadata-fixed-qa-1b31ca900e66-01/Police RU Probe.app/Contents/Resources/Data/Managed/GalaxyCSharp.dll into Unity Child Domain
+Platform assembly: /Users/antonkrutov/Desktop/This is police/localization/candidates/ru-metadata-fixed-qa-1b31ca900e66-01/Police RU Probe.app/Contents/Resources/Data/Managed/Rewired_Core.dll (this message is harmless)
+Loading /Users/antonkrutov/Desktop/This is police/localization/candidates/ru-metadata-fixed-qa-1b31ca900e66-01/Police RU Probe.app/Contents/Resources/Data/Managed/Rewired_Core.dll into Unity Child Domain
+Platform assembly: /Users/antonkrutov/Desktop/This is police/localization/candidates/ru-metadata-fixed-qa-1b31ca900e66-01/Police RU Probe.app/Contents/Resources/Data/Managed/Rewired_OSX_Lib.dll (this message is harmless)
+Loading /Users/antonkrutov/Desktop/This is police/localization/candidates/ru-metadata-fixed-qa-1b31ca900e66-01/Police RU Probe.app/Contents/Resources/Data/Managed/Rewired_OSX_Lib.dll into Unity Child Domain
+- Completed reload, in  0.228 seconds
+Platform assembly: /Users/antonkrutov/Desktop/This is police/localization/candidates/ru-metadata-fixed-qa-1b31ca900e66-01/Police RU Probe.app/Contents/Resources/Data/Managed/System.Core.dll (this message is harmless)
+Platform assembly: /Users/antonkrutov/Desktop/This is police/localization/candidates/ru-metadata-fixed-qa-1b31ca900e66-01/Police RU Probe.app/Contents/Resources/Data/Managed/System.dll (this message is harmless)
+Platform assembly: /Users/antonkrutov/Desktop/This is police/localization/candidates/ru-metadata-fixed-qa-1b31ca900e66-01/Police RU Probe.app/Contents/Resources/Data/Managed/System.Xml.dll (this message is harmless)
+UnloadTime: 1.273416 ms
+Platform assembly: /Users/antonkrutov/Desktop/This is police/localization/candidates/ru-metadata-fixed-qa-1b31ca900e66-01/Police RU Probe.app/Contents/Resources/Data/Managed/VnrFontRuntime.dll (this message is harmless)
+Non platform assembly: data-0x7f9164981800 (this message is harmless)
+Fallback handler could not load library /Users/antonkrutov/Desktop/This is police/localization/candidates/ru-metadata-fixed-qa-1b31ca900e66-01/Police RU Probe.app/Contents/Frameworks/MonoEmbedRuntime/osx/data-0x7f9164981800.dylib
+Non platform assembly: data-0x7f916722d600 (this message is harmless)
+Fallback handler could not load library /Users/antonkrutov/Desktop/This is police/localization/candidates/ru-metadata-fixed-qa-1b31ca900e66-01/Police RU Probe.app/Contents/Frameworks/MonoEmbedRuntime/osx/data-0x7f916722d600.dylib
+Non platform assembly: data-0x7f9151010000 (this message is harmless)
+Fallback handler could not load library /Users/antonkrutov/Desktop/This is police/localization/candidates/ru-metadata-fixed-qa-1b31ca900e66-01/Police RU Probe.app/Contents/Frameworks/MonoEmbedRuntime/osx/data-0x7f9151010000.dylib
+Initializing GOG Galaxy...
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+Fallback handler could not load library /Users/antonkrutov/Desktop/This is police/localization/candidates/ru-metadata-fixed-qa-1b31ca900e66-01/Police RU Probe.app/Contents/Frameworks/MonoEmbedRuntime/osx/GalaxyCSharpGlue
+Fallback handler could not load library /Users/antonkrutov/Desktop/This is police/localization/candidates/ru-metadata-fixed-qa-1b31ca900e66-01/Police RU Probe.app/Contents/Frameworks/MonoEmbedRuntime/osx/GalaxyCSharpGlue
+Fallback handler could not load library /Users/antonkrutov/Desktop/This is police/localization/candidates/ru-metadata-fixed-qa-1b31ca900e66-01/Police RU Probe.app/Contents/Frameworks/MonoEmbedRuntime/osx/GalaxyCSharpGlue
+Fallback handler could not load library /Users/antonkrutov/Desktop/This is police/localization/candidates/ru-metadata-fixed-qa-1b31ca900e66-01/Police RU Probe.app/Contents/Frameworks/MonoEmbedRuntime/osx/GalaxyCSharpGlue
+Fallback handler could not load library /Users/antonkrutov/Desktop/This is police/localization/candidates/ru-metadata-fixed-qa-1b31ca900e66-01/Police RU Probe.app/Contents/Frameworks/MonoEmbedRuntime/osx/GalaxyCSharpGlue
+Error initializing GoG Galaxy: Could not retrieve GalaxyPeer library location
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+VNR_FONT locale=30 active=False cloned=0
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+Shtting down GOG Galaxy...
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+Fallback handler could not load library /Users/antonkrutov/Desktop/This is police/localization/candidates/ru-metadata-fixed-qa-1b31ca900e66-01/Police RU Probe.app/Contents/Frameworks/MonoEmbedRuntime/osx/GalaxyCSharpGlue
+Platform assembly: /Users/antonkrutov/Desktop/This is police/localization/candidates/ru-metadata-fixed-qa-1b31ca900e66-01/Police RU Probe.app/Contents/Resources/Data/Managed/PoliceProbeBridge.dll (this message is harmless)
+Trying to load settings...
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+reading from file: /Users/antonkrutov/Library/Application Support/VNRevivalQA/PoliceRUProbe20261022MetadataFixedQA01/Settings.xml
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+Error while loading the settings: Success
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+Loaded Settings from file. Language: RussianVNRevival
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+VNR_FONT created=Roboto-Bold SDF
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+VNR_FONT created=Roboto-Black SDF
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+VNR_FONT created=Roboto-Regular SDF
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+VNR_FONT created=Roboto-Thin SDF
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+VNR_FONT locale=1000 active=True cloned=4
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+POLICE_PROBE_BRIDGE PASS fc7f3feedc0f4b27bf0f5cd4a9d65f6c|snapshot
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+POLICE_PROBE_BRIDGE PASS 6ceae40a761b4d249111572f405036c2|startup:skip
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+Unloading 6 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 3.384958 ms
+Couldn't load save file
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+
+Unloading 1833 unused Assets to reduce memory usage. Loaded Objects now: 6577.
+Total: 29.773708 ms (FindLiveObjects: 0.323959 ms CreateObjectMapping: 0.211834 ms MarkObjects: 27.897249 ms  DeleteObjects: 1.340542 ms)
+
+VNR_FONT locale=1000 active=True cloned=4
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+POLICE_PROBE_BRIDGE PASS acfed494148648b7bf6b8a1cb600c6ea|snapshot
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+VNR_FONT locale=10 active=False cloned=4
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+VNR_FONT locale=15 active=False cloned=4
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+VNR_FONT locale=30 active=False cloned=4
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+VNR_FONT locale=14 active=False cloned=4
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+VNR_FONT locale=28 active=False cloned=4
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+VNR_FONT locale=34 active=False cloned=4
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+VNR_FONT locale=6 active=False cloned=4
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+VNR_FONT locale=22 active=False cloned=4
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+VNR_FONT locale=1000 active=True cloned=4
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+VNR_FONT locale=1000 active=True cloned=4
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+POLICE_PROBE_BRIDGE PASS d6457100b9524980b245d8f2741f59d9|extensions:contracts
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+VNR_FONT locale=10 active=False cloned=4
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+VNR_FONT locale=1000 active=True cloned=4
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+VNR_FONT locale=10 active=False cloned=4
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+VNR_FONT locale=1000 active=True cloned=4
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+VNR_FONT locale=10 active=False cloned=4
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+VNR_FONT locale=1000 active=True cloned=4
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+VNR_FONT locale=10 active=False cloned=4
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+VNR_FONT locale=15 active=False cloned=4
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+VNR_FONT locale=30 active=False cloned=4
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+VNR_FONT locale=14 active=False cloned=4
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+VNR_FONT locale=28 active=False cloned=4
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+VNR_FONT locale=34 active=False cloned=4
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+VNR_FONT locale=6 active=False cloned=4
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+VNR_FONT locale=22 active=False cloned=4
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+VNR_FONT locale=1000 active=True cloned=4
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+POLICE_PROBE_BRIDGE PASS 53627a041e2a400f907dbeb104a71b38|font-runtime:contracts
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+New game
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+POLICE_PROBE_BRIDGE PASS b2f2a67a44de4311b7d4a2a59398bee5|special:map
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+Unloading 7 Unused Serialized files (Serialized files now loaded: 0)
+Shader 'Custom/ShadowProjector': fallback shader 'Projector/Light' not found
+UnloadTime: 14.323417 ms
+startTime: 0,1578947
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+
+Unloading 164 unused Assets to reduce memory usage. Loaded Objects now: 7652.
+Total: 23.628250 ms (FindLiveObjects: 0.311084 ms CreateObjectMapping: 0.099875 ms MarkObjects: 22.996334 ms  DeleteObjects: 0.220834 ms)
+
+>>>>>>>>>>> Starting the day!
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+POLICE_PROBE_BRIDGE PASS 6702a16abfaa4c25bc3ab20573ee9f3b|special:resource-state
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+POLICE_PROBE_BRIDGE PASS 6241b437b7c94e5d976ec777c3cea565|special:church:CHURCH0002
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+POLICE_PROBE_BRIDGE PASS bff08822e23b433483653cdab6b91ec9|special:church-state
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+POLICE_PROBE_BRIDGE PASS 268bf4d4859943658cb8ed3975fae0a6|capture:native:ru-03-church-0002.png
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+POLICE_PROBE_BRIDGE PASS c00d46821fa44e48817c1514eed6cd2e|special:church:CHURCH0004
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+POLICE_PROBE_BRIDGE PASS c8f5e443bf8349e0871f68c252bf8b53|special:church-state
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+POLICE_PROBE_BRIDGE PASS 326bef40bd6d46b7933e91edd0b7bf78|capture:native:ru-04-church-0004.png
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+POLICE_PROBE_BRIDGE PASS d852d24e17a34ddaa377cca68645e0b1|special:church:CHURCH0005
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+POLICE_PROBE_BRIDGE PASS 35e7626d176945939a7c85232fc9b1b7|special:church-state
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+
+POLICE_PROBE_BRIDGE PASS 7bc2341a595548bcb5aba1f2286060b5|capture:native:ru-05-church-0005.png
+ 
+(Filename: /Users/builduser/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 42)
+

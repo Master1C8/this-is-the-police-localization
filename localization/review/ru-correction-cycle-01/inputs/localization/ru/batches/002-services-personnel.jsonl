@@ -1,0 +1,249 @@
+{"uid": "TextDatabase/00786", "ordinal": 786, "id": "GangMemberFirstArrestMessage", "source": "{0} turned out to be a member of a gang known as {1}. He could help you to take down the gang if you make him an informant.", "target": "Выяснилось, что {0} входит в банду «{1}». Сделайте его информатором, и он поможет вам разгромить банду.", "protectedTokens": ["{0}", "{1}"]}
+{"uid": "TextDatabase/00787", "ordinal": 787, "id": "GangMemberInvestigateButton", "source": "Start to Investigate", "target": "Начать расследование", "protectedTokens": []}
+{"uid": "TextDatabase/00788", "ordinal": 788, "id": "GangMemberArrestButton", "source": "Arrest (Bonus {0})", "target": "Арестовать (награда: {0})", "protectedTokens": ["{0}"]}
+{"uid": "TextDatabase/00789", "ordinal": 789, "id": "EliminateTheGangButton", "source": "Eliminate the Gang", "target": "Разгромить банду", "protectedTokens": []}
+{"uid": "TextDatabase/00790", "ordinal": 790, "id": "GangFailedMessageText", "source": "Investigation failed", "target": "Расследование провалено", "protectedTokens": []}
+{"uid": "TextDatabase/00791", "ordinal": 791, "id": "GangMemberArrestRewardMessage", "source": "You got a reward for arresting {0}!", "target": "Вы получили награду за арест! Задержанный: {0}.", "protectedTokens": ["{0}"]}
+{"uid": "TextDatabase/00792", "ordinal": 792, "id": "GangInvestigationFailMessage", "source": "Investigation failed", "target": "Расследование провалено", "protectedTokens": []}
+{"uid": "TextDatabase/00793", "ordinal": 793, "id": "LootFound", "source": "Loot Found:", "target": "Найдены ценности:", "protectedTokens": []}
+{"uid": "TextDatabase/00794", "ordinal": 794, "id": "LootFoundMessage", "source": "Officers found {0} at the crime scene. What do you want them to do with it?", "target": "Полицейские нашли на месте преступления: {0}. Что прикажете с этим сделать?", "protectedTokens": ["{0}"]}
+{"uid": "TextDatabase/00795", "ordinal": 795, "id": "LootSoldMessage", "source": "Your friends sent you your share from the sale of {0}.", "target": "Друзья отправили вам долю от продажи. Проданный товар: {0}.", "protectedTokens": ["{0}"]}
+{"uid": "TextDatabase/00796", "ordinal": 796, "id": "LootShareButton", "source": "Share {0}% with your staff", "target": "Отдать сотрудникам {0}%", "protectedTokens": ["{0}"]}
+{"uid": "TextDatabase/00797", "ordinal": 797, "id": "LootSoldMessageTitle", "source": "Mafia", "target": "Мафия", "protectedTokens": []}
+{"uid": "TextDatabase/00798", "ordinal": 798, "id": "LootSoldMessageText", "source": "Your Share", "target": "Ваша доля", "protectedTokens": []}
+{"uid": "TextDatabase/00799", "ordinal": 799, "id": "Mafia", "source": "Mafia", "target": "Мафия", "protectedTokens": []}
+{"uid": "TextDatabase/00800", "ordinal": 800, "id": "OldMafiaFamilyName", "source": "The Sands", "target": "Сэнды", "protectedTokens": []}
+{"uid": "TextDatabase/00801", "ordinal": 801, "id": "OldMafiaFamilyNameShort", "source": "Sands", "target": "Сэнды", "protectedTokens": []}
+{"uid": "TextDatabase/00802", "ordinal": 802, "id": "OldMafiaBossName", "source": "Christopher G. Sand", "target": "Кристофер Джи Сэнд", "protectedTokens": []}
+{"uid": "TextDatabase/00803", "ordinal": 803, "id": "NewMafiaFamilyName", "source": "The Vargas", "target": "Варги", "protectedTokens": []}
+{"uid": "TextDatabase/00804", "ordinal": 804, "id": "NewMafiaFamilyNameShort", "source": "Vargas", "target": "Варги", "protectedTokens": []}
+{"uid": "TextDatabase/00805", "ordinal": 805, "id": "NewMafiaBossName", "source": "Vicus Varga", "target": "Викус Варга", "protectedTokens": []}
+{"uid": "TextDatabase/00806", "ordinal": 806, "id": "MafiaAssignmentTitle", "source": "Mafia Assignment", "target": "Задание мафии", "protectedTokens": []}
+{"uid": "TextDatabase/00807", "ordinal": 807, "id": "MafiaAssignmentMessageTitle", "source": "Mafia Assignment", "target": "Задание мафии", "protectedTokens": []}
+{"uid": "TextDatabase/00808", "ordinal": 808, "id": "MafiaCrimeAssignmentText", "source": "Jack, we have something going down today at {0} at {1}. We wouldn't want any policemen crashing the party. I think {2} should be enough for such a request.", "target": "Джек, сегодня в {1} у нас кое-что намечается. Место: {0}. Не хотелось бы, чтобы копы испортили нам праздник. Думаю, {2} — вполне достаточно за такую просьбу.", "protectedTokens": ["{0}", "{1}", "{2}"]}
+{"uid": "TextDatabase/00809", "ordinal": 809, "id": "MafiaInvestigationAssignmentText", "source": "Jack, you got into our business when you opened an investigation regarding {0}. It would be better for both of us if the whole thing is settled by {2}. Hopefully {1} will cover your expenses.", "target": "Джек, ты залез в наши дела, начав расследование «{0}». Для нас обоих будет лучше, если к {2} этот вопрос закроется. Надеюсь, {1} покроет твои расходы.", "protectedTokens": ["{0}", "{2}", "{1}"]}
+{"uid": "TextDatabase/00810", "ordinal": 810, "id": "MafiaAssignmentRewardTitle", "source": "For your troubles", "target": "За хлопоты", "protectedTokens": []}
+{"uid": "TextDatabase/00811", "ordinal": 811, "id": "MafiaAssignmentRewardMessage", "source": "Thank you for doing as we asked. Here's the amount we agreed on.", "target": "Спасибо, что выполнили нашу просьбу. Вот оговорённая сумма.", "protectedTokens": []}
+{"uid": "TextDatabase/00812", "ordinal": 812, "id": "MafiaAssignmentFailedMessageTitle", "source": "Disappointed", "target": "Разочарование", "protectedTokens": []}
+{"uid": "TextDatabase/00813", "ordinal": 813, "id": "MafiaAssignmentFailedTitle", "source": "Matter of Friendship", "target": "Вопрос дружбы", "protectedTokens": []}
+{"uid": "TextDatabase/00814", "ordinal": 814, "id": "MafiaCrimeAssignmentFailedText", "source": "Jack, we don't know why you did it, but we hope you had a good reason. Don't forget who your friends are. We don't want any more trouble.", "target": "Джек, мы не знаем, зачем ты это сделал, но надеемся, что причина была веская. Не забывай, кто твои друзья. Больше неприятностей нам не нужно.", "protectedTokens": []}
+{"uid": "TextDatabase/00815", "ordinal": 815, "id": "MafiaInvestigationAssignmentFailedText", "source": "Jack, I thought we had an understanding, but your lack of respect is making me think otherwise. Remember, we don't treat our enemies with kid gloves. Don't make this mistake again.", "target": "Джек, я думал, мы договорились, но твоё неуважение заставляет меня в этом сомневаться. Помни: с врагами мы не церемонимся. Не повторяй этой ошибки.", "protectedTokens": []}
+{"uid": "TextDatabase/00816", "ordinal": 816, "id": "MafiaAssignmentSuccessMessageTitle", "source": "Thank you", "target": "Спасибо", "protectedTokens": []}
+{"uid": "TextDatabase/00817", "ordinal": 817, "id": "MafiaTrapBoughtMessage", "source": "Tomorrow at {0}", "target": "Завтра в {0}", "protectedTokens": ["{0}"]}
+{"uid": "TextDatabase/00818", "ordinal": 818, "id": "MafiaDissatisfiedMessage", "source": "Scarecrow", "target": "Пугало", "protectedTokens": []}
+{"uid": "TextDatabase/00819", "ordinal": 819, "id": "MafiaDissatisfiedTitle", "source": "Something Strange", "target": "Кое-что странное", "protectedTokens": []}
+{"uid": "TextDatabase/00820", "ordinal": 820, "id": "MafiaDissatisfiedText", "source": "Leaving work, Jack caught sight of a scarecrow with a dagger through its eye. The handle is engraved with the letter S.", "target": "Уходя с работы, Джек заметил пугало с кинжалом в глазу. На рукояти выгравирована буква S.", "protectedTokens": []}
+{"uid": "TextDatabase/00821", "ordinal": 821, "id": "MafiaSendCopAssignmentTitle", "source": "{0} Need Help", "target": "{0} просят о помощи", "protectedTokens": ["{0}"]}
+{"uid": "TextDatabase/00822", "ordinal": 822, "id": "MafiaServicesWindowTitle", "source": "{0} Services", "target": "Услуги: {0}", "protectedTokens": ["{0}"]}
+{"uid": "TextDatabase/00823", "ordinal": 823, "id": "MafiaCrimeTrapTitle", "source": "Crime Trap", "target": "Ловушка на вызове", "protectedTokens": []}
+{"uid": "TextDatabase/00824", "ordinal": 824, "id": "MafiaCrimeTrapDescription", "source": "The Mafia will falsify a special Crime in Progress report, and all the officers who arrive at the scene will be killed (up to 3 cops).", "target": "Мафия подстроит вызов о совершающемся преступлении. Все прибывшие полицейские погибнут (до 3 полицейских).", "protectedTokens": []}
+{"uid": "TextDatabase/00825", "ordinal": 825, "id": "MafiaInvestigationTrapTitle", "source": "Investigation Trap", "target": "Ловушка при расследовании", "protectedTokens": []}
+{"uid": "TextDatabase/00826", "ordinal": 826, "id": "MafiaInvestigationTrapDescription", "source": "The Mafia will falsify a special investigation and the detective who arrives at the scene will be killed (only 1 detective).", "target": "Мафия подстроит расследование. Прибывший на место детектив погибнет (только 1 детектив).", "protectedTokens": []}
+{"uid": "TextDatabase/00827", "ordinal": 827, "id": "MafiaThreatenTitle", "source": "Threaten", "target": "Запугать", "protectedTokens": []}
+{"uid": "TextDatabase/00828", "ordinal": 828, "id": "MafiaThreatenDescription", "source": "The Mafia will intimidate members of the committee before the hearing at the Prosecutor's Office.", "target": "Мафия запугает членов комиссии перед слушанием в прокуратуре.", "protectedTokens": []}
+{"uid": "TextDatabase/00829", "ordinal": 829, "id": "MafiaCrimeTrapTitle1", "source": "Crime Trap", "target": "Ловушка на вызове", "protectedTokens": []}
+{"uid": "TextDatabase/00830", "ordinal": 830, "id": "MafiaCrimeTrapDescription1", "source": "Something suspicious is going on near the forest.", "target": "Возле леса происходит что-то подозрительное.", "protectedTokens": []}
+{"uid": "TextDatabase/00831", "ordinal": 831, "id": "MafiaCrimeTrapTitle2", "source": "Crime Trap", "target": "Ловушка на вызове", "protectedTokens": []}
+{"uid": "TextDatabase/00832", "ordinal": 832, "id": "MafiaCrimeTrapDescription2", "source": "Something suspicious is going on near the forest.", "target": "Возле леса происходит что-то подозрительное.", "protectedTokens": []}
+{"uid": "TextDatabase/00833", "ordinal": 833, "id": "MafiaCrimeTrapTitle3", "source": "Crime Trap", "target": "Ловушка на вызове", "protectedTokens": []}
+{"uid": "TextDatabase/00834", "ordinal": 834, "id": "MafiaCrimeTrapDescription3", "source": "Something suspicious is going on near the forest.", "target": "Возле леса происходит что-то подозрительное.", "protectedTokens": []}
+{"uid": "TextDatabase/00835", "ordinal": 835, "id": "MafiaInvestigationTrapTitle1", "source": "Investigation Trap", "target": "Ловушка при расследовании", "protectedTokens": []}
+{"uid": "TextDatabase/00836", "ordinal": 836, "id": "MafiaInvestigationTrapDescription1", "source": "We just got an anonymous call on a bad connection. Sounded like someone found a corpse near the forest.", "target": "Только что поступил анонимный звонок. Связь была плохая, но, кажется, кто-то нашёл труп возле леса.", "protectedTokens": []}
+{"uid": "TextDatabase/00837", "ordinal": 837, "id": "MafiaInvestigationTrapTitle2", "source": "Investigation Trap", "target": "Ловушка при расследовании", "protectedTokens": []}
+{"uid": "TextDatabase/00838", "ordinal": 838, "id": "MafiaInvestigationTrapDescription2", "source": "We just got an anonymous call on a bad connection. Sounded like someone found a corpse near the forest.", "target": "Только что поступил анонимный звонок. Связь была плохая, но, кажется, кто-то нашёл труп возле леса.", "protectedTokens": []}
+{"uid": "TextDatabase/00839", "ordinal": 839, "id": "MafiaInvestigationTrapTitle3", "source": "Investigation Trap", "target": "Ловушка при расследовании", "protectedTokens": []}
+{"uid": "TextDatabase/00840", "ordinal": 840, "id": "MafiaInvestigationTrapDescription3", "source": "We just got an anonymous call on a bad connection. Sounded like someone found a corpse near the forest.", "target": "Только что поступил анонимный звонок. Связь была плохая, но, кажется, кто-то нашёл труп возле леса.", "protectedTokens": []}
+{"uid": "TextDatabase/00841", "ordinal": 841, "id": "ProsecutorOffice", "source": "Prosecutor's Office", "target": "Прокуратура", "protectedTokens": []}
+{"uid": "TextDatabase/00842", "ordinal": 842, "id": "SpecialEventNotSendCopsMessage", "source": "Are you sure you don't want to send any officers?", "target": "Точно не хотите отправить ни одного полицейского?", "protectedTokens": []}
+{"uid": "TextDatabase/00843", "ordinal": 843, "id": "SpecialEventOrderFrom", "source": "City Hall", "target": "Мэрия", "protectedTokens": []}
+{"uid": "TextDatabase/00844", "ordinal": 844, "id": "SpecialEventDisobeyFrom", "source": "The Mayor Himself", "target": "Лично мэр", "protectedTokens": []}
+{"uid": "TextDatabase/00845", "ordinal": 845, "id": "SpecialEventDisobeyMessage", "source": "Jack, you swore an oath to serve the city. If you can't keep your promises, we won't keep ours.", "target": "Джек, вы давали присягу служить городу. Если вы не держите своих обещаний, мы не станем держать свои.", "protectedTokens": []}
+{"uid": "TextDatabase/00846", "ordinal": 846, "id": "SpecialEventHearingDate", "source": "Hearing: {0}", "target": "Слушание: {0}", "protectedTokens": ["{0}"]}
+{"uid": "TextDatabase/00847", "ordinal": 847, "id": "SpecialEventHearingReminderMessage", "source": "Don't forget to prepare for the upcoming meeting with the prosecutors.", "target": "Не забудьте подготовиться к предстоящей встрече с прокурорами.", "protectedTokens": []}
+{"uid": "TextDatabase/00848", "ordinal": 848, "id": "SpecialEventHearingReminderDate", "source": "Hearing: {0} ({1} days left)", "target": "Слушание: {0} (осталось дней: {1})", "protectedTokens": ["{0}", "{1}"]}
+{"uid": "TextDatabase/00849", "ordinal": 849, "id": "SpecialEventTotemTitle", "source": "Evidence against {0}", "target": "Компромат: {0}", "protectedTokens": ["{0}"]}
+{"uid": "TextDatabase/00850", "ordinal": 850, "id": "SpecialEventTotemConfirmMessage", "source": "Do you really want to buy this? ({0})", "target": "Вы действительно хотите это купить? ({0})", "protectedTokens": ["{0}"]}
+{"uid": "TextDatabase/00851", "ordinal": 851, "id": "HearingBlameOfficerAnswer", "source": "Blame {0}", "target": "Обвинить: {0}", "protectedTokens": ["{0}"]}
+{"uid": "TextDatabase/00852", "ordinal": 852, "id": "SpecialEventOfficerUnderInvestigationMessageTitle", "source": "Criminal Case", "target": "Уголовное дело", "protectedTokens": []}
+{"uid": "TextDatabase/00853", "ordinal": 853, "id": "SpecialEventOfficerUnderInvestigationMessage", "source": "<b>{0}</b> is under investigation and cannot continue to serve the department.", "target": "<b>{0}</b>: ведётся следствие, продолжать службу в полиции нельзя.", "protectedTokens": ["<b>", "{0}", "</b>"]}
+{"uid": "TextDatabase/00854", "ordinal": 854, "id": "DispatchRequirementOfficer", "source": "You have to send {0} officers", "target": "Необходимо направить полицейских ({0})", "protectedTokens": ["{0}"]}
+{"uid": "TextDatabase/00855", "ordinal": 855, "id": "DispatchRequirementSwat", "source": "SWAT", "target": "спецназ", "protectedTokens": []}
+{"uid": "TextDatabase/00856", "ordinal": 856, "id": "DispatchRequirementPaddyWagon", "source": "paddy wagon", "target": "автозак", "protectedTokens": []}
+{"uid": "TextDatabase/00857", "ordinal": 857, "id": "DispatchRequirementArrestLeadDetective", "source": "the lead investigator", "target": "ведущего детектива", "protectedTokens": []}
+{"uid": "TextDatabase/00858", "ordinal": 858, "id": "DispatchRequirementAnd", "source": "and", "target": "и", "protectedTokens": []}
+{"uid": "TextDatabase/00859", "ordinal": 859, "id": "SnitchMessageFrom", "source": "Snitch", "target": "Стукач", "protectedTokens": []}
+{"uid": "TextDatabase/00860", "ordinal": 860, "id": "SnitchMessageTitle", "source": "Snitch", "target": "Стукач", "protectedTokens": []}
+{"uid": "TextDatabase/00861", "ordinal": 861, "id": "SnitchPayDayMessageShort", "source": "Paid", "target": "Оплачено", "protectedTokens": []}
+{"uid": "TextDatabase/00862", "ordinal": 862, "id": "SnitchPayDayMessage", "source": "You paid your snitch his weekly fee <b>({0})</b>", "target": "Вы выплатили стукачу недельное вознаграждение <b>({0})</b>", "protectedTokens": ["<b>", "{0}", "</b>"]}
+{"uid": "TextDatabase/00863", "ordinal": 863, "id": "SnitchNotPaidMessageShort", "source": "No deal", "target": "Сделка расторгнута", "protectedTokens": []}
+{"uid": "TextDatabase/00864", "ordinal": 864, "id": "SnitchNotPaidMessage", "source": "You don't have enough money to pay your snitch. The deal is over.", "target": "У вас не хватает денег, чтобы заплатить стукачу. Сделка расторгнута.", "protectedTokens": []}
+{"uid": "TextDatabase/00865", "ordinal": 865, "id": "SnitchStaffWarningMessageShort", "source": "Warning", "target": "Предупреждение", "protectedTokens": []}
+{"uid": "TextDatabase/00866", "ordinal": 866, "id": "SnitchStaffWarningMessage", "source": "I'm pretty sure your staff is preparing a plot against you.", "target": "Я почти уверен, что ваши сотрудники готовят против вас заговор.", "protectedTokens": []}
+{"uid": "TextDatabase/00867", "ordinal": 867, "id": "SnitchKilledMessageShort", "source": "Killed", "target": "Убит", "protectedTokens": []}
+{"uid": "TextDatabase/00868", "ordinal": 868, "id": "SnitchKilledMessage", "source": "The mutilated body of <b>{0}</b> was found in a sewer. It seems the homicide was carried out by several men – who were strikingly cruel and inventive.", "target": "В канализации найдено изуродованное тело. Жертва: <b>{0}</b>. Похоже, убийц было несколько — и жестокостью и изобретательностью они отличались необычайной.", "protectedTokens": ["<b>", "{0}", "</b>"]}
+{"uid": "TextDatabase/00869", "ordinal": 869, "id": "SideQuestReportMessage", "source": "Report", "target": "Отчёт", "protectedTokens": []}
+{"uid": "TextDatabase/00870", "ordinal": 870, "id": "SideQuestMoneyTitle", "source": "Thank you", "target": "Спасибо", "protectedTokens": []}
+{"uid": "TextDatabase/00871", "ordinal": 871, "id": "SideQuestMoneyMessage", "source": "Thanks for your help, Mr. Boyd", "target": "Спасибо за помощь, мистер Бойд", "protectedTokens": []}
+{"uid": "TextDatabase/00872", "ordinal": 872, "id": "Deputy", "source": "Deputy", "target": "Заместитель", "protectedTokens": []}
+{"uid": "TextDatabase/00873", "ordinal": 873, "id": "PoliceAcademyTitle", "source": "Police Academy", "target": "Полицейская академия", "protectedTokens": []}
+{"uid": "TextDatabase/00874", "ordinal": 874, "id": "PoliceAcademyDescription", "source": "Send your staff for training.", "target": "Отправить сотрудников на обучение.", "protectedTokens": []}
+{"uid": "TextDatabase/00875", "ordinal": 875, "id": "PoliceAcademyHint", "source": "Select the employee you want to send for training", "target": "Выберите сотрудника для отправки на обучение", "protectedTokens": []}
+{"uid": "TextDatabase/00876", "ordinal": 876, "id": "PoliceAcademySuccessMessage", "source": "<b>{0}</b> was able to brilliantly pass all their exams. They've earned a boost.", "target": "Все экзамены сданы блестяще! <b>{0}</b> получает улучшение характеристик.", "protectedTokens": ["<b>", "{0}", "</b>"]}
+{"uid": "TextDatabase/00877", "ordinal": 877, "id": "PoliceAcademyFailureMessage", "source": "<b>{0}</b> flunked all their exams and brought dishonor to the badge.", "target": "<b>{0}</b>: все экзамены провалены. Позор для полиции.", "protectedTokens": ["<b>", "{0}", "</b>"]}
+{"uid": "TextDatabase/00878", "ordinal": 878, "id": "BarbecueTitle", "source": "BBQ", "target": "Барбекю", "protectedTokens": []}
+{"uid": "TextDatabase/00879", "ordinal": 879, "id": "BarbecueDescription", "source": "Send employees to an informal outdoor party.", "target": "Отправить сотрудников на неформальную вечеринку на природе.", "protectedTokens": []}
+{"uid": "TextDatabase/00880", "ordinal": 880, "id": "BarbecueHint", "source": "Select the employees you'd like to send to the barbecue", "target": "Выберите сотрудников, которых хотите отправить на барбекю", "protectedTokens": []}
+{"uid": "TextDatabase/00881", "ordinal": 881, "id": "HireSnitchTitle", "source": "Hire a Snitch", "target": "Нанять стукача", "protectedTokens": []}
+{"uid": "TextDatabase/00882", "ordinal": 882, "id": "HireSnitchDescription", "source": "Hire a snitch. Pay an employee to gather important information for you.", "target": "Нанять стукача. Платите сотруднику за сбор важной для вас информации.", "protectedTokens": []}
+{"uid": "TextDatabase/00883", "ordinal": 883, "id": "HireSnitchHint", "source": "Select the employee you wish to hire as a snitch", "target": "Выберите сотрудника, которого хотите нанять стукачом", "protectedTokens": []}
+{"uid": "TextDatabase/00884", "ordinal": 884, "id": "BuyNamesTitle", "source": "Buy names", "target": "Купить имена", "protectedTokens": []}
+{"uid": "TextDatabase/00885", "ordinal": 885, "id": "BuyNamesDescription", "source": "Find out which of your employees plans to testify against you.", "target": "Узнать, кто из сотрудников собирается свидетельствовать против вас.", "protectedTokens": []}
+{"uid": "TextDatabase/00886", "ordinal": 886, "id": "BuySilenceTitle", "source": "Buy silence", "target": "Купить молчание", "protectedTokens": []}
+{"uid": "TextDatabase/00887", "ordinal": 887, "id": "BuySilenceDescription", "source": "Convince your employees not to testify against you.", "target": "Убедить сотрудников не свидетельствовать против вас.", "protectedTokens": []}
+{"uid": "TextDatabase/00888", "ordinal": 888, "id": "BuyConfirmationMessage", "source": "Are you sure you want to buy this? ({0})", "target": "Вы действительно хотите это купить? ({0})", "protectedTokens": ["{0}"]}
+{"uid": "TextDatabase/00889", "ordinal": 889, "id": "DeputyBuyNamesMessage", "source": "I'll get back to you as soon as I have the names.", "target": "Как только узнаю имена, сразу сообщу.", "protectedTokens": []}
+{"uid": "TextDatabase/00890", "ordinal": 890, "id": "DeputyBuySilenceMessage", "source": "Your staff agreed to keep their mouths shut.", "target": "Ваши сотрудники согласились держать рот на замке.", "protectedTokens": []}
+{"uid": "TextDatabase/00891", "ordinal": 891, "id": "WitnessNamesTitle", "source": "Traitors", "target": "Предатели", "protectedTokens": []}
+{"uid": "TextDatabase/00892", "ordinal": 892, "id": "WitnessNamesMessage", "source": "The initiators of the complaint are:", "target": "Инициаторы жалобы:", "protectedTokens": []}
+{"uid": "TextDatabase/00893", "ordinal": 893, "id": "UnionComplaintTitle", "source": "Formal complaint", "target": "Официальная жалоба", "protectedTokens": []}
+{"uid": "TextDatabase/00894", "ordinal": 894, "id": "UnionComplaintMessage1", "source": "Please be informed that your employees have filed a formal complaint against you. We are gathering information and familiarizing ourselves with the circumstances of the case.", "target": "Уведомляем вас, что ваши сотрудники подали на вас официальную жалобу. Мы собираем информацию и выясняем обстоятельства дела.", "protectedTokens": []}
+{"uid": "TextDatabase/00895", "ordinal": 895, "id": "UnionComplaintMessage2", "source": "Please be informed that the employee complaint against you has been passed along to the prosecutor for further investigation.", "target": "Уведомляем вас, что жалоба сотрудников на вас передана в прокуратуру для дальнейшего расследования.", "protectedTokens": []}
+{"uid": "TextDatabase/00896", "ordinal": 896, "id": "UnionComplaintMessage3", "source": "Please be informed that we are calling in two of the employees who initiated the complaint against you, for official interviews.\n\nDate of interrogation: <b>{0}</b>", "target": "Уведомляем вас, что два сотрудника, выступивших инициаторами жалобы на вас, вызваны на официальный допрос.\n\nДата допроса: <b>{0}</b>", "protectedTokens": ["<b>", "{0}", "</b>"]}
+{"uid": "TextDatabase/00897", "ordinal": 897, "id": "UnionComplaintSnitchMessage", "source": "Your snitch claims that these employees are", "target": "По словам вашего стукача, это следующие сотрудники:", "protectedTokens": []}
+{"uid": "TextDatabase/00898", "ordinal": 898, "id": "UnionComplaintResultMessage1", "source": "You have been found guilty of abusing your powers. The city requires that your salary be reduced by {0}%.", "target": "Вы признаны виновным в злоупотреблении полномочиями. По требованию города ваша зарплата будет снижена на {0}%.", "protectedTokens": ["{0}"]}
+{"uid": "TextDatabase/00899", "ordinal": 899, "id": "UnionComplaintResultMessage2", "source": "You have been found guilty of a serious abuse of power. The city requires that your salary be reduced by {0}%. Further, we have reason to believe that overstaffing in the police department is contributing to the increased number of service violations, so the number of employees under your command will be cut by 50%.", "target": "Вы признаны виновным в серьёзном злоупотреблении полномочиями. По требованию города ваша зарплата будет снижена на {0}%. Кроме того, у нас есть основания полагать, что раздутый штат полиции способствует росту числа служебных нарушений. Поэтому число ваших подчинённых сократят на 50%.", "protectedTokens": ["{0}"]}
+{"uid": "TextDatabase/00900", "ordinal": 900, "id": "ArrestMessageTitle", "source": "Strange Visitors", "target": "Странные посетители", "protectedTokens": []}
+{"uid": "TextDatabase/00901", "ordinal": 901, "id": "ArrestMessageText", "source": "Mr. Boyd, some gentlemen are asking that you exit the office. They appear to be armed.", "target": "Мистер Бойд, какие-то господа просят вас выйти из кабинета. Кажется, они вооружены.", "protectedTokens": []}
+{"uid": "TextDatabase/00902", "ordinal": 902, "id": "Secretary", "source": "Emma", "target": "Эмма", "protectedTokens": []}
+{"uid": "TextDatabase/00903", "ordinal": 903, "id": "GameOver", "source": "Game Over", "target": "Игра окончена", "protectedTokens": []}
+{"uid": "TextDatabase/00904", "ordinal": 904, "id": "ToBeContinued", "source": "To Be Continued", "target": "Продолжение следует", "protectedTokens": []}
+{"uid": "TextDatabase/00905", "ordinal": 905, "id": "GameOverJailMessage", "source": "You're in jail.", "target": "Вы в тюрьме.", "protectedTokens": []}
+{"uid": "TextDatabase/00906", "ordinal": 906, "id": "GameOverDeathMessage", "source": "Jack is dead", "target": "Джек погиб", "protectedTokens": []}
+{"uid": "TextDatabase/00907", "ordinal": 907, "id": "Investigations", "source": "Investigations", "target": "Расследования", "protectedTokens": []}
+{"uid": "TextDatabase/00908", "ordinal": 908, "id": "Cases", "source": "CASES", "target": "ДЕЛА", "protectedTokens": []}
+{"uid": "TextDatabase/00909", "ordinal": 909, "id": "NoCases", "source": "No open investigations", "target": "Нет открытых расследований", "protectedTokens": []}
+{"uid": "TextDatabase/00910", "ordinal": 910, "id": "NoArchivedCases", "source": "No archived cases", "target": "Нет дел в архиве", "protectedTokens": []}
+{"uid": "TextDatabase/00911", "ordinal": 911, "id": "Gangs", "source": "GANGS", "target": "БАНДЫ", "protectedTokens": []}
+{"uid": "TextDatabase/00912", "ordinal": 912, "id": "NoGangs", "source": "No active gang investigations", "target": "Нет активных расследований банд", "protectedTokens": []}
+{"uid": "TextDatabase/00913", "ordinal": 913, "id": "GangInterrogate", "source": "Interrogate", "target": "Допросить", "protectedTokens": []}
+{"uid": "TextDatabase/00914", "ordinal": 914, "id": "GangStartToInvestigate", "source": "START TO INVESTIGATE", "target": "НАЧАТЬ РАССЛЕДОВАНИЕ", "protectedTokens": []}
+{"uid": "TextDatabase/00915", "ordinal": 915, "id": "GangEliminate", "source": "ELIMINATE THE GANG", "target": "РАЗГРОМИТЬ БАНДУ", "protectedTokens": []}
+{"uid": "TextDatabase/00916", "ordinal": 916, "id": "Archive", "source": "ARCHIVE", "target": "АРХИВ", "protectedTokens": []}
+{"uid": "TextDatabase/00917", "ordinal": 917, "id": "PoliceStation", "source": "Police Station", "target": "Полицейский участок", "protectedTokens": []}
+{"uid": "TextDatabase/00918", "ordinal": 918, "id": "LabourMarket", "source": "LABOR MARKET", "target": "РЫНОК ТРУДА", "protectedTokens": []}
+{"uid": "TextDatabase/00919", "ordinal": 919, "id": "Personnel", "source": "PERSONNEL", "target": "ПЕРСОНАЛ", "protectedTokens": []}
+{"uid": "TextDatabase/00920", "ordinal": 920, "id": "Backlog", "source": "BACKLOG", "target": "ЖУРНАЛ", "protectedTokens": []}
+{"uid": "TextDatabase/00921", "ordinal": 921, "id": "Services", "source": "Services", "target": "Услуги", "protectedTokens": []}
+{"uid": "TextDatabase/00922", "ordinal": 922, "id": "Statistics", "source": "Statistics", "target": "Статистика", "protectedTokens": []}
+{"uid": "TextDatabase/00923", "ordinal": 923, "id": "Date", "source": "Date:", "target": "Дата:", "protectedTokens": []}
+{"uid": "TextDatabase/00924", "ordinal": 924, "id": "DaysLeft", "source": "Days Left:", "target": "Осталось дней:", "protectedTokens": []}
+{"uid": "TextDatabase/00925", "ordinal": 925, "id": "WeekSalary", "source": "Weekly salary:", "target": "Недельная зарплата:", "protectedTokens": []}
+{"uid": "TextDatabase/00926", "ordinal": 926, "id": "MoneyEarned", "source": "Money earned / spent:", "target": "Доходы / расходы:", "protectedTokens": []}
+{"uid": "TextDatabase/00927", "ordinal": 927, "id": "CrimesSolved", "source": "Crimes solved / failed:", "target": "Успешные / проваленные вызовы:", "protectedTokens": []}
+{"uid": "TextDatabase/00928", "ordinal": 928, "id": "CasesSolved", "source": "Cases solved:", "target": "Раскрыто дел:", "protectedTokens": []}
+{"uid": "TextDatabase/00929", "ordinal": 929, "id": "OfficersDied", "source": "Officers dead:", "target": "Полицейских погибло:", "protectedTokens": []}
+{"uid": "TextDatabase/00930", "ordinal": 930, "id": "DetectivesDied", "source": "Detectives dead:", "target": "Детективов погибло:", "protectedTokens": []}
+{"uid": "TextDatabase/00931", "ordinal": 931, "id": "OfficersFired", "source": "Officers fired:", "target": "Полицейских уволено:", "protectedTokens": []}
+{"uid": "TextDatabase/00932", "ordinal": 932, "id": "DetectivesFired", "source": "Detectives fired:", "target": "Детективов уволено:", "protectedTokens": []}
+{"uid": "TextDatabase/00933", "ordinal": 933, "id": "BestOfficer", "source": "Best officer", "target": "Лучший полицейский", "protectedTokens": []}
+{"uid": "TextDatabase/00934", "ordinal": 934, "id": "BestDetective", "source": "Best detective", "target": "Лучший детектив", "protectedTokens": []}
+{"uid": "TextDatabase/00935", "ordinal": 935, "id": "CrimeDispatchTitle", "source": "CRIME IN PROGRESS", "target": "СОВЕРШАЕТСЯ ПРЕСТУПЛЕНИЕ", "protectedTokens": []}
+{"uid": "TextDatabase/00936", "ordinal": 936, "id": "RiotDispatchTitle", "source": "Riot", "target": "Беспорядки", "protectedTokens": []}
+{"uid": "TextDatabase/00937", "ordinal": 937, "id": "Proceed", "source": "Proceed", "target": "Продолжить", "protectedTokens": []}
+{"uid": "TextDatabase/00938", "ordinal": 938, "id": "Send", "source": "Send", "target": "Отправить", "protectedTokens": []}
+{"uid": "TextDatabase/00939", "ordinal": 939, "id": "Officers", "source": "OFFICERS", "target": "ПОЛИЦЕЙСКИЕ", "protectedTokens": []}
+{"uid": "TextDatabase/00940", "ordinal": 940, "id": "Detectives", "source": "Detectives", "target": "Детективы", "protectedTokens": []}
+{"uid": "TextDatabase/00941", "ordinal": 941, "id": "Support", "source": "SUPPORT", "target": "ПОДДЕРЖКА", "protectedTokens": []}
+{"uid": "TextDatabase/00942", "ordinal": 942, "id": "Riot", "source": "Riot", "target": "Беспорядки", "protectedTokens": []}
+{"uid": "TextDatabase/00943", "ordinal": 943, "id": "Refuse", "source": "Refuse", "target": "Отказаться", "protectedTokens": []}
+{"uid": "TextDatabase/00944", "ordinal": 944, "id": "Lead", "source": "LEAD", "target": "ВЕДУЩИЙ", "protectedTokens": []}
+{"uid": "TextDatabase/00945", "ordinal": 945, "id": "AlreadyThereWindowTitle", "source": "Already there", "target": "Уже на месте", "protectedTokens": []}
+{"uid": "TextDatabase/00946", "ordinal": 946, "id": "Retreat", "source": "Retreat", "target": "Отступить", "protectedTokens": []}
+{"uid": "TextDatabase/00947", "ordinal": 947, "id": "TotemShopTitle", "source": "Protection", "target": "Защита", "protectedTokens": []}
+{"uid": "TextDatabase/00948", "ordinal": 948, "id": "OpenInvestigationScreen", "source": "Open Investigation", "target": "Открыть расследование", "protectedTokens": []}
+{"uid": "TextDatabase/00949", "ordinal": 949, "id": "GangMemberCaughtTitle", "source": "Gang Member", "target": "Член банды", "protectedTokens": []}
+{"uid": "TextDatabase/00950", "ordinal": 950, "id": "Accept", "source": "Accept", "target": "Принять", "protectedTokens": []}
+{"uid": "TextDatabase/00951", "ordinal": 951, "id": "Additional", "source": "ADDITIONAL", "target": "ДОПОЛНИТЕЛЬНО", "protectedTokens": []}
+{"uid": "TextDatabase/00952", "ordinal": 952, "id": "EmployeeInvestigationTitle", "source": "Criminal case", "target": "Уголовное дело", "protectedTokens": []}
+{"uid": "TextDatabase/00953", "ordinal": 953, "id": "Frames", "source": "FRAMES", "target": "КАДРЫ", "protectedTokens": []}
+{"uid": "TextDatabase/00954", "ordinal": 954, "id": "FramesHint", "source": "Put Frame in Sequence", "target": "Добавить кадр в последовательность", "protectedTokens": []}
+{"uid": "TextDatabase/00955", "ordinal": 955, "id": "Sequence", "source": "Sequence", "target": "Последовательность", "protectedTokens": []}
+{"uid": "TextDatabase/00956", "ordinal": 956, "id": "SequenceHint", "source": "Put Frame Back", "target": "Вернуть кадр", "protectedTokens": []}
+{"uid": "TextDatabase/00957", "ordinal": 957, "id": "ClearAllFramesHint", "source": "Clear All", "target": "Убрать все кадры", "protectedTokens": []}
+{"uid": "TextDatabase/00958", "ordinal": 958, "id": "Clues", "source": "CLUES", "target": "УЛИКИ", "protectedTokens": []}
+{"uid": "TextDatabase/00959", "ordinal": 959, "id": "SequenceCompleted", "source": "Sequence Completed", "target": "Последовательность составлена", "protectedTokens": []}
+{"uid": "TextDatabase/00960", "ordinal": 960, "id": "BringToStation", "source": "BRING TO THE POLICE STATION", "target": "ДОСТАВИТЬ В УЧАСТОК", "protectedTokens": []}
+{"uid": "TextDatabase/00961", "ordinal": 961, "id": "SellToMafia", "source": "ASK THE MAFIA TO SELL IT", "target": "ПОРУЧИТЬ МАФИИ ПРОДАЖУ", "protectedTokens": []}
+{"uid": "TextDatabase/00962", "ordinal": 962, "id": "LootSoldTitle", "source": "Your Share", "target": "Ваша доля", "protectedTokens": []}
+{"uid": "TextDatabase/00963", "ordinal": 963, "id": "TakeEverything", "source": "Take Everything", "target": "Забрать всё", "protectedTokens": []}
+{"uid": "TextDatabase/00965", "ordinal": 965, "id": "TakeMoney", "source": "Take", "target": "Забрать", "protectedTokens": []}
+{"uid": "TextDatabase/00966", "ordinal": 966, "id": "Affairs", "source": "Affairs", "target": "Дела", "protectedTokens": []}
+{"uid": "TextDatabase/00967", "ordinal": 967, "id": "ClearSlotsHint", "source": "Clear All Slots", "target": "Освободить все ячейки", "protectedTokens": []}
+{"uid": "TextDatabase/00968", "ordinal": 968, "id": "EmployeePenaltyTitle", "source": "Penalty", "target": "Взыскание", "protectedTokens": []}
+{"uid": "TextDatabase/00969", "ordinal": 969, "id": "EmployeePenaltyHint", "source": "You lose {0} job slot. Removing an occupied slot will automatically fire an employee.", "target": "Вы теряете штатную единицу: {0}. Если убрать занятую штатную единицу, сотрудник будет автоматически уволен.", "protectedTokens": ["{0}"]}
+{"uid": "TextDatabase/00970", "ordinal": 970, "id": "NoEmptySlots", "source": "No Empty Slots", "target": "Нет свободных штатных единиц", "protectedTokens": []}
+{"uid": "TextDatabase/00971", "ordinal": 971, "id": "EmptySlots", "source": "Empty Slots", "target": "Свободные штатные единицы", "protectedTokens": []}
+{"uid": "TextDatabase/00972", "ordinal": 972, "id": "ShiftA", "source": "Shift A", "target": "Смена A", "protectedTokens": []}
+{"uid": "TextDatabase/00973", "ordinal": 973, "id": "ShiftB", "source": "Shift B", "target": "Смена B", "protectedTokens": []}
+{"uid": "TextDatabase/00974", "ordinal": 974, "id": "CityHallrequestsTitle", "source": "Requests to City Hall", "target": "Запросы в мэрию", "protectedTokens": []}
+{"uid": "TextDatabase/00975", "ordinal": 975, "id": "CityHallRequestHint", "source": "You have to wait 5 days between sending requests to City Hall.", "target": "Между запросами в мэрию должно пройти 5 дней.", "protectedTokens": []}
+{"uid": "TextDatabase/00976", "ordinal": 976, "id": "SwatUpgradeTitle", "source": "SWAT Upgrade", "target": "Оснащение спецназа", "protectedTokens": []}
+{"uid": "TextDatabase/00977", "ordinal": 977, "id": "Power", "source": "Power", "target": "Мощь", "protectedTokens": []}
+{"uid": "TextDatabase/00978", "ordinal": 978, "id": "Endurance", "source": "Endurance", "target": "Выносливость", "protectedTokens": []}
+{"uid": "TextDatabase/00979", "ordinal": 979, "id": "SandsRancho", "source": "Sands' Ranch", "target": "Ранчо Сэндов", "protectedTokens": []}
+{"uid": "TextDatabase/00980", "ordinal": 980, "id": "GoToMap", "source": "Go To Map", "target": "К карте", "protectedTokens": []}
+{"uid": "TextDatabase/00981", "ordinal": 981, "id": "MusicRoomHint", "source": "Choose a song to play", "target": "Выберите песню для воспроизведения", "protectedTokens": []}
+{"uid": "TextDatabase/00982", "ordinal": 982, "id": "Songs", "source": "Songs", "target": "Песни", "protectedTokens": []}
+{"uid": "TextDatabase/00983", "ordinal": 983, "id": "PauseMenuTitle", "source": "Game Paused", "target": "Игра приостановлена", "protectedTokens": []}
+{"uid": "TextDatabase/00984", "ordinal": 984, "id": "Resume", "source": "Resume", "target": "Продолжить", "protectedTokens": []}
+{"uid": "TextDatabase/00985", "ordinal": 985, "id": "MainMenu", "source": "Main Menu", "target": "Главное меню", "protectedTokens": []}
+{"uid": "TextDatabase/00986", "ordinal": 986, "id": "Calls", "source": "CALLS", "target": "ВЫЗОВЫ", "protectedTokens": []}
+{"uid": "TextDatabase/00987", "ordinal": 987, "id": "Messages", "source": "MESSAGES", "target": "СООБЩЕНИЯ", "protectedTokens": []}
+{"uid": "TextDatabase/00988", "ordinal": 988, "id": "Info", "source": "Info", "target": "Информация", "protectedTokens": []}
+{"uid": "TextDatabase/00989", "ordinal": 989, "id": "Reward", "source": "Reward:", "target": "Награда:", "protectedTokens": []}
+{"uid": "TextDatabase/00990", "ordinal": 990, "id": "RewardTitle", "source": "Reward", "target": "Награда", "protectedTokens": []}
+{"uid": "TextDatabase/00991", "ordinal": 991, "id": "Take", "source": "Take", "target": "Забрать", "protectedTokens": []}
+{"uid": "TextDatabase/00992", "ordinal": 992, "id": "FireEmployee", "source": "FIRE", "target": "УВОЛИТЬ", "protectedTokens": []}
+{"uid": "TextDatabase/00993", "ordinal": 993, "id": "FireLegally", "source": "Fire legally", "target": "Уволить по закону", "protectedTokens": []}
+{"uid": "TextDatabase/00994", "ordinal": 994, "id": "FireIllegally", "source": "Fire illegally", "target": "Уволить незаконно", "protectedTokens": []}
+{"uid": "TextDatabase/00995", "ordinal": 995, "id": "FireIllegallyWarning", "source": "This action may result in serious consequences.", "target": "Это может иметь серьёзные последствия.", "protectedTokens": []}
+{"uid": "TextDatabase/00996", "ordinal": 996, "id": "MafiaMansion", "source": "Varga's Mansion", "target": "Особняк Варги", "protectedTokens": []}
+{"uid": "TextDatabase/00997", "ordinal": 997, "id": "Robespiere", "source": "Robespierre", "target": "Робеспьер", "protectedTokens": []}
+{"uid": "TextDatabase/00998", "ordinal": 998, "id": "MafiaWarsSelectionHint", "source": "Choose which side you're going to support", "target": "Выберите, какую сторону поддержать", "protectedTokens": []}
+{"uid": "TextDatabase/00999", "ordinal": 999, "id": "Catalog", "source": "Catalog", "target": "Каталог", "protectedTokens": []}
+{"uid": "TextDatabase/01000", "ordinal": 1000, "id": "CatalogTitle1", "source": "Summer Motives", "target": "Летние мотивы", "protectedTokens": []}
+{"uid": "TextDatabase/01001", "ordinal": 1001, "id": "CatalogTitle2", "source": "Fall Motives", "target": "Осенние мотивы", "protectedTokens": []}
+{"uid": "TextDatabase/01002", "ordinal": 1002, "id": "CatalogTitle3", "source": "Winter Motives", "target": "Зимние мотивы", "protectedTokens": []}
+{"uid": "TextDatabase/01003", "ordinal": 1003, "id": "By", "source": "by", "target": "исполнитель:", "protectedTokens": []}
+{"uid": "TextDatabase/01004", "ordinal": 1004, "id": "MusicReviewTitle", "source": "Kuzovlev says:", "target": "Кузовлев говорит:", "protectedTokens": []}
+{"uid": "TextDatabase/01005", "ordinal": 1005, "id": "ComingSoon", "source": "Coming Soon", "target": "Скоро в продаже", "protectedTokens": []}
+{"uid": "TextDatabase/01006", "ordinal": 1006, "id": "ComingSoonDateSubtitle", "source": "Listed vinyls will be available at <b>{0}</b>", "target": "Эти пластинки станут доступны <b>{0}</b>", "protectedTokens": ["<b>", "{0}", "</b>"]}
+{"uid": "TextDatabase/01007", "ordinal": 1007, "id": "ComingSoonDiscountSubtitle", "source": "Preorder now to get <b>{0}% discount</b>", "target": "Оформите предзаказ сейчас и получите <b>скидку {0}%</b>", "protectedTokens": ["<b>", "{0}", "</b>"]}
+{"uid": "TextDatabase/01008", "ordinal": 1008, "id": "WhatsNew", "source": "What's New", "target": "Новинки", "protectedTokens": []}
+{"uid": "TextDatabase/01009", "ordinal": 1009, "id": "WhatsNewSubtitle", "source": "Yan Kuzovlev talks about the hottest releases", "target": "Ян Кузовлев рассказывает о самых горячих новинках", "protectedTokens": []}
+{"uid": "TextDatabase/01010", "ordinal": 1010, "id": "InStore", "source": "In Store", "target": "В продаже", "protectedTokens": []}
+{"uid": "TextDatabase/01011", "ordinal": 1011, "id": "PreorderBuyMessage", "source": "This song will be available on <b>{0}</b>.", "target": "Эта песня станет доступна <b>{0}</b>.", "protectedTokens": ["<b>", "{0}", "</b>"]}
+{"uid": "TextDatabase/01012", "ordinal": 1012, "id": "OrderToWorkTomorrow", "source": "ORDER TO WORK TOMORROW", "target": "ПРИКАЗАТЬ ВЫЙТИ ЗАВТРА", "protectedTokens": []}
+{"uid": "TextDatabase/01013", "ordinal": 1013, "id": "DeadSoulMessage", "source": "We need to do some paperwork for this dead employee", "target": "Нужно оформить документы на этого умершего сотрудника", "protectedTokens": []}
+{"uid": "TextDatabase/01014", "ordinal": 1014, "id": "DeadSoulSalaryTitle", "source": "INCOME FROM THE GRAVE", "target": "ДОХОД С ТОГО СВЕТА", "protectedTokens": []}
+{"uid": "TextDatabase/01015", "ordinal": 1015, "id": "DeclareDead", "source": "Declare Dead", "target": "Объявить умершим", "protectedTokens": []}
+{"uid": "TextDatabase/01016", "ordinal": 1016, "id": "DeclareDeadHint", "source": "Officially declare this person dead", "target": "Официально зарегистрировать смерть этого человека", "protectedTokens": []}
+{"uid": "TextDatabase/01017", "ordinal": 1017, "id": "DelayPaperwork", "source": "Delay the paperwork", "target": "Отложить оформление", "protectedTokens": []}
+{"uid": "TextDatabase/01018", "ordinal": 1018, "id": "DelayPaperworkHint", "source": "Keep the body in the morgue", "target": "Оставить тело в морге", "protectedTokens": []}
+{"uid": "TextDatabase/01019", "ordinal": 1019, "id": "DeadSoulSalaryMessage", "source": "You've received the week's salary of your dead employees.", "target": "Вы получили недельную зарплату умерших сотрудников.", "protectedTokens": []}
+{"uid": "TextDatabase/01020", "ordinal": 1020, "id": "DeadSoulSalaryMessageTitle", "source": "Income", "target": "Доход", "protectedTokens": []}
+{"uid": "TextDatabase/01021", "ordinal": 1021, "id": "DeadSoulSalaryMessageSender", "source": "From the grave", "target": "С того света", "protectedTokens": []}
+{"uid": "TextDatabase/01022", "ordinal": 1022, "id": "IncomeTotal", "source": "Total", "target": "Итого", "protectedTokens": []}
+{"uid": "TextDatabase/01023", "ordinal": 1023, "id": "PsychoTestMessageTitle", "source": "Psychological test", "target": "Психологический тест", "protectedTokens": []}
+{"uid": "TextDatabase/01024", "ordinal": 1024, "id": "PsychoTestMessageText", "source": "Jack, you must have seen the newspaper stories about Tomas Blaine – the retired cop who went schizophrenic and shot a pregnant woman. To ensure this tragedy doesn't repeat itself, we decided to conduct psychological testing for all the cops over 50 years of age. That includes you, Jack. Tomorrow morning. Dr. Eleonora Waterbury is waiting for you in her office. Don't be late!", "target": "Джек, ты наверняка читал в газетах о Томасе Блейне — отставном копе, который заболел шизофренией и застрелил беременную женщину. Чтобы подобная трагедия не повторилась, мы решили провести психологическое тестирование всех полицейских старше 50 лет. Тебя это тоже касается, Джек. Завтра утром доктор Элеонора Уотербери ждёт тебя у себя в кабинете. Не опаздывай!", "protectedTokens": []}
+{"uid": "TextDatabase/01025", "ordinal": 1025, "id": "PsychoTestHintTitle", "source": "How it works", "target": "Как это работает", "protectedTokens": []}
+{"uid": "TextDatabase/01026", "ordinal": 1026, "id": "PsychoTestTherapistName", "source": "Dr. Eleonora Waterbury", "target": "Доктор Элеонора Уотербери", "protectedTokens": []}
+{"uid": "TextDatabase/01027", "ordinal": 1027, "id": "PsychoTestHintText", "source": "Mr. Boyd, this is a very simple test. I'll show you a card with an abstract image. You just look at them and tell me what you see.", "target": "Мистер Бойд, тест совсем простой. Я покажу вам карточку с абстрактным изображением. Просто посмотрите и скажите, что вы видите.", "protectedTokens": []}
+{"uid": "TextDatabase/01028", "ordinal": 1028, "id": "PsychoTestEndTitle", "source": "Have a good day", "target": "Всего доброго", "protectedTokens": []}
+{"uid": "TextDatabase/01029", "ordinal": 1029, "id": "PsychoTestEndText", "source": "Thank you for your time, Mr. Boyd. I will inform you about the test results in the coming days.", "target": "Спасибо, что уделили мне время, мистер Бойд. О результатах теста я сообщу вам в ближайшие дни.", "protectedTokens": []}
+{"uid": "TextDatabase/01030", "ordinal": 1030, "id": "PsychoTestEndButton", "source": "Go Home", "target": "Домой", "protectedTokens": []}
+{"uid": "TextDatabase/01031", "ordinal": 1031, "id": "PsychoTestGoodResultMessageTitle", "source": "You're alright!", "target": "С вами всё в порядке!", "protectedTokens": []}
+{"uid": "TextDatabase/01032", "ordinal": 1032, "id": "PsychoTestGoodResultMessageText", "source": "Mr. Boyd, your psyche is in good shape. My only concern is your stress level. My research shows that Beethoven's music soothes and relaxes the nervous system. I recommend you invest in a bit of good old Ludwig Van. It will help with any violent urges you might be feeling.", "target": "Мистер Бойд, ваша психика в хорошем состоянии. Меня беспокоит только уровень стресса. Мои исследования показывают, что музыка Бетховена успокаивает и расслабляет нервную систему. Советую вам потратиться на старину Людвига ван. Это поможет справиться с приступами агрессии, если они у вас бывают.", "protectedTokens": []}
+{"uid": "TextDatabase/01033", "ordinal": 1033, "id": "PsychoTestBadResultMessageTitle", "source": "You are in trouble", "target": "У тебя проблемы", "protectedTokens": []}
+{"uid": "TextDatabase/01034", "ordinal": 1034, "id": "PsychoTestBadResultMessageText", "source": "Jack, your test results frightened even the experienced Dr. Waterbury. She says I should immediately remove you from your office and send you to a psyche hospital. I convinced her to keep a lid on your test results – because I have my own little test for you. Attend to all my assignments and prove to me that you haven't completely lost your mind. Meanwhile, we'll be keeping a close eye on you, Jack. I'd feel terrible if you went out and shot some pregnant women.", "target": "Джек, твои результаты испугали даже опытного доктора Уотербери. Она говорит, что я должен немедленно отстранить тебя от должности и отправить в психиатрическую больницу. Я убедил её не разглашать результаты — потому что у меня для тебя свой тест. Выполняй все мои поручения и докажи, что ты ещё не совсем спятил. А мы пока будем за тобой внимательно следить, Джек. Мне было бы очень жаль, если бы ты пошёл стрелять в беременных женщин.", "protectedTokens": []}
+{"uid": "TextDatabase/01035", "ordinal": 1035, "id": "PsychoTestResignationMessage", "source": "Boss, I quit! I just want to spend more time with my family.", "target": "Босс, я увольняюсь! Хочу больше времени проводить с семьёй.", "protectedTokens": []}

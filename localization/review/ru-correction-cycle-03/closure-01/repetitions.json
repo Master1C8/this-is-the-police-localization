@@ -1,0 +1,1500 @@
+[
+  {
+    "uid": "TextDatabase/00308",
+    "id": "COP0155_NAME",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/00783",
+    "id": "ReasonCameToWorkDrunk",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/00786",
+    "id": "GangMemberFirstArrestMessage",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/00866",
+    "id": "SnitchStaffWarningMessage",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/00868",
+    "id": "SnitchKilledMessage",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/00969",
+    "id": "EmployeePenaltyHint",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01120",
+    "id": "MafiaServicesTutorial1",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01134",
+    "id": "MafiaWarsVargasWonMessage",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01227",
+    "id": "SmartAssMessage1",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01317",
+    "id": "SweetWarLadyMessageText",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01344",
+    "id": "ChurchServiceTouchRelicTitle",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01345",
+    "id": "ChurchServiceTouchRelicDescription",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01482",
+    "id": "SIDE0029_SPECIAL_FEMALE",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01553",
+    "id": "ArrestDescriptionTooManyWarnings",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01614",
+    "id": "RGIEvidenceBefore",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01615",
+    "id": "RGIEvidenceAfter",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01616",
+    "id": "RGIEvidenceBetween",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01670",
+    "id": "CRIME0003_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01674",
+    "id": "CRIME0005_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01698",
+    "id": "CRIME0017_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01702",
+    "id": "CRIME0019_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01710",
+    "id": "CRIME0023_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01720",
+    "id": "CRIME0028_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01724",
+    "id": "CRIME0030_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01746",
+    "id": "CRIME0041_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01748",
+    "id": "CRIME0042_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01756",
+    "id": "CRIME0046_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01780",
+    "id": "CRIME0058_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01784",
+    "id": "CRIME0060_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01804",
+    "id": "CRIME0070_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01828",
+    "id": "CRIME0082_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01840",
+    "id": "CRIME0088_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01878",
+    "id": "CRIME0107_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01904",
+    "id": "CRIME0120_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01918",
+    "id": "CRIME0127_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01922",
+    "id": "CRIME0129_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01934",
+    "id": "CRIME0135_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01938",
+    "id": "CRIME0137_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01958",
+    "id": "CRIME0147_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02002",
+    "id": "CRIME0169_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02006",
+    "id": "CRIME0171_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02022",
+    "id": "CRIME0179_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02058",
+    "id": "CRIME0197_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02066",
+    "id": "CRIME0201_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02071",
+    "id": "CRIME0203_REPORT",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02076",
+    "id": "CRIME0206_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02085",
+    "id": "CRIME0210_REPORT",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02094",
+    "id": "CRIME0215_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02150",
+    "id": "CRIME0243_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02162",
+    "id": "CRIME0249_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02184",
+    "id": "CRIME0260_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02190",
+    "id": "CRIME0263_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02212",
+    "id": "CRIME0274_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02244",
+    "id": "CRIME0290_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02250",
+    "id": "CRIME0293_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02286",
+    "id": "CRIME0311_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02312",
+    "id": "CRIME0324_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02314",
+    "id": "CRIME0325_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02318",
+    "id": "CRIME0327_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02340",
+    "id": "CRIME0338_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02352",
+    "id": "CRIME0344_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02374",
+    "id": "CRIME0355_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02384",
+    "id": "CRIME0360_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02396",
+    "id": "CRIME0366_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02414",
+    "id": "CRIME0375_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02434",
+    "id": "CRIME0385_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02436",
+    "id": "CRIME0386_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02442",
+    "id": "CRIME0389_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02454",
+    "id": "CRIME0395_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02458",
+    "id": "CRIME0397_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02471",
+    "id": "CRIME0403_REPORT",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02472",
+    "id": "CRIME0404_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02492",
+    "id": "CRIME0414_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02500",
+    "id": "CRIME0418_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02514",
+    "id": "CRIME0425_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02516",
+    "id": "CRIME0426_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02552",
+    "id": "CRIME0444_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02584",
+    "id": "CRIME0460_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02586",
+    "id": "CRIME0461_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02600",
+    "id": "CRIME0468_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02602",
+    "id": "CRIME0469_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02610",
+    "id": "CRIME0473_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02614",
+    "id": "CRIME0475_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02622",
+    "id": "CRIME0479_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02640",
+    "id": "CRIME0488_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02658",
+    "id": "CRIME0497_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02660",
+    "id": "CRIME0498_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02666",
+    "id": "CRIME0501_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02692",
+    "id": "CRIME0514_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02694",
+    "id": "CRIME0515_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02708",
+    "id": "CRIME0522_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02724",
+    "id": "CRIME0530_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02732",
+    "id": "CRIME0534_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02742",
+    "id": "CRIME0539_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02756",
+    "id": "CRIME0546_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02758",
+    "id": "CRIME0547_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02759",
+    "id": "CRIME0547_REPORT",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02841",
+    "id": "CRIME0588_REPORT",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02908",
+    "id": "CRIME0622_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02910",
+    "id": "CRIME0623_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02946",
+    "id": "CRIME0641_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03013",
+    "id": "CRIME0674_REPORT",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03056",
+    "id": "CRIME0696_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03090",
+    "id": "CRIME5013_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03096",
+    "id": "CRIME5016_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03100",
+    "id": "CRIME5018_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03116",
+    "id": "CRIME5026_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03124",
+    "id": "CRIME5030_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03172",
+    "id": "CRIME5054_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03198",
+    "id": "CRIME5067_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03210",
+    "id": "CRIME5073_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03218",
+    "id": "CRIME5077_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03236",
+    "id": "CRIME5086_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03242",
+    "id": "CRIME5089_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03244",
+    "id": "CRIME5090_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03256",
+    "id": "CRIME5096_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03270",
+    "id": "CRIME5103_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03298",
+    "id": "CRIME5117_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03302",
+    "id": "CRIME5119_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03306",
+    "id": "CRIME5121_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03314",
+    "id": "CRIME5125_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03320",
+    "id": "CRIME5128_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03328",
+    "id": "CRIME5132_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03342",
+    "id": "CRIME5139_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03350",
+    "id": "CRIME5143_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03366",
+    "id": "CRIME5151_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03378",
+    "id": "CRIME5157_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03382",
+    "id": "CRIME5159_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03386",
+    "id": "CRIME5161_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03438",
+    "id": "CRIME5187_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03446",
+    "id": "CRIME5191_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03454",
+    "id": "CRIME5195_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03511",
+    "id": "QUEST5006_2_RIGHT",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03673",
+    "id": "QUEST5031_1_WRONG",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03857",
+    "id": "QUEST5061_1_WRONG",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03918",
+    "id": "QUEST5073_1_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03935",
+    "id": "QUEST5076_1_RIGHT",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03992",
+    "id": "QUEST5086_1_NEUTRAL",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04095",
+    "id": "QUEST5101_3_RIGHT",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04139",
+    "id": "QUEST5109_1_RIGHT",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04156",
+    "id": "QUEST5111_2_NEUTRAL",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04166",
+    "id": "QUEST5113_1_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04357",
+    "id": "QUEST5146_2_WRONG",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04478",
+    "id": "QUEST5165_1_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04504",
+    "id": "QUEST5170_1_NEUTRAL",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04539",
+    "id": "QUEST5176_2_RIGHT",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04581",
+    "id": "QUEST5181_2_WRONG",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04606",
+    "id": "QUEST5187_1_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04614",
+    "id": "QUEST5189_1_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04661",
+    "id": "QUEST5195_1_WRONG",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04928",
+    "id": "INVEST0002_TITLE",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04939",
+    "id": "INVEST0002_CLUE5",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05004",
+    "id": "INVEST0005_SUSPECTDESC1",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05015",
+    "id": "INVEST0006_CLUE1",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05107",
+    "id": "INVEST0010_CLUE5",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05117",
+    "id": "INVEST0011_TITLE",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05166",
+    "id": "INVEST0013_CLUE3",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05185",
+    "id": "INVEST0014_CLUE2",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05187",
+    "id": "INVEST0014_CLUE3",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05189",
+    "id": "INVEST0014_CLUE4",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05208",
+    "id": "INVEST0015_CLUE3",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05248",
+    "id": "INVEST0017_CLUE2",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05338",
+    "id": "INVEST0021_CLUE5",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05435",
+    "id": "INVEST0026_CLUE1",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05506",
+    "id": "INVEST0029_CLUE5",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05514",
+    "id": "INVEST0029_LOCATIONDESC2",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05632",
+    "id": "INVEST0035_CLUE5",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05640",
+    "id": "INVEST0035_LOCATIONDESC2",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05941",
+    "id": "INVEST0051_CLUE2",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06189",
+    "id": "INVEST0063_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06390",
+    "id": "1-10b",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06518",
+    "id": "SIDE0016_TEXT",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06562",
+    "id": "SIDE0027_TEXT",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06563",
+    "id": "SIDE0027_RESULT",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06572",
+    "id": "SIDE0029_SPECIAL",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06587",
+    "id": "WAR0003_MESSAGE",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06683",
+    "id": "SEND0039_MESSAGE",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06698",
+    "id": "SPECIAL0002_WARNING",
+    "reasons": [
+      "exact current changed-source repetition"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06877",
+    "id": "HEAR0008_FULL3",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/07190",
+    "id": "PRESS0013_FULL2",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/07324",
+    "id": "PRESS0028_SHORT2",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/07434",
+    "id": "NEWS0015_TEXT",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/07444",
+    "id": "NEWS0025_TEXT",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/07515",
+    "id": "NEWS0096_TEXT",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/07578",
+    "id": "NEWS0159_TEXT",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/07608",
+    "id": "NEWS0189_TEXT",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/07618",
+    "id": "NEWS0199_TEXT",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/07694",
+    "id": "NEWS0275_TEXT",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08199",
+    "id": "SCENE0092_TEXT",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08401",
+    "id": "SCENE0294_TEXT",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08678",
+    "id": "SCENE0571_TEXT",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08822",
+    "id": "SCENE0715_TEXT",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08823",
+    "id": "SCENE0716_TEXT",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08950",
+    "id": "SCENE0843_TEXT",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09065",
+    "id": "SCENE0958_TEXT",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09324",
+    "id": "SCENE1217_TEXT",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09506",
+    "id": "SCENE1399_TEXT",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09508",
+    "id": "SCENE1401_TEXT",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09887",
+    "id": "INTERQ0048_ANSWER",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09916",
+    "id": "ATTICUS0001_TEXT",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09918",
+    "id": "ATTICUS0003_TEXT",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09925",
+    "id": "LABOUR0001_TEXT",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09930",
+    "id": "CHURCH0002_TEXT",
+    "reasons": [
+      "exact current changed-source repetition"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09932",
+    "id": "CHURCH0004_TEXT",
+    "reasons": [
+      "exact current changed-source repetition"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09933",
+    "id": "CHURCH0005_TEXT",
+    "reasons": [
+      "exact current changed-source repetition"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09964",
+    "id": "CLIMAX0007_INFO",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09968",
+    "id": "CLIMAX0008_INFO",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10010",
+    "id": "CLIMAX1002_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10011",
+    "id": "CLIMAX1002_SHORT",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10044",
+    "id": "CLIMAX1010_INFO",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10048",
+    "id": "CLIMAX1011_INFO",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10075",
+    "id": "INFACE002_TEXT",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10111",
+    "id": "JACKASS0011",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10182",
+    "id": "RGI0003_DESC",
+    "reasons": [
+      "exact source repetition with whitespace, quote and hyphen normalization"
+    ]
+  }
+]

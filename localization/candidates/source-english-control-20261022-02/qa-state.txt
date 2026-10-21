@@ -1,0 +1,4 @@
+locale=English
+scene=Startup
+mainMenuInitialized=False introPlaying=False startupPresent=True
+languageCount=8

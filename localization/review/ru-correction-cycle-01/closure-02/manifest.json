@@ -1,0 +1,156 @@
+{
+  "kind": "first-applied-correction-dependency-closure",
+  "candidateSha256": "48c635e69d223b7bf954c8675303760062d4aebd82d909c95b3130faae983971",
+  "inputs": [
+    {
+      "path": "localization/assets/text/source.en.jsonl",
+      "sha256": "06345d938d61582b97c96e7a076156afbfe40092d2e9208eb6b792dc316efe85"
+    },
+    {
+      "path": "localization/assets/text/extensions/ui-source.en.jsonl",
+      "sha256": "e3ec511c28dc76d2169fd9d005088d5f68ea9cf9d2327ce149ee43b4479c39ce"
+    },
+    {
+      "path": "localization/assets/text/extensions/code-source.en.jsonl",
+      "sha256": "b9413508fdb5fe7be593bc709b39a93af0fcf47898fe946cb4f5c1de1c05a152"
+    },
+    {
+      "path": "source/glossary.draft.json",
+      "sha256": "f763ac1a3cc869a123464834b35687c1d3e1d23b37758eb98b7579b8043e28cd"
+    },
+    {
+      "path": "source/glossary-ru.json",
+      "sha256": "43624bb87654f84143e6e7db4516a96e11e200a6fb08895f1dd6a441aef01e15"
+    },
+    {
+      "path": "source/reference-list.json",
+      "sha256": "3c1ccbb533d3e3f092513c8e6aa27d72b8e0aeea8a97fec31eb183b7852ba4ff"
+    },
+    {
+      "path": "localization/assets/context/StorySceneDatabase.json",
+      "sha256": "37dbd80704b829eec3b094e208e5d55a03953f90eb38d13f1487f50c73868eb8"
+    },
+    {
+      "path": "localization/review/mandatory-regressions.json",
+      "sha256": "f97b6e3eee7e268a0a2795f640d71f54abffc472e8cbd6e8f9e8ee820aa16427"
+    },
+    {
+      "path": "localization/review/ru-semantic-audit-01/full-read-coverage-01.json",
+      "sha256": "5368025ba75f1f29dce566ad8a4e9b82783a98c09f9217fdee679dd2b1f01673"
+    },
+    {
+      "path": "localization/review/ru-correction-cycle-01/application-receipt.json",
+      "sha256": "f16e856d1e96b496af6b600d7096330e1700a6466669c795e2723dd281b83153"
+    },
+    {
+      "path": "scripts/build-ru-correction-closure.py",
+      "sha256": "87125d5b2e4230fc55c3ffef78c5b22e5ea25f736f1a790ae071af8c9ddc68ba"
+    },
+    {
+      "path": "/Users/antonkrutov/.codex/instructions/game-localization-audit-workflow.md",
+      "sha256": "d48c07764d092293837d679bf9ccdba082c5d7b665b7db43d0e23e080e3af4b6"
+    }
+  ],
+  "changedOccurrences": 207,
+  "closureOccurrences": 1674,
+  "nonemptyClosureOccurrences": 1400,
+  "componentCounts": {
+    "changed": 207,
+    "owning-context": 1111,
+    "repetitions": 210,
+    "concepts-referents": 490,
+    "runtime-bindings": 187,
+    "mandatory-regressions": 11
+  },
+  "affectedStoryTimelines": [
+    "S03-1",
+    "S08",
+    "S17",
+    "S21",
+    "S23",
+    "S26-2",
+    "S32",
+    "S37"
+  ],
+  "affectedSecondaryReferences": [
+    "suspect",
+    "story-mode",
+    "hospital-nurse",
+    "side0027",
+    "invest0002-witness5",
+    "invest0021-witness5",
+    "gang0003-member1",
+    "gang0006-member2",
+    "invest0021-witness2",
+    "maria-serpentine",
+    "carolina-cunningham",
+    "alevtina-vassilieva",
+    "tony-bingham",
+    "christopher-rhodes",
+    "cathleen-bethune",
+    "veronica-long",
+    "brett-bryant",
+    "marisa-gomez",
+    "april-alston",
+    "stephanie-aguilar"
+  ],
+  "artifacts": {
+    "changed-ids.txt": {
+      "sha256": "5b5f30b9c7931ec65b62a5edb1c2289fefe135d354a6133e8f6fb41a4a7021b3",
+      "bytes": 3933
+    },
+    "closure-ids.txt": {
+      "sha256": "a456f056acdb5de31586885cac89fa73d15b7d757c920ccbef390858b373c2cc",
+      "bytes": 31849
+    },
+    "added-ids.txt": {
+      "sha256": "00882bcb663e47e75b85482f064e353829e58ef99420fb6a9d1c5d638dd1e383",
+      "bytes": 836
+    },
+    "removed-ids.txt": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "changed.json": {
+      "sha256": "7f915575181699ec34112b5112b5c5a13c1c3c426ca4d1d99a0ac79cce846286",
+      "bytes": 28006
+    },
+    "owning-context.json": {
+      "sha256": "b87fc4531b77758a72666f3b46c821879871a6d399336b3adacf75500f5a8481",
+      "bytes": 166223
+    },
+    "repetitions.json": {
+      "sha256": "7007ec3b3d10845f4bb97baa356ec9ae9618ed45f554f6cf37072323e3001721",
+      "bytes": 36603
+    },
+    "concepts-referents.json": {
+      "sha256": "f78370729d59d6be3026e9c36f2b02dec2cdf6b32726cd5f7d31277167bb39b1",
+      "bytes": 66099
+    },
+    "runtime-bindings.json": {
+      "sha256": "39159f6b76d314eb9d40238f12df73f20d7899a1672a35827f2304784e319a8a",
+      "bytes": 33049
+    },
+    "mandatory-regressions.json": {
+      "sha256": "47374f316ee63f1575f0611bd028d6d798dbaf152defd5b1a0e352a498af9f16",
+      "bytes": 1524
+    },
+    "review-rows.jsonl": {
+      "sha256": "a8e101994f0d5d8c5bbefd50fc3ad15c323298d446169cd6161338bd77084660",
+      "bytes": 1054968
+    }
+  },
+  "newline": "UTF-8 LF; every nonempty list ends in LF",
+  "selectorStatus": "constructed; model reconciliation and dependency review pending",
+  "semanticStatus": "not a new semantic read or independent acceptance",
+  "mandatoryRegressions": "All15 catalog rules remain required; all-scope rules are hashed runtime/context requirements, not inflated semantic UID coverage.",
+  "runtimeContext": "Nontranslatable consumer code and case metadata remain separately hashed in consumer-preflight/adjudication receipts; never create fake translation IDs.",
+  "nextReview": "First closure has not been semantically reviewed; review complete repaired current closure. Preserve immutable previous and current lists for future exact delta cycles.",
+  "selectorRepair": {
+    "previousDirectory": "localization/review/ru-correction-cycle-01/closure-01",
+    "previousManifestSha256": "e837918cee06b265fe2baef74e675018bc6cf23797897b5f446338e43de2de59",
+    "addedOccurrences": 44,
+    "removedOccurrences": 0,
+    "reason": "Repair owning-offer/hearing/press/personnel family selectors and indirect contact/selected-employee bindings. Original closure had not been reviewed, so complete current closure review remains pending."
+  }
+}

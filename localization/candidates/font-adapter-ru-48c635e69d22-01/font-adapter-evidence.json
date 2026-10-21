@@ -1,0 +1,20 @@
+{
+  "status": "static-font-hooks-passed-runtime-pending",
+  "candidateSha256": "48c635e69d223b7bf954c8675303760062d4aebd82d909c95b3130faae983971",
+  "parentAssemblySha256": "d04abe6701bf1f3037f720f4a9743008097c2d323d9c242ee1fafa2f6d6432b2",
+  "outputAssemblySha256": "4f352ffb2ca04ad3c718fc523573bb1485c550d1c40ec8fad8d1308031e77687",
+  "fontRuntimeSha256": "bf565c3aff32d91652456228ed289d8969795e9674ace6a53b2e3f22655045bf",
+  "parentEvidenceSha256": "db021d51bc908cc43304dca240209ae02fc6c77f0a7309c35d359518aab4af4f",
+  "runtimeEvidenceSha256": "21ba77b79b0ac13157d79ead2fb87ac762460fa2c53e4f51f5655c83ed687ffe",
+  "originalMethodsCompared": 12988,
+  "originalInstructionProjectionExact": true,
+  "readbackGraphExact": true,
+  "changedMethods": [
+    "System.Void TextDatabase::ApplyLanguageChange(UnityEngine.SystemLanguage)",
+    "System.Void TMPro.TextMeshPro::OnEnable()",
+    "System.Void TMPro.TextMeshProUGUI::OnEnable()",
+    "System.Void TMPro.TMP_Text::set_font(TMPro.TMP_FontAsset)"
+  ],
+  "qaBridgePresent": true,
+  "fontRuntimeHasQAReferences": false
+}

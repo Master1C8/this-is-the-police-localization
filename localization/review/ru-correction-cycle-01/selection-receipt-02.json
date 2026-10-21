@@ -1,0 +1,21 @@
+{
+  "kind": "adjudicated-selection-text-contract-passed",
+  "baselineSha256": "177fb524f90004c9d1c1e9fc9f50d2154a9c708f3d69d15fbd5e0df32acd7123",
+  "proposalRowsSha256": "ae770a72c645be38261317b8cf442d4cfeff62c438909e698208fcbd8d794903",
+  "adjudications": {
+    "localization/review/ru-correction-cycle-01/adjudication/001-proposals-000-029.json": "a3a0019b316a1bd1a48065900921f743064f11065360e48affe55af8e6a43224",
+    "localization/review/ru-correction-cycle-01/adjudication/002-proposals-030-156.json": "ca89b6cbf10b2916ece356ebe8a9e7f461315938ade470f37034371f2f17316c",
+    "localization/review/ru-correction-cycle-01/adjudication/003-proposals-157-207.json": "eb2913d1d68f01efbb24ebb3fd873651ea410d9d5ce5e151484215d35680495e",
+    "localization/review/ru-correction-cycle-01/adjudication/004-first-gang-actor-delta.json": "e3769fbdb8be601a3c0fcd3975908aa9b4745de2a5ce4f5dff764fbfa2dd8382",
+    "localization/review/ru-correction-cycle-01/adjudication/005-first-gang-quote-delta.json": "5aaf70def2eaef2b4ae5311bf3b77ccd85308e2c831bdfaa1e990dc77be6828b"
+  },
+  "proposalCount": 208,
+  "changedOccurrences": 207,
+  "candidateSha256": "48c635e69d223b7bf954c8675303760062d4aebd82d909c95b3130faae983971",
+  "correctionsSha256": "6507fd69989f9c590179d0dd6b8cfe97d7de2c0c27892f48195f15f8a031ecc2",
+  "validatorSha256": "8380b7b6b48fe4e2ad2dacf1d76eb0df2c4c933f8685db5bd04e9cec8a98a3f8",
+  "authoredTargetsChanged": false,
+  "consumerPreflight": "pending",
+  "independentReview": "unavailable; author adjudication only",
+  "runtime": "pending"
+}

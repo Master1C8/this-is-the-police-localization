@@ -1,0 +1,1395 @@
+{
+  "status": "all62display-bindings-staged-readback-passed-runtime-pending",
+  "candidateSha256": "48c635e69d223b7bf954c8675303760062d4aebd82d909c95b3130faae983971",
+  "reports": [
+    {
+      "asset": "level12",
+      "sha256": "1c251cc3810ef410a4be83792df9a398a58b272909bc5ec68151eee046c8bd77",
+      "originalObjectsCompared": 653,
+      "changedOriginalObjectIds": [
+        45,
+        62,
+        65,
+        128,
+        143
+      ],
+      "addedLocalizers": [
+        {
+          "uid": "ui:level12:485:m_text",
+          "key": "VNR_UI_level12_485_m_text",
+          "gameObject": 45,
+          "textObject": 485,
+          "newLocalizer": 654,
+          "data": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 45
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 1,
+              "m_PathID": 150
+            },
+            "m_Name": "",
+            "Text": {
+              "m_FileID": 0,
+              "m_PathID": 485
+            },
+            "TextId": "VNR_UI_level12_485_m_text"
+          }
+        },
+        {
+          "uid": "ui:level12:491:m_text",
+          "key": "VNR_UI_level12_491_m_text",
+          "gameObject": 128,
+          "textObject": 491,
+          "newLocalizer": 655,
+          "data": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 128
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 1,
+              "m_PathID": 150
+            },
+            "m_Name": "",
+            "Text": {
+              "m_FileID": 0,
+              "m_PathID": 491
+            },
+            "TextId": "VNR_UI_level12_491_m_text"
+          }
+        },
+        {
+          "uid": "ui:level12:493:m_text",
+          "key": "VNR_UI_level12_493_m_text",
+          "gameObject": 143,
+          "textObject": 493,
+          "newLocalizer": 656,
+          "data": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 143
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 1,
+              "m_PathID": 150
+            },
+            "m_Name": "",
+            "Text": {
+              "m_FileID": 0,
+              "m_PathID": 493
+            },
+            "TextId": "VNR_UI_level12_493_m_text"
+          }
+        },
+        {
+          "uid": "ui:level12:494:m_text",
+          "key": "VNR_UI_level12_494_m_text",
+          "gameObject": 62,
+          "textObject": 494,
+          "newLocalizer": 657,
+          "data": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 62
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 1,
+              "m_PathID": 150
+            },
+            "m_Name": "",
+            "Text": {
+              "m_FileID": 0,
+              "m_PathID": 494
+            },
+            "TextId": "VNR_UI_level12_494_m_text"
+          }
+        },
+        {
+          "uid": "ui:level12:495:m_text",
+          "key": "VNR_UI_level12_495_m_text",
+          "gameObject": 65,
+          "textObject": 495,
+          "newLocalizer": 658,
+          "data": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 65
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 1,
+              "m_PathID": 150
+            },
+            "m_Name": "",
+            "Text": {
+              "m_FileID": 0,
+              "m_PathID": 495
+            },
+            "TextId": "VNR_UI_level12_495_m_text"
+          }
+        }
+      ],
+      "originalTypeAndScriptTablesExact": true,
+      "serializedEnglishTextObjectsExact": true
+    },
+    {
+      "asset": "level13",
+      "sha256": "e804a36422324f36cc6d68f23e2327fe524704a00f6c13a7b1290048aa34f316",
+      "originalObjectsCompared": 380,
+      "changedOriginalObjectIds": [
+        25,
+        35,
+        47,
+        48,
+        57,
+        60,
+        65,
+        74,
+        76
+      ],
+      "addedLocalizers": [
+        {
+          "uid": "ui:level13:270:m_text",
+          "key": "VNR_UI_level13_270_m_text",
+          "gameObject": 25,
+          "textObject": 270,
+          "newLocalizer": 381,
+          "data": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 25
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 1,
+              "m_PathID": 150
+            },
+            "m_Name": "",
+            "Text": {
+              "m_FileID": 0,
+              "m_PathID": 270
+            },
+            "TextId": "VNR_UI_level13_270_m_text"
+          }
+        },
+        {
+          "uid": "ui:level13:272:m_text",
+          "key": "VNR_UI_level13_272_m_text",
+          "gameObject": 35,
+          "textObject": 272,
+          "newLocalizer": 382,
+          "data": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 35
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 1,
+              "m_PathID": 150
+            },
+            "m_Name": "",
+            "Text": {
+              "m_FileID": 0,
+              "m_PathID": 272
+            },
+            "TextId": "VNR_UI_level13_272_m_text"
+          }
+        },
+        {
+          "uid": "ui:level13:277:m_text",
+          "key": "VNR_UI_level13_277_m_text",
+          "gameObject": 47,
+          "textObject": 277,
+          "newLocalizer": 383,
+          "data": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 47
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 1,
+              "m_PathID": 150
+            },
+            "m_Name": "",
+            "Text": {
+              "m_FileID": 0,
+              "m_PathID": 277
+            },
+            "TextId": "VNR_UI_level13_277_m_text"
+          }
+        },
+        {
+          "uid": "ui:level13:278:m_text",
+          "key": "VNR_UI_level13_278_m_text",
+          "gameObject": 48,
+          "textObject": 278,
+          "newLocalizer": 384,
+          "data": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 48
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 1,
+              "m_PathID": 150
+            },
+            "m_Name": "",
+            "Text": {
+              "m_FileID": 0,
+              "m_PathID": 278
+            },
+            "TextId": "VNR_UI_level13_278_m_text"
+          }
+        },
+        {
+          "uid": "ui:level13:283:m_text",
+          "key": "VNR_UI_level13_283_m_text",
+          "gameObject": 57,
+          "textObject": 283,
+          "newLocalizer": 385,
+          "data": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 57
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 1,
+              "m_PathID": 150
+            },
+            "m_Name": "",
+            "Text": {
+              "m_FileID": 0,
+              "m_PathID": 283
+            },
+            "TextId": "VNR_UI_level13_283_m_text"
+          }
+        },
+        {
+          "uid": "ui:level13:285:m_text",
+          "key": "VNR_UI_level13_285_m_text",
+          "gameObject": 60,
+          "textObject": 285,
+          "newLocalizer": 386,
+          "data": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 60
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 1,
+              "m_PathID": 150
+            },
+            "m_Name": "",
+            "Text": {
+              "m_FileID": 0,
+              "m_PathID": 285
+            },
+            "TextId": "VNR_UI_level13_285_m_text"
+          }
+        },
+        {
+          "uid": "ui:level13:287:m_text",
+          "key": "VNR_UI_level13_287_m_text",
+          "gameObject": 65,
+          "textObject": 287,
+          "newLocalizer": 387,
+          "data": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 65
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 1,
+              "m_PathID": 150
+            },
+            "m_Name": "",
+            "Text": {
+              "m_FileID": 0,
+              "m_PathID": 287
+            },
+            "TextId": "VNR_UI_level13_287_m_text"
+          }
+        },
+        {
+          "uid": "ui:level13:290:m_text",
+          "key": "VNR_UI_level13_290_m_text",
+          "gameObject": 74,
+          "textObject": 290,
+          "newLocalizer": 388,
+          "data": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 74
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 1,
+              "m_PathID": 150
+            },
+            "m_Name": "",
+            "Text": {
+              "m_FileID": 0,
+              "m_PathID": 290
+            },
+            "TextId": "VNR_UI_level13_290_m_text"
+          }
+        },
+        {
+          "uid": "ui:level13:291:m_text",
+          "key": "VNR_UI_level13_291_m_text",
+          "gameObject": 76,
+          "textObject": 291,
+          "newLocalizer": 389,
+          "data": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 76
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 1,
+              "m_PathID": 150
+            },
+            "m_Name": "",
+            "Text": {
+              "m_FileID": 0,
+              "m_PathID": 291
+            },
+            "TextId": "VNR_UI_level13_291_m_text"
+          }
+        }
+      ],
+      "originalTypeAndScriptTablesExact": true,
+      "serializedEnglishTextObjectsExact": true
+    },
+    {
+      "asset": "level18",
+      "sha256": "6aa95ee8596fe7e9d9b0cc295887eca5e123ef04ebd4abda823e07a335ce0643",
+      "originalObjectsCompared": 711,
+      "changedOriginalObjectIds": [
+        63,
+        110,
+        112
+      ],
+      "addedLocalizers": [
+        {
+          "uid": "ui:level18:470:m_text",
+          "key": "VNR_UI_level18_470_m_text",
+          "gameObject": 63,
+          "textObject": 470,
+          "newLocalizer": 712,
+          "data": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 63
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 1,
+              "m_PathID": 150
+            },
+            "m_Name": "",
+            "Text": {
+              "m_FileID": 0,
+              "m_PathID": 470
+            },
+            "TextId": "VNR_UI_level18_470_m_text"
+          }
+        },
+        {
+          "uid": "ui:level18:480:m_text",
+          "key": "VNR_UI_level18_480_m_text",
+          "gameObject": 110,
+          "textObject": 480,
+          "newLocalizer": 713,
+          "data": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 110
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 1,
+              "m_PathID": 150
+            },
+            "m_Name": "",
+            "Text": {
+              "m_FileID": 0,
+              "m_PathID": 480
+            },
+            "TextId": "VNR_UI_level18_480_m_text"
+          }
+        },
+        {
+          "uid": "ui:level18:481:m_text",
+          "key": "VNR_UI_level18_481_m_text",
+          "gameObject": 112,
+          "textObject": 481,
+          "newLocalizer": 714,
+          "data": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 112
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 1,
+              "m_PathID": 150
+            },
+            "m_Name": "",
+            "Text": {
+              "m_FileID": 0,
+              "m_PathID": 481
+            },
+            "TextId": "VNR_UI_level18_481_m_text"
+          }
+        }
+      ],
+      "originalTypeAndScriptTablesExact": true,
+      "serializedEnglishTextObjectsExact": true
+    },
+    {
+      "asset": "level20",
+      "sha256": "61cb5b9f02b13d88014ebcde5af5cd00a424da5b5e7a638327194f78a5c54ef9",
+      "originalObjectsCompared": 587,
+      "changedOriginalObjectIds": [
+        76
+      ],
+      "addedLocalizers": [
+        {
+          "uid": "ui:level20:408:m_text",
+          "key": "VNR_UI_level20_408_m_text",
+          "gameObject": 76,
+          "textObject": 408,
+          "newLocalizer": 588,
+          "data": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 76
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 1,
+              "m_PathID": 150
+            },
+            "m_Name": "",
+            "Text": {
+              "m_FileID": 0,
+              "m_PathID": 408
+            },
+            "TextId": "VNR_UI_level20_408_m_text"
+          }
+        }
+      ],
+      "originalTypeAndScriptTablesExact": true,
+      "serializedEnglishTextObjectsExact": true
+    },
+    {
+      "asset": "level5",
+      "sha256": "d263f1b83255dec6f3c37f5e6375ffcf6b13f09000102495dc8736f109295b7f",
+      "originalObjectsCompared": 1577,
+      "changedOriginalObjectIds": [
+        285
+      ],
+      "addedLocalizers": [
+        {
+          "uid": "ui:level5:1075:m_text",
+          "key": "VNR_UI_level5_1075_m_text",
+          "gameObject": 285,
+          "textObject": 1075,
+          "newLocalizer": 1578,
+          "data": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 285
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 1,
+              "m_PathID": 150
+            },
+            "m_Name": "",
+            "Text": {
+              "m_FileID": 0,
+              "m_PathID": 1075
+            },
+            "TextId": "VNR_UI_level5_1075_m_text"
+          }
+        }
+      ],
+      "originalTypeAndScriptTablesExact": true,
+      "serializedEnglishTextObjectsExact": true
+    },
+    {
+      "asset": "resources.assets",
+      "sha256": "9b2d6acdd2790ff513cf7ae215211c7283827fc4c5e5b612ff1c51f694fa1d7d",
+      "originalObjectsCompared": 55732,
+      "changedOriginalObjectIds": [
+        6724,
+        6779,
+        7149,
+        7512,
+        7866,
+        8009,
+        8244,
+        8495,
+        8784,
+        8878,
+        8919,
+        10204,
+        10391,
+        10584,
+        12406,
+        12985,
+        13000,
+        13106,
+        13711,
+        14262,
+        14513,
+        14950,
+        15094,
+        15841,
+        15951,
+        15967,
+        16020,
+        16082,
+        39290
+      ],
+      "addedLocalizers": [
+        {
+          "uid": "ui:resources.assets:42871:m_text",
+          "key": "VNR_UI_resources_assets_42871_m_text",
+          "gameObject": 13106,
+          "textObject": 42871,
+          "newLocalizer": 55733,
+          "data": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 13106
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 1,
+              "m_PathID": 150
+            },
+            "m_Name": "",
+            "Text": {
+              "m_FileID": 0,
+              "m_PathID": 42871
+            },
+            "TextId": "VNR_UI_resources_assets_42871_m_text"
+          }
+        },
+        {
+          "uid": "ui:resources.assets:46297:m_text",
+          "key": "VNR_UI_resources_assets_46297_m_text",
+          "gameObject": 7866,
+          "textObject": 46297,
+          "newLocalizer": 55734,
+          "data": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 7866
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 1,
+              "m_PathID": 150
+            },
+            "m_Name": "",
+            "Text": {
+              "m_FileID": 0,
+              "m_PathID": 46297
+            },
+            "TextId": "VNR_UI_resources_assets_46297_m_text"
+          }
+        },
+        {
+          "uid": "ui:resources.assets:50346:m_text",
+          "key": "VNR_UI_resources_assets_50346_m_text",
+          "gameObject": 8919,
+          "textObject": 50346,
+          "newLocalizer": 55735,
+          "data": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 8919
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 1,
+              "m_PathID": 150
+            },
+            "m_Name": "",
+            "Text": {
+              "m_FileID": 0,
+              "m_PathID": 50346
+            },
+            "TextId": "VNR_UI_resources_assets_50346_m_text"
+          }
+        },
+        {
+          "uid": "ui:resources.assets:50746:m_text",
+          "key": "VNR_UI_resources_assets_50746_m_text",
+          "gameObject": 7512,
+          "textObject": 50746,
+          "newLocalizer": 55736,
+          "data": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 7512
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 1,
+              "m_PathID": 150
+            },
+            "m_Name": "",
+            "Text": {
+              "m_FileID": 0,
+              "m_PathID": 50746
+            },
+            "TextId": "VNR_UI_resources_assets_50746_m_text"
+          }
+        },
+        {
+          "uid": "ui:resources.assets:52857:m_text",
+          "key": "VNR_UI_resources_assets_52857_m_text",
+          "gameObject": 14262,
+          "textObject": 52857,
+          "newLocalizer": 55737,
+          "data": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 14262
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 1,
+              "m_PathID": 150
+            },
+            "m_Name": "",
+            "Text": {
+              "m_FileID": 0,
+              "m_PathID": 52857
+            },
+            "TextId": "VNR_UI_resources_assets_52857_m_text"
+          }
+        },
+        {
+          "uid": "ui:resources.assets:40842:m_text",
+          "key": "VNR_UI_resources_assets_40842_m_text",
+          "gameObject": 6779,
+          "textObject": 40842,
+          "newLocalizer": 55738,
+          "data": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 6779
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 1,
+              "m_PathID": 150
+            },
+            "m_Name": "",
+            "Text": {
+              "m_FileID": 0,
+              "m_PathID": 40842
+            },
+            "TextId": "VNR_UI_resources_assets_40842_m_text"
+          }
+        },
+        {
+          "uid": "ui:resources.assets:40887:m_text",
+          "key": "VNR_UI_resources_assets_40887_m_text",
+          "gameObject": 8009,
+          "textObject": 40887,
+          "newLocalizer": 55739,
+          "data": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 8009
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 1,
+              "m_PathID": 150
+            },
+            "m_Name": "",
+            "Text": {
+              "m_FileID": 0,
+              "m_PathID": 40887
+            },
+            "TextId": "VNR_UI_resources_assets_40887_m_text"
+          }
+        },
+        {
+          "uid": "ui:resources.assets:41692:m_text",
+          "key": "VNR_UI_resources_assets_41692_m_text",
+          "gameObject": 8784,
+          "textObject": 41692,
+          "newLocalizer": 55740,
+          "data": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 8784
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 1,
+              "m_PathID": 150
+            },
+            "m_Name": "",
+            "Text": {
+              "m_FileID": 0,
+              "m_PathID": 41692
+            },
+            "TextId": "VNR_UI_resources_assets_41692_m_text"
+          }
+        },
+        {
+          "uid": "ui:resources.assets:41694:m_text",
+          "key": "VNR_UI_resources_assets_41694_m_text",
+          "gameObject": 14513,
+          "textObject": 41694,
+          "newLocalizer": 55741,
+          "data": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 14513
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 1,
+              "m_PathID": 150
+            },
+            "m_Name": "",
+            "Text": {
+              "m_FileID": 0,
+              "m_PathID": 41694
+            },
+            "TextId": "VNR_UI_resources_assets_41694_m_text"
+          }
+        },
+        {
+          "uid": "ui:resources.assets:41758:m_text",
+          "key": "VNR_UI_resources_assets_41758_m_text",
+          "gameObject": 15841,
+          "textObject": 41758,
+          "newLocalizer": 55742,
+          "data": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 15841
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 1,
+              "m_PathID": 150
+            },
+            "m_Name": "",
+            "Text": {
+              "m_FileID": 0,
+              "m_PathID": 41758
+            },
+            "TextId": "VNR_UI_resources_assets_41758_m_text"
+          }
+        },
+        {
+          "uid": "ui:resources.assets:42133:m_text",
+          "key": "VNR_UI_resources_assets_42133_m_text",
+          "gameObject": 12406,
+          "textObject": 42133,
+          "newLocalizer": 55743,
+          "data": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 12406
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 1,
+              "m_PathID": 150
+            },
+            "m_Name": "",
+            "Text": {
+              "m_FileID": 0,
+              "m_PathID": 42133
+            },
+            "TextId": "VNR_UI_resources_assets_42133_m_text"
+          }
+        },
+        {
+          "uid": "ui:resources.assets:42607:m_text",
+          "key": "VNR_UI_resources_assets_42607_m_text",
+          "gameObject": 8495,
+          "textObject": 42607,
+          "newLocalizer": 55744,
+          "data": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 8495
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 1,
+              "m_PathID": 150
+            },
+            "m_Name": "",
+            "Text": {
+              "m_FileID": 0,
+              "m_PathID": 42607
+            },
+            "TextId": "VNR_UI_resources_assets_42607_m_text"
+          }
+        },
+        {
+          "uid": "ui:resources.assets:43926:m_text",
+          "key": "VNR_UI_resources_assets_43926_m_text",
+          "gameObject": 8878,
+          "textObject": 43926,
+          "newLocalizer": 55745,
+          "data": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 8878
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 1,
+              "m_PathID": 150
+            },
+            "m_Name": "",
+            "Text": {
+              "m_FileID": 0,
+              "m_PathID": 43926
+            },
+            "TextId": "VNR_UI_resources_assets_43926_m_text"
+          }
+        },
+        {
+          "uid": "ui:resources.assets:44429:m_text",
+          "key": "VNR_UI_resources_assets_44429_m_text",
+          "gameObject": 7149,
+          "textObject": 44429,
+          "newLocalizer": 55746,
+          "data": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 7149
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 1,
+              "m_PathID": 150
+            },
+            "m_Name": "",
+            "Text": {
+              "m_FileID": 0,
+              "m_PathID": 44429
+            },
+            "TextId": "VNR_UI_resources_assets_44429_m_text"
+          }
+        },
+        {
+          "uid": "ui:resources.assets:46061:m_text",
+          "key": "VNR_UI_resources_assets_46061_m_text",
+          "gameObject": 10391,
+          "textObject": 46061,
+          "newLocalizer": 55747,
+          "data": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 10391
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 1,
+              "m_PathID": 150
+            },
+            "m_Name": "",
+            "Text": {
+              "m_FileID": 0,
+              "m_PathID": 46061
+            },
+            "TextId": "VNR_UI_resources_assets_46061_m_text"
+          }
+        },
+        {
+          "uid": "ui:resources.assets:46096:m_text",
+          "key": "VNR_UI_resources_assets_46096_m_text",
+          "gameObject": 6724,
+          "textObject": 46096,
+          "newLocalizer": 55748,
+          "data": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 6724
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 1,
+              "m_PathID": 150
+            },
+            "m_Name": "",
+            "Text": {
+              "m_FileID": 0,
+              "m_PathID": 46096
+            },
+            "TextId": "VNR_UI_resources_assets_46096_m_text"
+          }
+        },
+        {
+          "uid": "ui:resources.assets:48549:m_text",
+          "key": "VNR_UI_resources_assets_48549_m_text",
+          "gameObject": 13000,
+          "textObject": 48549,
+          "newLocalizer": 55749,
+          "data": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 13000
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 1,
+              "m_PathID": 150
+            },
+            "m_Name": "",
+            "Text": {
+              "m_FileID": 0,
+              "m_PathID": 48549
+            },
+            "TextId": "VNR_UI_resources_assets_48549_m_text"
+          }
+        },
+        {
+          "uid": "ui:resources.assets:49433:m_text",
+          "key": "VNR_UI_resources_assets_49433_m_text",
+          "gameObject": 13711,
+          "textObject": 49433,
+          "newLocalizer": 55750,
+          "data": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 13711
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 1,
+              "m_PathID": 150
+            },
+            "m_Name": "",
+            "Text": {
+              "m_FileID": 0,
+              "m_PathID": 49433
+            },
+            "TextId": "VNR_UI_resources_assets_49433_m_text"
+          }
+        },
+        {
+          "uid": "ui:resources.assets:49752:m_text",
+          "key": "VNR_UI_resources_assets_49752_m_text",
+          "gameObject": 14950,
+          "textObject": 49752,
+          "newLocalizer": 55751,
+          "data": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 14950
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 1,
+              "m_PathID": 150
+            },
+            "m_Name": "",
+            "Text": {
+              "m_FileID": 0,
+              "m_PathID": 49752
+            },
+            "TextId": "VNR_UI_resources_assets_49752_m_text"
+          }
+        },
+        {
+          "uid": "ui:resources.assets:49928:m_text",
+          "key": "VNR_UI_resources_assets_49928_m_text",
+          "gameObject": 10204,
+          "textObject": 49928,
+          "newLocalizer": 55752,
+          "data": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 10204
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 1,
+              "m_PathID": 150
+            },
+            "m_Name": "",
+            "Text": {
+              "m_FileID": 0,
+              "m_PathID": 49928
+            },
+            "TextId": "VNR_UI_resources_assets_49928_m_text"
+          }
+        },
+        {
+          "uid": "ui:resources.assets:52824:m_text",
+          "key": "VNR_UI_resources_assets_52824_m_text",
+          "gameObject": 8244,
+          "textObject": 52824,
+          "newLocalizer": 55753,
+          "data": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 8244
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 1,
+              "m_PathID": 150
+            },
+            "m_Name": "",
+            "Text": {
+              "m_FileID": 0,
+              "m_PathID": 52824
+            },
+            "TextId": "VNR_UI_resources_assets_52824_m_text"
+          }
+        },
+        {
+          "uid": "ui:resources.assets:53501:m_text",
+          "key": "VNR_UI_resources_assets_53501_m_text",
+          "gameObject": 12985,
+          "textObject": 53501,
+          "newLocalizer": 55754,
+          "data": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 12985
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 1,
+              "m_PathID": 150
+            },
+            "m_Name": "",
+            "Text": {
+              "m_FileID": 0,
+              "m_PathID": 53501
+            },
+            "TextId": "VNR_UI_resources_assets_53501_m_text"
+          }
+        },
+        {
+          "uid": "ui:resources.assets:54713:m_text",
+          "key": "VNR_UI_resources_assets_54713_m_text",
+          "gameObject": 10584,
+          "textObject": 54713,
+          "newLocalizer": 55755,
+          "data": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 10584
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 1,
+              "m_PathID": 150
+            },
+            "m_Name": "",
+            "Text": {
+              "m_FileID": 0,
+              "m_PathID": 54713
+            },
+            "TextId": "VNR_UI_resources_assets_54713_m_text"
+          }
+        },
+        {
+          "uid": "ui:resources.assets:54759:m_text",
+          "key": "VNR_UI_resources_assets_54759_m_text",
+          "gameObject": 15094,
+          "textObject": 54759,
+          "newLocalizer": 55756,
+          "data": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 15094
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 1,
+              "m_PathID": 150
+            },
+            "m_Name": "",
+            "Text": {
+              "m_FileID": 0,
+              "m_PathID": 54759
+            },
+            "TextId": "VNR_UI_resources_assets_54759_m_text"
+          }
+        },
+        {
+          "uid": "ui:resources.assets:55224:m_text",
+          "key": "VNR_UI_resources_assets_55224_m_text",
+          "gameObject": 16082,
+          "textObject": 55224,
+          "newLocalizer": 55757,
+          "data": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 16082
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 1,
+              "m_PathID": 150
+            },
+            "m_Name": "",
+            "Text": {
+              "m_FileID": 0,
+              "m_PathID": 55224
+            },
+            "TextId": "VNR_UI_resources_assets_55224_m_text"
+          }
+        },
+        {
+          "uid": "ui:resources.assets:55355:m_text",
+          "key": "VNR_UI_resources_assets_55355_m_text",
+          "gameObject": 16020,
+          "textObject": 55355,
+          "newLocalizer": 55758,
+          "data": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 16020
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 1,
+              "m_PathID": 150
+            },
+            "m_Name": "",
+            "Text": {
+              "m_FileID": 0,
+              "m_PathID": 55355
+            },
+            "TextId": "VNR_UI_resources_assets_55355_m_text"
+          }
+        },
+        {
+          "uid": "ui:resources.assets:55413:m_text",
+          "key": "VNR_UI_resources_assets_55413_m_text",
+          "gameObject": 15951,
+          "textObject": 55413,
+          "newLocalizer": 55759,
+          "data": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 15951
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 1,
+              "m_PathID": 150
+            },
+            "m_Name": "",
+            "Text": {
+              "m_FileID": 0,
+              "m_PathID": 55413
+            },
+            "TextId": "VNR_UI_resources_assets_55413_m_text"
+          }
+        },
+        {
+          "uid": "ui:resources.assets:55486:m_text",
+          "key": "VNR_UI_resources_assets_55486_m_text",
+          "gameObject": 15967,
+          "textObject": 55486,
+          "newLocalizer": 55760,
+          "data": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 15967
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 1,
+              "m_PathID": 150
+            },
+            "m_Name": "",
+            "Text": {
+              "m_FileID": 0,
+              "m_PathID": 55486
+            },
+            "TextId": "VNR_UI_resources_assets_55486_m_text"
+          }
+        }
+      ],
+      "originalTypeAndScriptTablesExact": true,
+      "serializedEnglishTextObjectsExact": true
+    }
+  ],
+  "localizedUiBindings": 47,
+  "localizedCodeBindings": 15,
+  "runtimeTableOccurrences": 10297,
+  "addedRuntimeKeys": 62,
+  "original10235RowsNineValuesExactAgainstMainCandidate": true,
+  "allEightOriginalSlotsPreserved": true,
+  "adapterEvidenceSha256": "db021d51bc908cc43304dca240209ae02fc6c77f0a7309c35d359518aab4af4f",
+  "adapterEvidence": {
+    "status": "static-adapter-created-runtime-pending",
+    "candidateSha256": "48c635e69d223b7bf954c8675303760062d4aebd82d909c95b3130faae983971",
+    "parentAdapterEvidenceSha256": "7ecec57bbc4ef9a8d49299900a12fd44e774643de291c3a261e7eea5e7cd08b0",
+    "parentAssemblySha256": "c0deca60ea09fc552963c03b462cb94c9b573be681f289a667d078c6deb6bd2f",
+    "outputAssemblySha256": "d04abe6701bf1f3037f720f4a9743008097c2d323d9c242ee1fafa2f6d6432b2",
+    "bindings": [
+      {
+        "uid": "code:VersionNumberObject.Awake",
+        "id": "VNR_CODE_VersionNumberObject_Awake",
+        "owner": "System.Void VersionNumberObject::Awake()",
+        "kind": "prefix-concat-display",
+        "literalSha256": "74f20322a42a4afad5d2575d017b9514b81ea6769edaa8af4e04b8368532b2f2"
+      },
+      {
+        "uid": "code:WildCorruptionist.GamOver",
+        "id": "VNR_CODE_WildCorruptionist_GamOver",
+        "owner": "System.Void WildCorruptionist::GamOver(System.Boolean)",
+        "kind": "prefix-concat-display",
+        "literalSha256": "28f5b7175255236f10f439f4867ae385eeb524385d560e4bf5f8cb2b6cd4285a"
+      },
+      {
+        "uid": "code:CDPlayer.UpdateLCD/open",
+        "id": "VNR_CODE_CDPlayer_UpdateLCD_open",
+        "owner": "System.Void CDPlayer::UpdateLCD()",
+        "kind": "literal-display",
+        "literalSha256": "7997730fb63d798ad3a953fe53c4f13ccc8926f40c1984055887b56a6e8f61d1"
+      },
+      {
+        "uid": "code:CDPlayer.UpdateLCD/playing-start",
+        "id": "VNR_CODE_CDPlayer_UpdateLCD_playing_start",
+        "owner": "System.Void CDPlayer::UpdateLCD()",
+        "kind": "literal-display",
+        "literalSha256": "87963d6caa6af1dc5518e81c333c07b705f393710acd32be33b787ae17266e95"
+      },
+      {
+        "uid": "code:NewspaperManager.GetDefaultTitle",
+        "id": "VNR_CODE_NewspaperManager_GetDefaultTitle",
+        "owner": "System.String NewspaperManager::GetDefaultTitle(NewspaperTypes)",
+        "kind": "literal-display",
+        "literalSha256": "9cc1cb0935bf6056a126101b4328d478d00f02df4fedd53058f74d9b9239a222"
+      },
+      {
+        "uid": "code:ClearCacheButton.ClearCacheCoroutine/18",
+        "id": "VNR_CODE_ClearCacheButton_ClearCacheCoroutine_18",
+        "owner": "System.Boolean ClearCacheButton/<ClearCacheCoroutine>c__IteratorE::MoveNext()",
+        "kind": "literal-display",
+        "literalSha256": "8c7c54a7c18f7a2651ca1f38b7642656a7b84ca28a7f0b1c2e08a3da0ae5b74e"
+      },
+      {
+        "uid": "code:ClearCacheButton.ClearCacheCoroutine/20",
+        "id": "VNR_CODE_ClearCacheButton_ClearCacheCoroutine_20",
+        "owner": "System.Boolean ClearCacheButton/<ClearCacheCoroutine>c__IteratorE::MoveNext()",
+        "kind": "literal-display",
+        "literalSha256": "3da74d414ba19ebbf6f1651e20180fc348e547a172b778a1a8f2854f507599eb"
+      },
+      {
+        "uid": "code:UpdateDataButton.Update/39",
+        "id": "VNR_CODE_UpdateDataButton_Update_39",
+        "owner": "System.Void UpdateDataButton::Update()",
+        "kind": "literal-display",
+        "literalSha256": "893ee7d1bfc66089ddd310eec09f094cf61e64fa542f05d5bc2f7f9554476a48"
+      },
+      {
+        "uid": "code:UpdateDataButton.Update/51",
+        "id": "VNR_CODE_UpdateDataButton_Update_51",
+        "owner": "System.Void UpdateDataButton::Update()",
+        "kind": "literal-display",
+        "literalSha256": "f9e5c55d6bcdc9ef5fedaf32855d1173902280189188cf5300b0457e98ebffea"
+      },
+      {
+        "uid": "code:GoogleDataConnector.GetAllData/71",
+        "id": "VNR_CODE_GoogleDataConnector_GetAllData_71",
+        "owner": "System.Void GoogleDataConnector::GetAllData()",
+        "kind": "literal-display",
+        "literalSha256": "a49c215698cb738a1afca79259eabc09a0a003e12652f4e26e176ee4d1bcb88a"
+      },
+      {
+        "uid": "code:GoogleDataConnector.LoadDataFromWebRequest/151",
+        "id": "VNR_CODE_GoogleDataConnector_LoadDataFromWebRequest_151",
+        "owner": "System.Void GoogleDataConnector::LoadDataFromWebRequest(ISheetDataLoader,System.String,UnityEngine.WWW)",
+        "kind": "prefix-concat-display",
+        "literalSha256": "c44b94aca8fba9a471a17a2949f02698f0233b189aa0b0d1e5eb7bf62a32dc2f"
+      },
+      {
+        "uid": "code:GoogleDataConnector.LoadDataFromWebRequest/169",
+        "id": "VNR_CODE_GoogleDataConnector_LoadDataFromWebRequest_169",
+        "owner": "System.Void GoogleDataConnector::LoadDataFromWebRequest(ISheetDataLoader,System.String,UnityEngine.WWW)",
+        "kind": "literal-display",
+        "literalSha256": "8cb480a4e486287e1c4ed39e5024843a6f8bf6a6769778fa04f405c0b2b8cedc"
+      },
+      {
+        "uid": "code:GoogleDataConnector.LoadDataFromWebRequest/172",
+        "id": "VNR_CODE_GoogleDataConnector_LoadDataFromWebRequest_172",
+        "owner": "System.Void GoogleDataConnector::LoadDataFromWebRequest(ISheetDataLoader,System.String,UnityEngine.WWW)",
+        "kind": "literal-display",
+        "literalSha256": "a9246b05a0f26b3a05ab15a41733f85c5732943a9eec01ad862a5c72297d9b4f"
+      },
+      {
+        "uid": "code:GoogleDataConnector.LoadDataFromWebRequest/186",
+        "id": "VNR_CODE_GoogleDataConnector_LoadDataFromWebRequest_186",
+        "owner": "System.Void GoogleDataConnector::LoadDataFromWebRequest(ISheetDataLoader,System.String,UnityEngine.WWW)",
+        "kind": "prefix-concat-display",
+        "literalSha256": "b9c9587562cae8424654522bc18fc8af1b2c2d4de17c95fff812d06dfca039c5"
+      },
+      {
+        "uid": "code:GoogleDataConnector.LoadDataFromWebRequest/196",
+        "id": "VNR_CODE_GoogleDataConnector_LoadDataFromWebRequest_196",
+        "owner": "System.Void GoogleDataConnector::LoadDataFromWebRequest(ISheetDataLoader,System.String,UnityEngine.WWW)",
+        "kind": "literal-display",
+        "literalSha256": "3603d66ab54a7b540738188b874e7d8fedd939891caf0fd72fdd1b7e2585d32f"
+      }
+    ],
+    "originalMethodInstructionProjectionExact": true,
+    "projectionIncludesExceptionTopology": true,
+    "shortBranchEncoding": "Widened in modified methods; normalized control flow compared",
+    "originalMethodsCompared": 12986,
+    "addedMethods": [
+      "System.String TextDatabase::LocalizeVnrLiteral(System.String,System.String,System.Boolean)",
+      "System.Boolean UITextLocalizer::ShouldLocalizeVnrUI()"
+    ],
+    "changedMethods": [
+      "System.Boolean ClearCacheButton/<ClearCacheCoroutine>c__IteratorE::MoveNext()",
+      "System.String NewspaperManager::GetDefaultTitle(NewspaperTypes)",
+      "System.Void CDPlayer::UpdateLCD()",
+      "System.Void GoogleDataConnector::GetAllData()",
+      "System.Void GoogleDataConnector::LoadDataFromWebRequest(ISheetDataLoader,System.String,UnityEngine.WWW)",
+      "System.Void UITextLocalizer::Localize()",
+      "System.Void UpdateDataButton::Update()",
+      "System.Void VersionNumberObject::Awake()",
+      "System.Void WildCorruptionist::GamOver(System.Boolean)"
+    ],
+    "originalLocales": "Helper returns original literals unless actual TextDatabase.CurrentLanguage is1000. All old UI keys bypass supplemental gate. Runtime verification remains separate.",
+    "dynamicTemplateContract": "Supplemental UI keys update only while text equals sourceEN or authoredRU default; owner-supplied live data is retained.",
+    "noGameOrNetworkOperationsExecuted": true,
+    "qaBridgePresent": true
+  },
+  "fontIndexSha256": "e5a10724f62fb57f62f74a85c7245d89c0d1963613d7887e7e94453c29c63796",
+  "originalInstallationTouched": false,
+  "runtime": "not-launched"
+}

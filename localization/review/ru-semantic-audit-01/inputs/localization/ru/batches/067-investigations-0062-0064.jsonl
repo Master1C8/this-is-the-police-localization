@@ -1,0 +1,9 @@
+{"uid": "TextDatabase/06167", "ordinal": 6167, "id": "INVEST0062_TITLE", "source": "Massive riot", "target": "Массовые беспорядки", "protectedTokens": []}
+{"uid": "TextDatabase/06168", "ordinal": 6168, "id": "INVEST0062_DESC", "source": "A riot is rocking the streets. The instigator of the riot has escaped.", "target": "На улицах бушуют беспорядки. Зачинщику удалось скрыться.", "protectedTokens": []}
+{"uid": "TextDatabase/06185", "ordinal": 6185, "id": "INVEST0062_LOCATIONDESC1", "source": "The suspect is hanging around here with friends.", "target": "Подозреваемый проводит здесь время с друзьями.", "protectedTokens": []}
+{"uid": "TextDatabase/06186", "ordinal": 6186, "id": "INVEST0062_LOCATIONDESC2", "source": "The suspect's parents live here; he regularly visits them.", "target": "Здесь живут родители подозреваемого, которых он регулярно навещает.", "protectedTokens": []}
+{"uid": "TextDatabase/06187", "ordinal": 6187, "id": "INVEST0062_LOCATIONDESC3", "source": "The suspect buys drugs here.", "target": "Подозреваемый покупает здесь наркотики.", "protectedTokens": []}
+{"uid": "TextDatabase/06188", "ordinal": 6188, "id": "INVEST0063_TITLE", "source": "Murder", "target": "Убийство", "protectedTokens": []}
+{"uid": "TextDatabase/06189", "ordinal": 6189, "id": "INVEST0063_DESC", "source": "A neighbor discovered a man's mutilated corpse. No one witnessed the crime.", "target": "Кто-то из соседей обнаружил изуродованный труп мужчины. Свидетелей преступления нет.", "protectedTokens": []}
+{"uid": "TextDatabase/06209", "ordinal": 6209, "id": "INVEST0064_TITLE", "source": "Terrorism", "target": "Терроризм", "protectedTokens": []}
+{"uid": "TextDatabase/06210", "ordinal": 6210, "id": "INVEST0064_DESC", "source": "A distraught man threw a few grenades onto the street and disappeared. There were casualties.", "target": "Мужчина в исступлении бросил на улицу несколько гранат и исчез. Есть пострадавшие.", "protectedTokens": []}

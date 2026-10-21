@@ -1,0 +1,152 @@
+[
+  {
+    "id": "From",
+    "firstOrdinal": 689,
+    "repeatOrdinal": 964,
+    "equalEnglishText": true
+  },
+  {
+    "id": "ReinforcementTutorialTitle",
+    "firstOrdinal": 1101,
+    "repeatOrdinal": 1103,
+    "equalEnglishText": true
+  },
+  {
+    "id": "ReinforcementTutorial",
+    "firstOrdinal": 1102,
+    "repeatOrdinal": 1104,
+    "equalEnglishText": true
+  },
+  {
+    "id": "INVEST0065_TITLE",
+    "firstOrdinal": 6230,
+    "repeatOrdinal": 6251,
+    "equalEnglishText": true
+  },
+  {
+    "id": "INVEST0065_DESC",
+    "firstOrdinal": 6231,
+    "repeatOrdinal": 6252,
+    "equalEnglishText": true
+  },
+  {
+    "id": "INVEST0065_WITNESS1",
+    "firstOrdinal": 6232,
+    "repeatOrdinal": 6253,
+    "equalEnglishText": true
+  },
+  {
+    "id": "INVEST0065_CLUE1",
+    "firstOrdinal": 6233,
+    "repeatOrdinal": 6254,
+    "equalEnglishText": true
+  },
+  {
+    "id": "INVEST0065_WITNESS2",
+    "firstOrdinal": 6234,
+    "repeatOrdinal": 6255,
+    "equalEnglishText": true
+  },
+  {
+    "id": "INVEST0065_CLUE2",
+    "firstOrdinal": 6235,
+    "repeatOrdinal": 6256,
+    "equalEnglishText": true
+  },
+  {
+    "id": "INVEST0065_WITNESS3",
+    "firstOrdinal": 6236,
+    "repeatOrdinal": 6257,
+    "equalEnglishText": true
+  },
+  {
+    "id": "INVEST0065_CLUE3",
+    "firstOrdinal": 6237,
+    "repeatOrdinal": 6258,
+    "equalEnglishText": true
+  },
+  {
+    "id": "INVEST0065_WITNESS4",
+    "firstOrdinal": 6238,
+    "repeatOrdinal": 6259,
+    "equalEnglishText": true
+  },
+  {
+    "id": "INVEST0065_CLUE4",
+    "firstOrdinal": 6239,
+    "repeatOrdinal": 6260,
+    "equalEnglishText": true
+  },
+  {
+    "id": "INVEST0065_WITNESS5",
+    "firstOrdinal": 6240,
+    "repeatOrdinal": 6261,
+    "equalEnglishText": true
+  },
+  {
+    "id": "INVEST0065_CLUE5",
+    "firstOrdinal": 6241,
+    "repeatOrdinal": 6262,
+    "equalEnglishText": true
+  },
+  {
+    "id": "INVEST0065_SUSPECTNAME1",
+    "firstOrdinal": 6242,
+    "repeatOrdinal": 6263,
+    "equalEnglishText": true
+  },
+  {
+    "id": "INVEST0065_SUSPECTDESC1",
+    "firstOrdinal": 6243,
+    "repeatOrdinal": 6264,
+    "equalEnglishText": true
+  },
+  {
+    "id": "INVEST0065_SUSPECTNAME2",
+    "firstOrdinal": 6244,
+    "repeatOrdinal": 6265,
+    "equalEnglishText": true
+  },
+  {
+    "id": "INVEST0065_SUSPECTDESC2",
+    "firstOrdinal": 6245,
+    "repeatOrdinal": 6266,
+    "equalEnglishText": true
+  },
+  {
+    "id": "INVEST0065_SUSPECTNAME3",
+    "firstOrdinal": 6246,
+    "repeatOrdinal": 6267,
+    "equalEnglishText": true
+  },
+  {
+    "id": "INVEST0065_SUSPECTDESC3",
+    "firstOrdinal": 6247,
+    "repeatOrdinal": 6268,
+    "equalEnglishText": true
+  },
+  {
+    "id": "INVEST0065_LOCATIONDESC1",
+    "firstOrdinal": 6248,
+    "repeatOrdinal": 6269,
+    "equalEnglishText": true
+  },
+  {
+    "id": "INVEST0065_LOCATIONDESC2",
+    "firstOrdinal": 6249,
+    "repeatOrdinal": 6270,
+    "equalEnglishText": true
+  },
+  {
+    "id": "INVEST0065_LOCATIONDESC3",
+    "firstOrdinal": 6250,
+    "repeatOrdinal": 6271,
+    "equalEnglishText": true
+  },
+  {
+    "id": "CLIMAX0005_NAME",
+    "firstOrdinal": 9952,
+    "repeatOrdinal": 9953,
+    "equalEnglishText": true
+  }
+]

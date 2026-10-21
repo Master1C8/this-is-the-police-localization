@@ -1,0 +1,28 @@
+{
+  "target": "body:Mafia::get_OldMafiaFamilyName",
+  "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "matches": [
+    {
+      "type": "Mafia",
+      "method": "System.String Mafia::get_OldMafiaFamilyName()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldstr",
+          "operand": "OldMafiaFamilyName"
+        },
+        {
+          "offset": 5,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 10,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    }
+  ]
+}

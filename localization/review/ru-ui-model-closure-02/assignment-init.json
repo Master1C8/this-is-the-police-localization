@@ -1,0 +1,113 @@
+{
+  "target": "body:Assignment::Initialize",
+  "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "matches": [
+    {
+      "type": "Assignment",
+      "method": "System.Void Assignment::Initialize(CallData)",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 2,
+          "op": "stfld",
+          "operand": "CallData Assignment::data"
+        },
+        {
+          "offset": 7,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 8,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 9,
+          "op": "ldfld",
+          "operand": "System.String BaseData::Id"
+        },
+        {
+          "offset": 14,
+          "op": "call",
+          "operand": "System.Void Assignment::set_Id(System.String)"
+        },
+        {
+          "offset": 19,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 20,
+          "op": "call",
+          "operand": "LocationDatabase LocationDatabase::get_Instance()"
+        },
+        {
+          "offset": 25,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 26,
+          "op": "ldfld",
+          "operand": "System.String CallData::LocationId"
+        },
+        {
+          "offset": 31,
+          "op": "callvirt",
+          "operand": "TData BaseDatabase\u00602\u003CLocationDatabase,LocationData\u003E::get_Item(System.String)"
+        },
+        {
+          "offset": 36,
+          "op": "newobj",
+          "operand": "System.Void Location::.ctor(LocationData)"
+        },
+        {
+          "offset": 41,
+          "op": "call",
+          "operand": "System.Void Assignment::set_Location(Location)"
+        },
+        {
+          "offset": 46,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 47,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 48,
+          "op": "ldfld",
+          "operand": "System.Single CallData::Time"
+        },
+        {
+          "offset": 53,
+          "op": "call",
+          "operand": "System.Single GameUtilities::DataTimeToGameTime(System.Single)"
+        },
+        {
+          "offset": 58,
+          "op": "callvirt",
+          "operand": "System.Void Assignment::set_Time(System.Single)"
+        },
+        {
+          "offset": 63,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    }
+  ]
+}

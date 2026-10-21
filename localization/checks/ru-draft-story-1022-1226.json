@@ -1,0 +1,126 @@
+{
+  "kind": "bounded-structural-story-coverage-not-semantic-or-runtime-acceptance",
+  "sourceInputs": [
+    {
+      "path": "text/source.en.jsonl",
+      "kind": "game-text",
+      "sourceLocale": "en",
+      "occurrences": 10235,
+      "sha256": "06345d938d61582b97c96e7a076156afbfe40092d2e9208eb6b792dc316efe85"
+    },
+    {
+      "path": "text/extensions/ui-source.en.jsonl",
+      "kind": "serialized-logical-text",
+      "occurrences": 47,
+      "sha256": "e3ec511c28dc76d2169fd9d005088d5f68ea9cf9d2327ce149ee43b4479c39ce",
+      "sourceLocale": "en"
+    },
+    {
+      "path": "text/extensions/code-source.en.jsonl",
+      "kind": "code-visible-text",
+      "occurrences": 15,
+      "sha256": "b9413508fdb5fe7be593bc709b39a93af0fcf47898fe946cb4f5c1de1c05a152",
+      "sourceLocale": "en"
+    }
+  ],
+  "glossarySha256": "43624bb87654f84143e6e7db4516a96e11e200a6fb08895f1dd6a441aef01e15",
+  "draftSha256": "a59af1f135208150558551e933240155dc12fd2fe5b9a55a0051094ab8fe823f",
+  "translatedOnlySha256": "b07150f9ca4a1cc6a89aa7ec6b0ae0b11b4e7a59f30a64a18f7a3042e8824f31",
+  "storyContext": {
+    "path": "localization/assets/context/StorySceneDatabase.json",
+    "sha256": "37dbd80704b829eec3b094e208e5d55a03953f90eb38d13f1487f50c73868eb8"
+  },
+  "storyRange": [
+    1,
+    1226
+  ],
+  "nonemptyAuthored": 890,
+  "exactEmptyPreserved": 336,
+  "missingNonemptyTargets": 0,
+  "speakerPrefixesObserved": {
+    "EMMA": [
+      "ЭММА"
+    ],
+    "JACK": [
+      "ДЖЕК"
+    ],
+    "ROGERS": [
+      "РОДЖЕРС"
+    ],
+    "STARR": [
+      "СТАРР"
+    ],
+    "KENDRICK": [
+      "КЕНДРИК"
+    ],
+    "JEHOVAH'S WITNESS": [
+      "СВИДЕТЕЛЬ ИЕГОВЫ"
+    ],
+    "SALLY": [
+      "САЛЛИ"
+    ],
+    "SAND": [
+      "СЭНД"
+    ],
+    "VARGA": [
+      "ВАРГА"
+    ],
+    "MAN": [
+      "МУЖЧИНА"
+    ],
+    "STETT": [
+      "СТЕТТ"
+    ],
+    "PAULSEN": [
+      "ПОЛСЕН"
+    ],
+    "KRUCHINSKY": [
+      "КРУЧИНСКИЙ"
+    ],
+    "CHAFFEE": [
+      "ЧАФФИ"
+    ],
+    "WAITRESS": [
+      "ОФИЦИАНТКА"
+    ],
+    "???": [
+      "???"
+    ],
+    "LANA": [
+      "ЛАНА"
+    ],
+    "FEDERAL 1": [
+      "ФЕДЕРАЛ 1"
+    ],
+    "FEDERAL 2": [
+      "ФЕДЕРАЛ 2"
+    ],
+    "PALMER": [
+      "ПАЛМЕР"
+    ]
+  },
+  "speakerNormalization": "Trim source label whitespace for comparison; explicit PALME alias maps to PALMER. Original source fields remain exact.",
+  "identicalEnglishGroupsWithConsistentTargets": 40,
+  "reviewedContextualRepeatGroups": 1,
+  "contextualExceptions": {
+    "path": "localization/review/ru-contextual-repeat-decisions.draft.json",
+    "sha256": "de0e31c30fe2aebe6560e705489d80292550c0244feac9222a82a534f37dcf5b"
+  },
+  "callbackRepeatControl": [
+    "SCENE0080_TEXT",
+    "SCENE1183_TEXT"
+  ],
+  "branchControls": [
+    "SCENE1088 -> S29-1",
+    "SCENE1103 -> S29-2"
+  ],
+  "digitSpotChecks": [
+    1120,
+    1214,
+    1217
+  ],
+  "allSourceBatchGlossaryAndOutputHashesVerified": true,
+  "protectedContracts": "Assembler passed exact source fields, placeholders, tags, duplicate IDs and story-colon checks on authored rows.",
+  "fullSemanticAudit": "pending",
+  "runtimeFinalWording": "not tested"
+}

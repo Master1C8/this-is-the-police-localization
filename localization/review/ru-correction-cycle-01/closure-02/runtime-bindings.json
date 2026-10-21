@@ -1,0 +1,1311 @@
+[
+  {
+    "uid": "TextDatabase/00859",
+    "id": "SnitchMessageFrom",
+    "reasons": [
+      "shared employee selector warning/refusal sibling templates and labels"
+    ]
+  },
+  {
+    "uid": "TextDatabase/00860",
+    "id": "SnitchMessageTitle",
+    "reasons": [
+      "shared employee selector warning/refusal sibling templates and labels"
+    ]
+  },
+  {
+    "uid": "TextDatabase/00861",
+    "id": "SnitchPayDayMessageShort",
+    "reasons": [
+      "shared employee selector warning/refusal sibling templates and labels"
+    ]
+  },
+  {
+    "uid": "TextDatabase/00862",
+    "id": "SnitchPayDayMessage",
+    "reasons": [
+      "shared employee selector warning/refusal sibling templates and labels"
+    ]
+  },
+  {
+    "uid": "TextDatabase/00863",
+    "id": "SnitchNotPaidMessageShort",
+    "reasons": [
+      "shared employee selector warning/refusal sibling templates and labels"
+    ]
+  },
+  {
+    "uid": "TextDatabase/00864",
+    "id": "SnitchNotPaidMessage",
+    "reasons": [
+      "shared employee selector warning/refusal sibling templates and labels"
+    ]
+  },
+  {
+    "uid": "TextDatabase/00865",
+    "id": "SnitchStaffWarningMessageShort",
+    "reasons": [
+      "shared employee selector warning/refusal sibling templates and labels"
+    ]
+  },
+  {
+    "uid": "TextDatabase/00866",
+    "id": "SnitchStaffWarningMessage",
+    "reasons": [
+      "shared employee selector warning/refusal sibling templates and labels"
+    ]
+  },
+  {
+    "uid": "TextDatabase/00867",
+    "id": "SnitchKilledMessageShort",
+    "reasons": [
+      "shared employee selector warning/refusal sibling templates and labels"
+    ]
+  },
+  {
+    "uid": "TextDatabase/00868",
+    "id": "SnitchKilledMessage",
+    "reasons": [
+      "shared employee selector warning/refusal sibling templates and labels"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01224",
+    "id": "SmartAssDeputyMessageTitle",
+    "reasons": [
+      "shared employee selector warning/refusal sibling templates and labels"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01225",
+    "id": "SmartAssDeputyMessageText",
+    "reasons": [
+      "shared employee selector warning/refusal sibling templates and labels"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01226",
+    "id": "SmartAssTitle",
+    "reasons": [
+      "shared employee selector warning/refusal sibling templates and labels"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01227",
+    "id": "SmartAssMessage1",
+    "reasons": [
+      "shared employee selector warning/refusal sibling templates and labels"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01228",
+    "id": "SmartAssMessage2",
+    "reasons": [
+      "shared employee selector warning/refusal sibling templates and labels"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01477",
+    "id": "SIDE0015_RESULT_FEMALE",
+    "reasons": [
+      "shared dynamic employee-name replacement surface"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01478",
+    "id": "SIDE0017_RESULT_FEMALE",
+    "reasons": [
+      "shared dynamic employee-name replacement surface"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01479",
+    "id": "SIDE0020_RESULT_FEMALE",
+    "reasons": [
+      "shared dynamic employee-name replacement surface"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01482",
+    "id": "SIDE0029_SPECIAL_FEMALE",
+    "reasons": [
+      "shared dynamic employee-name replacement surface"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01532",
+    "id": "SnitchSince",
+    "reasons": [
+      "shared employee selector warning/refusal sibling templates and labels"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06272",
+    "id": "GANG0001_NAME",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06273",
+    "id": "GANG0001_MEMBER1",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06274",
+    "id": "GANG0001_MEMBER2",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06275",
+    "id": "GANG0001_MEMBER3",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06276",
+    "id": "GANG0001_MEMBER4",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06277",
+    "id": "GANG0001_MEMBER5",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06281",
+    "id": "GANG0002_NAME",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06282",
+    "id": "GANG0002_MEMBER1",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06283",
+    "id": "GANG0002_MEMBER2",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06284",
+    "id": "GANG0002_MEMBER3",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06285",
+    "id": "GANG0002_MEMBER4",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06286",
+    "id": "GANG0002_MEMBER5",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06290",
+    "id": "GANG0003_NAME",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06291",
+    "id": "GANG0003_MEMBER1",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06292",
+    "id": "GANG0003_MEMBER2",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06293",
+    "id": "GANG0003_MEMBER3",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06294",
+    "id": "GANG0003_MEMBER4",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06295",
+    "id": "GANG0003_MEMBER5",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06299",
+    "id": "GANG0004_NAME",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06300",
+    "id": "GANG0004_MEMBER1",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06301",
+    "id": "GANG0004_MEMBER2",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06302",
+    "id": "GANG0004_MEMBER3",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06303",
+    "id": "GANG0004_MEMBER4",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06304",
+    "id": "GANG0004_MEMBER5",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06308",
+    "id": "GANG0005_NAME",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06309",
+    "id": "GANG0005_MEMBER1",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06310",
+    "id": "GANG0005_MEMBER2",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06311",
+    "id": "GANG0005_MEMBER3",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06312",
+    "id": "GANG0005_MEMBER4",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06313",
+    "id": "GANG0005_MEMBER5",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06317",
+    "id": "GANG0006_NAME",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06318",
+    "id": "GANG0006_MEMBER1",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06319",
+    "id": "GANG0006_MEMBER2",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06320",
+    "id": "GANG0006_MEMBER3",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06321",
+    "id": "GANG0006_MEMBER4",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06322",
+    "id": "GANG0006_MEMBER5",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06326",
+    "id": "GANG0007_NAME",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06327",
+    "id": "GANG0007_MEMBER1",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06328",
+    "id": "GANG0007_MEMBER2",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06329",
+    "id": "GANG0007_MEMBER3",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06330",
+    "id": "GANG0007_MEMBER4",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06331",
+    "id": "GANG0007_MEMBER5",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06335",
+    "id": "GANG0008_NAME",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06336",
+    "id": "GANG0008_MEMBER1",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06337",
+    "id": "GANG0008_MEMBER2",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06338",
+    "id": "GANG0008_MEMBER3",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06339",
+    "id": "GANG0008_MEMBER4",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06340",
+    "id": "GANG0008_MEMBER5",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06344",
+    "id": "GANG0009_NAME",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06345",
+    "id": "GANG0009_MEMBER1",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06346",
+    "id": "GANG0009_MEMBER2",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06347",
+    "id": "GANG0009_MEMBER3",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06348",
+    "id": "GANG0009_MEMBER4",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06349",
+    "id": "GANG0009_MEMBER5",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06353",
+    "id": "GANG0010_NAME",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06354",
+    "id": "GANG0010_MEMBER1",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06355",
+    "id": "GANG0010_MEMBER2",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06356",
+    "id": "GANG0010_MEMBER3",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06357",
+    "id": "GANG0010_MEMBER4",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06358",
+    "id": "GANG0010_MEMBER5",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06362",
+    "id": "GANG0011_NAME",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06363",
+    "id": "GANG0011_MEMBER1",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06364",
+    "id": "GANG0011_MEMBER2",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06365",
+    "id": "GANG0011_MEMBER3",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06366",
+    "id": "GANG0011_MEMBER4",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06367",
+    "id": "GANG0011_MEMBER5",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06371",
+    "id": "GANG0012_NAME",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06372",
+    "id": "GANG0012_MEMBER1",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06373",
+    "id": "GANG0012_MEMBER2",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06374",
+    "id": "GANG0012_MEMBER3",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06375",
+    "id": "GANG0012_MEMBER4",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06376",
+    "id": "GANG0012_MEMBER5",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06380",
+    "id": "GANG0013_NAME",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06381",
+    "id": "GANG0013_MEMBER1",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06382",
+    "id": "GANG0013_MEMBER2",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06383",
+    "id": "GANG0013_MEMBER3",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06384",
+    "id": "GANG0013_MEMBER4",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06385",
+    "id": "GANG0013_MEMBER5",
+    "reasons": [
+      "gang/member values bound by shared first-member window; includes every possible last index"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06463",
+    "id": "SIDE0002_RESULT",
+    "reasons": [
+      "shared dynamic employee-name replacement surface"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06495",
+    "id": "SIDE0010_RESULT",
+    "reasons": [
+      "shared dynamic employee-name replacement surface"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06515",
+    "id": "SIDE0015_RESULT",
+    "reasons": [
+      "shared dynamic employee-name replacement surface"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06523",
+    "id": "SIDE0017_RESULT",
+    "reasons": [
+      "shared dynamic employee-name replacement surface"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06531",
+    "id": "SIDE0019_RESULT",
+    "reasons": [
+      "shared dynamic employee-name replacement surface"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06535",
+    "id": "SIDE0020_RESULT",
+    "reasons": [
+      "shared dynamic employee-name replacement surface"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06559",
+    "id": "SIDE0026_RESULT",
+    "reasons": [
+      "shared dynamic employee-name replacement surface"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06563",
+    "id": "SIDE0027_RESULT",
+    "reasons": [
+      "shared dynamic employee-name replacement surface"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06572",
+    "id": "SIDE0029_SPECIAL",
+    "reasons": [
+      "shared dynamic employee-name replacement surface"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10147",
+    "id": "RGI0001_FRAME01",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10148",
+    "id": "RGI0001_FRAME02",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10149",
+    "id": "RGI0001_FRAME03",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10150",
+    "id": "RGI0001_FRAME04",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10151",
+    "id": "RGI0001_FRAME05",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10152",
+    "id": "RGI0001_FRAME06",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10153",
+    "id": "RGI0001_FRAME07",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10154",
+    "id": "RGI0001_FRAME08",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10155",
+    "id": "RGI0001_FRAME09",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10156",
+    "id": "RGI0001_FRAME10",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10157",
+    "id": "RGI0001_FRAME11",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10158",
+    "id": "RGI0001_FRAME12",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10159",
+    "id": "RGI0001_FRAME13",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10160",
+    "id": "RGI0001_FRAME14",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10161",
+    "id": "RGI0001_FRAME15",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10162",
+    "id": "RGI0001_FRAME16",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10165",
+    "id": "RGI0002_FRAME01",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10166",
+    "id": "RGI0002_FRAME02",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10167",
+    "id": "RGI0002_FRAME03",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10168",
+    "id": "RGI0002_FRAME04",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10169",
+    "id": "RGI0002_FRAME05",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10170",
+    "id": "RGI0002_FRAME06",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10171",
+    "id": "RGI0002_FRAME07",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10172",
+    "id": "RGI0002_FRAME08",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10173",
+    "id": "RGI0002_FRAME09",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10174",
+    "id": "RGI0002_FRAME10",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10175",
+    "id": "RGI0002_FRAME11",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10176",
+    "id": "RGI0002_FRAME12",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10177",
+    "id": "RGI0002_FRAME13",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10178",
+    "id": "RGI0002_FRAME14",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10179",
+    "id": "RGI0002_FRAME15",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10180",
+    "id": "RGI0002_FRAME16",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10183",
+    "id": "RGI0003_FRAME01",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10184",
+    "id": "RGI0003_FRAME02",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10185",
+    "id": "RGI0003_FRAME03",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10186",
+    "id": "RGI0003_FRAME04",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10187",
+    "id": "RGI0003_FRAME05",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10188",
+    "id": "RGI0003_FRAME06",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10189",
+    "id": "RGI0003_FRAME07",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10190",
+    "id": "RGI0003_FRAME08",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10191",
+    "id": "RGI0003_FRAME09",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10192",
+    "id": "RGI0003_FRAME10",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10193",
+    "id": "RGI0003_FRAME11",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10194",
+    "id": "RGI0003_FRAME12",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10195",
+    "id": "RGI0003_FRAME13",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10196",
+    "id": "RGI0003_FRAME14",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10197",
+    "id": "RGI0003_FRAME15",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10198",
+    "id": "RGI0003_FRAME16",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10201",
+    "id": "RGI0004_FRAME01",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10202",
+    "id": "RGI0004_FRAME02",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10203",
+    "id": "RGI0004_FRAME03",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10204",
+    "id": "RGI0004_FRAME04",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10205",
+    "id": "RGI0004_FRAME05",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10206",
+    "id": "RGI0004_FRAME06",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10207",
+    "id": "RGI0004_FRAME07",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10208",
+    "id": "RGI0004_FRAME08",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10209",
+    "id": "RGI0004_FRAME09",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10210",
+    "id": "RGI0004_FRAME10",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10211",
+    "id": "RGI0004_FRAME11",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10212",
+    "id": "RGI0004_FRAME12",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10213",
+    "id": "RGI0004_FRAME13",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10214",
+    "id": "RGI0004_FRAME14",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10215",
+    "id": "RGI0004_FRAME15",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10216",
+    "id": "RGI0004_FRAME16",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10219",
+    "id": "RGI0005_FRAME01",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10220",
+    "id": "RGI0005_FRAME02",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10221",
+    "id": "RGI0005_FRAME03",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10222",
+    "id": "RGI0005_FRAME04",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10223",
+    "id": "RGI0005_FRAME05",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10224",
+    "id": "RGI0005_FRAME06",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10225",
+    "id": "RGI0005_FRAME07",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10226",
+    "id": "RGI0005_FRAME08",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10227",
+    "id": "RGI0005_FRAME09",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10228",
+    "id": "RGI0005_FRAME10",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10229",
+    "id": "RGI0005_FRAME11",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10230",
+    "id": "RGI0005_FRAME12",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10231",
+    "id": "RGI0005_FRAME13",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10232",
+    "id": "RGI0005_FRAME14",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10233",
+    "id": "RGI0005_FRAME15",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10234",
+    "id": "RGI0005_FRAME16",
+    "reasons": [
+      "all caption arguments of the three changed evidence templates"
+    ]
+  }
+]

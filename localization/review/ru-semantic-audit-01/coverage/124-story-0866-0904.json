@@ -1,0 +1,59 @@
+{
+  "kind": "actual-source-target-semantic-read-receipt",
+  "reviewer": "assigned assistant; original author; not independent",
+  "auditManifestSha256": "5fbf56045003a449c1781ef51b34a369d580f8b8ffb24583a32c37ec8c0ec978",
+  "batch": "localization/ru/batches/124-story-0866-0904.jsonl",
+  "batchSha256": "0c1eb0069349905d1895e431566f55ed46edbf0b4ad30766b3376dc569b71f64",
+  "range": [
+    0,
+    32
+  ],
+  "reviewedFields": [
+    "complete English source",
+    "complete Russian target"
+  ],
+  "reviewedUids": [
+    "TextDatabase/08973",
+    "TextDatabase/08974",
+    "TextDatabase/08975",
+    "TextDatabase/08976",
+    "TextDatabase/08977",
+    "TextDatabase/08979",
+    "TextDatabase/08980",
+    "TextDatabase/08981",
+    "TextDatabase/08982",
+    "TextDatabase/08983",
+    "TextDatabase/08984",
+    "TextDatabase/08985",
+    "TextDatabase/08986",
+    "TextDatabase/08987",
+    "TextDatabase/08988",
+    "TextDatabase/08989",
+    "TextDatabase/08990",
+    "TextDatabase/08991",
+    "TextDatabase/08992",
+    "TextDatabase/08993",
+    "TextDatabase/08994",
+    "TextDatabase/08995",
+    "TextDatabase/08996",
+    "TextDatabase/08997",
+    "TextDatabase/08998",
+    "TextDatabase/08999",
+    "TextDatabase/09000",
+    "TextDatabase/09001",
+    "TextDatabase/09002",
+    "TextDatabase/09006",
+    "TextDatabase/09007",
+    "TextDatabase/09010",
+    "TextDatabase/09011"
+  ],
+  "fieldsRead": 33,
+  "findings": [],
+  "reviewNotes": [
+    "All33 complete pairs read in two untruncated views. Palmer frightened teenage intruder, family fear and moral dilemma, Laszlo memory, human-versus-robot ethics, arrest and Bobby Flash callback retained.",
+    "Pointed gun is generic firearm; no pistol narrowing. He considered shooting, but arrested instead; no death invented. Graphic imagined threats remain hypothetical. Source PALME typo treated as same displayed Palmer speaker per surrounding scene. No correction found.",
+    "No existing Russian localization consulted. Target unchanged."
+  ],
+  "runtimeLayout": "not established by this read",
+  "coverageMeaning": "33 actual source-target reads; not whole-corpus acceptance"
+}

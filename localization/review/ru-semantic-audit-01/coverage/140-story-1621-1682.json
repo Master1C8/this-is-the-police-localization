@@ -1,0 +1,63 @@
+{
+  "kind": "actual-source-target-semantic-read-receipt",
+  "reviewer": "assigned assistant; original author; not independent",
+  "auditManifestSha256": "5fbf56045003a449c1781ef51b34a369d580f8b8ffb24583a32c37ec8c0ec978",
+  "batch": "localization/ru/batches/140-story-1621-1682.jsonl",
+  "batchSha256": "ad1ae6b495b778e40596b247e6158c8a709d892dacc85e60ea91a3787939f76b",
+  "range": [
+    0,
+    36
+  ],
+  "reviewedFields": [
+    "complete English source",
+    "complete Russian target"
+  ],
+  "reviewedUids": [
+    "TextDatabase/09728",
+    "TextDatabase/09738",
+    "TextDatabase/09740",
+    "TextDatabase/09741",
+    "TextDatabase/09742",
+    "TextDatabase/09743",
+    "TextDatabase/09744",
+    "TextDatabase/09745",
+    "TextDatabase/09749",
+    "TextDatabase/09751",
+    "TextDatabase/09753",
+    "TextDatabase/09755",
+    "TextDatabase/09765",
+    "TextDatabase/09766",
+    "TextDatabase/09767",
+    "TextDatabase/09768",
+    "TextDatabase/09769",
+    "TextDatabase/09770",
+    "TextDatabase/09771",
+    "TextDatabase/09772",
+    "TextDatabase/09773",
+    "TextDatabase/09774",
+    "TextDatabase/09775",
+    "TextDatabase/09776",
+    "TextDatabase/09777",
+    "TextDatabase/09778",
+    "TextDatabase/09779",
+    "TextDatabase/09780",
+    "TextDatabase/09781",
+    "TextDatabase/09782",
+    "TextDatabase/09783",
+    "TextDatabase/09784",
+    "TextDatabase/09785",
+    "TextDatabase/09786",
+    "TextDatabase/09787",
+    "TextDatabase/09788",
+    "TextDatabase/09789"
+  ],
+  "fieldsRead": 37,
+  "findings": [],
+  "reviewNotes": [
+    "All37 complete pairs read in two untruncated views. Chaffee final decision, Sally Laura departure/restaurant alibi, Paulsen dismissal branch, club rejection and introductory club morality narration retained.",
+    "Branch outcomes not forced into chronological contradictions.30-year membership,60th birthday, class hypocrisy and girls seeking patronage remain narrator viewpoint. No correction found.",
+    "No existing Russian localization consulted. Target unchanged."
+  ],
+  "runtimeLayout": "not established by this read",
+  "coverageMeaning": "37 actual source-target reads; not whole-corpus acceptance"
+}

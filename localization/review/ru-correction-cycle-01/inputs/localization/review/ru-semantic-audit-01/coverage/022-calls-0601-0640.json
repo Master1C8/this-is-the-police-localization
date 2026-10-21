@@ -1,0 +1,120 @@
+{
+  "kind": "actual-source-target-semantic-read-receipt",
+  "reviewer": "assigned assistant; original author; not independent",
+  "auditManifestSha256": "5fbf56045003a449c1781ef51b34a369d580f8b8ffb24583a32c37ec8c0ec978",
+  "batch": "localization/ru/batches/022-calls-0601-0640.jsonl",
+  "batchSha256": "bcc43d2676ed7c77f240490b10a652d9ffa5d7711966b9bbb92035a017af707e",
+  "range": [
+    0,
+    59
+  ],
+  "reviewedFields": [
+    "complete English source",
+    "complete Russian target"
+  ],
+  "reviewedUids": [
+    "TextDatabase/02866",
+    "TextDatabase/02868",
+    "TextDatabase/02870",
+    "TextDatabase/02872",
+    "TextDatabase/02874",
+    "TextDatabase/02876",
+    "TextDatabase/02878",
+    "TextDatabase/02880",
+    "TextDatabase/02882",
+    "TextDatabase/02884",
+    "TextDatabase/02886",
+    "TextDatabase/02887",
+    "TextDatabase/02888",
+    "TextDatabase/02889",
+    "TextDatabase/02890",
+    "TextDatabase/02891",
+    "TextDatabase/02892",
+    "TextDatabase/02893",
+    "TextDatabase/02894",
+    "TextDatabase/02895",
+    "TextDatabase/02896",
+    "TextDatabase/02897",
+    "TextDatabase/02898",
+    "TextDatabase/02899",
+    "TextDatabase/02900",
+    "TextDatabase/02901",
+    "TextDatabase/02902",
+    "TextDatabase/02903",
+    "TextDatabase/02904",
+    "TextDatabase/02905",
+    "TextDatabase/02906",
+    "TextDatabase/02907",
+    "TextDatabase/02908",
+    "TextDatabase/02909",
+    "TextDatabase/02910",
+    "TextDatabase/02911",
+    "TextDatabase/02912",
+    "TextDatabase/02913",
+    "TextDatabase/02914",
+    "TextDatabase/02915",
+    "TextDatabase/02916",
+    "TextDatabase/02917",
+    "TextDatabase/02918",
+    "TextDatabase/02919",
+    "TextDatabase/02920",
+    "TextDatabase/02921",
+    "TextDatabase/02922",
+    "TextDatabase/02923",
+    "TextDatabase/02924",
+    "TextDatabase/02925",
+    "TextDatabase/02926",
+    "TextDatabase/02928",
+    "TextDatabase/02930",
+    "TextDatabase/02932",
+    "TextDatabase/02934",
+    "TextDatabase/02936",
+    "TextDatabase/02938",
+    "TextDatabase/02940",
+    "TextDatabase/02942",
+    "TextDatabase/02944"
+  ],
+  "fieldsRead": 60,
+  "findings": [
+    {
+      "id": "CRIME0622_DESC",
+      "type": "certainty",
+      "reason": "Believes does not establish certainty.",
+      "proposedReplacements": [
+        {
+          "before": "Священник уверен, что",
+          "after": "Священник считает, что"
+        }
+      ],
+      "uid": "TextDatabase/02908",
+      "observedTarget": "Священник уверен, что на службе сидит Дантист. «Безбожник всё ещё в последнем ряду. Мне пора продолжать службу. Только поторопитесь!»",
+      "proposedTarget": "Священник считает, что на службе сидит Дантист. «Безбожник всё ещё в последнем ряду. Мне пора продолжать службу. Только поторопитесь!»",
+      "status": "queued; apply after complete audit findings collected"
+    },
+    {
+      "id": "CRIME0623_DESC",
+      "type": "weapon-specificity",
+      "reason": "Gun in holster is narrowed to pistol without explicit source support.",
+      "proposedReplacements": [
+        {
+          "before": "Не думаю, что в кобуре пистолет.",
+          "after": "Не думаю, что в кобуре огнестрельное оружие."
+        }
+      ],
+      "uid": "TextDatabase/02910",
+      "observedTarget": "Молодая официантка заметила в кафе мужчину в полицейской форме, похожего по приметам на Дантиста. «Не думаю, что в кобуре пистолет. Мне кажется, дрель!»",
+      "proposedTarget": "Молодая официантка заметила в кафе мужчину в полицейской форме, похожего по приметам на Дантиста. «Не думаю, что в кобуре огнестрельное оружие. Мне кажется, дрель!»",
+      "status": "queued; apply after complete audit findings collected"
+    }
+  ],
+  "reviewNotes": [
+    "All 60 complete English/Russian pairs read in three bounded views without truncation.",
+    "The twenty Dentist sightings CRIME0611..0630 reviewed with their reports: student/Metallica, jogger/reflections and construction, cook, actual dentist, resting taxi driver, nervous law student, road worker, factory worker, foreign showgoer, neighbor repairs, poor eyesight, changed hairstyle, police employee, bakery competitor, drill salesman, hungry homeless confessor, fabricated biology story, repairman, anti-abortion campaign and actual home injury.",
+    "Male police profile and male witnesses remain attributed as in source, without disclosing or rewriting later Jordan Dawson reveal. This bounded family read does not close all serial-killer runtime decisions.",
+    "CRIME0614_REPORT source double negative is grammatically anomalous. False-alarm context, simply doing his job and neighboring false-identification reports support target does not match; no invented new crime or literal inversion introduced.",
+    "Checked two hit girls, ten-year-old driver, about thirty neighbors, two playground girls/three male suspects, bank guard killed/manager severely wounded, twelve illegal racers, five abductors, two store robbers, caller plus twelve followers, 15-20 heroin users, six held monks and ten rapists.",
+    "Female gallery owner is supported by source pronouns; gender of secretary and other occupations not inferred solely from names/jobs. No existing Russian localization consulted; target unchanged."
+  ],
+  "runtimeLayout": "not established by this read",
+  "coverageMeaning": "60 actual source-target reads; not whole-corpus acceptance"
+}

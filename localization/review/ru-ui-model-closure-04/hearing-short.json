@@ -1,0 +1,163 @@
+{
+  "target": "body:HearingQuestion::GetShortAnswer",
+  "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "matches": [
+    {
+      "type": "HearingQuestion",
+      "method": "System.String HearingQuestion::GetShortAnswer(System.Int32)",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldfld",
+          "operand": "HearingData HearingQuestion::data"
+        },
+        {
+          "offset": 6,
+          "op": "ldfld",
+          "operand": "System.Collections.Generic.List\u00601\u003CSystem.Int32\u003E HearingData::Answers"
+        },
+        {
+          "offset": 11,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 12,
+          "op": "callvirt",
+          "operand": "!0 System.Collections.Generic.List\u00601\u003CSystem.Int32\u003E::get_Item(System.Int32)"
+        },
+        {
+          "offset": 17,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 18,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 19,
+          "op": "call",
+          "operand": "System.Boolean HearingQuestion::get_IsKey()"
+        },
+        {
+          "offset": 24,
+          "op": "brfalse",
+          "operand": "IL_004d: ldarg.0"
+        },
+        {
+          "offset": 29,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 30,
+          "op": "ldc.i4.4",
+          "operand": null
+        },
+        {
+          "offset": 31,
+          "op": "bne.un",
+          "operand": "IL_004d: ldarg.0"
+        },
+        {
+          "offset": 36,
+          "op": "ldstr",
+          "operand": "HearingBlameOfficerAnswer"
+        },
+        {
+          "offset": 41,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 46,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 51,
+          "op": "callvirt",
+          "operand": "SpecialEventManager GameState::get_SpecialEvents()"
+        },
+        {
+          "offset": 56,
+          "op": "callvirt",
+          "operand": "SpecialEvent SpecialEventManager::get_Hearing()"
+        },
+        {
+          "offset": 61,
+          "op": "callvirt",
+          "operand": "Employee SpecialEvent::get_OfficerToBlame()"
+        },
+        {
+          "offset": 66,
+          "op": "callvirt",
+          "operand": "System.String Employee::get_FullName()"
+        },
+        {
+          "offset": 71,
+          "op": "call",
+          "operand": "System.String System.String::Format(System.String,System.Object)"
+        },
+        {
+          "offset": 76,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 77,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 78,
+          "op": "ldfld",
+          "operand": "HearingData HearingQuestion::data"
+        },
+        {
+          "offset": 83,
+          "op": "ldfld",
+          "operand": "System.String BaseData::Id"
+        },
+        {
+          "offset": 88,
+          "op": "ldstr",
+          "operand": "_SHORT"
+        },
+        {
+          "offset": 93,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 94,
+          "op": "box",
+          "operand": "System.Int32"
+        },
+        {
+          "offset": 99,
+          "op": "call",
+          "operand": "System.String System.String::Concat(System.Object,System.Object,System.Object)"
+        },
+        {
+          "offset": 104,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 109,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    }
+  ]
+}

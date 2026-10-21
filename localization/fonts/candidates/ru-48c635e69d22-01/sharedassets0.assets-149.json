@@ -1,0 +1,40 @@
+{
+  "name": "Roboto-Black SDF",
+  "atlas": "sharedassets0.assets-149.png",
+  "glyphs": [
+    {
+      "id": 8212,
+      "x": 11.0,
+      "y": 11.0,
+      "width": 54.4375,
+      "height": 8.375,
+      "xOffset": 5.125,
+      "yOffset": 26.75,
+      "xAdvance": 64.8125,
+      "scale": 1.0
+    },
+    {
+      "id": 8222,
+      "x": 88.0,
+      "y": 11.0,
+      "width": 21.4375,
+      "height": 17.25,
+      "xOffset": 1.125,
+      "yOffset": 8.0625,
+      "xAdvance": 23.6875,
+      "scale": 1.0
+    },
+    {
+      "id": 8470,
+      "x": 132.0,
+      "y": 11.0,
+      "width": 62.0,
+      "height": 46.0,
+      "xOffset": 4.0,
+      "yOffset": 46.0,
+      "xAdvance": 68.309375,
+      "scale": 1.0
+    }
+  ],
+  "spread": 8.0
+}

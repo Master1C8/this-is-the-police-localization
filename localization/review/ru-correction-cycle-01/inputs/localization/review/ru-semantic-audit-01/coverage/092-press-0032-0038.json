@@ -1,0 +1,52 @@
+{
+  "kind": "actual-source-target-semantic-read-receipt",
+  "reviewer": "assigned assistant; original author; not independent",
+  "auditManifestSha256": "5fbf56045003a449c1781ef51b34a369d580f8b8ffb24583a32c37ec8c0ec978",
+  "batch": "localization/ru/batches/092-press-0032-0038.jsonl",
+  "batchSha256": "efe718d4ef1d216c8464535f1fddf0cbbe1fa341167ce8b7e91e184e64517bcf",
+  "range": [
+    0,
+    26
+  ],
+  "reviewedFields": [
+    "complete English source",
+    "complete Russian target"
+  ],
+  "reviewedUids": [
+    "TextDatabase/07357",
+    "TextDatabase/07366",
+    "TextDatabase/07375",
+    "TextDatabase/07376",
+    "TextDatabase/07377",
+    "TextDatabase/07378",
+    "TextDatabase/07379",
+    "TextDatabase/07380",
+    "TextDatabase/07381",
+    "TextDatabase/07384",
+    "TextDatabase/07385",
+    "TextDatabase/07386",
+    "TextDatabase/07387",
+    "TextDatabase/07388",
+    "TextDatabase/07389",
+    "TextDatabase/07390",
+    "TextDatabase/07393",
+    "TextDatabase/07394",
+    "TextDatabase/07395",
+    "TextDatabase/07396",
+    "TextDatabase/07397",
+    "TextDatabase/07398",
+    "TextDatabase/07399",
+    "TextDatabase/07402",
+    "TextDatabase/07403",
+    "TextDatabase/07404",
+    "TextDatabase/07411"
+  ],
+  "fieldsRead": 27,
+  "findings": [],
+  "reviewNotes": [
+    "All 27 complete pairs read in two untruncated views. Changed haircut, assault recognition/uncertainty/memory recovery, Rogers reinstatement and emphatic Police Chief assertions retained. No correction found.",
+    "No existing Russian localization consulted. Target unchanged."
+  ],
+  "runtimeLayout": "not established by this read",
+  "coverageMeaning": "27 actual source-target reads; not whole-corpus acceptance"
+}

@@ -1,0 +1,64 @@
+{
+  "kind": "independent-exact-repair-delta-review",
+  "game": "This Is the Police",
+  "version": "GOG macOS1.1.3.0",
+  "sourceLocale": "en",
+  "locale": "ru",
+  "reviewer": "/root/ru_independent_delta_review",
+  "status": "clean-independent-delta",
+  "candidateSha256": "1b31ca900e66a14fcb8bed6070f1863e869293e189692b649eb9788c8e3c6259",
+  "closureManifestSha256": "e03470daa8fd1516fe776e480f79392ca8684b1c32fe16e266a0a2fe6a06fc6b",
+  "closureIdsSha256": "92c332bc11c75b0cd71a67c48854457c0a75826f434507a69f9d3a5834bea330",
+  "closureRowsSha256": "72836cc98134382448a317ded97cfd0be92fc9ad77fd132ccc7b24b428d921b0",
+  "deltaManifestSha256": "174a208587a41d54b75bbb65681044bec6e24f38d619a0c24276bc77f1bab759",
+  "deltaRowsSha256": "e636b0950940e08daa84accd4af4b03ad52c11f60d4cd7772c6049d073f0307b",
+  "deltaIdsSha256": "06e7f65a25ce05c6daf18f4b97060f9bc041a906682ad4e59e11342f283fd746",
+  "coverage": {
+    "actualDeltaReads": 48,
+    "nonempty": 48,
+    "empty": 0,
+    "boundedBatches": 2,
+    "unread": 0,
+    "truncatedUnrecovered": 0,
+    "corrected": 3,
+    "newClosure": 44,
+    "explicitInvalidatedPrior": 4,
+    "formula": "corrected union (currentClosure minus previousClosure) union explicitlyInvalidatedPrior",
+    "retainedIndependent": 1688,
+    "totalCurrentClosureIndependentlyCovered": 1736,
+    "prior1692RetainedInClosure": true,
+    "lostPriorIds": 0,
+    "priorEvidence": "localization/review/ru-independent-diff-01/coverage.jsonl",
+    "previousReviewImmutable": true,
+    "newWholeClosureRead": false
+  },
+  "findings": {
+    "new": 0,
+    "resolved": [
+      "RU-IDR01-001"
+    ],
+    "pendingSemanticOrContext": 0,
+    "proposalsAppliedByReviewer": 0
+  },
+  "checks": {
+    "allManifestArtifactsAndContextsMatch": true,
+    "exactDeltaFormula": true,
+    "sourceAndGlossariesUnchanged": true,
+    "actualOnly3TargetChanges": true,
+    "recipes": "bounded reporting/component-retention change; original versions verified; no full-restart trigger"
+  },
+  "mandatoryCatalog": "all15 rules reconciled by applicability; static delta clean",
+  "runtimeVisual": "not-run and separately pending; Church-description layout not exercised",
+  "otherPendingGates": "Final deterministic build/packaging/resource/renderer and authorized native route/font/layout checks remain coordinator-owned. This review proves semantic acceptance of exact repair delta and reused unchanged closure evidence only.",
+  "files": [
+    "coverage.jsonl",
+    "semantic-decisions.json",
+    "input-verification.json",
+    "recipe-applicability.json",
+    "regression-reconciliation.json",
+    "findings.json",
+    "usage.json"
+  ],
+  "writtenScope": "Only new ru-independent-diff-02 directory. No candidate, authored, source, glossary, previous-review, multilingual, checkpoint or runtime mutations.",
+  "finishedUtc": "2026-10-21T19:05:36.317477+00:00"
+}

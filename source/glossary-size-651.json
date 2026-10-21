@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "file": "/Users/antonkrutov/Desktop/This is police/source/glossary.draft.json",
+  "entries": 651,
+  "sourceLocale": "en",
+  "tokenizer": {
+    "package": "js-tiktoken",
+    "version": "1.0.21",
+    "encoding": "o200k_base"
+  },
+  "scope": "Local text count for a fixed encoding; not model request usage, billed tokens, or a speed prediction.",
+  "artifact": {
+    "sha256": "e958dddf1ab9efad7b85032b2ec75eb8a3a3c0e6775b31e77bf2f6d017c9b997",
+    "bytes": 117092,
+    "tokens": 35047
+  },
+  "reference": {
+    "format": "source-reference-v1: compact JSON {sourceLocale,entries:[{id,term,meaning}]}, original order, no trailing newline",
+    "sha256": "b2e4c0f68ab45664a7ce51c2c8c559df7e740aa144401e8d12dadce4df97c3d6",
+    "tokens": 16691,
+    "excluded": "Other source metadata, evidence, shared instructions, target locale and conversation history; count the actual working file separately when used."
+  },
+  "meanings": {
+    "tokens": 6153,
+    "format": "Meanings joined by one newline; diagnostic only, not additive with reference tokens.",
+    "largest": [
+      {
+        "id": "jack-boyd",
+        "tokens": 30
+      },
+      {
+        "id": "invest0014-witness4",
+        "tokens": 25
+      },
+      {
+        "id": "jordan-dawson",
+        "tokens": 25
+      },
+      {
+        "id": "original-dentist",
+        "tokens": 25
+      },
+      {
+        "id": "lana-berman",
+        "tokens": 24
+      }
+    ]
+  },
+  "notice": {
+    "level": "warning",
+    "message": "Substantial context use. Review the largest descriptions and repeated guidance now."
+  },
+  "policy": "Project editorial thresholds, not model limits. Advisory only; preserve required facts and IDs. Empty/partial drafts are not complete or accepted."
+}

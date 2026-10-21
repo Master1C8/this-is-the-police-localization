@@ -1,0 +1,97 @@
+{
+  "kind": "actual-source-target-semantic-read-receipt",
+  "reviewer": "assigned assistant; original author; not independent",
+  "auditManifestSha256": "5fbf56045003a449c1781ef51b34a369d580f8b8ffb24583a32c37ec8c0ec978",
+  "batch": "localization/ru/batches/107-story-0083-0157.jsonl",
+  "batchSha256": "c123e82f771b75b9dd3fc223a849f84cb4e215b37f1c6a3cc63f8b2eb2aa939d",
+  "range": [
+    0,
+    53
+  ],
+  "reviewedFields": [
+    "complete English source",
+    "complete Russian target"
+  ],
+  "reviewedUids": [
+    "TextDatabase/08190",
+    "TextDatabase/08191",
+    "TextDatabase/08192",
+    "TextDatabase/08194",
+    "TextDatabase/08195",
+    "TextDatabase/08197",
+    "TextDatabase/08199",
+    "TextDatabase/08201",
+    "TextDatabase/08203",
+    "TextDatabase/08204",
+    "TextDatabase/08205",
+    "TextDatabase/08206",
+    "TextDatabase/08207",
+    "TextDatabase/08208",
+    "TextDatabase/08211",
+    "TextDatabase/08212",
+    "TextDatabase/08213",
+    "TextDatabase/08214",
+    "TextDatabase/08215",
+    "TextDatabase/08216",
+    "TextDatabase/08217",
+    "TextDatabase/08218",
+    "TextDatabase/08219",
+    "TextDatabase/08220",
+    "TextDatabase/08221",
+    "TextDatabase/08222",
+    "TextDatabase/08224",
+    "TextDatabase/08225",
+    "TextDatabase/08227",
+    "TextDatabase/08228",
+    "TextDatabase/08229",
+    "TextDatabase/08230",
+    "TextDatabase/08231",
+    "TextDatabase/08233",
+    "TextDatabase/08234",
+    "TextDatabase/08236",
+    "TextDatabase/08238",
+    "TextDatabase/08239",
+    "TextDatabase/08243",
+    "TextDatabase/08245",
+    "TextDatabase/08247",
+    "TextDatabase/08248",
+    "TextDatabase/08249",
+    "TextDatabase/08250",
+    "TextDatabase/08252",
+    "TextDatabase/08253",
+    "TextDatabase/08255",
+    "TextDatabase/08256",
+    "TextDatabase/08257",
+    "TextDatabase/08259",
+    "TextDatabase/08260",
+    "TextDatabase/08262",
+    "TextDatabase/08263",
+    "TextDatabase/08264"
+  ],
+  "fieldsRead": 54,
+  "findings": [
+    {
+      "id": "SCENE0092_TEXT",
+      "type": "finished-polysemy",
+      "reason": "Context describes Kendrick as a shamed, broken ghost with slumped shoulders and no strength (SCENE0087-0101). He was already finished refers to his defeated state, not completion of the requested file; Russian zakonchil changes the referent to finished work.",
+      "uid": "TextDatabase/08199",
+      "observedTarget": "Фрэнсис промолчал, но я понял: призракам не положено разговаривать. К тому же у меня было чувство, что он уже закончил.",
+      "proposedTarget": "Фрэнсис промолчал, но я понял: призракам не положено разговаривать. К тому же у меня было чувство, что он уже сломлен.",
+      "proposedReplacements": [
+        {
+          "before": "у меня было чувство, что он уже закончил.",
+          "after": "у меня было чувство, что он уже сломлен."
+        }
+      ],
+      "status": "queued; not applied"
+    }
+  ],
+  "reviewNotes": [
+    "All 54 complete pairs read in two untruncated views. Cafeteria ghosts, Kendrick shame/library search, thirty-year friendship/twenty-year corruption, side-business list/half-million180-day aim, Sand refusal and Laura/Sally pact retained. One finished polysemy error queued using adjacent full context.",
+    "Sand great-grandfather legacy, discretion versus four-week31-victim massacre, Laura three sons, thirty-year lover, parental pact and Jack warnings preserve relationship/chronology details. Service pistol and warning shots retained; no gender inference from role replaces explicit relationships.",
+    "Speaker-prefix treatment and runtime line mapping remain governed by existing source-role/renderer evidence. This is content review only, not new runtime acceptance.",
+    "No existing Russian localization consulted. Target unchanged."
+  ],
+  "runtimeLayout": "not established by this read",
+  "coverageMeaning": "54 actual source-target reads; not whole-corpus acceptance"
+}

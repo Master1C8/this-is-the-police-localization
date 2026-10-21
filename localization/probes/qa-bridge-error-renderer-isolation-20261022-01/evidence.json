@@ -1,0 +1,43 @@
+{
+  "status": "compiled-runtime-pending",
+  "mustNotShip": true,
+  "fixtureCount": 62,
+  "fixtureSourceSha256": "69a4e945e55acf3833c89f410e913450c5dbd029354f85687ea3f368a847dedb",
+  "fixtureBoundary": "Exact supplied source/target strings embedded as C# constants; no runtime JSON wrapper dependency. No wording generated.",
+  "compilerArgs": [
+    "/opt/homebrew/bin/dotnet",
+    "/opt/homebrew/Cellar/dotnet@8/8.0.131/libexec/sdk/8.0.131/Roslyn/bincore/csc.dll",
+    "-noconfig",
+    "-nostdlib",
+    "-target:library",
+    "-out:/Users/antonkrutov/Desktop/This is police/localization/probes/qa-bridge-error-renderer-isolation-20261022-01/PoliceProbeBridge.dll",
+    "-r:/Applications/This Is the Police.app/Contents/Resources/Data/Managed/mscorlib.dll",
+    "-r:/Applications/This Is the Police.app/Contents/Resources/Data/Managed/System.dll",
+    "-r:/Applications/This Is the Police.app/Contents/Resources/Data/Managed/System.Core.dll",
+    "-r:/Applications/This Is the Police.app/Contents/Resources/Data/Managed/UnityEngine.dll",
+    "-r:/Applications/This Is the Police.app/Contents/Resources/Data/Managed/UnityEngine.UI.dll",
+    "-r:/Applications/This Is the Police.app/Contents/Resources/Data/Managed/Assembly-CSharp.dll",
+    "/Users/antonkrutov/Desktop/This is police/localization/probes/qa-bridge-error-renderer-isolation-20261022-01/FontProbe.cs",
+    "/Users/antonkrutov/Desktop/This is police/localization/probes/qa-bridge-error-renderer-isolation-20261022-01/PoliceProbeBridge.cs",
+    "/Users/antonkrutov/Desktop/This is police/localization/probes/qa-bridge-error-renderer-isolation-20261022-01/ExtensionContracts.cs",
+    "/Users/antonkrutov/Desktop/This is police/localization/probes/qa-bridge-error-renderer-isolation-20261022-01/PersistentFontContracts.cs",
+    "/Users/antonkrutov/Desktop/This is police/localization/probes/qa-bridge-error-renderer-isolation-20261022-01/ExtensionFixtureData.cs"
+  ],
+  "referenceSha256": {
+    "/Applications/This Is the Police.app/Contents/Resources/Data/Managed/mscorlib.dll": "88a750ea83d7ecc1d02feb9654d6b8d324e7f017d16db4f27352c6f055b4597c",
+    "/Applications/This Is the Police.app/Contents/Resources/Data/Managed/System.dll": "1c70490b853092163c313af0e643f1842b2bcfa34fbf6667974d0479f7220037",
+    "/Applications/This Is the Police.app/Contents/Resources/Data/Managed/System.Core.dll": "9759acca84f9f3c56881fc3a51f041e0bb104da97904f20a7716dbd918fcef42",
+    "/Applications/This Is the Police.app/Contents/Resources/Data/Managed/UnityEngine.dll": "5f3c9fdb48d95220acb924bc129eb56b4cff16757d1dcd68fdb8503af7eca51e",
+    "/Applications/This Is the Police.app/Contents/Resources/Data/Managed/UnityEngine.UI.dll": "73cab29833c594859ecbe3c01e2caaae2b6bd640a9277138cc9c9557a83acfb9",
+    "/Applications/This Is the Police.app/Contents/Resources/Data/Managed/Assembly-CSharp.dll": "cea2625276f2503b77c0b2d620f284288c3dce6d54726f8b38c184c3a81171b6"
+  },
+  "hashes": {
+    "ExtensionContracts.cs": "533836c77e896aa16c1fb9fa35f99b11f171883ae0330684b1b7c12cedafeb67",
+    "ExtensionFixtureData.cs": "a214ca6700a1015e69f97f69904f9c5966f4ef7faa25e598fdd04d471bfee765",
+    "FontProbe.cs": "f18a1420e6df124fbaf4a9fd4954301054786ab50810f386d31184d5964f6a5d",
+    "PersistentFontContracts.cs": "fbc8b07b8074bdb0f66061061a1c43940499a3ae07de68b862d6f99d2074f1f6",
+    "PoliceProbeBridge.cs": "c683db258af97b03c694606db7a404fd888ca2fd78affb66509466d9821e41d7",
+    "PoliceProbeBridge.dll": "a1da41b199c39439f8af0c11eaf4fd43294b25fddde9ff714ecec1c25a95c414",
+    "fixtures.json": "69a4e945e55acf3833c89f410e913450c5dbd029354f85687ea3f368a847dedb"
+  }
+}

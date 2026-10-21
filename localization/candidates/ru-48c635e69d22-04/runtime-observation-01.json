@@ -1,0 +1,76 @@
+{
+  "status": "automatic-font-lifecycle-contracts-passed; selected-real-scenes-visual-passed; full-release-pending",
+  "candidateSha256": "48c635e69d223b7bf954c8675303760062d4aebd82d909c95b3130faae983971",
+  "fontContracts": {
+    "status": "pass",
+    "error": "",
+    "mappedObjects": 274,
+    "originalLanguages": 8,
+    "latePrefabTypes": 2,
+    "checks": 2781,
+    "restoredLanguage": true,
+    "clones": 4,
+    "boundary": "Real TextDatabase language-change, TMP font setter and 2D/3D OnEnable hooks. Temporary task-owned objects model serialized late prefab fonts. No FontProbe.Apply calls, no campaign or developer/network operations."
+  },
+  "fontContractsSha256": "aad1bdd5df668cb369529032d07cbbf15321f3e2d6ec4c511c5243fccb86b450",
+  "extensionContracts": {
+    "status": "pass",
+    "languages": 9,
+    "codeChecks": 171,
+    "uiChecks": 2961,
+    "codeFixtures": 15,
+    "uiFixtures": 47,
+    "error": "",
+    "restoredLanguage": true,
+    "boundary": "Real generated helpers and UITextLocalizer executed in Unity Mono. Temporary inactive TMP objects test behavior; serialized prefab association is separately verified by binary readback. No original developer/network operations or campaign progression executed."
+  },
+  "extensionContractsSha256": "3671506d19d7fbc18c31823b9b09afc87973e3f5fe10104351908d0b9d6323eb",
+  "automaticOnly": {
+    "manualFontProbeFolderAbsent": true,
+    "manualFontProbeCommandAbsent": true,
+    "embeddedFontResources": 30,
+    "nativeFontsCreated": [
+      "Roboto-Bold SDF",
+      "Roboto-Black SDF",
+      "Roboto-Regular SDF",
+      "Roboto-Thin SDF",
+      "LCDMonoWinTT SDF",
+      "RobotoCondensed-Regular SDF"
+    ]
+  },
+  "screens": [
+    {
+      "path": "raw/ru-01-automatic-font-menu.png",
+      "sha256": "5b2e68d0fe16edd9440361b7afa2a75d00ca831f9f9572fc2a1e5678107a7d86",
+      "visualReview": "rejected-locale-mismatch",
+      "reason": "Image displays Portuguese menu. Additional native language changes appear after contract commands; origin unestablished. Initial Russian launch log did not prove capture-time language. No product defect inferred."
+    },
+    {
+      "path": "raw/ru-02-cd-automatic-fonts.png",
+      "sha256": "b97438f3f53eba81f16ee4a7d66f55f3525a5a493656c53a6761a3662420b947",
+      "visualReview": "pass",
+      "reason": "Visible Russian title/buttons/hint read; no obvious missing glyphs or clipping. Album front is title, not description proof."
+    },
+    {
+      "path": "raw/ru-03-album-description.png",
+      "sha256": "13d37e5db0602bc85a0b8516f9e82c4903d9503c3c326818945ea3703db6abd0",
+      "visualReview": "pass",
+      "reason": "Visible Russian title/buttons/hint read; no obvious missing glyphs or clipping. Album front is title, not description proof."
+    },
+    {
+      "path": "raw/ru-04-album-current-locale.png",
+      "sha256": "13d37e5db0602bc85a0b8516f9e82c4903d9503c3c326818945ea3703db6abd0",
+      "visualReview": "pass",
+      "reason": "Visible Russian title/buttons/hint read; no obvious missing glyphs or clipping. Album front is title, not description proof."
+    }
+  ],
+  "captureGuardRepair": "Exact nonce-bound current-locale snapshots before and after every window capture. Regression: launch log Russian with current Portuguese menu is insufficient. Latest album capture passes both guards.",
+  "cleanupReceiptSha256": "27da6a8dcc79aeff7fc2c6893cfebcfd3597d6d637adb8bf1154872cbae8b1e1",
+  "limits": [
+    "Automatic12mainface full visual corpus not complete. LCDfont clone loaded; no visible LCD text on idle CD image.",
+    "Album front/title checked; back description and playback still pending.",
+    "Portuguese menu frame rejected; native locale events outside QA command sequence remain unexplained.",
+    "Native helper contracts use temporary inactive/active2D3D objects; real scene routing remains separately partial.",
+    "Release font helper has no QA dependency; complete no-QA Managed build still being prepared."
+  ]
+}

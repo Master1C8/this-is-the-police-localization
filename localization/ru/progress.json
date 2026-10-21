@@ -1,0 +1,1320 @@
+{
+  "status": "authored-draft-complete-not-release",
+  "locale": "ru",
+  "sourceInputs": [
+    {
+      "path": "text/source.en.jsonl",
+      "kind": "game-text",
+      "sourceLocale": "en",
+      "occurrences": 10235,
+      "sha256": "06345d938d61582b97c96e7a076156afbfe40092d2e9208eb6b792dc316efe85"
+    },
+    {
+      "path": "text/extensions/ui-source.en.jsonl",
+      "kind": "serialized-logical-text",
+      "occurrences": 47,
+      "sha256": "e3ec511c28dc76d2169fd9d005088d5f68ea9cf9d2327ce149ee43b4479c39ce",
+      "sourceLocale": "en"
+    },
+    {
+      "path": "text/extensions/code-source.en.jsonl",
+      "kind": "code-visible-text",
+      "occurrences": 15,
+      "sha256": "b9413508fdb5fe7be593bc709b39a93af0fcf47898fe946cb4f5c1de1c05a152",
+      "sourceLocale": "en"
+    }
+  ],
+  "glossaryFile": "source/glossary-ru.json",
+  "glossarySha256": "43624bb87654f84143e6e7db4516a96e11e200a6fb08895f1dd6a441aef01e15",
+  "sourceOccurrences": 10297,
+  "authoredOccurrences": 8235,
+  "authoredDistinctKeys": 8231,
+  "excludedCreditOccurrencesPreserved": 5,
+  "untranslatedOccurrences": 0,
+  "draftFile": "localization/ru/text.ru.draft.jsonl",
+  "draftSha256": "1b31ca900e66a14fcb8bed6070f1863e869293e189692b649eb9788c8e3c6259",
+  "batches": [
+    {
+      "authoredFile": "localization/ru/batches/001-interface.targets.json",
+      "authoredSha256": "1181fd1e384bf9775fb6f3a9a85356d2885d67d25622f4eaa11a908a81584c8e",
+      "boundFile": "localization/ru/batches/001-interface.jsonl",
+      "boundSha256": "918e4bd0b09a3b324765e1a7ef30f83ea5f71b7705dc65c5b079d4b94be06d6c",
+      "occurrences": 159,
+      "keys": 158
+    },
+    {
+      "authoredFile": "localization/ru/batches/002-services-personnel.targets.json",
+      "authoredSha256": "5b76b75dc9bc9db64c31ce2fc19c12fe623ca9f4d64946cd87b7ed37c5797a32",
+      "boundFile": "localization/ru/batches/002-services-personnel.jsonl",
+      "boundSha256": "cfb5c2017d3742ab5e4a890fef257c4d5bcf797214f24b5284ea4614ec382139",
+      "occurrences": 249,
+      "keys": 249
+    },
+    {
+      "authoredFile": "localization/ru/batches/003-tutorials-management.targets.json",
+      "authoredSha256": "96a05186efec6a9b5d3b64cb921e738d19e830f44d201b85c7c13330ea1e1cac",
+      "boundFile": "localization/ru/batches/003-tutorials-management.jsonl",
+      "boundSha256": "958fa91f56b9d379683d0b5761c3b826092ee5bf1bae346c7b3016f250e499eb",
+      "occurrences": 178,
+      "keys": 176
+    },
+    {
+      "authoredFile": "localization/ru/batches/004-investigation-organizations.targets.json",
+      "authoredSha256": "a35485d63039c3c31e4d6e495885eb4ff088cb96a87a08e3dec53ca9055588c3",
+      "boundFile": "localization/ru/batches/004-investigation-organizations.jsonl",
+      "boundSha256": "345744bf7c31c75f5f1e8bc44eefac33fbe560bb550a342540f524c7f2f7ac9e",
+      "occurrences": 200,
+      "keys": 200
+    },
+    {
+      "authoredFile": "localization/ru/batches/005-assault-system.targets.json",
+      "authoredSha256": "cbe0316bcf63c062e297969322fb92bda2e339514fae7e393802a6815fb76fa8",
+      "boundFile": "localization/ru/batches/005-assault-system.jsonl",
+      "boundSha256": "90bde30f1cd2854784819322c13366308ed62d7d22a591519615a0ba2aa82964",
+      "occurrences": 201,
+      "keys": 201
+    },
+    {
+      "authoredFile": "localization/ru/batches/006-sandbox.targets.json",
+      "authoredSha256": "aa2d453991fa3bd21c17b996ca77254364516c899088fcac30223c8c166ffbd1",
+      "boundFile": "localization/ru/batches/006-sandbox.jsonl",
+      "boundSha256": "8399b5cac8a5d053dd4ac42e77ca5d638c296031edf5eb0231d69324aff32fa0",
+      "occurrences": 46,
+      "keys": 46
+    },
+    {
+      "authoredFile": "localization/ru/batches/007-calls-0001-0040.targets.json",
+      "authoredSha256": "9f78e5756c3a8be49be57cbd15b038b63eb4b5ec186b7605b30c15ff32ee6977",
+      "boundFile": "localization/ru/batches/007-calls-0001-0040.jsonl",
+      "boundSha256": "beaf4337eeba1bd4c8b9284e8bf3bea19a06ca53cc75aca7970d9b271f04022c",
+      "occurrences": 43,
+      "keys": 43
+    },
+    {
+      "authoredFile": "localization/ru/batches/008-calls-0041-0077.targets.json",
+      "authoredSha256": "b94285022502ab366a9a1afb5eee4ed62742ee90d6dd2ffa1c3a07b13cc48556",
+      "boundFile": "localization/ru/batches/008-calls-0041-0077.jsonl",
+      "boundSha256": "28b3f2beb9ef11b6e8d9e00aaa9bcf21f6c5aea73551c6632781b9fe09d82761",
+      "occurrences": 38,
+      "keys": 38
+    },
+    {
+      "authoredFile": "localization/ru/batches/009-calls-0078-0120.targets.json",
+      "authoredSha256": "0cbc33f41a02ec83da77c1096b00c162f26791d744dc7ebc91a23c2e5eca89d2",
+      "boundFile": "localization/ru/batches/009-calls-0078-0120.jsonl",
+      "boundSha256": "7856f1791bdbec2d24b4271b38b12b5aab689be250e6f7af1ad0cf813063deac",
+      "occurrences": 46,
+      "keys": 46
+    },
+    {
+      "authoredFile": "localization/ru/batches/010-calls-0121-0160.targets.json",
+      "authoredSha256": "f4ef56bffe309fc46ac66c0f461db4cf064c075c9083664e48cca45570860c9a",
+      "boundFile": "localization/ru/batches/010-calls-0121-0160.jsonl",
+      "boundSha256": "a6c9e7376cdac939812f3c0e94131e6bf5c63cc91962ab0587c25f4cdd63a5e6",
+      "occurrences": 40,
+      "keys": 40
+    },
+    {
+      "authoredFile": "localization/ru/batches/011-calls-0161-0200.targets.json",
+      "authoredSha256": "d413c3dae3c1708bbc63c2c05e71ec7cfe0cf0dc0a1ce4ab83f17d684d7793b5",
+      "boundFile": "localization/ru/batches/011-calls-0161-0200.jsonl",
+      "boundSha256": "2d529ca2d0f99c8eeb4d5677c30b0243cd2833eb1c71b84c6b5bf7adb6075f9f",
+      "occurrences": 58,
+      "keys": 58
+    },
+    {
+      "authoredFile": "localization/ru/batches/012-calls-0201-0240.targets.json",
+      "authoredSha256": "549d57e7b295297c4fd1ec5033693a0f1f04474d26958d5048638f7c89b09e21",
+      "boundFile": "localization/ru/batches/012-calls-0201-0240.jsonl",
+      "boundSha256": "bfba0bb747c36b224d062596d3a4b08a40fb2b0fa7fe1fdd36bfe02b50b0b311",
+      "occurrences": 67,
+      "keys": 67
+    },
+    {
+      "authoredFile": "localization/ru/batches/013-calls-0241-0280.targets.json",
+      "authoredSha256": "cab04bb04bd9f1f3ab290f8fc930fb84053f90e945b9eb1ba60bdd6b4dbaacc9",
+      "boundFile": "localization/ru/batches/013-calls-0241-0280.jsonl",
+      "boundSha256": "d805d03c553b922c787a37f0b43bc74305dd72fe222d9ac19a882977bf7d9b9e",
+      "occurrences": 53,
+      "keys": 53
+    },
+    {
+      "authoredFile": "localization/ru/batches/014-calls-0281-0320.targets.json",
+      "authoredSha256": "46b5d6863a44aa6475f202cc1cd7b9ae24a33c8244cb4d5cb6a56bbdf2c0b3a2",
+      "boundFile": "localization/ru/batches/014-calls-0281-0320.jsonl",
+      "boundSha256": "87f839359233cdc13e999e0467e485cffa14fd96bf5200be511674d17af46922",
+      "occurrences": 53,
+      "keys": 53
+    },
+    {
+      "authoredFile": "localization/ru/batches/015-calls-0321-0360.targets.json",
+      "authoredSha256": "c95ed80174d676ebcdad8838c6e9062e0faf49f72f68f37203add9f9a7a7b6cf",
+      "boundFile": "localization/ru/batches/015-calls-0321-0360.jsonl",
+      "boundSha256": "294f23615354e711344f78fc8d2f25afceada2034e8f9a8ed34c367010f65762",
+      "occurrences": 50,
+      "keys": 50
+    },
+    {
+      "authoredFile": "localization/ru/batches/016-calls-0361-0400.targets.json",
+      "authoredSha256": "73de450f680e204d569be0503704f947a0899cab0c90ec582303f588a315218e",
+      "boundFile": "localization/ru/batches/016-calls-0361-0400.jsonl",
+      "boundSha256": "030b5c82e46124712802683290c5e3b382685e2266517d1b649131ecceb50623",
+      "occurrences": 48,
+      "keys": 48
+    },
+    {
+      "authoredFile": "localization/ru/batches/017-calls-0401-0440.targets.json",
+      "authoredSha256": "2f07209198df474ec0d90be8bb153bf9a2ed603620e0543a506f4bf9d4416636",
+      "boundFile": "localization/ru/batches/017-calls-0401-0440.jsonl",
+      "boundSha256": "a046920385fac5462bcd5eb7a94a387fb649765d9806ca83fc074aa9eba69abe",
+      "occurrences": 51,
+      "keys": 51
+    },
+    {
+      "authoredFile": "localization/ru/batches/018-calls-0441-0480.targets.json",
+      "authoredSha256": "9758dae40d326cb17016acb12961e5b077d77b4a67ae88adf149916a2c229ebe",
+      "boundFile": "localization/ru/batches/018-calls-0441-0480.jsonl",
+      "boundSha256": "f5cbca0cb56eefe346729ebf02322f1b8c0b57db2e7a1e92c777d15fc8ef31ad",
+      "occurrences": 48,
+      "keys": 48
+    },
+    {
+      "authoredFile": "localization/ru/batches/019-calls-0481-0520.targets.json",
+      "authoredSha256": "c4270ba5baac0bdde7dfc27f268700ef3cb3921277fde19f23f0db421b8048b8",
+      "boundFile": "localization/ru/batches/019-calls-0481-0520.jsonl",
+      "boundSha256": "bc2fa7dca1dec298a06bd6f8a703a97b79de32284ca32a64f0cb58736037d3f2",
+      "occurrences": 50,
+      "keys": 50
+    },
+    {
+      "authoredFile": "localization/ru/batches/020-calls-0521-0560.targets.json",
+      "authoredSha256": "c233235856a5621348e6a78cc9199f889fc21e5025aa3d61dafe581220f0f59f",
+      "boundFile": "localization/ru/batches/020-calls-0521-0560.jsonl",
+      "boundSha256": "d0319eb58c12ed01b6ba4d89498638bebd4cfeba05f75c507fff52043796be22",
+      "occurrences": 49,
+      "keys": 49
+    },
+    {
+      "authoredFile": "localization/ru/batches/021-calls-0561-0600.targets.json",
+      "authoredSha256": "aa6e3c687808ac4cd6037107e377f4f33f7465577d7aa9b78cee762d6d6c97ac",
+      "boundFile": "localization/ru/batches/021-calls-0561-0600.jsonl",
+      "boundSha256": "923dec989e418de976f9026767251f824aebd576f983a51d207f4d112d3c6707",
+      "occurrences": 49,
+      "keys": 49
+    },
+    {
+      "authoredFile": "localization/ru/batches/022-calls-0601-0640.targets.json",
+      "authoredSha256": "54d5aa8a83a5dd7f05fc6061b216c7d2730cf402703937ce44ee94b9e4377b44",
+      "boundFile": "localization/ru/batches/022-calls-0601-0640.jsonl",
+      "boundSha256": "e73448fb011ac51ff5b6fd14dc7f31e7e00915c9c4282ad0fab00d72c586efd6",
+      "occurrences": 60,
+      "keys": 60
+    },
+    {
+      "authoredFile": "localization/ru/batches/023-calls-0641-0680.targets.json",
+      "authoredSha256": "f8649799d4b162b14aeeba26af4733dd64d2bc7551d2e18aa56da915cdcc7cbb",
+      "boundFile": "localization/ru/batches/023-calls-0641-0680.jsonl",
+      "boundSha256": "30c4ffa83fd8ccee2bbbb6a32662b1b134832fc8d87910dfda38a1a8462fb91c",
+      "occurrences": 48,
+      "keys": 48
+    },
+    {
+      "authoredFile": "localization/ru/batches/024-calls-0681-0700-and-5001-5020.targets.json",
+      "authoredSha256": "16cc5462e9d4ac98d40859c9308f115d25d3afd66cf9d16d5ab5bdb9f167d824",
+      "boundFile": "localization/ru/batches/024-calls-0681-0700-and-5001-5020.jsonl",
+      "boundSha256": "2f5a2544400ad7c5bc02e46b318d7e8051a1fdd8a401ca65552050b926332d67",
+      "occurrences": 43,
+      "keys": 43
+    },
+    {
+      "authoredFile": "localization/ru/batches/025-calls-5021-5060.targets.json",
+      "authoredSha256": "80673b24f561e242ffab55e3d0353fe45691cb0c3b6ed89c19cfb247e321f812",
+      "boundFile": "localization/ru/batches/025-calls-5021-5060.jsonl",
+      "boundSha256": "e95cf9400aaba3f8e2831e3f18edc45c1d65ef94871d66f00555dc3d32de5643",
+      "occurrences": 40,
+      "keys": 40
+    },
+    {
+      "authoredFile": "localization/ru/batches/026-calls-5061-5100.targets.json",
+      "authoredSha256": "1940cdfae00ccb73c02764f9f73aadf9011517ce384544cdf67be06cfcb90ed9",
+      "boundFile": "localization/ru/batches/026-calls-5061-5100.jsonl",
+      "boundSha256": "0dda026f390ddf6075e44096c42f7bb3cf5cb9d19442b25916e7174271ea7dc6",
+      "occurrences": 37,
+      "keys": 37
+    },
+    {
+      "authoredFile": "localization/ru/batches/027-calls-5101-5140.targets.json",
+      "authoredSha256": "3cda6b3c8dcc3eab7728850b7f8de3cf2acfe53f1b34a269a4ddc23e1645876b",
+      "boundFile": "localization/ru/batches/027-calls-5101-5140.jsonl",
+      "boundSha256": "bf2eda82fc0666060c8ad1d62499145c20a206255315a2b549ce5416bdc4d2f4",
+      "occurrences": 38,
+      "keys": 38
+    },
+    {
+      "authoredFile": "localization/ru/batches/028-calls-5141-5180.targets.json",
+      "authoredSha256": "33a495e3ca908ba56afa03c83d126e1208ca1f0745cc29a1f1e7874f5e41ad19",
+      "boundFile": "localization/ru/batches/028-calls-5141-5180.jsonl",
+      "boundSha256": "bd5b98913eb849fd778ebcd5d895f5cbe39039260828a87fa1e1ba3a14d4ce1c",
+      "occurrences": 43,
+      "keys": 43
+    },
+    {
+      "authoredFile": "localization/ru/batches/029-calls-5181-5200.targets.json",
+      "authoredSha256": "9ffccb1d00b21ecdbcc2dd77b9cd3457e29ccdcb24450fff1872366f416f5415",
+      "boundFile": "localization/ru/batches/029-calls-5181-5200.jsonl",
+      "boundSha256": "df3003d91a47725d000540c2d6b70e49fca4906ad2ceaff2e133fa617a42eafa",
+      "occurrences": 19,
+      "keys": 19
+    },
+    {
+      "authoredFile": "localization/ru/batches/030-quests-5001-5005.targets.json",
+      "authoredSha256": "f4e6b25341eef9fc0fb0b9f20b5200d9efae3b26ff1c0d761da43026869ae78c",
+      "boundFile": "localization/ru/batches/030-quests-5001-5005.jsonl",
+      "boundSha256": "d434c84ef615065fb4a125e2dd7a77063f3d16862698c2456e25d0038f00c078",
+      "occurrences": 40,
+      "keys": 40
+    },
+    {
+      "authoredFile": "localization/ru/batches/031-quests-5006-5017.targets.json",
+      "authoredSha256": "4484067279e6427ed8df3af6476e338f1e61319a50275d9c64b19bdad3cffacc",
+      "boundFile": "localization/ru/batches/031-quests-5006-5017.jsonl",
+      "boundSha256": "eab49dad8eda326c262a44f8bfc707deff1c53fda0ec5892f17bea7a31bdfef9",
+      "occurrences": 80,
+      "keys": 80
+    },
+    {
+      "authoredFile": "localization/ru/batches/032-quests-5017-5030.targets.json",
+      "authoredSha256": "c7ba228c603377ee0954151ea7ef46c86ab06f12cad116d83b001900d0938240",
+      "boundFile": "localization/ru/batches/032-quests-5017-5030.jsonl",
+      "boundSha256": "6f534fa502920f52d91704b497319aac8e3dc9a20a0771b9a2ecad4a5e01ec81",
+      "occurrences": 80,
+      "keys": 80
+    },
+    {
+      "authoredFile": "localization/ru/batches/033-quests-5030-5043.targets.json",
+      "authoredSha256": "a3b44d1709f7949e38a24956d8302ce46a13a2b7ff9d555c8e767b02d3bbb2b2",
+      "boundFile": "localization/ru/batches/033-quests-5030-5043.jsonl",
+      "boundSha256": "1f44b5c9765ea89c4516bdaa9e78d56b199aea7b164cacf401c39ac183a45bd7",
+      "occurrences": 80,
+      "keys": 80
+    },
+    {
+      "authoredFile": "localization/ru/batches/034-quests-5044-5056.targets.json",
+      "authoredSha256": "48c380732571452714d3268d98c00a6346b482464e691183a4fbe3deaa507b5f",
+      "boundFile": "localization/ru/batches/034-quests-5044-5056.jsonl",
+      "boundSha256": "360b7d8853d3a55d0603794314fa60191d3882109644196d3b13f75056980c44",
+      "occurrences": 80,
+      "keys": 80
+    },
+    {
+      "authoredFile": "localization/ru/batches/035-quests-5057-5070.targets.json",
+      "authoredSha256": "ce34f454dd79db53fde22474581f2edaab6c805c8f99d8ea7817a6f3ca7a67fd",
+      "boundFile": "localization/ru/batches/035-quests-5057-5070.jsonl",
+      "boundSha256": "fb2db08e5b58160562f92417f8b7dc7e720e46fcaf3871a2931f4f3865bb4bb4",
+      "occurrences": 80,
+      "keys": 80
+    },
+    {
+      "authoredFile": "localization/ru/batches/036-quests-5071-5084.targets.json",
+      "authoredSha256": "743cea010e9ee12e90e22b47cb1a3a7f83b92ea906b34052b7237e5fd0d8248e",
+      "boundFile": "localization/ru/batches/036-quests-5071-5084.jsonl",
+      "boundSha256": "ab36e8801c6bc29400a0b30e7867431087383fc275304cf9007a97b0957acb07",
+      "occurrences": 80,
+      "keys": 80
+    },
+    {
+      "authoredFile": "localization/ru/batches/037-quests-5085-5098.targets.json",
+      "authoredSha256": "95ce7912c391c5780c36e1092fca79b0ba50c725942923fd28aab26b93ae1cac",
+      "boundFile": "localization/ru/batches/037-quests-5085-5098.jsonl",
+      "boundSha256": "b4b9ff7b028caeb830fdb77a6ae28b7295a315d2b272434e9550b07803139d42",
+      "occurrences": 80,
+      "keys": 80
+    },
+    {
+      "authoredFile": "localization/ru/batches/038-quests-5098-5103.targets.json",
+      "authoredSha256": "3b8b48ce6b624ed40bc16341b64a9681b976145363c5f2537fbdf6cf04fdc018",
+      "boundFile": "localization/ru/batches/038-quests-5098-5103.jsonl",
+      "boundSha256": "8dc5717de9eb4837b195e22485b8f7f71c38dc0b31f1c1fb73c75af982ede938",
+      "occurrences": 40,
+      "keys": 40
+    },
+    {
+      "authoredFile": "localization/ru/batches/039-quests-5104-5116.targets.json",
+      "authoredSha256": "915323e818aa8e2fe0a76d4a6fdd9b502321565065226f40ded94fea0189ca1b",
+      "boundFile": "localization/ru/batches/039-quests-5104-5116.jsonl",
+      "boundSha256": "3178742064f482da4452e3f891d0756420b41e0142e3abb9711f114b0173c743",
+      "occurrences": 80,
+      "keys": 80
+    },
+    {
+      "authoredFile": "localization/ru/batches/040-quests-5117-5129.targets.json",
+      "authoredSha256": "4e3be3a386b0be45d7cb72e81477c153d84fcadc14b99a69c529f167fb4bb2fc",
+      "boundFile": "localization/ru/batches/040-quests-5117-5129.jsonl",
+      "boundSha256": "65ff4caa0db7f097fd381d087d48f35df56babaa5cbb3d8fcd16827b76866d7b",
+      "occurrences": 80,
+      "keys": 80
+    },
+    {
+      "authoredFile": "localization/ru/batches/041-quests-5131-5145.targets.json",
+      "authoredSha256": "23051af37d1f5bd94b1fa03d932aa8f1ae7bc2e0a2c4be9ad2b9cb4e50b686fd",
+      "boundFile": "localization/ru/batches/041-quests-5131-5145.jsonl",
+      "boundSha256": "1184cb56d7c510fddd4ac34a9941282a39fc065a802e6d7498bb4902f2572341",
+      "occurrences": 80,
+      "keys": 80
+    },
+    {
+      "authoredFile": "localization/ru/batches/042-quests-5145-5155.targets.json",
+      "authoredSha256": "26bcefab7bd82df68a7117e366ea3b7541b55859a796b7f97649d71683cc2134",
+      "boundFile": "localization/ru/batches/042-quests-5145-5155.jsonl",
+      "boundSha256": "c524dd28e6bf4c951eb7f6d73c9e70059a4833f03e65b66bdbdd621ab0522aaa",
+      "occurrences": 80,
+      "keys": 80
+    },
+    {
+      "authoredFile": "localization/ru/batches/043-quests-5156-5170.targets.json",
+      "authoredSha256": "e89b57ac34b1f774d383ac6fad63ca0fc760a9ada45682f6dafb09214db253b2",
+      "boundFile": "localization/ru/batches/043-quests-5156-5170.jsonl",
+      "boundSha256": "c4226563b1e65fbd44cd144a78c765cf5841666d0d8348ad7d7efc8ae0ab6f7e",
+      "occurrences": 80,
+      "keys": 80
+    },
+    {
+      "authoredFile": "localization/ru/batches/044-quests-5170-5182.targets.json",
+      "authoredSha256": "fa39f5f66ee2618b764ba8814b24cdcd296f5465e9913055bdd9cb6f26482f66",
+      "boundFile": "localization/ru/batches/044-quests-5170-5182.jsonl",
+      "boundSha256": "6d8d18b50f0216fd05c3fc140e93463d29657e9f8b55cc0fede0d9afcf8bb981",
+      "occurrences": 80,
+      "keys": 80
+    },
+    {
+      "authoredFile": "localization/ru/batches/045-quests-5182-5195.targets.json",
+      "authoredSha256": "b41ed7e583c4cd5d0fe652ab9eb6abe3cf7ace887d96322f4ae5402037fb1d89",
+      "boundFile": "localization/ru/batches/045-quests-5182-5195.jsonl",
+      "boundSha256": "21be6e3d3c34c121e7c6d6676bbbd17431757d37b32cd8e72971faf1c63375f8",
+      "occurrences": 80,
+      "keys": 80
+    },
+    {
+      "authoredFile": "localization/ru/batches/046-quests-5196-5200.targets.json",
+      "authoredSha256": "c57d157e25e2f19eaf4699bd6491792eddd03c2ef1986131707e0ddb03a11de0",
+      "boundFile": "localization/ru/batches/046-quests-5196-5200.jsonl",
+      "boundSha256": "c265e19efc439fd8f5e6a01f88679f64869e27c611ba6996eaa0cfa01ffddb05",
+      "occurrences": 28,
+      "keys": 28
+    },
+    {
+      "authoredFile": "localization/ru/batches/047-loot.targets.json",
+      "authoredSha256": "a420037b8595a14ad3d6c2768de505d099ea596e3efbde506e47f5d9024cd5f1",
+      "boundFile": "localization/ru/batches/047-loot.jsonl",
+      "boundSha256": "15d76e24fa51420c0159c6d7900a256ecfe6be9b89181c990d22aa564b2d64f0",
+      "occurrences": 11,
+      "keys": 11
+    },
+    {
+      "authoredFile": "localization/ru/batches/048-locations-0001-0043.targets.json",
+      "authoredSha256": "f24ff211c22eae0a2b154a18d5825b28ecfb83774986ccc2f1ff396d248f8c4d",
+      "boundFile": "localization/ru/batches/048-locations-0001-0043.jsonl",
+      "boundSha256": "3ede771b24635433780be1426a45798988cf7e867a39b0552a40ef0f7db72cfb",
+      "occurrences": 41,
+      "keys": 41
+    },
+    {
+      "authoredFile": "localization/ru/batches/049-locations-0044-0123.targets.json",
+      "authoredSha256": "895e08f9ce716e45e476ee7c8422d72b5eaadbd48a2ca28bde815bd4550052d8",
+      "boundFile": "localization/ru/batches/049-locations-0044-0123.jsonl",
+      "boundSha256": "6ffeee79709f89a14df83cf24885706ded5908e43a9a10b66f3bd10467def5d0",
+      "occurrences": 80,
+      "keys": 80
+    },
+    {
+      "authoredFile": "localization/ru/batches/050-locations-0124-3027.targets.json",
+      "authoredSha256": "d6a0517d17c3bb5ed017ff64c492b9ea2288258c0db358ccffd8d05b93721095",
+      "boundFile": "localization/ru/batches/050-locations-0124-3027.jsonl",
+      "boundSha256": "faa4f6ac2989c1c57ccb3c754b7b2c163cc64cafc2ff7451c2429d6cea9ed44c",
+      "occurrences": 80,
+      "keys": 80
+    },
+    {
+      "authoredFile": "localization/ru/batches/051-location-3028.targets.json",
+      "authoredSha256": "383449dcb520c581e773c360160749abd7d180d944015a31193169d5062045da",
+      "boundFile": "localization/ru/batches/051-location-3028.jsonl",
+      "boundSha256": "117801560a5d1389658754083e4022173b7c8bb3116109c03e8403e4cc5b021f",
+      "occurrences": 1,
+      "keys": 1
+    },
+    {
+      "authoredFile": "localization/ru/batches/052-investigations-0001-0004.targets.json",
+      "authoredSha256": "e56a89b75ad4c4f8c2101fbaceb1b90f92471ac5da0097c5d3744f0a3f8a9220",
+      "boundFile": "localization/ru/batches/052-investigations-0001-0004.jsonl",
+      "boundSha256": "3d38f9a08732e9c69e826273f7aeb1bf59172e1425428368c2e96bfde598d36c",
+      "occurrences": 65,
+      "keys": 65
+    },
+    {
+      "authoredFile": "localization/ru/batches/053-investigations-0005-0008.targets.json",
+      "authoredSha256": "52e884a25bf6dec9a2c9d88bc4924b93f462e3ed0e1c6afbca7282de50a0d1d8",
+      "boundFile": "localization/ru/batches/053-investigations-0005-0008.jsonl",
+      "boundSha256": "233bf268e9db721e628201e299bd9daf7d95136abc33185541f0db0ae1b88bbb",
+      "occurrences": 61,
+      "keys": 61
+    },
+    {
+      "authoredFile": "localization/ru/batches/054-investigations-0009-0012.targets.json",
+      "authoredSha256": "55d5392e537cf894f22375326c35bf5d1e35f9b353c3afde50d714b9d6bee490",
+      "boundFile": "localization/ru/batches/054-investigations-0009-0012.jsonl",
+      "boundSha256": "e6816ecad8607e5b391fa8ae395f3c5257f1bcb0b27f1abae0e0459fbd8b4873",
+      "occurrences": 58,
+      "keys": 58
+    },
+    {
+      "authoredFile": "localization/ru/batches/055-investigations-0013-0016.targets.json",
+      "authoredSha256": "844b55854c9065ac2d050715875f68ffcb69019f1bd3be13e268b82e5c094f1c",
+      "boundFile": "localization/ru/batches/055-investigations-0013-0016.jsonl",
+      "boundSha256": "3e01a874846c6ad80cbcf1981e420b18012fb55ea0e81986571a9dd7b03847af",
+      "occurrences": 61,
+      "keys": 61
+    },
+    {
+      "authoredFile": "localization/ru/batches/056-investigations-0017-0020.targets.json",
+      "authoredSha256": "5017839828361904f1387cfda0f97eb12e0325d6a58b9abff3ef4ace39162a90",
+      "boundFile": "localization/ru/batches/056-investigations-0017-0020.jsonl",
+      "boundSha256": "f9979b761b56201ca00a35d161558d72a13f9c048b9ef8a24b24509cbc933bc4",
+      "occurrences": 64,
+      "keys": 64
+    },
+    {
+      "authoredFile": "localization/ru/batches/057-investigations-0021-0024.targets.json",
+      "authoredSha256": "37f2f6c93bb97f80cc8ad2661f4c8b5f2631b71ca77f3440fe292f96cab3a777",
+      "boundFile": "localization/ru/batches/057-investigations-0021-0024.jsonl",
+      "boundSha256": "7594dc8766383d38994c1948ed5d48cc3eeb40b23c88529e32242dac8b9ec608",
+      "occurrences": 63,
+      "keys": 63
+    },
+    {
+      "authoredFile": "localization/ru/batches/058-investigations-0025-0028.targets.json",
+      "authoredSha256": "cb94a553050f3c9c73a9d5951e6a071af691573752a776d9b3f5fdf081ba4cea",
+      "boundFile": "localization/ru/batches/058-investigations-0025-0028.jsonl",
+      "boundSha256": "3d26a164fa6c8f63ac7c2f85b81fd3807033e6d8ad075d479d521ce7752582f3",
+      "occurrences": 63,
+      "keys": 63
+    },
+    {
+      "authoredFile": "localization/ru/batches/059-investigations-0029-0032.targets.json",
+      "authoredSha256": "10c10209011cb98557dea1b8265e435becbf8884809e451c6c8fcd51e44a5e49",
+      "boundFile": "localization/ru/batches/059-investigations-0029-0032.jsonl",
+      "boundSha256": "072757579c944dd6f67778bb8586a4ac2f4b6795ba1cd61012360c3a269ae8e8",
+      "occurrences": 66,
+      "keys": 66
+    },
+    {
+      "authoredFile": "localization/ru/batches/060-investigations-0033-0036.targets.json",
+      "authoredSha256": "f4d10140be7c997f72495f6ec6331e26f86754ab33153072177e62d944a15ee6",
+      "boundFile": "localization/ru/batches/060-investigations-0033-0036.jsonl",
+      "boundSha256": "60e056990e480ad41092985246484e35b172f3d69d43a6dc7b2f687d6b536d16",
+      "occurrences": 64,
+      "keys": 64
+    },
+    {
+      "authoredFile": "localization/ru/batches/061-investigations-0037-0040.targets.json",
+      "authoredSha256": "e488287bc75ef205a1094d0901a6709617aca319170ba75d100948803deb4c79",
+      "boundFile": "localization/ru/batches/061-investigations-0037-0040.jsonl",
+      "boundSha256": "dc9bf48b6c6d588a8a396f98ebd76309293d32264fe5e86ae45a1a70d3cf02d3",
+      "occurrences": 67,
+      "keys": 67
+    },
+    {
+      "authoredFile": "localization/ru/batches/062-investigations-0041-0044.targets.json",
+      "authoredSha256": "8ef5b0a5b539cc52736e69dcf3daa5f5a5edb99393a4af2566e25fed16be2b13",
+      "boundFile": "localization/ru/batches/062-investigations-0041-0044.jsonl",
+      "boundSha256": "7627fca4be8d1df925fdf8b1e0e594824c3be8e70bd99539f38da155d8c62629",
+      "occurrences": 52,
+      "keys": 52
+    },
+    {
+      "authoredFile": "localization/ru/batches/063-investigations-0046-0049.targets.json",
+      "authoredSha256": "944e83ce9c16f950fc1b77e843b15077fe2568f7149a80a61a0dab0d5d975033",
+      "boundFile": "localization/ru/batches/063-investigations-0046-0049.jsonl",
+      "boundSha256": "2575a3f5b489be54f9007d78b9eabac4e53285e737f187708dfd3a34b794c33a",
+      "occurrences": 53,
+      "keys": 53
+    },
+    {
+      "authoredFile": "localization/ru/batches/064-investigations-0050-0053.targets.json",
+      "authoredSha256": "60920222498cbb9f18390c1acba3af4cfc71a36246ac41670fedafa6e5d9d1fd",
+      "boundFile": "localization/ru/batches/064-investigations-0050-0053.jsonl",
+      "boundSha256": "186cdc941f3342f15b04f6abcb80a9cdc7f1c95c9078236b6f543aaca2d44abe",
+      "occurrences": 59,
+      "keys": 59
+    },
+    {
+      "authoredFile": "localization/ru/batches/065-investigations-0054-0057.targets.json",
+      "authoredSha256": "536f58e8dc26a770046cabaf163b3f11e3844ec2255cb94b70d33c14c7dcdcdd",
+      "boundFile": "localization/ru/batches/065-investigations-0054-0057.jsonl",
+      "boundSha256": "f6cc0c1956ad6dca71029576f246ed1f94b6521ac48fd64ab6db7bbf8febb7cf",
+      "occurrences": 57,
+      "keys": 57
+    },
+    {
+      "authoredFile": "localization/ru/batches/066-investigations-0058-0061.targets.json",
+      "authoredSha256": "8e2bb1d6f327813d933af54a773d5b440cdf6e453d420fb38ad2ea0519b7cc37",
+      "boundFile": "localization/ru/batches/066-investigations-0058-0061.jsonl",
+      "boundSha256": "feca79c31b796340ed513a48a14e86d3ec98f155d68c38255514bbe4ff5f37b2",
+      "occurrences": 43,
+      "keys": 43
+    },
+    {
+      "authoredFile": "localization/ru/batches/067-investigations-0062-0064.targets.json",
+      "authoredSha256": "b365fea76318a69d5c1e3d58523ed796d8ac36355a272d4fa623993f232886c7",
+      "boundFile": "localization/ru/batches/067-investigations-0062-0064.jsonl",
+      "boundSha256": "1342f0c71635137a3fb80471fcac88b195fa768a0566d04da01ef6dfd40b3e02",
+      "occurrences": 9,
+      "keys": 9
+    },
+    {
+      "authoredFile": "localization/ru/batches/068-gangs-0001-0002.targets.json",
+      "authoredSha256": "65710ac58a52830a1424be476ca8b692f118e6db17ce19044a2d1871a6eb2fc2",
+      "boundFile": "localization/ru/batches/068-gangs-0001-0002.jsonl",
+      "boundSha256": "e0770b2c4e569acf4818352f09709e5ab9851bfd09660adb979f3ddac20fcd74",
+      "occurrences": 11,
+      "keys": 11
+    },
+    {
+      "authoredFile": "localization/ru/batches/069-gangs-0003-0008.targets.json",
+      "authoredSha256": "8f78e7419ed5dd89d423b86c9aa27c141b27534f39de42c195ee851fe98c7ce9",
+      "boundFile": "localization/ru/batches/069-gangs-0003-0008.jsonl",
+      "boundSha256": "04df3c52a86f9627c298c6310e9f3d133597081cffe9129955dd4cccfcae53f1",
+      "occurrences": 42,
+      "keys": 42
+    },
+    {
+      "authoredFile": "localization/ru/batches/070-gangs-0009-0013.targets.json",
+      "authoredSha256": "ef6707968b46d29e72f2e2741cff0a9e9889612161ff8934e70eb7fd600e1adf",
+      "boundFile": "localization/ru/batches/070-gangs-0009-0013.jsonl",
+      "boundSha256": "0c66b66952d18b1ebafcc041b0798bbebe7d8fdbafaf5c58100bdb7984e78c5a",
+      "occurrences": 20,
+      "keys": 20
+    },
+    {
+      "authoredFile": "localization/ru/batches/071-crime-category-labels.targets.json",
+      "authoredSha256": "a494d6cfb16c393bf93eaa259c8a82ba0d07d81bf0c8480d3faca1c02d73be21",
+      "boundFile": "localization/ru/batches/071-crime-category-labels.jsonl",
+      "boundSha256": "4ccf642cc31822357b4d3089144a699312898acd79cc210f9c16e1241b4f191a",
+      "occurrences": 68,
+      "keys": 68
+    },
+    {
+      "authoredFile": "localization/ru/batches/072-sidejobs-0001-0015.targets.json",
+      "authoredSha256": "de173c2b9e2548e272e15198d0cf8c9bb0d884e3b406c070c1603c5f31395f29",
+      "boundFile": "localization/ru/batches/072-sidejobs-0001-0015.jsonl",
+      "boundSha256": "126d5ff8c6c83067d0612b5bfe5dc4572c99d27aa7ca9964b9cc85209b80a5fd",
+      "occurrences": 45,
+      "keys": 45
+    },
+    {
+      "authoredFile": "localization/ru/batches/073-sidejobs-0016-0025.targets.json",
+      "authoredSha256": "e8272a72ca286cdf341559e9241308d9f1b65f5296b9a543549a88a73c6c89b6",
+      "boundFile": "localization/ru/batches/073-sidejobs-0016-0025.jsonl",
+      "boundSha256": "61aa8a33f4ac84cced4f86261d109ec86034c316cadd088eeb60fc8bca54010d",
+      "occurrences": 32,
+      "keys": 32
+    },
+    {
+      "authoredFile": "localization/ru/batches/074-sidejobs-0026-0032.targets.json",
+      "authoredSha256": "33ad89602da3d99f5779e203062b3d8730070da41580d280d5a68e440f4ee6d3",
+      "boundFile": "localization/ru/batches/074-sidejobs-0026-0032.jsonl",
+      "boundSha256": "6b1be23fba26c1d7a10dc44c8fa05e7e5172a1edccba9d0c978f47ff017bcfb6",
+      "occurrences": 22,
+      "keys": 22
+    },
+    {
+      "authoredFile": "localization/ru/batches/075-mafia-war-0001-0040.targets.json",
+      "authoredSha256": "596dc897ef59a8c6010c0734737717bdf685a2f6d4afec26507cb69e642bb6f7",
+      "boundFile": "localization/ru/batches/075-mafia-war-0001-0040.jsonl",
+      "boundSha256": "c5da7ac4cc8e4d97c7170fe9ebb9b168831f31c7d575afc2a9477204250a92d5",
+      "occurrences": 40,
+      "keys": 40
+    },
+    {
+      "authoredFile": "localization/ru/batches/076-mafia-war-0041-0060.targets.json",
+      "authoredSha256": "3dfec3342fcbd2af72472f97a2079724d29682281051ae638424d52c6be0bdce",
+      "boundFile": "localization/ru/batches/076-mafia-war-0041-0060.jsonl",
+      "boundSha256": "4c8d42b197804c1b10f8bdddfe017a8d1097b3482de7bf6625e17c264c114ce5",
+      "occurrences": 20,
+      "keys": 20
+    },
+    {
+      "authoredFile": "localization/ru/batches/077-city-hall-requests-0001-0020.targets.json",
+      "authoredSha256": "0ae54973be66321785a25a2c3a7a99379aea163ef94a41206d6465fe6300b3f7",
+      "boundFile": "localization/ru/batches/077-city-hall-requests-0001-0020.jsonl",
+      "boundSha256": "66edca2aa8f32e7d538f0ff257cbeffccf6a345262291542f97ade65e4efc534",
+      "occurrences": 20,
+      "keys": 20
+    },
+    {
+      "authoredFile": "localization/ru/batches/078-city-and-mafia-requests-0021-0048.targets.json",
+      "authoredSha256": "f2df6d12ed46efc5fe70e31d541efa11d83d95f1bfe107fd40910b30e76dad75",
+      "boundFile": "localization/ru/batches/078-city-and-mafia-requests-0021-0048.jsonl",
+      "boundSha256": "516d5ea379fa4e0f16e1277db373056d5dc6a12ba1cfc921dc10dc624edda806",
+      "occurrences": 28,
+      "keys": 28
+    },
+    {
+      "authoredFile": "localization/ru/batches/079-special-orders-0001-0008.targets.json",
+      "authoredSha256": "e20a30e9970e193385b12a616567eb7797ddc680dd3799912d92c5f4067f4faf",
+      "boundFile": "localization/ru/batches/079-special-orders-0001-0008.jsonl",
+      "boundSha256": "aa87a1fa8def268a0ee15d1a3a4b2abadc413c98ac25de18ebb77f0284cba91f",
+      "occurrences": 24,
+      "keys": 24
+    },
+    {
+      "authoredFile": "localization/ru/batches/080-events-0001-0004.targets.json",
+      "authoredSha256": "308cb454188378cd972bd1d5e8f710dcdaaba57fd9c4044b7f09984862b5dfab",
+      "boundFile": "localization/ru/batches/080-events-0001-0004.jsonl",
+      "boundSha256": "8449ddd0c48b2179ebcfe5760bbb8091a695430a7bbb7f6a6f4bf8ccff590e86",
+      "occurrences": 40,
+      "keys": 40
+    },
+    {
+      "authoredFile": "localization/ru/batches/081-events-0005-0006.targets.json",
+      "authoredSha256": "49664d2eb5e14fd539a72ecffa9d45a52d141af92d07c4279ea4dd369f125cff",
+      "boundFile": "localization/ru/batches/081-events-0005-0006.jsonl",
+      "boundSha256": "662508949403242e432447d9910c956f7038a085433a28e040e474db607680b0",
+      "occurrences": 14,
+      "keys": 14
+    },
+    {
+      "authoredFile": "localization/ru/batches/082-hearings-0001-0005.targets.json",
+      "authoredSha256": "e9820027c293aace55a77599f8a1ea0bb18bc8563b77381b56f00727dd53fefc",
+      "boundFile": "localization/ru/batches/082-hearings-0001-0005.jsonl",
+      "boundSha256": "adcb17d37546b1ef36a692056e0e189611795d96d87bc8e64aa3bb1e92790dcb",
+      "occurrences": 45,
+      "keys": 45
+    },
+    {
+      "authoredFile": "localization/ru/batches/083-hearings-0006-0012.targets.json",
+      "authoredSha256": "4d9d94e87d9f3f857f57c632c45ac57f20bca521c72576cd1e27658dd69f06a9",
+      "boundFile": "localization/ru/batches/083-hearings-0006-0012.jsonl",
+      "boundSha256": "472f2728e47cfb60f987e7bbaaf8aa86c50aa61ae17f076bff48e015ada01913",
+      "occurrences": 53,
+      "keys": 53
+    },
+    {
+      "authoredFile": "localization/ru/batches/084-hearings-0013-0019.targets.json",
+      "authoredSha256": "7266edd93a36c30eed78e2e26944d90ddb08c14c43ab0ec499318ba72b25c254",
+      "boundFile": "localization/ru/batches/084-hearings-0013-0019.jsonl",
+      "boundSha256": "582963f9ef2473f7a2bd222e16b580f0d97ea986c6c450d39f526802bb4662aa",
+      "occurrences": 51,
+      "keys": 51
+    },
+    {
+      "authoredFile": "localization/ru/batches/085-hearings-0020-0026.targets.json",
+      "authoredSha256": "a0bbd3e1f7eee9a8770f81c3664217927db090166b7bf0b36c1675c65213c662",
+      "boundFile": "localization/ru/batches/085-hearings-0020-0026.jsonl",
+      "boundSha256": "2fc0a9f81083d8306281556b84aecd7ea44bef4d0f0f04ad2b1bd6a5742df6b8",
+      "occurrences": 49,
+      "keys": 49
+    },
+    {
+      "authoredFile": "localization/ru/batches/086-hearings-0027-0030.targets.json",
+      "authoredSha256": "683f3646bd4884506b976664198cd6488f71633b0ecf42ad4553741458b51e89",
+      "boundFile": "localization/ru/batches/086-hearings-0027-0030.jsonl",
+      "boundSha256": "15cce034f1eb041761ca9a2f7168330926a806a5680216b5a0f40b23dcb29f38",
+      "occurrences": 26,
+      "keys": 26
+    },
+    {
+      "authoredFile": "localization/ru/batches/087-press-0001-0003.targets.json",
+      "authoredSha256": "350538e3066578238eaa7f9b2b3cd56329d3e6408d1ce3bb3b28c8c0e930c8bb",
+      "boundFile": "localization/ru/batches/087-press-0001-0003.jsonl",
+      "boundSha256": "3c3f2339d01c7e806060c1db2bebfd92b63ab0d13739cb138fb1e67b85beffbd",
+      "occurrences": 19,
+      "keys": 19
+    },
+    {
+      "authoredFile": "localization/ru/batches/088-press-0004-0010.targets.json",
+      "authoredSha256": "4be0f45121424a05eef0c3ec3190c039605336561a1b7e84cfe98d7cd3c68181",
+      "boundFile": "localization/ru/batches/088-press-0004-0010.jsonl",
+      "boundSha256": "8441d38f7029be791fe500db101b9a0b7d2d974cd25419fc156c07a47bed10d7",
+      "occurrences": 43,
+      "keys": 43
+    },
+    {
+      "authoredFile": "localization/ru/batches/089-press-0011-0017.targets.json",
+      "authoredSha256": "d0f0c22dae06d58c7d92e89c857bb51a67a91144f7c79c8b01a00b7a96b13526",
+      "boundFile": "localization/ru/batches/089-press-0011-0017.jsonl",
+      "boundSha256": "4cf9ee19e4765c4107664203eade093857cfb81252c3087594bdde566acce437",
+      "occurrences": 37,
+      "keys": 37
+    },
+    {
+      "authoredFile": "localization/ru/batches/090-press-0018-0024.targets.json",
+      "authoredSha256": "ecb605b51ceb2490ecaf65ca8cba46b774d676527def17ada02d494b6a6be641",
+      "boundFile": "localization/ru/batches/090-press-0018-0024.jsonl",
+      "boundSha256": "2577520ecf954d12a2e3b9da1515468fe6865ede2b3abd3c1e5fc38b1aa1bb0d",
+      "occurrences": 37,
+      "keys": 37
+    },
+    {
+      "authoredFile": "localization/ru/batches/091-press-0025-0031.targets.json",
+      "authoredSha256": "ff7a58a19a11db270ac01fd62996e4d308b25f31ee1f0d04729615ccf65d1e85",
+      "boundFile": "localization/ru/batches/091-press-0025-0031.jsonl",
+      "boundSha256": "ba330d029994eb31306d9257e4d287306d4bf9f2fe22b624bd830c66d5a6d035",
+      "occurrences": 37,
+      "keys": 37
+    },
+    {
+      "authoredFile": "localization/ru/batches/092-press-0032-0038.targets.json",
+      "authoredSha256": "1caf64a37c7ea62eaf36cf6e81ca4c0226b010295711f750a9928df4d2acc2e9",
+      "boundFile": "localization/ru/batches/092-press-0032-0038.jsonl",
+      "boundSha256": "efe718d4ef1d216c8464535f1fddf0cbbe1fa341167ce8b7e91e184e64517bcf",
+      "occurrences": 27,
+      "keys": 27
+    },
+    {
+      "authoredFile": "localization/ru/batches/093-news-0001-0060.targets.json",
+      "authoredSha256": "e923f115d1ff8077053b222c1e603051aa88a9500f392384a0e61c75272e4388",
+      "boundFile": "localization/ru/batches/093-news-0001-0060.jsonl",
+      "boundSha256": "764affc5f496393666070c90296c60c1a4baeaf3d7090e6adc6027b03c5398fd",
+      "occurrences": 60,
+      "keys": 60
+    },
+    {
+      "authoredFile": "localization/ru/batches/094-news-0061-0120.targets.json",
+      "authoredSha256": "aae2586ade974987f4b227550b0903873f2a3389e434ddfbab51156e9577fc21",
+      "boundFile": "localization/ru/batches/094-news-0061-0120.jsonl",
+      "boundSha256": "fc68b736fd2f0e4819f06ed46288d470bf08108f7fe76ddf59d939f0c1857add",
+      "occurrences": 60,
+      "keys": 60
+    },
+    {
+      "authoredFile": "localization/ru/batches/095-news-0121-0180.targets.json",
+      "authoredSha256": "410382c37bd18de793e265d6f2ffc535e207dd7597422eff636d350abc923f7a",
+      "boundFile": "localization/ru/batches/095-news-0121-0180.jsonl",
+      "boundSha256": "32d45f6957dce83572f145fe98203fe933f910313191878a6504894e235ac387",
+      "occurrences": 60,
+      "keys": 60
+    },
+    {
+      "authoredFile": "localization/ru/batches/096-news-0181-0240.targets.json",
+      "authoredSha256": "13ff0d749eb79c9e8395ef2bc28cba6772c0e587834d4fa0f1064c5f160f7550",
+      "boundFile": "localization/ru/batches/096-news-0181-0240.jsonl",
+      "boundSha256": "b315d26b825bd5144caea683574469d9a102b814f1a78ca934057dd81283571e",
+      "occurrences": 60,
+      "keys": 60
+    },
+    {
+      "authoredFile": "localization/ru/batches/097-news-0241-0300.targets.json",
+      "authoredSha256": "5711147466e22d714e82ec80e32e98a1a2b72486178e8231c432e8e20e1a3bc7",
+      "boundFile": "localization/ru/batches/097-news-0241-0300.jsonl",
+      "boundSha256": "72b640cf6963dec1570940c137b992e26d3e167d108f7ef88e1fa83a2c3e73d2",
+      "occurrences": 60,
+      "keys": 60
+    },
+    {
+      "authoredFile": "localization/ru/batches/098-news-0301-0360.targets.json",
+      "authoredSha256": "41660e25096a4cfe784d24ac764147c98936f35ffdd44c520a395b3cbe2401d3",
+      "boundFile": "localization/ru/batches/098-news-0301-0360.jsonl",
+      "boundSha256": "e68897569bf92d23b94b1b0a6644cf99bd215e922d0a3e950456b49e4d5a6228",
+      "occurrences": 60,
+      "keys": 60
+    },
+    {
+      "authoredFile": "localization/ru/batches/099-news-0361-0419.targets.json",
+      "authoredSha256": "f37781ac745a8bb3c092c4f0590b6b2323a24e030f7076f5577991980953d409",
+      "boundFile": "localization/ru/batches/099-news-0361-0419.jsonl",
+      "boundSha256": "c33996fc1acc9a6793caca737486c623faf788be572542e6bf8129c725b8cbee",
+      "occurrences": 59,
+      "keys": 59
+    },
+    {
+      "authoredFile": "localization/ru/batches/100-vinyl-0001-0014.targets.json",
+      "authoredSha256": "67f2b3f33503370dc678bf238b825d888a1e4cd1f3fcbc0b2b79509d8e7c97c5",
+      "boundFile": "localization/ru/batches/100-vinyl-0001-0014.jsonl",
+      "boundSha256": "4b0c6a0c027290211a98f96429036cc3584b4287cced0fb66111d6a21c7f17ad",
+      "occurrences": 56,
+      "keys": 56
+    },
+    {
+      "authoredFile": "localization/ru/batches/101-vinyl-0019-0036.targets.json",
+      "authoredSha256": "fa518cdc630b85f7437ce7fd419643fee85549c53c1bb724f736e634996546c2",
+      "boundFile": "localization/ru/batches/101-vinyl-0019-0036.jsonl",
+      "boundSha256": "3b13714baf53446d27fd2361dc352269e1c07f8b2c67f770e27a990492057518",
+      "occurrences": 54,
+      "keys": 54
+    },
+    {
+      "authoredFile": "localization/ru/batches/102-vinyl-0037-0049.targets.json",
+      "authoredSha256": "89c81b612dad78d4273c66d158602ad0400090682871f274de921c1ef4132b61",
+      "boundFile": "localization/ru/batches/102-vinyl-0037-0049.jsonl",
+      "boundSha256": "4c91dba015a44b4112623042a6ccaec65371994795268cd6fc34605e114f8fa0",
+      "occurrences": 28,
+      "keys": 28
+    },
+    {
+      "authoredFile": "localization/ru/batches/103-psychological-test.targets.json",
+      "authoredSha256": "baeafceb3440fb71ec5726556f71b16e8e0390c9f30d55f48e813daba4a3737f",
+      "boundFile": "localization/ru/batches/103-psychological-test.jsonl",
+      "boundSha256": "c63935b558711b97aa48382cccd1079c80a71b3efb242d88e632b068ce6506fd",
+      "occurrences": 30,
+      "keys": 30
+    },
+    {
+      "authoredFile": "localization/ru/batches/104-time-off-reasons-0001-0022.targets.json",
+      "authoredSha256": "74c26c3df99631f2db619a10aee274705821f628f1f5d318f8708c2b692c6b0b",
+      "boundFile": "localization/ru/batches/104-time-off-reasons-0001-0022.jsonl",
+      "boundSha256": "c44bd4ec09e71b0fe69f09a2cb81220e5eb4aa7e25d31b1aaa5e055c73a0c7af",
+      "occurrences": 22,
+      "keys": 22
+    },
+    {
+      "authoredFile": "localization/ru/batches/105-time-off-reasons-0023-0043.targets.json",
+      "authoredSha256": "b2ecb53e155a0cf8322a76ee36cd1f9cf35f8ad22646d9f638affaeeb0849b22",
+      "boundFile": "localization/ru/batches/105-time-off-reasons-0023-0043.jsonl",
+      "boundSha256": "6289c46dee02633ce10f9e803fc711723cbc204619571d2f497082706b4d33d1",
+      "occurrences": 21,
+      "keys": 21
+    },
+    {
+      "authoredFile": "localization/ru/batches/106-story-0002-0080.targets.json",
+      "authoredSha256": "657c8067e47be489690d563e1f5ffd78344a02b143ebeeb848ef4abf67e52302",
+      "boundFile": "localization/ru/batches/106-story-0002-0080.jsonl",
+      "boundSha256": "5f5722dc8e3e18b7b29cfcb7af2b27f654b7aa06317589f4d099258dbe886cc7",
+      "occurrences": 41,
+      "keys": 41
+    },
+    {
+      "authoredFile": "localization/ru/batches/107-story-0083-0157.targets.json",
+      "authoredSha256": "c03edf4563fc28ac61e3bbbef6704041a99d36ea98cb5ff5d5b6ffc7bd5121ff",
+      "boundFile": "localization/ru/batches/107-story-0083-0157.jsonl",
+      "boundSha256": "c9fb032c8d475977346644f11e75aa5b44376f0efda70bbba0bf0b93c06e27b8",
+      "occurrences": 54,
+      "keys": 54
+    },
+    {
+      "authoredFile": "localization/ru/batches/108-story-0161-0223.targets.json",
+      "authoredSha256": "129d0007daece3d4429ebb9ff12e177d4182c97e47f0177d95869c26e5d607d9",
+      "boundFile": "localization/ru/batches/108-story-0161-0223.jsonl",
+      "boundSha256": "5fde17f9847137746d14de73f0e75ff972ea00d7b2e703b2e6c8f433b37c41fa",
+      "occurrences": 47,
+      "keys": 47
+    },
+    {
+      "authoredFile": "localization/ru/batches/109-story-0227-0285.targets.json",
+      "authoredSha256": "d344a098939fd9cfc112310f168bc6bb8e5f02ae5e2f8bb85e5e8bdaa801d49b",
+      "boundFile": "localization/ru/batches/109-story-0227-0285.jsonl",
+      "boundSha256": "21880427bfd543731bc09716876874284a4fcd5340854e401eb67b1338121e78",
+      "occurrences": 48,
+      "keys": 48
+    },
+    {
+      "authoredFile": "localization/ru/batches/110-story-0287-0320.targets.json",
+      "authoredSha256": "964274a0ffae64eb5937eaabe55ca2150bb3cb4496a472bc0904c512fe6c741b",
+      "boundFile": "localization/ru/batches/110-story-0287-0320.jsonl",
+      "boundSha256": "0d45312f16d61a2988aef88965566e3925356e26c960cc1ef60a74e1c7d37e6c",
+      "occurrences": 26,
+      "keys": 26
+    },
+    {
+      "authoredFile": "localization/ru/batches/111-story-0322-0341.targets.json",
+      "authoredSha256": "ea8b6485af903bdda115c1fc27991174426c10d1e763a70c9e9494c15c3c5017",
+      "boundFile": "localization/ru/batches/111-story-0322-0341.jsonl",
+      "boundSha256": "4dfb14bfc8c18620f305cbe009fd781735d18b44d17d50766504d1abba160426",
+      "occurrences": 16,
+      "keys": 16
+    },
+    {
+      "authoredFile": "localization/ru/batches/112-story-0343-0426.targets.json",
+      "authoredSha256": "6d0a098a88b40820738dcd78720aefc6e7e3f7050ac66e5034fa47a1b6094939",
+      "boundFile": "localization/ru/batches/112-story-0343-0426.jsonl",
+      "boundSha256": "ddaadd1ada03db5294bd4d384093d706f1d2880a7bf16b5d98afea04f8bfac71",
+      "occurrences": 71,
+      "keys": 71
+    },
+    {
+      "authoredFile": "localization/ru/batches/113-story-0428-0450.targets.json",
+      "authoredSha256": "af036116c1d574d201067a55068a007cddd5f7391d4bf8e742552c85a34b2eb2",
+      "boundFile": "localization/ru/batches/113-story-0428-0450.jsonl",
+      "boundSha256": "2b308c3e35ee5b450c2c69817acc6181a19ec45061838006d5518804c2a8a0f0",
+      "occurrences": 21,
+      "keys": 21
+    },
+    {
+      "authoredFile": "localization/ru/batches/114-story-0452-0489.targets.json",
+      "authoredSha256": "92e628a8eac89c6180640e3eaecbf0d84586cd5f013b6c7316e3c93148114f5a",
+      "boundFile": "localization/ru/batches/114-story-0452-0489.jsonl",
+      "boundSha256": "7c53b58be5170bfd6f408b33652ee1d52485ff16d7dd021b7ee8fcb9c5a6107c",
+      "occurrences": 29,
+      "keys": 29
+    },
+    {
+      "authoredFile": "localization/ru/batches/115-story-0491-0526.targets.json",
+      "authoredSha256": "4fa2c636bc91a66311e9932fc1f0e091548a4aaa263d8f93012e000c5a86f90b",
+      "boundFile": "localization/ru/batches/115-story-0491-0526.jsonl",
+      "boundSha256": "eeb9b43100455aba886347f88a0d611975a6402b1028606f05bf33c79962d1d0",
+      "occurrences": 27,
+      "keys": 27
+    },
+    {
+      "authoredFile": "localization/ru/batches/116-story-0532-0543.targets.json",
+      "authoredSha256": "141b8253343058d515b31f51e76ec2a9f21d1cada96060abf0cc2f8db3107324",
+      "boundFile": "localization/ru/batches/116-story-0532-0543.jsonl",
+      "boundSha256": "1234f0a00b71a9a7413d49570bc0207e8d322e9f50f3d7b140c3802875f51c41",
+      "occurrences": 12,
+      "keys": 12
+    },
+    {
+      "authoredFile": "localization/ru/batches/117-story-0546-0619.targets.json",
+      "authoredSha256": "d5d2e6dff1a7b646ef9d6b459c127ac2acb6483d5df25708360676bd2438d276",
+      "boundFile": "localization/ru/batches/117-story-0546-0619.jsonl",
+      "boundSha256": "f0adec5be3dad60820a56b2c752c6d9809f9a001beba8517caa9cf77ec110bb8",
+      "occurrences": 54,
+      "keys": 54
+    },
+    {
+      "authoredFile": "localization/ru/batches/118-story-0621-0658.targets.json",
+      "authoredSha256": "3dd166f39467c69f32b088176b4e43851f36a29e00121132dc72d9fdb4c11f96",
+      "boundFile": "localization/ru/batches/118-story-0621-0658.jsonl",
+      "boundSha256": "3d376dcce592bab897ebf49f32dc10f1faee9d75d384b2181a30b297112aaefb",
+      "occurrences": 33,
+      "keys": 33
+    },
+    {
+      "authoredFile": "localization/ru/batches/119-story-0663-0695.targets.json",
+      "authoredSha256": "731ec5ccee8b060ae88291aa9df442a98635462b66a330644a22f05bdc374f2f",
+      "boundFile": "localization/ru/batches/119-story-0663-0695.jsonl",
+      "boundSha256": "3ecb2f8b6dffd2790455629fadf3e02d129e5b02d7062c48a1d9ce075cc57a8c",
+      "occurrences": 28,
+      "keys": 28
+    },
+    {
+      "authoredFile": "localization/ru/batches/120-story-0699-0752.targets.json",
+      "authoredSha256": "c08a1f7fc1364b84c276d04d8283e7a17675fbadffff52c0450a9c6f6987351f",
+      "boundFile": "localization/ru/batches/120-story-0699-0752.jsonl",
+      "boundSha256": "04c148656e20164ee51db503ada42a21ccebe5c14575a1b4e48519c82b28b10c",
+      "occurrences": 42,
+      "keys": 42
+    },
+    {
+      "authoredFile": "localization/ru/batches/121-newspaper-fallback.targets.json",
+      "authoredSha256": "e225cca1dc6c898936b238e1360c9faa93bb2ed79cb25cdece3fb9cb425c754d",
+      "boundFile": "localization/ru/batches/121-newspaper-fallback.jsonl",
+      "boundSha256": "761be774c117b1a9cf40b677303da7659d671c59a0dd949093ae26830601352f",
+      "occurrences": 1,
+      "keys": 1
+    },
+    {
+      "authoredFile": "localization/ru/batches/122-story-0756-0801.targets.json",
+      "authoredSha256": "299666fe8b004271092568d1a3ba01b6faeb2ca50a222d97551703e88f3276ed",
+      "boundFile": "localization/ru/batches/122-story-0756-0801.jsonl",
+      "boundSha256": "5a4568626203a454bcd77f46531689437ba93b626f6425ca619aa073be40b0d3",
+      "occurrences": 37,
+      "keys": 37
+    },
+    {
+      "authoredFile": "localization/ru/batches/123-story-0820-0863.targets.json",
+      "authoredSha256": "ef543876ed7b4fd830aa00459d920c744ee5f03236729e115ff54f8d02eb2cb4",
+      "boundFile": "localization/ru/batches/123-story-0820-0863.jsonl",
+      "boundSha256": "d71a70decbca63c01c685f3ec92dfc4db284d9423672a206dba84cd4491e6512",
+      "occurrences": 33,
+      "keys": 33
+    },
+    {
+      "authoredFile": "localization/ru/batches/124-story-0866-0904.targets.json",
+      "authoredSha256": "cf2c30cf0877f91f234354e3da923500eeb470a411e0d0462233ecd6bcb63136",
+      "boundFile": "localization/ru/batches/124-story-0866-0904.jsonl",
+      "boundSha256": "0c1eb0069349905d1895e431566f55ed46edbf0b4ad30766b3376dc569b71f64",
+      "occurrences": 33,
+      "keys": 33
+    },
+    {
+      "authoredFile": "localization/ru/batches/125-story-0906-0927.targets.json",
+      "authoredSha256": "84e6700194b26a2a9639b826b059cfa6fec171cd1fedf6f0346f92afc5b559d5",
+      "boundFile": "localization/ru/batches/125-story-0906-0927.jsonl",
+      "boundSha256": "106bd852925f8752f7e90eb38f6c05dd98fccc71a98cf536b3c9bc0686a0177b",
+      "occurrences": 20,
+      "keys": 20
+    },
+    {
+      "authoredFile": "localization/ru/batches/126-story-0930-0967.targets.json",
+      "authoredSha256": "2258e5042c0cde1b3179012b411c26eaa807e65ea3e80c93cc34c9a3f0d20cb3",
+      "boundFile": "localization/ru/batches/126-story-0930-0967.jsonl",
+      "boundSha256": "f9d52de676627fa7987d56d6212cc3d6f41c742cfb91bf8464fec9f686f64bd6",
+      "occurrences": 30,
+      "keys": 30
+    },
+    {
+      "authoredFile": "localization/ru/batches/127-story-0973-1020.targets.json",
+      "authoredSha256": "d6861b7ed44708880062ebd9b428684be4ec076426d6dbf1387c9005b27848b9",
+      "boundFile": "localization/ru/batches/127-story-0973-1020.jsonl",
+      "boundSha256": "dcde2c84b9c7a0cc20b42f3f0c038ba4c15a913a12a5bf463f406743c8bfa6ed",
+      "occurrences": 42,
+      "keys": 42
+    },
+    {
+      "authoredFile": "localization/ru/batches/128-story-1022-1069.targets.json",
+      "authoredSha256": "6031ed3d4dcc1a63045cd510723613fdcdc75cff414c705ea74812b6e5d65b19",
+      "boundFile": "localization/ru/batches/128-story-1022-1069.jsonl",
+      "boundSha256": "5250e80077f719ceceef43e284f5467752a3ae27dfd34c0ba4ce5616a8038975",
+      "occurrences": 40,
+      "keys": 40
+    },
+    {
+      "authoredFile": "localization/ru/batches/129-story-1072-1097.targets.json",
+      "authoredSha256": "16117084fa611364d02910a8527debfcb9de3d24a7612b90fa84eec6f8a1ace3",
+      "boundFile": "localization/ru/batches/129-story-1072-1097.jsonl",
+      "boundSha256": "cab2f58cc92352c5a41b39ae78c1b870588ef80fa1e3dc5158ac97feebe7de69",
+      "occurrences": 19,
+      "keys": 19
+    },
+    {
+      "authoredFile": "localization/ru/batches/130-story-1100-1174.targets.json",
+      "authoredSha256": "3d4b43f54c7b082f70a275f14dad5e4c1b48baef323d2d121c4220945afb7c64",
+      "boundFile": "localization/ru/batches/130-story-1100-1174.jsonl",
+      "boundSha256": "385f26c78c594790f4547f77e8ea3b5fa737a9241b816b4207cd8a0e4308e6dc",
+      "occurrences": 55,
+      "keys": 55
+    },
+    {
+      "authoredFile": "localization/ru/batches/131-story-1177-1223.targets.json",
+      "authoredSha256": "65c0337474fda485c2ef32069093402579b98f1890b4382958fbc3dafeb03be0",
+      "boundFile": "localization/ru/batches/131-story-1177-1223.jsonl",
+      "boundSha256": "4d3b584d5d7c5ba938e436354458046c55eb8c4b86f5de6e66999170956f130a",
+      "occurrences": 32,
+      "keys": 32
+    },
+    {
+      "authoredFile": "localization/ru/batches/132-story-1227-1272.targets.json",
+      "authoredSha256": "a181cc07aa7018288ceb22b6aee5932feae330127f7b411d5e0e570bd286807f",
+      "boundFile": "localization/ru/batches/132-story-1227-1272.jsonl",
+      "boundSha256": "be999427010548a431f4620e2b240d5d10dbb01132ce85df752058a6ddaaf355",
+      "occurrences": 29,
+      "keys": 29
+    },
+    {
+      "authoredFile": "localization/ru/batches/133-story-1279-1306.targets.json",
+      "authoredSha256": "407c5a9324c45a70ec9f8ecd05f0b5900d8912f4f71504234ce7c0d6a0ee5742",
+      "boundFile": "localization/ru/batches/133-story-1279-1306.jsonl",
+      "boundSha256": "182fcaa67962bc86d2fdf2ae9893b974785ce15da125fd936f00e91d482fe9e2",
+      "occurrences": 22,
+      "keys": 22
+    },
+    {
+      "authoredFile": "localization/ru/batches/134-story-1308-1391.targets.json",
+      "authoredSha256": "77c0d77c1f29ab59fa0d1b8e80f74f8ef00d071566dc78ce057e9beb2152c8f3",
+      "boundFile": "localization/ru/batches/134-story-1308-1391.jsonl",
+      "boundSha256": "4cf2c1b314f88618a4eae557cbb3831d054ab7a292fc1fca4b92929588ecfe9d",
+      "occurrences": 53,
+      "keys": 53
+    },
+    {
+      "authoredFile": "localization/ru/batches/135-story-1397-1443.targets.json",
+      "authoredSha256": "8545a5c203ae4d3c961488007abee7d7666e23a1ca61c8a0877632bfe26463ce",
+      "boundFile": "localization/ru/batches/135-story-1397-1443.jsonl",
+      "boundSha256": "54bfcef1e05c8e49ea7060f315eb11cd8638381d55330e333d46cbf33d9d5025",
+      "occurrences": 23,
+      "keys": 23
+    },
+    {
+      "authoredFile": "localization/ru/batches/136-story-1448-1489.targets.json",
+      "authoredSha256": "13dfd56049a2ba302178075d96160825661d10139b905d0e3c94ecc83b57e29d",
+      "boundFile": "localization/ru/batches/136-story-1448-1489.jsonl",
+      "boundSha256": "6411482271e46b3c8bb065a5099f85b90450a5ea355232f0821b5240f5a03635",
+      "occurrences": 32,
+      "keys": 32
+    },
+    {
+      "authoredFile": "localization/ru/batches/137-story-1495-1533.targets.json",
+      "authoredSha256": "9ad3cab4283b9c78092f42ba22559f09aca88e4051a2e9bfa9f8cb5d674f33ee",
+      "boundFile": "localization/ru/batches/137-story-1495-1533.jsonl",
+      "boundSha256": "9e70b9cf04ad372db12e73e1305c13b9061154f4268cab601465c0de3f9ae6ce",
+      "occurrences": 30,
+      "keys": 30
+    },
+    {
+      "authoredFile": "localization/ru/batches/138-story-1537-1566.targets.json",
+      "authoredSha256": "197372bd7d29d0c192ab3c45fcbac01ca5ee9d173ae7c10cd3d1f4328a416ac9",
+      "boundFile": "localization/ru/batches/138-story-1537-1566.jsonl",
+      "boundSha256": "53d9697b50ca79719c02de4fee88abb9138316b1869b62a2f66d5908efdad6ae",
+      "occurrences": 19,
+      "keys": 19
+    },
+    {
+      "authoredFile": "localization/ru/batches/139-story-1569-1619.targets.json",
+      "authoredSha256": "5df6b81616904cacc4ccc54e7178b619587b062fc81a0eb646cdfeead8df29c8",
+      "boundFile": "localization/ru/batches/139-story-1569-1619.jsonl",
+      "boundSha256": "df857c628bc6955ce44f598401859d22023b3eefb219f1ae8bd50956729c4362",
+      "occurrences": 40,
+      "keys": 40
+    },
+    {
+      "authoredFile": "localization/ru/batches/140-story-1621-1682.targets.json",
+      "authoredSha256": "63a73e5cde03a4ac36769f13ed7361448d015ad41672b2446f5fe31bfb263bb0",
+      "boundFile": "localization/ru/batches/140-story-1621-1682.jsonl",
+      "boundSha256": "ad1ae6b495b778e40596b247e6158c8a709d892dacc85e60ea91a3787939f76b",
+      "occurrences": 37,
+      "keys": 37
+    },
+    {
+      "authoredFile": "localization/ru/batches/141-personnel-cop-0001-0090.targets.json",
+      "authoredSha256": "23edd56bcded7921b95b2d4b0207404ae639cc1080dbfe182ca3faf253e1e42a",
+      "boundFile": "localization/ru/batches/141-personnel-cop-0001-0090.jsonl",
+      "boundSha256": "393f208656ff364febc487cca5e4029db5e60ed3c7fc378a267e4474844b18df",
+      "occurrences": 180,
+      "keys": 180
+    },
+    {
+      "authoredFile": "localization/ru/batches/142-personnel-cop-0091-0150.targets.json",
+      "authoredSha256": "760c44db8d5e95a08a66ae101907a1f199c51f4fb75fbd79e0e0992cdf8b6777",
+      "boundFile": "localization/ru/batches/142-personnel-cop-0091-0150.jsonl",
+      "boundSha256": "532d8f1f48aeef476ea08ddc47a2c857c062f927105f6e500ca7f4da021dace7",
+      "occurrences": 120,
+      "keys": 120
+    },
+    {
+      "authoredFile": "localization/ru/batches/143-personnel-cop-0151-1063.targets.json",
+      "authoredSha256": "b5fd8d58e7d6b5161141d4e24f6e480216f3d22918a1029b4c11be3081a876ba",
+      "boundFile": "localization/ru/batches/143-personnel-cop-0151-1063.jsonl",
+      "boundSha256": "bf758767e87aec6994efe624d4ada453e8af9fd9afd78e102a4caedccd9c83f2",
+      "occurrences": 182,
+      "keys": 182
+    },
+    {
+      "authoredFile": "localization/ru/batches/144-personnel-detectives.targets.json",
+      "authoredSha256": "8f79b16f4b2083f325fede501c4771670e7ab3770441cc971036eeae94d61962",
+      "boundFile": "localization/ru/batches/144-personnel-detectives.jsonl",
+      "boundSha256": "c48b60de63d2529dec496a7a8109a8f588c32d03cb15640e5c597995e9244ead",
+      "occurrences": 146,
+      "keys": 146
+    },
+    {
+      "authoredFile": "localization/ru/batches/145-interrogations-0001-0026.targets.json",
+      "authoredSha256": "d343f8d1e1427e8dd4d0d135d623053e8b73e3533e6f3d752d71ad3f74181a90",
+      "boundFile": "localization/ru/batches/145-interrogations-0001-0026.jsonl",
+      "boundSha256": "edc48cc6e83729d85fddf47df567253197b8ab917ca0baae885d8620265c9768",
+      "occurrences": 52,
+      "keys": 52
+    },
+    {
+      "authoredFile": "localization/ru/batches/146-interrogations-0027-0052.targets.json",
+      "authoredSha256": "cd9bfd214fc33f98cd0d83349a4dbc834fa9113d5f18a5cf8aa6f5f26843a85d",
+      "boundFile": "localization/ru/batches/146-interrogations-0027-0052.jsonl",
+      "boundSha256": "94b6e13f03c480d95814b384dc1c539b6d6b43e29a9d01c5744de3baa2d268d5",
+      "occurrences": 52,
+      "keys": 52
+    },
+    {
+      "authoredFile": "localization/ru/batches/147-generated-investigation-labels.targets.json",
+      "authoredSha256": "c7aab0da0ac97f580fc864fa86b3760f24555ba54765e3060a5b3a43d4c1d931",
+      "boundFile": "localization/ru/batches/147-generated-investigation-labels.jsonl",
+      "boundSha256": "d99b74cb1dde0135d3141ecd53afc34e1f2063c97aea59ba7e2057aed4ee0b06",
+      "occurrences": 90,
+      "keys": 90
+    },
+    {
+      "authoredFile": "localization/ru/batches/148-dentist-messages.targets.json",
+      "authoredSha256": "5c7ebbeb54c5e4ede7b1d58079c535549ef5b232d356e5e3199f1b9e08587eca",
+      "boundFile": "localization/ru/batches/148-dentist-messages.jsonl",
+      "boundSha256": "38e716beb7a6ef3cd2bf5cf2355053d8c4522b69d74105f89c16704b5b5702f5",
+      "occurrences": 20,
+      "keys": 20
+    },
+    {
+      "authoredFile": "localization/ru/batches/149-unusual-offers.targets.json",
+      "authoredSha256": "6bc1c6cc082a32bd334b8d7a88033b1278fdc353fd0569b035e91d0429c60901",
+      "boundFile": "localization/ru/batches/149-unusual-offers.jsonl",
+      "boundSha256": "3b9e8d87c0a73f665816178bbea348899ddab3481a1bbf756341b5f5b7e647b7",
+      "occurrences": 29,
+      "keys": 29
+    },
+    {
+      "authoredFile": "localization/ru/batches/150-jackass-dialogue.targets.json",
+      "authoredSha256": "5de2ec9992fdf81c4e15668e15e6d8f8e03ecca4c8da2ba3aead7889c628885e",
+      "boundFile": "localization/ru/batches/150-jackass-dialogue.jsonl",
+      "boundSha256": "f8d9a81211864a1cfa2705f1c100581379ea201877188a1a058be903b477356a",
+      "occurrences": 44,
+      "keys": 44
+    },
+    {
+      "authoredFile": "localization/ru/batches/151-atticus-offers.targets.json",
+      "authoredSha256": "7db97f9c40d6b8e7f391c7febc322a22a384f65f4f4bdab16e9c66d8fba101a1",
+      "boundFile": "localization/ru/batches/151-atticus-offers.jsonl",
+      "boundSha256": "411ffdee110fea1b38458f3a05930c259193ca1d53d8dbef45a0410b0474f1f3",
+      "occurrences": 9,
+      "keys": 9
+    },
+    {
+      "authoredFile": "localization/ru/batches/152-union-church-offers.targets.json",
+      "authoredSha256": "0ae5bb60c95a2dd32cc8a9d4836b0951ce80e3c854184d82778a1b0857154184",
+      "boundFile": "localization/ru/batches/152-union-church-offers.jsonl",
+      "boundSha256": "e1bd2c7ca7ce98a8d6aefb0a8858bb9bd5b2b204c3128a1102d0ede9c71d695d",
+      "occurrences": 11,
+      "keys": 11
+    },
+    {
+      "authoredFile": "localization/ru/batches/153-climax-chaffee-informants.targets.json",
+      "authoredSha256": "6c830a44b220dd3b6048507d2f1d4aa9d913d50d1796eb9d9ed7b73b6cf7db36",
+      "boundFile": "localization/ru/batches/153-climax-chaffee-informants.jsonl",
+      "boundSha256": "66110db791dce60d7ac05b1e7169be46bb01ba30b3e1885afe261cbb58f6dd6f",
+      "occurrences": 69,
+      "keys": 68
+    },
+    {
+      "authoredFile": "localization/ru/batches/154-climax-city-hall-informants.targets.json",
+      "authoredSha256": "8fff4b5914eed076b01c4594ee162cdb452c9f265bb193098401ac4443d945cd",
+      "boundFile": "localization/ru/batches/154-climax-city-hall-informants.jsonl",
+      "boundSha256": "543b0156d161d09a7ac6bea19bd456f2fb56668092a44fb4c4a8f4b7aee1c753",
+      "occurrences": 64,
+      "keys": 64
+    },
+    {
+      "authoredFile": "localization/ru/batches/155-shared-ui-code-extensions.targets.json",
+      "authoredSha256": "4d9cd935575c06384883c339061413485000b64b995ace957ec49014c4dda64b",
+      "boundFile": "localization/ru/batches/155-shared-ui-code-extensions.jsonl",
+      "boundSha256": "6c07cc94908cbd3baf28f1d909031c531dfbd67d228c15293883be6425dd0fc3",
+      "occurrences": 61,
+      "keys": 61
+    }
+  ],
+  "validation": "All source occurrences have targets or exact preservation values. Authored rows pass exact source-field, placeholder/tag, duplicate and story-colon contracts. Complete-corpus validation is recorded separately; semantic and runtime acceptance remain pending.",
+  "semanticReview": "Complete authored source-target read recorded on pinned baseline; current correction and acceptance status are in editorialEvidence.",
+  "independentReview": "not available; no external reviewer or model dispatched",
+  "runtime": "Assembly does not establish runtime acceptance. Consult hash-bound candidate receipts and localization/checkpoint.json; changed text needs explicit runtime applicability review.",
+  "sourceIndependence": "No shipped Russian wording consulted.",
+  "creditsAndArtwork": "Excluded; only ordinary Credits menu label translated.",
+  "authoringPriority": "Owner directed immediate asset translation on 2026-10-21; prior incomplete source/editorial gates remain explicitly pending, not silently accepted.",
+  "translatedOnlyFile": "localization/ru/text.ru.translated.jsonl",
+  "translatedOnlySha256": "b41c5ae8a4f3d68b708b3944a6685dcc472ef5c88cd78bd87ba20cb7e4a6ee4c",
+  "nonemptyAuthoredOccurrences": 8233,
+  "emptySourceOccurrencesPreserved": 2059,
+  "emptySourceOccurrencesAutomaticallyPreserved": 2057,
+  "emptySourcePolicy": "Exact empty sources stay empty; they are not linguistic translations or omissions. Only nonempty unassigned rows remain null.",
+  "editorialEvidence": {
+    "baselineCoverageFile": "localization/review/ru-semantic-audit-01/full-read-coverage-01.json",
+    "baselineCoverageSha256": "5368025ba75f1f29dce566ad8a4e9b82783a98c09f9217fdee679dd2b1f01673",
+    "baselineCandidateSha256": "177fb524f90004c9d1c1e9fc9f50d2154a9c708f3d69d15fbd5e0df32acd7123",
+    "baselineReviewedOccurrences": 8235,
+    "baselineStatus": "complete author read with findings; not independent acceptance",
+    "currentCandidateSha256": "1b31ca900e66a14fcb8bed6070f1863e869293e189692b649eb9788c8e3c6259",
+    "currentStatus": "211 adjudicated correction operations reconciled; independent dependency review and final runtime pending",
+    "correctionReceiptFile": "localization/review/ru-correction-cycle-03/application-receipt.json",
+    "correctionReceiptSha256": "a469d7c8508e48ca8f8f7f9b119d01e206c5f4b1de3ee37a35f5f33fe4f59316",
+    "correctionReceiptChain": [
+      {
+        "path": "localization/review/ru-correction-cycle-01/application-receipt.json",
+        "sha256": "f16e856d1e96b496af6b600d7096330e1700a6466669c795e2723dd281b83153",
+        "candidateAfterSha256": "48c635e69d223b7bf954c8675303760062d4aebd82d909c95b3130faae983971"
+      },
+      {
+        "path": "localization/review/ru-correction-cycle-02/application-receipt.json",
+        "sha256": "cb9806506be2c59a84ecc3957e98388c0d518a2460400180c08a50e5eb1217db",
+        "candidateAfterSha256": "89e241de7730a07c642727e21abe4065d180dbf4b409249eb93918aeb9736919"
+      },
+      {
+        "path": "localization/review/ru-correction-cycle-03/application-receipt.json",
+        "sha256": "a469d7c8508e48ca8f8f7f9b119d01e206c5f4b1de3ee37a35f5f33fe4f59316",
+        "candidateAfterSha256": "1b31ca900e66a14fcb8bed6070f1863e869293e189692b649eb9788c8e3c6259"
+      }
+    ],
+    "appliedCorrections": 211
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "kind": "actual-source-target-semantic-read-receipt",
+  "reviewer": "assigned assistant; original author; not independent",
+  "auditManifestSha256": "5fbf56045003a449c1781ef51b34a369d580f8b8ffb24583a32c37ec8c0ec978",
+  "batch": "localization/ru/batches/024-calls-0681-0700-and-5001-5020.jsonl",
+  "batchSha256": "6a91595c96cf983656e2c6d3b2e2efb42b32f4fee90206f2eaa02df4ca79fcee",
+  "range": [
+    0,
+    42
+  ],
+  "reviewedFields": [
+    "complete English source",
+    "complete Russian target"
+  ],
+  "reviewedUids": [
+    "TextDatabase/03026",
+    "TextDatabase/03028",
+    "TextDatabase/03030",
+    "TextDatabase/03032",
+    "TextDatabase/03034",
+    "TextDatabase/03036",
+    "TextDatabase/03038",
+    "TextDatabase/03040",
+    "TextDatabase/03042",
+    "TextDatabase/03044",
+    "TextDatabase/03046",
+    "TextDatabase/03047",
+    "TextDatabase/03048",
+    "TextDatabase/03050",
+    "TextDatabase/03052",
+    "TextDatabase/03054",
+    "TextDatabase/03056",
+    "TextDatabase/03058",
+    "TextDatabase/03060",
+    "TextDatabase/03061",
+    "TextDatabase/03062",
+    "TextDatabase/03063",
+    "TextDatabase/03064",
+    "TextDatabase/03066",
+    "TextDatabase/03068",
+    "TextDatabase/03070",
+    "TextDatabase/03072",
+    "TextDatabase/03074",
+    "TextDatabase/03076",
+    "TextDatabase/03078",
+    "TextDatabase/03080",
+    "TextDatabase/03082",
+    "TextDatabase/03084",
+    "TextDatabase/03086",
+    "TextDatabase/03088",
+    "TextDatabase/03090",
+    "TextDatabase/03092",
+    "TextDatabase/03094",
+    "TextDatabase/03096",
+    "TextDatabase/03098",
+    "TextDatabase/03100",
+    "TextDatabase/03102",
+    "TextDatabase/03104"
+  ],
+  "fieldsRead": 43,
+  "findings": [
+    {
+      "id": "CRIME0696_DESC",
+      "type": "unestablished-performer-gender",
+      "reason": "Strippers are not explicitly identified as women; avoid inferring gender from the occupation.",
+      "proposedReplacements": [
+        {
+          "before": "Мужчина ворвался в гримёрку стриптизёрш, пригрозил им пистолетом и начал насиловать одну из них.",
+          "after": "Мужчина ворвался в гримёрку артистов стриптиза, пригрозил им пистолетом и начал насиловать кого-то из них."
+        }
+      ],
+      "uid": "TextDatabase/03056",
+      "observedTarget": "Мужчина ворвался в гримёрку стриптизёрш, пригрозил им пистолетом и начал насиловать одну из них.",
+      "proposedTarget": "Мужчина ворвался в гримёрку артистов стриптиза, пригрозил им пистолетом и начал насиловать кого-то из них.",
+      "status": "queued; apply after complete audit findings collected"
+    },
+    {
+      "id": "CRIME5013_DESC",
+      "type": "door-state",
+      "reason": "Unlocked door does not establish an open door; shutting himself inside need not involve locking.",
+      "proposedReplacements": [
+        {
+          "before": "подросток нашёл открытую дверь и заперся внутри",
+          "after": "подросток нашёл незапертую дверь и закрылся внутри"
+        }
+      ],
+      "uid": "TextDatabase/03090",
+      "observedTarget": "Сотрудник парковки Дилан Бёрнс заметил подростка, который ходил между машинами и дёргал ручки, ища незапертую. Прежде чем Дилан успел подойти, подросток нашёл открытую дверь и заперся внутри. Через несколько секунд он с визгом шин вылетел с парковки, сильно превысив скорость, и скрылся в сторону пригорода.",
+      "proposedTarget": "Сотрудник парковки Дилан Бёрнс заметил подростка, который ходил между машинами и дёргал ручки, ища незапертую. Прежде чем Дилан успел подойти, подросток нашёл незапертую дверь и закрылся внутри. Через несколько секунд он с визгом шин вылетел с парковки, сильно превысив скорость, и скрылся в сторону пригорода.",
+      "status": "queued; apply after complete audit findings collected"
+    },
+    {
+      "id": "CRIME5016_DESC",
+      "type": "possible-hit-versus-shooting",
+      "reason": "Source suggests an actual gunshot wound, not only being fired at. Keep inferred status and unspecified survival beyond still alive.",
+      "proposedReplacements": [
+        {
+          "before": "По всей видимости, в него стреляли, но никто не видел, кто и откуда.",
+          "after": "По всей видимости, он получил огнестрельное ранение, но никто не видел, кто и откуда стрелял."
+        }
+      ],
+      "uid": "TextDatabase/03096",
+      "observedTarget": "На улице лежит мужчина в дорогом костюме. По всей видимости, в него стреляли, но никто не видел, кто и откуда. Мужчина ещё жив, скорая уже в пути.",
+      "proposedTarget": "На улице лежит мужчина в дорогом костюме. По всей видимости, он получил огнестрельное ранение, но никто не видел, кто и откуда стрелял. Мужчина ещё жив, скорая уже в пути.",
+      "status": "queued; apply after complete audit findings collected"
+    },
+    {
+      "id": "CRIME5018_DESC",
+      "type": "unestablished-nursing-staff-gender",
+      "reason": "Nurses are not explicitly all women; retain nursing role, three wounded and one-per-hour threat without inferring gender.",
+      "proposedReplacements": [
+        {
+          "before": "Пациенты местной психиатрической лечебницы взбунтовались против медсестёр во время завтрака. Три медсестры ранены, остальные заперты с пациентами в столовой. Бунтовщики грозят убивать по одной медсестре в час, пока их не выпустят.",
+          "after": "Пациенты местной психиатрической лечебницы взбунтовались против сестринского персонала во время завтрака. Трое сотрудников ранены, остальные заперты с пациентами в столовой. Бунтовщики грозят убивать по одному сотруднику сестринской службы в час, пока их не выпустят."
+        }
+      ],
+      "uid": "TextDatabase/03100",
+      "observedTarget": "Пациенты местной психиатрической лечебницы взбунтовались против медсестёр во время завтрака. Три медсестры ранены, остальные заперты с пациентами в столовой. Бунтовщики грозят убивать по одной медсестре в час, пока их не выпустят.",
+      "proposedTarget": "Пациенты местной психиатрической лечебницы взбунтовались против сестринского персонала во время завтрака. Трое сотрудников ранены, остальные заперты с пациентами в столовой. Бунтовщики грозят убивать по одному сотруднику сестринской службы в час, пока их не выпустят.",
+      "status": "queued; apply after complete audit findings collected"
+    }
+  ],
+  "reviewNotes": [
+    "All 43 complete English/Russian pairs read in two bounded views without truncation.",
+    "CRIME0691 senior-student interpretation checked against actual crime location Freeburg High School; high-school pupil target retained.",
+    "Checked tenfold currency growth, three armed dog abusers, one million dollars/explosive belt, three diamond couriers, one kilogram heroin, age forty, three months overdue rent, three port gunmen, room 180B, week-long abduction, three theatre robbers, two threatened children, at least five port suspects, three nurses wounded/hourly killing threat, three teenage video thieves and about one hundred protesters.",
+    "Retained source explicit pistol in CRIME0696 and shotgun in CRIME5019; source explosive belt in CRIME0688 remains belt, not vest.",
+    "Paired false-alarm follow-ups checked: school prank, alleged marital abuse with refusal to report, broken phone and rent arrears. Domestic-abuse report is not reclassified as proof nothing happened.",
+    "No existing Russian localization consulted; target unchanged."
+  ],
+  "runtimeLayout": "not established by this read",
+  "coverageMeaning": "43 actual source-target reads; not whole-corpus acceptance",
+  "contextEvidence": [
+    "localization/review/ru-semantic-audit-01/evidence/calls-0681-5020-context.json"
+  ],
+  "withdrawnFindings": [
+    {
+      "finding": {
+        "id": "CRIME5001_DESC",
+        "type": "performer-gender",
+        "reason": "Cat fight is colloquial and does not categorically establish female performers. Retain two generic dancers without feminine agreement.",
+        "proposedReplacements": [
+          {
+            "before": "две танцовщицы не поделили",
+            "after": "двое танцоров не поделили"
+          }
+        ],
+        "uid": "TextDatabase/03066",
+        "observedTarget": "Бармен сообщает, что две танцовщицы не поделили чаевые и устроили драку прямо на сцене.",
+        "proposedTarget": "Бармен сообщает, что двое танцоров не поделили чаевые и устроили драку прямо на сцене.",
+        "status": "queued; apply after complete audit findings collected"
+      },
+      "reason": "Explicit girls in linked QUEST5001_1/2 source resolve performer sex.",
+      "evidence": "localization/review/ru-semantic-audit-01/evidence/quests-5001-5005-context.json"
+    }
+  ],
+  "contextFollowups": [
+    {
+      "evidence": "localization/review/ru-semantic-audit-01/evidence/quests-5001-5005-context.json",
+      "previousReceiptSha256": "69dc6faf7f6b13412ddf9769e079a9d416776304202c9198caafb99036d01168",
+      "reason": "Withdraw provisional performer-gender finding after exact related-quest context. No occurrence coverage added."
+    }
+  ]
+}

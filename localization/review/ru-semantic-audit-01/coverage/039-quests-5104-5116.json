@@ -1,0 +1,153 @@
+{
+  "kind": "actual-source-target-semantic-read-receipt",
+  "reviewer": "assigned assistant; original author; not independent",
+  "auditManifestSha256": "5fbf56045003a449c1781ef51b34a369d580f8b8ffb24583a32c37ec8c0ec978",
+  "batch": "localization/ru/batches/039-quests-5104-5116.jsonl",
+  "batchSha256": "396e3c7b954e2c462db1eaf038603c008bdd56d273fbc77426c19ffabe3d8f09",
+  "range": [
+    0,
+    79
+  ],
+  "reviewedFields": [
+    "complete English source",
+    "complete Russian target"
+  ],
+  "reviewedUids": [
+    "TextDatabase/04106",
+    "TextDatabase/04107",
+    "TextDatabase/04108",
+    "TextDatabase/04109",
+    "TextDatabase/04110",
+    "TextDatabase/04111",
+    "TextDatabase/04112",
+    "TextDatabase/04113",
+    "TextDatabase/04114",
+    "TextDatabase/04115",
+    "TextDatabase/04116",
+    "TextDatabase/04117",
+    "TextDatabase/04118",
+    "TextDatabase/04119",
+    "TextDatabase/04120",
+    "TextDatabase/04121",
+    "TextDatabase/04122",
+    "TextDatabase/04123",
+    "TextDatabase/04124",
+    "TextDatabase/04125",
+    "TextDatabase/04126",
+    "TextDatabase/04127",
+    "TextDatabase/04128",
+    "TextDatabase/04129",
+    "TextDatabase/04130",
+    "TextDatabase/04131",
+    "TextDatabase/04132",
+    "TextDatabase/04133",
+    "TextDatabase/04134",
+    "TextDatabase/04135",
+    "TextDatabase/04136",
+    "TextDatabase/04137",
+    "TextDatabase/04138",
+    "TextDatabase/04139",
+    "TextDatabase/04140",
+    "TextDatabase/04141",
+    "TextDatabase/04142",
+    "TextDatabase/04143",
+    "TextDatabase/04144",
+    "TextDatabase/04145",
+    "TextDatabase/04146",
+    "TextDatabase/04147",
+    "TextDatabase/04148",
+    "TextDatabase/04149",
+    "TextDatabase/04150",
+    "TextDatabase/04151",
+    "TextDatabase/04152",
+    "TextDatabase/04153",
+    "TextDatabase/04154",
+    "TextDatabase/04155",
+    "TextDatabase/04156",
+    "TextDatabase/04157",
+    "TextDatabase/04158",
+    "TextDatabase/04159",
+    "TextDatabase/04160",
+    "TextDatabase/04161",
+    "TextDatabase/04162",
+    "TextDatabase/04163",
+    "TextDatabase/04164",
+    "TextDatabase/04165",
+    "TextDatabase/04166",
+    "TextDatabase/04167",
+    "TextDatabase/04168",
+    "TextDatabase/04169",
+    "TextDatabase/04170",
+    "TextDatabase/04171",
+    "TextDatabase/04172",
+    "TextDatabase/04173",
+    "TextDatabase/04174",
+    "TextDatabase/04175",
+    "TextDatabase/04176",
+    "TextDatabase/04177",
+    "TextDatabase/04178",
+    "TextDatabase/04179",
+    "TextDatabase/04180",
+    "TextDatabase/04181",
+    "TextDatabase/04182",
+    "TextDatabase/04183",
+    "TextDatabase/04184",
+    "TextDatabase/04185"
+  ],
+  "fieldsRead": 80,
+  "findings": [
+    {
+      "id": "QUEST5109_1_RIGHT",
+      "type": "idiomatic-depth-warning",
+      "reason": "Высоко падать is an unnatural rendering of long way down; retain the warning about the deep elevator shaft.",
+      "proposedReplacements": [
+        {
+          "before": "«Спокойно, парень, там высоко падать!»",
+          "after": "«Спокойно, парень, шахта глубокая!»"
+        }
+      ],
+      "uid": "TextDatabase/04139",
+      "observedTarget": "«Спокойно, парень, там высоко падать!»",
+      "proposedTarget": "«Спокойно, парень, шахта глубокая!»",
+      "status": "queued; apply after complete audit findings collected"
+    },
+    {
+      "id": "QUEST5111_2_NEUTRAL",
+      "type": "plural-shots",
+      "reason": "Source explicitly describes multiple shots, not one perfective shot.",
+      "proposedReplacements": [
+        {
+          "before": "Выстрелить в воздух.",
+          "after": "Сделать несколько выстрелов в воздух."
+        }
+      ],
+      "uid": "TextDatabase/04156",
+      "observedTarget": "Выстрелить в воздух.",
+      "proposedTarget": "Сделать несколько выстрелов в воздух.",
+      "status": "queued; apply after complete audit findings collected"
+    },
+    {
+      "id": "QUEST5113_1_DESC",
+      "type": "certainty",
+      "reason": "Apparently is an inference rather than an assertion of obvious fact.",
+      "proposedReplacements": [
+        {
+          "before": "Очевидно, пытается слить топливо.",
+          "after": "По-видимому, пытается слить топливо."
+        }
+      ],
+      "uid": "TextDatabase/04166",
+      "observedTarget": "Подозреваемый обнаружен. Он сидит на корточках у чужой машины. Один конец шланга в бензобаке, другой у него во рту. Очевидно, пытается слить топливо.",
+      "proposedTarget": "Подозреваемый обнаружен. Он сидит на корточках у чужой машины. Один конец шланга в бензобаке, другой у него во рту. По-видимому, пытается слить топливо.",
+      "status": "queued; apply after complete audit findings collected"
+    }
+  ],
+  "reviewNotes": [
+    "All 80 complete English/Russian pairs read in two bounded views without truncation: twenty complete quest steps and all three actions.",
+    "Checked hospital closet theft search and fleeing janitor, crush-risk concert rescue and vocalist loudspeaker target, two-stapler attacker, unconscious electrician/airway versus ambulance/exorcist, substation entry/fuse, hundred-dollar string prank, elevator-shaft reassurance versus push, blood/dirt trail and strangling victim, homeless witnesses and cognac thieves, armed casino dealer assault and chips/red bets, siphoning hose and rear holster, match near fuel tank, schoolgirl assault behind glass, two hiding women and calf-interrogation joke, molten-metal hostage push versus shot.",
+    "Medical and emergency option text is translated as supplied game content, without changing the game choices into real-world advice.",
+    "Preserved uncertainty, actual unconsciousness, nonfatal unspecified injuries, suspect versus victim targets and source weapon categories. No choices swapped. Runtime callbacks/rendering remain unverified. No existing Russian localization consulted; target unchanged."
+  ],
+  "runtimeLayout": "not established by this read",
+  "coverageMeaning": "80 actual source-target reads; not whole-corpus acceptance"
+}

@@ -1,0 +1,116 @@
+choiceResult=-1 branch=
+isPlaying=True locale=RussianVNRevival scene=MainMenu timeScale=1
+playerInstance=-9108 enabled=True active=True
+player.sceneId=S05
+player.current=S05(Clone) (StoryScene)
+player.request=
+player.eventRaised=False
+story=S05 showingChoice=True finished=False
+text=Отказаться помогать Кендрику font=Roboto-Bold SDF VN Revival probe
+text=Согласиться помочь Кендрику font=Roboto-Bold SDF VN Revival probe
+text=Теперь стучат в дверь сарая. Ну и ладно. Не каждый день кто-то наведывается к тебе в сарай. font=Roboto-Black SDF VN Revival probe
+text=За все годы совместной работы Кендрик ни разу не приходил ко мне домой. Мы пили по барам, ездили на рыбалку, ходили в горы, как-то даже прогнали браконьеров. font=Roboto-Black SDF VN Revival probe
+text=Нажмите любую кнопку, чтобы продолжить font=Roboto-Regular SDF VN Revival probe
+text=Пауза font=Roboto-Regular SDF VN Revival probe
+text=Пропустить реплику font=Roboto-Regular SDF VN Revival probe
+text=Удерживайте, чтобы пропустить font=Roboto-Regular SDF VN Revival probe
+text=ВЫКЛ. font=Roboto-Black SDF VN Revival probe
+text=40% font=Roboto-Black SDF VN Revival probe
+text=Максимум font=Roboto-Black SDF VN Revival probe
+text=Графика font=Roboto-Black SDF VN Revival probe
+text=97% font=Roboto-Black SDF VN Revival probe
+text=Низкое font=Roboto-Black SDF VN Revival probe
+text=ВЫКЛ. font=Roboto-Black SDF VN Revival probe
+text=Системный font=Roboto-Black SDF VN Revival probe
+text=30% font=Roboto-Black SDF VN Revival probe
+text=4X font=Roboto-Black SDF VN Revival probe
+text=Версия: 1.1.3.0 font=Roboto-Regular SDF VN Revival probe
+text=10% font=Roboto-Black SDF VN Revival probe
+text=ВКЛ. font=Roboto-Black SDF VN Revival probe
+text=Полное font=Roboto-Black SDF VN Revival probe
+text=ВЫХОД font=Roboto-Black SDF VN Revival probe
+text=ВЫКЛ. font=Roboto-Black SDF VN Revival probe
+text=Прочее font=Roboto-Black SDF VN Revival probe
+text=Игровой font=Roboto-Black SDF VN Revival probe
+text=10% font=Roboto-Black SDF VN Revival probe
+text=НАСТРОЙКИ font=Roboto-Black SDF VN Revival probe
+text=Язык font=Roboto-Black SDF VN Revival probe
+text=90% font=Roboto-Black SDF VN Revival probe
+text=96% font=Roboto-Black SDF VN Revival probe
+text=Графика font=Roboto-Black SDF VN Revival probe
+text=Эффекты font=Roboto-Black SDF VN Revival probe
+text=ВКЛ. font=Roboto-Black SDF VN Revival probe
+text=Назад font=Roboto-Black SDF VN Revival probe
+text=80% font=Roboto-Black SDF VN Revival probe
+text=Сюжет font=Roboto-Black SDF VN Revival probe
+text=Звук font=Roboto-Black SDF VN Revival probe
+text=Разрешение font=Roboto-Black SDF VN Revival probe
+text=Назад font=Roboto-Black SDF VN Revival probe
+text=ВЫКЛ. font=Roboto-Black SDF VN Revival probe
+text=Безопасная область экрана font=Roboto-Black SDF VN Revival probe
+text=80% font=Roboto-Black SDF VN Revival probe
+text=40% font=Roboto-Black SDF VN Revival probe
+text=Курсор font=Roboto-Black SDF VN Revival probe
+text=98% font=Roboto-Black SDF VN Revival probe
+text=Максимум font=Roboto-Black SDF VN Revival probe
+text=40% font=Roboto-Black SDF VN Revival probe
+text=Звук font=Roboto-Black SDF VN Revival probe
+text=ВЫКЛ. font=Roboto-Black SDF VN Revival probe
+text=30% font=Roboto-Black SDF VN Revival probe
+text=Режим экрана font=Roboto-Black SDF VN Revival probe
+text=Вибрация font=Roboto-Black SDF VN Revival probe
+text=20% font=Roboto-Black SDF VN Revival probe
+text=Сглаживание font=Roboto-Black SDF VN Revival probe
+text=60% font=Roboto-Black SDF VN Revival probe
+text=В окне font=Roboto-Black SDF VN Revival probe
+text=Таблица лидеров font=Roboto-Black SDF VN Revival probe
+text=ВЫКЛ. font=Roboto-Black SDF VN Revival probe
+text=92% font=Roboto-Black SDF VN Revival probe
+text=8X font=Roboto-Black SDF VN Revival probe
+text=50% font=Roboto-Black SDF VN Revival probe
+text=ВКЛ. font=Roboto-Black SDF VN Revival probe
+text=Назад font=Roboto-Black SDF VN Revival probe
+text=ВЫКЛ. font=Roboto-Black SDF VN Revival probe
+text=60% font=Roboto-Black SDF VN Revival probe
+text=30% font=Roboto-Black SDF VN Revival probe
+text=НОВАЯ ИГРА font=Roboto-Black SDF VN Revival probe
+text=ВЫКЛ. font=Roboto-Black SDF VN Revival probe
+text=Видеоролики font=Roboto-Black SDF VN Revival probe
+text=70% font=Roboto-Black SDF VN Revival probe
+text=93% font=Roboto-Black SDF VN Revival probe
+text=НАСТРОЙКИ font=Roboto-Black SDF VN Revival probe
+text=Вертикальная синхронизация font=Roboto-Black SDF VN Revival probe
+text=Звуковые эффекты font=Roboto-Black SDF VN Revival probe
+text=20% font=Roboto-Black SDF VN Revival probe
+text=90% font=Roboto-Black SDF VN Revival probe
+text=50% font=Roboto-Black SDF VN Revival probe
+text=20% font=Roboto-Black SDF VN Revival probe
+text=90% font=Roboto-Black SDF VN Revival probe
+text=Назад font=Roboto-Black SDF VN Revival probe
+text=Геймпад font=Roboto-Black SDF VN Revival probe
+text=Музыка font=Roboto-Black SDF VN Revival probe
+text=91% font=Roboto-Black SDF VN Revival probe
+text=94% font=Roboto-Black SDF VN Revival probe
+text=70% font=Roboto-Black SDF VN Revival probe
+text=Максимум font=Roboto-Black SDF VN Revival probe
+text=Сюжет font=Roboto-Black SDF VN Revival probe
+text=95% font=Roboto-Black SDF VN Revival probe
+text=90% font=Roboto-Black SDF VN Revival probe
+text=10% font=Roboto-Black SDF VN Revival probe
+text=99% font=Roboto-Black SDF VN Revival probe
+text=80% font=Roboto-Black SDF VN Revival probe
+text=70% font=Roboto-Black SDF VN Revival probe
+text=НОВАЯ ИГРА font=Roboto-Black SDF VN Revival probe
+text=Хроматическая аберрация font=Roboto-Black SDF VN Revival probe
+text=2X font=Roboto-Black SDF VN Revival probe
+text=На весь экран font=Roboto-Black SDF VN Revival probe
+text=Песочница font=Roboto-Black SDF VN Revival probe
+text=60% font=Roboto-Black SDF VN Revival probe
+text=ВЫКЛ. font=Roboto-Black SDF VN Revival probe
+text=Назад font=Roboto-Black SDF VN Revival probe
+text=Назад font=Roboto-Black SDF VN Revival probe
+text=50% font=Roboto-Black SDF VN Revival probe
+text=100% font=Roboto-Black SDF VN Revival probe
+text=ВКЛ. font=Roboto-Black SDF VN Revival probe
+text=Прочее font=Roboto-Black SDF VN Revival probe
+text=Применить font=Roboto-Black SDF VN Revival probe

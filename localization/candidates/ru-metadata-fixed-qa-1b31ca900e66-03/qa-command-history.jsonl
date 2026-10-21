@@ -1,0 +1,12 @@
+{"payload": "35ecb8ff1e2e4602aa28a1ec4932dbf0|snapshot", "pid": 23301, "result": null, "status": "pending"}
+{"payload": "35ecb8ff1e2e4602aa28a1ec4932dbf0|snapshot", "pid": 23301, "result": "PASS 35ecb8ff1e2e4602aa28a1ec4932dbf0|snapshot", "status": "pass", "reconciled": true}
+{"payload": "6eda2db2f02c4d15874a1fb9936c111d|startup:skip", "pid": 23301, "result": "PASS 6eda2db2f02c4d15874a1fb9936c111d|startup:skip", "status": "pass"}
+{"payload": "9a4bd0d53e6c4d31b33ec6192a37ad63|click:Options", "pid": 23301, "result": "PASS 9a4bd0d53e6c4d31b33ec6192a37ad63|click:Options", "status": "pass"}
+{"payload": "044e3e2407464c0db4a4afa9b8f4cb20|click:Others", "pid": 23301, "result": "PASS 044e3e2407464c0db4a4afa9b8f4cb20|click:Others", "status": "pass"}
+{"payload": "dce5dd5c10624910b9f74d5d2d2e24d3|picker:state", "pid": 23301, "result": "PASS dce5dd5c10624910b9f74d5d2d2e24d3|picker:state", "status": "pass"}
+{"payload": "689cfc02feb041b993ecd218b08c2591|group:MainButtons", "pid": 23301, "result": "PASS 689cfc02feb041b993ecd218b08c2591|group:MainButtons", "status": "pass"}
+{"payload": "679850358f7a4634b79b9bae66ae30d3|story:S05", "pid": 23301, "result": "PASS 679850358f7a4634b79b9bae66ae30d3|story:S05", "status": "pass"}
+{"payload": "d436258d3262413fa732acf68c0dd95a|story:skip", "pid": 23301, "result": "PASS d436258d3262413fa732acf68c0dd95a|story:skip", "status": "pass"}
+{"payload": "1f432b7c689d49fab8a1db1ba7f9e5aa|click:Scene05Choice2", "pid": 23301, "result": "PASS 1f432b7c689d49fab8a1db1ba7f9e5aa|click:Scene05Choice2", "status": "pass"}
+{"payload": "1d98c64232f6491aa8d4452488bb44d8|story:state", "pid": 23301, "result": "PASS 1d98c64232f6491aa8d4452488bb44d8|story:state", "status": "pass"}
+{"payload": "b3744923cac44bb78a0fe3bd42f28d21|capture:native:ru-01-story-branch-two.png", "pid": 23301, "result": "PASS b3744923cac44bb78a0fe3bd42f28d21|capture:native:ru-01-story-branch-two.png", "status": "pass"}

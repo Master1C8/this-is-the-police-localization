@@ -1,0 +1,82 @@
+{
+  "kind": "targeted-author-draft-check-not-independent-review",
+  "batches": [
+    {
+      "authoredFile": "localization/ru/batches/006-sandbox.targets.json",
+      "authoredSha256": "aa2d453991fa3bd21c17b996ca77254364516c899088fcac30223c8c166ffbd1",
+      "boundFile": "localization/ru/batches/006-sandbox.jsonl",
+      "boundSha256": "8399b5cac8a5d053dd4ac42e77ca5d638c296031edf5eb0231d69324aff32fa0",
+      "occurrences": 46,
+      "keys": 46
+    },
+    {
+      "authoredFile": "localization/ru/batches/007-calls-0001-0040.targets.json",
+      "authoredSha256": "2ee1d66e850de58d7e68dd0fdee8d45feafcd30685a5d5e50e17d9b5f3f05bc5",
+      "boundFile": "localization/ru/batches/007-calls-0001-0040.jsonl",
+      "boundSha256": "4162f9d6e4fa95d17067b52ca4e2aaf89b92f65c60def5d032d4ac28331e5017",
+      "occurrences": 43,
+      "keys": 43
+    },
+    {
+      "authoredFile": "localization/ru/batches/008-calls-0041-0077.targets.json",
+      "authoredSha256": "f06ca0028f328ef2da6327a1ceb6df5d5cce6bca62b2d8aa29ffb103cd9d7f54",
+      "boundFile": "localization/ru/batches/008-calls-0041-0077.jsonl",
+      "boundSha256": "7f91a3ef559f73102467074338d9690aa3438eb62d20a2a9c8b94a60d53477af",
+      "occurrences": 38,
+      "keys": 38
+    },
+    {
+      "authoredFile": "localization/ru/batches/009-calls-0078-0120.targets.json",
+      "authoredSha256": "afb1ce7fd164306abad99c095ee814b8a81292e405b0f0754916548e587a174a",
+      "boundFile": "localization/ru/batches/009-calls-0078-0120.jsonl",
+      "boundSha256": "c60c4d7aa38bd9d0293bffcc06fe68c46b03825107324e72d6bd49a701453e17",
+      "occurrences": 46,
+      "keys": 46
+    }
+  ],
+  "findingsApplied": [
+    {
+      "ids": [
+        "CRIME0005_DESC",
+        "CRIME0120_DESC"
+      ],
+      "finding": "English shooting/shot did not establish death.",
+      "repair": "Do not turn shooting into confirmed killing."
+    },
+    {
+      "ids": [
+        "CRIME0078_DESC",
+        "CRIME0107_DESC"
+      ],
+      "finding": "Named caller gender not established by English pronouns.",
+      "repair": "Use neutral tense and role construction rather than infer gender from name."
+    }
+  ],
+  "sourceFindings": [
+    {
+      "ids": [
+        "CRIME0081_DESC",
+        "CRIME0081_REPORT"
+      ],
+      "finding": "English caller surname differs: Cynthia Jason vs Cynthia Jackson.",
+      "decision": "Preserve Джейсон and Джексон respectively; do not silently normalize or modify source."
+    }
+  ],
+  "contextDecisions": [
+    {
+      "ids": [
+        "CRIME0002_DESC"
+      ],
+      "decision": "Citizen Kane / Rosebud reference rendered Гражданин Кейн / Розовый бутон independently from English."
+    },
+    {
+      "ids": [
+        "CRIME0047_DESC",
+        "CRIME0047_REPORT"
+      ],
+      "decision": "Tyrannosaurus / catasaurus-rex joke preserved as тираннозавр / котозавр-рекс."
+    }
+  ],
+  "completeSemanticAudit": "pending",
+  "independentReview": "not run; no authorized independent reviewer dispatched"
+}

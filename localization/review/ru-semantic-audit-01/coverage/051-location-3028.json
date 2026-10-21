@@ -1,0 +1,26 @@
+{
+  "kind": "actual-source-target-semantic-read-receipt",
+  "reviewer": "assigned assistant; original author; not independent",
+  "auditManifestSha256": "5fbf56045003a449c1781ef51b34a369d580f8b8ffb24583a32c37ec8c0ec978",
+  "batch": "localization/ru/batches/051-location-3028.jsonl",
+  "batchSha256": "117801560a5d1389658754083e4022173b7c8bb3116109c03e8403e4cc5b021f",
+  "range": [
+    0,
+    0
+  ],
+  "reviewedFields": [
+    "complete English source",
+    "complete Russian target"
+  ],
+  "reviewedUids": [
+    "TextDatabase/04906"
+  ],
+  "fieldsRead": 1,
+  "findings": [],
+  "reviewNotes": [
+    "One complete English/Russian pair read: Wooden Horse Toy Store. Brand and business type retained; no new findings.",
+    "No existing Russian localization consulted; target unchanged. Rendered name widths and map UI fit remain unverified for final wording."
+  ],
+  "runtimeLayout": "not established by this read",
+  "coverageMeaning": "1 actual source-target reads; not whole-corpus acceptance"
+}

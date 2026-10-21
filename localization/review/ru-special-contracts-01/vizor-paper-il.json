@@ -1,0 +1,313 @@
+{
+  "target": "body:VizorPaper",
+  "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "matches": [
+    {
+      "type": "VizorPaper",
+      "method": "System.Void VizorPaper::.ctor()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "call",
+          "operand": "System.Void UnityEngine.MonoBehaviour::.ctor()"
+        },
+        {
+          "offset": 6,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "VizorPaper",
+      "method": "System.Void VizorPaper::.cctor()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldstr",
+          "operand": "Hover"
+        },
+        {
+          "offset": 5,
+          "op": "call",
+          "operand": "System.Int32 UnityEngine.Animator::StringToHash(System.String)"
+        },
+        {
+          "offset": 10,
+          "op": "stsfld",
+          "operand": "System.Int32 VizorPaper::HoverHash"
+        },
+        {
+          "offset": 15,
+          "op": "ldstr",
+          "operand": "IsVisible"
+        },
+        {
+          "offset": 20,
+          "op": "call",
+          "operand": "System.Int32 UnityEngine.Animator::StringToHash(System.String)"
+        },
+        {
+          "offset": 25,
+          "op": "stsfld",
+          "operand": "System.Int32 VizorPaper::IsVisibleHash"
+        },
+        {
+          "offset": 30,
+          "op": "ldstr",
+          "operand": "IsOpened"
+        },
+        {
+          "offset": 35,
+          "op": "call",
+          "operand": "System.Int32 UnityEngine.Animator::StringToHash(System.String)"
+        },
+        {
+          "offset": 40,
+          "op": "stsfld",
+          "operand": "System.Int32 VizorPaper::IsOpenedHash"
+        },
+        {
+          "offset": 45,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "VizorPaper",
+      "method": "System.Void VizorPaper::Hover(System.Boolean)",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "call",
+          "operand": "UnityEngine.GameObject UnityEngine.Component::get_gameObject()"
+        },
+        {
+          "offset": 6,
+          "op": "callvirt",
+          "operand": "System.Boolean UnityEngine.GameObject::get_activeSelf()"
+        },
+        {
+          "offset": 11,
+          "op": "brfalse",
+          "operand": "IL_0021: ret"
+        },
+        {
+          "offset": 16,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 17,
+          "op": "ldfld",
+          "operand": "UnityEngine.Animator VizorPaper::Animator"
+        },
+        {
+          "offset": 22,
+          "op": "ldsfld",
+          "operand": "System.Int32 VizorPaper::HoverHash"
+        },
+        {
+          "offset": 27,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 28,
+          "op": "callvirt",
+          "operand": "System.Void UnityEngine.Animator::SetBool(System.Int32,System.Boolean)"
+        },
+        {
+          "offset": 33,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "VizorPaper",
+      "method": "System.Void VizorPaper::SetIsVisible(System.Boolean)",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "call",
+          "operand": "UnityEngine.GameObject UnityEngine.Component::get_gameObject()"
+        },
+        {
+          "offset": 6,
+          "op": "callvirt",
+          "operand": "System.Boolean UnityEngine.GameObject::get_activeSelf()"
+        },
+        {
+          "offset": 11,
+          "op": "brfalse",
+          "operand": "IL_0021: ret"
+        },
+        {
+          "offset": 16,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 17,
+          "op": "ldfld",
+          "operand": "UnityEngine.Animator VizorPaper::Animator"
+        },
+        {
+          "offset": 22,
+          "op": "ldsfld",
+          "operand": "System.Int32 VizorPaper::IsVisibleHash"
+        },
+        {
+          "offset": 27,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 28,
+          "op": "callvirt",
+          "operand": "System.Void UnityEngine.Animator::SetBool(System.Int32,System.Boolean)"
+        },
+        {
+          "offset": 33,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "VizorPaper",
+      "method": "System.Void VizorPaper::Open()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "call",
+          "operand": "UnityEngine.GameObject UnityEngine.Component::get_gameObject()"
+        },
+        {
+          "offset": 6,
+          "op": "callvirt",
+          "operand": "System.Boolean UnityEngine.GameObject::get_activeSelf()"
+        },
+        {
+          "offset": 11,
+          "op": "brfalse",
+          "operand": "IL_0021: ret"
+        },
+        {
+          "offset": 16,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 17,
+          "op": "ldfld",
+          "operand": "UnityEngine.Animator VizorPaper::Animator"
+        },
+        {
+          "offset": 22,
+          "op": "ldsfld",
+          "operand": "System.Int32 VizorPaper::IsOpenedHash"
+        },
+        {
+          "offset": 27,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 28,
+          "op": "callvirt",
+          "operand": "System.Void UnityEngine.Animator::SetBool(System.Int32,System.Boolean)"
+        },
+        {
+          "offset": 33,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "VizorPaper",
+      "method": "System.Void VizorPaper::Close()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "call",
+          "operand": "UnityEngine.GameObject UnityEngine.Component::get_gameObject()"
+        },
+        {
+          "offset": 6,
+          "op": "callvirt",
+          "operand": "System.Boolean UnityEngine.GameObject::get_activeSelf()"
+        },
+        {
+          "offset": 11,
+          "op": "brfalse",
+          "operand": "IL_0021: ret"
+        },
+        {
+          "offset": 16,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 17,
+          "op": "ldfld",
+          "operand": "UnityEngine.Animator VizorPaper::Animator"
+        },
+        {
+          "offset": 22,
+          "op": "ldsfld",
+          "operand": "System.Int32 VizorPaper::IsOpenedHash"
+        },
+        {
+          "offset": 27,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 28,
+          "op": "callvirt",
+          "operand": "System.Void UnityEngine.Animator::SetBool(System.Int32,System.Boolean)"
+        },
+        {
+          "offset": 33,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    }
+  ]
+}

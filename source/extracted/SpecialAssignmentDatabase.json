@@ -1,0 +1,152 @@
+{
+  "assetPathId": 39287,
+  "data": {
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+      "m_FileID": 16777216,
+      "m_PathID": 8707375104
+    },
+    "m_Name": "SpecialAssignmentDatabase",
+    "Items": [
+      {
+        "Id": "SPECIAL0001",
+        "Day": 4,
+        "Deadline": 2,
+        "FinishesOnDeadline": 0,
+        "Assignment": 0,
+        "Reward": 30,
+        "Penalty": -50
+      },
+      {
+        "Id": "SPECIAL0002",
+        "Day": 10,
+        "Deadline": 3,
+        "FinishesOnDeadline": 1,
+        "Assignment": 1,
+        "Reward": 30,
+        "Penalty": -50
+      },
+      {
+        "Id": "SPECIAL0003",
+        "Day": 24,
+        "Deadline": 2,
+        "FinishesOnDeadline": 0,
+        "Assignment": 2,
+        "Reward": 30,
+        "Penalty": -50
+      },
+      {
+        "Id": "SPECIAL0004",
+        "Day": 19,
+        "Deadline": 3,
+        "FinishesOnDeadline": 1,
+        "Assignment": 3,
+        "Reward": 30,
+        "Penalty": -50
+      },
+      {
+        "Id": "SPECIAL0005",
+        "Day": 0,
+        "Deadline": 4,
+        "FinishesOnDeadline": 0,
+        "Assignment": 4,
+        "Reward": 30,
+        "Penalty": -50
+      },
+      {
+        "Id": "SPECIAL0006",
+        "Day": 15,
+        "Deadline": 3,
+        "FinishesOnDeadline": 0,
+        "Assignment": 5,
+        "Reward": 30,
+        "Penalty": -50
+      },
+      {
+        "Id": "SPECIAL0007",
+        "Day": 87,
+        "Deadline": 2,
+        "FinishesOnDeadline": 0,
+        "Assignment": 6,
+        "Reward": 30,
+        "Penalty": -50
+      },
+      {
+        "Id": "SPECIAL0008",
+        "Day": 67,
+        "Deadline": 7,
+        "FinishesOnDeadline": 1,
+        "Assignment": 7,
+        "Reward": 30,
+        "Penalty": -50
+      },
+      {
+        "Id": "SPECIAL0009",
+        "Day": 0,
+        "Deadline": 0,
+        "FinishesOnDeadline": 0,
+        "Assignment": 0,
+        "Reward": 0,
+        "Penalty": 0
+      },
+      {
+        "Id": "SPECIAL0010",
+        "Day": 0,
+        "Deadline": 0,
+        "FinishesOnDeadline": 0,
+        "Assignment": 0,
+        "Reward": 0,
+        "Penalty": 0
+      },
+      {
+        "Id": "SPECIAL0011",
+        "Day": 0,
+        "Deadline": 0,
+        "FinishesOnDeadline": 0,
+        "Assignment": 0,
+        "Reward": 0,
+        "Penalty": 0
+      },
+      {
+        "Id": "SPECIAL0012",
+        "Day": 0,
+        "Deadline": 0,
+        "FinishesOnDeadline": 0,
+        "Assignment": 0,
+        "Reward": 0,
+        "Penalty": 0
+      },
+      {
+        "Id": "SPECIAL0013",
+        "Day": 0,
+        "Deadline": 0,
+        "FinishesOnDeadline": 0,
+        "Assignment": 0,
+        "Reward": 0,
+        "Penalty": 0
+      },
+      {
+        "Id": "SPECIAL0014",
+        "Day": 0,
+        "Deadline": 0,
+        "FinishesOnDeadline": 0,
+        "Assignment": 0,
+        "Reward": 0,
+        "Penalty": 0
+      },
+      {
+        "Id": "SPECIAL0015",
+        "Day": 0,
+        "Deadline": 0,
+        "FinishesOnDeadline": 0,
+        "Assignment": 0,
+        "Reward": 0,
+        "Penalty": 0
+      }
+    ]
+  }
+}

@@ -1,0 +1,720 @@
+[
+  {
+    "group": "artwork",
+    "path": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/gallery/artwork-01.jpg",
+    "records": [
+      {
+        "number": 1,
+        "locator": "resources.assets:38",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/38.png"
+      },
+      {
+        "number": 2,
+        "locator": "resources.assets:43",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/43.png"
+      },
+      {
+        "number": 3,
+        "locator": "resources.assets:81",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/81.png"
+      },
+      {
+        "number": 4,
+        "locator": "resources.assets:249",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/249.png"
+      },
+      {
+        "number": 5,
+        "locator": "resources.assets:314",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/314.png"
+      },
+      {
+        "number": 6,
+        "locator": "resources.assets:409",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/409.png"
+      },
+      {
+        "number": 7,
+        "locator": "resources.assets:420",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/420.png"
+      },
+      {
+        "number": 8,
+        "locator": "resources.assets:453",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/453.png"
+      },
+      {
+        "number": 9,
+        "locator": "resources.assets:481",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/481.png"
+      },
+      {
+        "number": 10,
+        "locator": "resources.assets:539",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/539.png"
+      },
+      {
+        "number": 11,
+        "locator": "resources.assets:543",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/543.png"
+      },
+      {
+        "number": 12,
+        "locator": "resources.assets:649",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/649.png"
+      }
+    ],
+    "sha256": "fbb34ca4a0a85608c7d265edb0f5620b915141b2d52647316bfb956daeab9a0a"
+  },
+  {
+    "group": "artwork",
+    "path": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/gallery/artwork-02.jpg",
+    "records": [
+      {
+        "number": 13,
+        "locator": "resources.assets:727",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/727.png"
+      },
+      {
+        "number": 14,
+        "locator": "resources.assets:831",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/831.png"
+      },
+      {
+        "number": 15,
+        "locator": "resources.assets:848",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/848.png"
+      },
+      {
+        "number": 16,
+        "locator": "resources.assets:892",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/892.png"
+      },
+      {
+        "number": 17,
+        "locator": "resources.assets:907",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/907.png"
+      },
+      {
+        "number": 18,
+        "locator": "resources.assets:962",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/962.png"
+      },
+      {
+        "number": 19,
+        "locator": "resources.assets:1001",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/1001.png"
+      },
+      {
+        "number": 20,
+        "locator": "resources.assets:1011",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/1011.png"
+      },
+      {
+        "number": 21,
+        "locator": "resources.assets:1089",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/1089.png"
+      },
+      {
+        "number": 22,
+        "locator": "resources.assets:1189",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/1189.png"
+      },
+      {
+        "number": 23,
+        "locator": "resources.assets:1240",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/1240.png"
+      },
+      {
+        "number": 24,
+        "locator": "resources.assets:1285",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/1285.png"
+      }
+    ],
+    "sha256": "683ff85f13131f14017be9f6011697b9f1145658e1fc72fdd71d5e715213e0e9"
+  },
+  {
+    "group": "artwork",
+    "path": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/gallery/artwork-03.jpg",
+    "records": [
+      {
+        "number": 25,
+        "locator": "resources.assets:1300",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/1300.png"
+      },
+      {
+        "number": 26,
+        "locator": "resources.assets:1318",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/1318.png"
+      },
+      {
+        "number": 27,
+        "locator": "resources.assets:1376",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/1376.png"
+      },
+      {
+        "number": 28,
+        "locator": "resources.assets:1458",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/1458.png"
+      },
+      {
+        "number": 29,
+        "locator": "resources.assets:1464",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/1464.png"
+      },
+      {
+        "number": 30,
+        "locator": "resources.assets:1479",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/1479.png"
+      },
+      {
+        "number": 31,
+        "locator": "resources.assets:1505",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/1505.png"
+      },
+      {
+        "number": 32,
+        "locator": "resources.assets:1506",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/1506.png"
+      },
+      {
+        "number": 33,
+        "locator": "resources.assets:1549",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/1549.png"
+      },
+      {
+        "number": 34,
+        "locator": "resources.assets:1551",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/1551.png"
+      },
+      {
+        "number": 35,
+        "locator": "resources.assets:1688",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/1688.png"
+      },
+      {
+        "number": 36,
+        "locator": "resources.assets:1695",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/1695.png"
+      }
+    ],
+    "sha256": "06144a6b04f79a445533c50634fdae00fae19f089a979c00168acc0977dca27b"
+  },
+  {
+    "group": "artwork",
+    "path": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/gallery/artwork-04.jpg",
+    "records": [
+      {
+        "number": 37,
+        "locator": "resources.assets:1701",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/1701.png"
+      },
+      {
+        "number": 38,
+        "locator": "resources.assets:1714",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/1714.png"
+      },
+      {
+        "number": 39,
+        "locator": "resources.assets:1720",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/1720.png"
+      },
+      {
+        "number": 40,
+        "locator": "resources.assets:1783",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/1783.png"
+      },
+      {
+        "number": 41,
+        "locator": "resources.assets:1895",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/1895.png"
+      },
+      {
+        "number": 42,
+        "locator": "resources.assets:1981",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/1981.png"
+      },
+      {
+        "number": 43,
+        "locator": "resources.assets:2025",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/2025.png"
+      },
+      {
+        "number": 44,
+        "locator": "resources.assets:2044",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/2044.png"
+      },
+      {
+        "number": 45,
+        "locator": "resources.assets:2122",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/2122.png"
+      },
+      {
+        "number": 46,
+        "locator": "resources.assets:2151",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/2151.png"
+      },
+      {
+        "number": 47,
+        "locator": "resources.assets:2167",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/2167.png"
+      },
+      {
+        "number": 48,
+        "locator": "resources.assets:2186",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/2186.png"
+      }
+    ],
+    "sha256": "d595be280434f86466d3c96fbbf22dda06749ad4cf627cceb8dba6d3dd7b182f"
+  },
+  {
+    "group": "artwork",
+    "path": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/gallery/artwork-05.jpg",
+    "records": [
+      {
+        "number": 49,
+        "locator": "resources.assets:2254",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/2254.png"
+      },
+      {
+        "number": 50,
+        "locator": "resources.assets:2255",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/2255.png"
+      },
+      {
+        "number": 51,
+        "locator": "resources.assets:2265",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/2265.png"
+      },
+      {
+        "number": 52,
+        "locator": "resources.assets:2281",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/2281.png"
+      },
+      {
+        "number": 53,
+        "locator": "resources.assets:2283",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/2283.png"
+      },
+      {
+        "number": 54,
+        "locator": "resources.assets:2299",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/2299.png"
+      },
+      {
+        "number": 55,
+        "locator": "resources.assets:2324",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/2324.png"
+      },
+      {
+        "number": 56,
+        "locator": "sharedassets0.assets:25",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/sharedassets0.assets/25.png"
+      },
+      {
+        "number": 57,
+        "locator": "sharedassets1.assets:4",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/sharedassets1.assets/4.png"
+      },
+      {
+        "number": 58,
+        "locator": "sharedassets17.assets:6",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/sharedassets17.assets/6.png"
+      },
+      {
+        "number": 59,
+        "locator": "sharedassets8.assets:9",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/sharedassets8.assets/9.png"
+      },
+      {
+        "number": 60,
+        "locator": "resources.assets:39771",
+        "family": "vector",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/39771.png"
+      }
+    ],
+    "sha256": "407bcc8f61ea4db005ad5b0929435eeeb66302edb0404cf8408aa7ebd32b4a2d"
+  },
+  {
+    "group": "artwork",
+    "path": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/gallery/artwork-06.jpg",
+    "records": [
+      {
+        "number": 61,
+        "locator": "resources.assets:39936",
+        "family": "vector",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/39936.png"
+      },
+      {
+        "number": 62,
+        "locator": "resources.assets:40082",
+        "family": "vector",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/40082.png"
+      },
+      {
+        "number": 63,
+        "locator": "resources.assets:40107",
+        "family": "vector",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/40107.png"
+      },
+      {
+        "number": 64,
+        "locator": "resources.assets:40183",
+        "family": "vector",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/40183.png"
+      },
+      {
+        "number": 65,
+        "locator": "resources.assets:40318",
+        "family": "vector",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/40318.png"
+      },
+      {
+        "number": 66,
+        "locator": "resources.assets:40371",
+        "family": "vector",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/40371.png"
+      },
+      {
+        "number": 67,
+        "locator": "resources.assets:40457",
+        "family": "vector",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/40457.png"
+      },
+      {
+        "number": 68,
+        "locator": "resources.assets:40462",
+        "family": "vector",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/40462.png"
+      },
+      {
+        "number": 69,
+        "locator": "resources.assets:40604",
+        "family": "vector",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/40604.png"
+      },
+      {
+        "number": 70,
+        "locator": "resources.assets:40630",
+        "family": "vector",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/40630.png"
+      },
+      {
+        "number": 71,
+        "locator": "resources.assets:40650",
+        "family": "vector",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/40650.png"
+      },
+      {
+        "number": 72,
+        "locator": "resources.assets:40674",
+        "family": "vector",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/40674.png"
+      }
+    ],
+    "sha256": "91d780f9f3e3f2a43d8a56c130ef06757a4a103fdeda9167366b916daab5f0cc"
+  },
+  {
+    "group": "artwork",
+    "path": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/gallery/artwork-07.jpg",
+    "records": [
+      {
+        "number": 73,
+        "locator": "sharedassets0.assets:273",
+        "family": "vector",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/sharedassets0.assets/273.png"
+      },
+      {
+        "number": 74,
+        "locator": "sharedassets1.assets:21",
+        "family": "vector",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/sharedassets1.assets/21.png"
+      },
+      {
+        "number": 75,
+        "locator": "sharedassets12.assets:326",
+        "family": "vector",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/sharedassets12.assets/326.png"
+      },
+      {
+        "number": 76,
+        "locator": "sharedassets12.assets:340",
+        "family": "vector",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/sharedassets12.assets/340.png"
+      },
+      {
+        "number": 77,
+        "locator": "sharedassets12.assets:343",
+        "family": "vector",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/sharedassets12.assets/343.png"
+      },
+      {
+        "number": 78,
+        "locator": "sharedassets13.assets:147",
+        "family": "vector",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/sharedassets13.assets/147.png"
+      },
+      {
+        "number": 79,
+        "locator": "sharedassets13.assets:161",
+        "family": "vector",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/sharedassets13.assets/161.png"
+      },
+      {
+        "number": 80,
+        "locator": "sharedassets2.assets:1401",
+        "family": "vector",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/sharedassets2.assets/1401.png"
+      },
+      {
+        "number": 81,
+        "locator": "sharedassets2.assets:1414",
+        "family": "vector",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/sharedassets2.assets/1414.png"
+      },
+      {
+        "number": 82,
+        "locator": "sharedassets2.assets:1419",
+        "family": "vector",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/sharedassets2.assets/1419.png"
+      },
+      {
+        "number": 83,
+        "locator": "sharedassets2.assets:1420",
+        "family": "vector",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/sharedassets2.assets/1420.png"
+      },
+      {
+        "number": 84,
+        "locator": "sharedassets2.assets:1422",
+        "family": "vector",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/sharedassets2.assets/1422.png"
+      }
+    ],
+    "sha256": "4b72400f2071deee4121a887a20b7a3dcfa7af106de1904ca517edc79397d292"
+  },
+  {
+    "group": "artwork",
+    "path": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/gallery/artwork-08.jpg",
+    "records": [
+      {
+        "number": 85,
+        "locator": "sharedassets2.assets:1426",
+        "family": "vector",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/sharedassets2.assets/1426.png"
+      },
+      {
+        "number": 86,
+        "locator": "sharedassets2.assets:1442",
+        "family": "vector",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/sharedassets2.assets/1442.png"
+      }
+    ],
+    "sha256": "3a6248e41cef2fb6f36e3772a6034cd6d0966d040f2ead67719f2d848b56cd6a"
+  },
+  {
+    "group": "other",
+    "path": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/gallery/other-01.jpg",
+    "records": [
+      {
+        "number": 87,
+        "locator": "resources.assets:632",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/632.png"
+      },
+      {
+        "number": 88,
+        "locator": "sharedassets0.assets:24",
+        "family": "raster",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/sharedassets0.assets/24.png"
+      },
+      {
+        "number": 89,
+        "locator": "resources.assets:40180",
+        "family": "vector",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/40180.png"
+      },
+      {
+        "number": 90,
+        "locator": "resources.assets:40614",
+        "family": "vector",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/40614.png"
+      },
+      {
+        "number": 91,
+        "locator": "resources.assets:40620",
+        "family": "vector",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/40620.png"
+      },
+      {
+        "number": 92,
+        "locator": "resources.assets:40648",
+        "family": "vector",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/40648.png"
+      },
+      {
+        "number": 93,
+        "locator": "sharedassets14.assets:160",
+        "family": "vector",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/sharedassets14.assets/160.png"
+      },
+      {
+        "number": 94,
+        "locator": "sharedassets14.assets:165",
+        "family": "vector",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/sharedassets14.assets/165.png"
+      },
+      {
+        "number": 95,
+        "locator": "sharedassets14.assets:180",
+        "family": "vector",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/sharedassets14.assets/180.png"
+      },
+      {
+        "number": 96,
+        "locator": "sharedassets14.assets:181",
+        "family": "vector",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/sharedassets14.assets/181.png"
+      },
+      {
+        "number": 97,
+        "locator": "sharedassets14.assets:184",
+        "family": "vector",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/sharedassets14.assets/184.png"
+      },
+      {
+        "number": 98,
+        "locator": "sharedassets14.assets:185",
+        "family": "vector",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/sharedassets14.assets/185.png"
+      }
+    ],
+    "sha256": "471562a2a23cc4dd40162bff6e98a34dc26fc7b9b1b695b960e002982f973928"
+  },
+  {
+    "group": "other",
+    "path": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/gallery/other-02.jpg",
+    "records": [
+      {
+        "number": 99,
+        "locator": "sharedassets14.assets:197",
+        "family": "vector",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/sharedassets14.assets/197.png"
+      },
+      {
+        "number": 100,
+        "locator": "sharedassets14.assets:201",
+        "family": "vector",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/sharedassets14.assets/201.png"
+      },
+      {
+        "number": 101,
+        "locator": "sharedassets14.assets:204",
+        "family": "vector",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/sharedassets14.assets/204.png"
+      },
+      {
+        "number": 102,
+        "locator": "sharedassets14.assets:206",
+        "family": "vector",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/sharedassets14.assets/206.png"
+      },
+      {
+        "number": 103,
+        "locator": "sharedassets14.assets:208",
+        "family": "vector",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/sharedassets14.assets/208.png"
+      },
+      {
+        "number": 104,
+        "locator": "sharedassets14.assets:213",
+        "family": "vector",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/sharedassets14.assets/213.png"
+      },
+      {
+        "number": 105,
+        "locator": "sharedassets14.assets:214",
+        "family": "vector",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/sharedassets14.assets/214.png"
+      },
+      {
+        "number": 106,
+        "locator": "sharedassets14.assets:217",
+        "family": "vector",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/sharedassets14.assets/217.png"
+      },
+      {
+        "number": 107,
+        "locator": "sharedassets14.assets:218",
+        "family": "vector",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/sharedassets14.assets/218.png"
+      },
+      {
+        "number": 108,
+        "locator": "sharedassets14.assets:221",
+        "family": "vector",
+        "original": "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/sharedassets14.assets/221.png"
+      }
+    ],
+    "sha256": "b78af276c9aaf88614df3952400d301d30acc9934be37d1bee8ded73f7f96ec9"
+  }
+]

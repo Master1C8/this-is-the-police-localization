@@ -1,0 +1,36 @@
+{
+  "kind": "actual-source-target-semantic-read-receipt",
+  "reviewer": "assigned assistant; original author; not independent",
+  "auditManifestSha256": "5fbf56045003a449c1781ef51b34a369d580f8b8ffb24583a32c37ec8c0ec978",
+  "batch": "localization/ru/batches/068-gangs-0001-0002.jsonl",
+  "batchSha256": "e0770b2c4e569acf4818352f09709e5ab9851bfd09660adb979f3ddac20fcd74",
+  "range": [
+    0,
+    10
+  ],
+  "reviewedFields": [
+    "complete English source",
+    "complete Russian target"
+  ],
+  "reviewedUids": [
+    "TextDatabase/06272",
+    "TextDatabase/06273",
+    "TextDatabase/06274",
+    "TextDatabase/06275",
+    "TextDatabase/06281",
+    "TextDatabase/06282",
+    "TextDatabase/06283",
+    "TextDatabase/06284",
+    "TextDatabase/06287",
+    "TextDatabase/06288",
+    "TextDatabase/06289"
+  ],
+  "fieldsRead": 11,
+  "findings": [],
+  "reviewNotes": [
+    "All 11 complete pairs read without truncation. Red Masks names consistent with investigations. Atala file preserves phonophobia versus electricity avoidance, locker confinement and darkness/closed-space trauma, parental death, studies/scholarship/top three and emergency-contact relationship. Confession points to Dante. No objective correction found.",
+    "No existing Russian localization consulted. No target changes."
+  ],
+  "runtimeLayout": "not established by this read",
+  "coverageMeaning": "11 actual source-target reads; not whole-corpus acceptance"
+}

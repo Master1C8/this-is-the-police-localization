@@ -1,0 +1,195 @@
+{
+  "target": "body:VizorInfo",
+  "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "matches": [
+    {
+      "type": "VizorInfo",
+      "method": "System.Void VizorInfo::.ctor()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "call",
+          "operand": "System.Void UnityEngine.MonoBehaviour::.ctor()"
+        },
+        {
+          "offset": 6,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "VizorInfo",
+      "method": "System.Void VizorInfo::Initialize()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "call",
+          "operand": "UnityEngine.GameObject UnityEngine.Component::get_gameObject()"
+        },
+        {
+          "offset": 6,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 7,
+          "op": "callvirt",
+          "operand": "System.Void UnityEngine.GameObject::SetActive(System.Boolean)"
+        },
+        {
+          "offset": 12,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 13,
+          "op": "ldfld",
+          "operand": "UnityEngine.GameObject VizorInfo::MafiaRoot"
+        },
+        {
+          "offset": 18,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 23,
+          "op": "callvirt",
+          "operand": "Mafia GameState::get_Mafia()"
+        },
+        {
+          "offset": 28,
+          "op": "callvirt",
+          "operand": "System.Boolean Mafia::get_IsEliminated()"
+        },
+        {
+          "offset": 33,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 34,
+          "op": "ceq",
+          "operand": null
+        },
+        {
+          "offset": 36,
+          "op": "callvirt",
+          "operand": "System.Void UnityEngine.GameObject::SetActive(System.Boolean)"
+        },
+        {
+          "offset": 41,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 42,
+          "op": "ldfld",
+          "operand": "VizorRating VizorInfo::CityHal"
+        },
+        {
+          "offset": 47,
+          "op": "callvirt",
+          "operand": "System.Void VizorRating::Initialize()"
+        },
+        {
+          "offset": 52,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 53,
+          "op": "ldfld",
+          "operand": "VizorRating VizorInfo::Mafia"
+        },
+        {
+          "offset": 58,
+          "op": "callvirt",
+          "operand": "System.Void VizorRating::Initialize()"
+        },
+        {
+          "offset": 63,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 64,
+          "op": "ldfld",
+          "operand": "VizorRating VizorInfo::PoliceStation"
+        },
+        {
+          "offset": 69,
+          "op": "callvirt",
+          "operand": "System.Void VizorRating::Initialize()"
+        },
+        {
+          "offset": 74,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 75,
+          "op": "ldfld",
+          "operand": "TMPro.TextMeshProUGUI VizorInfo::Message"
+        },
+        {
+          "offset": 80,
+          "op": "ldstr",
+          "operand": "VizorMessage"
+        },
+        {
+          "offset": 85,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 86,
+          "op": "ldc.i4.s",
+          "operand": "10"
+        },
+        {
+          "offset": 88,
+          "op": "call",
+          "operand": "System.Int32 UnityEngine.Random::Range(System.Int32,System.Int32)"
+        },
+        {
+          "offset": 93,
+          "op": "box",
+          "operand": "System.Int32"
+        },
+        {
+          "offset": 98,
+          "op": "call",
+          "operand": "System.String System.String::Concat(System.Object,System.Object)"
+        },
+        {
+          "offset": 103,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 108,
+          "op": "callvirt",
+          "operand": "System.Void TMPro.TMP_Text::set_text(System.String)"
+        },
+        {
+          "offset": 113,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    }
+  ]
+}

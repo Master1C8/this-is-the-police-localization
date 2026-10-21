@@ -1,0 +1,12 @@
+{
+  "kind": "source-control-background-update-diagnostic",
+  "status": "source-card-baseline-not-reached",
+  "observation": "Original English control loaded bridge, then no further game-state response; exact process alive. One pending snapshot not resubmitted.",
+  "sample": "pump-startup-sample.txt",
+  "sampleBoundary": "Main AppKit thread mostly waiting in event loop; UpdatePlayer timer samples return through cursor update rather than sampled game PlayerLoop. Background-pause hypothesis, not proof of a product deadlock.",
+  "activationAttempt": "Registered exact app attached; AXRaise did not yield response. No repeated click or relaunch.",
+  "nextMaterialChange": "Disposable PlayerSettings.runInBackground=1, preserving original final payload; run same original English control.",
+  "cleanup": "cleanup-receipt.json",
+  "ownerProfilesExact": true,
+  "campaignSaveCreated": false
+}

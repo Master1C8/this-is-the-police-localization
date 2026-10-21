@@ -1,0 +1,675 @@
+{
+  "kind": "working-story-decisions-not-final-acceptance",
+  "range": [
+    1,
+    1684
+  ],
+  "contextEvidence": {
+    "path": "localization/assets/context/StorySceneDatabase.json",
+    "sha256": "37dbd80704b829eec3b094e208e5d55a03953f90eb38d13f1487f50c73868eb8",
+    "consumer": "localization/assets/code/StoryTextField.cs",
+    "consumerSha256": "29f23ea6b4f7025c82548a88bb0b078b6d0b3efbe1ab9ae0bc9bbf3536708301"
+  },
+  "narratorBinding": {
+    "character": "Jack Boyd",
+    "type": "Editorial inference from English first-person age, police-chief role, deputy Francis and contiguous explicit Jack dialogue. Engine scene groups verified; renderer IsNarrating flag alone does not identify a person.",
+    "ids": [
+      "SCENE0003_TEXT",
+      "SCENE0087_TEXT",
+      "SCENE0090_TEXT",
+      "SCENE0100_TEXT",
+      "SCENE0136_TEXT"
+    ]
+  },
+  "workingAddressRegister": [
+    "Jack uses familiar address with Kendrick and Emma; Emma addresses Jack formally.",
+    "Rogers and Sand use familiar address to Jack; Jack addresses Sand formally.",
+    "Jack addresses Sally formally; Sally uses familiar address to Jack.",
+    "Varga first addresses Jack formally.",
+    "Jack and Stett use familiar address; Jack and Paulsen use familiar address.",
+    "Jack and Kruchinsky use formal address; doctor first-person wording stays gender-neutral.",
+    "Jack, Chaffee and Starr use formal address in their first street/cafe meeting.",
+    "Jack and Lana retain formal address in the first calls and confession. The invitation to use Jack is preserved without automatically adding an unsupported pronoun-register switch.",
+    "Varga continues formal address to Jack; Sand uses familiar address."
+  ],
+  "decisions": [
+    {
+      "ids": [
+        "SCENE0054_TEXT",
+        "SCENE0063_TEXT",
+        "SCENE0100_TEXT",
+        "SCENE0108_TEXT",
+        "SCENE0111_TEXT",
+        "SCENE0127_TEXT"
+      ],
+      "decision": "Retain 180 days, 30 versus 20 years, half-million goal, and 31 victims in four weeks."
+    },
+    {
+      "ids": [
+        "SCENE0111_TEXT",
+        "SCENE0112_TEXT"
+      ],
+      "decision": "Big-fish metaphor keeps the following fisherman joke legible."
+    },
+    {
+      "id": "SCENE0182_TEXT",
+      "decision": "Working rendering of take a triple as triple dose, not an invented explicit suicide statement or pill type; exact unit reading pending final scene review."
+    },
+    {
+      "id": "SCENE0188_TEXT",
+      "decision": "Pants on backwards is read as caught off guard; no invented literal clothing state."
+    },
+    {
+      "ids": [
+        "SCENE0211_TEXT",
+        "SCENE0223_TEXT",
+        "SCENE0234_TEXT",
+        "SCENE0264_TEXT"
+      ],
+      "decision": "Keep choice answers in S05-1/S05-2 and outcomes in S06/S07. Survival belief versus death assertion belong to alternatives, not a continuity error."
+    },
+    {
+      "ids": [
+        "SCENE0252_TEXT",
+        "SCENE0253_TEXT",
+        "SCENE0282_TEXT",
+        "SCENE0283_TEXT"
+      ],
+      "decision": "Eight-of-ten rule and two-of-ten coverups, eighty-of-hundred and eight-hundred-of-thousand preserved across branches."
+    },
+    {
+      "id": "SCENE0299_TEXT",
+      "decision": "Robespierre pseudonym and green bull-head emblem retained; no early identity reveal."
+    },
+    {
+      "id": "SCENE0301_TEXT",
+      "decision": "Use established literary name Marquis de Lantenak; do not replace the old gunner metaphor with another named character."
+    },
+    {
+      "ids": [
+        "SCENE0307_TEXT",
+        "SCENE0314_TEXT"
+      ],
+      "decision": "Old Colony uses the previously authored location name."
+    },
+    {
+      "ids": [
+        "SCENE0329_TEXT",
+        "SCENE0330_TEXT"
+      ],
+      "decision": "Go-anywhere manners pun adapted through Russian go-far idiom, keeping Varga wish to stay and Jack toilet rebuke linked; no travel destination added."
+    },
+    {
+      "id": "SCENE0337_TEXT",
+      "decision": "Repaired initial wording limited to murder orders; rhetoric describes completed causative killings. Amphetamine comparison remains figurative."
+    },
+    {
+      "ids": [
+        "SCENE0402_TEXT",
+        "SCENE0413_TEXT"
+      ],
+      "decision": "Rifle retained specifically; fruit basket is a reply, with no invented delivery method."
+    },
+    {
+      "ids": [
+        "SCENE0407_TEXT",
+        "SCENE0408_TEXT"
+      ],
+      "decision": "Grandfather at 27, father vigorous at 30 and Sand beginning to wonder at 69 retained. No shift from at 69 to before 69."
+    },
+    {
+      "ids": [
+        "SCENE0152_TEXT",
+        "SCENE0434_TEXT"
+      ],
+      "decision": "Earlier hearsay age 30 versus Sally later finding age 31 preserved as supplied, not harmonized."
+    },
+    {
+      "ids": [
+        "SCENE0452_TEXT",
+        "SCENE0491_TEXT"
+      ],
+      "decision": "Accusations rendered as denunciations in the private unverified-letter discussion; identical opening monologues retained across alternative outcomes, without presenting a real legal rule."
+    },
+    {
+      "ids": [
+        "SCENE0463_TEXT",
+        "SCENE0503_TEXT"
+      ],
+      "decision": "Sand victory and Varga victory remain alternative scene accounts. No merged history or softened death assertion."
+    },
+    {
+      "ids": [
+        "SCENE0465_TEXT",
+        "SCENE0504_TEXT"
+      ],
+      "decision": "John Pazzi, Henry Sand, Hikaru Moto, Conall OToole and Dragons Lair match previously authored investigation names. Letter attribution and later narrator doubts remain intact."
+    },
+    {
+      "id": "SCENE0509_TEXT",
+      "decision": "Source calls OToole Scottish; retain it without correcting nationality from the surname."
+    },
+    {
+      "ids": [
+        "SCENE0511_TEXT",
+        "SCENE0516_TEXT",
+        "SCENE0519_TEXT"
+      ],
+      "decision": "Repair surname dative, keep head shot and staged note plus firearm, remove invented near-death severity from hypothetical severe beating."
+    },
+    {
+      "ids": [
+        "SCENE0486_TEXT",
+        "SCENE0523_TEXT"
+      ],
+      "decision": "Use own glossary copcake coinage, affectionate old diminutive and Robespierre signature; no identity revelation."
+    },
+    {
+      "id": "SCENE0541_TEXT",
+      "decision": "Tomorrow night at three and the existing Octopus restaurant label preserved. Do not add a calendar date."
+    },
+    {
+      "ids": [
+        "SCENE0229_TEXT",
+        "SCENE0259_TEXT",
+        "SCENE0687_TEXT",
+        "SCENE0690_TEXT"
+      ],
+      "decision": "Use explicit source-glossary emma Female she/her fact, not a name-based inference. Restore natural past tense in the earlier repeated reply."
+    },
+    {
+      "ids": [
+        "SCENE0621_TEXT",
+        "SCENE0633_TEXT",
+        "SCENE0653_TEXT"
+      ],
+      "decision": "Kruchinsky gender remains unknown per glossary. Wife and planned children do not establish doctor gender; neutral first-person language retained."
+    },
+    {
+      "ids": [
+        "SCENE0582_TEXT",
+        "SCENE0587_TEXT",
+        "SCENE0609_TEXT",
+        "SCENE0642_TEXT",
+        "SCENE0644_TEXT",
+        "SCENE0651_TEXT",
+        "SCENE0739_TEXT"
+      ],
+      "decision": "Four months remaining, nearly five years of service, seven years since departure, four broken ribs, two weeks, five or six pills versus hundreds, ten then fifteen bottles, three upcoming months and age82 preserved as supplied."
+    },
+    {
+      "ids": [
+        "SCENE0606_TEXT",
+        "SCENE0607_TEXT",
+        "SCENE0616_TEXT"
+      ],
+      "decision": "Firing versus voluntary resignation and mayor former-chief description are character statements; do not harmonize them with Jack current-chief assertion."
+    },
+    {
+      "id": "SCENE0611_TEXT",
+      "decision": "Preserve in-bed-with-mayor pun; do not invent Shelly Rogers exact kinship to the mayor."
+    },
+    {
+      "ids": [
+        "SCENE0593_TEXT",
+        "SCENE0678_TEXT",
+        "SCENE0725_TEXT",
+        "SCENE0734_TEXT"
+      ],
+      "decision": "Keep threats, insinuation and sarcastic rhetoric attributed to speakers; no extra confirmed deaths or actual hidden bodies invented."
+    },
+    {
+      "ids": [
+        "SCENE0702_TEXT",
+        "SCENE0708_TEXT"
+      ],
+      "decision": "Use own Mr Fry spelling with Russian case endings; envelope/mailbox directions preserved."
+    },
+    {
+      "ids": [
+        "SCENE0714_TEXT",
+        "SCENE0748_TEXT",
+        "SCENE0751_TEXT"
+      ],
+      "decision": "Keep Chaffee speaker label before later Robespierre identification; same glossary copcake coinage connects the earlier letters and cafe pun."
+    },
+    {
+      "ids": [
+        "SCENE0743_TEXT",
+        "SCENE0744_TEXT"
+      ],
+      "decision": "Promise of hidden newspaper messages triggers bounded static display trace; broader message mechanism remains pending in newspaper-message-boundary.json."
+    },
+    {
+      "ids": [
+        "SCENE0773_TEXT",
+        "SCENE0775_TEXT",
+        "SCENE0788_TEXT"
+      ],
+      "decision": "Unknown caller label retained until Lana introduces herself, following own glossary identity-reveal rule."
+    },
+    {
+      "ids": [
+        "SCENE0791_TEXT",
+        "SCENE0792_TEXT",
+        "SCENE0795_TEXT"
+      ],
+      "decision": "Shea Broom feminine reference is now explicitly supplied by she/her and Mrs in English; no inference solely from name or office. Earlier neutral headline wording remains valid."
+    },
+    {
+      "ids": [
+        "SCENE0820_TEXT",
+        "SCENE0823_TEXT"
+      ],
+      "decision": "Own glossary agent Avrahami and Roberts mappings retained. Unknown first-person pronoun usage not invented."
+    },
+    {
+      "ids": [
+        "SCENE0843_TEXT",
+        "SCENE0850_TEXT",
+        "SCENE0853_TEXT",
+        "SCENE0854_TEXT"
+      ],
+      "decision": "Eleven plus two personnel, couple-hours arrival, nineteen-year pursuit, five-year pause and six-hour tip timing preserved."
+    },
+    {
+      "ids": [
+        "SCENE0851_TEXT",
+        "SCENE0852_TEXT",
+        "SCENE0855_TEXT"
+      ],
+      "decision": "Dentist modus operandi, young-women victims, stun then unconscious strangulation, postmortem power-tool damage and unverified self-tip hypothesis preserved. No exact tool model added."
+    },
+    {
+      "ids": [
+        "SCENE0867_TEXT",
+        "SCENE0877_TEXT",
+        "SCENE0880_TEXT",
+        "SCENE0890_TEXT"
+      ],
+      "decision": "Youth age remains appearance estimate; rusty shiv is retained. Intended shooting and hypothetical face bullet remain distinct from actual cuffing. No firearm type or point-blank distance invented."
+    },
+    {
+      "id": "SCENE0895_TEXT",
+      "decision": "Obvious PALME display prefix normalized to canonical Palmer within contiguous S24 speech; source field and runtime text ID remain exact."
+    },
+    {
+      "ids": [
+        "SCENE0890_TEXT",
+        "SCENE0892_TEXT",
+        "SCENE0894_TEXT"
+      ],
+      "decision": "Bobby Flash is a separate fictional hero from the existing Donkey comic reference. No replacement with a real superhero franchise."
+    },
+    {
+      "ids": [
+        "SCENE0935_TEXT",
+        "SCENE0936_TEXT"
+      ],
+      "decision": "Sand misleadingly attributes hunter words to Jack; Jack corrects the speaker. Preserve the exchange, not an editorial harmonization."
+    },
+    {
+      "id": "SCENE0939_TEXT",
+      "decision": "English not one hundred thousand but five uses an ellipsis for five hundred thousand, fixed by half-million context; Russian keeps hundred-thousand comparison without reducing to five currency units."
+    },
+    {
+      "ids": [
+        "SCENE0941_TEXT",
+        "SCENE0964_TEXT"
+      ],
+      "decision": "House/moving costs in S26-1 and alleged boss debt in S26-2 remain separate character explanations. Neither is asserted as the single verified reason."
+    },
+    {
+      "id": "SCENE0967_TEXT",
+      "decision": "Varga mockingly names sleeping pills; do not silently replace with painkillers from another scene."
+    },
+    {
+      "ids": [
+        "SCENE0982_TEXT",
+        "SCENE0983_TEXT"
+      ],
+      "decision": "Mayor connection, only one complaint, withdrawal after several days and inferred pressure retain their separate levels of certainty."
+    },
+    {
+      "ids": [
+        "SCENE0992_TEXT",
+        "SCENE0996_TEXT",
+        "SCENE1004_TEXT",
+        "SCENE1009_TEXT"
+      ],
+      "decision": "Four-and-half years, about ten minutes, cassette arriving six months later and later four-year phrasing retained without forced timeline harmonization."
+    },
+    {
+      "ids": [
+        "SCENE0993_TEXT",
+        "SCENE0994_TEXT",
+        "SCENE0995_TEXT"
+      ],
+      "decision": "Lana account stays direct with supplied sequence and no invented sexual detail, champagne amount or guard gender. Guard actions use historical present."
+    },
+    {
+      "ids": [
+        "SCENE1002_TEXT",
+        "SCENE1005_TEXT"
+      ],
+      "decision": "Surveillance cassette beside Kramer vs Kramer preserved. Connection to Mary Simmons dismissal remains Lana inference; administrator gender not inferred from the name."
+    },
+    {
+      "ids": [
+        "SCENE1009_TEXT",
+        "SCENE1014_TEXT",
+        "SCENE1015_TEXT",
+        "SCENE1017_TEXT"
+      ],
+      "decision": "Lana decision against charges, Jack objection and her regret at confiding remain attributed dialogue. Do not rewrite as a false-allegation retraction or add legal advice."
+    },
+    {
+      "ids": [
+        "SCENE1022_TEXT"
+      ],
+      "decision": "Walt and Jean retained without invented kinship or Jean gender; direct-address greeting avoids forced name inflection."
+    },
+    {
+      "ids": [
+        "SCENE1028_TEXT",
+        "SCENE1031_TEXT",
+        "SCENE1032_TEXT"
+      ],
+      "decision": "Stepfather, all-day/all-night guard until stopped, detention instruction and double/triple pay preserved."
+    },
+    {
+      "ids": [
+        "SCENE1050_TEXT",
+        "SCENE1051_TEXT",
+        "SCENE1054_TEXT",
+        "SCENE1056_TEXT"
+      ],
+      "decision": "Approximate twenty-year addiction and near-fatal risk versus actual deaths retained. Rehab/scandal/retirement logic stays Jack claim; right-thing phrase mirrors Lana without endorsing it."
+    },
+    {
+      "ids": [
+        "SCENE1059_TEXT",
+        "SCENE1063_TEXT",
+        "SCENE1066_TEXT"
+      ],
+      "decision": "First outgoing call, Jack denial of current intoxication and Lana teasing response remain separate statements."
+    },
+    {
+      "ids": [
+        "SCENE1073_TEXT",
+        "SCENE1079_TEXT",
+        "SCENE1081_TEXT"
+      ],
+      "decision": "Our-guy gender reveal, above six feet, three people needed and no active resistance preserved; no guessed metric rounding."
+    },
+    {
+      "ids": [
+        "SCENE1088_TEXT",
+        "SCENE1089_TEXT",
+        "SCENE1103_TEXT"
+      ],
+      "decision": "Local female killer differs from original Dentist. Age-four murder start is hypothetical. Local/federal arrest branches remain separate."
+    },
+    {
+      "ids": [
+        "SCENE1091_TEXT"
+      ],
+      "decision": "Unspecified employer remains unspecified until source reveal."
+    },
+    {
+      "ids": [
+        "SCENE1111_TEXT"
+      ],
+      "decision": "Working Russian Caesars brand form; no unseen product type added."
+    },
+    {
+      "ids": [
+        "SCENE1128_TEXT",
+        "SCENE1129_TEXT"
+      ],
+      "decision": "Last spring heart-attack death while sunbathing is Chaffee disclosure; university friend therapist read in mental-health sense without invented name."
+    },
+    {
+      "ids": [
+        "SCENE1134_TEXT",
+        "SCENE1135_TEXT",
+        "SCENE1137_TEXT",
+        "SCENE1144_TEXT"
+      ],
+      "decision": "Jack innocent-woman accusation and Chaffee casting/debt/motherhood response remain speaker positions. Jordan surname and explicit child-threat details not added. All-women killing stays counterfactual."
+    },
+    {
+      "ids": [
+        "SCENE1156_TEXT"
+      ],
+      "decision": "French novel intentionally unnamed; no guessed title injected."
+    },
+    {
+      "ids": [
+        "SCENE1163_TEXT",
+        "SCENE1164_TEXT",
+        "SCENE1171_TEXT",
+        "SCENE1172_TEXT"
+      ],
+      "decision": "Eleven-month bulls, seven-thousand-dollar price and old-beast metaphor preserved without added injury instructions, victim identity or explicit retirement command."
+    },
+    {
+      "ids": [
+        "SCENE0080_TEXT",
+        "SCENE1183_TEXT"
+      ],
+      "decision": "Identical Troy Starr rebuff retained as narrative callback."
+    },
+    {
+      "ids": [
+        "SCENE1200_TEXT"
+      ],
+      "decision": "Ethan letter is read by Jack; signature and promised future retirement visit retained. Extra source label space is not a new identity."
+    },
+    {
+      "ids": [
+        "SCENE1202_TEXT"
+      ],
+      "decision": "Four distinct Bobby Flash books retained: diamonds/thieves, card sharp, cats club and temptations."
+    },
+    {
+      "ids": [
+        "SCENE1214_TEXT",
+        "SCENE1217_TEXT",
+        "SCENE1219_TEXT"
+      ],
+      "decision": "Jack age60, classmates possibly18 and perceived peer age kept distinct; Lana age comparison is emotional."
+    },
+    {
+      "ids": [
+        "SCENE0360_TEXT",
+        "SCENE1191_TEXT"
+      ],
+      "decision": "Same English surface has two contextual senses: another journey stop versus expected envelope identity. Different targets are bound by exact source/context/target hashes, not excused generically."
+    },
+    {
+      "ids": [
+        "SCENE1238_TEXT",
+        "SCENE1249_TEXT",
+        "SCENE1253_TEXT"
+      ],
+      "decision": "Retain Laura Markham Boyd full name, unfinished employer identity and Fry promise attribution."
+    },
+    {
+      "ids": [
+        "SCENE1280_TEXT",
+        "SCENE1284_TEXT",
+        "SCENE1289_TEXT"
+      ],
+      "decision": "Use canonical Francis Kendrick for English Frances variant; retain eight-to-ten days and seven-month trip."
+    },
+    {
+      "ids": [
+        "SCENE1325_TEXT",
+        "SCENE1329_TEXT",
+        "SCENE1352_TEXT",
+        "SCENE1371_TEXT"
+      ],
+      "decision": "Keep copcake glossary form, first/second/third/fifth million sequence, conditional retirement tomorrow and remembered half-million remark rather than an agreement."
+    },
+    {
+      "ids": [
+        "SCENE1397_TEXT",
+        "SCENE1399_TEXT",
+        "SCENE1401_TEXT"
+      ],
+      "decision": "Kruchinsky remains gender-neutral. NURSE uses provisional nursing-staff label; semantic and layout review pending."
+    },
+    {
+      "ids": [
+        "SCENE1417_TEXT",
+        "SCENE1430_TEXT",
+        "SCENE1441_TEXT",
+        "SCENE1442_TEXT",
+        "SCENE1443_TEXT"
+      ],
+      "decision": "Keep extension3114, Stett missing for about two weeks rather than confirmed dead, and public Robespierre acknowledgment without an added specific-murder confession."
+    },
+    {
+      "ids": [
+        "SCENE1465_TEXT",
+        "SCENE1471_TEXT",
+        "SCENE1477_TEXT",
+        "SCENE1479_TEXT",
+        "SCENE1485_TEXT",
+        "SCENE1486_TEXT"
+      ],
+      "decision": "Retain coma recovery, proposed future cover story rather than present death, indefinite job tenure and additional money. Unspecified objects remain unspecified."
+    },
+    {
+      "ids": [
+        "SCENE1488_TEXT",
+        "SCENE1489_TEXT",
+        "SCENE1535_TEXT",
+        "SCENE1536_TEXT"
+      ],
+      "decision": "First-branch gift lines are not copied into the next scene. Thirty exact-English S40 pairs reuse only our own authored translations with hash evidence."
+    },
+    {
+      "ids": [
+        "SCENE1545_TEXT",
+        "SCENE1565_TEXT",
+        "SCENE1554_TEXT",
+        "SCENE1559_TEXT"
+      ],
+      "decision": "Repeat hook metaphor across Rogers/Jack exchange. Preserve eighteen-month offer versus lifetime demand; Rogers familiar address and Jack formal address follow prior scenes."
+    },
+    {
+      "ids": [
+        "SCENE1553_TEXT"
+      ],
+      "decision": "Preserve Rogers homophobic slur as character speech and at least twelve bullets; no added author endorsement."
+    },
+    {
+      "ids": [
+        "SCENE1592_TEXT",
+        "SCENE1596_TEXT",
+        "SCENE1598_TEXT",
+        "SCENE1599_TEXT",
+        "SCENE1603_TEXT"
+      ],
+      "decision": "Dossier allegations, Jordan coercion account and quoted death narrative remain Chaffee proposed plan. Most facts true remains his claim, not narrator certification."
+    },
+    {
+      "ids": [
+        "SCENE1610_TEXT",
+        "SCENE1612_TEXT",
+        "SCENE1613_TEXT",
+        "SCENE1619_TEXT"
+      ],
+      "decision": "Retain revolution/evolution distinction, not-yet limitation, emphasized TRIES, and Jack question about who decides readiness."
+    },
+    {
+      "ids": [
+        "SCENE1621_TEXT",
+        "SCENE1636_TEXT",
+        "SCENE1637_TEXT"
+      ],
+      "decision": "Preserve Chaffee future decision and Sally denial/alibi as character statements; do not confirm innocence as a narrator."
+    },
+    {
+      "ids": [
+        "SCENE1642_TEXT",
+        "SCENE1646_TEXT"
+      ],
+      "decision": "Keep Paulsen request for Stett office, comparison to Jack office and explicit broken nose; do not invent Stett death."
+    },
+    {
+      "ids": [
+        "SCENE1658_TEXT",
+        "SCENE1663_TEXT",
+        "SCENE1665_TEXT"
+      ],
+      "decision": "SENDING uses club maitre role, thirty years with profanity and count one through eight. No club-membership denial explanation invented."
+    },
+    {
+      "ids": [
+        "SCENE1666_TEXT",
+        "SCENE1672_TEXT",
+        "SCENE1677_TEXT",
+        "SCENE1681_TEXT"
+      ],
+      "decision": "SINTRO separately binds opening first-person strip-club monologue. Keep press-performance metaphor, sixtieth birthday, manners/hypocrisy distinction and hypothetical obscenity; narrator viewpoint is not objective moral guidance."
+    }
+  ],
+  "openReadings": [
+    {
+      "id": "SCENE0092_TEXT",
+      "issue": "Already finished may refer to requested file or figurative exhaustion; current wording retains a missing object. Final contextual acceptance pending."
+    },
+    {
+      "id": "SCENE0167_TEXT",
+      "issue": "Street straight-odds metaphor preserved as equal chances; intended comparison needs final editorial review."
+    },
+    {
+      "id": "SCENE0386_TEXT",
+      "issue": "Make a date rendered as arranging a meeting in probing-connections exchange; romantic versus general date reading needs final contextual acceptance."
+    },
+    {
+      "id": "SCENE0538_TEXT",
+      "issue": "I did not ask for this retains ambiguous rebuke; final performance/tone review pending."
+    },
+    {
+      "ids": [
+        "SCENE0715_TEXT",
+        "SCENE0716_TEXT"
+      ],
+      "issue": "Refried veal steaks working rendering uses Russian prefix ambiguity; re-fried versus overcooked nuance needs final editorial acceptance."
+    },
+    {
+      "id": "SCENE0571_TEXT",
+      "issue": "Source without my team rendered with Russian komanda ambiguity; staff versus instruction reading remains pending final performance/context check."
+    },
+    {
+      "id": "SCENE0843_TEXT",
+      "issue": "Two heads currently read as two additional people; supervisory rank not added. Final contextual reading pending."
+    },
+    {
+      "id": "SCENE0852_TEXT",
+      "issue": "Ream out the mouth uses a technical boring/enlarging verb with unspecified power tool; final terminology/scene review pending."
+    },
+    {
+      "id": "SCENE0892_TEXT",
+      "issue": "Evening Freeburg and old news column relationship retained as supplied; newspaper versus column title reading needs final editorial acceptance."
+    },
+    {
+      "id": "SCENE1111_TEXT",
+      "issue": "Caesars brand form is a working independent reading; product artwork unchanged."
+    },
+    {
+      "id": "SCENE1202_TEXT",
+      "issue": "Cats Club generic/proper venue reading pending final title acceptance."
+    }
+  ],
+  "externalNameCheck": {
+    "url": "https://lib.ru/INOOLD/GUGO/93god.txt",
+    "use": "Literary primary text for established Lantenak name spelling only; no Russian game localization consulted, no passage copied."
+  },
+  "fullSemanticAcceptance": "pending",
+  "existingRussianGameLocalizationConsulted": false
+}

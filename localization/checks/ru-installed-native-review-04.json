@@ -1,0 +1,69 @@
+{
+  "status": "installed-package-bounded-native-rendering-pass-extra-pixel-fixture-retest-pending",
+  "installedPackageProjection": {
+    "fixture": "/Users/antonkrutov/Desktop/This is police/localization/candidates/ru-installed-package-1b31ca900e66-02",
+    "readbackSha256": "d0e934ca0bd1f48202fc7d825b8c60e46b1b28e4905555a37af1530fa79e12d0",
+    "payloadManifestSha256": "d4feb6e14dd68048e5201888eb11e2a7ff90b6f5febb429cbd5c203aa53e70af",
+    "installedFilesVerified": 146,
+    "allPayloadOutputsEqualReference": true
+  },
+  "frames": [
+    {
+      "path": "localization/candidates/ru-installed-qa-1b31ca900e66-01/raw/ru-01-installed-main-menu.png",
+      "sha256": "5c358385cf1d9c922c2bd9ff382941c616021302147e72a9e2fe5fd16254ffac",
+      "review": "Russian menu labels and version prefix complete, no clipped glyphs",
+      "visualReview": "pass-for-described-boundary",
+      "capture": "Raw unchanged Unity 1440x900 buffer"
+    },
+    {
+      "path": "localization/candidates/ru-installed-qa-1b31ca900e66-01/raw/ru-02-installed-cd-room.png",
+      "sha256": "1614311890bb6c5f67e8ad255f1261f634d9e51c7a9f8c27ba140f53fe57ed9e",
+      "review": "Music-room instruction and Catalog/Map controls legible",
+      "visualReview": "pass-for-described-boundary",
+      "capture": "Raw unchanged Unity 1440x900 buffer"
+    },
+    {
+      "path": "localization/candidates/ru-installed-qa-1b31ca900e66-01/raw/ru-03-installed-cd-cover.png",
+      "sha256": "f234bea64e5725c9b38b1d953a9f745adb3bbc1bee1bb37f891f9fc31fc16766",
+      "review": "Dynamic Russian album title fully visible; original artwork and copyright retained",
+      "visualReview": "pass-for-described-boundary",
+      "capture": "Raw unchanged Unity 1440x900 buffer"
+    },
+    {
+      "path": "localization/candidates/ru-installed-qa-1b31ca900e66-01/raw/ru-04-installed-lcd-glyphs.png",
+      "sha256": "9a702df48db32db794294d49b4909a1891ad28b5e324e558d37f3d3ee7c23e34",
+      "review": "Synthetic Cyrillic glyphs rendered in actual tiny 3D LCD; small native scale limits reading, not a complete playback-state acceptance",
+      "visualReview": "pass-for-described-boundary",
+      "capture": "Raw unchanged Unity 1440x900 buffer"
+    },
+    {
+      "path": "localization/candidates/ru-installed-qa-1b31ca900e66-02/raw/ru-01-installed-pixel-menu.png",
+      "sha256": "ed776dd919519fc95487b75fc3f7d284701855f6e00fec2127ca233993710c5c",
+      "review": "Actual authored Russian pixel-font menu labels legible with spaces; original title artwork and credits retained",
+      "visualReview": "pass-for-described-boundary",
+      "capture": "Raw unchanged Unity 1440x900 buffer"
+    }
+  ],
+  "allOwnerProfilesExact": true,
+  "campaignSaveCreated": false,
+  "allTestGameProcessesStopped": true,
+  "fixtureAttemptAccounting": [
+    {
+      "attempt": 1,
+      "result": "Preflight assertion refused confusing ownership manifest with payload manifest; output run/profile absent; no launch"
+    },
+    {
+      "attempt": 2,
+      "result": "Explicit payload-manifest input added; 146-file inventory and 9 payload outputs verified before cloning; isolated installed-copy launch passed"
+    }
+  ],
+  "pixelSampleAttempt": {
+    "result": "Guard failed before mutation because old test compared already-localized text with English literals",
+    "recipeFix": "Match current authored source-key translations instead; no localization payload changed",
+    "compiledNewBridge": "localization/probes/qa-bridge-current-pixel-20261022-01/evidence.json",
+    "nativeRetest": "pending"
+  },
+  "runtimeBoundary": "Actual installer output cloned after full inventory readback. Disposable copy alone changes QA company/product identity, background setting and one verified InputManager.Update hook. Release payload and installed fixture preserved. Not an uninstrumented normal-profile launch.",
+  "sourceStatusReconciliation": "localization/review/ui-source-role-reconciliation-02.json",
+  "remaining": "Other source/UI caller qualifications and special-scene gates, extra pixel sample retest, safe canonical Git integration"
+}

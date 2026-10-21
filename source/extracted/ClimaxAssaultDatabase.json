@@ -1,0 +1,241 @@
+{
+  "assetPathId": 39260,
+  "data": {
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+      "m_FileID": 16777216,
+      "m_PathID": 14831058944
+    },
+    "m_Name": "ClimaxAssaultDatabase",
+    "Items": [
+      {
+        "Id": "CityHall_1",
+        "Plan": 0,
+        "Slot": 1,
+        "Unit1": 5,
+        "Unit2": 5,
+        "Unit3": 0
+      },
+      {
+        "Id": "CityHall_2",
+        "Plan": 0,
+        "Slot": 2,
+        "Unit1": 0,
+        "Unit2": 0,
+        "Unit3": 0
+      },
+      {
+        "Id": "CityHall_3",
+        "Plan": 0,
+        "Slot": 3,
+        "Unit1": 1,
+        "Unit2": 2,
+        "Unit3": 3
+      },
+      {
+        "Id": "CityHall_4",
+        "Plan": 0,
+        "Slot": 4,
+        "Unit1": 2,
+        "Unit2": 2,
+        "Unit3": 0
+      },
+      {
+        "Id": "CityHall_5",
+        "Plan": 0,
+        "Slot": 5,
+        "Unit1": 0,
+        "Unit2": 0,
+        "Unit3": 0
+      },
+      {
+        "Id": "CityHall_6",
+        "Plan": 0,
+        "Slot": 6,
+        "Unit1": 4,
+        "Unit2": 4,
+        "Unit3": 0
+      },
+      {
+        "Id": "CityHall_7",
+        "Plan": 0,
+        "Slot": 7,
+        "Unit1": 0,
+        "Unit2": 0,
+        "Unit3": 0
+      },
+      {
+        "Id": "CityHall_8",
+        "Plan": 0,
+        "Slot": 8,
+        "Unit1": 4,
+        "Unit2": 0,
+        "Unit3": 0
+      },
+      {
+        "Id": "CityHall_9",
+        "Plan": 0,
+        "Slot": 9,
+        "Unit1": 3,
+        "Unit2": 2,
+        "Unit3": 0
+      },
+      {
+        "Id": "CityHall_10",
+        "Plan": 0,
+        "Slot": 10,
+        "Unit1": 0,
+        "Unit2": 0,
+        "Unit3": 0
+      },
+      {
+        "Id": "CityHall_11",
+        "Plan": 0,
+        "Slot": 11,
+        "Unit1": 0,
+        "Unit2": 0,
+        "Unit3": 0
+      },
+      {
+        "Id": "CityHall_12",
+        "Plan": 0,
+        "Slot": 12,
+        "Unit1": 0,
+        "Unit2": 0,
+        "Unit3": 0
+      },
+      {
+        "Id": "SlaughterHouse_1",
+        "Plan": 1,
+        "Slot": 1,
+        "Unit1": 4,
+        "Unit2": 4,
+        "Unit3": 0
+      },
+      {
+        "Id": "SlaughterHouse_2",
+        "Plan": 1,
+        "Slot": 2,
+        "Unit1": 3,
+        "Unit2": 2,
+        "Unit3": 0
+      },
+      {
+        "Id": "SlaughterHouse_3",
+        "Plan": 1,
+        "Slot": 3,
+        "Unit1": 3,
+        "Unit2": 2,
+        "Unit3": 0
+      },
+      {
+        "Id": "SlaughterHouse_4",
+        "Plan": 1,
+        "Slot": 4,
+        "Unit1": 0,
+        "Unit2": 0,
+        "Unit3": 0
+      },
+      {
+        "Id": "SlaughterHouse_5",
+        "Plan": 1,
+        "Slot": 5,
+        "Unit1": 0,
+        "Unit2": 0,
+        "Unit3": 0
+      },
+      {
+        "Id": "SlaughterHouse_6",
+        "Plan": 1,
+        "Slot": 6,
+        "Unit1": 3,
+        "Unit2": 0,
+        "Unit3": 0
+      },
+      {
+        "Id": "SlaughterHouse_7",
+        "Plan": 1,
+        "Slot": 7,
+        "Unit1": 2,
+        "Unit2": 0,
+        "Unit3": 0
+      },
+      {
+        "Id": "SlaughterHouse_8",
+        "Plan": 1,
+        "Slot": 8,
+        "Unit1": 0,
+        "Unit2": 0,
+        "Unit3": 0
+      },
+      {
+        "Id": "SlaughterHouse_9",
+        "Plan": 1,
+        "Slot": 9,
+        "Unit1": 0,
+        "Unit2": 0,
+        "Unit3": 0
+      },
+      {
+        "Id": "SlaughterHouse_10",
+        "Plan": 1,
+        "Slot": 10,
+        "Unit1": 1,
+        "Unit2": 2,
+        "Unit3": 2
+      },
+      {
+        "Id": "SlaughterHouse_11",
+        "Plan": 1,
+        "Slot": 11,
+        "Unit1": 0,
+        "Unit2": 0,
+        "Unit3": 0
+      },
+      {
+        "Id": "SlaughterHouse_12",
+        "Plan": 1,
+        "Slot": 12,
+        "Unit1": 0,
+        "Unit2": 0,
+        "Unit3": 0
+      },
+      {
+        "Id": "SlaughterHouse_A",
+        "Plan": 1,
+        "Slot": 13,
+        "Unit1": 0,
+        "Unit2": 0,
+        "Unit3": 0
+      },
+      {
+        "Id": "SlaughterHouse_B",
+        "Plan": 1,
+        "Slot": 14,
+        "Unit1": 0,
+        "Unit2": 0,
+        "Unit3": 0
+      },
+      {
+        "Id": "SlaughterHouse_C",
+        "Plan": 1,
+        "Slot": 15,
+        "Unit1": 6,
+        "Unit2": 0,
+        "Unit3": 0
+      },
+      {
+        "Id": "SlaughterHouse_D",
+        "Plan": 1,
+        "Slot": 16,
+        "Unit1": 0,
+        "Unit2": 0,
+        "Unit3": 0
+      }
+    ]
+  }
+}

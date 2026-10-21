@@ -1,0 +1,335 @@
+{
+  "target": "body:ReasonsToFireExtensions",
+  "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "matches": [
+    {
+      "type": "ReasonsToFireExtensions",
+      "method": "System.Boolean ReasonsToFireExtensions::IsTrueFor(ReasonsToFire,Employee)",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 2,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 3,
+          "op": "switch",
+          "operand": "IL_001d,IL_0024,IL_003c,IL_0046"
+        },
+        {
+          "offset": 24,
+          "op": "br",
+          "operand": "IL_0053: ldstr \u0022Invalid reason: \u0022"
+        },
+        {
+          "offset": 29,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 30,
+          "op": "callvirt",
+          "operand": "System.Boolean Employee::get_IsAbsentWitoutProperReason()"
+        },
+        {
+          "offset": 35,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 36,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 37,
+          "op": "callvirt",
+          "operand": "System.Boolean Employee::get_IsDrunk()"
+        },
+        {
+          "offset": 42,
+          "op": "brfalse",
+          "operand": "IL_003a: ldc.i4.0"
+        },
+        {
+          "offset": 47,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 48,
+          "op": "callvirt",
+          "operand": "System.Boolean Employee::get_GotDrunkOnSideQuest()"
+        },
+        {
+          "offset": 53,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 54,
+          "op": "ceq",
+          "operand": null
+        },
+        {
+          "offset": 56,
+          "op": "br.s",
+          "operand": "IL_003b: ret"
+        },
+        {
+          "offset": 58,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 59,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 60,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 61,
+          "op": "callvirt",
+          "operand": "AgeGroups Employee::get_Age()"
+        },
+        {
+          "offset": 66,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 67,
+          "op": "ceq",
+          "operand": null
+        },
+        {
+          "offset": 69,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 70,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 71,
+          "op": "callvirt",
+          "operand": "System.Int32 Employee::get_FailedAssignmentsInARow()"
+        },
+        {
+          "offset": 76,
+          "op": "ldc.i4.3",
+          "operand": null
+        },
+        {
+          "offset": 77,
+          "op": "clt",
+          "operand": null
+        },
+        {
+          "offset": 79,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 80,
+          "op": "ceq",
+          "operand": null
+        },
+        {
+          "offset": 82,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 83,
+          "op": "ldstr",
+          "operand": "Invalid reason: "
+        },
+        {
+          "offset": 88,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 89,
+          "op": "box",
+          "operand": "ReasonsToFire"
+        },
+        {
+          "offset": 94,
+          "op": "call",
+          "operand": "System.String System.String::Concat(System.Object,System.Object)"
+        },
+        {
+          "offset": 99,
+          "op": "newobj",
+          "operand": "System.Void System.ApplicationException::.ctor(System.String)"
+        },
+        {
+          "offset": 104,
+          "op": "throw",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "ReasonsToFireExtensions",
+      "method": "System.String ReasonsToFireExtensions::GetText(ReasonsToFire,Employee)",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 2,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 3,
+          "op": "switch",
+          "operand": "IL_001d,IL_0028,IL_0033,IL_003e"
+        },
+        {
+          "offset": 24,
+          "op": "br",
+          "operand": "IL_0059: ldstr \u0022Invalid reason: \u0022"
+        },
+        {
+          "offset": 29,
+          "op": "ldstr",
+          "operand": "ReasonDidntComeToWork"
+        },
+        {
+          "offset": 34,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 39,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 40,
+          "op": "ldstr",
+          "operand": "ReasonCameToWorkDrunk"
+        },
+        {
+          "offset": 45,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 50,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 51,
+          "op": "ldstr",
+          "operand": "ReasonTooOld"
+        },
+        {
+          "offset": 56,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 61,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 62,
+          "op": "ldstr",
+          "operand": "ReasonFailed3Assignments"
+        },
+        {
+          "offset": 67,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 72,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 73,
+          "op": "callvirt",
+          "operand": "System.Int32 Employee::get_FailedAssignmentsInARow()"
+        },
+        {
+          "offset": 78,
+          "op": "box",
+          "operand": "System.Int32"
+        },
+        {
+          "offset": 83,
+          "op": "call",
+          "operand": "System.String System.String::Format(System.String,System.Object)"
+        },
+        {
+          "offset": 88,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 89,
+          "op": "ldstr",
+          "operand": "Invalid reason: "
+        },
+        {
+          "offset": 94,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 95,
+          "op": "box",
+          "operand": "ReasonsToFire"
+        },
+        {
+          "offset": 100,
+          "op": "call",
+          "operand": "System.String System.String::Concat(System.Object,System.Object)"
+        },
+        {
+          "offset": 105,
+          "op": "newobj",
+          "operand": "System.Void System.ApplicationException::.ctor(System.String)"
+        },
+        {
+          "offset": 110,
+          "op": "throw",
+          "operand": null
+        }
+      ]
+    }
+  ]
+}

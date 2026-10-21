@@ -1,0 +1,329 @@
+{
+  "assetPathId": 39268,
+  "data": {
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+      "m_FileID": 16777216,
+      "m_PathID": 15653142528
+    },
+    "m_Name": "GangInterrogationDatabase",
+    "Items": [
+      {
+        "Id": "INTERQ0001",
+        "GangId": "GANG0002",
+        "PackIndex": 1,
+        "IsRight": 1
+      },
+      {
+        "Id": "INTERQ0002",
+        "GangId": "GANG0002",
+        "PackIndex": 1,
+        "IsRight": 1
+      },
+      {
+        "Id": "INTERQ0003",
+        "GangId": "GANG0002",
+        "PackIndex": 1,
+        "IsRight": 0
+      },
+      {
+        "Id": "INTERQ0004",
+        "GangId": "GANG0002",
+        "PackIndex": 2,
+        "IsRight": 1
+      },
+      {
+        "Id": "INTERQ0005",
+        "GangId": "GANG0002",
+        "PackIndex": 2,
+        "IsRight": 0
+      },
+      {
+        "Id": "INTERQ0006",
+        "GangId": "GANG0002",
+        "PackIndex": 2,
+        "IsRight": 0
+      },
+      {
+        "Id": "INTERQ0007",
+        "GangId": "GANG0002",
+        "PackIndex": 3,
+        "IsRight": 0
+      },
+      {
+        "Id": "INTERQ0008",
+        "GangId": "GANG0002",
+        "PackIndex": 3,
+        "IsRight": 1
+      },
+      {
+        "Id": "INTERQ0009",
+        "GangId": "GANG0002",
+        "PackIndex": 3,
+        "IsRight": 0
+      },
+      {
+        "Id": "INTERQ0010",
+        "GangId": "GANG0002",
+        "PackIndex": 3,
+        "IsRight": 0
+      },
+      {
+        "Id": "INTERQ0011",
+        "GangId": "GANG0003",
+        "PackIndex": 1,
+        "IsRight": 0
+      },
+      {
+        "Id": "INTERQ0012",
+        "GangId": "GANG0003",
+        "PackIndex": 1,
+        "IsRight": 1
+      },
+      {
+        "Id": "INTERQ0013",
+        "GangId": "GANG0003",
+        "PackIndex": 1,
+        "IsRight": 0
+      },
+      {
+        "Id": "INTERQ0014",
+        "GangId": "GANG0003",
+        "PackIndex": 2,
+        "IsRight": 0
+      },
+      {
+        "Id": "INTERQ0015",
+        "GangId": "GANG0003",
+        "PackIndex": 2,
+        "IsRight": 0
+      },
+      {
+        "Id": "INTERQ0016",
+        "GangId": "GANG0003",
+        "PackIndex": 2,
+        "IsRight": 1
+      },
+      {
+        "Id": "INTERQ0017",
+        "GangId": "GANG0003",
+        "PackIndex": 3,
+        "IsRight": 1
+      },
+      {
+        "Id": "INTERQ0018",
+        "GangId": "GANG0003",
+        "PackIndex": 3,
+        "IsRight": 0
+      },
+      {
+        "Id": "INTERQ0019",
+        "GangId": "GANG0003",
+        "PackIndex": 3,
+        "IsRight": 0
+      },
+      {
+        "Id": "INTERQ0020",
+        "GangId": "GANG0004",
+        "PackIndex": 1,
+        "IsRight": 1
+      },
+      {
+        "Id": "INTERQ0021",
+        "GangId": "GANG0004",
+        "PackIndex": 1,
+        "IsRight": 1
+      },
+      {
+        "Id": "INTERQ0022",
+        "GangId": "GANG0004",
+        "PackIndex": 1,
+        "IsRight": 0
+      },
+      {
+        "Id": "INTERQ0023",
+        "GangId": "GANG0004",
+        "PackIndex": 2,
+        "IsRight": 0
+      },
+      {
+        "Id": "INTERQ0024",
+        "GangId": "GANG0004",
+        "PackIndex": 2,
+        "IsRight": 1
+      },
+      {
+        "Id": "INTERQ0025",
+        "GangId": "GANG0004",
+        "PackIndex": 2,
+        "IsRight": 0
+      },
+      {
+        "Id": "INTERQ0026",
+        "GangId": "GANG0004",
+        "PackIndex": 3,
+        "IsRight": 1
+      },
+      {
+        "Id": "INTERQ0027",
+        "GangId": "GANG0004",
+        "PackIndex": 3,
+        "IsRight": 0
+      },
+      {
+        "Id": "INTERQ0028",
+        "GangId": "GANG0004",
+        "PackIndex": 3,
+        "IsRight": 0
+      },
+      {
+        "Id": "INTERQ0029",
+        "GangId": "GANG0004",
+        "PackIndex": 4,
+        "IsRight": 0
+      },
+      {
+        "Id": "INTERQ0030",
+        "GangId": "GANG0004",
+        "PackIndex": 4,
+        "IsRight": 1
+      },
+      {
+        "Id": "INTERQ0031",
+        "GangId": "GANG0004",
+        "PackIndex": 4,
+        "IsRight": 0
+      },
+      {
+        "Id": "INTERQ0032",
+        "GangId": "GANG0006",
+        "PackIndex": 1,
+        "IsRight": 1
+      },
+      {
+        "Id": "INTERQ0033",
+        "GangId": "GANG0006",
+        "PackIndex": 1,
+        "IsRight": 0
+      },
+      {
+        "Id": "INTERQ0034",
+        "GangId": "GANG0006",
+        "PackIndex": 1,
+        "IsRight": 0
+      },
+      {
+        "Id": "INTERQ0035",
+        "GangId": "GANG0006",
+        "PackIndex": 2,
+        "IsRight": 1
+      },
+      {
+        "Id": "INTERQ0036",
+        "GangId": "GANG0006",
+        "PackIndex": 2,
+        "IsRight": 0
+      },
+      {
+        "Id": "INTERQ0037",
+        "GangId": "GANG0006",
+        "PackIndex": 2,
+        "IsRight": 0
+      },
+      {
+        "Id": "INTERQ0038",
+        "GangId": "GANG0006",
+        "PackIndex": 3,
+        "IsRight": 0
+      },
+      {
+        "Id": "INTERQ0039",
+        "GangId": "GANG0006",
+        "PackIndex": 3,
+        "IsRight": 0
+      },
+      {
+        "Id": "INTERQ0040",
+        "GangId": "GANG0006",
+        "PackIndex": 3,
+        "IsRight": 1
+      },
+      {
+        "Id": "INTERQ0041",
+        "GangId": "GANG0005",
+        "PackIndex": 1,
+        "IsRight": 1
+      },
+      {
+        "Id": "INTERQ0042",
+        "GangId": "GANG0005",
+        "PackIndex": 1,
+        "IsRight": 0
+      },
+      {
+        "Id": "INTERQ0043",
+        "GangId": "GANG0005",
+        "PackIndex": 1,
+        "IsRight": 0
+      },
+      {
+        "Id": "INTERQ0044",
+        "GangId": "GANG0005",
+        "PackIndex": 2,
+        "IsRight": 0
+      },
+      {
+        "Id": "INTERQ0045",
+        "GangId": "GANG0005",
+        "PackIndex": 2,
+        "IsRight": 0
+      },
+      {
+        "Id": "INTERQ0046",
+        "GangId": "GANG0005",
+        "PackIndex": 2,
+        "IsRight": 1
+      },
+      {
+        "Id": "INTERQ0047",
+        "GangId": "GANG0005",
+        "PackIndex": 3,
+        "IsRight": 0
+      },
+      {
+        "Id": "INTERQ0048",
+        "GangId": "GANG0005",
+        "PackIndex": 3,
+        "IsRight": 0
+      },
+      {
+        "Id": "INTERQ0049",
+        "GangId": "GANG0005",
+        "PackIndex": 3,
+        "IsRight": 1
+      },
+      {
+        "Id": "INTERQ0050",
+        "GangId": "GANG0005",
+        "PackIndex": 4,
+        "IsRight": 0
+      },
+      {
+        "Id": "INTERQ0051",
+        "GangId": "GANG0005",
+        "PackIndex": 4,
+        "IsRight": 1
+      },
+      {
+        "Id": "INTERQ0052",
+        "GangId": "GANG0005",
+        "PackIndex": 4,
+        "IsRight": 1
+      }
+    ]
+  }
+}

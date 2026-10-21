@@ -1,0 +1,26 @@
+fixture=LoadErrorMessageCorrupt
+MessageText=Файл сохранения повреждён. active=True enabled=True color=RGBA(1,000, 1,000, 1,000, 1,000) canvasAlpha=1 characters=26 font=Roboto-Black SDF VN Revival
+rendererCull=False meshVertices=100
+corners=(-4,2, -0,5, 0,0);(4,2, 0,5, 0,0) rect=(x:-500,00, y:-65,50, width:1000,00, height:131,00)
+parent=Message active=True position=(0,0, 0,0, 0,0) scale=(0,0, 0,0, 0,0) rect=(x:-500,00, y:-65,50, width:1000,00, height:131,00) groupAlpha=none
+parent=Content active=True position=(0,0, 0,0, 0,0) scale=(0,0, 0,0, 0,0) rect=(x:-960,00, y:-600,00, width:1920,00, height:1200,00) groupAlpha=none
+parent=FullScreenMessage active=True position=(0,0, 0,0, 0,0) scale=(0,0, 0,0, 0,0) rect=(x:-960,00, y:-600,00, width:1920,00, height:1200,00) groupAlpha=1
+parent=ScreenFade active=True position=(0,0, 0,0, 0,0) scale=(0,0, 0,0, 0,0) rect=(x:-960,00, y:-600,00, width:1920,00, height:1200,00) groupAlpha=1
+Option1Text=Повторить active=True enabled=True color=RGBA(1,000, 1,000, 1,000, 1,000) canvasAlpha=1 characters=9 font=Roboto-Bold SDF VN Revival
+rendererCull=False meshVertices=40
+corners=(-3,4, -2,7, 0,0);(0,0, -2,3, 0,0) rect=(x:-200,00, y:-25,00, width:400,00, height:50,00)
+parent=TextBig active=True position=(-1,7, -2,5, 0,0) scale=(0,0, 0,0, 0,0) rect=(x:-200,00, y:-25,00, width:400,00, height:50,00) groupAlpha=none
+parent=Option1 active=True position=(-1,7, -2,5, 0,0) scale=(0,0, 0,0, 0,0) rect=(x:-200,00, y:-25,00, width:400,00, height:50,00) groupAlpha=none
+parent=Options active=True position=(0,0, -2,5, 0,0) scale=(0,0, 0,0, 0,0) rect=(x:-405,00, y:-25,00, width:810,00, height:50,00) groupAlpha=none
+parent=Content active=True position=(0,0, 0,0, 0,0) scale=(0,0, 0,0, 0,0) rect=(x:-960,00, y:-600,00, width:1920,00, height:1200,00) groupAlpha=none
+parent=FullScreenMessage active=True position=(0,0, 0,0, 0,0) scale=(0,0, 0,0, 0,0) rect=(x:-960,00, y:-600,00, width:1920,00, height:1200,00) groupAlpha=1
+parent=ScreenFade active=True position=(0,0, 0,0, 0,0) scale=(0,0, 0,0, 0,0) rect=(x:-960,00, y:-600,00, width:1920,00, height:1200,00) groupAlpha=1
+Option2Text=ПРОДОЛЖИТЬ active=True enabled=True color=RGBA(1,000, 1,000, 1,000, 1,000) canvasAlpha=1 characters=10 font=Roboto-Bold SDF VN Revival
+rendererCull=False meshVertices=44
+corners=(0,0, -2,7, 0,0);(3,4, -2,3, 0,0) rect=(x:-200,00, y:-25,00, width:400,00, height:50,00)
+parent=TextBig active=True position=(1,7, -2,5, 0,0) scale=(0,0, 0,0, 0,0) rect=(x:-200,00, y:-25,00, width:400,00, height:50,00) groupAlpha=none
+parent=Option2 active=True position=(1,7, -2,5, 0,0) scale=(0,0, 0,0, 0,0) rect=(x:-200,00, y:-25,00, width:400,00, height:50,00) groupAlpha=none
+parent=Options active=True position=(0,0, -2,5, 0,0) scale=(0,0, 0,0, 0,0) rect=(x:-405,00, y:-25,00, width:810,00, height:50,00) groupAlpha=none
+parent=Content active=True position=(0,0, 0,0, 0,0) scale=(0,0, 0,0, 0,0) rect=(x:-960,00, y:-600,00, width:1920,00, height:1200,00) groupAlpha=none
+parent=FullScreenMessage active=True position=(0,0, 0,0, 0,0) scale=(0,0, 0,0, 0,0) rect=(x:-960,00, y:-600,00, width:1920,00, height:1200,00) groupAlpha=1
+parent=ScreenFade active=True position=(0,0, 0,0, 0,0) scale=(0,0, 0,0, 0,0) rect=(x:-960,00, y:-600,00, width:1920,00, height:1200,00) groupAlpha=1

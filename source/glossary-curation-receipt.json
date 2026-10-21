@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "inputRawSha256": "dd9ce566897b1aa0a44f75074cfcdee81955c7e047d1bc5f00bb60be5176b17f",
+  "inputEntries": 881,
+  "glossaryEntries": 80,
+  "importantCharacters": 24,
+  "referenceEntries": 801,
+  "contentPreserved": true,
+  "originalOrderPreserved": true,
+  "selectionRawSha256": "983fef4e96bbf8237d2d544403c1db451b44b8b1989441bf9a1ae2587934d090",
+  "publication": "not-requested-not-run",
+  "editorialAcceptance": "Selection/partition only; not a declaration of two complete factual/editorial layers.",
+  "writeBoundary": "Each file is replaced atomically; the group is not a transaction. The immutable full input snapshot is retained for recovery."
+}

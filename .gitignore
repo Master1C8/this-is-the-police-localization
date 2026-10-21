@@ -1,0 +1,24 @@
+# Local toolchains and build output
+.tooling/
+.venv-localization/
+__pycache__/
+*.pyc
+**/bin/
+**/obj/
+.DS_Store
+
+# Extracted game data and generated runtime fixtures stay local.
+*.app/
+localization/candidates/
+localization/probes/
+localization/attempts/
+localization/assets/
+
+# Concurrent work outside the Russian delivery scope.
+localization/multilingual/
+localization/multilingual-prepare-failed-20261021/
+source/locales/
+tasks/
+
+# Historical build archives; final delivery archives are explicitly tracked.
+dist/*

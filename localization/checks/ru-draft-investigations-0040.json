@@ -1,0 +1,23 @@
+{
+  "status": "passed-structure-not-semantic-acceptance",
+  "family": "INVEST0001..INVEST0040",
+  "sourceOccurrences": 840,
+  "nonemptyAuthoredOccurrences": 632,
+  "exactEmptyFieldsPreserved": 208,
+  "missingOrNullTargets": [],
+  "newExactSurfaceControls": {
+    "INVEST0040_DESC": [
+      "32",
+      "59"
+    ],
+    "INVEST0040_CLUE3": [
+      "C4"
+    ],
+    "INVEST0024_CLUE1": [
+      "6"
+    ]
+  },
+  "openingAndClosingHourNumeralsChecked": true,
+  "draftSha256": "d2845304cf1a98abc90b87a07232abc9c8bc575cd51259ee47b9f3044f5ead55",
+  "limits": "Coverage, exact source binding and named surface controls only. Does not establish complete semantic correctness, image/clue alignment, independent review or actual-game acceptance."
+}

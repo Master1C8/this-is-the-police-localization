@@ -1,0 +1,6512 @@
+{
+  "assetPathId": 39262,
+  "data": {
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+      "m_FileID": 16777216,
+      "m_PathID": 12297699328
+    },
+    "m_Name": "CreditsDatabase",
+    "Items": [
+      {
+        "Id": "CREDITS0001",
+        "Format": 1,
+        "Text": "Cast"
+      },
+      {
+        "Id": "CREDITS0002",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0003",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0004",
+        "Format": 1,
+        "Text": "Jack Boyd"
+      },
+      {
+        "Id": "CREDITS0005",
+        "Format": 0,
+        "Text": "Jon St John"
+      },
+      {
+        "Id": "CREDITS0006",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0007",
+        "Format": 1,
+        "Text": "Lana Berman"
+      },
+      {
+        "Id": "CREDITS0008",
+        "Format": 0,
+        "Text": "Michele Benzin"
+      },
+      {
+        "Id": "CREDITS0009",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0010",
+        "Format": 1,
+        "Text": "Stewart Rogers"
+      },
+      {
+        "Id": "CREDITS0011",
+        "Format": 0,
+        "Text": "Brian Mysliwy"
+      },
+      {
+        "Id": "CREDITS0012",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0013",
+        "Format": 1,
+        "Text": "Eugene Chaffee"
+      },
+      {
+        "Id": "CREDITS0014",
+        "Format": 0,
+        "Text": "Dustin Hummel"
+      },
+      {
+        "Id": "CREDITS0015",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0016",
+        "Format": 1,
+        "Text": "Sally Markham"
+      },
+      {
+        "Id": "CREDITS0017",
+        "Format": 0,
+        "Text": "Toni Silveri"
+      },
+      {
+        "Id": "CREDITS0018",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0019",
+        "Format": 1,
+        "Text": "Martin Stett"
+      },
+      {
+        "Id": "CREDITS0020",
+        "Format": 0,
+        "Text": "Chris Brandjes"
+      },
+      {
+        "Id": "CREDITS0021",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0022",
+        "Format": 1,
+        "Text": "Kevin Paulsen"
+      },
+      {
+        "Id": "CREDITS0023",
+        "Format": 0,
+        "Text": "John J Dick"
+      },
+      {
+        "Id": "CREDITS0024",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0025",
+        "Format": 1,
+        "Text": "Troy Starr"
+      },
+      {
+        "Id": "CREDITS0026",
+        "Format": 0,
+        "Text": "Kevin Iuzzini"
+      },
+      {
+        "Id": "CREDITS0027",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0028",
+        "Format": 1,
+        "Text": "Frances Kendrick"
+      },
+      {
+        "Id": "CREDITS0029",
+        "Format": 0,
+        "Text": "Kevin Iuzzini"
+      },
+      {
+        "Id": "CREDITS0030",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0031",
+        "Format": 1,
+        "Text": "Ethan Palmer"
+      },
+      {
+        "Id": "CREDITS0032",
+        "Format": 0,
+        "Text": "Norman Daniels"
+      },
+      {
+        "Id": "CREDITS0033",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0034",
+        "Format": 1,
+        "Text": "Emma Weinstein"
+      },
+      {
+        "Id": "CREDITS0035",
+        "Format": 0,
+        "Text": "Margo Davis"
+      },
+      {
+        "Id": "CREDITS0036",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0037",
+        "Format": 1,
+        "Text": "Christopher Sand"
+      },
+      {
+        "Id": "CREDITS0038",
+        "Format": 0,
+        "Text": "Saul Elkin"
+      },
+      {
+        "Id": "CREDITS0039",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0040",
+        "Format": 1,
+        "Text": "Vicus Varga"
+      },
+      {
+        "Id": "CREDITS0041",
+        "Format": 0,
+        "Text": "Tom Makar"
+      },
+      {
+        "Id": "CREDITS0042",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0043",
+        "Format": 1,
+        "Text": "Mr. Fry"
+      },
+      {
+        "Id": "CREDITS0044",
+        "Format": 0,
+        "Text": "Phil Knoerzer"
+      },
+      {
+        "Id": "CREDITS0045",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0046",
+        "Format": 1,
+        "Text": "Laura Markham Boyd"
+      },
+      {
+        "Id": "CREDITS0047",
+        "Format": 0,
+        "Text": "Lisa Vitrano"
+      },
+      {
+        "Id": "CREDITS0048",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0049",
+        "Format": 1,
+        "Text": "Additional Voices"
+      },
+      {
+        "Id": "CREDITS0050",
+        "Format": 0,
+        "Text": "Jennifer Hirliman"
+      },
+      {
+        "Id": "CREDITS0051",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0052",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0053",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0054",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0055",
+        "Format": 1,
+        "Text": "This Is the Police developed by"
+      },
+      {
+        "Id": "CREDITS0056",
+        "Format": 1,
+        "Text": "Weappy"
+      },
+      {
+        "Id": "CREDITS0057",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0058",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0059",
+        "Format": 1,
+        "Text": "Written and Directed by"
+      },
+      {
+        "Id": "CREDITS0060",
+        "Format": 0,
+        "Text": "Ilya Yanovich"
+      },
+      {
+        "Id": "CREDITS0061",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0062",
+        "Format": 1,
+        "Text": "Produced by"
+      },
+      {
+        "Id": "CREDITS0063",
+        "Format": 0,
+        "Text": "Vitaly Simonov"
+      },
+      {
+        "Id": "CREDITS0064",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0065",
+        "Format": 1,
+        "Text": "Designed by"
+      },
+      {
+        "Id": "CREDITS0066",
+        "Format": 0,
+        "Text": "Ilya Yanovich"
+      },
+      {
+        "Id": "CREDITS0067",
+        "Format": 0,
+        "Text": "Maksim Burak"
+      },
+      {
+        "Id": "CREDITS0068",
+        "Format": 0,
+        "Text": "Ivan Kyslyi"
+      },
+      {
+        "Id": "CREDITS0069",
+        "Format": 0,
+        "Text": "Vitaly Simonov"
+      },
+      {
+        "Id": "CREDITS0070",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0071",
+        "Format": 1,
+        "Text": "Programmer"
+      },
+      {
+        "Id": "CREDITS0072",
+        "Format": 0,
+        "Text": "Mahdi Jeddi"
+      },
+      {
+        "Id": "CREDITS0073",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0074",
+        "Format": 1,
+        "Text": "Art Director"
+      },
+      {
+        "Id": "CREDITS0075",
+        "Format": 0,
+        "Text": "Sergey Kolokolnikov"
+      },
+      {
+        "Id": "CREDITS0076",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0077",
+        "Format": 1,
+        "Text": "Lead Mission Designer"
+      },
+      {
+        "Id": "CREDITS0078",
+        "Format": 0,
+        "Text": "Maksim Burak"
+      },
+      {
+        "Id": "CREDITS0079",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0080",
+        "Format": 1,
+        "Text": "Artists"
+      },
+      {
+        "Id": "CREDITS0081",
+        "Format": 0,
+        "Text": "Andrei Bahdanovich"
+      },
+      {
+        "Id": "CREDITS0082",
+        "Format": 0,
+        "Text": "Maria Peschanskaya"
+      },
+      {
+        "Id": "CREDITS0083",
+        "Format": 0,
+        "Text": "Snejana Pritchina"
+      },
+      {
+        "Id": "CREDITS0084",
+        "Format": 0,
+        "Text": "Dasha Boorza"
+      },
+      {
+        "Id": "CREDITS0085",
+        "Format": 0,
+        "Text": "Anastasia Ponomareva"
+      },
+      {
+        "Id": "CREDITS0086",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0087",
+        "Format": 1,
+        "Text": "Mission Designers"
+      },
+      {
+        "Id": "CREDITS0088",
+        "Format": 0,
+        "Text": "Ivan Kyslyi"
+      },
+      {
+        "Id": "CREDITS0089",
+        "Format": 0,
+        "Text": "Illia Lahunou"
+      },
+      {
+        "Id": "CREDITS0090",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0091",
+        "Format": 1,
+        "Text": "Co-Written by"
+      },
+      {
+        "Id": "CREDITS0092",
+        "Format": 0,
+        "Text": "Ivan Kyslyi"
+      },
+      {
+        "Id": "CREDITS0093",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0094",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0095",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0096",
+        "Format": 1,
+        "Text": "This Is the Police's soundtrack curated by"
+      },
+      {
+        "Id": "CREDITS0097",
+        "Format": 1,
+        "Text": "The Otherworld Agency"
+      },
+      {
+        "Id": "CREDITS0098",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0099",
+        "Format": 1,
+        "Text": "Music supervisor"
+      },
+      {
+        "Id": "CREDITS0100",
+        "Format": 0,
+        "Text": "Fabian Malabello"
+      },
+      {
+        "Id": "CREDITS0101",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0102",
+        "Format": 1,
+        "Text": "Production assistant"
+      },
+      {
+        "Id": "CREDITS0103",
+        "Format": 0,
+        "Text": "Chris O'Neill"
+      },
+      {
+        "Id": "CREDITS0104",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0105",
+        "Format": 1,
+        "Text": "Original soundtrack"
+      },
+      {
+        "Id": "CREDITS0106",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0107",
+        "Format": 1,
+        "Text": "Composer"
+      },
+      {
+        "Id": "CREDITS0108",
+        "Format": 0,
+        "Text": "Ben Matthews"
+      },
+      {
+        "Id": "CREDITS0109",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0110",
+        "Format": 1,
+        "Text": "Musicians"
+      },
+      {
+        "Id": "CREDITS0111",
+        "Format": 0,
+        "Text": "Piano: Ben Matthews"
+      },
+      {
+        "Id": "CREDITS0112",
+        "Format": 0,
+        "Text": "Singer: Holli Scott"
+      },
+      {
+        "Id": "CREDITS0113",
+        "Format": 0,
+        "Text": "Double Bass: Zac Grafton"
+      },
+      {
+        "Id": "CREDITS0114",
+        "Format": 0,
+        "Text": "Saxophone: Sean Little"
+      },
+      {
+        "Id": "CREDITS0115",
+        "Format": 0,
+        "Text": "Trumpet and Flugelhorn: Matthew McGlynn"
+      },
+      {
+        "Id": "CREDITS0116",
+        "Format": 0,
+        "Text": "Trombone: Blake Phillips"
+      },
+      {
+        "Id": "CREDITS0117",
+        "Format": 0,
+        "Text": "Drums: Bronton Ainsworth"
+      },
+      {
+        "Id": "CREDITS0118",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0119",
+        "Format": 1,
+        "Text": "Songs"
+      },
+      {
+        "Id": "CREDITS0120",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0121",
+        "Format": 0,
+        "Text": "'Back In Business'"
+      },
+      {
+        "Id": "CREDITS0122",
+        "Format": 0,
+        "Text": "Composer: Ben Matthews"
+      },
+      {
+        "Id": "CREDITS0123",
+        "Format": 0,
+        "Text": "Performers: Ben Matthews, Bronton Ainsworth, Matthew McGlynn, Sean Little, Zac Grafton"
+      },
+      {
+        "Id": "CREDITS0124",
+        "Format": 0,
+        "Text": "-"
+      },
+      {
+        "Id": "CREDITS0125",
+        "Format": 0,
+        "Text": "'Dirt Cheap'"
+      },
+      {
+        "Id": "CREDITS0126",
+        "Format": 0,
+        "Text": "Composer: Ben Matthews"
+      },
+      {
+        "Id": "CREDITS0127",
+        "Format": 0,
+        "Text": "Performers: Ben Matthews, Bronton Ainsworth, Matthew McGlynn, Sean Little, Zac Grafton"
+      },
+      {
+        "Id": "CREDITS0128",
+        "Format": 0,
+        "Text": "-"
+      },
+      {
+        "Id": "CREDITS0129",
+        "Format": 0,
+        "Text": "'Hush Money'"
+      },
+      {
+        "Id": "CREDITS0130",
+        "Format": 0,
+        "Text": "Composer: Ben Matthews"
+      },
+      {
+        "Id": "CREDITS0131",
+        "Format": 0,
+        "Text": "Performers: Ben Matthews, Blake Phillips, Bronton Ainsworth, Matthew McGlynn, Sean Little, Zac Grafton"
+      },
+      {
+        "Id": "CREDITS0132",
+        "Format": 0,
+        "Text": "-"
+      },
+      {
+        "Id": "CREDITS0133",
+        "Format": 0,
+        "Text": "'No Good'"
+      },
+      {
+        "Id": "CREDITS0134",
+        "Format": 0,
+        "Text": "Composers: Ben Matthews, Holli Scott"
+      },
+      {
+        "Id": "CREDITS0135",
+        "Format": 0,
+        "Text": "Performers: Ben Matthews, Blake Phillips, Bronton Ainsworth, Holli Scott, Matthew McGlynn, Sean Little, Zac Grafton,"
+      },
+      {
+        "Id": "CREDITS0136",
+        "Format": 0,
+        "Text": "-"
+      },
+      {
+        "Id": "CREDITS0137",
+        "Format": 0,
+        "Text": "'Stella's Smile'"
+      },
+      {
+        "Id": "CREDITS0138",
+        "Format": 0,
+        "Text": "Composer: Ben Matthews"
+      },
+      {
+        "Id": "CREDITS0139",
+        "Format": 0,
+        "Text": "Performers: Ben Matthews, Bronton Ainsworth, Matthew McGlynn, Sean Little, Zac Grafton"
+      },
+      {
+        "Id": "CREDITS0140",
+        "Format": 0,
+        "Text": "-"
+      },
+      {
+        "Id": "CREDITS0141",
+        "Format": 0,
+        "Text": "'Store-Bought Amnesty'"
+      },
+      {
+        "Id": "CREDITS0142",
+        "Format": 0,
+        "Text": "Composer: Ben Matthews"
+      },
+      {
+        "Id": "CREDITS0143",
+        "Format": 0,
+        "Text": "Performers: Ben Matthews, Bronton Ainsworth, Matthew McGlynn, Sean Little, Zac Grafton"
+      },
+      {
+        "Id": "CREDITS0144",
+        "Format": 0,
+        "Text": "-"
+      },
+      {
+        "Id": "CREDITS0145",
+        "Format": 0,
+        "Text": "'Take A Walk'"
+      },
+      {
+        "Id": "CREDITS0146",
+        "Format": 0,
+        "Text": "Composer: Ben Matthews"
+      },
+      {
+        "Id": "CREDITS0147",
+        "Format": 0,
+        "Text": "Performers: Ben Matthews, Bronton Ainsworth, Sean Little, Zac Grafton"
+      },
+      {
+        "Id": "CREDITS0148",
+        "Format": 0,
+        "Text": "-"
+      },
+      {
+        "Id": "CREDITS0149",
+        "Format": 0,
+        "Text": "'This Is The Police (Act 1 Theme)'"
+      },
+      {
+        "Id": "CREDITS0150",
+        "Format": 0,
+        "Text": "Composer: Ben Matthews"
+      },
+      {
+        "Id": "CREDITS0151",
+        "Format": 0,
+        "Text": "Performers: Ben Matthews"
+      },
+      {
+        "Id": "CREDITS0152",
+        "Format": 0,
+        "Text": "-"
+      },
+      {
+        "Id": "CREDITS0153",
+        "Format": 0,
+        "Text": "'This Is The Police (Act 2 Theme)'"
+      },
+      {
+        "Id": "CREDITS0154",
+        "Format": 0,
+        "Text": "Composer: Ben Matthews"
+      },
+      {
+        "Id": "CREDITS0155",
+        "Format": 0,
+        "Text": "Performers: Ben Matthews, Bronton Ainsworth, Zac Grafton"
+      },
+      {
+        "Id": "CREDITS0156",
+        "Format": 0,
+        "Text": "-"
+      },
+      {
+        "Id": "CREDITS0157",
+        "Format": 0,
+        "Text": "'Watercolour Grays'"
+      },
+      {
+        "Id": "CREDITS0158",
+        "Format": 0,
+        "Text": "Composer: Ben Matthews"
+      },
+      {
+        "Id": "CREDITS0159",
+        "Format": 0,
+        "Text": "Performers: Ben Matthews, Bronton Ainsworth, Matthew McGlynn, Zac Grafton"
+      },
+      {
+        "Id": "CREDITS0160",
+        "Format": 0,
+        "Text": "-"
+      },
+      {
+        "Id": "CREDITS0161",
+        "Format": 0,
+        "Text": "'Whiskey Tinged'"
+      },
+      {
+        "Id": "CREDITS0162",
+        "Format": 0,
+        "Text": "Composer: Ben Matthews"
+      },
+      {
+        "Id": "CREDITS0163",
+        "Format": 0,
+        "Text": "Performers: Ben Matthews, Bronton Ainsworth, Matthew McGlynn, Sean Little, Zac Grafton"
+      },
+      {
+        "Id": "CREDITS0164",
+        "Format": 0,
+        "Text": "-"
+      },
+      {
+        "Id": "CREDITS0165",
+        "Format": 0,
+        "Text": "'White Russian'"
+      },
+      {
+        "Id": "CREDITS0166",
+        "Format": 0,
+        "Text": "Composer: Ben Matthews"
+      },
+      {
+        "Id": "CREDITS0167",
+        "Format": 0,
+        "Text": "Performers: Ben Matthews, Bronton Ainsworth, Matthew McGlynn, Sean Little, Zac Grafton"
+      },
+      {
+        "Id": "CREDITS0168",
+        "Format": 0,
+        "Text": "-"
+      },
+      {
+        "Id": "CREDITS0169",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0170",
+        "Format": 1,
+        "Text": "Original soundtrack recorded and mixed by"
+      },
+      {
+        "Id": "CREDITS0171",
+        "Format": 0,
+        "Text": "Elliot Smith at Villanova Studios, Perth, Western Australia."
+      },
+      {
+        "Id": "CREDITS0172",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0173",
+        "Format": 1,
+        "Text": "Original soundtrack mastered by"
+      },
+      {
+        "Id": "CREDITS0174",
+        "Format": 0,
+        "Text": "Matthew Mclean at Soundfield Studio, Perth, Western Australia."
+      },
+      {
+        "Id": "CREDITS0175",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0176",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0177",
+        "Format": 1,
+        "Text": "Licensed Soundtrack"
+      },
+      {
+        "Id": "CREDITS0178",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0179",
+        "Format": 0,
+        "Text": "Billabong (Act 1)"
+      },
+      {
+        "Id": "CREDITS0180",
+        "Format": 0,
+        "Text": "Performed by: Bob Barnard and Len Barnard"
+      },
+      {
+        "Id": "CREDITS0181",
+        "Format": 0,
+        "Text": "Composed by: Dave Dallwitz"
+      },
+      {
+        "Id": "CREDITS0182",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0183",
+        "Format": 0,
+        "Text": "Billabong (Act 3)"
+      },
+      {
+        "Id": "CREDITS0184",
+        "Format": 0,
+        "Text": "Performed by: Bob Barnard and Friends"
+      },
+      {
+        "Id": "CREDITS0185",
+        "Format": 0,
+        "Text": "Composed by: Dave Dallwitz"
+      },
+      {
+        "Id": "CREDITS0186",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0187",
+        "Format": 0,
+        "Text": "Blues for Mr. T"
+      },
+      {
+        "Id": "CREDITS0188",
+        "Format": 0,
+        "Text": "Performed by: Bob Barnard and Len Barnard"
+      },
+      {
+        "Id": "CREDITS0189",
+        "Format": 0,
+        "Text": "Composed by: Bob Barnard and Chris Taperell"
+      },
+      {
+        "Id": "CREDITS0190",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0191",
+        "Format": 0,
+        "Text": "Bud Meets Bob"
+      },
+      {
+        "Id": "CREDITS0192",
+        "Format": 0,
+        "Text": "Performed by: Bud Freeman"
+      },
+      {
+        "Id": "CREDITS0193",
+        "Format": 0,
+        "Text": "Composed by: Laurie Lewis"
+      },
+      {
+        "Id": "CREDITS0194",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0195",
+        "Format": 0,
+        "Text": "Careless Love"
+      },
+      {
+        "Id": "CREDITS0196",
+        "Format": 0,
+        "Text": "Performed by: Original Salty Dogs"
+      },
+      {
+        "Id": "CREDITS0197",
+        "Format": 0,
+        "Text": "Origins: Traditional"
+      },
+      {
+        "Id": "CREDITS0198",
+        "Format": 0,
+        "Text": "Arranged: Murphy-Green"
+      },
+      {
+        "Id": "CREDITS0199",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0200",
+        "Format": 0,
+        "Text": "Chimin'"
+      },
+      {
+        "Id": "CREDITS0201",
+        "Format": 0,
+        "Text": "Performed by: John Sangster"
+      },
+      {
+        "Id": "CREDITS0202",
+        "Format": 0,
+        "Text": "Composed by: John Sangster"
+      },
+      {
+        "Id": "CREDITS0203",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0204",
+        "Format": 0,
+        "Text": "Clarinet Sugar"
+      },
+      {
+        "Id": "CREDITS0205",
+        "Format": 0,
+        "Text": "Performed by: Bob Barnard And Friends"
+      },
+      {
+        "Id": "CREDITS0206",
+        "Format": 0,
+        "Text": "Composed by: Dave Dallwitz"
+      },
+      {
+        "Id": "CREDITS0207",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0208",
+        "Format": 0,
+        "Text": "Don't You Leave Me Here"
+      },
+      {
+        "Id": "CREDITS0209",
+        "Format": 0,
+        "Text": "Performed by: Pearce-Pickering Barrelhouse Jazz Band"
+      },
+      {
+        "Id": "CREDITS0210",
+        "Format": 0,
+        "Text": "Composed by: Ferdinand \"Jelly Roll\" Morton"
+      },
+      {
+        "Id": "CREDITS0211",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0212",
+        "Format": 0,
+        "Text": "Fire In The Brain"
+      },
+      {
+        "Id": "CREDITS0213",
+        "Format": 0,
+        "Text": "Performed by: Bob Barnard and Friends"
+      },
+      {
+        "Id": "CREDITS0214",
+        "Format": 0,
+        "Text": "Composed by: Dave Dallwitz"
+      },
+      {
+        "Id": "CREDITS0215",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0216",
+        "Format": 0,
+        "Text": "Into The Breach"
+      },
+      {
+        "Id": "CREDITS0217",
+        "Format": 0,
+        "Text": "Performed by: OGRE"
+      },
+      {
+        "Id": "CREDITS0218",
+        "Format": 0,
+        "Text": "Composed by: Robin Ogden"
+      },
+      {
+        "Id": "CREDITS0219",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0220",
+        "Format": 0,
+        "Text": "Late Hour"
+      },
+      {
+        "Id": "CREDITS0221",
+        "Format": 0,
+        "Text": "Performed by: Pearce-Pickering Ragtime Five"
+      },
+      {
+        "Id": "CREDITS0222",
+        "Format": 0,
+        "Text": "Composed by: Tom Pickering"
+      },
+      {
+        "Id": "CREDITS0223",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0224",
+        "Format": 0,
+        "Text": "Old Mirkbo Reach"
+      },
+      {
+        "Id": "CREDITS0225",
+        "Format": 0,
+        "Text": "Performed by: Bob Barnard and Friends"
+      },
+      {
+        "Id": "CREDITS0226",
+        "Format": 0,
+        "Text": "Composed by: Dave Dallwitz"
+      },
+      {
+        "Id": "CREDITS0227",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0228",
+        "Format": 0,
+        "Text": "Out There In The Trees"
+      },
+      {
+        "Id": "CREDITS0229",
+        "Format": 0,
+        "Text": "Performed by: OGRE"
+      },
+      {
+        "Id": "CREDITS0230",
+        "Format": 0,
+        "Text": "Composed by: Robin Ogden"
+      },
+      {
+        "Id": "CREDITS0231",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0232",
+        "Format": 0,
+        "Text": "Singing' Em"
+      },
+      {
+        "Id": "CREDITS0233",
+        "Format": 0,
+        "Text": "Performed by: John Sangster"
+      },
+      {
+        "Id": "CREDITS0234",
+        "Format": 0,
+        "Text": "Composed by: John Sangster"
+      },
+      {
+        "Id": "CREDITS0235",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0236",
+        "Format": 0,
+        "Text": "Snag It"
+      },
+      {
+        "Id": "CREDITS0237",
+        "Format": 0,
+        "Text": "Performed by: Len Barnard"
+      },
+      {
+        "Id": "CREDITS0238",
+        "Format": 0,
+        "Text": "Composed by: Joe 'King' Oliver"
+      },
+      {
+        "Id": "CREDITS0239",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0240",
+        "Format": 0,
+        "Text": "Sneaking Suspicions"
+      },
+      {
+        "Id": "CREDITS0241",
+        "Format": 0,
+        "Text": "Performed by: OGRE"
+      },
+      {
+        "Id": "CREDITS0242",
+        "Format": 0,
+        "Text": "Composed by: Robin Ogden"
+      },
+      {
+        "Id": "CREDITS0243",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0244",
+        "Format": 0,
+        "Text": "Spiders and Flies"
+      },
+      {
+        "Id": "CREDITS0245",
+        "Format": 0,
+        "Text": "Performed by: John Sangster"
+      },
+      {
+        "Id": "CREDITS0246",
+        "Format": 0,
+        "Text": "Composed by: John Sangster"
+      },
+      {
+        "Id": "CREDITS0247",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0248",
+        "Format": 0,
+        "Text": "Sweet Ginger Green"
+      },
+      {
+        "Id": "CREDITS0249",
+        "Format": 0,
+        "Text": "Performed by: Pearce-Pickering Ragtime Five"
+      },
+      {
+        "Id": "CREDITS0250",
+        "Format": 0,
+        "Text": "Composed by: Tom Pickering"
+      },
+      {
+        "Id": "CREDITS0251",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0252",
+        "Format": 0,
+        "Text": "Temptation Blues"
+      },
+      {
+        "Id": "CREDITS0253",
+        "Format": 0,
+        "Text": "Performed by: Turk Murphy Jazz Band"
+      },
+      {
+        "Id": "CREDITS0254",
+        "Format": 0,
+        "Text": "Composed by: Joe 'King' Oliver"
+      },
+      {
+        "Id": "CREDITS0255",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0256",
+        "Format": 0,
+        "Text": "This Train"
+      },
+      {
+        "Id": "CREDITS0257",
+        "Format": 0,
+        "Text": "Performed by: Turk Murphy Jazz Band"
+      },
+      {
+        "Id": "CREDITS0258",
+        "Format": 0,
+        "Text": "Origins: Traditional"
+      },
+      {
+        "Id": "CREDITS0259",
+        "Format": 0,
+        "Text": "Arranged: Murphy-Green"
+      },
+      {
+        "Id": "CREDITS0260",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0261",
+        "Format": 0,
+        "Text": "This Is The Police soundtrack licensed by Bilarm Music Pty Ltd."
+      },
+      {
+        "Id": "CREDITS0262",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0263",
+        "Format": 1,
+        "Text": "Special Thanks"
+      },
+      {
+        "Id": "CREDITS0264",
+        "Format": 0,
+        "Text": "A super big thank you to both Bill Armstrong and Naomi Ryan from 'Bilam Music' for their invaluable help to source all of the incredible classic jazz that's been included in This Is The Police. Bill and Naomi, you're absolute rockstars!"
+      },
+      {
+        "Id": "CREDITS0265",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0266",
+        "Format": 0,
+        "Text": "The Otherworld Agency extends its deepest sympathies to Ben Matthews and his family for the loss of Peter Matthews, an extraordinary individual, who sadly passed away in April, 2016. We're sincerely grateful for the time, dedication, energy and passion that Ben has brilliantly put into creating the music for This Is The Police, and for the patience of his family, especially during times of the utmost hardships and sadness."
+      },
+      {
+        "Id": "CREDITS0267",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0268",
+        "Format": 0,
+        "Text": "Thank you, Ben. We love you, dude."
+      },
+      {
+        "Id": "CREDITS0269",
+        "Format": 0,
+        "Text": "RIP Peter Matthews 1951-2016"
+      },
+      {
+        "Id": "CREDITS0270",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0271",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0272",
+        "Format": 1,
+        "Text": "This game uses many sounds from freesound.org, for the full list see here:"
+      },
+      {
+        "Id": "CREDITS0273",
+        "Format": 0,
+        "Text": "https://docs.google.com/spreadsheets/d/1l7a73rHxIgcugLIiYphhGw02qGagxyIK-EXlbOHoPSk/edit#gid=0"
+      },
+      {
+        "Id": "CREDITS0274",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0275",
+        "Format": 1,
+        "Text": "VOs"
+      },
+      {
+        "Id": "CREDITS0276",
+        "Format": 0,
+        "Text": "Breslin Studio"
+      },
+      {
+        "Id": "CREDITS0277",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0278",
+        "Format": 1,
+        "Text": "English version"
+      },
+      {
+        "Id": "CREDITS0279",
+        "Format": 0,
+        "Text": "Steve Breslin"
+      },
+      {
+        "Id": "CREDITS0280",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0281",
+        "Format": 1,
+        "Text": "German version"
+      },
+      {
+        "Id": "CREDITS0282",
+        "Format": 0,
+        "Text": "Anna Mháire Stritter"
+      },
+      {
+        "Id": "CREDITS0283",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0284",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0285",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0286",
+        "Format": 1,
+        "Text": "This Is the Police published by EuroVideo Medien GmbH"
+      },
+      {
+        "Id": "CREDITS0287",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0288",
+        "Format": 0,
+        "Text": "Jan Binsmaier, Director Games"
+      },
+      {
+        "Id": "CREDITS0289",
+        "Format": 0,
+        "Text": "Florian Emmerich, PR Manager"
+      },
+      {
+        "Id": "CREDITS0290",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0291",
+        "Format": 1,
+        "Text": "Evolve PR"
+      },
+      {
+        "Id": "CREDITS0292",
+        "Format": 0,
+        "Text": "Jesse Radonski, Account Coordinator"
+      },
+      {
+        "Id": "CREDITS0293",
+        "Format": 0,
+        "Text": "Bryden Keks, PR Representative"
+      },
+      {
+        "Id": "CREDITS0294",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0295",
+        "Format": 1,
+        "Text": "Dead Good Media"
+      },
+      {
+        "Id": "CREDITS0296",
+        "Format": 0,
+        "Text": "Stu Taylor, Director and Owner"
+      },
+      {
+        "Id": "CREDITS0297",
+        "Format": 0,
+        "Text": "Carly Moxey, Media Consultant"
+      },
+      {
+        "Id": "CREDITS0298",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0299",
+        "Format": 1,
+        "Text": "Marchsreiter Communications"
+      },
+      {
+        "Id": "CREDITS0300",
+        "Format": 0,
+        "Text": "Claas Wolter, PR Director"
+      },
+      {
+        "Id": "CREDITS0301",
+        "Format": 0,
+        "Text": "Nikolay Borzov, PR Director Russia"
+      },
+      {
+        "Id": "CREDITS0302",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0303",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0304",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0305",
+        "Format": 1,
+        "Text": "Special Thanks"
+      },
+      {
+        "Id": "CREDITS0306",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0307",
+        "Format": 0,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0308",
+        "Format": 2,
+        "Text": "Noisepassfilter"
+      },
+      {
+        "Id": "CREDITS0309",
+        "Format": 2,
+        "Text": "Richard Stephens"
+      },
+      {
+        "Id": "CREDITS0310",
+        "Format": 2,
+        "Text": "Divolinon"
+      },
+      {
+        "Id": "CREDITS0311",
+        "Format": 2,
+        "Text": "Sir_Winn3r"
+      },
+      {
+        "Id": "CREDITS0312",
+        "Format": 2,
+        "Text": "Raffe Gold"
+      },
+      {
+        "Id": "CREDITS0313",
+        "Format": 2,
+        "Text": "Lane Farrow"
+      },
+      {
+        "Id": "CREDITS0314",
+        "Format": 2,
+        "Text": "Donathan Pianoforteski"
+      },
+      {
+        "Id": "CREDITS0315",
+        "Format": 2,
+        "Text": "Joslyn Taylor"
+      },
+      {
+        "Id": "CREDITS0316",
+        "Format": 2,
+        "Text": "Anton Mukhataev"
+      },
+      {
+        "Id": "CREDITS0317",
+        "Format": 2,
+        "Text": "Sean Parker"
+      },
+      {
+        "Id": "CREDITS0318",
+        "Format": 2,
+        "Text": "Danny \"Megamanred\" Liston"
+      },
+      {
+        "Id": "CREDITS0319",
+        "Format": 2,
+        "Text": "Scott Thomas Stewart \"Shakira\""
+      },
+      {
+        "Id": "CREDITS0320",
+        "Format": 2,
+        "Text": "Vojta Dřevíkovský"
+      },
+      {
+        "Id": "CREDITS0321",
+        "Format": 2,
+        "Text": "Anthony Haevermaet"
+      },
+      {
+        "Id": "CREDITS0322",
+        "Format": 2,
+        "Text": "Roman Ostrovsky"
+      },
+      {
+        "Id": "CREDITS0323",
+        "Format": 2,
+        "Text": "Ben Dups"
+      },
+      {
+        "Id": "CREDITS0324",
+        "Format": 2,
+        "Text": "spatakani"
+      },
+      {
+        "Id": "CREDITS0325",
+        "Format": 2,
+        "Text": "John 'Balathor' McGrath"
+      },
+      {
+        "Id": "CREDITS0326",
+        "Format": 2,
+        "Text": "Sam Aisen"
+      },
+      {
+        "Id": "CREDITS0327",
+        "Format": 2,
+        "Text": "Benjamin Balmaceda"
+      },
+      {
+        "Id": "CREDITS0328",
+        "Format": 2,
+        "Text": "Steven Krossner"
+      },
+      {
+        "Id": "CREDITS0329",
+        "Format": 2,
+        "Text": "Matt Devereaux"
+      },
+      {
+        "Id": "CREDITS0330",
+        "Format": 2,
+        "Text": "Edgar Vasquez"
+      },
+      {
+        "Id": "CREDITS0331",
+        "Format": 2,
+        "Text": "Christophe Finas / Dreamship Interactive"
+      },
+      {
+        "Id": "CREDITS0332",
+        "Format": 2,
+        "Text": "Dorothy P."
+      },
+      {
+        "Id": "CREDITS0333",
+        "Format": 2,
+        "Text": "LordLiquidBacon II"
+      },
+      {
+        "Id": "CREDITS0334",
+        "Format": 2,
+        "Text": "Zachary Foster"
+      },
+      {
+        "Id": "CREDITS0335",
+        "Format": 2,
+        "Text": "Chris \"Sneedo\" Sneed"
+      },
+      {
+        "Id": "CREDITS0336",
+        "Format": 2,
+        "Text": "credence"
+      },
+      {
+        "Id": "CREDITS0337",
+        "Format": 2,
+        "Text": "Chris Baker"
+      },
+      {
+        "Id": "CREDITS0338",
+        "Format": 2,
+        "Text": "Blastdown"
+      },
+      {
+        "Id": "CREDITS0339",
+        "Format": 2,
+        "Text": "Dennis Ehrhardt"
+      },
+      {
+        "Id": "CREDITS0340",
+        "Format": 2,
+        "Text": "Gnostic"
+      },
+      {
+        "Id": "CREDITS0341",
+        "Format": 2,
+        "Text": "doubleplusc"
+      },
+      {
+        "Id": "CREDITS0342",
+        "Format": 2,
+        "Text": "Jesse and Kalin Hays"
+      },
+      {
+        "Id": "CREDITS0343",
+        "Format": 2,
+        "Text": "Alexander Nesterenko"
+      },
+      {
+        "Id": "CREDITS0344",
+        "Format": 2,
+        "Text": "Randy Nelson"
+      },
+      {
+        "Id": "CREDITS0345",
+        "Format": 2,
+        "Text": "Hierophant"
+      },
+      {
+        "Id": "CREDITS0346",
+        "Format": 2,
+        "Text": "Christian Schulze-Wiehenbrauk"
+      },
+      {
+        "Id": "CREDITS0347",
+        "Format": 2,
+        "Text": "prositen"
+      },
+      {
+        "Id": "CREDITS0348",
+        "Format": 2,
+        "Text": "Scott Bone"
+      },
+      {
+        "Id": "CREDITS0349",
+        "Format": 2,
+        "Text": "Aterdux Entertainment"
+      },
+      {
+        "Id": "CREDITS0350",
+        "Format": 2,
+        "Text": "Nick K"
+      },
+      {
+        "Id": "CREDITS0351",
+        "Format": 2,
+        "Text": "Paradox"
+      },
+      {
+        "Id": "CREDITS0352",
+        "Format": 2,
+        "Text": "Michael Kamerman"
+      },
+      {
+        "Id": "CREDITS0353",
+        "Format": 2,
+        "Text": "Kimo Linder-Fattah"
+      },
+      {
+        "Id": "CREDITS0354",
+        "Format": 2,
+        "Text": "Christine Reevolver"
+      },
+      {
+        "Id": "CREDITS0355",
+        "Format": 2,
+        "Text": "Jack Boffa"
+      },
+      {
+        "Id": "CREDITS0356",
+        "Format": 2,
+        "Text": "John Cheatham"
+      },
+      {
+        "Id": "CREDITS0357",
+        "Format": 2,
+        "Text": "AJ917"
+      },
+      {
+        "Id": "CREDITS0358",
+        "Format": 2,
+        "Text": "senojmas"
+      },
+      {
+        "Id": "CREDITS0359",
+        "Format": 2,
+        "Text": "Mike Ruch"
+      },
+      {
+        "Id": "CREDITS0360",
+        "Format": 2,
+        "Text": "Brodie Reed"
+      },
+      {
+        "Id": "CREDITS0361",
+        "Format": 2,
+        "Text": "Trevor Leong"
+      },
+      {
+        "Id": "CREDITS0362",
+        "Format": 2,
+        "Text": "taisansoldier"
+      },
+      {
+        "Id": "CREDITS0363",
+        "Format": 2,
+        "Text": "Dan Dyer"
+      },
+      {
+        "Id": "CREDITS0364",
+        "Format": 2,
+        "Text": "Nadiyah Watts"
+      },
+      {
+        "Id": "CREDITS0365",
+        "Format": 2,
+        "Text": "Toliman"
+      },
+      {
+        "Id": "CREDITS0366",
+        "Format": 2,
+        "Text": "Robert Klenka"
+      },
+      {
+        "Id": "CREDITS0367",
+        "Format": 2,
+        "Text": "Zachariah Cookson"
+      },
+      {
+        "Id": "CREDITS0368",
+        "Format": 2,
+        "Text": "James Pottinger"
+      },
+      {
+        "Id": "CREDITS0369",
+        "Format": 2,
+        "Text": "Brendan O'Brien"
+      },
+      {
+        "Id": "CREDITS0370",
+        "Format": 2,
+        "Text": "Angelica Fernandez"
+      },
+      {
+        "Id": "CREDITS0371",
+        "Format": 2,
+        "Text": "Vincent Cross"
+      },
+      {
+        "Id": "CREDITS0372",
+        "Format": 2,
+        "Text": "@GrimTimGames"
+      },
+      {
+        "Id": "CREDITS0373",
+        "Format": 2,
+        "Text": "Derek S."
+      },
+      {
+        "Id": "CREDITS0374",
+        "Format": 2,
+        "Text": "Calvin Ashmore"
+      },
+      {
+        "Id": "CREDITS0375",
+        "Format": 2,
+        "Text": "Jess Harboe Sørensen"
+      },
+      {
+        "Id": "CREDITS0376",
+        "Format": 2,
+        "Text": "Jonas Albertsson"
+      },
+      {
+        "Id": "CREDITS0377",
+        "Format": 2,
+        "Text": "Zoe Reynolds"
+      },
+      {
+        "Id": "CREDITS0378",
+        "Format": 2,
+        "Text": "Hiran Balasuriya"
+      },
+      {
+        "Id": "CREDITS0379",
+        "Format": 2,
+        "Text": "Kenny Chik"
+      },
+      {
+        "Id": "CREDITS0380",
+        "Format": 2,
+        "Text": "Ariel Tonglet"
+      },
+      {
+        "Id": "CREDITS0381",
+        "Format": 2,
+        "Text": "Edward Finn"
+      },
+      {
+        "Id": "CREDITS0382",
+        "Format": 2,
+        "Text": "Juha 'Baric' Laaksonen"
+      },
+      {
+        "Id": "CREDITS0383",
+        "Format": 2,
+        "Text": "Matthew Davis"
+      },
+      {
+        "Id": "CREDITS0384",
+        "Format": 2,
+        "Text": "Chris Bossardet"
+      },
+      {
+        "Id": "CREDITS0385",
+        "Format": 2,
+        "Text": "Keeton Darneal"
+      },
+      {
+        "Id": "CREDITS0386",
+        "Format": 2,
+        "Text": "Harold Jouannet"
+      },
+      {
+        "Id": "CREDITS0387",
+        "Format": 2,
+        "Text": "Jiří Dvořák"
+      },
+      {
+        "Id": "CREDITS0388",
+        "Format": 2,
+        "Text": "Shmangofett"
+      },
+      {
+        "Id": "CREDITS0389",
+        "Format": 2,
+        "Text": "C-BoT-AU"
+      },
+      {
+        "Id": "CREDITS0390",
+        "Format": 2,
+        "Text": "Edgard Pinheiro"
+      },
+      {
+        "Id": "CREDITS0391",
+        "Format": 2,
+        "Text": "GreenBlood"
+      },
+      {
+        "Id": "CREDITS0392",
+        "Format": 2,
+        "Text": "Tyler Randolph"
+      },
+      {
+        "Id": "CREDITS0393",
+        "Format": 2,
+        "Text": "Elijah Wardle"
+      },
+      {
+        "Id": "CREDITS0394",
+        "Format": 2,
+        "Text": "Bluesmagician"
+      },
+      {
+        "Id": "CREDITS0395",
+        "Format": 2,
+        "Text": "Paul Bower"
+      },
+      {
+        "Id": "CREDITS0396",
+        "Format": 2,
+        "Text": "Ben \"Tugboat\" Walker"
+      },
+      {
+        "Id": "CREDITS0397",
+        "Format": 2,
+        "Text": "Pratchaya Chailangka"
+      },
+      {
+        "Id": "CREDITS0398",
+        "Format": 2,
+        "Text": "Toddastic"
+      },
+      {
+        "Id": "CREDITS0399",
+        "Format": 2,
+        "Text": "Bear Starks"
+      },
+      {
+        "Id": "CREDITS0400",
+        "Format": 2,
+        "Text": "Christian Schlütter"
+      },
+      {
+        "Id": "CREDITS0401",
+        "Format": 2,
+        "Text": "Martin Rossen"
+      },
+      {
+        "Id": "CREDITS0402",
+        "Format": 2,
+        "Text": "Per Orloff Poulsen"
+      },
+      {
+        "Id": "CREDITS0403",
+        "Format": 2,
+        "Text": "James Harrison"
+      },
+      {
+        "Id": "CREDITS0404",
+        "Format": 2,
+        "Text": "Kittner"
+      },
+      {
+        "Id": "CREDITS0405",
+        "Format": 2,
+        "Text": "Rackham"
+      },
+      {
+        "Id": "CREDITS0406",
+        "Format": 2,
+        "Text": "Samuel Freilich"
+      },
+      {
+        "Id": "CREDITS0407",
+        "Format": 2,
+        "Text": "Jack Maney"
+      },
+      {
+        "Id": "CREDITS0408",
+        "Format": 2,
+        "Text": "David Grist"
+      },
+      {
+        "Id": "CREDITS0409",
+        "Format": 2,
+        "Text": "John Felps II"
+      },
+      {
+        "Id": "CREDITS0410",
+        "Format": 2,
+        "Text": "John Riccardi"
+      },
+      {
+        "Id": "CREDITS0411",
+        "Format": 2,
+        "Text": "Jen Moskites"
+      },
+      {
+        "Id": "CREDITS0412",
+        "Format": 2,
+        "Text": "Khartuin"
+      },
+      {
+        "Id": "CREDITS0413",
+        "Format": 2,
+        "Text": "Don Moman"
+      },
+      {
+        "Id": "CREDITS0414",
+        "Format": 2,
+        "Text": "Sejoten"
+      },
+      {
+        "Id": "CREDITS0415",
+        "Format": 2,
+        "Text": "Peter Helsby"
+      },
+      {
+        "Id": "CREDITS0416",
+        "Format": 2,
+        "Text": "Saif Al Shahri"
+      },
+      {
+        "Id": "CREDITS0417",
+        "Format": 2,
+        "Text": "N. E. Boyce"
+      },
+      {
+        "Id": "CREDITS0418",
+        "Format": 2,
+        "Text": "@wly_cdgr"
+      },
+      {
+        "Id": "CREDITS0419",
+        "Format": 2,
+        "Text": "Mark Powell"
+      },
+      {
+        "Id": "CREDITS0420",
+        "Format": 2,
+        "Text": "Lord Sydenham"
+      },
+      {
+        "Id": "CREDITS0421",
+        "Format": 2,
+        "Text": "Andrew Bullock"
+      },
+      {
+        "Id": "CREDITS0422",
+        "Format": 2,
+        "Text": "Brent Horvath"
+      },
+      {
+        "Id": "CREDITS0423",
+        "Format": 2,
+        "Text": "Elijah Washburn"
+      },
+      {
+        "Id": "CREDITS0424",
+        "Format": 2,
+        "Text": "Kevin Weatherall"
+      },
+      {
+        "Id": "CREDITS0425",
+        "Format": 2,
+        "Text": "Alexander Otto"
+      },
+      {
+        "Id": "CREDITS0426",
+        "Format": 2,
+        "Text": "Tim G."
+      },
+      {
+        "Id": "CREDITS0427",
+        "Format": 2,
+        "Text": "Chongmaster Dongmaster"
+      },
+      {
+        "Id": "CREDITS0428",
+        "Format": 2,
+        "Text": "Adam Smillie"
+      },
+      {
+        "Id": "CREDITS0429",
+        "Format": 2,
+        "Text": "James Haves"
+      },
+      {
+        "Id": "CREDITS0430",
+        "Format": 2,
+        "Text": "Machlik Marci"
+      },
+      {
+        "Id": "CREDITS0431",
+        "Format": 2,
+        "Text": "John \"Error1355\" Sherman"
+      },
+      {
+        "Id": "CREDITS0432",
+        "Format": 2,
+        "Text": "Tariq Patel"
+      },
+      {
+        "Id": "CREDITS0433",
+        "Format": 2,
+        "Text": "Florian Stieghorst"
+      },
+      {
+        "Id": "CREDITS0434",
+        "Format": 2,
+        "Text": "Wyatt Lee Chastain"
+      },
+      {
+        "Id": "CREDITS0435",
+        "Format": 2,
+        "Text": "Stephen \"Spore\" Grissom"
+      },
+      {
+        "Id": "CREDITS0436",
+        "Format": 2,
+        "Text": "Sean P. Sullivan"
+      },
+      {
+        "Id": "CREDITS0437",
+        "Format": 2,
+        "Text": "Mukilan D. Suresh"
+      },
+      {
+        "Id": "CREDITS0438",
+        "Format": 2,
+        "Text": "Rob Morris"
+      },
+      {
+        "Id": "CREDITS0439",
+        "Format": 2,
+        "Text": "Andreas Beauchamp"
+      },
+      {
+        "Id": "CREDITS0440",
+        "Format": 2,
+        "Text": "James Olney"
+      },
+      {
+        "Id": "CREDITS0441",
+        "Format": 2,
+        "Text": "Gregory Polander"
+      },
+      {
+        "Id": "CREDITS0442",
+        "Format": 2,
+        "Text": "Darin Clark"
+      },
+      {
+        "Id": "CREDITS0443",
+        "Format": 2,
+        "Text": "Thomas Kolbe"
+      },
+      {
+        "Id": "CREDITS0444",
+        "Format": 2,
+        "Text": "Anton Kuchman"
+      },
+      {
+        "Id": "CREDITS0445",
+        "Format": 2,
+        "Text": "Martin BREINER"
+      },
+      {
+        "Id": "CREDITS0446",
+        "Format": 2,
+        "Text": "Draistlin"
+      },
+      {
+        "Id": "CREDITS0447",
+        "Format": 2,
+        "Text": "Abhichoke Chandrasen"
+      },
+      {
+        "Id": "CREDITS0448",
+        "Format": 2,
+        "Text": "MooHyung Lee"
+      },
+      {
+        "Id": "CREDITS0449",
+        "Format": 2,
+        "Text": "Mike Brooks"
+      },
+      {
+        "Id": "CREDITS0450",
+        "Format": 2,
+        "Text": "Abe"
+      },
+      {
+        "Id": "CREDITS0451",
+        "Format": 2,
+        "Text": "Tim C. 'Bitcrusher' Steinmetz"
+      },
+      {
+        "Id": "CREDITS0452",
+        "Format": 2,
+        "Text": "Wayne G."
+      },
+      {
+        "Id": "CREDITS0453",
+        "Format": 2,
+        "Text": "Sean Cooper"
+      },
+      {
+        "Id": "CREDITS0454",
+        "Format": 2,
+        "Text": "TheMotleyBrit"
+      },
+      {
+        "Id": "CREDITS0455",
+        "Format": 2,
+        "Text": "Crito"
+      },
+      {
+        "Id": "CREDITS0456",
+        "Format": 2,
+        "Text": "Jerry Lindström"
+      },
+      {
+        "Id": "CREDITS0457",
+        "Format": 2,
+        "Text": "Legion"
+      },
+      {
+        "Id": "CREDITS0458",
+        "Format": 2,
+        "Text": "Andrew Drazkowski"
+      },
+      {
+        "Id": "CREDITS0459",
+        "Format": 2,
+        "Text": "Shawn Minarik"
+      },
+      {
+        "Id": "CREDITS0460",
+        "Format": 2,
+        "Text": "Chris Stuurman"
+      },
+      {
+        "Id": "CREDITS0461",
+        "Format": 2,
+        "Text": "Ian Wark"
+      },
+      {
+        "Id": "CREDITS0462",
+        "Format": 2,
+        "Text": "Troels Pedersen"
+      },
+      {
+        "Id": "CREDITS0463",
+        "Format": 2,
+        "Text": "Du Gomes"
+      },
+      {
+        "Id": "CREDITS0464",
+        "Format": 2,
+        "Text": "Kevin Hush"
+      },
+      {
+        "Id": "CREDITS0465",
+        "Format": 2,
+        "Text": "Alex Slocum"
+      },
+      {
+        "Id": "CREDITS0466",
+        "Format": 2,
+        "Text": "Benjabum"
+      },
+      {
+        "Id": "CREDITS0467",
+        "Format": 2,
+        "Text": "Matthew"
+      },
+      {
+        "Id": "CREDITS0468",
+        "Format": 2,
+        "Text": "Florian Emmerich"
+      },
+      {
+        "Id": "CREDITS0469",
+        "Format": 2,
+        "Text": "moltr@s"
+      },
+      {
+        "Id": "CREDITS0470",
+        "Format": 2,
+        "Text": "Tsubaki"
+      },
+      {
+        "Id": "CREDITS0471",
+        "Format": 2,
+        "Text": "NMS"
+      },
+      {
+        "Id": "CREDITS0472",
+        "Format": 2,
+        "Text": "Quentin Lancelot Fagan"
+      },
+      {
+        "Id": "CREDITS0473",
+        "Format": 2,
+        "Text": "Kommi"
+      },
+      {
+        "Id": "CREDITS0474",
+        "Format": 2,
+        "Text": "Patrick Mullen"
+      },
+      {
+        "Id": "CREDITS0475",
+        "Format": 2,
+        "Text": "Anson Betts"
+      },
+      {
+        "Id": "CREDITS0476",
+        "Format": 2,
+        "Text": "Hazel O'Keeffe"
+      },
+      {
+        "Id": "CREDITS0477",
+        "Format": 2,
+        "Text": "Olivier Lebeau-Paradis"
+      },
+      {
+        "Id": "CREDITS0478",
+        "Format": 2,
+        "Text": "Chad Bullard"
+      },
+      {
+        "Id": "CREDITS0479",
+        "Format": 2,
+        "Text": "Zach"
+      },
+      {
+        "Id": "CREDITS0480",
+        "Format": 2,
+        "Text": "Hiro Protagonist"
+      },
+      {
+        "Id": "CREDITS0481",
+        "Format": 2,
+        "Text": "Laurent Protti"
+      },
+      {
+        "Id": "CREDITS0482",
+        "Format": 2,
+        "Text": "Morten Buhl"
+      },
+      {
+        "Id": "CREDITS0483",
+        "Format": 2,
+        "Text": "Jack Pyke"
+      },
+      {
+        "Id": "CREDITS0484",
+        "Format": 2,
+        "Text": "AnsonG"
+      },
+      {
+        "Id": "CREDITS0485",
+        "Format": 2,
+        "Text": "Hugo Prates de Sousa"
+      },
+      {
+        "Id": "CREDITS0486",
+        "Format": 2,
+        "Text": "Robert Hähnel"
+      },
+      {
+        "Id": "CREDITS0487",
+        "Format": 2,
+        "Text": "David S. Pietka"
+      },
+      {
+        "Id": "CREDITS0488",
+        "Format": 2,
+        "Text": "Tom A"
+      },
+      {
+        "Id": "CREDITS0489",
+        "Format": 2,
+        "Text": "Bastian Haas"
+      },
+      {
+        "Id": "CREDITS0490",
+        "Format": 2,
+        "Text": "Grimm Murtough"
+      },
+      {
+        "Id": "CREDITS0491",
+        "Format": 2,
+        "Text": "Alan Stoll"
+      },
+      {
+        "Id": "CREDITS0492",
+        "Format": 2,
+        "Text": "Mark L."
+      },
+      {
+        "Id": "CREDITS0493",
+        "Format": 2,
+        "Text": "Mutlu \"Y.J.Malmsteen\" Koksal"
+      },
+      {
+        "Id": "CREDITS0494",
+        "Format": 2,
+        "Text": "Cameron Wilton"
+      },
+      {
+        "Id": "CREDITS0495",
+        "Format": 2,
+        "Text": "Antonio Chen"
+      },
+      {
+        "Id": "CREDITS0496",
+        "Format": 2,
+        "Text": "James Hearin"
+      },
+      {
+        "Id": "CREDITS0497",
+        "Format": 2,
+        "Text": "Christopher Smith"
+      },
+      {
+        "Id": "CREDITS0498",
+        "Format": 2,
+        "Text": "Watchadon Prechasoonthornrat"
+      },
+      {
+        "Id": "CREDITS0499",
+        "Format": 2,
+        "Text": "Adjustic"
+      },
+      {
+        "Id": "CREDITS0500",
+        "Format": 2,
+        "Text": "Florian George"
+      },
+      {
+        "Id": "CREDITS0501",
+        "Format": 2,
+        "Text": "Ricard Cabrera"
+      },
+      {
+        "Id": "CREDITS0502",
+        "Format": 2,
+        "Text": "Alexandre Cassemiro Mendes"
+      },
+      {
+        "Id": "CREDITS0503",
+        "Format": 2,
+        "Text": "Cpnscraps"
+      },
+      {
+        "Id": "CREDITS0504",
+        "Format": 2,
+        "Text": "Lucas Marsh"
+      },
+      {
+        "Id": "CREDITS0505",
+        "Format": 2,
+        "Text": "Daniel \"Arabin\" Kelly"
+      },
+      {
+        "Id": "CREDITS0506",
+        "Format": 2,
+        "Text": "Dan \"ouij\" George"
+      },
+      {
+        "Id": "CREDITS0507",
+        "Format": 2,
+        "Text": "Itxaka Serrano García"
+      },
+      {
+        "Id": "CREDITS0508",
+        "Format": 2,
+        "Text": "Zwackelmann"
+      },
+      {
+        "Id": "CREDITS0509",
+        "Format": 2,
+        "Text": "Daniel Morgan"
+      },
+      {
+        "Id": "CREDITS0510",
+        "Format": 2,
+        "Text": "Shockedder"
+      },
+      {
+        "Id": "CREDITS0511",
+        "Format": 2,
+        "Text": "Mack kerchner"
+      },
+      {
+        "Id": "CREDITS0512",
+        "Format": 2,
+        "Text": "Mark E. Lopez"
+      },
+      {
+        "Id": "CREDITS0513",
+        "Format": 2,
+        "Text": "XERO"
+      },
+      {
+        "Id": "CREDITS0514",
+        "Format": 2,
+        "Text": "Peter Savranskiy"
+      },
+      {
+        "Id": "CREDITS0515",
+        "Format": 2,
+        "Text": "Rob Meeks"
+      },
+      {
+        "Id": "CREDITS0516",
+        "Format": 2,
+        "Text": "Mi3ter"
+      },
+      {
+        "Id": "CREDITS0517",
+        "Format": 2,
+        "Text": "Anyone Reading This!"
+      },
+      {
+        "Id": "CREDITS0518",
+        "Format": 2,
+        "Text": "Ryan Kuang and Leslie Kwong"
+      },
+      {
+        "Id": "CREDITS0519",
+        "Format": 2,
+        "Text": "Gregory Chang"
+      },
+      {
+        "Id": "CREDITS0520",
+        "Format": 2,
+        "Text": "Jonas \"Ozt\" Lindgren"
+      },
+      {
+        "Id": "CREDITS0521",
+        "Format": 2,
+        "Text": "David \"The Witch\" Sammons"
+      },
+      {
+        "Id": "CREDITS0522",
+        "Format": 2,
+        "Text": "David Kearns"
+      },
+      {
+        "Id": "CREDITS0523",
+        "Format": 2,
+        "Text": "Vegard Skjefstad"
+      },
+      {
+        "Id": "CREDITS0524",
+        "Format": 2,
+        "Text": "Tim Stair"
+      },
+      {
+        "Id": "CREDITS0525",
+        "Format": 2,
+        "Text": "mca0004"
+      },
+      {
+        "Id": "CREDITS0526",
+        "Format": 2,
+        "Text": "Mahyuddin Zin"
+      },
+      {
+        "Id": "CREDITS0527",
+        "Format": 2,
+        "Text": "skyrah"
+      },
+      {
+        "Id": "CREDITS0528",
+        "Format": 2,
+        "Text": "Richard Alexander Perry"
+      },
+      {
+        "Id": "CREDITS0529",
+        "Format": 2,
+        "Text": "Marmite182"
+      },
+      {
+        "Id": "CREDITS0530",
+        "Format": 2,
+        "Text": "Tom Munro"
+      },
+      {
+        "Id": "CREDITS0531",
+        "Format": 2,
+        "Text": "Matt \"BigGunsNeverTire\" Morton"
+      },
+      {
+        "Id": "CREDITS0532",
+        "Format": 2,
+        "Text": "Karpaw"
+      },
+      {
+        "Id": "CREDITS0533",
+        "Format": 2,
+        "Text": "James K. Tinsley, Jr."
+      },
+      {
+        "Id": "CREDITS0534",
+        "Format": 2,
+        "Text": "celso ramos"
+      },
+      {
+        "Id": "CREDITS0535",
+        "Format": 2,
+        "Text": "Chaosmeister"
+      },
+      {
+        "Id": "CREDITS0536",
+        "Format": 2,
+        "Text": "Erskin Cherry"
+      },
+      {
+        "Id": "CREDITS0537",
+        "Format": 2,
+        "Text": "Felipe \"Pip\" Chapa"
+      },
+      {
+        "Id": "CREDITS0538",
+        "Format": 2,
+        "Text": "phyphor"
+      },
+      {
+        "Id": "CREDITS0539",
+        "Format": 2,
+        "Text": "Marten Pine"
+      },
+      {
+        "Id": "CREDITS0540",
+        "Format": 2,
+        "Text": "@TheWindUpPirate"
+      },
+      {
+        "Id": "CREDITS0541",
+        "Format": 2,
+        "Text": "Maulet"
+      },
+      {
+        "Id": "CREDITS0542",
+        "Format": 2,
+        "Text": "Brian K"
+      },
+      {
+        "Id": "CREDITS0543",
+        "Format": 2,
+        "Text": "Seumas Mac"
+      },
+      {
+        "Id": "CREDITS0544",
+        "Format": 2,
+        "Text": "Chris Spurgeon"
+      },
+      {
+        "Id": "CREDITS0545",
+        "Format": 2,
+        "Text": "Amanda French"
+      },
+      {
+        "Id": "CREDITS0546",
+        "Format": 2,
+        "Text": "Kristen"
+      },
+      {
+        "Id": "CREDITS0547",
+        "Format": 2,
+        "Text": "John Yewell"
+      },
+      {
+        "Id": "CREDITS0548",
+        "Format": 2,
+        "Text": "Anonymous"
+      },
+      {
+        "Id": "CREDITS0549",
+        "Format": 2,
+        "Text": "Honoo5"
+      },
+      {
+        "Id": "CREDITS0550",
+        "Format": 2,
+        "Text": "Michael \"MusterBuster\" Shillingford"
+      },
+      {
+        "Id": "CREDITS0551",
+        "Format": 2,
+        "Text": "Jamie Holding (Cubehouse)"
+      },
+      {
+        "Id": "CREDITS0552",
+        "Format": 2,
+        "Text": "Jamspencer"
+      },
+      {
+        "Id": "CREDITS0553",
+        "Format": 2,
+        "Text": "Ben Freeman"
+      },
+      {
+        "Id": "CREDITS0554",
+        "Format": 2,
+        "Text": "Jakub Kříž"
+      },
+      {
+        "Id": "CREDITS0555",
+        "Format": 2,
+        "Text": "Václav Kosán"
+      },
+      {
+        "Id": "CREDITS0556",
+        "Format": 2,
+        "Text": "Ian Hopper"
+      },
+      {
+        "Id": "CREDITS0557",
+        "Format": 2,
+        "Text": "Occam Aldanis"
+      },
+      {
+        "Id": "CREDITS0558",
+        "Format": 2,
+        "Text": "Frederik Hermund"
+      },
+      {
+        "Id": "CREDITS0559",
+        "Format": 2,
+        "Text": "chaicube"
+      },
+      {
+        "Id": "CREDITS0560",
+        "Format": 2,
+        "Text": "Xavier Dolci"
+      },
+      {
+        "Id": "CREDITS0561",
+        "Format": 2,
+        "Text": "Yakisoba Singapore"
+      },
+      {
+        "Id": "CREDITS0562",
+        "Format": 2,
+        "Text": "BTNband"
+      },
+      {
+        "Id": "CREDITS0563",
+        "Format": 2,
+        "Text": "Jiří Veselý"
+      },
+      {
+        "Id": "CREDITS0564",
+        "Format": 2,
+        "Text": "dv"
+      },
+      {
+        "Id": "CREDITS0565",
+        "Format": 2,
+        "Text": "Jett Jones"
+      },
+      {
+        "Id": "CREDITS0566",
+        "Format": 2,
+        "Text": "Boneloaf"
+      },
+      {
+        "Id": "CREDITS0567",
+        "Format": 2,
+        "Text": "Lucas Sourbeck"
+      },
+      {
+        "Id": "CREDITS0568",
+        "Format": 2,
+        "Text": "Ales Ulm"
+      },
+      {
+        "Id": "CREDITS0569",
+        "Format": 2,
+        "Text": "Benjamin Apfelbaum"
+      },
+      {
+        "Id": "CREDITS0570",
+        "Format": 2,
+        "Text": "Retrie"
+      },
+      {
+        "Id": "CREDITS0571",
+        "Format": 2,
+        "Text": "Jan Moravek"
+      },
+      {
+        "Id": "CREDITS0572",
+        "Format": 2,
+        "Text": "Chris Haggan"
+      },
+      {
+        "Id": "CREDITS0573",
+        "Format": 2,
+        "Text": "Nicholas Cotterill"
+      },
+      {
+        "Id": "CREDITS0574",
+        "Format": 2,
+        "Text": "Joshua T. Cano"
+      },
+      {
+        "Id": "CREDITS0575",
+        "Format": 2,
+        "Text": "Detective Mark Hardisty"
+      },
+      {
+        "Id": "CREDITS0576",
+        "Format": 2,
+        "Text": "Robbie Hennessy"
+      },
+      {
+        "Id": "CREDITS0577",
+        "Format": 2,
+        "Text": "alexandre BERSANO"
+      },
+      {
+        "Id": "CREDITS0578",
+        "Format": 2,
+        "Text": "Jeffrey Reynolds"
+      },
+      {
+        "Id": "CREDITS0579",
+        "Format": 2,
+        "Text": "Frederick O'Brien"
+      },
+      {
+        "Id": "CREDITS0580",
+        "Format": 2,
+        "Text": "Donovyn Pickler"
+      },
+      {
+        "Id": "CREDITS0581",
+        "Format": 2,
+        "Text": "Jared Taylor"
+      },
+      {
+        "Id": "CREDITS0582",
+        "Format": 2,
+        "Text": "Andrew Gordon"
+      },
+      {
+        "Id": "CREDITS0583",
+        "Format": 2,
+        "Text": "novdelta"
+      },
+      {
+        "Id": "CREDITS0584",
+        "Format": 2,
+        "Text": "Evgeny Shapovalov"
+      },
+      {
+        "Id": "CREDITS0585",
+        "Format": 2,
+        "Text": "Steve Cartwright"
+      },
+      {
+        "Id": "CREDITS0586",
+        "Format": 2,
+        "Text": "Ophy B."
+      },
+      {
+        "Id": "CREDITS0587",
+        "Format": 2,
+        "Text": "Ivan Kozmon"
+      },
+      {
+        "Id": "CREDITS0588",
+        "Format": 2,
+        "Text": "John \"MooseCantTalk\" Moody"
+      },
+      {
+        "Id": "CREDITS0589",
+        "Format": 2,
+        "Text": "bitterblueben"
+      },
+      {
+        "Id": "CREDITS0590",
+        "Format": 2,
+        "Text": "2GD"
+      },
+      {
+        "Id": "CREDITS0591",
+        "Format": 2,
+        "Text": "Judupo"
+      },
+      {
+        "Id": "CREDITS0592",
+        "Format": 2,
+        "Text": "David Aaron Fendley"
+      },
+      {
+        "Id": "CREDITS0593",
+        "Format": 2,
+        "Text": "Acomm Tominaga"
+      },
+      {
+        "Id": "CREDITS0594",
+        "Format": 2,
+        "Text": "Max Robitzsch"
+      },
+      {
+        "Id": "CREDITS0595",
+        "Format": 2,
+        "Text": "Kenny Yu"
+      },
+      {
+        "Id": "CREDITS0596",
+        "Format": 2,
+        "Text": "Dave Wile"
+      },
+      {
+        "Id": "CREDITS0597",
+        "Format": 2,
+        "Text": "Jake Weber"
+      },
+      {
+        "Id": "CREDITS0598",
+        "Format": 2,
+        "Text": "Todd Mathison"
+      },
+      {
+        "Id": "CREDITS0599",
+        "Format": 2,
+        "Text": "Chip Sillesa"
+      },
+      {
+        "Id": "CREDITS0600",
+        "Format": 2,
+        "Text": "Xavier D"
+      },
+      {
+        "Id": "CREDITS0601",
+        "Format": 2,
+        "Text": "Dean \"Gorurk\" Turner"
+      },
+      {
+        "Id": "CREDITS0602",
+        "Format": 2,
+        "Text": "Tom Narow"
+      },
+      {
+        "Id": "CREDITS0603",
+        "Format": 2,
+        "Text": "Joshua Michael Lense"
+      },
+      {
+        "Id": "CREDITS0604",
+        "Format": 2,
+        "Text": "Bethany"
+      },
+      {
+        "Id": "CREDITS0605",
+        "Format": 2,
+        "Text": "Brandon Batt-Hampton"
+      },
+      {
+        "Id": "CREDITS0606",
+        "Format": 2,
+        "Text": "Jason Lapham"
+      },
+      {
+        "Id": "CREDITS0607",
+        "Format": 2,
+        "Text": "Slim Filthy"
+      },
+      {
+        "Id": "CREDITS0608",
+        "Format": 2,
+        "Text": "AZ4NORML Tucson"
+      },
+      {
+        "Id": "CREDITS0609",
+        "Format": 2,
+        "Text": "Jeroen Loffeld"
+      },
+      {
+        "Id": "CREDITS0610",
+        "Format": 2,
+        "Text": "sisley64"
+      },
+      {
+        "Id": "CREDITS0611",
+        "Format": 2,
+        "Text": "Oliver Perks"
+      },
+      {
+        "Id": "CREDITS0612",
+        "Format": 2,
+        "Text": "Ivo Manca"
+      },
+      {
+        "Id": "CREDITS0613",
+        "Format": 2,
+        "Text": "Cam Dow"
+      },
+      {
+        "Id": "CREDITS0614",
+        "Format": 2,
+        "Text": "Jason McKeown"
+      },
+      {
+        "Id": "CREDITS0615",
+        "Format": 2,
+        "Text": "Rutger Mensen"
+      },
+      {
+        "Id": "CREDITS0616",
+        "Format": 2,
+        "Text": "Matthew Harold"
+      },
+      {
+        "Id": "CREDITS0617",
+        "Format": 2,
+        "Text": "Joakim Åkerfeldt"
+      },
+      {
+        "Id": "CREDITS0618",
+        "Format": 2,
+        "Text": "Pablo Moysés"
+      },
+      {
+        "Id": "CREDITS0619",
+        "Format": 2,
+        "Text": "Casey \"Slap Happy\" Stuchlik"
+      },
+      {
+        "Id": "CREDITS0620",
+        "Format": 2,
+        "Text": "Lars Schiefelbein"
+      },
+      {
+        "Id": "CREDITS0621",
+        "Format": 2,
+        "Text": "Tomás Mahaliyana"
+      },
+      {
+        "Id": "CREDITS0622",
+        "Format": 2,
+        "Text": "Samantha Goh"
+      },
+      {
+        "Id": "CREDITS0623",
+        "Format": 2,
+        "Text": "Eric Lozano"
+      },
+      {
+        "Id": "CREDITS0624",
+        "Format": 2,
+        "Text": "Alvin T"
+      },
+      {
+        "Id": "CREDITS0625",
+        "Format": 2,
+        "Text": "Matthijs van der Veen"
+      },
+      {
+        "Id": "CREDITS0626",
+        "Format": 2,
+        "Text": "Kendrick Hernandez"
+      },
+      {
+        "Id": "CREDITS0627",
+        "Format": 2,
+        "Text": "Eric Hushagen"
+      },
+      {
+        "Id": "CREDITS0628",
+        "Format": 2,
+        "Text": "Jericho Sayoc"
+      },
+      {
+        "Id": "CREDITS0629",
+        "Format": 2,
+        "Text": "Tim Carlson"
+      },
+      {
+        "Id": "CREDITS0630",
+        "Format": 2,
+        "Text": "Richard Garcia"
+      },
+      {
+        "Id": "CREDITS0631",
+        "Format": 2,
+        "Text": "Raph Even-Chaim"
+      },
+      {
+        "Id": "CREDITS0632",
+        "Format": 2,
+        "Text": "Simon Guy"
+      },
+      {
+        "Id": "CREDITS0633",
+        "Format": 2,
+        "Text": "Josh Kamen"
+      },
+      {
+        "Id": "CREDITS0634",
+        "Format": 2,
+        "Text": "Guilherme Bonatti"
+      },
+      {
+        "Id": "CREDITS0635",
+        "Format": 2,
+        "Text": "Raymond Smith"
+      },
+      {
+        "Id": "CREDITS0636",
+        "Format": 2,
+        "Text": "Vincent Justin Mitra"
+      },
+      {
+        "Id": "CREDITS0637",
+        "Format": 2,
+        "Text": "KuroiKuro"
+      },
+      {
+        "Id": "CREDITS0638",
+        "Format": 2,
+        "Text": "Granjow"
+      },
+      {
+        "Id": "CREDITS0639",
+        "Format": 2,
+        "Text": "OranjeeGeneral"
+      },
+      {
+        "Id": "CREDITS0640",
+        "Format": 2,
+        "Text": "Shteen"
+      },
+      {
+        "Id": "CREDITS0641",
+        "Format": 2,
+        "Text": "Outtay"
+      },
+      {
+        "Id": "CREDITS0642",
+        "Format": 2,
+        "Text": "Eric Dionne"
+      },
+      {
+        "Id": "CREDITS0643",
+        "Format": 2,
+        "Text": "Samuel Thomasset"
+      },
+      {
+        "Id": "CREDITS0644",
+        "Format": 2,
+        "Text": "Jeffrey \"Jrbdog\" Bennett"
+      },
+      {
+        "Id": "CREDITS0645",
+        "Format": 2,
+        "Text": "Colin Zimmermann"
+      },
+      {
+        "Id": "CREDITS0646",
+        "Format": 2,
+        "Text": "Blaine Conner"
+      },
+      {
+        "Id": "CREDITS0647",
+        "Format": 2,
+        "Text": "Leif Olav S. Bjordal"
+      },
+      {
+        "Id": "CREDITS0648",
+        "Format": 2,
+        "Text": "Aristotle Collado"
+      },
+      {
+        "Id": "CREDITS0649",
+        "Format": 2,
+        "Text": "Jibby25"
+      },
+      {
+        "Id": "CREDITS0650",
+        "Format": 2,
+        "Text": "Guillermo Mena-Irizarry"
+      },
+      {
+        "Id": "CREDITS0651",
+        "Format": 2,
+        "Text": "Brandon Rone"
+      },
+      {
+        "Id": "CREDITS0652",
+        "Format": 2,
+        "Text": "Robert \"Nederob\" Hoogendoorn"
+      },
+      {
+        "Id": "CREDITS0653",
+        "Format": 2,
+        "Text": "Masl"
+      },
+      {
+        "Id": "CREDITS0654",
+        "Format": 2,
+        "Text": "Hiroaki067"
+      },
+      {
+        "Id": "CREDITS0655",
+        "Format": 2,
+        "Text": "Sven Almgren"
+      },
+      {
+        "Id": "CREDITS0656",
+        "Format": 2,
+        "Text": "Thomas Otvald Jensen"
+      },
+      {
+        "Id": "CREDITS0657",
+        "Format": 2,
+        "Text": "Useful Dave"
+      },
+      {
+        "Id": "CREDITS0658",
+        "Format": 2,
+        "Text": "Jason LaGarde"
+      },
+      {
+        "Id": "CREDITS0659",
+        "Format": 2,
+        "Text": "Kyle Ting"
+      },
+      {
+        "Id": "CREDITS0660",
+        "Format": 2,
+        "Text": "K Matz"
+      },
+      {
+        "Id": "CREDITS0661",
+        "Format": 2,
+        "Text": "Chris Collis"
+      },
+      {
+        "Id": "CREDITS0662",
+        "Format": 2,
+        "Text": "Jason Metcalfe"
+      },
+      {
+        "Id": "CREDITS0663",
+        "Format": 2,
+        "Text": "Lance James"
+      },
+      {
+        "Id": "CREDITS0664",
+        "Format": 2,
+        "Text": "Edward Stark"
+      },
+      {
+        "Id": "CREDITS0665",
+        "Format": 2,
+        "Text": "Evan Frisch"
+      },
+      {
+        "Id": "CREDITS0666",
+        "Format": 2,
+        "Text": "Malik Posley"
+      },
+      {
+        "Id": "CREDITS0667",
+        "Format": 2,
+        "Text": "Jeremy \"Rem Freeman\" Kraner"
+      },
+      {
+        "Id": "CREDITS0668",
+        "Format": 2,
+        "Text": "Damon Czanik"
+      },
+      {
+        "Id": "CREDITS0669",
+        "Format": 2,
+        "Text": "Sightless"
+      },
+      {
+        "Id": "CREDITS0670",
+        "Format": 2,
+        "Text": "Siao"
+      },
+      {
+        "Id": "CREDITS0671",
+        "Format": 2,
+        "Text": "Brent Kennimer"
+      },
+      {
+        "Id": "CREDITS0672",
+        "Format": 2,
+        "Text": "KitKat Nestler"
+      },
+      {
+        "Id": "CREDITS0673",
+        "Format": 2,
+        "Text": "Stewart Valencia <3"
+      },
+      {
+        "Id": "CREDITS0674",
+        "Format": 2,
+        "Text": "Tony Mac"
+      },
+      {
+        "Id": "CREDITS0675",
+        "Format": 2,
+        "Text": "Patrice N Grant - aka RainbowSprink1e"
+      },
+      {
+        "Id": "CREDITS0676",
+        "Format": 2,
+        "Text": "Matthew \"Lastroyer\" Thiele"
+      },
+      {
+        "Id": "CREDITS0677",
+        "Format": 2,
+        "Text": "Nathan Gullison"
+      },
+      {
+        "Id": "CREDITS0678",
+        "Format": 2,
+        "Text": "Layton Funk"
+      },
+      {
+        "Id": "CREDITS0679",
+        "Format": 2,
+        "Text": "Aaron Willis"
+      },
+      {
+        "Id": "CREDITS0680",
+        "Format": 2,
+        "Text": "Jacco011"
+      },
+      {
+        "Id": "CREDITS0681",
+        "Format": 2,
+        "Text": "Spyke180"
+      },
+      {
+        "Id": "CREDITS0682",
+        "Format": 2,
+        "Text": "Corey McCarley"
+      },
+      {
+        "Id": "CREDITS0683",
+        "Format": 2,
+        "Text": "Gergo Schmall"
+      },
+      {
+        "Id": "CREDITS0684",
+        "Format": 2,
+        "Text": "TrX^DD/CnS"
+      },
+      {
+        "Id": "CREDITS0685",
+        "Format": 2,
+        "Text": "Sam Manno"
+      },
+      {
+        "Id": "CREDITS0686",
+        "Format": 2,
+        "Text": "Jean Anthony Abrahamsen A.K.A. Mast3r3000"
+      },
+      {
+        "Id": "CREDITS0687",
+        "Format": 2,
+        "Text": "Peous"
+      },
+      {
+        "Id": "CREDITS0688",
+        "Format": 2,
+        "Text": "Robert \"Jefepato\" Dall"
+      },
+      {
+        "Id": "CREDITS0689",
+        "Format": 2,
+        "Text": "Frederick Seguin"
+      },
+      {
+        "Id": "CREDITS0690",
+        "Format": 2,
+        "Text": "GJDobbzy"
+      },
+      {
+        "Id": "CREDITS0691",
+        "Format": 2,
+        "Text": "Jacek Rzewuski"
+      },
+      {
+        "Id": "CREDITS0692",
+        "Format": 2,
+        "Text": "kr-lik"
+      },
+      {
+        "Id": "CREDITS0693",
+        "Format": 2,
+        "Text": "fAitz"
+      },
+      {
+        "Id": "CREDITS0694",
+        "Format": 2,
+        "Text": "Daniel Medina"
+      },
+      {
+        "Id": "CREDITS0695",
+        "Format": 2,
+        "Text": "Mate Gabri"
+      },
+      {
+        "Id": "CREDITS0696",
+        "Format": 2,
+        "Text": "Jaxom"
+      },
+      {
+        "Id": "CREDITS0697",
+        "Format": 2,
+        "Text": "Lars Torp Pettersen"
+      },
+      {
+        "Id": "CREDITS0698",
+        "Format": 2,
+        "Text": "Anthony Marro"
+      },
+      {
+        "Id": "CREDITS0699",
+        "Format": 2,
+        "Text": "Ian John Evans"
+      },
+      {
+        "Id": "CREDITS0700",
+        "Format": 2,
+        "Text": "Joseph Price"
+      },
+      {
+        "Id": "CREDITS0701",
+        "Format": 2,
+        "Text": "MEP"
+      },
+      {
+        "Id": "CREDITS0702",
+        "Format": 2,
+        "Text": "Daniel Carson"
+      },
+      {
+        "Id": "CREDITS0703",
+        "Format": 2,
+        "Text": "Henrik Tobias Bergmann"
+      },
+      {
+        "Id": "CREDITS0704",
+        "Format": 2,
+        "Text": "Lori Feasel"
+      },
+      {
+        "Id": "CREDITS0705",
+        "Format": 2,
+        "Text": "Tim \"Mothy\" Ward"
+      },
+      {
+        "Id": "CREDITS0706",
+        "Format": 2,
+        "Text": "Matt \"Simmo\" Simpson"
+      },
+      {
+        "Id": "CREDITS0707",
+        "Format": 2,
+        "Text": "spellshaper"
+      },
+      {
+        "Id": "CREDITS0708",
+        "Format": 2,
+        "Text": "Chaumurky"
+      },
+      {
+        "Id": "CREDITS0709",
+        "Format": 2,
+        "Text": "Timothy Shaun Maughan"
+      },
+      {
+        "Id": "CREDITS0710",
+        "Format": 2,
+        "Text": "Quintus Owen"
+      },
+      {
+        "Id": "CREDITS0711",
+        "Format": 2,
+        "Text": "Darren Arquette"
+      },
+      {
+        "Id": "CREDITS0712",
+        "Format": 2,
+        "Text": "Elliott Jermyn"
+      },
+      {
+        "Id": "CREDITS0713",
+        "Format": 2,
+        "Text": "\"I am Sancho\""
+      },
+      {
+        "Id": "CREDITS0714",
+        "Format": 2,
+        "Text": "spjoe"
+      },
+      {
+        "Id": "CREDITS0715",
+        "Format": 2,
+        "Text": "Matthew Boe"
+      },
+      {
+        "Id": "CREDITS0716",
+        "Format": 2,
+        "Text": "raznak"
+      },
+      {
+        "Id": "CREDITS0717",
+        "Format": 2,
+        "Text": "Henrik Hellbom"
+      },
+      {
+        "Id": "CREDITS0718",
+        "Format": 2,
+        "Text": "Steven Renshaw"
+      },
+      {
+        "Id": "CREDITS0719",
+        "Format": 2,
+        "Text": "Red Tea"
+      },
+      {
+        "Id": "CREDITS0720",
+        "Format": 2,
+        "Text": "Miika Sillanpää"
+      },
+      {
+        "Id": "CREDITS0721",
+        "Format": 2,
+        "Text": "Simon 'garkham' Landureau"
+      },
+      {
+        "Id": "CREDITS0722",
+        "Format": 2,
+        "Text": "K"
+      },
+      {
+        "Id": "CREDITS0723",
+        "Format": 2,
+        "Text": "Milky"
+      },
+      {
+        "Id": "CREDITS0724",
+        "Format": 2,
+        "Text": "Sebastien Dewaelle"
+      },
+      {
+        "Id": "CREDITS0725",
+        "Format": 2,
+        "Text": "David Rapp"
+      },
+      {
+        "Id": "CREDITS0726",
+        "Format": 2,
+        "Text": "Milknorf"
+      },
+      {
+        "Id": "CREDITS0727",
+        "Format": 2,
+        "Text": "Douglas"
+      },
+      {
+        "Id": "CREDITS0728",
+        "Format": 2,
+        "Text": "WeeNess"
+      },
+      {
+        "Id": "CREDITS0729",
+        "Format": 2,
+        "Text": "Tony Smith"
+      },
+      {
+        "Id": "CREDITS0730",
+        "Format": 2,
+        "Text": "F.I.R.D"
+      },
+      {
+        "Id": "CREDITS0731",
+        "Format": 2,
+        "Text": "Maxime Lainesse"
+      },
+      {
+        "Id": "CREDITS0732",
+        "Format": 2,
+        "Text": "Jill Maloney"
+      },
+      {
+        "Id": "CREDITS0733",
+        "Format": 2,
+        "Text": "Broadfoot"
+      },
+      {
+        "Id": "CREDITS0734",
+        "Format": 2,
+        "Text": "Teemu \"GroovyBunny\" Parkkinen"
+      },
+      {
+        "Id": "CREDITS0735",
+        "Format": 2,
+        "Text": "Matt Fannin"
+      },
+      {
+        "Id": "CREDITS0736",
+        "Format": 2,
+        "Text": "Sean O."
+      },
+      {
+        "Id": "CREDITS0737",
+        "Format": 2,
+        "Text": "Chris Kliber"
+      },
+      {
+        "Id": "CREDITS0738",
+        "Format": 2,
+        "Text": "James L Nance"
+      },
+      {
+        "Id": "CREDITS0739",
+        "Format": 2,
+        "Text": "Seiya Suzuki"
+      },
+      {
+        "Id": "CREDITS0740",
+        "Format": 2,
+        "Text": "Aziz Karim"
+      },
+      {
+        "Id": "CREDITS0741",
+        "Format": 2,
+        "Text": "Artless Meat"
+      },
+      {
+        "Id": "CREDITS0742",
+        "Format": 2,
+        "Text": "DaveB"
+      },
+      {
+        "Id": "CREDITS0743",
+        "Format": 2,
+        "Text": "Brand Mahane -Action Hero"
+      },
+      {
+        "Id": "CREDITS0744",
+        "Format": 2,
+        "Text": "Md. Muazzam bin Sham Khiruddin"
+      },
+      {
+        "Id": "CREDITS0745",
+        "Format": 2,
+        "Text": "Yameanoda"
+      },
+      {
+        "Id": "CREDITS0746",
+        "Format": 2,
+        "Text": "Andy \"AnnoSeed\" O'Neill"
+      },
+      {
+        "Id": "CREDITS0747",
+        "Format": 2,
+        "Text": "skrysz"
+      },
+      {
+        "Id": "CREDITS0748",
+        "Format": 2,
+        "Text": "Pascal \"Plageman\" Pflugfelder"
+      },
+      {
+        "Id": "CREDITS0749",
+        "Format": 2,
+        "Text": "Robert Keiper"
+      },
+      {
+        "Id": "CREDITS0750",
+        "Format": 2,
+        "Text": "David \"Supergeil\" Smallwood"
+      },
+      {
+        "Id": "CREDITS0751",
+        "Format": 2,
+        "Text": "Shadow Star"
+      },
+      {
+        "Id": "CREDITS0752",
+        "Format": 2,
+        "Text": "Matt Hanson"
+      },
+      {
+        "Id": "CREDITS0753",
+        "Format": 2,
+        "Text": "Adam Wallington"
+      },
+      {
+        "Id": "CREDITS0754",
+        "Format": 2,
+        "Text": "Guilherme \"Shrek\" Costa"
+      },
+      {
+        "Id": "CREDITS0755",
+        "Format": 2,
+        "Text": "Isaac Mackey"
+      },
+      {
+        "Id": "CREDITS0756",
+        "Format": 2,
+        "Text": "Wright S. Johnson (ffordesoon.tumblr.com)"
+      },
+      {
+        "Id": "CREDITS0757",
+        "Format": 2,
+        "Text": "Long Vu - Shuttle099"
+      },
+      {
+        "Id": "CREDITS0758",
+        "Format": 2,
+        "Text": "Danny & Pounder Carroll"
+      },
+      {
+        "Id": "CREDITS0759",
+        "Format": 2,
+        "Text": "Art Deco"
+      },
+      {
+        "Id": "CREDITS0760",
+        "Format": 2,
+        "Text": "Tage Belsø"
+      },
+      {
+        "Id": "CREDITS0761",
+        "Format": 2,
+        "Text": "George Caponera"
+      },
+      {
+        "Id": "CREDITS0762",
+        "Format": 2,
+        "Text": "Ben Wari"
+      },
+      {
+        "Id": "CREDITS0763",
+        "Format": 2,
+        "Text": "ClarkGray"
+      },
+      {
+        "Id": "CREDITS0764",
+        "Format": 2,
+        "Text": "Bryan Bijnen"
+      },
+      {
+        "Id": "CREDITS0765",
+        "Format": 2,
+        "Text": "Max Juchheim"
+      },
+      {
+        "Id": "CREDITS0766",
+        "Format": 2,
+        "Text": "Scrollkeeper"
+      },
+      {
+        "Id": "CREDITS0767",
+        "Format": 2,
+        "Text": "Erik Ny"
+      },
+      {
+        "Id": "CREDITS0768",
+        "Format": 2,
+        "Text": "Michał \"mina86\" Nazarewicz"
+      },
+      {
+        "Id": "CREDITS0769",
+        "Format": 2,
+        "Text": "Powder Bleistein"
+      },
+      {
+        "Id": "CREDITS0770",
+        "Format": 2,
+        "Text": "Bryan Silfanus"
+      },
+      {
+        "Id": "CREDITS0771",
+        "Format": 2,
+        "Text": "Beat of blues"
+      },
+      {
+        "Id": "CREDITS0772",
+        "Format": 2,
+        "Text": "RolandPrime"
+      },
+      {
+        "Id": "CREDITS0773",
+        "Format": 2,
+        "Text": "Tiago Leonel Ferreira"
+      },
+      {
+        "Id": "CREDITS0774",
+        "Format": 2,
+        "Text": "Michael Carmody"
+      },
+      {
+        "Id": "CREDITS0775",
+        "Format": 2,
+        "Text": "Jared Michael"
+      },
+      {
+        "Id": "CREDITS0776",
+        "Format": 2,
+        "Text": "Edvardas Mikalauskas"
+      },
+      {
+        "Id": "CREDITS0777",
+        "Format": 2,
+        "Text": "Sylvain \"Meuhoua\" Esteve"
+      },
+      {
+        "Id": "CREDITS0778",
+        "Format": 2,
+        "Text": "Maroš Lônčík \"Sharly\""
+      },
+      {
+        "Id": "CREDITS0779",
+        "Format": 2,
+        "Text": "SG90"
+      },
+      {
+        "Id": "CREDITS0780",
+        "Format": 2,
+        "Text": "Marek \"Frostwo1f\" Viklický"
+      },
+      {
+        "Id": "CREDITS0781",
+        "Format": 2,
+        "Text": "Maryam B."
+      },
+      {
+        "Id": "CREDITS0782",
+        "Format": 2,
+        "Text": "Cristobal Le Fort"
+      },
+      {
+        "Id": "CREDITS0783",
+        "Format": 2,
+        "Text": "Ulthor"
+      },
+      {
+        "Id": "CREDITS0784",
+        "Format": 2,
+        "Text": "Evan T. Riley"
+      },
+      {
+        "Id": "CREDITS0785",
+        "Format": 2,
+        "Text": "Jakub 'Baddy' Baudyš"
+      },
+      {
+        "Id": "CREDITS0786",
+        "Format": 2,
+        "Text": "Jacob Getzler"
+      },
+      {
+        "Id": "CREDITS0787",
+        "Format": 2,
+        "Text": "Dmitrii Tretyakov"
+      },
+      {
+        "Id": "CREDITS0788",
+        "Format": 2,
+        "Text": "Yuri Piebenga"
+      },
+      {
+        "Id": "CREDITS0789",
+        "Format": 2,
+        "Text": "Michael Marriott"
+      },
+      {
+        "Id": "CREDITS0790",
+        "Format": 2,
+        "Text": "Collin Szeles"
+      },
+      {
+        "Id": "CREDITS0791",
+        "Format": 2,
+        "Text": "Corbin"
+      },
+      {
+        "Id": "CREDITS0792",
+        "Format": 2,
+        "Text": "Gabriel DaCosta"
+      },
+      {
+        "Id": "CREDITS0793",
+        "Format": 2,
+        "Text": "Joshua Kim"
+      },
+      {
+        "Id": "CREDITS0794",
+        "Format": 2,
+        "Text": "Jinnapat Treejareonwiwat"
+      },
+      {
+        "Id": "CREDITS0795",
+        "Format": 2,
+        "Text": "Chien Phi Nguyen"
+      },
+      {
+        "Id": "CREDITS0796",
+        "Format": 2,
+        "Text": "GB 'Doc' Burford"
+      },
+      {
+        "Id": "CREDITS0797",
+        "Format": 2,
+        "Text": "Jumafallout"
+      },
+      {
+        "Id": "CREDITS0798",
+        "Format": 2,
+        "Text": "Raymond A. Croteau"
+      },
+      {
+        "Id": "CREDITS0799",
+        "Format": 2,
+        "Text": "Khallos"
+      },
+      {
+        "Id": "CREDITS0800",
+        "Format": 2,
+        "Text": "Shadow Stalker"
+      },
+      {
+        "Id": "CREDITS0801",
+        "Format": 2,
+        "Text": "Yaumeister"
+      },
+      {
+        "Id": "CREDITS0802",
+        "Format": 2,
+        "Text": "Pertti Soomann"
+      },
+      {
+        "Id": "CREDITS0803",
+        "Format": 2,
+        "Text": "Jonathan Joyce"
+      },
+      {
+        "Id": "CREDITS0804",
+        "Format": 2,
+        "Text": "Ted Bailey"
+      },
+      {
+        "Id": "CREDITS0805",
+        "Format": 2,
+        "Text": "James Lewis"
+      },
+      {
+        "Id": "CREDITS0806",
+        "Format": 2,
+        "Text": "Patrick Berlinger"
+      },
+      {
+        "Id": "CREDITS0807",
+        "Format": 2,
+        "Text": "Patrick Kingchatchaval"
+      },
+      {
+        "Id": "CREDITS0808",
+        "Format": 2,
+        "Text": "diabeetus"
+      },
+      {
+        "Id": "CREDITS0809",
+        "Format": 2,
+        "Text": "Tuggy the skunk"
+      },
+      {
+        "Id": "CREDITS0810",
+        "Format": 2,
+        "Text": "OutSider"
+      },
+      {
+        "Id": "CREDITS0811",
+        "Format": 2,
+        "Text": "Gregory Yates"
+      },
+      {
+        "Id": "CREDITS0812",
+        "Format": 2,
+        "Text": "David Sibley"
+      },
+      {
+        "Id": "CREDITS0813",
+        "Format": 2,
+        "Text": "Don Philippo"
+      },
+      {
+        "Id": "CREDITS0814",
+        "Format": 2,
+        "Text": "Esteban Espejo"
+      },
+      {
+        "Id": "CREDITS0815",
+        "Format": 2,
+        "Text": "Kara A. Johnson"
+      },
+      {
+        "Id": "CREDITS0816",
+        "Format": 2,
+        "Text": "Tierney Kain"
+      },
+      {
+        "Id": "CREDITS0817",
+        "Format": 2,
+        "Text": "Sapir Avrahami"
+      },
+      {
+        "Id": "CREDITS0818",
+        "Format": 2,
+        "Text": "James Monks"
+      },
+      {
+        "Id": "CREDITS0819",
+        "Format": 2,
+        "Text": "Lone Wolf"
+      },
+      {
+        "Id": "CREDITS0820",
+        "Format": 2,
+        "Text": "Dylan Chong"
+      },
+      {
+        "Id": "CREDITS0821",
+        "Format": 2,
+        "Text": "Vinayagar Sugumaran Pillai"
+      },
+      {
+        "Id": "CREDITS0822",
+        "Format": 2,
+        "Text": "Carsten Berg"
+      },
+      {
+        "Id": "CREDITS0823",
+        "Format": 2,
+        "Text": "Barbara Soto"
+      },
+      {
+        "Id": "CREDITS0824",
+        "Format": 2,
+        "Text": "Ealhdun"
+      },
+      {
+        "Id": "CREDITS0825",
+        "Format": 2,
+        "Text": "Garin Dangler"
+      },
+      {
+        "Id": "CREDITS0826",
+        "Format": 2,
+        "Text": "Isaac 'MPGuy' Carlin"
+      },
+      {
+        "Id": "CREDITS0827",
+        "Format": 2,
+        "Text": "Samantha N."
+      },
+      {
+        "Id": "CREDITS0828",
+        "Format": 2,
+        "Text": "Jamison Lung"
+      },
+      {
+        "Id": "CREDITS0829",
+        "Format": 2,
+        "Text": "Sam Douglas"
+      },
+      {
+        "Id": "CREDITS0830",
+        "Format": 2,
+        "Text": "Viktor Koves"
+      },
+      {
+        "Id": "CREDITS0831",
+        "Format": 2,
+        "Text": "Marcus 'Deceite' Pollice"
+      },
+      {
+        "Id": "CREDITS0832",
+        "Format": 2,
+        "Text": "Anthony 'eXo' Quarm"
+      },
+      {
+        "Id": "CREDITS0833",
+        "Format": 2,
+        "Text": "Kevin Johnson (@T0TALfps)"
+      },
+      {
+        "Id": "CREDITS0834",
+        "Format": 2,
+        "Text": "Andrew Chick"
+      },
+      {
+        "Id": "CREDITS0835",
+        "Format": 2,
+        "Text": "Cody (Pyrodracco) Webb"
+      },
+      {
+        "Id": "CREDITS0836",
+        "Format": 2,
+        "Text": "Thomas McCarthy"
+      },
+      {
+        "Id": "CREDITS0837",
+        "Format": 2,
+        "Text": "SQUIRIE"
+      },
+      {
+        "Id": "CREDITS0838",
+        "Format": 2,
+        "Text": "Michael Beurskens"
+      },
+      {
+        "Id": "CREDITS0839",
+        "Format": 2,
+        "Text": "Clifford"
+      },
+      {
+        "Id": "CREDITS0840",
+        "Format": 2,
+        "Text": "Dr. Randol Hooper MD"
+      },
+      {
+        "Id": "CREDITS0841",
+        "Format": 2,
+        "Text": "Simon Girardin"
+      },
+      {
+        "Id": "CREDITS0842",
+        "Format": 2,
+        "Text": "Matt \"Evile\" Drake"
+      },
+      {
+        "Id": "CREDITS0843",
+        "Format": 2,
+        "Text": "Pretam Banger"
+      },
+      {
+        "Id": "CREDITS0844",
+        "Format": 2,
+        "Text": "João Carlos Bastos"
+      },
+      {
+        "Id": "CREDITS0845",
+        "Format": 2,
+        "Text": "Jayden King"
+      },
+      {
+        "Id": "CREDITS0846",
+        "Format": 2,
+        "Text": "Greg channon"
+      },
+      {
+        "Id": "CREDITS0847",
+        "Format": 2,
+        "Text": "Ryan Ash"
+      },
+      {
+        "Id": "CREDITS0848",
+        "Format": 2,
+        "Text": "Loki481"
+      },
+      {
+        "Id": "CREDITS0849",
+        "Format": 2,
+        "Text": "Adam Kenny"
+      },
+      {
+        "Id": "CREDITS0850",
+        "Format": 2,
+        "Text": "Ben Fowler"
+      },
+      {
+        "Id": "CREDITS0851",
+        "Format": 2,
+        "Text": "ohiowar"
+      },
+      {
+        "Id": "CREDITS0852",
+        "Format": 2,
+        "Text": "mdtommyd"
+      },
+      {
+        "Id": "CREDITS0853",
+        "Format": 2,
+        "Text": "Ilkka Oksanen"
+      },
+      {
+        "Id": "CREDITS0854",
+        "Format": 2,
+        "Text": "Neal Iden"
+      },
+      {
+        "Id": "CREDITS0855",
+        "Format": 2,
+        "Text": "Adam Woodall"
+      },
+      {
+        "Id": "CREDITS0856",
+        "Format": 2,
+        "Text": "Graeme W"
+      },
+      {
+        "Id": "CREDITS0857",
+        "Format": 2,
+        "Text": "Nino Dubin"
+      },
+      {
+        "Id": "CREDITS0858",
+        "Format": 2,
+        "Text": "Zicemanuk"
+      },
+      {
+        "Id": "CREDITS0859",
+        "Format": 2,
+        "Text": "Adam Queripel"
+      },
+      {
+        "Id": "CREDITS0860",
+        "Format": 2,
+        "Text": "Jonas Hansson"
+      },
+      {
+        "Id": "CREDITS0861",
+        "Format": 2,
+        "Text": "James Fraser"
+      },
+      {
+        "Id": "CREDITS0862",
+        "Format": 2,
+        "Text": "Karl Todd"
+      },
+      {
+        "Id": "CREDITS0863",
+        "Format": 2,
+        "Text": "Yuri Tarded"
+      },
+      {
+        "Id": "CREDITS0864",
+        "Format": 2,
+        "Text": "Simon Scott Priest"
+      },
+      {
+        "Id": "CREDITS0865",
+        "Format": 2,
+        "Text": "Nikitas Fudukos"
+      },
+      {
+        "Id": "CREDITS0866",
+        "Format": 2,
+        "Text": "Timo Montalto"
+      },
+      {
+        "Id": "CREDITS0867",
+        "Format": 2,
+        "Text": "Steven Moy"
+      },
+      {
+        "Id": "CREDITS0868",
+        "Format": 2,
+        "Text": "Sean McKee"
+      },
+      {
+        "Id": "CREDITS0869",
+        "Format": 2,
+        "Text": "Tedder Roberts"
+      },
+      {
+        "Id": "CREDITS0870",
+        "Format": 2,
+        "Text": "Megane 6.7"
+      },
+      {
+        "Id": "CREDITS0871",
+        "Format": 2,
+        "Text": "Craig Hamilton"
+      },
+      {
+        "Id": "CREDITS0872",
+        "Format": 2,
+        "Text": "Ondra[sej]"
+      },
+      {
+        "Id": "CREDITS0873",
+        "Format": 2,
+        "Text": "Andrew Preston 117"
+      },
+      {
+        "Id": "CREDITS0874",
+        "Format": 2,
+        "Text": "Jordan Cunningham"
+      },
+      {
+        "Id": "CREDITS0875",
+        "Format": 2,
+        "Text": "Sukhraj Bajwa"
+      },
+      {
+        "Id": "CREDITS0876",
+        "Format": 2,
+        "Text": "Igor \"kibertoad\" Savin"
+      },
+      {
+        "Id": "CREDITS0877",
+        "Format": 2,
+        "Text": "Tracey Craig"
+      },
+      {
+        "Id": "CREDITS0878",
+        "Format": 2,
+        "Text": "Tim Heuer"
+      },
+      {
+        "Id": "CREDITS0879",
+        "Format": 2,
+        "Text": "Marek \"Fangorn\" Has."
+      },
+      {
+        "Id": "CREDITS0880",
+        "Format": 2,
+        "Text": "Michael Ives"
+      },
+      {
+        "Id": "CREDITS0881",
+        "Format": 2,
+        "Text": "Shaun Edmonds"
+      },
+      {
+        "Id": "CREDITS0882",
+        "Format": 2,
+        "Text": "Steve D"
+      },
+      {
+        "Id": "CREDITS0883",
+        "Format": 2,
+        "Text": "Arnaud Frioux"
+      },
+      {
+        "Id": "CREDITS0884",
+        "Format": 2,
+        "Text": "Combination Prime"
+      },
+      {
+        "Id": "CREDITS0885",
+        "Format": 2,
+        "Text": "Wayne L. Budgen"
+      },
+      {
+        "Id": "CREDITS0886",
+        "Format": 2,
+        "Text": "Steven St.Onge"
+      },
+      {
+        "Id": "CREDITS0887",
+        "Format": 2,
+        "Text": "Robert Nicholson"
+      },
+      {
+        "Id": "CREDITS0888",
+        "Format": 2,
+        "Text": "Ryan Boyles"
+      },
+      {
+        "Id": "CREDITS0889",
+        "Format": 2,
+        "Text": "T. Hsu"
+      },
+      {
+        "Id": "CREDITS0890",
+        "Format": 2,
+        "Text": "Michael A. Atkinson"
+      },
+      {
+        "Id": "CREDITS0891",
+        "Format": 2,
+        "Text": "Charles Gutjahr"
+      },
+      {
+        "Id": "CREDITS0892",
+        "Format": 2,
+        "Text": "Liss K"
+      },
+      {
+        "Id": "CREDITS0893",
+        "Format": 2,
+        "Text": "Nebby_99"
+      },
+      {
+        "Id": "CREDITS0894",
+        "Format": 2,
+        "Text": "Jason Menchetti"
+      },
+      {
+        "Id": "CREDITS0895",
+        "Format": 2,
+        "Text": "THEKRUNKYMONKEY!"
+      },
+      {
+        "Id": "CREDITS0896",
+        "Format": 2,
+        "Text": "Vamsi Aribindi"
+      },
+      {
+        "Id": "CREDITS0897",
+        "Format": 2,
+        "Text": "Derek \"Pineapple Steak\" Swoyer"
+      },
+      {
+        "Id": "CREDITS0898",
+        "Format": 2,
+        "Text": "Daniel Lee"
+      },
+      {
+        "Id": "CREDITS0899",
+        "Format": 2,
+        "Text": "Luke D. Wilson"
+      },
+      {
+        "Id": "CREDITS0900",
+        "Format": 2,
+        "Text": "Scott \"RetroAchievements\" Davies"
+      },
+      {
+        "Id": "CREDITS0901",
+        "Format": 2,
+        "Text": "cheezopath"
+      },
+      {
+        "Id": "CREDITS0902",
+        "Format": 2,
+        "Text": "Adam Lindberg"
+      },
+      {
+        "Id": "CREDITS0903",
+        "Format": 2,
+        "Text": "TacticalDev91"
+      },
+      {
+        "Id": "CREDITS0904",
+        "Format": 2,
+        "Text": "Omikron"
+      },
+      {
+        "Id": "CREDITS0905",
+        "Format": 2,
+        "Text": "Timothy Orr"
+      },
+      {
+        "Id": "CREDITS0906",
+        "Format": 2,
+        "Text": "Giovanni Nieves"
+      },
+      {
+        "Id": "CREDITS0907",
+        "Format": 2,
+        "Text": "Adam Pearce"
+      },
+      {
+        "Id": "CREDITS0908",
+        "Format": 2,
+        "Text": "\"Boojum\" John C."
+      },
+      {
+        "Id": "CREDITS0909",
+        "Format": 2,
+        "Text": "Benjamin Dong"
+      },
+      {
+        "Id": "CREDITS0910",
+        "Format": 2,
+        "Text": "Jareth Hein"
+      },
+      {
+        "Id": "CREDITS0911",
+        "Format": 2,
+        "Text": "Connie Chu"
+      },
+      {
+        "Id": "CREDITS0912",
+        "Format": 2,
+        "Text": "MDR LOz"
+      },
+      {
+        "Id": "CREDITS0913",
+        "Format": 2,
+        "Text": "Robin Weekes"
+      },
+      {
+        "Id": "CREDITS0914",
+        "Format": 2,
+        "Text": "Stacey"
+      },
+      {
+        "Id": "CREDITS0915",
+        "Format": 2,
+        "Text": "Gene Portner"
+      },
+      {
+        "Id": "CREDITS0916",
+        "Format": 2,
+        "Text": "Brandon Holland"
+      },
+      {
+        "Id": "CREDITS0917",
+        "Format": 2,
+        "Text": "DuckInADungeon"
+      },
+      {
+        "Id": "CREDITS0918",
+        "Format": 2,
+        "Text": "Michael Kralowetz"
+      },
+      {
+        "Id": "CREDITS0919",
+        "Format": 2,
+        "Text": "ninjawire"
+      },
+      {
+        "Id": "CREDITS0920",
+        "Format": 2,
+        "Text": "Morgan McCulley"
+      },
+      {
+        "Id": "CREDITS0921",
+        "Format": 2,
+        "Text": "René \"Thyrious\" Jørgensen"
+      },
+      {
+        "Id": "CREDITS0922",
+        "Format": 2,
+        "Text": "Jerry Lavish"
+      },
+      {
+        "Id": "CREDITS0923",
+        "Format": 2,
+        "Text": "JeFo"
+      },
+      {
+        "Id": "CREDITS0924",
+        "Format": 2,
+        "Text": "Jonathan J. Lørup"
+      },
+      {
+        "Id": "CREDITS0925",
+        "Format": 2,
+        "Text": "Amanda Skurdahl"
+      },
+      {
+        "Id": "CREDITS0926",
+        "Format": 2,
+        "Text": "Brian Harrison"
+      },
+      {
+        "Id": "CREDITS0927",
+        "Format": 2,
+        "Text": "Jaesz"
+      },
+      {
+        "Id": "CREDITS0928",
+        "Format": 2,
+        "Text": "Luke 'Mecha' Giesemann"
+      },
+      {
+        "Id": "CREDITS0929",
+        "Format": 2,
+        "Text": "Edward Cullen"
+      },
+      {
+        "Id": "CREDITS0930",
+        "Format": 2,
+        "Text": "Marco Farrier"
+      },
+      {
+        "Id": "CREDITS0931",
+        "Format": 2,
+        "Text": "Snow Wolf"
+      },
+      {
+        "Id": "CREDITS0932",
+        "Format": 2,
+        "Text": "Jonas Rosland"
+      },
+      {
+        "Id": "CREDITS0933",
+        "Format": 2,
+        "Text": "Michael trees"
+      },
+      {
+        "Id": "CREDITS0934",
+        "Format": 2,
+        "Text": "Oz Arcilla"
+      },
+      {
+        "Id": "CREDITS0935",
+        "Format": 2,
+        "Text": "Dylan Orris"
+      },
+      {
+        "Id": "CREDITS0936",
+        "Format": 2,
+        "Text": "Curtis Plunk"
+      },
+      {
+        "Id": "CREDITS0937",
+        "Format": 2,
+        "Text": "Chan Huang"
+      },
+      {
+        "Id": "CREDITS0938",
+        "Format": 2,
+        "Text": "Nurgle"
+      },
+      {
+        "Id": "CREDITS0939",
+        "Format": 2,
+        "Text": "Nygaard-i-KBH"
+      },
+      {
+        "Id": "CREDITS0940",
+        "Format": 2,
+        "Text": "Timothy (Raftspyder) Castillo"
+      },
+      {
+        "Id": "CREDITS0941",
+        "Format": 2,
+        "Text": "Romain Piasecki"
+      },
+      {
+        "Id": "CREDITS0942",
+        "Format": 2,
+        "Text": "Tomasz Piatkowski"
+      },
+      {
+        "Id": "CREDITS0943",
+        "Format": 2,
+        "Text": "Tyler Burke"
+      },
+      {
+        "Id": "CREDITS0944",
+        "Format": 2,
+        "Text": "filippo moncelli"
+      },
+      {
+        "Id": "CREDITS0945",
+        "Format": 2,
+        "Text": "imachuchu"
+      },
+      {
+        "Id": "CREDITS0946",
+        "Format": 2,
+        "Text": "Fredrik Holmqvist"
+      },
+      {
+        "Id": "CREDITS0947",
+        "Format": 2,
+        "Text": "Stew \"Chocobo Sage\" Sizer"
+      },
+      {
+        "Id": "CREDITS0948",
+        "Format": 2,
+        "Text": "ZwergWade"
+      },
+      {
+        "Id": "CREDITS0949",
+        "Format": 2,
+        "Text": "EzraD"
+      },
+      {
+        "Id": "CREDITS0950",
+        "Format": 2,
+        "Text": "JM Sunden"
+      },
+      {
+        "Id": "CREDITS0951",
+        "Format": 2,
+        "Text": "Tim Wilson"
+      },
+      {
+        "Id": "CREDITS0952",
+        "Format": 2,
+        "Text": "Craig Wisniewski"
+      },
+      {
+        "Id": "CREDITS0953",
+        "Format": 2,
+        "Text": "Victor Narvaez"
+      },
+      {
+        "Id": "CREDITS0954",
+        "Format": 2,
+        "Text": "Brian Kane"
+      },
+      {
+        "Id": "CREDITS0955",
+        "Format": 2,
+        "Text": "Frost Holliman"
+      },
+      {
+        "Id": "CREDITS0956",
+        "Format": 2,
+        "Text": ""
+      },
+      {
+        "Id": "CREDITS0957",
+        "Format": 2,
+        "Text": "Sir Pencil"
+      },
+      {
+        "Id": "CREDITS0958",
+        "Format": 2,
+        "Text": "Luke Perrin"
+      },
+      {
+        "Id": "CREDITS0959",
+        "Format": 2,
+        "Text": "Kelly K."
+      },
+      {
+        "Id": "CREDITS0960",
+        "Format": 2,
+        "Text": "Matthew Bulman"
+      },
+      {
+        "Id": "CREDITS0961",
+        "Format": 2,
+        "Text": "Don231"
+      },
+      {
+        "Id": "CREDITS0962",
+        "Format": 2,
+        "Text": "Brian Doyal"
+      },
+      {
+        "Id": "CREDITS0963",
+        "Format": 2,
+        "Text": "Arianna Gonzales"
+      },
+      {
+        "Id": "CREDITS0964",
+        "Format": 2,
+        "Text": "Dave Sacerdote"
+      },
+      {
+        "Id": "CREDITS0965",
+        "Format": 2,
+        "Text": "Deaken"
+      },
+      {
+        "Id": "CREDITS0966",
+        "Format": 2,
+        "Text": "Tapettor"
+      },
+      {
+        "Id": "CREDITS0967",
+        "Format": 2,
+        "Text": "Steven \"Sven\" Mildern"
+      },
+      {
+        "Id": "CREDITS0968",
+        "Format": 2,
+        "Text": "Sebastian Kueck"
+      },
+      {
+        "Id": "CREDITS0969",
+        "Format": 2,
+        "Text": "Adrian M Smith"
+      },
+      {
+        "Id": "CREDITS0970",
+        "Format": 2,
+        "Text": "Fredrik Ehrnstén"
+      },
+      {
+        "Id": "CREDITS0971",
+        "Format": 2,
+        "Text": "Charlie"
+      },
+      {
+        "Id": "CREDITS0972",
+        "Format": 2,
+        "Text": "Taylor Lilley"
+      },
+      {
+        "Id": "CREDITS0973",
+        "Format": 2,
+        "Text": "Carolynn Hoople"
+      },
+      {
+        "Id": "CREDITS0974",
+        "Format": 2,
+        "Text": "The Tyler"
+      },
+      {
+        "Id": "CREDITS0975",
+        "Format": 2,
+        "Text": "Rebecca Plush"
+      },
+      {
+        "Id": "CREDITS0976",
+        "Format": 2,
+        "Text": "Elena Pagliarini"
+      },
+      {
+        "Id": "CREDITS0977",
+        "Format": 2,
+        "Text": "Andrew Fyfe"
+      },
+      {
+        "Id": "CREDITS0978",
+        "Format": 2,
+        "Text": "Zack Garness"
+      },
+      {
+        "Id": "CREDITS0979",
+        "Format": 2,
+        "Text": "Cornelius Reidy IV"
+      },
+      {
+        "Id": "CREDITS0980",
+        "Format": 2,
+        "Text": "Kiran Saujani"
+      },
+      {
+        "Id": "CREDITS0981",
+        "Format": 2,
+        "Text": "Eric \"GRUPopper\" Baldwin"
+      },
+      {
+        "Id": "CREDITS0982",
+        "Format": 2,
+        "Text": "Andrew Kennett-Smith"
+      },
+      {
+        "Id": "CREDITS0983",
+        "Format": 2,
+        "Text": "M Shumate"
+      },
+      {
+        "Id": "CREDITS0984",
+        "Format": 2,
+        "Text": "Chris Whitney"
+      },
+      {
+        "Id": "CREDITS0985",
+        "Format": 2,
+        "Text": "HexCode"
+      },
+      {
+        "Id": "CREDITS0986",
+        "Format": 2,
+        "Text": "Pierre Gianni"
+      },
+      {
+        "Id": "CREDITS0987",
+        "Format": 2,
+        "Text": "William Chien"
+      },
+      {
+        "Id": "CREDITS0988",
+        "Format": 2,
+        "Text": "Connor Delint"
+      },
+      {
+        "Id": "CREDITS0989",
+        "Format": 2,
+        "Text": "Chris \"The Man\" Camp"
+      },
+      {
+        "Id": "CREDITS0990",
+        "Format": 2,
+        "Text": "Nightforge"
+      },
+      {
+        "Id": "CREDITS0991",
+        "Format": 2,
+        "Text": "Tristan Shepherd"
+      },
+      {
+        "Id": "CREDITS0992",
+        "Format": 2,
+        "Text": "Archy18"
+      },
+      {
+        "Id": "CREDITS0993",
+        "Format": 2,
+        "Text": "samuel Mitson"
+      },
+      {
+        "Id": "CREDITS0994",
+        "Format": 2,
+        "Text": "Kyle Swaffar"
+      },
+      {
+        "Id": "CREDITS0995",
+        "Format": 2,
+        "Text": "CDJay"
+      },
+      {
+        "Id": "CREDITS0996",
+        "Format": 2,
+        "Text": "Jan Holtrichter"
+      },
+      {
+        "Id": "CREDITS0997",
+        "Format": 2,
+        "Text": "Michael Pawlak"
+      },
+      {
+        "Id": "CREDITS0998",
+        "Format": 2,
+        "Text": "Gorbi"
+      },
+      {
+        "Id": "CREDITS0999",
+        "Format": 2,
+        "Text": "John Doe"
+      },
+      {
+        "Id": "CREDITS1000",
+        "Format": 2,
+        "Text": "Andreas Reissner"
+      },
+      {
+        "Id": "CREDITS1001",
+        "Format": 2,
+        "Text": "A. L. Miller"
+      },
+      {
+        "Id": "CREDITS1002",
+        "Format": 2,
+        "Text": "Johnny Danger"
+      },
+      {
+        "Id": "CREDITS1003",
+        "Format": 2,
+        "Text": "David Zelasco"
+      },
+      {
+        "Id": "CREDITS1004",
+        "Format": 2,
+        "Text": "Akira \"Sir Squiggles\" Yuan"
+      },
+      {
+        "Id": "CREDITS1005",
+        "Format": 2,
+        "Text": "Dan Pierson"
+      },
+      {
+        "Id": "CREDITS1006",
+        "Format": 2,
+        "Text": "Tom B"
+      },
+      {
+        "Id": "CREDITS1007",
+        "Format": 2,
+        "Text": "John GT"
+      },
+      {
+        "Id": "CREDITS1008",
+        "Format": 2,
+        "Text": "kit-katington"
+      },
+      {
+        "Id": "CREDITS1009",
+        "Format": 2,
+        "Text": "Morten N A"
+      },
+      {
+        "Id": "CREDITS1010",
+        "Format": 2,
+        "Text": "Max Chase"
+      },
+      {
+        "Id": "CREDITS1011",
+        "Format": 2,
+        "Text": "Tamara \"Tricks\" Walters"
+      },
+      {
+        "Id": "CREDITS1012",
+        "Format": 2,
+        "Text": "Richard Cunningham"
+      },
+      {
+        "Id": "CREDITS1013",
+        "Format": 2,
+        "Text": "Nesox Kalim"
+      },
+      {
+        "Id": "CREDITS1014",
+        "Format": 2,
+        "Text": "Callum Young"
+      },
+      {
+        "Id": "CREDITS1015",
+        "Format": 2,
+        "Text": "Theo Meerkerk"
+      },
+      {
+        "Id": "CREDITS1016",
+        "Format": 2,
+        "Text": "Ibrahim Chishti"
+      },
+      {
+        "Id": "CREDITS1017",
+        "Format": 2,
+        "Text": "Joshua Machonga"
+      },
+      {
+        "Id": "CREDITS1018",
+        "Format": 2,
+        "Text": "Aakash Raipancholia"
+      },
+      {
+        "Id": "CREDITS1019",
+        "Format": 2,
+        "Text": "Kyrnu"
+      },
+      {
+        "Id": "CREDITS1020",
+        "Format": 2,
+        "Text": "Paramveer Bhachu"
+      },
+      {
+        "Id": "CREDITS1021",
+        "Format": 2,
+        "Text": "Teqas"
+      },
+      {
+        "Id": "CREDITS1022",
+        "Format": 2,
+        "Text": "David Sofia and Agustin Guerra"
+      },
+      {
+        "Id": "CREDITS1023",
+        "Format": 2,
+        "Text": "Sebastian Javadpoor"
+      },
+      {
+        "Id": "CREDITS1024",
+        "Format": 2,
+        "Text": "Art Gordin"
+      },
+      {
+        "Id": "CREDITS1025",
+        "Format": 2,
+        "Text": "Marcin Zagrodzki"
+      },
+      {
+        "Id": "CREDITS1026",
+        "Format": 2,
+        "Text": "Jonathan Roth"
+      },
+      {
+        "Id": "CREDITS1027",
+        "Format": 2,
+        "Text": "Jonathan Fahl"
+      },
+      {
+        "Id": "CREDITS1028",
+        "Format": 2,
+        "Text": "Maximilian Austin"
+      },
+      {
+        "Id": "CREDITS1029",
+        "Format": 2,
+        "Text": "Ryan Darnell"
+      },
+      {
+        "Id": "CREDITS1030",
+        "Format": 2,
+        "Text": "Brody Pope"
+      },
+      {
+        "Id": "CREDITS1031",
+        "Format": 2,
+        "Text": "Alpan Yıldırım"
+      },
+      {
+        "Id": "CREDITS1032",
+        "Format": 2,
+        "Text": "Ricky L. Darius"
+      },
+      {
+        "Id": "CREDITS1033",
+        "Format": 2,
+        "Text": "Redd Wolfe"
+      },
+      {
+        "Id": "CREDITS1034",
+        "Format": 2,
+        "Text": "Max S. Feinberg"
+      },
+      {
+        "Id": "CREDITS1035",
+        "Format": 2,
+        "Text": "Robert Trebor"
+      },
+      {
+        "Id": "CREDITS1036",
+        "Format": 2,
+        "Text": "Mother Baker"
+      },
+      {
+        "Id": "CREDITS1037",
+        "Format": 2,
+        "Text": "Lisa Simpson"
+      },
+      {
+        "Id": "CREDITS1038",
+        "Format": 2,
+        "Text": "Antonio Lazarini"
+      },
+      {
+        "Id": "CREDITS1039",
+        "Format": 2,
+        "Text": "Farty McFuck"
+      },
+      {
+        "Id": "CREDITS1040",
+        "Format": 2,
+        "Text": "Michael G. Scott"
+      },
+      {
+        "Id": "CREDITS1041",
+        "Format": 2,
+        "Text": "Marcus Nordlander"
+      },
+      {
+        "Id": "CREDITS1042",
+        "Format": 2,
+        "Text": "J-Boogie"
+      },
+      {
+        "Id": "CREDITS1043",
+        "Format": 2,
+        "Text": "Krause"
+      },
+      {
+        "Id": "CREDITS1044",
+        "Format": 2,
+        "Text": "Robert Magnamara Jr."
+      },
+      {
+        "Id": "CREDITS1045",
+        "Format": 2,
+        "Text": "Sean Chivers"
+      },
+      {
+        "Id": "CREDITS1046",
+        "Format": 2,
+        "Text": "Caleb Forney"
+      },
+      {
+        "Id": "CREDITS1047",
+        "Format": 2,
+        "Text": "Gage Hayter"
+      },
+      {
+        "Id": "CREDITS1048",
+        "Format": 2,
+        "Text": "Jim Kolesar"
+      },
+      {
+        "Id": "CREDITS1049",
+        "Format": 2,
+        "Text": "Mark Fischbach"
+      },
+      {
+        "Id": "CREDITS1050",
+        "Format": 2,
+        "Text": "Sonny Bonds"
+      },
+      {
+        "Id": "CREDITS1051",
+        "Format": 2,
+        "Text": "Samuel Read"
+      },
+      {
+        "Id": "CREDITS1052",
+        "Format": 2,
+        "Text": "McSpankley"
+      },
+      {
+        "Id": "CREDITS1053",
+        "Format": 2,
+        "Text": "Detective Iron"
+      },
+      {
+        "Id": "CREDITS1054",
+        "Format": 2,
+        "Text": "Sven Yorgenson"
+      },
+      {
+        "Id": "CREDITS1055",
+        "Format": 2,
+        "Text": "Peter Mun"
+      },
+      {
+        "Id": "CREDITS1056",
+        "Format": 2,
+        "Text": "Det. Lyra Turner"
+      },
+      {
+        "Id": "CREDITS1057",
+        "Format": 2,
+        "Text": "Gabriel Johnson"
+      },
+      {
+        "Id": "CREDITS1058",
+        "Format": 2,
+        "Text": "Unkempt Harold Calhoun"
+      },
+      {
+        "Id": "CREDITS1059",
+        "Format": 2,
+        "Text": "Maximilian Bloomingdale"
+      },
+      {
+        "Id": "CREDITS1060",
+        "Format": 2,
+        "Text": "Oleg Belozeroff"
+      },
+      {
+        "Id": "CREDITS1061",
+        "Format": 2,
+        "Text": "Halley Orion"
+      },
+      {
+        "Id": "CREDITS1062",
+        "Format": 2,
+        "Text": "Ricardo Megadopolous"
+      },
+      {
+        "Id": "CREDITS1063",
+        "Format": 2,
+        "Text": "Hanlan O'Hanrahanan"
+      },
+      {
+        "Id": "CREDITS1064",
+        "Format": 2,
+        "Text": "Mai Wuggles"
+      },
+      {
+        "Id": "CREDITS1065",
+        "Format": 2,
+        "Text": "Bastian"
+      },
+      {
+        "Id": "CREDITS1066",
+        "Format": 2,
+        "Text": "Ryan Hoskin"
+      },
+      {
+        "Id": "CREDITS1067",
+        "Format": 2,
+        "Text": "Tim Obie"
+      },
+      {
+        "Id": "CREDITS1068",
+        "Format": 2,
+        "Text": "Justin Davis"
+      },
+      {
+        "Id": "CREDITS1069",
+        "Format": 2,
+        "Text": "Scott Huang"
+      },
+      {
+        "Id": "CREDITS1070",
+        "Format": 2,
+        "Text": "Jake Rushing"
+      },
+      {
+        "Id": "CREDITS1071",
+        "Format": 2,
+        "Text": "Tom Roy"
+      },
+      {
+        "Id": "CREDITS1072",
+        "Format": 2,
+        "Text": "Julian Godbomber"
+      },
+      {
+        "Id": "CREDITS1073",
+        "Format": 2,
+        "Text": "James Wilkinson"
+      },
+      {
+        "Id": "CREDITS1074",
+        "Format": 2,
+        "Text": "Tony Baloney"
+      },
+      {
+        "Id": "CREDITS1075",
+        "Format": 2,
+        "Text": "Juhana Jaaksi"
+      },
+      {
+        "Id": "CREDITS1076",
+        "Format": 2,
+        "Text": "PC Playtonic Plod"
+      },
+      {
+        "Id": "CREDITS1077",
+        "Format": 2,
+        "Text": "Jonathan Hoad"
+      },
+      {
+        "Id": "CREDITS1078",
+        "Format": 2,
+        "Text": "Andre Donut"
+      },
+      {
+        "Id": "CREDITS1079",
+        "Format": 2,
+        "Text": "luka chovich"
+      },
+      {
+        "Id": "CREDITS1080",
+        "Format": 2,
+        "Text": "Tyler Robbins"
+      },
+      {
+        "Id": "CREDITS1081",
+        "Format": 2,
+        "Text": "Tim McDonald"
+      },
+      {
+        "Id": "CREDITS1082",
+        "Format": 2,
+        "Text": "Jan Kojak"
+      },
+      {
+        "Id": "CREDITS1083",
+        "Format": 2,
+        "Text": "Chris 'Sips' Lovasz"
+      },
+      {
+        "Id": "CREDITS1084",
+        "Format": 2,
+        "Text": "Larry Petska"
+      },
+      {
+        "Id": "CREDITS1085",
+        "Format": 2,
+        "Text": "Sebastian Sevchenko"
+      },
+      {
+        "Id": "CREDITS1086",
+        "Format": 2,
+        "Text": "James Burey"
+      },
+      {
+        "Id": "CREDITS1087",
+        "Format": 2,
+        "Text": "George Crombie"
+      },
+      {
+        "Id": "CREDITS1088",
+        "Format": 2,
+        "Text": "Oyemushan Oleho"
+      },
+      {
+        "Id": "CREDITS1089",
+        "Format": 2,
+        "Text": "Olivia White"
+      },
+      {
+        "Id": "CREDITS1090",
+        "Format": 2,
+        "Text": "Stijn Floridor"
+      },
+      {
+        "Id": "CREDITS1091",
+        "Format": 2,
+        "Text": "Ivan Durak"
+      },
+      {
+        "Id": "CREDITS1092",
+        "Format": 2,
+        "Text": "Alex Porter"
+      },
+      {
+        "Id": "CREDITS1093",
+        "Format": 2,
+        "Text": "Joshua E. Harr"
+      },
+      {
+        "Id": "CREDITS1094",
+        "Format": 2,
+        "Text": "Erik Banner"
+      },
+      {
+        "Id": "CREDITS1095",
+        "Format": 2,
+        "Text": "Vince Clortho"
+      },
+      {
+        "Id": "CREDITS1096",
+        "Format": 2,
+        "Text": "George Carson"
+      },
+      {
+        "Id": "CREDITS1097",
+        "Format": 2,
+        "Text": "Dr_flagella"
+      },
+      {
+        "Id": "CREDITS1098",
+        "Format": 2,
+        "Text": "Elodie Antanashi"
+      },
+      {
+        "Id": "CREDITS1099",
+        "Format": 2,
+        "Text": "Frank Drebin"
+      },
+      {
+        "Id": "CREDITS1100",
+        "Format": 2,
+        "Text": "Jack Papworth"
+      },
+      {
+        "Id": "CREDITS1101",
+        "Format": 2,
+        "Text": "Tim Luckett"
+      },
+      {
+        "Id": "CREDITS1102",
+        "Format": 2,
+        "Text": "Bork Glasgow"
+      },
+      {
+        "Id": "CREDITS1103",
+        "Format": 2,
+        "Text": "Alfonso de Lózar"
+      },
+      {
+        "Id": "CREDITS1104",
+        "Format": 2,
+        "Text": "Piotr Kociubiński"
+      },
+      {
+        "Id": "CREDITS1105",
+        "Format": 2,
+        "Text": "Justin Case"
+      },
+      {
+        "Id": "CREDITS1106",
+        "Format": 2,
+        "Text": "Richard Kuzma"
+      },
+      {
+        "Id": "CREDITS1107",
+        "Format": 2,
+        "Text": "Samuel \"Salem\" Williams"
+      },
+      {
+        "Id": "CREDITS1108",
+        "Format": 2,
+        "Text": "Creed Ironrose"
+      },
+      {
+        "Id": "CREDITS1109",
+        "Format": 2,
+        "Text": "William Taylor"
+      },
+      {
+        "Id": "CREDITS1110",
+        "Format": 2,
+        "Text": "Joshua \"Smalls\" Smith"
+      },
+      {
+        "Id": "CREDITS1111",
+        "Format": 2,
+        "Text": "Mattie O'Hear"
+      },
+      {
+        "Id": "CREDITS1112",
+        "Format": 2,
+        "Text": "Daniel Beardsell"
+      },
+      {
+        "Id": "CREDITS1113",
+        "Format": 2,
+        "Text": "Grizzly McNally"
+      },
+      {
+        "Id": "CREDITS1114",
+        "Format": 2,
+        "Text": "Herbert Matthews-Degar"
+      },
+      {
+        "Id": "CREDITS1115",
+        "Format": 2,
+        "Text": "Stanislav Ca'Botta"
+      },
+      {
+        "Id": "CREDITS1116",
+        "Format": 2,
+        "Text": "Officer Beard"
+      },
+      {
+        "Id": "CREDITS1117",
+        "Format": 2,
+        "Text": "Liam Dodd"
+      },
+      {
+        "Id": "CREDITS1118",
+        "Format": 2,
+        "Text": "Jeffrey Kingston"
+      },
+      {
+        "Id": "CREDITS1119",
+        "Format": 2,
+        "Text": "Larry W. Burlingame"
+      },
+      {
+        "Id": "CREDITS1120",
+        "Format": 2,
+        "Text": "Rick Dixon"
+      },
+      {
+        "Id": "CREDITS1121",
+        "Format": 2,
+        "Text": "Jon Shannow"
+      },
+      {
+        "Id": "CREDITS1122",
+        "Format": 2,
+        "Text": "Jamie Ellis"
+      },
+      {
+        "Id": "CREDITS1123",
+        "Format": 2,
+        "Text": "Chief Inspector Guerin"
+      },
+      {
+        "Id": "CREDITS1124",
+        "Format": 2,
+        "Text": "Jim Kendall"
+      },
+      {
+        "Id": "CREDITS1125",
+        "Format": 2,
+        "Text": "Robert Korden The Third"
+      },
+      {
+        "Id": "CREDITS1126",
+        "Format": 2,
+        "Text": "Mike Quach"
+      },
+      {
+        "Id": "CREDITS1127",
+        "Format": 2,
+        "Text": "Justin Vermillion"
+      },
+      {
+        "Id": "CREDITS1128",
+        "Format": 2,
+        "Text": "Eric Grimes"
+      },
+      {
+        "Id": "CREDITS1129",
+        "Format": 2,
+        "Text": "Nestor Aquino"
+      },
+      {
+        "Id": "CREDITS1130",
+        "Format": 2,
+        "Text": "Ned Bukarica"
+      },
+      {
+        "Id": "CREDITS1131",
+        "Format": 2,
+        "Text": "Felix Beckmann"
+      },
+      {
+        "Id": "CREDITS1132",
+        "Format": 2,
+        "Text": "Damon Trouve"
+      },
+      {
+        "Id": "CREDITS1133",
+        "Format": 2,
+        "Text": "Ryan Underwood"
+      },
+      {
+        "Id": "CREDITS1134",
+        "Format": 2,
+        "Text": "Jonathan Gillette"
+      },
+      {
+        "Id": "CREDITS1135",
+        "Format": 2,
+        "Text": "Constantine Mourn"
+      },
+      {
+        "Id": "CREDITS1136",
+        "Format": 2,
+        "Text": "Michael Shaw"
+      },
+      {
+        "Id": "CREDITS1137",
+        "Format": 2,
+        "Text": "Nor azman"
+      },
+      {
+        "Id": "CREDITS1138",
+        "Format": 2,
+        "Text": "Chand Svare Ghei"
+      },
+      {
+        "Id": "CREDITS1139",
+        "Format": 2,
+        "Text": "Dan Charleston"
+      },
+      {
+        "Id": "CREDITS1140",
+        "Format": 2,
+        "Text": "Scott Hutcheson"
+      },
+      {
+        "Id": "CREDITS1141",
+        "Format": 2,
+        "Text": "Dave Hatton"
+      },
+      {
+        "Id": "CREDITS1142",
+        "Format": 2,
+        "Text": "Chankit Pongdhana"
+      },
+      {
+        "Id": "CREDITS1143",
+        "Format": 2,
+        "Text": "Devlin Hernke"
+      },
+      {
+        "Id": "CREDITS1144",
+        "Format": 2,
+        "Text": "Silvio Meile"
+      },
+      {
+        "Id": "CREDITS1145",
+        "Format": 2,
+        "Text": "Charles Cecil"
+      },
+      {
+        "Id": "CREDITS1146",
+        "Format": 2,
+        "Text": "Fredrik Aberg"
+      },
+      {
+        "Id": "CREDITS1147",
+        "Format": 2,
+        "Text": "Frank Scanlon"
+      },
+      {
+        "Id": "CREDITS1148",
+        "Format": 2,
+        "Text": "Tommy Everts"
+      },
+      {
+        "Id": "CREDITS1149",
+        "Format": 2,
+        "Text": "Nikos Cintron"
+      },
+      {
+        "Id": "CREDITS1150",
+        "Format": 2,
+        "Text": "Eamonn Glenn"
+      },
+      {
+        "Id": "CREDITS1151",
+        "Format": 2,
+        "Text": "Lukas Daniel Klausner"
+      },
+      {
+        "Id": "CREDITS1152",
+        "Format": 2,
+        "Text": "Juliano Simonetti"
+      },
+      {
+        "Id": "CREDITS1153",
+        "Format": 2,
+        "Text": "Dennis Klass"
+      },
+      {
+        "Id": "CREDITS1154",
+        "Format": 2,
+        "Text": "Elias Vella"
+      },
+      {
+        "Id": "CREDITS1155",
+        "Format": 2,
+        "Text": "Haneiro Perez"
+      },
+      {
+        "Id": "CREDITS1156",
+        "Format": 2,
+        "Text": "Paul Cook"
+      },
+      {
+        "Id": "CREDITS1157",
+        "Format": 2,
+        "Text": "Foxman"
+      },
+      {
+        "Id": "CREDITS1158",
+        "Format": 2,
+        "Text": "Aric Barcelona"
+      },
+      {
+        "Id": "CREDITS1159",
+        "Format": 2,
+        "Text": "Stephen Maryniak"
+      },
+      {
+        "Id": "CREDITS1160",
+        "Format": 2,
+        "Text": "Leon Purser"
+      },
+      {
+        "Id": "CREDITS1161",
+        "Format": 2,
+        "Text": "Adama"
+      },
+      {
+        "Id": "CREDITS1162",
+        "Format": 2,
+        "Text": "Rex Kwan-Do"
+      },
+      {
+        "Id": "CREDITS1163",
+        "Format": 2,
+        "Text": "Lake Kubilius"
+      },
+      {
+        "Id": "CREDITS1164",
+        "Format": 2,
+        "Text": "Poots McGillicuddy"
+      },
+      {
+        "Id": "CREDITS1165",
+        "Format": 2,
+        "Text": "Kunihiko Ozaki"
+      },
+      {
+        "Id": "CREDITS1166",
+        "Format": 2,
+        "Text": "Blake Lakewood"
+      },
+      {
+        "Id": "CREDITS1167",
+        "Format": 2,
+        "Text": "Thomas S Chang"
+      },
+      {
+        "Id": "CREDITS1168",
+        "Format": 2,
+        "Text": "Borz"
+      },
+      {
+        "Id": "CREDITS1169",
+        "Format": 2,
+        "Text": "CJ Griffin"
+      },
+      {
+        "Id": "CREDITS1170",
+        "Format": 2,
+        "Text": "Michael Howell"
+      },
+      {
+        "Id": "CREDITS1171",
+        "Format": 2,
+        "Text": "Josh Hunt"
+      },
+      {
+        "Id": "CREDITS1172",
+        "Format": 2,
+        "Text": "James Sawle"
+      },
+      {
+        "Id": "CREDITS1173",
+        "Format": 2,
+        "Text": "Matt Braun"
+      },
+      {
+        "Id": "CREDITS1174",
+        "Format": 2,
+        "Text": "Ryan Fitzgerald"
+      },
+      {
+        "Id": "CREDITS1175",
+        "Format": 2,
+        "Text": "Irwin HEBERT"
+      },
+      {
+        "Id": "CREDITS1176",
+        "Format": 2,
+        "Text": "Diogo Lopes"
+      },
+      {
+        "Id": "CREDITS1177",
+        "Format": 2,
+        "Text": "Cory Larson-Thomas"
+      },
+      {
+        "Id": "CREDITS1178",
+        "Format": 2,
+        "Text": "David E. Olvera"
+      },
+      {
+        "Id": "CREDITS1179",
+        "Format": 2,
+        "Text": "John Elias"
+      },
+      {
+        "Id": "CREDITS1180",
+        "Format": 2,
+        "Text": "Brendan Wade aka Raging Enginah"
+      },
+      {
+        "Id": "CREDITS1181",
+        "Format": 2,
+        "Text": "Da5id"
+      },
+      {
+        "Id": "CREDITS1182",
+        "Format": 2,
+        "Text": "David Phillips"
+      },
+      {
+        "Id": "CREDITS1183",
+        "Format": 2,
+        "Text": "Dave Pallas"
+      },
+      {
+        "Id": "CREDITS1184",
+        "Format": 2,
+        "Text": "Nico Garibay"
+      },
+      {
+        "Id": "CREDITS1185",
+        "Format": 2,
+        "Text": "Revek"
+      },
+      {
+        "Id": "CREDITS1186",
+        "Format": 2,
+        "Text": "Geoffrey Silk"
+      },
+      {
+        "Id": "CREDITS1187",
+        "Format": 2,
+        "Text": "Marc Elxnat"
+      },
+      {
+        "Id": "CREDITS1188",
+        "Format": 2,
+        "Text": "Benjamin J Sauer"
+      },
+      {
+        "Id": "CREDITS1189",
+        "Format": 2,
+        "Text": "Chasen R. Chandler"
+      },
+      {
+        "Id": "CREDITS1190",
+        "Format": 2,
+        "Text": "Murathan Kalyoncu"
+      },
+      {
+        "Id": "CREDITS1191",
+        "Format": 2,
+        "Text": "William Taylor"
+      },
+      {
+        "Id": "CREDITS1192",
+        "Format": 2,
+        "Text": "Josh Smith"
+      },
+      {
+        "Id": "CREDITS1193",
+        "Format": 2,
+        "Text": "Billy Maher"
+      },
+      {
+        "Id": "CREDITS1194",
+        "Format": 2,
+        "Text": "Daniel Beardsell"
+      },
+      {
+        "Id": "CREDITS1195",
+        "Format": 2,
+        "Text": "NallyO"
+      },
+      {
+        "Id": "CREDITS1196",
+        "Format": 2,
+        "Text": "Christopher Herbert"
+      },
+      {
+        "Id": "CREDITS1197",
+        "Format": 2,
+        "Text": "Stanislav Ca'Botta"
+      },
+      {
+        "Id": "CREDITS1198",
+        "Format": 2,
+        "Text": "Joseph Guzik"
+      },
+      {
+        "Id": "CREDITS1199",
+        "Format": 2,
+        "Text": "Liam Dodd"
+      },
+      {
+        "Id": "CREDITS1200",
+        "Format": 2,
+        "Text": "Tom Blessington"
+      },
+      {
+        "Id": "CREDITS1201",
+        "Format": 2,
+        "Text": "Bryan Burlingame"
+      },
+      {
+        "Id": "CREDITS1202",
+        "Format": 2,
+        "Text": "Richard A. Dixon, Jr."
+      },
+      {
+        "Id": "CREDITS1203",
+        "Format": 2,
+        "Text": "Patrick Ervine"
+      },
+      {
+        "Id": "CREDITS1204",
+        "Format": 2,
+        "Text": "Jamie Ellis"
+      },
+      {
+        "Id": "CREDITS1205",
+        "Format": 2,
+        "Text": "Chris Guerin"
+      },
+      {
+        "Id": "CREDITS1206",
+        "Format": 2,
+        "Text": "James Kendall"
+      },
+      {
+        "Id": "CREDITS1207",
+        "Format": 2,
+        "Text": "Robert Korden"
+      },
+      {
+        "Id": "CREDITS1208",
+        "Format": 2,
+        "Text": "Mike Quach"
+      },
+      {
+        "Id": "CREDITS1209",
+        "Format": 2,
+        "Text": "Justin Vermillion"
+      },
+      {
+        "Id": "CREDITS1210",
+        "Format": 2,
+        "Text": "Eric Grimes"
+      },
+      {
+        "Id": "CREDITS1211",
+        "Format": 2,
+        "Text": "Nestor Aquino-Serrano"
+      },
+      {
+        "Id": "CREDITS1212",
+        "Format": 2,
+        "Text": "Joshua Giuliano"
+      },
+      {
+        "Id": "CREDITS1213",
+        "Format": 2,
+        "Text": "Ned Bukarica"
+      },
+      {
+        "Id": "CREDITS1214",
+        "Format": 2,
+        "Text": "Felix Beckmann"
+      },
+      {
+        "Id": "CREDITS1215",
+        "Format": 2,
+        "Text": "KingWzrdd"
+      },
+      {
+        "Id": "CREDITS1216",
+        "Format": 2,
+        "Text": "Ryan Underwood"
+      },
+      {
+        "Id": "CREDITS1217",
+        "Format": 2,
+        "Text": "Jonathan Gillette"
+      },
+      {
+        "Id": "CREDITS1218",
+        "Format": 2,
+        "Text": "Jacob \"Ryoku\" Walker"
+      },
+      {
+        "Id": "CREDITS1219",
+        "Format": 2,
+        "Text": "Michael Shaw"
+      },
+      {
+        "Id": "CREDITS1220",
+        "Format": 2,
+        "Text": "Nor Azman"
+      },
+      {
+        "Id": "CREDITS1221",
+        "Format": 2,
+        "Text": "Chand Svare Ghei - Moonknight"
+      },
+      {
+        "Id": "CREDITS1222",
+        "Format": 2,
+        "Text": "Daniel Charleston"
+      },
+      {
+        "Id": "CREDITS1223",
+        "Format": 2,
+        "Text": "Scott Hutcheson"
+      },
+      {
+        "Id": "CREDITS1224",
+        "Format": 2,
+        "Text": "Dave Hatton"
+      },
+      {
+        "Id": "CREDITS1225",
+        "Format": 2,
+        "Text": "Chankit Pongdhana"
+      },
+      {
+        "Id": "CREDITS1226",
+        "Format": 2,
+        "Text": "Devlin Hernke"
+      },
+      {
+        "Id": "CREDITS1227",
+        "Format": 2,
+        "Text": "Silvio Meile"
+      },
+      {
+        "Id": "CREDITS1228",
+        "Format": 2,
+        "Text": "Charles Cecil"
+      },
+      {
+        "Id": "CREDITS1229",
+        "Format": 2,
+        "Text": "Fredrik Åberg"
+      },
+      {
+        "Id": "CREDITS1230",
+        "Format": 2,
+        "Text": "Allaghan"
+      },
+      {
+        "Id": "CREDITS1231",
+        "Format": 2,
+        "Text": "P Thomas Everts Jr"
+      },
+      {
+        "Id": "CREDITS1232",
+        "Format": 2,
+        "Text": "Nikos Cintron"
+      },
+      {
+        "Id": "CREDITS1233",
+        "Format": 2,
+        "Text": "Eamonn Glenn"
+      },
+      {
+        "Id": "CREDITS1234",
+        "Format": 2,
+        "Text": "Lukas Daniel Klausner"
+      },
+      {
+        "Id": "CREDITS1235",
+        "Format": 2,
+        "Text": "ReDGE"
+      },
+      {
+        "Id": "CREDITS1236",
+        "Format": 2,
+        "Text": "Dennis Klass"
+      },
+      {
+        "Id": "CREDITS1237",
+        "Format": 2,
+        "Text": "Michael Vella"
+      },
+      {
+        "Id": "CREDITS1238",
+        "Format": 2,
+        "Text": "Haneiro Perez"
+      },
+      {
+        "Id": "CREDITS1239",
+        "Format": 2,
+        "Text": "Paul Cook"
+      },
+      {
+        "Id": "CREDITS1240",
+        "Format": 2,
+        "Text": "Michael"
+      },
+      {
+        "Id": "CREDITS1241",
+        "Format": 2,
+        "Text": "Aric Barcelona"
+      },
+      {
+        "Id": "CREDITS1242",
+        "Format": 2,
+        "Text": "Stephen Maryniak"
+      },
+      {
+        "Id": "CREDITS1243",
+        "Format": 2,
+        "Text": "Terry Purser-Barriff"
+      },
+      {
+        "Id": "CREDITS1244",
+        "Format": 2,
+        "Text": "Tobias Beckh"
+      },
+      {
+        "Id": "CREDITS1245",
+        "Format": 2,
+        "Text": "Dirtyponcho"
+      },
+      {
+        "Id": "CREDITS1246",
+        "Format": 2,
+        "Text": "Lake Kubilius"
+      },
+      {
+        "Id": "CREDITS1247",
+        "Format": 2,
+        "Text": "Richard N."
+      },
+      {
+        "Id": "CREDITS1248",
+        "Format": 2,
+        "Text": "Kunihiko Ozaki"
+      },
+      {
+        "Id": "CREDITS1249",
+        "Format": 2,
+        "Text": "Bryce"
+      },
+      {
+        "Id": "CREDITS1250",
+        "Format": 2,
+        "Text": "Thomas Mulvany"
+      },
+      {
+        "Id": "CREDITS1251",
+        "Format": 2,
+        "Text": "Harry Woods"
+      },
+      {
+        "Id": "CREDITS1252",
+        "Format": 2,
+        "Text": "Matthew Hollinger"
+      },
+      {
+        "Id": "CREDITS1253",
+        "Format": 2,
+        "Text": "Vinny Souto"
+      },
+      {
+        "Id": "CREDITS1254",
+        "Format": 2,
+        "Text": "Oliver Schulz"
+      },
+      {
+        "Id": "CREDITS1255",
+        "Format": 2,
+        "Text": "Frankie Kuo"
+      },
+      {
+        "Id": "CREDITS1256",
+        "Format": 2,
+        "Text": "Grace Parkin"
+      },
+      {
+        "Id": "CREDITS1257",
+        "Format": 2,
+        "Text": "Chris Sellek"
+      },
+      {
+        "Id": "CREDITS1258",
+        "Format": 2,
+        "Text": "Artemiy Kozlov"
+      },
+      {
+        "Id": "CREDITS1259",
+        "Format": 2,
+        "Text": "Seth Woolwine"
+      },
+      {
+        "Id": "CREDITS1260",
+        "Format": 2,
+        "Text": "Andrew Harris"
+      },
+      {
+        "Id": "CREDITS1261",
+        "Format": 2,
+        "Text": "João \"Greed\" Gouveia"
+      },
+      {
+        "Id": "CREDITS1262",
+        "Format": 2,
+        "Text": "Kai Holmes"
+      },
+      {
+        "Id": "CREDITS1263",
+        "Format": 2,
+        "Text": "UlfRacoon"
+      },
+      {
+        "Id": "CREDITS1264",
+        "Format": 2,
+        "Text": "Kyle C. Henderson"
+      },
+      {
+        "Id": "CREDITS1265",
+        "Format": 2,
+        "Text": "Morson Canetti"
+      },
+      {
+        "Id": "CREDITS1266",
+        "Format": 2,
+        "Text": "RIKUSYO"
+      },
+      {
+        "Id": "CREDITS1267",
+        "Format": 2,
+        "Text": "Tom Heinola"
+      },
+      {
+        "Id": "CREDITS1268",
+        "Format": 2,
+        "Text": "Hunter Chantiam"
+      },
+      {
+        "Id": "CREDITS1269",
+        "Format": 2,
+        "Text": "Charles Renfro"
+      },
+      {
+        "Id": "CREDITS1270",
+        "Format": 2,
+        "Text": "Dweomer"
+      },
+      {
+        "Id": "CREDITS1271",
+        "Format": 2,
+        "Text": "Matthew Whitrock"
+      },
+      {
+        "Id": "CREDITS1272",
+        "Format": 2,
+        "Text": "Nastassia Pabiarzhyna"
+      },
+      {
+        "Id": "CREDITS1273",
+        "Format": 2,
+        "Text": "James Joyner"
+      },
+      {
+        "Id": "CREDITS1274",
+        "Format": 2,
+        "Text": "Dank"
+      },
+      {
+        "Id": "CREDITS1275",
+        "Format": 2,
+        "Text": "Zach Stewart"
+      },
+      {
+        "Id": "CREDITS1276",
+        "Format": 2,
+        "Text": "Sam Armbruster"
+      },
+      {
+        "Id": "CREDITS1277",
+        "Format": 2,
+        "Text": "Bendegúz Bánszki"
+      },
+      {
+        "Id": "CREDITS1278",
+        "Format": 2,
+        "Text": "Casey Ross"
+      },
+      {
+        "Id": "CREDITS1279",
+        "Format": 2,
+        "Text": "Eric Tjossem"
+      },
+      {
+        "Id": "CREDITS1280",
+        "Format": 2,
+        "Text": "Matt Field"
+      },
+      {
+        "Id": "CREDITS1281",
+        "Format": 2,
+        "Text": "Rayne Forsyth"
+      },
+      {
+        "Id": "CREDITS1282",
+        "Format": 2,
+        "Text": "Wong Shi Quan - Singapore"
+      },
+      {
+        "Id": "CREDITS1283",
+        "Format": 2,
+        "Text": "Niko \"Doomspeed\" Xie"
+      },
+      {
+        "Id": "CREDITS1284",
+        "Format": 2,
+        "Text": "James Maguire"
+      },
+      {
+        "Id": "CREDITS1285",
+        "Format": 2,
+        "Text": "Tobias 'Dopefish' Lundmark"
+      },
+      {
+        "Id": "CREDITS1286",
+        "Format": 2,
+        "Text": "Kiagus Raihan"
+      },
+      {
+        "Id": "CREDITS1287",
+        "Format": 2,
+        "Text": "Andrew Fraser"
+      },
+      {
+        "Id": "CREDITS1288",
+        "Format": 2,
+        "Text": "Michael Hayward"
+      },
+      {
+        "Id": "CREDITS1289",
+        "Format": 2,
+        "Text": "Anon E. Muss"
+      },
+      {
+        "Id": "CREDITS1290",
+        "Format": 2,
+        "Text": "Thomas Christiansen"
+      },
+      {
+        "Id": "CREDITS1291",
+        "Format": 2,
+        "Text": "James Green"
+      },
+      {
+        "Id": "CREDITS1292",
+        "Format": 2,
+        "Text": "Orion Adrian"
+      },
+      {
+        "Id": "CREDITS1293",
+        "Format": 2,
+        "Text": "Emmett Kuhn"
+      },
+      {
+        "Id": "CREDITS1294",
+        "Format": 2,
+        "Text": "Wouter Bijnsdorp"
+      },
+      {
+        "Id": "CREDITS1295",
+        "Format": 2,
+        "Text": "Josué Monchan"
+      },
+      {
+        "Id": "CREDITS1296",
+        "Format": 2,
+        "Text": "Alex Thompson"
+      },
+      {
+        "Id": "CREDITS1297",
+        "Format": 2,
+        "Text": "John Clyde"
+      },
+      {
+        "Id": "CREDITS1298",
+        "Format": 2,
+        "Text": "Thomas Mullaney"
+      },
+      {
+        "Id": "CREDITS1299",
+        "Format": 2,
+        "Text": "Oddyseeh (Tru)"
+      }
+    ]
+  }
+}

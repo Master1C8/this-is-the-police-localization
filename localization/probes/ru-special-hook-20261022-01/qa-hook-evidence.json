@@ -1,0 +1,10 @@
+{
+  "status": "single-disposable-hook-verified-runtime-pending",
+  "mustNotShip": true,
+  "releaseAssemblySha256": "7ae61f7a74d33f57b4da2a80dcfecd3d237a8a58efd3396daeee8b9d399fbf36",
+  "outputAssemblySha256": "c588ec68e80638297ce760c217a1746b207325bd4a74f5c45fcf33f696bba73e",
+  "bridgeSha256": "a9be7db4a480b8a3283a3cea36b950db896ca7b590c49d6fe113172497b9a4b9",
+  "originalMethodsCompared": 12988,
+  "releaseInstructionProjectionExact": true,
+  "changedMethod": "System.Void InputManager::Update()"
+}

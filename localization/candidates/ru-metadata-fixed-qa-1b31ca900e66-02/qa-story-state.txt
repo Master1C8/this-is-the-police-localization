@@ -1,0 +1,135 @@
+choiceResult=1 branch=S05-1
+isPlaying=True locale=RussianVNRevival scene=MainMenu timeScale=1
+playerInstance=-4404 enabled=True active=True
+player.sceneId=S05-1
+player.current=S05-1(Clone) (StoryScene)
+player.request=
+player.eventRaised=False
+story=S05-1 showingChoice=False finished=False
+text=<b>ДЖЕК:</b> Вали нахуй из моего милого уютного сарая, Фрэнк. font=Roboto-Regular SDF VN Revival
+text=Наверное, я самый популярный начальник полиции в истории города. Признаюсь, думал об этом не раз, порой даже с некоторой гордостью. font=Roboto-Black SDF VN Revival
+text=Нажмите любую кнопку, чтобы продолжить font=Roboto-Regular SDF VN Revival
+text=Пауза font=Roboto-Regular SDF VN Revival
+text=Пропустить реплику font=Roboto-Regular SDF VN Revival
+text=Удерживайте, чтобы пропустить font=Roboto-Regular SDF VN Revival
+text=Русский (VN Revival) font=Roboto-Black SDF VN Revival
+text=日本語 font=Roboto-Black SDF VN Revival
+text=Chinese font=Roboto-Black SDF VN Revival
+text=Español font=Roboto-Black SDF VN Revival
+text=Português font=Roboto-Black SDF VN Revival
+text=Français font=Roboto-Black SDF VN Revival
+text=Русский font=Roboto-Black SDF VN Revival
+text=Deutsch font=Roboto-Black SDF VN Revival
+text=English font=Roboto-Black SDF VN Revival
+text=2560x1600 font=Roboto-Black SDF VN Revival
+text=2048x1280 font=Roboto-Black SDF VN Revival
+text=1680x1050 font=Roboto-Black SDF VN Revival
+text=1650x1050 font=Roboto-Black SDF VN Revival
+text=1440x900 font=Roboto-Black SDF VN Revival
+text=1280x800 font=Roboto-Black SDF VN Revival
+text=1152x720 font=Roboto-Black SDF VN Revival
+text=1024x768 font=Roboto-Black SDF VN Revival
+text=1024x640 font=Roboto-Black SDF VN Revival
+text=840x525 font=Roboto-Black SDF VN Revival
+text=825x525 font=Roboto-Black SDF VN Revival
+text=800x600 font=Roboto-Black SDF VN Revival
+text=ВЫКЛ. font=Roboto-Black SDF VN Revival
+text=40% font=Roboto-Black SDF VN Revival
+text=Максимум font=Roboto-Black SDF VN Revival
+text=Графика font=Roboto-Black SDF VN Revival
+text=97% font=Roboto-Black SDF VN Revival
+text=Низкое font=Roboto-Black SDF VN Revival
+text=ВЫКЛ. font=Roboto-Black SDF VN Revival
+text=Системный font=Roboto-Black SDF VN Revival
+text=30% font=Roboto-Black SDF VN Revival
+text=4X font=Roboto-Black SDF VN Revival
+text=Версия: 1.1.3.0 font=Roboto-Regular SDF VN Revival
+text=10% font=Roboto-Black SDF VN Revival
+text=ВКЛ. font=Roboto-Black SDF VN Revival
+text=Полное font=Roboto-Black SDF VN Revival
+text=ВЫХОД font=Roboto-Black SDF VN Revival
+text=ВЫКЛ. font=Roboto-Black SDF VN Revival
+text=Прочее font=Roboto-Black SDF VN Revival
+text=Игровой font=Roboto-Black SDF VN Revival
+text=10% font=Roboto-Black SDF VN Revival
+text=НАСТРОЙКИ font=Roboto-Black SDF VN Revival
+text=Язык font=Roboto-Black SDF VN Revival
+text=90% font=Roboto-Black SDF VN Revival
+text=96% font=Roboto-Black SDF VN Revival
+text=Графика font=Roboto-Black SDF VN Revival
+text=Эффекты font=Roboto-Black SDF VN Revival
+text=ВКЛ. font=Roboto-Black SDF VN Revival
+text=Назад font=Roboto-Black SDF VN Revival
+text=80% font=Roboto-Black SDF VN Revival
+text=Сюжет font=Roboto-Black SDF VN Revival
+text=Звук font=Roboto-Black SDF VN Revival
+text=Разрешение font=Roboto-Black SDF VN Revival
+text=Назад font=Roboto-Black SDF VN Revival
+text=ВЫКЛ. font=Roboto-Black SDF VN Revival
+text=Безопасная область экрана font=Roboto-Black SDF VN Revival
+text=80% font=Roboto-Black SDF VN Revival
+text=40% font=Roboto-Black SDF VN Revival
+text=Курсор font=Roboto-Black SDF VN Revival
+text=98% font=Roboto-Black SDF VN Revival
+text=Максимум font=Roboto-Black SDF VN Revival
+text=40% font=Roboto-Black SDF VN Revival
+text=Звук font=Roboto-Black SDF VN Revival
+text=ВЫКЛ. font=Roboto-Black SDF VN Revival
+text=30% font=Roboto-Black SDF VN Revival
+text=Режим экрана font=Roboto-Black SDF VN Revival
+text=Вибрация font=Roboto-Black SDF VN Revival
+text=20% font=Roboto-Black SDF VN Revival
+text=Сглаживание font=Roboto-Black SDF VN Revival
+text=60% font=Roboto-Black SDF VN Revival
+text=В окне font=Roboto-Black SDF VN Revival
+text=Таблица лидеров font=Roboto-Black SDF VN Revival
+text=ВЫКЛ. font=Roboto-Black SDF VN Revival
+text=92% font=Roboto-Black SDF VN Revival
+text=8X font=Roboto-Black SDF VN Revival
+text=50% font=Roboto-Black SDF VN Revival
+text=ВКЛ. font=Roboto-Black SDF VN Revival
+text=Назад font=Roboto-Black SDF VN Revival
+text=ВЫКЛ. font=Roboto-Black SDF VN Revival
+text=60% font=Roboto-Black SDF VN Revival
+text=30% font=Roboto-Black SDF VN Revival
+text=НОВАЯ ИГРА font=Roboto-Black SDF VN Revival
+text=ВЫКЛ. font=Roboto-Black SDF VN Revival
+text=Видеоролики font=Roboto-Black SDF VN Revival
+text=70% font=Roboto-Black SDF VN Revival
+text=93% font=Roboto-Black SDF VN Revival
+text=НАСТРОЙКИ font=Roboto-Black SDF VN Revival
+text=Вертикальная синхронизация font=Roboto-Black SDF VN Revival
+text=Звуковые эффекты font=Roboto-Black SDF VN Revival
+text=20% font=Roboto-Black SDF VN Revival
+text=90% font=Roboto-Black SDF VN Revival
+text=50% font=Roboto-Black SDF VN Revival
+text=20% font=Roboto-Black SDF VN Revival
+text=90% font=Roboto-Black SDF VN Revival
+text=Назад font=Roboto-Black SDF VN Revival
+text=Геймпад font=Roboto-Black SDF VN Revival
+text=Музыка font=Roboto-Black SDF VN Revival
+text=91% font=Roboto-Black SDF VN Revival
+text=94% font=Roboto-Black SDF VN Revival
+text=70% font=Roboto-Black SDF VN Revival
+text=Максимум font=Roboto-Black SDF VN Revival
+text=Сюжет font=Roboto-Black SDF VN Revival
+text=95% font=Roboto-Black SDF VN Revival
+text=90% font=Roboto-Black SDF VN Revival
+text=10% font=Roboto-Black SDF VN Revival
+text=99% font=Roboto-Black SDF VN Revival
+text=80% font=Roboto-Black SDF VN Revival
+text=70% font=Roboto-Black SDF VN Revival
+text=НОВАЯ ИГРА font=Roboto-Black SDF VN Revival
+text=Хроматическая аберрация font=Roboto-Black SDF VN Revival
+text=2X font=Roboto-Black SDF VN Revival
+text=На весь экран font=Roboto-Black SDF VN Revival
+text=Песочница font=Roboto-Black SDF VN Revival
+text=60% font=Roboto-Black SDF VN Revival
+text=ВЫКЛ. font=Roboto-Black SDF VN Revival
+text=Назад font=Roboto-Black SDF VN Revival
+text=Назад font=Roboto-Black SDF VN Revival
+text=50% font=Roboto-Black SDF VN Revival
+text=100% font=Roboto-Black SDF VN Revival
+text=ВКЛ. font=Roboto-Black SDF VN Revival
+text=Прочее font=Roboto-Black SDF VN Revival
+text=Применить font=Roboto-Black SDF VN Revival

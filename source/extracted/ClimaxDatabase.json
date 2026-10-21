@@ -1,0 +1,314 @@
+{
+  "assetPathId": 39261,
+  "data": {
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+      "m_FileID": 16777216,
+      "m_PathID": 5670699008
+    },
+    "m_Name": "ClimaxDatabase",
+    "Items": [
+      {
+        "Id": "CLIMAX0001",
+        "Plan": 1,
+        "LocationId": "LOCATION3001",
+        "Day": 1,
+        "Time": 0.0,
+        "Duration": 0.0,
+        "NumDetectives": 2
+      },
+      {
+        "Id": "CLIMAX0002",
+        "Plan": 1,
+        "LocationId": "LOCATION0058",
+        "Day": 1,
+        "Time": 0.0,
+        "Duration": 0.0,
+        "NumDetectives": 1
+      },
+      {
+        "Id": "CLIMAX0003",
+        "Plan": 1,
+        "LocationId": "LOCATION0146",
+        "Day": 2,
+        "Time": 0.0,
+        "Duration": 0.0,
+        "NumDetectives": 4
+      },
+      {
+        "Id": "CLIMAX0004",
+        "Plan": 1,
+        "LocationId": "LOCATION0006",
+        "Day": 3,
+        "Time": 0.0,
+        "Duration": 0.0,
+        "NumDetectives": 3
+      },
+      {
+        "Id": "CLIMAX0005",
+        "Plan": 1,
+        "LocationId": "LOCATION0010",
+        "Day": 12,
+        "Time": 0.0,
+        "Duration": 0.0,
+        "NumDetectives": 3
+      },
+      {
+        "Id": "CLIMAX0006",
+        "Plan": 1,
+        "LocationId": "LOCATION0004",
+        "Day": 4,
+        "Time": 0.0,
+        "Duration": 0.0,
+        "NumDetectives": 2
+      },
+      {
+        "Id": "CLIMAX0007",
+        "Plan": 1,
+        "LocationId": "LOCATION0052",
+        "Day": 5,
+        "Time": 0.0,
+        "Duration": 0.0,
+        "NumDetectives": 4
+      },
+      {
+        "Id": "CLIMAX0008",
+        "Plan": 1,
+        "LocationId": "LOCATION0070",
+        "Day": 6,
+        "Time": 0.0,
+        "Duration": 0.0,
+        "NumDetectives": 5
+      },
+      {
+        "Id": "CLIMAX0009",
+        "Plan": 1,
+        "LocationId": "LOCATION0042",
+        "Day": 7,
+        "Time": 0.0,
+        "Duration": 0.0,
+        "NumDetectives": 3
+      },
+      {
+        "Id": "CLIMAX0010",
+        "Plan": 1,
+        "LocationId": "LOCATION2007",
+        "Day": 4,
+        "Time": 0.0,
+        "Duration": 0.0,
+        "NumDetectives": 2
+      },
+      {
+        "Id": "CLIMAX0011",
+        "Plan": 1,
+        "LocationId": "LOCATION0057",
+        "Day": 8,
+        "Time": 0.0,
+        "Duration": 0.0,
+        "NumDetectives": 4
+      },
+      {
+        "Id": "CLIMAX0012",
+        "Plan": 1,
+        "LocationId": "LOCATION0146",
+        "Day": 7,
+        "Time": 0.0,
+        "Duration": 0.0,
+        "NumDetectives": 1
+      },
+      {
+        "Id": "CLIMAX0013",
+        "Plan": 1,
+        "LocationId": "LOCATION0052",
+        "Day": 9,
+        "Time": 0.0,
+        "Duration": 0.0,
+        "NumDetectives": 3
+      },
+      {
+        "Id": "CLIMAX0014",
+        "Plan": 1,
+        "LocationId": "LOCATION0081",
+        "Day": 10,
+        "Time": 0.0,
+        "Duration": 0.0,
+        "NumDetectives": 5
+      },
+      {
+        "Id": "CLIMAX0015",
+        "Plan": 1,
+        "LocationId": "LOCATION0152",
+        "Day": 11,
+        "Time": 0.0,
+        "Duration": 0.0,
+        "NumDetectives": 4
+      },
+      {
+        "Id": "CLIMAX0016",
+        "Plan": 1,
+        "LocationId": "LOCATION0040",
+        "Day": 14,
+        "Time": 0.0,
+        "Duration": 0.0,
+        "NumDetectives": 2
+      },
+      {
+        "Id": "CLIMAX0017",
+        "Plan": 1,
+        "LocationId": "LOCATION0111",
+        "Day": 13,
+        "Time": 0.0,
+        "Duration": 0.0,
+        "NumDetectives": 5
+      },
+      {
+        "Id": "CLIMAX1001",
+        "Plan": 0,
+        "LocationId": "LOCATION0066",
+        "Day": 1,
+        "Time": 0.0,
+        "Duration": 0.0,
+        "NumDetectives": 1
+      },
+      {
+        "Id": "CLIMAX1002",
+        "Plan": 0,
+        "LocationId": "LOCATION0068",
+        "Day": 1,
+        "Time": 0.0,
+        "Duration": 0.0,
+        "NumDetectives": 3
+      },
+      {
+        "Id": "CLIMAX1003",
+        "Plan": 0,
+        "LocationId": "LOCATION0146",
+        "Day": 2,
+        "Time": 0.0,
+        "Duration": 0.0,
+        "NumDetectives": 4
+      },
+      {
+        "Id": "CLIMAX1004",
+        "Plan": 0,
+        "LocationId": "LOCATION0127",
+        "Day": 3,
+        "Time": 0.0,
+        "Duration": 0.0,
+        "NumDetectives": 2
+      },
+      {
+        "Id": "CLIMAX1005",
+        "Plan": 0,
+        "LocationId": "LOCATION0146",
+        "Day": 3,
+        "Time": 0.0,
+        "Duration": 0.0,
+        "NumDetectives": 3
+      },
+      {
+        "Id": "CLIMAX1006",
+        "Plan": 0,
+        "LocationId": "LOCATION0006",
+        "Day": 4,
+        "Time": 0.0,
+        "Duration": 0.0,
+        "NumDetectives": 5
+      },
+      {
+        "Id": "CLIMAX1007",
+        "Plan": 0,
+        "LocationId": "LOCATION0128",
+        "Day": 5,
+        "Time": 0.0,
+        "Duration": 0.0,
+        "NumDetectives": 1
+      },
+      {
+        "Id": "CLIMAX1008",
+        "Plan": 0,
+        "LocationId": "LOCATION0127",
+        "Day": 6,
+        "Time": 0.0,
+        "Duration": 0.0,
+        "NumDetectives": 5
+      },
+      {
+        "Id": "CLIMAX1009",
+        "Plan": 0,
+        "LocationId": "LOCATION0152",
+        "Day": 7,
+        "Time": 0.0,
+        "Duration": 0.0,
+        "NumDetectives": 2
+      },
+      {
+        "Id": "CLIMAX1010",
+        "Plan": 0,
+        "LocationId": "LOCATION0060",
+        "Day": 8,
+        "Time": 0.0,
+        "Duration": 0.0,
+        "NumDetectives": 3
+      },
+      {
+        "Id": "CLIMAX1011",
+        "Plan": 0,
+        "LocationId": "LOCATION0070",
+        "Day": 8,
+        "Time": 0.0,
+        "Duration": 0.0,
+        "NumDetectives": 3
+      },
+      {
+        "Id": "CLIMAX1012",
+        "Plan": 0,
+        "LocationId": "LOCATION3024",
+        "Day": 9,
+        "Time": 0.0,
+        "Duration": 0.0,
+        "NumDetectives": 4
+      },
+      {
+        "Id": "CLIMAX1013",
+        "Plan": 0,
+        "LocationId": "LOCATION0062",
+        "Day": 10,
+        "Time": 0.0,
+        "Duration": 0.0,
+        "NumDetectives": 5
+      },
+      {
+        "Id": "CLIMAX1014",
+        "Plan": 0,
+        "LocationId": "LOCATION2007",
+        "Day": 11,
+        "Time": 0.0,
+        "Duration": 0.0,
+        "NumDetectives": 2
+      },
+      {
+        "Id": "CLIMAX1015",
+        "Plan": 0,
+        "LocationId": "LOCATION0043",
+        "Day": 12,
+        "Time": 0.0,
+        "Duration": 0.0,
+        "NumDetectives": 4
+      },
+      {
+        "Id": "CLIMAX1016",
+        "Plan": 0,
+        "LocationId": "LOCATION0112",
+        "Day": 13,
+        "Time": 0.0,
+        "Duration": 0.0,
+        "NumDetectives": 4
+      }
+    ]
+  }
+}

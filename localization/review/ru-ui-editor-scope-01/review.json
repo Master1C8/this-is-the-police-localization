@@ -1,0 +1,17 @@
+{
+  "kind": "pinned-player-UI-editor-test-scope-adjudication",
+  "candidateSha256": "1b31ca900e66a14fcb8bed6070f1863e869293e189692b649eb9788c8e3c6259",
+  "retainedSourceReviewSha256": "66eaf78c541965d26a07cc3d8bd755e162bbc29631e99f939ce26abbe4b0911f",
+  "originalSerializedFilesRechecked": 46,
+  "serializedTestMethodReferences": 0,
+  "directAssemblyCallerCount": 0,
+  "sourceFileSha256": "e7e16c95a7cf62b44584fa670139f4d1cfcf3e4ca8f90a03e71746b6680520bb",
+  "decision": "Normal FullScreenMessageWindow production strings use the already-reviewed save/load localized keys. Public ScreenFade.ShowTestMessage is marked ContextMenu, adds an editor Inspector command and has no direct production caller or serialized entrypoint in the pinned player. Its Message/Close test literals are excluded as editor test content, distinct from retained player debug-overlay labels which remain included.",
+  "documentation": "https://docs.unity3d.com/es/530/ScriptReference/ContextMenu.html",
+  "documentationFact": "Unity documents ContextMenu as commands invoked from the attached script Inspector context menu.",
+  "inferenceBoundary": "Pinnned Unity Player scope from source attribute, direct-call scan, complete original serialized method-name scan and absent editor Inspector. Not a universal claim against externally injected reflection/debugger execution. No test method executed.",
+  "productionRowsExactCurrent": 7,
+  "newSemanticTranslationReadsCredited": 0,
+  "native": "Error/retry windows not deliberately triggered; source callback direction remains separately reviewed.",
+  "visibilityQualification": "Source method is public, not private; visibility alone does not create a player UI entrypoint. The bounded scope decision relies on the editor attribute and entrypoint scans."
+}

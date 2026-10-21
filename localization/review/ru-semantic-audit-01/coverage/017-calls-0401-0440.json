@@ -1,0 +1,172 @@
+{
+  "kind": "actual-source-target-semantic-read-receipt",
+  "reviewer": "assigned assistant; original author; not independent",
+  "auditManifestSha256": "5fbf56045003a449c1781ef51b34a369d580f8b8ffb24583a32c37ec8c0ec978",
+  "batch": "localization/ru/batches/017-calls-0401-0440.jsonl",
+  "batchSha256": "5e0e5178d8483a52113df517635fc9be891d4f939e3e6e5b0849b7459f042a89",
+  "range": [
+    0,
+    50
+  ],
+  "reviewedFields": [
+    "complete English source",
+    "complete Russian target"
+  ],
+  "reviewedUids": [
+    "TextDatabase/02466",
+    "TextDatabase/02468",
+    "TextDatabase/02469",
+    "TextDatabase/02470",
+    "TextDatabase/02471",
+    "TextDatabase/02472",
+    "TextDatabase/02474",
+    "TextDatabase/02476",
+    "TextDatabase/02477",
+    "TextDatabase/02478",
+    "TextDatabase/02479",
+    "TextDatabase/02480",
+    "TextDatabase/02481",
+    "TextDatabase/02482",
+    "TextDatabase/02483",
+    "TextDatabase/02484",
+    "TextDatabase/02486",
+    "TextDatabase/02488",
+    "TextDatabase/02490",
+    "TextDatabase/02492",
+    "TextDatabase/02494",
+    "TextDatabase/02496",
+    "TextDatabase/02498",
+    "TextDatabase/02500",
+    "TextDatabase/02502",
+    "TextDatabase/02504",
+    "TextDatabase/02506",
+    "TextDatabase/02508",
+    "TextDatabase/02510",
+    "TextDatabase/02511",
+    "TextDatabase/02512",
+    "TextDatabase/02514",
+    "TextDatabase/02516",
+    "TextDatabase/02518",
+    "TextDatabase/02519",
+    "TextDatabase/02520",
+    "TextDatabase/02522",
+    "TextDatabase/02524",
+    "TextDatabase/02526",
+    "TextDatabase/02528",
+    "TextDatabase/02529",
+    "TextDatabase/02530",
+    "TextDatabase/02532",
+    "TextDatabase/02534",
+    "TextDatabase/02536",
+    "TextDatabase/02538",
+    "TextDatabase/02540",
+    "TextDatabase/02541",
+    "TextDatabase/02542",
+    "TextDatabase/02543",
+    "TextDatabase/02544"
+  ],
+  "fieldsRead": 51,
+  "findings": [
+    {
+      "id": "CRIME0403_REPORT",
+      "type": "object-specificity",
+      "reason": "Gift cards are rendered specifically as postcards, which is not established by the source. Keep the broader card description.",
+      "proposedReplacements": [
+        {
+          "before": "подарочные открытки",
+          "after": "подарочные карточки"
+        }
+      ],
+      "uid": "TextDatabase/02471",
+      "observedTarget": "В отделе выставили подарочные открытки, похожие на доллары. На них было ясно написано: «Не является платёжным средством».",
+      "proposedTarget": "В отделе выставили подарочные карточки, похожие на доллары. На них было ясно написано: «Не является платёжным средством».",
+      "status": "queued; apply after complete audit findings collected"
+    },
+    {
+      "id": "CRIME0404_DESC",
+      "type": "count",
+      "reason": "Over three dozen means over 36, not over 30.",
+      "proposedReplacements": [
+        {
+          "before": "больше трёх десятков бандитов",
+          "after": "больше тридцати шести бандитов"
+        }
+      ],
+      "uid": "TextDatabase/02472",
+      "observedTarget": "Две конкурирующие банды прежде договорились делить власть в районе, но мир рухнул с кровью. В драке участвуют больше трёх десятков бандитов. У многих ножи, дубинки и даже огнестрельное оружие.",
+      "proposedTarget": "Две конкурирующие банды прежде договорились делить власть в районе, но мир рухнул с кровью. В драке участвуют больше тридцати шести бандитов. У многих ножи, дубинки и даже огнестрельное оружие.",
+      "status": "queued; apply after complete audit findings collected"
+    },
+    {
+      "id": "CRIME0414_DESC",
+      "type": "weapon-specificity",
+      "reason": "Gun is narrowed to pistol.",
+      "proposedReplacements": [
+        {
+          "before": "подошёл мужчина с пистолетом",
+          "after": "подошёл мужчина с огнестрельным оружием"
+        }
+      ],
+      "uid": "TextDatabase/02492",
+      "observedTarget": "Мистер Якобски снял со счёта большую сумму. Когда садился в машину, сзади подошёл мужчина с пистолетом. «Велел не оборачиваться и отдать деньги. Потом убежал. Когда я наконец повернулся, увидел высокую фигуру в капюшоне, юркнувшую в переулок».",
+      "proposedTarget": "Мистер Якобски снял со счёта большую сумму. Когда садился в машину, сзади подошёл мужчина с огнестрельным оружием. «Велел не оборачиваться и отдать деньги. Потом убежал. Когда я наконец повернулся, увидел высокую фигуру в капюшоне, юркнувшую в переулок».",
+      "status": "queued; apply after complete audit findings collected"
+    },
+    {
+      "id": "CRIME0418_DESC",
+      "type": "unestablished-nurse-gender",
+      "reason": "Nurse has no established female sex or pronoun.",
+      "proposedReplacements": [
+        {
+          "before": "Медсестра говорит",
+          "after": "Кто-то из сестринского персонала говорит"
+        }
+      ],
+      "uid": "TextDatabase/02500",
+      "observedTarget": "Пожилая женщина с болезнью Альцгеймера забаррикадировалась в комнате с лекарствами и начала глотать всё, до чего дотянется. Медсестра говорит, что своими силами выломать дверь не получается.",
+      "proposedTarget": "Пожилая женщина с болезнью Альцгеймера забаррикадировалась в комнате с лекарствами и начала глотать всё, до чего дотянется. Кто-то из сестринского персонала говорит, что своими силами выломать дверь не получается.",
+      "status": "queued; apply after complete audit findings collected"
+    },
+    {
+      "id": "CRIME0425_DESC",
+      "type": "penetrating-injury",
+      "reason": "Source explicitly stabs the man in the stomach. Generic ударил leaves the action less clear.",
+      "proposedReplacements": [
+        {
+          "before": "схватил мясницкий нож и ударил мистера Кейси в живот",
+          "after": "схватил мясницкий нож и всадил его мистеру Кейси в живот"
+        }
+      ],
+      "uid": "TextDatabase/02514",
+      "observedTarget": "Старые друзья, мистер Кейси и мистер Перевалов, спорили, как лучше готовить барбекю. В итоге мистер Перевалов схватил мясницкий нож и ударил мистера Кейси в живот. Жена потерпевшего вызвала полицию, запершись в спальне из страха за свою жизнь.",
+      "proposedTarget": "Старые друзья, мистер Кейси и мистер Перевалов, спорили, как лучше готовить барбекю. В итоге мистер Перевалов схватил мясницкий нож и всадил его мистеру Кейси в живот. Жена потерпевшего вызвала полицию, запершись в спальне из страха за свою жизнь.",
+      "status": "queued; apply after complete audit findings collected"
+    },
+    {
+      "id": "CRIME0426_DESC",
+      "type": "weapon-and-pocket",
+      "reason": "Source generic gun is narrowed to pistol and its removal from the pocket is omitted.",
+      "proposedReplacements": [
+        {
+          "before": "один достал пистолет и открыл огонь",
+          "after": "один достал из кармана огнестрельное оружие и открыл огонь"
+        }
+      ],
+      "uid": "TextDatabase/02516",
+      "observedTarget": "Управляющий ресторана отказался обслужить мужчин в спортивных костюмах. Те сильно обиделись, и один достал пистолет и открыл огонь по управляющему.",
+      "proposedTarget": "Управляющий ресторана отказался обслужить мужчин в спортивных костюмах. Те сильно обиделись, и один достал из кармана огнестрельное оружие и открыл огонь по управляющему.",
+      "status": "queued; apply after complete audit findings collected"
+    }
+  ],
+  "reviewNotes": [
+    "All 51 complete English/Russian pairs read in three bounded views without truncation.",
+    "Source REPORT establishes male evil-twin caller; zapерся remains supported. Source she establishes female nurse in CRIME0435, unlike CRIME0418.",
+    "Retained explicit revolvers in CRIME0419/0437, pistols in CRIME0421 and shotgun in CRIME0424.",
+    "Paired false alarms checked: fabricated professor rape, novelty money cards, disappointed fourth-grader, reflection, art-school photographer, drunken mother, paint spill, dropped drill, intoxicated playground viewer, nonexistent giraffe and real sofa money.",
+    "School/shop conflicts, sexual and racial quotations, peaceful versus violent protests, exact count thresholds and competing sides checked. FFF name remains translated with original acronym intact.",
+    "Source cook in CRIME0439 is contextually anomalous for an apparently irrational old man; broad типа plus явно болен avoids inventing an unsupported chef backstory. No new plot detail added.",
+    "No existing Russian localization consulted; target unchanged."
+  ],
+  "runtimeLayout": "not established by this read",
+  "coverageMeaning": "51 actual source-target reads; not whole-corpus acceptance"
+}

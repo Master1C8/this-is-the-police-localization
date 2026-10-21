@@ -1,0 +1,6 @@
+{
+  "candidateSha256": "48c635e69d223b7bf954c8675303760062d4aebd82d909c95b3130faae983971",
+  "adapterEvidenceSha256": "767b5570218975a9e9eebdf57eea0dc35ff419d956893aece21235a59e59db05",
+  "bridgeSha256": null,
+  "transactionBoundary": "Per-file replacements; launch forbidden until final staging receipt exists."
+}

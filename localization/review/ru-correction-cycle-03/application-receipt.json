@@ -1,0 +1,9 @@
+{
+  "kind": "authored-bounded-delta-applied-derived-draft-exact",
+  "changedOccurrences": 3,
+  "changedAuthoredFiles": 1,
+  "derivedDraftSha256": "1b31ca900e66a14fcb8bed6070f1863e869293e189692b649eb9788c8e3c6259",
+  "candidateSha256": "1b31ca900e66a14fcb8bed6070f1863e869293e189692b649eb9788c8e3c6259",
+  "applicationPlanSha256": "138a2a32887901a5b2eb7c69c1637a8a9e2387e7e402f8a459af4f1b78695460",
+  "semanticAcceptance": "Author adjudication and complete48row role screening done; independent current delta pending; affected Church layout not run."
+}

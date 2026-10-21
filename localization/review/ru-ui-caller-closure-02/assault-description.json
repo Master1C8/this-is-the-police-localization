@@ -1,0 +1,184 @@
+{
+  "target": "AssaultUnitDescriptionWindow::Show",
+  "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "matches": [
+    {
+      "type": "SquadListItem",
+      "method": "System.Void SquadListItem::ShowInfo()",
+      "hits": [
+        46
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "call",
+          "operand": "T BaseWindowSingleton\u00601\u003CAssaultUnitDescriptionWindow\u003E::get_Instance()"
+        },
+        {
+          "offset": 5,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 6,
+          "op": "ldfld",
+          "operand": "SVGImporter.SVGImage SquadListItem::Image"
+        },
+        {
+          "offset": 11,
+          "op": "callvirt",
+          "operand": "SVGImporter.SVGAsset SVGImporter.SVGImage::get_vectorGraphics()"
+        },
+        {
+          "offset": 16,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 17,
+          "op": "ldfld",
+          "operand": "SVGImporter.SVGImage SquadListItem::Image"
+        },
+        {
+          "offset": 22,
+          "op": "callvirt",
+          "operand": "UnityEngine.Color UnityEngine.UI.Graphic::get_color()"
+        },
+        {
+          "offset": 27,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 28,
+          "op": "ldfld",
+          "operand": "AssaultUnits SquadListItem::UnitType"
+        },
+        {
+          "offset": 33,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 34,
+          "op": "ldfld",
+          "operand": "System.Boolean SquadListItem::IsPrivateSWAT"
+        },
+        {
+          "offset": 39,
+          "op": "call",
+          "operand": "System.String AssaultUnitsExtensions::GetDescription(AssaultUnits,System.Boolean)"
+        },
+        {
+          "offset": 44,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 45,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 46,
+          "op": "callvirt",
+          "operand": "System.Void AssaultUnitDescriptionWindow::Show(SVGImporter.SVGAsset,UnityEngine.Color,System.String,System.Action,System.Action)"
+        },
+        {
+          "offset": 51,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "SquadListItem",
+      "method": "System.Void SquadListItem::ShowInfo(System.Action,System.Action)",
+      "hits": [
+        46
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "call",
+          "operand": "T BaseWindowSingleton\u00601\u003CAssaultUnitDescriptionWindow\u003E::get_Instance()"
+        },
+        {
+          "offset": 5,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 6,
+          "op": "ldfld",
+          "operand": "SVGImporter.SVGImage SquadListItem::Image"
+        },
+        {
+          "offset": 11,
+          "op": "callvirt",
+          "operand": "SVGImporter.SVGAsset SVGImporter.SVGImage::get_vectorGraphics()"
+        },
+        {
+          "offset": 16,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 17,
+          "op": "ldfld",
+          "operand": "SVGImporter.SVGImage SquadListItem::Image"
+        },
+        {
+          "offset": 22,
+          "op": "callvirt",
+          "operand": "UnityEngine.Color UnityEngine.UI.Graphic::get_color()"
+        },
+        {
+          "offset": 27,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 28,
+          "op": "ldfld",
+          "operand": "AssaultUnits SquadListItem::UnitType"
+        },
+        {
+          "offset": 33,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 34,
+          "op": "ldfld",
+          "operand": "System.Boolean SquadListItem::IsPrivateSWAT"
+        },
+        {
+          "offset": 39,
+          "op": "call",
+          "operand": "System.String AssaultUnitsExtensions::GetDescription(AssaultUnits,System.Boolean)"
+        },
+        {
+          "offset": 44,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 45,
+          "op": "ldarg.2",
+          "operand": null
+        },
+        {
+          "offset": 46,
+          "op": "callvirt",
+          "operand": "System.Void AssaultUnitDescriptionWindow::Show(SVGImporter.SVGAsset,UnityEngine.Color,System.String,System.Action,System.Action)"
+        },
+        {
+          "offset": 51,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    }
+  ]
+}

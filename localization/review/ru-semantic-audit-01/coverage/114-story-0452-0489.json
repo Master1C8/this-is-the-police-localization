@@ -1,0 +1,55 @@
+{
+  "kind": "actual-source-target-semantic-read-receipt",
+  "reviewer": "assigned assistant; original author; not independent",
+  "auditManifestSha256": "5fbf56045003a449c1781ef51b34a369d580f8b8ffb24583a32c37ec8c0ec978",
+  "batch": "localization/ru/batches/114-story-0452-0489.jsonl",
+  "batchSha256": "7c53b58be5170bfd6f408b33652ee1d52485ff16d7dd021b7ee8fcb9c5a6107c",
+  "range": [
+    0,
+    28
+  ],
+  "reviewedFields": [
+    "complete English source",
+    "complete Russian target"
+  ],
+  "reviewedUids": [
+    "TextDatabase/08559",
+    "TextDatabase/08560",
+    "TextDatabase/08561",
+    "TextDatabase/08562",
+    "TextDatabase/08563",
+    "TextDatabase/08564",
+    "TextDatabase/08565",
+    "TextDatabase/08566",
+    "TextDatabase/08567",
+    "TextDatabase/08569",
+    "TextDatabase/08570",
+    "TextDatabase/08571",
+    "TextDatabase/08572",
+    "TextDatabase/08575",
+    "TextDatabase/08577",
+    "TextDatabase/08579",
+    "TextDatabase/08581",
+    "TextDatabase/08582",
+    "TextDatabase/08584",
+    "TextDatabase/08585",
+    "TextDatabase/08586",
+    "TextDatabase/08587",
+    "TextDatabase/08589",
+    "TextDatabase/08590",
+    "TextDatabase/08592",
+    "TextDatabase/08593",
+    "TextDatabase/08594",
+    "TextDatabase/08595",
+    "TextDatabase/08596"
+  ],
+  "fieldsRead": 29,
+  "findings": [],
+  "reviewNotes": [
+    "All29 complete pairs read in two untruncated views. Denunciation monologue, Sand-victory branch, Henry/Mary Ann ballet story, Pazzi assault and threat, staged hit-and-run doubts and Robespierre signature retained.",
+    "Letter allegations remain allegations; Jack reasoning does not establish them as proven crime. Approved wordplay/copcake decision reread and confirms kopkeik nickname in SCENE0486. No correction found.",
+    "No existing Russian localization consulted. Target unchanged."
+  ],
+  "runtimeLayout": "not established by this read",
+  "coverageMeaning": "29 actual source-target reads; not whole-corpus acceptance"
+}

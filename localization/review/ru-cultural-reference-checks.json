@@ -1,0 +1,18 @@
+{
+  "kind": "limited-real-world-name-reference-not-game-localization-material",
+  "entries": [
+    {
+      "sourceName": "Manuel Bandeira",
+      "targetName": "Мануэл Бандейра",
+      "reference": "https://magazines.gorky.media/inostran/2017/10/brazilskaya-literatura-na-straniczah-il.html",
+      "scope": "Primary literary-journal bibliography supports name spelling only."
+    },
+    {
+      "sourceName": "Erico Verissimo",
+      "targetName": "Эрику Верисиму",
+      "reference": "https://gufo.me/amp/dict/bes/%D0%92%D0%95%D0%A0%D0%98%D0%A1%D0%98%D0%9C%D0%A3",
+      "scope": "Rehosted encyclopedia index supports established name form only; secondary reference."
+    }
+  ],
+  "sourceIndependence": "Only real author-name spellings checked. No existing Russian game wording or literary passages used to author the game dialogue."
+}

@@ -1,0 +1,51 @@
+{
+  "kind": "actual-source-target-semantic-read-receipt",
+  "reviewer": "assigned assistant; original author; not independent",
+  "auditManifestSha256": "5fbf56045003a449c1781ef51b34a369d580f8b8ffb24583a32c37ec8c0ec978",
+  "batch": "localization/ru/batches/079-special-orders-0001-0008.jsonl",
+  "batchSha256": "52113d14e12a8556aebf1e1d2c2b45eb984b298963eb5f13d9a9c3f3bc6e3403",
+  "range": [
+    0,
+    23
+  ],
+  "reviewedFields": [
+    "complete English source",
+    "complete Russian target"
+  ],
+  "reviewedUids": [
+    "TextDatabase/06693",
+    "TextDatabase/06694",
+    "TextDatabase/06695",
+    "TextDatabase/06696",
+    "TextDatabase/06697",
+    "TextDatabase/06698",
+    "TextDatabase/06699",
+    "TextDatabase/06700",
+    "TextDatabase/06701",
+    "TextDatabase/06702",
+    "TextDatabase/06703",
+    "TextDatabase/06704",
+    "TextDatabase/06705",
+    "TextDatabase/06706",
+    "TextDatabase/06707",
+    "TextDatabase/06708",
+    "TextDatabase/06709",
+    "TextDatabase/06710",
+    "TextDatabase/06711",
+    "TextDatabase/06712",
+    "TextDatabase/06713",
+    "TextDatabase/06714",
+    "TextDatabase/06715",
+    "TextDatabase/06716"
+  ],
+  "fieldsRead": 24,
+  "findings": [],
+  "reviewNotes": [
+    "All 24 complete pairs read in two untruncated views. Eight orders and warnings preserve discriminatory firings/hiring, age target, gang deadline, academy and detective replacement. Exact limits: 2 days, at least 5 years, three Asian cops on date, four-day gang task, at least half female/3 days, at least four retraining/2 days, seven-day detective replacement.",
+    "SPECIAL0002 names officer through {0}, ceremony through {1}. Masculine source pronouns retained provisionally; this read does not establish runtime selection gender. Exact selector dependency must be checked before accepting dynamic agreement. Existing canonical UI source files do not contain SPECIAL0002; historical temporary full decompile directory is missing. No re-decompile/rebuild attempted for this read.",
+    "Existing English biological sex labels and claims preserved without endorsement. No objective source-target correction established in this batch.",
+    "No existing Russian localization consulted. Target unchanged."
+  ],
+  "runtimeLayout": "not established by this read",
+  "coverageMeaning": "24 actual source-target reads; not whole-corpus acceptance"
+}

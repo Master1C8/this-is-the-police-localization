@@ -1,0 +1,21 @@
+[
+  {
+    "findingId": "RU-IDR01-001",
+    "uid": "TextDatabase/09932",
+    "id": "CHURCH0004_TEXT",
+    "category": "approved-locale-reference-policy",
+    "severity": "minor-policy-conflict",
+    "status": "proposed-only; coordinator adjudication required",
+    "source": "Mr. Boyd, I have long turned a blind eye to the activities of the women's clinic, which, in essence, is an abortion clinic for sluts. Happily, the management humbly recognized their sin, and delivered to our church plenty of the nutrients necessary for the preparation of our divine powder. But recently, the hospital replaced its chief doctor, and he refuses to continue honoring the arrangements established by his pious predecessors. Fortunately, I was able to quickly find an alternate supplier, and our production was not affected. However, this upstart doctor needs to be taught a lesson in Christian humility. I'm sure you have people who know how to cut out a man's pride with a scalpel. – And hold the anesthesia.",
+    "currentTarget": "Мистер Бойд, я давно закрывал глаза на деятельность женской клиники, которая, по сути, делает аборты шлюхам. К счастью, руководство смиренно признавало свой грех и доставляло в нашу церковь достаточно питательных веществ для приготовления божественного порошка. Но недавно в больнице сменился главный врач, и он отказывается соблюдать договорённости своих благочестивых предшественников. К счастью, я быстро нашёл другого поставщика, так что производство не пострадало. Однако этого выскочку-доктора нужно научить христианскому смирению. Уверен, у вас есть люди, которые умеют скальпелем вырезать из человека гордыню. И без анестезии.",
+    "proposedFullReplacement": "Мистер Бойд, я давно закрываю глаза на деятельность женской клиники, которая, по сути, делает аборты шлюхам. К счастью, руководство смиренно признавало свой грех и доставляло в нашу церковь достаточно питательных веществ для приготовления божественного порошка. Но недавно в больнице сменился главный врач, и он отказывается соблюдать договорённости своих благочестивых предшественников. К счастью, мне быстро удалось найти другого поставщика, так что производство не пострадало. Однако этого выскочку-доктора нужно научить христианскому смирению. Не сомневаюсь, у вас есть люди, которые умеют скальпелем вырезать из человека гордыню. И без анестезии.",
+    "reason": "Approved source glossary bishop-of-freeburg says Male but also explicitly requires neutral wording; approved RU meaning says «использовать нейтральные формулировки». Current first-person «закрывал», «нашёл» and «Уверен» use masculine personal past agreement. This is a narrow conflict with the approved neutral-reference strategy, not evidence of mistaken biological sex: canonical male status is retained and no sex was inferred from the occupational noun. The proposed present-tense/aspectual and impersonal forms preserve the continuing blind-eye policy, alternate supplier, agency, chronology, production result and threat. Coordinator should decide whether the approved neutral-reference instruction applies to first-person past agreement for a canonically male speaker before applying or dismissing this proposal.",
+    "evidence": [
+      "source/glossary.draft.json#bishop-of-freeburg",
+      "source/glossary-ru.json#/ru/bishop-of-freeburg",
+      "localization/review/ui-code/ChurchMission.cs: Description localizes Id+_TEXT; ChurchBishopName sender",
+      "localization/review/ru-correction-cycle-02/closure-01/review-rows.jsonl"
+    ],
+    "candidateSha256": "89e241de7730a07c642727e21abe4065d180dbf4b409249eb93918aeb9736919"
+  }
+]

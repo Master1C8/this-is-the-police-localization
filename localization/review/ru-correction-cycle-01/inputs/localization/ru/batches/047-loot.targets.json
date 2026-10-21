@@ -1,0 +1,13 @@
+{
+  "LOOT_HEROIN_NAME": "Героин",
+  "LOOT_COCAINE_NAME": "Кокаин",
+  "LOOT_AUTOWEAPON_NAME": "Автоматическое оружие",
+  "LOOT_WEAPON_NAME": "Неавтоматическое оружие",
+  "LOOT_EXPLOSIVE_NAME": "Взрывчатка",
+  "LOOT_FICUS_NAME": "Фикус",
+  "LOOT_MONEY_NAME": "Деньги",
+  "LOOT_JEWELRY_NAME": "Драгоценности",
+  "LOOT_PHARMACEUTICALS_NAME": "Медикаменты",
+  "LOOT_MARIJUANA_NAME": "Травка",
+  "LOOT_ALCOHOL_NAME": "Алкоголь"
+}

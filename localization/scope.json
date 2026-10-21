@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "sourceLocale": "en",
+  "ownerDecisionDate": "2026-10-21",
+  "translateCredits": false,
+  "translateRasterTextures": false,
+  "translateVectorImages": false,
+  "policy": "Translate game text only. Preserve credits, raster textures, SVG artwork, image atlases and their embedded lettering unchanged. Extracted visual resources and font evidence are technical references, not translation assignments."
+}

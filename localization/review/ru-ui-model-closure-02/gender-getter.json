@@ -1,0 +1,113 @@
+{
+  "target": "body:GenderTypesExtensions::GetText",
+  "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "matches": [
+    {
+      "type": "GenderTypesExtensions",
+      "method": "System.String GenderTypesExtensions::GetText(GenderTypes)",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 2,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 3,
+          "op": "brfalse",
+          "operand": "IL_0014: ldstr \u0022GenderMale\u0022"
+        },
+        {
+          "offset": 8,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 9,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 10,
+          "op": "beq",
+          "operand": "IL_001f: ldstr \u0022GenderFemale\u0022"
+        },
+        {
+          "offset": 15,
+          "op": "br",
+          "operand": "IL_002a: ldstr \u0022Invalid gender: \u0022"
+        },
+        {
+          "offset": 20,
+          "op": "ldstr",
+          "operand": "GenderMale"
+        },
+        {
+          "offset": 25,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 30,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 31,
+          "op": "ldstr",
+          "operand": "GenderFemale"
+        },
+        {
+          "offset": 36,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 41,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 42,
+          "op": "ldstr",
+          "operand": "Invalid gender: "
+        },
+        {
+          "offset": 47,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 48,
+          "op": "box",
+          "operand": "GenderTypes"
+        },
+        {
+          "offset": 53,
+          "op": "call",
+          "operand": "System.String System.String::Concat(System.Object,System.Object)"
+        },
+        {
+          "offset": 58,
+          "op": "newobj",
+          "operand": "System.Void System.ApplicationException::.ctor(System.String)"
+        },
+        {
+          "offset": 63,
+          "op": "throw",
+          "operand": null
+        }
+      ]
+    }
+  ]
+}

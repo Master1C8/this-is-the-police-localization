@@ -1,0 +1,47 @@
+{
+  "kind": "actual-source-target-semantic-read-receipt",
+  "reviewer": "assigned assistant; original author; not independent",
+  "auditManifestSha256": "5fbf56045003a449c1781ef51b34a369d580f8b8ffb24583a32c37ec8c0ec978",
+  "batch": "localization/ru/batches/148-dentist-messages.jsonl",
+  "batchSha256": "38e716beb7a6ef3cd2bf5cf2355053d8c4522b69d74105f89c16704b5b5702f5",
+  "range": [
+    0,
+    19
+  ],
+  "reviewedFields": [
+    "complete English source",
+    "complete Russian target"
+  ],
+  "reviewedUids": [
+    "TextDatabase/09896",
+    "TextDatabase/09897",
+    "TextDatabase/09898",
+    "TextDatabase/09899",
+    "TextDatabase/09900",
+    "TextDatabase/09901",
+    "TextDatabase/09902",
+    "TextDatabase/09903",
+    "TextDatabase/09904",
+    "TextDatabase/09905",
+    "TextDatabase/09906",
+    "TextDatabase/09907",
+    "TextDatabase/09908",
+    "TextDatabase/09909",
+    "TextDatabase/09910",
+    "TextDatabase/09911",
+    "TextDatabase/09912",
+    "TextDatabase/09913",
+    "TextDatabase/09914",
+    "TextDatabase/09915"
+  ],
+  "fieldsRead": 20,
+  "findings": [],
+  "reviewNotes": [
+    "All20 complete Dentist case/message/clue pairs read without truncation. Five female victim case descriptions include explicit her pronouns; ages21/25/33/40/45, roles and locations retained. Anonymous first-person messages avoid revealing sender sex.",
+    "24-hour deadline, no-feds threat, coin trail/trap, postcards, winter and bald-spot taunt retained. All5 clue labels preserve possibility, not certainty. Actual postcard puzzle progression still required; source images excluded from translation and unchanged.",
+    "MURDER5_TEXT explicit her apartment confirms MariaCamilaSolis female and45-year CityHall employee; this closes NEWS0199 gender dependency. MURDER4_TEXT similarly confirms Veronica restaurant role and female referent.",
+    "No existing Russian localization consulted. Target unchanged."
+  ],
+  "runtimeLayout": "not established by this read",
+  "coverageMeaning": "20 actual source-target reads; not whole-corpus acceptance"
+}

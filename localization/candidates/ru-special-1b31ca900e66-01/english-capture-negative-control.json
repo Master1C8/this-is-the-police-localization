@@ -1,0 +1,8 @@
+{
+  "status": "pass",
+  "expected": "Fresh IPC locale guard rejects English although original launch log is Russian",
+  "exitCode": 1,
+  "reason": "Current runtime locale differs; initial launch log is insufficient",
+  "outputCreated": false,
+  "nativePickerState": "count=9 index=0 language=English label=English"
+}

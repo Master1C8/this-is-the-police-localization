@@ -1,0 +1,88 @@
+{
+  "target": "body:HearingQuestion::GetFullAnswer",
+  "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "matches": [
+    {
+      "type": "HearingQuestion",
+      "method": "System.String HearingQuestion::GetFullAnswer(System.Int32)",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldfld",
+          "operand": "HearingData HearingQuestion::data"
+        },
+        {
+          "offset": 6,
+          "op": "ldfld",
+          "operand": "System.Collections.Generic.List\u00601\u003CSystem.Int32\u003E HearingData::Answers"
+        },
+        {
+          "offset": 11,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 12,
+          "op": "callvirt",
+          "operand": "!0 System.Collections.Generic.List\u00601\u003CSystem.Int32\u003E::get_Item(System.Int32)"
+        },
+        {
+          "offset": 17,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 18,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 19,
+          "op": "ldfld",
+          "operand": "HearingData HearingQuestion::data"
+        },
+        {
+          "offset": 24,
+          "op": "ldfld",
+          "operand": "System.String BaseData::Id"
+        },
+        {
+          "offset": 29,
+          "op": "ldstr",
+          "operand": "_FULL"
+        },
+        {
+          "offset": 34,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 35,
+          "op": "box",
+          "operand": "System.Int32"
+        },
+        {
+          "offset": 40,
+          "op": "call",
+          "operand": "System.String System.String::Concat(System.Object,System.Object,System.Object)"
+        },
+        {
+          "offset": 45,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 50,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "kind": "actual-source-target-semantic-read-receipt",
+  "reviewer": "assigned assistant; original author; not independent",
+  "auditManifestSha256": "5fbf56045003a449c1781ef51b34a369d580f8b8ffb24583a32c37ec8c0ec978",
+  "batch": "localization/ru/batches/016-calls-0361-0400.jsonl",
+  "batchSha256": "5d585c831778e673d6f48968bb4a9cf4181c8e5366d8841e247cba8000f5d679",
+  "range": [
+    0,
+    47
+  ],
+  "reviewedFields": [
+    "complete English source",
+    "complete Russian target"
+  ],
+  "reviewedUids": [
+    "TextDatabase/02386",
+    "TextDatabase/02387",
+    "TextDatabase/02388",
+    "TextDatabase/02389",
+    "TextDatabase/02390",
+    "TextDatabase/02392",
+    "TextDatabase/02394",
+    "TextDatabase/02395",
+    "TextDatabase/02396",
+    "TextDatabase/02398",
+    "TextDatabase/02399",
+    "TextDatabase/02400",
+    "TextDatabase/02402",
+    "TextDatabase/02404",
+    "TextDatabase/02406",
+    "TextDatabase/02408",
+    "TextDatabase/02410",
+    "TextDatabase/02411",
+    "TextDatabase/02412",
+    "TextDatabase/02414",
+    "TextDatabase/02416",
+    "TextDatabase/02418",
+    "TextDatabase/02420",
+    "TextDatabase/02422",
+    "TextDatabase/02424",
+    "TextDatabase/02426",
+    "TextDatabase/02428",
+    "TextDatabase/02430",
+    "TextDatabase/02431",
+    "TextDatabase/02432",
+    "TextDatabase/02433",
+    "TextDatabase/02434",
+    "TextDatabase/02436",
+    "TextDatabase/02437",
+    "TextDatabase/02438",
+    "TextDatabase/02440",
+    "TextDatabase/02442",
+    "TextDatabase/02444",
+    "TextDatabase/02446",
+    "TextDatabase/02448",
+    "TextDatabase/02450",
+    "TextDatabase/02452",
+    "TextDatabase/02454",
+    "TextDatabase/02456",
+    "TextDatabase/02458",
+    "TextDatabase/02460",
+    "TextDatabase/02462",
+    "TextDatabase/02464"
+  ],
+  "fieldsRead": 48,
+  "findings": [
+    {
+      "id": "CRIME0366_DESC",
+      "type": "unsupported-specificity",
+      "reason": "Nurse gender is unstated; guard gun is not specifically a pistol.",
+      "proposedReplacements": [
+        {
+          "before": "полоснула медсестру по лицу",
+          "after": "полоснула по лицу сотрудника сестринской службы"
+        },
+        {
+          "before": "Госпожа Уэбб забрала его пистолет",
+          "after": "Госпожа Уэбб забрала его огнестрельное оружие"
+        }
+      ],
+      "uid": "TextDatabase/02396",
+      "observedTarget": "В больницу поступила молодая Джудит Уэбб, у которой давно проблемы с наркотиками. Врачи помогли ей после передозировки. Но, придя в себя, она разбила стеклянную бутылку физраствора, схватила осколок как нож и полоснула медсестру по лицу. Вбежавший охранник поскользнулся в луже раствора и потерял сознание от удара. Госпожа Уэбб забрала его пистолет и начала стрелять по пациентам и медперсоналу, требуя немедленно её выпустить.",
+      "proposedTarget": "В больницу поступила молодая Джудит Уэбб, у которой давно проблемы с наркотиками. Врачи помогли ей после передозировки. Но, придя в себя, она разбила стеклянную бутылку физраствора, схватила осколок как нож и полоснула по лицу сотрудника сестринской службы. Вбежавший охранник поскользнулся в луже раствора и потерял сознание от удара. Госпожа Уэбб забрала его огнестрельное оружие и начала стрелять по пациентам и медперсоналу, требуя немедленно её выпустить.",
+      "status": "queued; apply after complete audit findings collected"
+    },
+    {
+      "id": "CRIME0375_DESC",
+      "type": "weapon-specificity",
+      "reason": "Gun is narrowed to pistol.",
+      "proposedReplacements": [
+        {
+          "before": "Какой-то тип с пистолетом",
+          "after": "Какой-то тип с огнестрельным оружием"
+        }
+      ],
+      "uid": "TextDatabase/02414",
+      "observedTarget": "Из центральной больницы сообщили об угоне скорой. «Какой-то тип с пистолетом встал на дороге прямо перед машиной, вытащил водителя и уехал».",
+      "proposedTarget": "Из центральной больницы сообщили об угоне скорой. «Какой-то тип с огнестрельным оружием встал на дороге прямо перед машиной, вытащил водителя и уехал».",
+      "status": "queued; apply after complete audit findings collected"
+    },
+    {
+      "id": "CRIME0385_DESC",
+      "type": "weapon-specificity",
+      "reason": "Gun is narrowed to pistol.",
+      "proposedReplacements": [
+        {
+          "before": "мужчина достал пистолет",
+          "after": "мужчина достал огнестрельное оружие"
+        }
+      ],
+      "uid": "TextDatabase/02434",
+      "observedTarget": "Заслуженный ветеран Энди Кастро выволок сына из школы на улицу и начал прилюдно наказывать за тайное курение. Избил ремнём до крови, повалил на землю, прижал коленом грудь и заставил съесть блок сигарет. Директор школы сообщает: «Он на войне умом тронулся и, похоже, может убить мальчика. Учитель физкультуры пытался вмешаться, но мужчина достал пистолет и дал понять, что в воспитании помощь ему не нужна».",
+      "proposedTarget": "Заслуженный ветеран Энди Кастро выволок сына из школы на улицу и начал прилюдно наказывать за тайное курение. Избил ремнём до крови, повалил на землю, прижал коленом грудь и заставил съесть блок сигарет. Директор школы сообщает: «Он на войне умом тронулся и, похоже, может убить мальчика. Учитель физкультуры пытался вмешаться, но мужчина достал огнестрельное оружие и дал понять, что в воспитании помощь ему не нужна».",
+      "status": "queued; apply after complete audit findings collected"
+    },
+    {
+      "id": "CRIME0386_DESC",
+      "type": "simultaneity",
+      "reason": "Owner of three missing cats does not establish that all three disappeared at once.",
+      "proposedReplacements": [
+        {
+          "before": "пропали сразу три кошки",
+          "after": "у неё пропали три кошки"
+        }
+      ],
+      "uid": "TextDatabase/02436",
+      "observedTarget": "Жильцы дома сообщают, что в подъезде пропадают кошки. Снова звонит Кэрри Мартин: пропали сразу три кошки. «Седьмой раз за месяц. Мы знаем: на втором этаже живёт какая-то ненормальная ведьма, похищает бедных животных и творит с ними ужасное. Пожалуйста, остановите её!»",
+      "proposedTarget": "Жильцы дома сообщают, что в подъезде пропадают кошки. Снова звонит Кэрри Мартин: у неё пропали три кошки. «Седьмой раз за месяц. Мы знаем: на втором этаже живёт какая-то ненормальная ведьма, похищает бедных животных и творит с ними ужасное. Пожалуйста, остановите её!»",
+      "status": "queued; apply after complete audit findings collected"
+    },
+    {
+      "id": "CRIME0389_DESC",
+      "type": "weapon-specificity",
+      "reason": "Gun is narrowed to a long gun/ружьё.",
+      "proposedReplacements": [
+        {
+          "before": "Сосед схватил ружьё",
+          "after": "Сосед схватил огнестрельное оружие"
+        }
+      ],
+      "uid": "TextDatabase/02442",
+      "observedTarget": "Плачущий молодой человек с гитарой принялся горланить философские песни под окном. «В него мусор кидали, а он всё пел что-то про „Если Бы Новорождённые Умели Говорить, Они Были Бы Самыми Умными Существами На Земле“. Сосед схватил ружьё и пошёл разбираться. Боюсь, добром не кончится».",
+      "proposedTarget": "Плачущий молодой человек с гитарой принялся горланить философские песни под окном. «В него мусор кидали, а он всё пел что-то про „Если Бы Новорождённые Умели Говорить, Они Были Бы Самыми Умными Существами На Земле“. Сосед схватил огнестрельное оружие и пошёл разбираться. Боюсь, добром не кончится».",
+      "status": "queued; apply after complete audit findings collected"
+    },
+    {
+      "id": "CRIME0395_DESC",
+      "type": "cultural-reference",
+      "reason": "Source translates the recognizable Russian birthday-song lines; current literal retranslation obscures the familiar quotation.",
+      "proposedReplacements": [
+        {
+          "before": "Пускай прохожие неуклюже бегут через лужи, а по тротуару рекой течёт вода",
+          "after": "Пусть бегут неуклюже пешеходы по лужам, а вода по асфальту рекой"
+        }
+      ],
+      "uid": "TextDatabase/02454",
+      "observedTarget": "У главного входа в здание сидит старик в вонючих лохмотьях. Играет на аккордеоне и поёт странную песню: «Пускай прохожие неуклюже бегут через лужи, а по тротуару рекой течёт вода». Охрана небоскрёба заявляет: «Мы к этому типу и на пушечный выстрел не подойдём».",
+      "proposedTarget": "У главного входа в здание сидит старик в вонючих лохмотьях. Играет на аккордеоне и поёт странную песню: «Пусть бегут неуклюже пешеходы по лужам, а вода по асфальту рекой». Охрана небоскрёба заявляет: «Мы к этому типу и на пушечный выстрел не подойдём».",
+      "status": "queued; apply after complete audit findings collected"
+    },
+    {
+      "id": "CRIME0397_DESC",
+      "type": "weapon-specificity",
+      "reason": "Gun is narrowed to pistol.",
+      "proposedReplacements": [
+        {
+          "before": "Тогда он достал пистолет",
+          "after": "Тогда он достал огнестрельное оружие"
+        }
+      ],
+      "uid": "TextDatabase/02458",
+      "observedTarget": "Неопрятный мужчина выхватил сумку у старушки и попытался сбежать, но она его догнала. Тогда он достал пистолет и выстрелил женщине в живот, после чего спрятался в заброшенном доме. «Этот подонок всё ещё внутри. А снаружи какой-то алкаш рвёт на себе рубаху и обещает задушить его голыми руками».",
+      "proposedTarget": "Неопрятный мужчина выхватил сумку у старушки и попытался сбежать, но она его догнала. Тогда он достал огнестрельное оружие и выстрелил женщине в живот, после чего спрятался в заброшенном доме. «Этот подонок всё ещё внутри. А снаружи какой-то алкаш рвёт на себе рубаху и обещает задушить его голыми руками».",
+      "status": "queued; apply after complete audit findings collected"
+    }
+  ],
+  "reviewNotes": [
+    "All 48 complete English/Russian pairs read in three bounded views without truncation.",
+    "Explicit pistols and shotgun in CRIME0368/0371, and pump-action shotgun in CRIME0390 remain specific as stated.",
+    "False-alarm follow-ups reviewed with descriptions: forgotten keys, fake soap bomb, fatal peanut allergy, chalk dust, cookie promoter, professor without glasses, sugar on donut, missing cats in cellar.",
+    "Preserved violent outcomes: dead diner; unconscious guard; two boys and PE teacher cut down; robber one killed/two wounded; both guards killed; civilian wounded; skull injury; possible nonbreathing priest without declaring death.",
+    "Checked $3,000 jewelry, two pistols/one shotgun/two ceiling shots, six men/two women, bus 517, eight robbers, cigarette carton rather than pack, seven incidents/three cats/second floor, approximately fifteen self-immolators and two children.",
+    "Retain stylized title-case philosophical quotations and attributed racist/antisemitic/profane speech. Birthday-song source quotation localized directly from the supplied English reference, without consulting any Russian game translation.",
+    "No target changes made."
+  ],
+  "runtimeLayout": "not established by this read",
+  "coverageMeaning": "48 actual source-target reads; not whole-corpus acceptance"
+}

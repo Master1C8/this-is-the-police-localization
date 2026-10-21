@@ -1,0 +1,10 @@
+{"payload": "77d01ec0963c4e818f8a352ad23ed453|snapshot", "pid": 18538, "result": "PASS 77d01ec0963c4e818f8a352ad23ed453|snapshot", "status": "pass"}
+{"payload": "1c9fb9d65ae54718bbedf06a7e13480e|startup:skip", "pid": 18538, "result": "PASS 1c9fb9d65ae54718bbedf06a7e13480e|startup:skip", "status": "pass"}
+{"payload": "639b25dcf465463ea0c8324f8b937443|snapshot", "pid": 18538, "result": "PASS 639b25dcf465463ea0c8324f8b937443|snapshot", "status": "pass"}
+{"payload": "5397caca988b485cb8f8fd946f43c92b|capture:native:ru-01-main-menu.png", "pid": 18538, "result": "PASS 5397caca988b485cb8f8fd946f43c92b|capture:native:ru-01-main-menu.png", "status": "pass"}
+{"payload": "8611eeef127a44a5b8efac7d1a6abe74|click:Options", "pid": 18538, "result": "PASS 8611eeef127a44a5b8efac7d1a6abe74|click:Options", "status": "pass"}
+{"payload": "925566f7720e4c8b9e722f70ee529a6c|click:Others", "pid": 18538, "result": "PASS 925566f7720e4c8b9e722f70ee529a6c|click:Others", "status": "pass"}
+{"payload": "e9196af037ca4b87b2febcd01fde922c|picker:state", "pid": 18538, "result": "PASS e9196af037ca4b87b2febcd01fde922c|picker:state", "status": "pass"}
+{"payload": "6332e5fba24a49f68f83b9519168af2f|capture:native:ru-02-language-picker.png", "pid": 18538, "result": "PASS 6332e5fba24a49f68f83b9519168af2f|capture:native:ru-02-language-picker.png", "status": "pass"}
+{"payload": "4660faa9c0c44baa998828fabeb5aa25|special:map", "pid": 18538, "result": "PASS 4660faa9c0c44baa998828fabeb5aa25|special:map", "status": "pass"}
+{"payload": "13f3f5c3cff14b58ad97fc1075cc44bd|special:resource-state", "pid": 18538, "result": "PASS 13f3f5c3cff14b58ad97fc1075cc44bd|special:resource-state", "status": "pass"}

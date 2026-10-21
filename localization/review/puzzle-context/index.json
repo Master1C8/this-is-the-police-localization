@@ -1,0 +1,238 @@
+{
+  "schemaVersion": 1,
+  "scope": "Bounded original technical/visual context and provisional source-faithful draft adjudication. Coordinator writes no translated wording. No game launch or file changes.",
+  "routes": {
+    "psycho": {
+      "casePrefix": "psycho-test/",
+      "resources": "resource-map.json -> resources[psychotest/<PSYCHO id lowercased>]",
+      "read": [
+        "PsychoTestScreen.ShowPicture.il.json",
+        "PsychoTestDatabase.GetImagePath.il.json",
+        "/Users/antonkrutov/Desktop/This is police/localization/assets/code/PsychoTestQuestion.cs"
+      ],
+      "contract": "ShowPicture selects PsychoTestDatabase.Items[index], loads its exact Id image and creates PsychoTestQuestion(data). Keep GOOD1/GOOD2/BAD identities and answer order; IsBadAnswer is index2. View each actual mapped image, do not infer from its filename. The code is original IL metadata, not game execution."
+    },
+    "serial-killer": {
+      "casePrefix": "serial-killer/",
+      "resources": "resource-map.json -> resources[serialkiller/<MURDER id lowercased>/{card,evidence,frame1,frame2,frame3,murder}]",
+      "read": [
+        "/Users/antonkrutov/Desktop/This is police/localization/assets/context/SerialKillerDatabase.json",
+        "/Users/antonkrutov/Desktop/This is police/localization/assets/code/SerialKillerDatabase.cs",
+        "/Users/antonkrutov/Desktop/This is police/localization/assets/code/SerialKillerMurder.cs",
+        "/Users/antonkrutov/Desktop/This is police/localization/review/ui-code/SerialKillerInvestigationScreen.cs"
+      ],
+      "contract": "Inspect all six actual images for the current murder, compare original RightFrameIndex/FrameOrder/EvidenceLocationIds/RightLocationIndex and consumer evaluation. Original images, indices and IDs remain unchanged. Linkage is context, not a declaration of reviewed target puzzle wording."
+    },
+    "lead": {
+      "sourceId": "Lead",
+      "read": [
+        "lead-ui-context.json",
+        "lead-slot-children.json",
+        "/Users/antonkrutov/Desktop/This is police/localization/review/ui-code/ArrestDispatchWindow.cs"
+      ],
+      "finding": "All three original UITextLocalizer TextId=Lead labels are Title children of the Slots area in InvestigationDispatchWindow, InvestigationTrapDispatchWindow and ArrestDispatchWindow. Their immediately adjacent native siblings are LeadDetectiveSlot or LeadDetective. This labels the lead detective/person slot. It is not an investigative clue or an imperative. Choose natural target wording yourself."
+    },
+    "investigation-evaluation": {
+      "read": [
+        "Investigation.evaluation.il.json",
+        "/Users/antonkrutov/Desktop/This is police/localization/assets/code/StaticInvestigation.cs"
+      ],
+      "finding": "Original parent Investigation code is now available. CheckSolution compares each FramesOnTheWall[i] to correctOrder[i] and then sets solved state and spawns arrests. OnArrestLocationInvestigated body is included for exact arrest-index semantics. Inspect relevant methods; do not read unrelated full126-method metadata dump."
+    },
+    "INVEST0028": {
+      "resources": "/Users/antonkrutov/Desktop/This is police/localization/review/investigation-resource-map.json",
+      "images": [
+        "frame07",
+        "frame03"
+      ],
+      "finding": "Actual original frame07 / resources.assets/1230.png shows the cut vehicle body on a blue scissor lifting platform level with the open back of a truck. Source CLUE5 calls the loading apparatus a hoist. This depicts lifting equipment/platform, not a road crane. Author must inspect the image and choose wording preserving loading action and transport to railway station."
+    },
+    "INVEST0036": {
+      "resources": "/Users/antonkrutov/Desktop/This is police/localization/review/investigation-resource-map.json",
+      "images": [
+        "frame03",
+        "frame11"
+      ],
+      "finding": "Actual original frame03 /1340.png shows a naked captive seated outside a wooden wire-mesh dog enclosure with dogs visible; frame11 /789.png shows dogs attacking the body inside. CLUE2 English aviary is inconsistent with its own hunting dogs and CLUE5 kennel. Use the evidenced dog enclosure as the referent, preserving outside/beside before shooting versus thrown inside afterwards. Do not introduce birds."
+    },
+    "QUEST5074_1": {
+      "sourceIds": [
+        "CRIME5074_DESC",
+        "QUEST5074_1_DESC",
+        "QUEST5074_1_RIGHT",
+        "QUEST5074_1_NEUTRAL",
+        "QUEST5074_1_WRONG"
+      ],
+      "draftSourceAdjudication": "The original English discrepancy is confirmed: crime description says hatchet; RIGHT says knife. Preserve each original noun/fact on its own line, the weapon-neutral DESC and exact branch IDs/actions; do not harmonize or silently correct the protected English source. Record this inherited source discrepancy as a source finding for final editorial review. This bounded draft policy supplies a feasible source-faithful contract; it does not assert source/editorial/runtime acceptance or invent a target phrase."
+    }
+  },
+  "evidence": {
+    "/Applications/This Is the Police.app/Contents/Resources/Data/Managed/Assembly-CSharp.dll": "cea2625276f2503b77c0b2d620f284288c3dce6d54726f8b38c184c3a81171b6",
+    "/Users/antonkrutov/Desktop/This is police/localization/review/puzzle-context/PsychoTestScreen.il.json": "c7a6b798e2670d48a338a634995d9fc149db52854c4e0cba71f2c7fd1b8e86fa",
+    "/Users/antonkrutov/Desktop/This is police/localization/review/puzzle-context/lead-ui-context.json": "83cffba1338e5e7d7af6490707ee391c8424f157f9f47bedcca2164967dcfe41",
+    "/Users/antonkrutov/Desktop/This is police/localization/review/puzzle-context/Investigation.evaluation.il.json": "ae83d179be03d8d3f7029292b003b329d561dd725957e6f758aa55a2f4130f34",
+    "/Users/antonkrutov/Desktop/This is police/localization/review/puzzle-context/PsychoTestDatabase.GetImagePath.il.json": "9de722d5910ae5699c5252d9afb1cf710febd773a4b2d73f3f064637f0caf5a6",
+    "/Users/antonkrutov/Desktop/This is police/localization/review/puzzle-context/PsychoTestScreen.ShowPicture.il.json": "d4ece4ba699a4b5b44938cc669f6216ebe6c44e5f23055cdf200ab40890ae8f2",
+    "/Users/antonkrutov/Desktop/This is police/localization/review/puzzle-context/lead-slot-children.json": "1d680ce8a1ea7577fdfd8a233887767213c90ca8ab925f276972d8c16aea1cce",
+    "/Users/antonkrutov/Desktop/This is police/localization/review/puzzle-context/PsychoTestDatabase.GetImage.il.json": "f608883dfe60ddd1fcba45606fdbe3f0adf9d3579b31780d05c9fec7b3bec0c8",
+    "/Users/antonkrutov/Desktop/This is police/localization/review/puzzle-context/Investigation.il.json": "23fde35ded91c2df07d2860b25c86ea5fe6f35f9e325779be45d9321e50e1888",
+    "/Users/antonkrutov/Desktop/This is police/localization/review/puzzle-context/resource-map.json": "c8a6f2574a33cfa1590837089d69e726b111c2d91321575deef7219161038e78",
+    "/Users/antonkrutov/Desktop/This is police/localization/review/puzzle-context/PsychoTestScreen.Start.il.json": "7345ab99c9afa9d8d52b06b29bf15f9717fbbcda4c9cc3d7f9780a5c548554c8",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/code/PsychoTestQuestion.cs": "af139ee35a243704d195e69356a3e0a18501b63e8908b0486e47de301098d923",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/context/SerialKillerDatabase.json": "4b1a4efa67b31c8d99114d671ac970ba1a1643ecce40e7f3df827d450258c26e",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/code/SerialKillerDatabase.cs": "ba0d22fcc8c15ff3dc908596c07077a9dba020d53b5120f4953c44fa0af433eb",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/code/SerialKillerMurder.cs": "4dbff36230dd5a26205eeccd6783f1d8889bafed668398cff729794eb9ed4948",
+    "/Users/antonkrutov/Desktop/This is police/localization/review/ui-code/SerialKillerInvestigationScreen.cs": "26e0eb79e514725c4d2f4f729558d8cb5c1eb49e845da3df55a302f5f7088db6",
+    "/Users/antonkrutov/Desktop/This is police/localization/review/ui-code/ArrestDispatchWindow.cs": "ef90d2191b49dd98be6b39589c994fab879a7c71dee1f4aeab48d6f33417c65c",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/code/StaticInvestigation.cs": "7d25a464a147c879813d7effd1aaea2e943c119002fefe55ca054e06944d4d8f",
+    "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/40593.png": "d57d86a9743371f9a4bbaa57c7ccfe97c1d35aca8feb494ed007cb05f213568f",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vectors/resources.assets/40593.svg": "41fda2e7bdb5340afd837dfb4aec6226a33b22184c1d3eee5db1519902b787a2",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vector-bindings/resources.assets/39357.bin.json": "b6bf611d07c34fbff93228971e2f81b7ffc3fe2024aa1bcaa750a5c6f642625f",
+    "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/40203.png": "b464ae186ce060d29761388b01cf67856d041f560e35a8a840b07ae5453db15e",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vectors/resources.assets/40203.svg": "dd53e74b7bc76c7c0e7aa99274f2a3c74b03ccffd4eca04641598d9ca3e992b6",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vector-bindings/resources.assets/39358.bin.json": "32fc5499f93fee0225844f96aaa4dbf169a730c409a5bff8132483cfea264b4e",
+    "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/40563.png": "f01303dacae8a8b374311dd5108ff83b6d49047f702fb9cc0eebb56cb1117605",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vectors/resources.assets/40563.svg": "df37928158ba7d3d1c9f964def01b4a1e399df0fdac3d52d9e4835e880219fbb",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vector-bindings/resources.assets/39359.bin.json": "7429d9af2f380ba08643ec1919180c0f9296a225b163abd0eb12257f0515372d",
+    "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/39826.png": "70fde7804c4e872c4fab21f86031109e6d947e5a20f88353bf342bb31fd5e042",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vectors/resources.assets/39826.svg": "851545006c2840ec8813488864a86a5b49a41ebf36e1d8290df5ecfaf7a8633a",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vector-bindings/resources.assets/39360.bin.json": "dad1ea58f5b3c54939bd50e27c49817d2cea681cdc68a0503195404cb08f3914",
+    "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/40324.png": "05016b5f41c9c0146aff8aa195ec48b4722472a597eb478b68ea43369455fd93",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vectors/resources.assets/40324.svg": "6be09b411b3827dd69a9806926c93ac9b1f5ab6d6905278050564b40f62fbdcc",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vector-bindings/resources.assets/39361.bin.json": "916b86e144026436b890b3017a044aea5be2ee09356bef1fad1a0769e2051648",
+    "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/39987.png": "defe398cf30c7ff7283a6a9ad523a8a4eed2d4035af0c9144cebc4670f924a4f",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vectors/resources.assets/39987.svg": "61882eafefbe905e516c31fa20837bd111b4d42d0355deb2083889fb1cc120cd",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vector-bindings/resources.assets/39362.bin.json": "e1039336fca239a7f43d5a5eaaaa5bd8ef0370a8fea9da6e327307471b05978a",
+    "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/40460.png": "fbadfe16e38c9609332572f4991d26040d943cacb819597e0d697b613ac4fcc7",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vectors/resources.assets/40460.svg": "a25b64d054a3015c418ea955ea1b1887203274d0b67ce9d09ab18d75446be1e4",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vector-bindings/resources.assets/39363.bin.json": "a745b3eaf2074f7230c89a5d45ed30326ee12316b72f19f38302686a77737930",
+    "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/40691.png": "2bb37ff70a06670584f927fff2665cdd06cc9a3f969a4719f2f5daac82f1f6bc",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vectors/resources.assets/40691.svg": "efe08729beaff94ad257911901b10671706da35bbefb0e7ddc0f3f8ad6e9b32e",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vector-bindings/resources.assets/39364.bin.json": "9ac1858383e210ea652be36d23b3865c9bf3a0d28e7f9daad3d0d14b48f91586",
+    "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/40050.png": "67ee54a7088d7cdabc4e18ffffe45d1d982e217fd1b192e738eb58eb994fbef8",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vectors/resources.assets/40050.svg": "cfe461778a719e74cd072d1258efcef059b51273df5d0373281a77d29ba8e9c8",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vector-bindings/resources.assets/39365.bin.json": "b4ea701a480193ac76a43540528383f5a9b7169a8f94de1179b6d62472a69ccf",
+    "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/40067.png": "3a84f75d03be630572c6c8d3f72cd58f7efc1b57a4c64fac3a91295a6fca0023",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vectors/resources.assets/40067.svg": "5828f8501f3c7e0fea44a9b69bcf01dc38350edf34db34d3d3f09cefe571a31f",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vector-bindings/resources.assets/39366.bin.json": "7fff89bebdacf3b38a40638274723870bf379e88b49efa87f818a59c64b0518f",
+    "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/39934.png": "ca03239b1e03018bab5f085af7e1c8c45e2850f678122316195bb1a91f4a27a5",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vectors/resources.assets/39934.svg": "278201085a97f956a2b66388887ac68fef9a1e3514cc75d6099459bee1a731ef",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vector-bindings/resources.assets/39369.bin.json": "bc212fa3349a50b10a9553f2b53d150a56c7df60187e129cafdc997197a97b06",
+    "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/40353.png": "9c098fbdd3a3405fc82f7f52c68f8625b83d1f570cf2d04c0e5b4a1c80678087",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vectors/resources.assets/40353.svg": "a01bc212196a6a0dd834e4863350b743af63b173ee2573792aacc90e1d484508",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vector-bindings/resources.assets/39370.bin.json": "4be689307b36a72a8f91dbac8da1048c54ddc15e4302695c0cf4580351ec7306",
+    "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/39910.png": "d65c035321d101d75b68a6a2c7a3f5984fd13687d7535e2f72e2cb81880441ca",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vectors/resources.assets/39910.svg": "3ed50e45f4a5bda9ec49ba5e4ab30ad662efa08bfa04110f1fa3039f944f1599",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vector-bindings/resources.assets/39371.bin.json": "1e6c40c9b6a01b02276ae05b1a15ece9346ade9541de44c294cb3835721cbbcc",
+    "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/39946.png": "8c7f9ed53e13244befc9fefce5b95d27d6a235422e6f7ca99d78c6ff1ef7d098",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vectors/resources.assets/39946.svg": "e2722eb899def792525fb7266fe918eb17710e5dc47bfa4f7bd0968a89b527c0",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vector-bindings/resources.assets/39372.bin.json": "46ee4296129a9c882f4e643247dcd4c84e4b4cb15baa8c97f3dd4ceaaa34c5b4",
+    "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/39815.png": "44a264ba00bef5ec88cf451da9412974d6d8eba20efd325276b7330b377c1cfb",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vectors/resources.assets/39815.svg": "0991573c88558f158b070efcdfe43ea0cb2c856a947a65064a3a070bd2752243",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vector-bindings/resources.assets/39373.bin.json": "a43eb247a5f1d955b2e538dbc86b4a0088429251a6a64b567e7120ddffabed2b",
+    "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/39806.png": "137db1e8486d50d5eb55ac8e01f22aa17b5d262f15745e27855dc979ce1d0b48",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vectors/resources.assets/39806.svg": "e9ee5e6daa62b66a8d4fc90fd2017d5ef7f9ac870f38df9b0b37e4291db23440",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vector-bindings/resources.assets/39374.bin.json": "f55474f569b5431d89ecd00f388c165d3213ce876dbf03ac0e731314e5f96a44",
+    "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/40021.png": "fdb3112c787a3dae3333dd196a5354d4a027883248494adffb67939baa8c7f82",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vectors/resources.assets/40021.svg": "f56fad89428d38a56c4d647f56d8ddf04735ec2ffb5eec7e20c70fc0509c8f44",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vector-bindings/resources.assets/39375.bin.json": "083dbdf0d5770b9ba99b9bbbe4a888e45804f246e3cf39c388dd75c752a1143a",
+    "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/40645.png": "6e374dbce5ce2f3596d6c8acb1ccd04ff67e1cdf426dc618db045cbf873e8d16",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vectors/resources.assets/40645.svg": "bd4f12a72b45b8fcbf1ad7fea3e8d271e0dba6d1fb8e79a4713c813898ff12d7",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vector-bindings/resources.assets/39376.bin.json": "5731e09e48fe4948768d7729961540f32162f91fabe33887ff4e781aa3cc8165",
+    "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/40222.png": "08017037633b5294a06ed8949a691b4124e8d6a5f2fb2595d8c2a1bf89cfce97",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vectors/resources.assets/40222.svg": "a4977beb271d79f250926bdc8b37f7b78d5ca56905b77ca88c18f20ea76d59cc",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vector-bindings/resources.assets/39377.bin.json": "ed578e383184f526526d3b2742c62aa37af4b3e0c71fbe686af3242b091f91da",
+    "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/40408.png": "533fa1d4be88f3594160e55ed5273b66c4000032aa7ec309b2b7aa3fe58c6de7",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vectors/resources.assets/40408.svg": "86ffb1f0b0fef76661bb2d8c8be3855e84f549a8637969201b3c7bcb3a233834",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vector-bindings/resources.assets/39378.bin.json": "8f3ff1572ac166d577a7ac3d5be4f56682c4f8b9c5ebdd1e9181676169d73150",
+    "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/40366.png": "dfbc5a7cdb468ca4a475ba3a187065b8b727084c1fd98345d94db4b6c09d5d17",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vectors/resources.assets/40366.svg": "46d7c2ba0d47a01e8725eea820fce03347381844b857f2bef700d8595acd806f",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vector-bindings/resources.assets/39379.bin.json": "e8bc84bfdd036f0a9f500451fba64770f998b8abee14e3d200194df45e954d09",
+    "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/40680.png": "fa96b312974578014f02d41cc20de2579ee1905d4cfa034c7c9b4c7f06314994",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vectors/resources.assets/40680.svg": "28b5caa529d55c6881b652697d24b689b6265341ceb8815ba94584257db71297",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vector-bindings/resources.assets/39380.bin.json": "4366ccfd28556c0c969d1da67edb8e64acc9b716b2b8e53292841617c3f62838",
+    "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/40325.png": "99060290e2c08b07879f049ea81a8e5820c0ce09254bb9918ca0f7f42c609d7e",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vectors/resources.assets/40325.svg": "3166ff96c26e9989954ccfa44c1871288047a77bdc4628634dd9e277d70accf7",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vector-bindings/resources.assets/39381.bin.json": "757ffb20fdd385a2520654f4705b873d148b983d5e6ebdad16761256087768e2",
+    "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/40320.png": "54996fcaa3d2af0982f9445988b26538a507b43da0e8644a0181ee4656ee11d1",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vectors/resources.assets/40320.svg": "cb34e32db9daf3ff0784119f8f9985d22c2e189239597e88ed15587148ef5def",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vector-bindings/resources.assets/39382.bin.json": "fd8bbac4440fb69cecd13bf4ea1ff44bc9c4b43251b01e4ee91d789b26c8ee81",
+    "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/39844.png": "783ebaf96c7a9ba4f980cf29ac8d8b99429663f6e1ef5dae69f9b1fc97497d6d",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vectors/resources.assets/39844.svg": "a11d3feac3633ccae48ce3124ee72318b32f58ec7377c9b0ffd3a0cac0125965",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vector-bindings/resources.assets/39383.bin.json": "ff15cd300ab7480faa3b4145abd00978a35e4d78940bbf3dd863517b79cc2bc5",
+    "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/39959.png": "719094721648072d5443674a1d4135202ed5d19c0e2629da6d9f174fc3da93f1",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vectors/resources.assets/39959.svg": "86b8f8c441f63fcebf942bab700cdc7018c1eb27aa91afb113508e7b6c77b425",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vector-bindings/resources.assets/39384.bin.json": "550fb884afc78842e8b9e7a1cb3f2ef3a1dd54235139d14fb881ffc7da250850",
+    "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/40054.png": "fd21e27b3e0b5fa8cef596885249b0405bf7a2c5ab446bc81f14aed8f8c62946",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vectors/resources.assets/40054.svg": "1e45f5555f905d8f6e85b657c014ba22c060ed8486a2459fa4470236f3e9b894",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vector-bindings/resources.assets/39385.bin.json": "efc4f75fe6b14427b834939f4d3a397933039b38b2c4cbb57b575f5fe85decb6",
+    "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/40207.png": "f40b6c0909c1727e095f97b67252d4bf631038c6734b79f8820e45137213d2d3",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vectors/resources.assets/40207.svg": "b3783b868f7d78cab546faf7fe669748d3cc2a7f39685e030b266fe998f965a2",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vector-bindings/resources.assets/39386.bin.json": "4bf32425c9a03187286c270efddb00c40f14b6b6d5ed9cf0f1b2f94bd817ae65",
+    "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/40253.png": "ea0506c436f2dffea6fed7deeac6c64f19bafda397cbcf2bc7a020cdf63f1a41",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vectors/resources.assets/40253.svg": "9b6455a603c14d1c609fa21db614bfafab1b2a82aa0356f8972681649cd96a7a",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vector-bindings/resources.assets/39387.bin.json": "2d004c4778e3cf9bcd696aee4ad8b4bfe76dee220e1a23b49cfb20e3db4287fd",
+    "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/40028.png": "46d805fa7473b12f824f1fd1b61650bcc42cfe5971ebf1086220cd6ba0db7b16",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vectors/resources.assets/40028.svg": "6eda1e63a8d1206b94b6f85f475f2b669e6beb32cae5cff38514c064a5e59f0e",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vector-bindings/resources.assets/39388.bin.json": "5e51e95aa2f4fca698193202ef52ccec101c084c87433a485b5979e3b9d3e865",
+    "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/40001.png": "025d3e538cc68814b3d38872d73486f8bddd3c4e3cb5255a51ca8b36e50efc2e",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vectors/resources.assets/40001.svg": "6678631162b652c1cdb10e230c3f20d34439c18e2affc9c96b4d15c7853cf043",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vector-bindings/resources.assets/39389.bin.json": "52f9f54c57be58ee51ec4c5dbd758838991cfa0f5a4d40ce0405028925c410e4",
+    "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/40099.png": "896e2123a58332b943765ad24ee538babcb2c66bcc06d89a65fe0d781c591e06",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vectors/resources.assets/40099.svg": "b9a1db9434b5db367345b2848591e152b67b0738b971a188a5180a07b48219e1",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vector-bindings/resources.assets/39390.bin.json": "4181347e31b53a494f6a8b5016c9c97ff4d6af4297f19fee4099a181f3ae151d",
+    "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/40124.png": "1d762843df59d3003fd59fcbfdbacde356dbca99a22db069476f7c57d921823f",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vectors/resources.assets/40124.svg": "fafb6e75c864edaab6e253670051254a08f2254b22e9d92531edc60dbbf81536",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vector-bindings/resources.assets/39391.bin.json": "2995571a015ca5449ed432a4dd189c2e9529a6dccaf755fa24daf21ce5c2081e",
+    "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/40146.png": "a2d26cd27c83e9013aa4b8ce8b2669873eef688da0f2f97a47d14ef4cf986099",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vectors/resources.assets/40146.svg": "904aea9c770a8dccd49b346d2ceadbd4bb2021ec86c1ccbeed959df59dc6ae67",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vector-bindings/resources.assets/39392.bin.json": "c5499c4dedeaae84dc83db8d5cc66467d5150a5441b3f52ca5752be5b36a1558",
+    "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/40110.png": "7fe2e56fe3743663bf6fdbaabcbfef586ce91e7740960efd67b38b90afc57430",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vectors/resources.assets/40110.svg": "d2449d3ea18d1acb48336158ab62a2f9b674a530aae41f340a1da9e3de1a8974",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vector-bindings/resources.assets/39393.bin.json": "a4aab8b62601215cd9c1c082d4b37556f04993e717aa9d309c567dbb67300c01",
+    "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/39870.png": "1785a9f05a836e5db03fc4fafd0e50a064a459c1851d043da8ffa4bafb25129d",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vectors/resources.assets/39870.svg": "36bb35d8bfa6cea1f9ad288eef763a11b2709e4781ca1746f41201316715b959",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vector-bindings/resources.assets/39394.bin.json": "5870d6485f26466c5ed3515a7b86825bcd8a9f2e49cb0219f4bdafed2182eb82",
+    "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/39866.png": "72a5534bf865124b276427740f9a6a842691b24cbd8460450cc6c802736786e4",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vectors/resources.assets/39866.svg": "2c37882c324f4acfb22a156d77195396233d19e6c821f856b4bda2da1db72f26",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vector-bindings/resources.assets/39395.bin.json": "de187c52c588b9ec8923cd7bb937d62ad206cf9c43f3095262e91ca700ba216e",
+    "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/40213.png": "4c7ed3b136d9d8bd6d28e746e177d51c1faf20b32a878762e4702f07fce38242",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vectors/resources.assets/40213.svg": "8faaa9a70496e04a00cc3957854f4c50562cc8c8135dc3dcdd25cb84d29a08df",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vector-bindings/resources.assets/39396.bin.json": "7600da216e027d2cb3c2c29aa8718d7beaac7d79ed37fe656db227a78e2a036c",
+    "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/40379.png": "4894d122aa87ea87535e4eb42838eb69ad7e5465cdaba6152830fe3b8be21738",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vectors/resources.assets/40379.svg": "1c34d12b7bb265595c9c9ae6d6586081393cf34d6474d9986e91735699d67ae5",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vector-bindings/resources.assets/39397.bin.json": "f53e3ffa9ed2c3b0c99431f4d47afb2405e733f1098fb3e319fc87f8ef027df8",
+    "/Users/antonkrutov/Desktop/This is police/localization/review/text-image-audit/rendered-vectors/resources.assets/39848.png": "9d181c56eb40dbf8ba3e74d35b6bf02d408e81cd135ee4cd2b02032239139289",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vectors/resources.assets/39848.svg": "ea8e9f92543af01a96546ba7119ccaf44d295fd93b0d8e737d1ec07f990c3c46",
+    "/Users/antonkrutov/Desktop/This is police/localization/assets/vector-bindings/resources.assets/39398.bin.json": "899efaa003e1e4aa736535f56dcc493027f2a65e96d1faf2957dcf191cb265be"
+  },
+  "localeRoutes": {
+    "ko": [
+      "psycho",
+      "serial-killer",
+      "INVEST0028",
+      "INVEST0036"
+    ],
+    "tr": [
+      "QUEST5074_1"
+    ],
+    "zh-TW": [
+      "investigation-evaluation"
+    ],
+    "it": [
+      "lead"
+    ],
+    "th": [
+      "serial-killer"
+    ],
+    "vi": [
+      "psycho",
+      "serial-killer"
+    ],
+    "id": [
+      "psycho"
+    ],
+    "ar": [],
+    "cs": []
+  }
+}

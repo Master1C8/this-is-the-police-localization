@@ -1,0 +1,30 @@
+{
+  "kind": "author-adjudicated-bounded-runtime-context-finding",
+  "candidateBeforeSha256": "48c635e69d223b7bf954c8675303760062d4aebd82d909c95b3130faae983971",
+  "previousClosure": "localization/review/ru-correction-cycle-01/closure-02",
+  "previousApplication": "localization/review/ru-correction-cycle-01/application-receipt.json",
+  "changes": [
+    {
+      "uid": "TextDatabase/06698",
+      "id": "SPECIAL0002_WARNING",
+      "before": "Всё состоится завтра! До тех пор с ним ничего не должно случиться.",
+      "after": "Всё состоится завтра! До тех пор обеспечьте безопасность сотрудника.",
+      "reason": "The native hero selector excludes fired, investigated and dead employees but has no gender filter. Assignment1 selects _MESSAGE_FEMALE for Gender1, while get_Warning always selects the same _WARNING. The source warning's him therefore disagrees with a supported female recipient. Preserve the imminent ceremony and protection instruction using a generic occupational noun, without a personal gendered pronoun or past-tense agreement. No source, gender selector or gameplay change.",
+      "adjudication": "accepted after complete source/target family and all eight nonempty SPECIAL warnings read; no other warning in that consumer family uses selected-employee personal agreement",
+      "owningAuthoredFile": "localization/ru/batches/079-special-orders-0001-0008.targets.json"
+    }
+  ],
+  "closureSelectors": {
+    "prefixes": ["SPECIAL0002_"],
+    "regex": ["^SPECIAL[0-9]{4}_WARNING$"],
+    "exactSourceRepetitions": true,
+    "retainPreviousUnreviewedClosure": true
+  },
+  "contextEvidence": [
+    "localization/review/ru-correction-cycle-02/evidence/special-assignment-il.json",
+    "source/evidence/SpecialAssignmentDatabase.json"
+  ],
+  "consumerDecision": "SPECIAL0002 uses Assignment1. get_Message switch index1 targets IL_006a; Gender1 switches to _MESSAGE_FEMALE, then formats full name and deadline and retains the existing [CopId] suffix. Initialize's predicate m__7E checks only IsFired, IsUnderInvestigation and IsDead. get_Warning directly returns Id+_WARNING without gender selection or formatting.",
+  "independentReview": "unavailable; this is author adjudication, not independent acceptance",
+  "runtime": "static selector/consumer proven; actual male/female warning layout remains pending"
+}

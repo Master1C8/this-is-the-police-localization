@@ -1,0 +1,118 @@
+{
+  "kind": "targeted-author-draft-check-not-complete-semantic-audit",
+  "batches": [
+    {
+      "authoredFile": "localization/ru/batches/145-interrogations-0001-0026.targets.json",
+      "authoredSha256": "d343f8d1e1427e8dd4d0d135d623053e8b73e3533e6f3d752d71ad3f74181a90",
+      "boundFile": "localization/ru/batches/145-interrogations-0001-0026.jsonl",
+      "boundSha256": "edc48cc6e83729d85fddf47df567253197b8ab917ca0baae885d8620265c9768",
+      "occurrences": 52,
+      "keys": 52
+    },
+    {
+      "authoredFile": "localization/ru/batches/146-interrogations-0027-0052.targets.json",
+      "authoredSha256": "3ddd615c391a46791a9248dd3e014d8f56836243855db191d233a5afa92bfa4b",
+      "boundFile": "localization/ru/batches/146-interrogations-0027-0052.jsonl",
+      "boundSha256": "5abd278f66f5014da056f3532ae163638a74bb8ffe2b513f44cc2295c341817d",
+      "occurrences": 52,
+      "keys": 52
+    },
+    {
+      "authoredFile": "localization/ru/batches/147-generated-investigation-labels.targets.json",
+      "authoredSha256": "921b8de4e35129e46136c9e7ca3284854a4f6a54693b629edf06e8b14f8ecbcd",
+      "boundFile": "localization/ru/batches/147-generated-investigation-labels.jsonl",
+      "boundSha256": "edaddea8fb06a4d4599ca1582f4d6969d2799dc4e6f69ddcb7e12faa15592467",
+      "occurrences": 90,
+      "keys": 90
+    },
+    {
+      "authoredFile": "localization/ru/batches/148-dentist-messages.targets.json",
+      "authoredSha256": "5c7ebbeb54c5e4ede7b1d58079c535549ef5b232d356e5e3199f1b9e08587eca",
+      "boundFile": "localization/ru/batches/148-dentist-messages.jsonl",
+      "boundSha256": "38e716beb7a6ef3cd2bf5cf2355053d8c4522b69d74105f89c16704b5b5702f5",
+      "occurrences": 20,
+      "keys": 20
+    },
+    {
+      "authoredFile": "localization/ru/batches/149-unusual-offers.targets.json",
+      "authoredSha256": "5ce2a194eb5518fb20481ce59616e8c153f02351067c4a7fa699799d72ff19de",
+      "boundFile": "localization/ru/batches/149-unusual-offers.jsonl",
+      "boundSha256": "8f8c076558c19cc17be842b20ec3125804e6359463f8bcbd89a8d583cc17b111",
+      "occurrences": 29,
+      "keys": 29
+    },
+    {
+      "authoredFile": "localization/ru/batches/150-jackass-dialogue.targets.json",
+      "authoredSha256": "2e2b1ebdadab675574988cb7ac5e89d469ec7ee5edb7182e571f9ac32201ba5b",
+      "boundFile": "localization/ru/batches/150-jackass-dialogue.jsonl",
+      "boundSha256": "d63e883f8f88f23229df36bc6092739b91b9b0d1a362add532822690407b2a4f",
+      "occurrences": 44,
+      "keys": 44
+    }
+  ],
+  "newAuthoredOccurrences": 287,
+  "structuralEvidence": "localization/checks/ru-draft-interrogations-investigation-messages.json",
+  "decisions": [
+    {
+      "ids": [
+        "INTERQ0007_QUESTION",
+        "INTERQ0017_QUESTION",
+        "INTERQ0044_QUESTION",
+        "INTERQ0045_QUESTION"
+      ],
+      "decision": "False premises and dossier contradictions remain selectable tactics. IsRight,PackIndex,GangId unchanged."
+    },
+    {
+      "ids": [
+        "INTERQ0043_QUESTION",
+        "INTERQ0046_ANSWER",
+        "INFACE003_TEXT"
+      ],
+      "decision": "Preserve abusive character language and attribution, with no narrator endorsement."
+    },
+    {
+      "ids": [
+        "RGI0001_FRAME05",
+        "RGI0001_FRAME06",
+        "RGI0003_FRAME08",
+        "RGI0003_FRAME16",
+        "RGI0004_FRAME06",
+        "RGI0004_FRAME14"
+      ],
+      "decision": "Keep living/dead,casings/bullets,ribbed/stick grenade alternatives; no invented grenade model."
+    },
+    {
+      "ids": [
+        "MURDER1_MESSAGE",
+        "MURDER2_MESSAGE",
+        "MURDER3_MESSAGE"
+      ],
+      "decision": "Conceal sender grammatical gender, preserve24-hour limit, trap and postcard mechanics. No premature identity reveal."
+    },
+    {
+      "ids": [
+        "INFACE002_RESULT",
+        "INFACE006_RESULT",
+        "INFACE008_TEXT"
+      ],
+      "decision": "Keep5 days, serious burns rather than death, one-week internship and3 officers. Unknown intern uses neutral phrasing; magic claims remain speaker assertions."
+    },
+    {
+      "ids": [
+        "JACKASS0015",
+        "JACKASS0017",
+        "JACKASS0024",
+        "JACKASS0038"
+      ],
+      "decision": "Working Jack/Laura exchange uses named-wife context and glossary facts; full consumer role audit pending."
+    }
+  ],
+  "verificationCorrection": "Two pre-write guards exposed mistaken receipt assumptions: full-family versus new-batch counts, then an invented sixth numbered RGI case. Current inventory has5 cases90 fields plus18 generic RGI fields, and36 INFACE fields including7 previously authored. No receipt/checkpoint writes occurred before failed guards. Corrected receipt follows actual IDs.",
+  "openReview": [
+    "Final style/semantics of neutral intern report and postcard wording.",
+    "JACKASS consumer role mapping.",
+    "Cross-reference proper names and final runtime layout."
+  ],
+  "fullSemanticAudit": "pending",
+  "independentReview": "not run; no independent reviewer dispatched"
+}

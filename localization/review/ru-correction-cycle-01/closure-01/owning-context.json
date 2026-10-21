@@ -1,0 +1,7513 @@
+[
+  {
+    "uid": "TextDatabase/01482",
+    "id": "SIDE0029_SPECIAL_FEMALE",
+    "reasons": [
+      "complete owning family: SIDE0029_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01670",
+    "id": "CRIME0003_DESC",
+    "reasons": [
+      "complete owning family: CRIME0003_,QUEST0003_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01671",
+    "id": "CRIME0003_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0003_,QUEST0003_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01674",
+    "id": "CRIME0005_DESC",
+    "reasons": [
+      "complete owning family: CRIME0005_,QUEST0005_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01675",
+    "id": "CRIME0005_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0005_,QUEST0005_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01698",
+    "id": "CRIME0017_DESC",
+    "reasons": [
+      "complete owning family: CRIME0017_,QUEST0017_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01699",
+    "id": "CRIME0017_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0017_,QUEST0017_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01702",
+    "id": "CRIME0019_DESC",
+    "reasons": [
+      "complete owning family: CRIME0019_,QUEST0019_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01703",
+    "id": "CRIME0019_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0019_,QUEST0019_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01710",
+    "id": "CRIME0023_DESC",
+    "reasons": [
+      "complete owning family: CRIME0023_,QUEST0023_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01711",
+    "id": "CRIME0023_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0023_,QUEST0023_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01720",
+    "id": "CRIME0028_DESC",
+    "reasons": [
+      "complete owning family: CRIME0028_,QUEST0028_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01721",
+    "id": "CRIME0028_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0028_,QUEST0028_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01724",
+    "id": "CRIME0030_DESC",
+    "reasons": [
+      "complete owning family: CRIME0030_,QUEST0030_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01725",
+    "id": "CRIME0030_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0030_,QUEST0030_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01746",
+    "id": "CRIME0041_DESC",
+    "reasons": [
+      "complete owning family: CRIME0041_,QUEST0041_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01747",
+    "id": "CRIME0041_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0041_,QUEST0041_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01748",
+    "id": "CRIME0042_DESC",
+    "reasons": [
+      "complete owning family: CRIME0042_,QUEST0042_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01749",
+    "id": "CRIME0042_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0042_,QUEST0042_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01756",
+    "id": "CRIME0046_DESC",
+    "reasons": [
+      "complete owning family: CRIME0046_,QUEST0046_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01757",
+    "id": "CRIME0046_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0046_,QUEST0046_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01780",
+    "id": "CRIME0058_DESC",
+    "reasons": [
+      "complete owning family: CRIME0058_,QUEST0058_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01781",
+    "id": "CRIME0058_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0058_,QUEST0058_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01784",
+    "id": "CRIME0060_DESC",
+    "reasons": [
+      "complete owning family: CRIME0060_,QUEST0060_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01785",
+    "id": "CRIME0060_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0060_,QUEST0060_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01804",
+    "id": "CRIME0070_DESC",
+    "reasons": [
+      "complete owning family: CRIME0070_,QUEST0070_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01805",
+    "id": "CRIME0070_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0070_,QUEST0070_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01828",
+    "id": "CRIME0082_DESC",
+    "reasons": [
+      "complete owning family: CRIME0082_,QUEST0082_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01829",
+    "id": "CRIME0082_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0082_,QUEST0082_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01840",
+    "id": "CRIME0088_DESC",
+    "reasons": [
+      "complete owning family: CRIME0088_,QUEST0088_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01841",
+    "id": "CRIME0088_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0088_,QUEST0088_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01878",
+    "id": "CRIME0107_DESC",
+    "reasons": [
+      "complete owning family: CRIME0107_,QUEST0107_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01879",
+    "id": "CRIME0107_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0107_,QUEST0107_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01904",
+    "id": "CRIME0120_DESC",
+    "reasons": [
+      "complete owning family: CRIME0120_,QUEST0120_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01905",
+    "id": "CRIME0120_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0120_,QUEST0120_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01918",
+    "id": "CRIME0127_DESC",
+    "reasons": [
+      "complete owning family: CRIME0127_,QUEST0127_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01919",
+    "id": "CRIME0127_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0127_,QUEST0127_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01922",
+    "id": "CRIME0129_DESC",
+    "reasons": [
+      "complete owning family: CRIME0129_,QUEST0129_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01923",
+    "id": "CRIME0129_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0129_,QUEST0129_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01934",
+    "id": "CRIME0135_DESC",
+    "reasons": [
+      "complete owning family: CRIME0135_,QUEST0135_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01935",
+    "id": "CRIME0135_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0135_,QUEST0135_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01938",
+    "id": "CRIME0137_DESC",
+    "reasons": [
+      "complete owning family: CRIME0137_,QUEST0137_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01939",
+    "id": "CRIME0137_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0137_,QUEST0137_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01958",
+    "id": "CRIME0147_DESC",
+    "reasons": [
+      "complete owning family: CRIME0147_,QUEST0147_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/01959",
+    "id": "CRIME0147_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0147_,QUEST0147_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02002",
+    "id": "CRIME0169_DESC",
+    "reasons": [
+      "complete owning family: CRIME0169_,QUEST0169_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02003",
+    "id": "CRIME0169_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0169_,QUEST0169_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02006",
+    "id": "CRIME0171_DESC",
+    "reasons": [
+      "complete owning family: CRIME0171_,QUEST0171_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02007",
+    "id": "CRIME0171_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0171_,QUEST0171_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02022",
+    "id": "CRIME0179_DESC",
+    "reasons": [
+      "complete owning family: CRIME0179_,QUEST0179_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02023",
+    "id": "CRIME0179_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0179_,QUEST0179_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02058",
+    "id": "CRIME0197_DESC",
+    "reasons": [
+      "complete owning family: CRIME0197_,QUEST0197_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02059",
+    "id": "CRIME0197_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0197_,QUEST0197_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02066",
+    "id": "CRIME0201_DESC",
+    "reasons": [
+      "complete owning family: CRIME0201_,QUEST0201_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02067",
+    "id": "CRIME0201_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0201_,QUEST0201_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02070",
+    "id": "CRIME0203_DESC",
+    "reasons": [
+      "complete owning family: CRIME0203_,QUEST0203_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02071",
+    "id": "CRIME0203_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0203_,QUEST0203_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02076",
+    "id": "CRIME0206_DESC",
+    "reasons": [
+      "complete owning family: CRIME0206_,QUEST0206_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02077",
+    "id": "CRIME0206_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0206_,QUEST0206_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02084",
+    "id": "CRIME0210_DESC",
+    "reasons": [
+      "complete owning family: CRIME0210_,QUEST0210_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02085",
+    "id": "CRIME0210_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0210_,QUEST0210_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02094",
+    "id": "CRIME0215_DESC",
+    "reasons": [
+      "complete owning family: CRIME0215_,QUEST0215_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02095",
+    "id": "CRIME0215_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0215_,QUEST0215_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02150",
+    "id": "CRIME0243_DESC",
+    "reasons": [
+      "complete owning family: CRIME0243_,QUEST0243_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02151",
+    "id": "CRIME0243_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0243_,QUEST0243_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02162",
+    "id": "CRIME0249_DESC",
+    "reasons": [
+      "complete owning family: CRIME0249_,QUEST0249_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02163",
+    "id": "CRIME0249_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0249_,QUEST0249_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02184",
+    "id": "CRIME0260_DESC",
+    "reasons": [
+      "complete owning family: CRIME0260_,QUEST0260_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02185",
+    "id": "CRIME0260_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0260_,QUEST0260_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02190",
+    "id": "CRIME0263_DESC",
+    "reasons": [
+      "complete owning family: CRIME0263_,QUEST0263_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02191",
+    "id": "CRIME0263_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0263_,QUEST0263_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02212",
+    "id": "CRIME0274_DESC",
+    "reasons": [
+      "complete owning family: CRIME0274_,QUEST0274_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02213",
+    "id": "CRIME0274_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0274_,QUEST0274_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02244",
+    "id": "CRIME0290_DESC",
+    "reasons": [
+      "complete owning family: CRIME0290_,QUEST0290_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02245",
+    "id": "CRIME0290_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0290_,QUEST0290_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02250",
+    "id": "CRIME0293_DESC",
+    "reasons": [
+      "complete owning family: CRIME0293_,QUEST0293_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02251",
+    "id": "CRIME0293_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0293_,QUEST0293_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02286",
+    "id": "CRIME0311_DESC",
+    "reasons": [
+      "complete owning family: CRIME0311_,QUEST0311_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02287",
+    "id": "CRIME0311_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0311_,QUEST0311_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02312",
+    "id": "CRIME0324_DESC",
+    "reasons": [
+      "complete owning family: CRIME0324_,QUEST0324_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02313",
+    "id": "CRIME0324_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0324_,QUEST0324_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02314",
+    "id": "CRIME0325_DESC",
+    "reasons": [
+      "complete owning family: CRIME0325_,QUEST0325_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02315",
+    "id": "CRIME0325_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0325_,QUEST0325_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02318",
+    "id": "CRIME0327_DESC",
+    "reasons": [
+      "complete owning family: CRIME0327_,QUEST0327_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02319",
+    "id": "CRIME0327_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0327_,QUEST0327_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02340",
+    "id": "CRIME0338_DESC",
+    "reasons": [
+      "complete owning family: CRIME0338_,QUEST0338_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02341",
+    "id": "CRIME0338_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0338_,QUEST0338_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02352",
+    "id": "CRIME0344_DESC",
+    "reasons": [
+      "complete owning family: CRIME0344_,QUEST0344_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02353",
+    "id": "CRIME0344_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0344_,QUEST0344_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02374",
+    "id": "CRIME0355_DESC",
+    "reasons": [
+      "complete owning family: CRIME0355_,QUEST0355_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02375",
+    "id": "CRIME0355_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0355_,QUEST0355_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02384",
+    "id": "CRIME0360_DESC",
+    "reasons": [
+      "complete owning family: CRIME0360_,QUEST0360_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02385",
+    "id": "CRIME0360_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0360_,QUEST0360_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02396",
+    "id": "CRIME0366_DESC",
+    "reasons": [
+      "complete owning family: CRIME0366_,QUEST0366_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02397",
+    "id": "CRIME0366_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0366_,QUEST0366_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02414",
+    "id": "CRIME0375_DESC",
+    "reasons": [
+      "complete owning family: CRIME0375_,QUEST0375_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02415",
+    "id": "CRIME0375_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0375_,QUEST0375_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02434",
+    "id": "CRIME0385_DESC",
+    "reasons": [
+      "complete owning family: CRIME0385_,QUEST0385_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02435",
+    "id": "CRIME0385_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0385_,QUEST0385_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02436",
+    "id": "CRIME0386_DESC",
+    "reasons": [
+      "complete owning family: CRIME0386_,QUEST0386_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02437",
+    "id": "CRIME0386_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0386_,QUEST0386_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02442",
+    "id": "CRIME0389_DESC",
+    "reasons": [
+      "complete owning family: CRIME0389_,QUEST0389_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02443",
+    "id": "CRIME0389_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0389_,QUEST0389_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02454",
+    "id": "CRIME0395_DESC",
+    "reasons": [
+      "complete owning family: CRIME0395_,QUEST0395_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02455",
+    "id": "CRIME0395_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0395_,QUEST0395_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02458",
+    "id": "CRIME0397_DESC",
+    "reasons": [
+      "complete owning family: CRIME0397_,QUEST0397_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02459",
+    "id": "CRIME0397_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0397_,QUEST0397_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02470",
+    "id": "CRIME0403_DESC",
+    "reasons": [
+      "complete owning family: CRIME0403_,QUEST0403_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02471",
+    "id": "CRIME0403_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0403_,QUEST0403_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02472",
+    "id": "CRIME0404_DESC",
+    "reasons": [
+      "complete owning family: CRIME0404_,QUEST0404_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02473",
+    "id": "CRIME0404_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0404_,QUEST0404_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02492",
+    "id": "CRIME0414_DESC",
+    "reasons": [
+      "complete owning family: CRIME0414_,QUEST0414_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02493",
+    "id": "CRIME0414_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0414_,QUEST0414_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02500",
+    "id": "CRIME0418_DESC",
+    "reasons": [
+      "complete owning family: CRIME0418_,QUEST0418_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02501",
+    "id": "CRIME0418_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0418_,QUEST0418_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02514",
+    "id": "CRIME0425_DESC",
+    "reasons": [
+      "complete owning family: CRIME0425_,QUEST0425_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02515",
+    "id": "CRIME0425_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0425_,QUEST0425_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02516",
+    "id": "CRIME0426_DESC",
+    "reasons": [
+      "complete owning family: CRIME0426_,QUEST0426_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02517",
+    "id": "CRIME0426_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0426_,QUEST0426_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02552",
+    "id": "CRIME0444_DESC",
+    "reasons": [
+      "complete owning family: CRIME0444_,QUEST0444_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02553",
+    "id": "CRIME0444_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0444_,QUEST0444_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02555",
+    "id": "CRIME0445_REPORT",
+    "reasons": [
+      "explicit attribution, repetition, callback or actor proof"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02584",
+    "id": "CRIME0460_DESC",
+    "reasons": [
+      "complete owning family: CRIME0460_,QUEST0460_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02585",
+    "id": "CRIME0460_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0460_,QUEST0460_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02586",
+    "id": "CRIME0461_DESC",
+    "reasons": [
+      "complete owning family: CRIME0461_,QUEST0461_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02587",
+    "id": "CRIME0461_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0461_,QUEST0461_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02600",
+    "id": "CRIME0468_DESC",
+    "reasons": [
+      "complete owning family: CRIME0468_,QUEST0468_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02601",
+    "id": "CRIME0468_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0468_,QUEST0468_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02602",
+    "id": "CRIME0469_DESC",
+    "reasons": [
+      "complete owning family: CRIME0469_,QUEST0469_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02603",
+    "id": "CRIME0469_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0469_,QUEST0469_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02610",
+    "id": "CRIME0473_DESC",
+    "reasons": [
+      "complete owning family: CRIME0473_,QUEST0473_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02611",
+    "id": "CRIME0473_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0473_,QUEST0473_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02614",
+    "id": "CRIME0475_DESC",
+    "reasons": [
+      "complete owning family: CRIME0475_,QUEST0475_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02615",
+    "id": "CRIME0475_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0475_,QUEST0475_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02622",
+    "id": "CRIME0479_DESC",
+    "reasons": [
+      "complete owning family: CRIME0479_,QUEST0479_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02623",
+    "id": "CRIME0479_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0479_,QUEST0479_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02640",
+    "id": "CRIME0488_DESC",
+    "reasons": [
+      "complete owning family: CRIME0488_,QUEST0488_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02641",
+    "id": "CRIME0488_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0488_,QUEST0488_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02658",
+    "id": "CRIME0497_DESC",
+    "reasons": [
+      "complete owning family: CRIME0497_,QUEST0497_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02659",
+    "id": "CRIME0497_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0497_,QUEST0497_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02660",
+    "id": "CRIME0498_DESC",
+    "reasons": [
+      "complete owning family: CRIME0498_,QUEST0498_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02661",
+    "id": "CRIME0498_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0498_,QUEST0498_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02666",
+    "id": "CRIME0501_DESC",
+    "reasons": [
+      "complete owning family: CRIME0501_,QUEST0501_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02667",
+    "id": "CRIME0501_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0501_,QUEST0501_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02692",
+    "id": "CRIME0514_DESC",
+    "reasons": [
+      "complete owning family: CRIME0514_,QUEST0514_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02693",
+    "id": "CRIME0514_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0514_,QUEST0514_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02694",
+    "id": "CRIME0515_DESC",
+    "reasons": [
+      "complete owning family: CRIME0515_,QUEST0515_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02695",
+    "id": "CRIME0515_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0515_,QUEST0515_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02708",
+    "id": "CRIME0522_DESC",
+    "reasons": [
+      "complete owning family: CRIME0522_,QUEST0522_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02709",
+    "id": "CRIME0522_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0522_,QUEST0522_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02724",
+    "id": "CRIME0530_DESC",
+    "reasons": [
+      "complete owning family: CRIME0530_,QUEST0530_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02725",
+    "id": "CRIME0530_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0530_,QUEST0530_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02732",
+    "id": "CRIME0534_DESC",
+    "reasons": [
+      "complete owning family: CRIME0534_,QUEST0534_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02733",
+    "id": "CRIME0534_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0534_,QUEST0534_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02742",
+    "id": "CRIME0539_DESC",
+    "reasons": [
+      "complete owning family: CRIME0539_,QUEST0539_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02743",
+    "id": "CRIME0539_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0539_,QUEST0539_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02756",
+    "id": "CRIME0546_DESC",
+    "reasons": [
+      "complete owning family: CRIME0546_,QUEST0546_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02757",
+    "id": "CRIME0546_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0546_,QUEST0546_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02758",
+    "id": "CRIME0547_DESC",
+    "reasons": [
+      "complete owning family: CRIME0547_,QUEST0547_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02759",
+    "id": "CRIME0547_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0547_,QUEST0547_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02792",
+    "id": "CRIME0564_DESC",
+    "reasons": [
+      "explicit attribution, repetition, callback or actor proof"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02840",
+    "id": "CRIME0588_DESC",
+    "reasons": [
+      "complete owning family: CRIME0588_,QUEST0588_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02841",
+    "id": "CRIME0588_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0588_,QUEST0588_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02908",
+    "id": "CRIME0622_DESC",
+    "reasons": [
+      "complete owning family: CRIME0622_,QUEST0622_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02909",
+    "id": "CRIME0622_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0622_,QUEST0622_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02910",
+    "id": "CRIME0623_DESC",
+    "reasons": [
+      "complete owning family: CRIME0623_,QUEST0623_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02911",
+    "id": "CRIME0623_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0623_,QUEST0623_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02946",
+    "id": "CRIME0641_DESC",
+    "reasons": [
+      "complete owning family: CRIME0641_,QUEST0641_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/02947",
+    "id": "CRIME0641_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0641_,QUEST0641_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03012",
+    "id": "CRIME0674_DESC",
+    "reasons": [
+      "complete owning family: CRIME0674_,QUEST0674_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03013",
+    "id": "CRIME0674_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0674_,QUEST0674_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03056",
+    "id": "CRIME0696_DESC",
+    "reasons": [
+      "complete owning family: CRIME0696_,QUEST0696_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03057",
+    "id": "CRIME0696_REPORT",
+    "reasons": [
+      "complete owning family: CRIME0696_,QUEST0696_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03076",
+    "id": "CRIME5006_DESC",
+    "reasons": [
+      "complete owning family: CRIME5006_,QUEST5006_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03077",
+    "id": "CRIME5006_REPORT",
+    "reasons": [
+      "complete owning family: CRIME5006_,QUEST5006_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03090",
+    "id": "CRIME5013_DESC",
+    "reasons": [
+      "complete owning family: CRIME5013_,QUEST5013_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03091",
+    "id": "CRIME5013_REPORT",
+    "reasons": [
+      "complete owning family: CRIME5013_,QUEST5013_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03096",
+    "id": "CRIME5016_DESC",
+    "reasons": [
+      "complete owning family: CRIME5016_,QUEST5016_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03097",
+    "id": "CRIME5016_REPORT",
+    "reasons": [
+      "complete owning family: CRIME5016_,QUEST5016_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03100",
+    "id": "CRIME5018_DESC",
+    "reasons": [
+      "complete owning family: CRIME5018_,QUEST5018_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03101",
+    "id": "CRIME5018_REPORT",
+    "reasons": [
+      "complete owning family: CRIME5018_,QUEST5018_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03116",
+    "id": "CRIME5026_DESC",
+    "reasons": [
+      "complete owning family: CRIME5026_,QUEST5026_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03117",
+    "id": "CRIME5026_REPORT",
+    "reasons": [
+      "complete owning family: CRIME5026_,QUEST5026_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03124",
+    "id": "CRIME5030_DESC",
+    "reasons": [
+      "complete owning family: CRIME5030_,QUEST5030_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03125",
+    "id": "CRIME5030_REPORT",
+    "reasons": [
+      "complete owning family: CRIME5030_,QUEST5030_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03126",
+    "id": "CRIME5031_DESC",
+    "reasons": [
+      "complete owning family: CRIME5031_,QUEST5031_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03127",
+    "id": "CRIME5031_REPORT",
+    "reasons": [
+      "complete owning family: CRIME5031_,QUEST5031_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03172",
+    "id": "CRIME5054_DESC",
+    "reasons": [
+      "complete owning family: CRIME5054_,QUEST5054_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03173",
+    "id": "CRIME5054_REPORT",
+    "reasons": [
+      "complete owning family: CRIME5054_,QUEST5054_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03186",
+    "id": "CRIME5061_DESC",
+    "reasons": [
+      "complete owning family: CRIME5061_,QUEST5061_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03187",
+    "id": "CRIME5061_REPORT",
+    "reasons": [
+      "complete owning family: CRIME5061_,QUEST5061_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03198",
+    "id": "CRIME5067_DESC",
+    "reasons": [
+      "complete owning family: CRIME5067_,QUEST5067_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03199",
+    "id": "CRIME5067_REPORT",
+    "reasons": [
+      "complete owning family: CRIME5067_,QUEST5067_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03210",
+    "id": "CRIME5073_DESC",
+    "reasons": [
+      "complete owning family: CRIME5073_,QUEST5073_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03211",
+    "id": "CRIME5073_REPORT",
+    "reasons": [
+      "complete owning family: CRIME5073_,QUEST5073_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03216",
+    "id": "CRIME5076_DESC",
+    "reasons": [
+      "complete owning family: CRIME5076_,QUEST5076_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03217",
+    "id": "CRIME5076_REPORT",
+    "reasons": [
+      "complete owning family: CRIME5076_,QUEST5076_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03218",
+    "id": "CRIME5077_DESC",
+    "reasons": [
+      "complete owning family: CRIME5077_,QUEST5077_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03219",
+    "id": "CRIME5077_REPORT",
+    "reasons": [
+      "complete owning family: CRIME5077_,QUEST5077_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03236",
+    "id": "CRIME5086_DESC",
+    "reasons": [
+      "complete owning family: CRIME5086_,QUEST5086_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03237",
+    "id": "CRIME5086_REPORT",
+    "reasons": [
+      "complete owning family: CRIME5086_,QUEST5086_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03242",
+    "id": "CRIME5089_DESC",
+    "reasons": [
+      "complete owning family: CRIME5089_,QUEST5089_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03243",
+    "id": "CRIME5089_REPORT",
+    "reasons": [
+      "complete owning family: CRIME5089_,QUEST5089_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03244",
+    "id": "CRIME5090_DESC",
+    "reasons": [
+      "complete owning family: CRIME5090_,QUEST5090_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03245",
+    "id": "CRIME5090_REPORT",
+    "reasons": [
+      "complete owning family: CRIME5090_,QUEST5090_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03256",
+    "id": "CRIME5096_DESC",
+    "reasons": [
+      "complete owning family: CRIME5096_,QUEST5096_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03257",
+    "id": "CRIME5096_REPORT",
+    "reasons": [
+      "complete owning family: CRIME5096_,QUEST5096_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03266",
+    "id": "CRIME5101_DESC",
+    "reasons": [
+      "complete owning family: CRIME5101_,QUEST5101_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03267",
+    "id": "CRIME5101_REPORT",
+    "reasons": [
+      "complete owning family: CRIME5101_,QUEST5101_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03270",
+    "id": "CRIME5103_DESC",
+    "reasons": [
+      "complete owning family: CRIME5103_,QUEST5103_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03271",
+    "id": "CRIME5103_REPORT",
+    "reasons": [
+      "complete owning family: CRIME5103_,QUEST5103_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03282",
+    "id": "CRIME5109_DESC",
+    "reasons": [
+      "complete owning family: CRIME5109_,QUEST5109_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03283",
+    "id": "CRIME5109_REPORT",
+    "reasons": [
+      "complete owning family: CRIME5109_,QUEST5109_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03286",
+    "id": "CRIME5111_DESC",
+    "reasons": [
+      "complete owning family: CRIME5111_,QUEST5111_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03287",
+    "id": "CRIME5111_REPORT",
+    "reasons": [
+      "complete owning family: CRIME5111_,QUEST5111_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03290",
+    "id": "CRIME5113_DESC",
+    "reasons": [
+      "complete owning family: CRIME5113_,QUEST5113_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03291",
+    "id": "CRIME5113_REPORT",
+    "reasons": [
+      "complete owning family: CRIME5113_,QUEST5113_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03298",
+    "id": "CRIME5117_DESC",
+    "reasons": [
+      "complete owning family: CRIME5117_,QUEST5117_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03299",
+    "id": "CRIME5117_REPORT",
+    "reasons": [
+      "complete owning family: CRIME5117_,QUEST5117_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03302",
+    "id": "CRIME5119_DESC",
+    "reasons": [
+      "complete owning family: CRIME5119_,QUEST5119_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03303",
+    "id": "CRIME5119_REPORT",
+    "reasons": [
+      "complete owning family: CRIME5119_,QUEST5119_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03306",
+    "id": "CRIME5121_DESC",
+    "reasons": [
+      "complete owning family: CRIME5121_,QUEST5121_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03307",
+    "id": "CRIME5121_REPORT",
+    "reasons": [
+      "complete owning family: CRIME5121_,QUEST5121_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03314",
+    "id": "CRIME5125_DESC",
+    "reasons": [
+      "complete owning family: CRIME5125_,QUEST5125_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03315",
+    "id": "CRIME5125_REPORT",
+    "reasons": [
+      "complete owning family: CRIME5125_,QUEST5125_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03320",
+    "id": "CRIME5128_DESC",
+    "reasons": [
+      "complete owning family: CRIME5128_,QUEST5128_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03321",
+    "id": "CRIME5128_REPORT",
+    "reasons": [
+      "complete owning family: CRIME5128_,QUEST5128_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03328",
+    "id": "CRIME5132_DESC",
+    "reasons": [
+      "complete owning family: CRIME5132_,QUEST5132_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03329",
+    "id": "CRIME5132_REPORT",
+    "reasons": [
+      "complete owning family: CRIME5132_,QUEST5132_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03342",
+    "id": "CRIME5139_DESC",
+    "reasons": [
+      "complete owning family: CRIME5139_,QUEST5139_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03343",
+    "id": "CRIME5139_REPORT",
+    "reasons": [
+      "complete owning family: CRIME5139_,QUEST5139_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03350",
+    "id": "CRIME5143_DESC",
+    "reasons": [
+      "complete owning family: CRIME5143_,QUEST5143_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03351",
+    "id": "CRIME5143_REPORT",
+    "reasons": [
+      "complete owning family: CRIME5143_,QUEST5143_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03356",
+    "id": "CRIME5146_DESC",
+    "reasons": [
+      "complete owning family: CRIME5146_,QUEST5146_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03357",
+    "id": "CRIME5146_REPORT",
+    "reasons": [
+      "complete owning family: CRIME5146_,QUEST5146_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03366",
+    "id": "CRIME5151_DESC",
+    "reasons": [
+      "complete owning family: CRIME5151_,QUEST5151_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03367",
+    "id": "CRIME5151_REPORT",
+    "reasons": [
+      "complete owning family: CRIME5151_,QUEST5151_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03378",
+    "id": "CRIME5157_DESC",
+    "reasons": [
+      "complete owning family: CRIME5157_,QUEST5157_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03379",
+    "id": "CRIME5157_REPORT",
+    "reasons": [
+      "complete owning family: CRIME5157_,QUEST5157_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03382",
+    "id": "CRIME5159_DESC",
+    "reasons": [
+      "complete owning family: CRIME5159_,QUEST5159_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03383",
+    "id": "CRIME5159_REPORT",
+    "reasons": [
+      "complete owning family: CRIME5159_,QUEST5159_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03386",
+    "id": "CRIME5161_DESC",
+    "reasons": [
+      "complete owning family: CRIME5161_,QUEST5161_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03387",
+    "id": "CRIME5161_REPORT",
+    "reasons": [
+      "complete owning family: CRIME5161_,QUEST5161_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03394",
+    "id": "CRIME5165_DESC",
+    "reasons": [
+      "complete owning family: CRIME5165_,QUEST5165_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03395",
+    "id": "CRIME5165_REPORT",
+    "reasons": [
+      "complete owning family: CRIME5165_,QUEST5165_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03404",
+    "id": "CRIME5170_DESC",
+    "reasons": [
+      "complete owning family: CRIME5170_,QUEST5170_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03405",
+    "id": "CRIME5170_REPORT",
+    "reasons": [
+      "complete owning family: CRIME5170_,QUEST5170_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03416",
+    "id": "CRIME5176_DESC",
+    "reasons": [
+      "complete owning family: CRIME5176_,QUEST5176_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03417",
+    "id": "CRIME5176_REPORT",
+    "reasons": [
+      "complete owning family: CRIME5176_,QUEST5176_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03426",
+    "id": "CRIME5181_DESC",
+    "reasons": [
+      "complete owning family: CRIME5181_,QUEST5181_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03427",
+    "id": "CRIME5181_REPORT",
+    "reasons": [
+      "complete owning family: CRIME5181_,QUEST5181_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03438",
+    "id": "CRIME5187_DESC",
+    "reasons": [
+      "complete owning family: CRIME5187_,QUEST5187_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03439",
+    "id": "CRIME5187_REPORT",
+    "reasons": [
+      "complete owning family: CRIME5187_,QUEST5187_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03442",
+    "id": "CRIME5189_DESC",
+    "reasons": [
+      "complete owning family: CRIME5189_,QUEST5189_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03443",
+    "id": "CRIME5189_REPORT",
+    "reasons": [
+      "complete owning family: CRIME5189_,QUEST5189_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03446",
+    "id": "CRIME5191_DESC",
+    "reasons": [
+      "complete owning family: CRIME5191_,QUEST5191_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03447",
+    "id": "CRIME5191_REPORT",
+    "reasons": [
+      "complete owning family: CRIME5191_,QUEST5191_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03454",
+    "id": "CRIME5195_DESC",
+    "reasons": [
+      "complete owning family: CRIME5195_,QUEST5195_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03455",
+    "id": "CRIME5195_REPORT",
+    "reasons": [
+      "complete owning family: CRIME5195_,QUEST5195_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03506",
+    "id": "QUEST5006_1_DESC",
+    "reasons": [
+      "complete owning family: CRIME5006_,QUEST5006_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03507",
+    "id": "QUEST5006_1_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5006_,QUEST5006_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03508",
+    "id": "QUEST5006_1_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5006_,QUEST5006_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03509",
+    "id": "QUEST5006_1_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5006_,QUEST5006_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03510",
+    "id": "QUEST5006_2_DESC",
+    "reasons": [
+      "complete owning family: CRIME5006_,QUEST5006_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03511",
+    "id": "QUEST5006_2_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5006_,QUEST5006_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03512",
+    "id": "QUEST5006_2_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5006_,QUEST5006_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03513",
+    "id": "QUEST5006_2_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5006_,QUEST5006_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03566",
+    "id": "QUEST5013_1_DESC",
+    "reasons": [
+      "complete owning family: CRIME5013_,QUEST5013_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03567",
+    "id": "QUEST5013_1_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5013_,QUEST5013_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03568",
+    "id": "QUEST5013_1_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5013_,QUEST5013_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03569",
+    "id": "QUEST5013_1_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5013_,QUEST5013_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03578",
+    "id": "QUEST5016_1_DESC",
+    "reasons": [
+      "complete owning family: CRIME5016_,QUEST5016_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03579",
+    "id": "QUEST5016_1_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5016_,QUEST5016_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03580",
+    "id": "QUEST5016_1_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5016_,QUEST5016_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03581",
+    "id": "QUEST5016_1_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5016_,QUEST5016_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03590",
+    "id": "QUEST5018_1_DESC",
+    "reasons": [
+      "complete owning family: CRIME5018_,QUEST5018_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03591",
+    "id": "QUEST5018_1_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5018_,QUEST5018_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03592",
+    "id": "QUEST5018_1_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5018_,QUEST5018_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03593",
+    "id": "QUEST5018_1_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5018_,QUEST5018_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03634",
+    "id": "QUEST5026_1_DESC",
+    "reasons": [
+      "complete owning family: CRIME5026_,QUEST5026_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03635",
+    "id": "QUEST5026_1_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5026_,QUEST5026_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03636",
+    "id": "QUEST5026_1_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5026_,QUEST5026_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03637",
+    "id": "QUEST5026_1_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5026_,QUEST5026_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03638",
+    "id": "QUEST5026_2_DESC",
+    "reasons": [
+      "complete owning family: CRIME5026_,QUEST5026_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03639",
+    "id": "QUEST5026_2_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5026_,QUEST5026_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03640",
+    "id": "QUEST5026_2_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5026_,QUEST5026_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03641",
+    "id": "QUEST5026_2_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5026_,QUEST5026_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03662",
+    "id": "QUEST5030_1_DESC",
+    "reasons": [
+      "complete owning family: CRIME5030_,QUEST5030_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03663",
+    "id": "QUEST5030_1_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5030_,QUEST5030_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03664",
+    "id": "QUEST5030_1_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5030_,QUEST5030_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03665",
+    "id": "QUEST5030_1_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5030_,QUEST5030_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03666",
+    "id": "QUEST5030_2_DESC",
+    "reasons": [
+      "complete owning family: CRIME5030_,QUEST5030_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03667",
+    "id": "QUEST5030_2_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5030_,QUEST5030_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03668",
+    "id": "QUEST5030_2_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5030_,QUEST5030_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03669",
+    "id": "QUEST5030_2_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5030_,QUEST5030_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03670",
+    "id": "QUEST5031_1_DESC",
+    "reasons": [
+      "complete owning family: CRIME5031_,QUEST5031_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03671",
+    "id": "QUEST5031_1_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5031_,QUEST5031_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03672",
+    "id": "QUEST5031_1_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5031_,QUEST5031_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03673",
+    "id": "QUEST5031_1_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5031_,QUEST5031_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03674",
+    "id": "QUEST5031_2_DESC",
+    "reasons": [
+      "complete owning family: CRIME5031_,QUEST5031_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03675",
+    "id": "QUEST5031_2_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5031_,QUEST5031_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03676",
+    "id": "QUEST5031_2_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5031_,QUEST5031_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03677",
+    "id": "QUEST5031_2_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5031_,QUEST5031_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03810",
+    "id": "QUEST5054_1_DESC",
+    "reasons": [
+      "complete owning family: CRIME5054_,QUEST5054_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03811",
+    "id": "QUEST5054_1_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5054_,QUEST5054_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03812",
+    "id": "QUEST5054_1_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5054_,QUEST5054_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03813",
+    "id": "QUEST5054_1_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5054_,QUEST5054_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03854",
+    "id": "QUEST5061_1_DESC",
+    "reasons": [
+      "complete owning family: CRIME5061_,QUEST5061_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03855",
+    "id": "QUEST5061_1_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5061_,QUEST5061_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03856",
+    "id": "QUEST5061_1_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5061_,QUEST5061_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03857",
+    "id": "QUEST5061_1_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5061_,QUEST5061_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03858",
+    "id": "QUEST5061_2_DESC",
+    "reasons": [
+      "complete owning family: CRIME5061_,QUEST5061_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03859",
+    "id": "QUEST5061_2_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5061_,QUEST5061_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03860",
+    "id": "QUEST5061_2_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5061_,QUEST5061_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03861",
+    "id": "QUEST5061_2_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5061_,QUEST5061_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03882",
+    "id": "QUEST5067_1_DESC",
+    "reasons": [
+      "complete owning family: CRIME5067_,QUEST5067_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03883",
+    "id": "QUEST5067_1_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5067_,QUEST5067_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03884",
+    "id": "QUEST5067_1_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5067_,QUEST5067_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03885",
+    "id": "QUEST5067_1_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5067_,QUEST5067_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03886",
+    "id": "QUEST5067_2_DESC",
+    "reasons": [
+      "complete owning family: CRIME5067_,QUEST5067_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03887",
+    "id": "QUEST5067_2_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5067_,QUEST5067_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03888",
+    "id": "QUEST5067_2_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5067_,QUEST5067_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03889",
+    "id": "QUEST5067_2_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5067_,QUEST5067_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03918",
+    "id": "QUEST5073_1_DESC",
+    "reasons": [
+      "complete owning family: CRIME5073_,QUEST5073_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03919",
+    "id": "QUEST5073_1_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5073_,QUEST5073_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03920",
+    "id": "QUEST5073_1_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5073_,QUEST5073_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03921",
+    "id": "QUEST5073_1_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5073_,QUEST5073_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03934",
+    "id": "QUEST5076_1_DESC",
+    "reasons": [
+      "complete owning family: CRIME5076_,QUEST5076_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03935",
+    "id": "QUEST5076_1_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5076_,QUEST5076_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03936",
+    "id": "QUEST5076_1_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5076_,QUEST5076_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03937",
+    "id": "QUEST5076_1_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5076_,QUEST5076_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03938",
+    "id": "QUEST5077_1_DESC",
+    "reasons": [
+      "complete owning family: CRIME5077_,QUEST5077_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03939",
+    "id": "QUEST5077_1_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5077_,QUEST5077_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03940",
+    "id": "QUEST5077_1_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5077_,QUEST5077_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03941",
+    "id": "QUEST5077_1_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5077_,QUEST5077_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03942",
+    "id": "QUEST5077_2_DESC",
+    "reasons": [
+      "complete owning family: CRIME5077_,QUEST5077_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03943",
+    "id": "QUEST5077_2_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5077_,QUEST5077_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03944",
+    "id": "QUEST5077_2_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5077_,QUEST5077_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03945",
+    "id": "QUEST5077_2_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5077_,QUEST5077_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03990",
+    "id": "QUEST5086_1_DESC",
+    "reasons": [
+      "complete owning family: CRIME5086_,QUEST5086_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03991",
+    "id": "QUEST5086_1_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5086_,QUEST5086_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03992",
+    "id": "QUEST5086_1_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5086_,QUEST5086_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03993",
+    "id": "QUEST5086_1_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5086_,QUEST5086_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03994",
+    "id": "QUEST5086_2_DESC",
+    "reasons": [
+      "complete owning family: CRIME5086_,QUEST5086_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03995",
+    "id": "QUEST5086_2_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5086_,QUEST5086_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03996",
+    "id": "QUEST5086_2_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5086_,QUEST5086_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/03997",
+    "id": "QUEST5086_2_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5086_,QUEST5086_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04002",
+    "id": "QUEST5089_1_DESC",
+    "reasons": [
+      "complete owning family: CRIME5089_,QUEST5089_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04003",
+    "id": "QUEST5089_1_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5089_,QUEST5089_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04004",
+    "id": "QUEST5089_1_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5089_,QUEST5089_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04005",
+    "id": "QUEST5089_1_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5089_,QUEST5089_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04006",
+    "id": "QUEST5089_2_DESC",
+    "reasons": [
+      "complete owning family: CRIME5089_,QUEST5089_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04007",
+    "id": "QUEST5089_2_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5089_,QUEST5089_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04008",
+    "id": "QUEST5089_2_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5089_,QUEST5089_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04009",
+    "id": "QUEST5089_2_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5089_,QUEST5089_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04010",
+    "id": "QUEST5090_1_DESC",
+    "reasons": [
+      "complete owning family: CRIME5090_,QUEST5090_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04011",
+    "id": "QUEST5090_1_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5090_,QUEST5090_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04012",
+    "id": "QUEST5090_1_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5090_,QUEST5090_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04013",
+    "id": "QUEST5090_1_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5090_,QUEST5090_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04042",
+    "id": "QUEST5096_1_DESC",
+    "reasons": [
+      "complete owning family: CRIME5096_,QUEST5096_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04043",
+    "id": "QUEST5096_1_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5096_,QUEST5096_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04044",
+    "id": "QUEST5096_1_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5096_,QUEST5096_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04045",
+    "id": "QUEST5096_1_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5096_,QUEST5096_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04046",
+    "id": "QUEST5096_2_DESC",
+    "reasons": [
+      "complete owning family: CRIME5096_,QUEST5096_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04047",
+    "id": "QUEST5096_2_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5096_,QUEST5096_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04048",
+    "id": "QUEST5096_2_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5096_,QUEST5096_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04049",
+    "id": "QUEST5096_2_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5096_,QUEST5096_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04050",
+    "id": "QUEST5096_3_DESC",
+    "reasons": [
+      "complete owning family: CRIME5096_,QUEST5096_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04051",
+    "id": "QUEST5096_3_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5096_,QUEST5096_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04052",
+    "id": "QUEST5096_3_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5096_,QUEST5096_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04053",
+    "id": "QUEST5096_3_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5096_,QUEST5096_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04086",
+    "id": "QUEST5101_1_DESC",
+    "reasons": [
+      "complete owning family: CRIME5101_,QUEST5101_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04087",
+    "id": "QUEST5101_1_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5101_,QUEST5101_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04088",
+    "id": "QUEST5101_1_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5101_,QUEST5101_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04089",
+    "id": "QUEST5101_1_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5101_,QUEST5101_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04090",
+    "id": "QUEST5101_2_DESC",
+    "reasons": [
+      "complete owning family: CRIME5101_,QUEST5101_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04091",
+    "id": "QUEST5101_2_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5101_,QUEST5101_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04092",
+    "id": "QUEST5101_2_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5101_,QUEST5101_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04093",
+    "id": "QUEST5101_2_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5101_,QUEST5101_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04094",
+    "id": "QUEST5101_3_DESC",
+    "reasons": [
+      "complete owning family: CRIME5101_,QUEST5101_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04095",
+    "id": "QUEST5101_3_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5101_,QUEST5101_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04096",
+    "id": "QUEST5101_3_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5101_,QUEST5101_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04097",
+    "id": "QUEST5101_3_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5101_,QUEST5101_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04102",
+    "id": "QUEST5103_1_DESC",
+    "reasons": [
+      "complete owning family: CRIME5103_,QUEST5103_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04103",
+    "id": "QUEST5103_1_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5103_,QUEST5103_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04104",
+    "id": "QUEST5103_1_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5103_,QUEST5103_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04105",
+    "id": "QUEST5103_1_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5103_,QUEST5103_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04138",
+    "id": "QUEST5109_1_DESC",
+    "reasons": [
+      "complete owning family: CRIME5109_,QUEST5109_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04139",
+    "id": "QUEST5109_1_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5109_,QUEST5109_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04140",
+    "id": "QUEST5109_1_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5109_,QUEST5109_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04141",
+    "id": "QUEST5109_1_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5109_,QUEST5109_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04150",
+    "id": "QUEST5111_1_DESC",
+    "reasons": [
+      "complete owning family: CRIME5111_,QUEST5111_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04151",
+    "id": "QUEST5111_1_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5111_,QUEST5111_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04152",
+    "id": "QUEST5111_1_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5111_,QUEST5111_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04153",
+    "id": "QUEST5111_1_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5111_,QUEST5111_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04154",
+    "id": "QUEST5111_2_DESC",
+    "reasons": [
+      "complete owning family: CRIME5111_,QUEST5111_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04155",
+    "id": "QUEST5111_2_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5111_,QUEST5111_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04156",
+    "id": "QUEST5111_2_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5111_,QUEST5111_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04157",
+    "id": "QUEST5111_2_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5111_,QUEST5111_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04166",
+    "id": "QUEST5113_1_DESC",
+    "reasons": [
+      "complete owning family: CRIME5113_,QUEST5113_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04167",
+    "id": "QUEST5113_1_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5113_,QUEST5113_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04168",
+    "id": "QUEST5113_1_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5113_,QUEST5113_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04169",
+    "id": "QUEST5113_1_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5113_,QUEST5113_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04170",
+    "id": "QUEST5113_2_DESC",
+    "reasons": [
+      "complete owning family: CRIME5113_,QUEST5113_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04171",
+    "id": "QUEST5113_2_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5113_,QUEST5113_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04172",
+    "id": "QUEST5113_2_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5113_,QUEST5113_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04173",
+    "id": "QUEST5113_2_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5113_,QUEST5113_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04186",
+    "id": "QUEST5117_1_DESC",
+    "reasons": [
+      "complete owning family: CRIME5117_,QUEST5117_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04187",
+    "id": "QUEST5117_1_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5117_,QUEST5117_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04188",
+    "id": "QUEST5117_1_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5117_,QUEST5117_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04189",
+    "id": "QUEST5117_1_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5117_,QUEST5117_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04190",
+    "id": "QUEST5117_2_DESC",
+    "reasons": [
+      "complete owning family: CRIME5117_,QUEST5117_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04191",
+    "id": "QUEST5117_2_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5117_,QUEST5117_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04192",
+    "id": "QUEST5117_2_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5117_,QUEST5117_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04193",
+    "id": "QUEST5117_2_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5117_,QUEST5117_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04198",
+    "id": "QUEST5119_1_DESC",
+    "reasons": [
+      "complete owning family: CRIME5119_,QUEST5119_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04199",
+    "id": "QUEST5119_1_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5119_,QUEST5119_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04200",
+    "id": "QUEST5119_1_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5119_,QUEST5119_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04201",
+    "id": "QUEST5119_1_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5119_,QUEST5119_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04206",
+    "id": "QUEST5121_1_DESC",
+    "reasons": [
+      "complete owning family: CRIME5121_,QUEST5121_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04207",
+    "id": "QUEST5121_1_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5121_,QUEST5121_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04208",
+    "id": "QUEST5121_1_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5121_,QUEST5121_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04209",
+    "id": "QUEST5121_1_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5121_,QUEST5121_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04230",
+    "id": "QUEST5125_1_DESC",
+    "reasons": [
+      "complete owning family: CRIME5125_,QUEST5125_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04231",
+    "id": "QUEST5125_1_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5125_,QUEST5125_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04232",
+    "id": "QUEST5125_1_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5125_,QUEST5125_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04233",
+    "id": "QUEST5125_1_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5125_,QUEST5125_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04254",
+    "id": "QUEST5128_1_DESC",
+    "reasons": [
+      "complete owning family: CRIME5128_,QUEST5128_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04255",
+    "id": "QUEST5128_1_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5128_,QUEST5128_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04256",
+    "id": "QUEST5128_1_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5128_,QUEST5128_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04257",
+    "id": "QUEST5128_1_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5128_,QUEST5128_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04270",
+    "id": "QUEST5132_1_DESC",
+    "reasons": [
+      "complete owning family: CRIME5132_,QUEST5132_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04271",
+    "id": "QUEST5132_1_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5132_,QUEST5132_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04272",
+    "id": "QUEST5132_1_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5132_,QUEST5132_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04273",
+    "id": "QUEST5132_1_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5132_,QUEST5132_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04306",
+    "id": "QUEST5139_1_DESC",
+    "reasons": [
+      "complete owning family: CRIME5139_,QUEST5139_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04307",
+    "id": "QUEST5139_1_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5139_,QUEST5139_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04308",
+    "id": "QUEST5139_1_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5139_,QUEST5139_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04309",
+    "id": "QUEST5139_1_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5139_,QUEST5139_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04330",
+    "id": "QUEST5143_1_DESC",
+    "reasons": [
+      "complete owning family: CRIME5143_,QUEST5143_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04331",
+    "id": "QUEST5143_1_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5143_,QUEST5143_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04332",
+    "id": "QUEST5143_1_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5143_,QUEST5143_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04333",
+    "id": "QUEST5143_1_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5143_,QUEST5143_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04350",
+    "id": "QUEST5146_1_DESC",
+    "reasons": [
+      "complete owning family: CRIME5146_,QUEST5146_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04351",
+    "id": "QUEST5146_1_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5146_,QUEST5146_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04352",
+    "id": "QUEST5146_1_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5146_,QUEST5146_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04353",
+    "id": "QUEST5146_1_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5146_,QUEST5146_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04354",
+    "id": "QUEST5146_2_DESC",
+    "reasons": [
+      "complete owning family: CRIME5146_,QUEST5146_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04355",
+    "id": "QUEST5146_2_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5146_,QUEST5146_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04356",
+    "id": "QUEST5146_2_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5146_,QUEST5146_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04357",
+    "id": "QUEST5146_2_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5146_,QUEST5146_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04386",
+    "id": "QUEST5151_1_DESC",
+    "reasons": [
+      "complete owning family: CRIME5151_,QUEST5151_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04387",
+    "id": "QUEST5151_1_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5151_,QUEST5151_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04388",
+    "id": "QUEST5151_1_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5151_,QUEST5151_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04389",
+    "id": "QUEST5151_1_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5151_,QUEST5151_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04390",
+    "id": "QUEST5151_2_DESC",
+    "reasons": [
+      "complete owning family: CRIME5151_,QUEST5151_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04391",
+    "id": "QUEST5151_2_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5151_,QUEST5151_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04392",
+    "id": "QUEST5151_2_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5151_,QUEST5151_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04393",
+    "id": "QUEST5151_2_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5151_,QUEST5151_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04394",
+    "id": "QUEST5151_3_DESC",
+    "reasons": [
+      "complete owning family: CRIME5151_,QUEST5151_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04395",
+    "id": "QUEST5151_3_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5151_,QUEST5151_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04396",
+    "id": "QUEST5151_3_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5151_,QUEST5151_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04397",
+    "id": "QUEST5151_3_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5151_,QUEST5151_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04430",
+    "id": "QUEST5157_1_DESC",
+    "reasons": [
+      "complete owning family: CRIME5157_,QUEST5157_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04431",
+    "id": "QUEST5157_1_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5157_,QUEST5157_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04432",
+    "id": "QUEST5157_1_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5157_,QUEST5157_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04433",
+    "id": "QUEST5157_1_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5157_,QUEST5157_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04438",
+    "id": "QUEST5159_1_DESC",
+    "reasons": [
+      "complete owning family: CRIME5159_,QUEST5159_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04439",
+    "id": "QUEST5159_1_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5159_,QUEST5159_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04440",
+    "id": "QUEST5159_1_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5159_,QUEST5159_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04441",
+    "id": "QUEST5159_1_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5159_,QUEST5159_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04442",
+    "id": "QUEST5159_2_DESC",
+    "reasons": [
+      "complete owning family: CRIME5159_,QUEST5159_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04443",
+    "id": "QUEST5159_2_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5159_,QUEST5159_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04444",
+    "id": "QUEST5159_2_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5159_,QUEST5159_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04445",
+    "id": "QUEST5159_2_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5159_,QUEST5159_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04454",
+    "id": "QUEST5161_1_DESC",
+    "reasons": [
+      "complete owning family: CRIME5161_,QUEST5161_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04455",
+    "id": "QUEST5161_1_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5161_,QUEST5161_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04456",
+    "id": "QUEST5161_1_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5161_,QUEST5161_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04457",
+    "id": "QUEST5161_1_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5161_,QUEST5161_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04458",
+    "id": "QUEST5161_2_DESC",
+    "reasons": [
+      "complete owning family: CRIME5161_,QUEST5161_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04459",
+    "id": "QUEST5161_2_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5161_,QUEST5161_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04460",
+    "id": "QUEST5161_2_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5161_,QUEST5161_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04461",
+    "id": "QUEST5161_2_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5161_,QUEST5161_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04478",
+    "id": "QUEST5165_1_DESC",
+    "reasons": [
+      "complete owning family: CRIME5165_,QUEST5165_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04479",
+    "id": "QUEST5165_1_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5165_,QUEST5165_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04480",
+    "id": "QUEST5165_1_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5165_,QUEST5165_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04481",
+    "id": "QUEST5165_1_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5165_,QUEST5165_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04482",
+    "id": "QUEST5165_2_DESC",
+    "reasons": [
+      "complete owning family: CRIME5165_,QUEST5165_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04483",
+    "id": "QUEST5165_2_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5165_,QUEST5165_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04484",
+    "id": "QUEST5165_2_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5165_,QUEST5165_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04485",
+    "id": "QUEST5165_2_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5165_,QUEST5165_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04502",
+    "id": "QUEST5170_1_DESC",
+    "reasons": [
+      "complete owning family: CRIME5170_,QUEST5170_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04503",
+    "id": "QUEST5170_1_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5170_,QUEST5170_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04504",
+    "id": "QUEST5170_1_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5170_,QUEST5170_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04505",
+    "id": "QUEST5170_1_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5170_,QUEST5170_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04506",
+    "id": "QUEST5170_2_DESC",
+    "reasons": [
+      "complete owning family: CRIME5170_,QUEST5170_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04507",
+    "id": "QUEST5170_2_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5170_,QUEST5170_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04508",
+    "id": "QUEST5170_2_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5170_,QUEST5170_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04509",
+    "id": "QUEST5170_2_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5170_,QUEST5170_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04534",
+    "id": "QUEST5176_1_DESC",
+    "reasons": [
+      "complete owning family: CRIME5176_,QUEST5176_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04535",
+    "id": "QUEST5176_1_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5176_,QUEST5176_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04536",
+    "id": "QUEST5176_1_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5176_,QUEST5176_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04537",
+    "id": "QUEST5176_1_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5176_,QUEST5176_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04538",
+    "id": "QUEST5176_2_DESC",
+    "reasons": [
+      "complete owning family: CRIME5176_,QUEST5176_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04539",
+    "id": "QUEST5176_2_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5176_,QUEST5176_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04540",
+    "id": "QUEST5176_2_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5176_,QUEST5176_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04541",
+    "id": "QUEST5176_2_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5176_,QUEST5176_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04574",
+    "id": "QUEST5181_1_DESC",
+    "reasons": [
+      "complete owning family: CRIME5181_,QUEST5181_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04575",
+    "id": "QUEST5181_1_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5181_,QUEST5181_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04576",
+    "id": "QUEST5181_1_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5181_,QUEST5181_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04577",
+    "id": "QUEST5181_1_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5181_,QUEST5181_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04578",
+    "id": "QUEST5181_2_DESC",
+    "reasons": [
+      "complete owning family: CRIME5181_,QUEST5181_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04579",
+    "id": "QUEST5181_2_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5181_,QUEST5181_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04580",
+    "id": "QUEST5181_2_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5181_,QUEST5181_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04581",
+    "id": "QUEST5181_2_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5181_,QUEST5181_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04606",
+    "id": "QUEST5187_1_DESC",
+    "reasons": [
+      "complete owning family: CRIME5187_,QUEST5187_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04607",
+    "id": "QUEST5187_1_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5187_,QUEST5187_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04608",
+    "id": "QUEST5187_1_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5187_,QUEST5187_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04609",
+    "id": "QUEST5187_1_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5187_,QUEST5187_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04614",
+    "id": "QUEST5189_1_DESC",
+    "reasons": [
+      "complete owning family: CRIME5189_,QUEST5189_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04615",
+    "id": "QUEST5189_1_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5189_,QUEST5189_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04616",
+    "id": "QUEST5189_1_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5189_,QUEST5189_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04617",
+    "id": "QUEST5189_1_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5189_,QUEST5189_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04618",
+    "id": "QUEST5189_2_DESC",
+    "reasons": [
+      "complete owning family: CRIME5189_,QUEST5189_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04619",
+    "id": "QUEST5189_2_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5189_,QUEST5189_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04620",
+    "id": "QUEST5189_2_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5189_,QUEST5189_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04621",
+    "id": "QUEST5189_2_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5189_,QUEST5189_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04630",
+    "id": "QUEST5191_1_DESC",
+    "reasons": [
+      "complete owning family: CRIME5191_,QUEST5191_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04631",
+    "id": "QUEST5191_1_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5191_,QUEST5191_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04632",
+    "id": "QUEST5191_1_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5191_,QUEST5191_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04633",
+    "id": "QUEST5191_1_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5191_,QUEST5191_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04634",
+    "id": "QUEST5191_2_DESC",
+    "reasons": [
+      "complete owning family: CRIME5191_,QUEST5191_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04635",
+    "id": "QUEST5191_2_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5191_,QUEST5191_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04636",
+    "id": "QUEST5191_2_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5191_,QUEST5191_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04637",
+    "id": "QUEST5191_2_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5191_,QUEST5191_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04638",
+    "id": "QUEST5191_3_DESC",
+    "reasons": [
+      "complete owning family: CRIME5191_,QUEST5191_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04639",
+    "id": "QUEST5191_3_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5191_,QUEST5191_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04640",
+    "id": "QUEST5191_3_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5191_,QUEST5191_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04641",
+    "id": "QUEST5191_3_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5191_,QUEST5191_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04658",
+    "id": "QUEST5195_1_DESC",
+    "reasons": [
+      "complete owning family: CRIME5195_,QUEST5195_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04659",
+    "id": "QUEST5195_1_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5195_,QUEST5195_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04660",
+    "id": "QUEST5195_1_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5195_,QUEST5195_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04661",
+    "id": "QUEST5195_1_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5195_,QUEST5195_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04662",
+    "id": "QUEST5195_2_DESC",
+    "reasons": [
+      "complete owning family: CRIME5195_,QUEST5195_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04663",
+    "id": "QUEST5195_2_RIGHT",
+    "reasons": [
+      "complete owning family: CRIME5195_,QUEST5195_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04664",
+    "id": "QUEST5195_2_NEUTRAL",
+    "reasons": [
+      "complete owning family: CRIME5195_,QUEST5195_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04665",
+    "id": "QUEST5195_2_WRONG",
+    "reasons": [
+      "complete owning family: CRIME5195_,QUEST5195_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04928",
+    "id": "INVEST0002_TITLE",
+    "reasons": [
+      "complete owning family: INVEST0002_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04929",
+    "id": "INVEST0002_DESC",
+    "reasons": [
+      "complete owning family: INVEST0002_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04930",
+    "id": "INVEST0002_WITNESS1",
+    "reasons": [
+      "complete owning family: INVEST0002_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04931",
+    "id": "INVEST0002_CLUE1",
+    "reasons": [
+      "complete owning family: INVEST0002_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04932",
+    "id": "INVEST0002_WITNESS2",
+    "reasons": [
+      "complete owning family: INVEST0002_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04933",
+    "id": "INVEST0002_CLUE2",
+    "reasons": [
+      "complete owning family: INVEST0002_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04934",
+    "id": "INVEST0002_WITNESS3",
+    "reasons": [
+      "complete owning family: INVEST0002_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04935",
+    "id": "INVEST0002_CLUE3",
+    "reasons": [
+      "complete owning family: INVEST0002_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04936",
+    "id": "INVEST0002_WITNESS4",
+    "reasons": [
+      "complete owning family: INVEST0002_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04937",
+    "id": "INVEST0002_CLUE4",
+    "reasons": [
+      "complete owning family: INVEST0002_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04938",
+    "id": "INVEST0002_WITNESS5",
+    "reasons": [
+      "complete owning family: INVEST0002_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04939",
+    "id": "INVEST0002_CLUE5",
+    "reasons": [
+      "complete owning family: INVEST0002_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04940",
+    "id": "INVEST0002_SUSPECTNAME1",
+    "reasons": [
+      "complete owning family: INVEST0002_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04941",
+    "id": "INVEST0002_SUSPECTDESC1",
+    "reasons": [
+      "complete owning family: INVEST0002_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04942",
+    "id": "INVEST0002_SUSPECTNAME2",
+    "reasons": [
+      "complete owning family: INVEST0002_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04943",
+    "id": "INVEST0002_SUSPECTDESC2",
+    "reasons": [
+      "complete owning family: INVEST0002_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04944",
+    "id": "INVEST0002_SUSPECTNAME3",
+    "reasons": [
+      "complete owning family: INVEST0002_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04945",
+    "id": "INVEST0002_SUSPECTDESC3",
+    "reasons": [
+      "complete owning family: INVEST0002_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04946",
+    "id": "INVEST0002_LOCATIONDESC1",
+    "reasons": [
+      "complete owning family: INVEST0002_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04947",
+    "id": "INVEST0002_LOCATIONDESC2",
+    "reasons": [
+      "complete owning family: INVEST0002_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04948",
+    "id": "INVEST0002_LOCATIONDESC3",
+    "reasons": [
+      "complete owning family: INVEST0002_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04991",
+    "id": "INVEST0005_TITLE",
+    "reasons": [
+      "complete owning family: INVEST0005_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04992",
+    "id": "INVEST0005_DESC",
+    "reasons": [
+      "complete owning family: INVEST0005_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04993",
+    "id": "INVEST0005_WITNESS1",
+    "reasons": [
+      "complete owning family: INVEST0005_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04994",
+    "id": "INVEST0005_CLUE1",
+    "reasons": [
+      "complete owning family: INVEST0005_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04995",
+    "id": "INVEST0005_WITNESS2",
+    "reasons": [
+      "complete owning family: INVEST0005_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04996",
+    "id": "INVEST0005_CLUE2",
+    "reasons": [
+      "complete owning family: INVEST0005_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04997",
+    "id": "INVEST0005_WITNESS3",
+    "reasons": [
+      "complete owning family: INVEST0005_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04998",
+    "id": "INVEST0005_CLUE3",
+    "reasons": [
+      "complete owning family: INVEST0005_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/04999",
+    "id": "INVEST0005_WITNESS4",
+    "reasons": [
+      "complete owning family: INVEST0005_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05000",
+    "id": "INVEST0005_CLUE4",
+    "reasons": [
+      "complete owning family: INVEST0005_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05001",
+    "id": "INVEST0005_WITNESS5",
+    "reasons": [
+      "complete owning family: INVEST0005_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05002",
+    "id": "INVEST0005_CLUE5",
+    "reasons": [
+      "complete owning family: INVEST0005_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05003",
+    "id": "INVEST0005_SUSPECTNAME1",
+    "reasons": [
+      "complete owning family: INVEST0005_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05004",
+    "id": "INVEST0005_SUSPECTDESC1",
+    "reasons": [
+      "complete owning family: INVEST0005_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05005",
+    "id": "INVEST0005_SUSPECTNAME2",
+    "reasons": [
+      "complete owning family: INVEST0005_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05006",
+    "id": "INVEST0005_SUSPECTDESC2",
+    "reasons": [
+      "complete owning family: INVEST0005_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05007",
+    "id": "INVEST0005_SUSPECTNAME3",
+    "reasons": [
+      "complete owning family: INVEST0005_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05008",
+    "id": "INVEST0005_SUSPECTDESC3",
+    "reasons": [
+      "complete owning family: INVEST0005_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05009",
+    "id": "INVEST0005_LOCATIONDESC1",
+    "reasons": [
+      "complete owning family: INVEST0005_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05010",
+    "id": "INVEST0005_LOCATIONDESC2",
+    "reasons": [
+      "complete owning family: INVEST0005_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05011",
+    "id": "INVEST0005_LOCATIONDESC3",
+    "reasons": [
+      "complete owning family: INVEST0005_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05012",
+    "id": "INVEST0006_TITLE",
+    "reasons": [
+      "complete owning family: INVEST0006_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05013",
+    "id": "INVEST0006_DESC",
+    "reasons": [
+      "complete owning family: INVEST0006_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05014",
+    "id": "INVEST0006_WITNESS1",
+    "reasons": [
+      "complete owning family: INVEST0006_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05015",
+    "id": "INVEST0006_CLUE1",
+    "reasons": [
+      "complete owning family: INVEST0006_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05016",
+    "id": "INVEST0006_WITNESS2",
+    "reasons": [
+      "complete owning family: INVEST0006_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05017",
+    "id": "INVEST0006_CLUE2",
+    "reasons": [
+      "complete owning family: INVEST0006_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05018",
+    "id": "INVEST0006_WITNESS3",
+    "reasons": [
+      "complete owning family: INVEST0006_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05019",
+    "id": "INVEST0006_CLUE3",
+    "reasons": [
+      "complete owning family: INVEST0006_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05020",
+    "id": "INVEST0006_WITNESS4",
+    "reasons": [
+      "complete owning family: INVEST0006_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05021",
+    "id": "INVEST0006_CLUE4",
+    "reasons": [
+      "complete owning family: INVEST0006_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05022",
+    "id": "INVEST0006_WITNESS5",
+    "reasons": [
+      "complete owning family: INVEST0006_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05023",
+    "id": "INVEST0006_CLUE5",
+    "reasons": [
+      "complete owning family: INVEST0006_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05024",
+    "id": "INVEST0006_SUSPECTNAME1",
+    "reasons": [
+      "complete owning family: INVEST0006_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05025",
+    "id": "INVEST0006_SUSPECTDESC1",
+    "reasons": [
+      "complete owning family: INVEST0006_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05026",
+    "id": "INVEST0006_SUSPECTNAME2",
+    "reasons": [
+      "complete owning family: INVEST0006_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05027",
+    "id": "INVEST0006_SUSPECTDESC2",
+    "reasons": [
+      "complete owning family: INVEST0006_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05028",
+    "id": "INVEST0006_SUSPECTNAME3",
+    "reasons": [
+      "complete owning family: INVEST0006_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05029",
+    "id": "INVEST0006_SUSPECTDESC3",
+    "reasons": [
+      "complete owning family: INVEST0006_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05030",
+    "id": "INVEST0006_LOCATIONDESC1",
+    "reasons": [
+      "complete owning family: INVEST0006_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05031",
+    "id": "INVEST0006_LOCATIONDESC2",
+    "reasons": [
+      "complete owning family: INVEST0006_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05032",
+    "id": "INVEST0006_LOCATIONDESC3",
+    "reasons": [
+      "complete owning family: INVEST0006_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05096",
+    "id": "INVEST0010_TITLE",
+    "reasons": [
+      "complete owning family: INVEST0010_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05097",
+    "id": "INVEST0010_DESC",
+    "reasons": [
+      "complete owning family: INVEST0010_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05098",
+    "id": "INVEST0010_WITNESS1",
+    "reasons": [
+      "complete owning family: INVEST0010_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05099",
+    "id": "INVEST0010_CLUE1",
+    "reasons": [
+      "complete owning family: INVEST0010_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05100",
+    "id": "INVEST0010_WITNESS2",
+    "reasons": [
+      "complete owning family: INVEST0010_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05101",
+    "id": "INVEST0010_CLUE2",
+    "reasons": [
+      "complete owning family: INVEST0010_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05102",
+    "id": "INVEST0010_WITNESS3",
+    "reasons": [
+      "complete owning family: INVEST0010_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05103",
+    "id": "INVEST0010_CLUE3",
+    "reasons": [
+      "complete owning family: INVEST0010_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05104",
+    "id": "INVEST0010_WITNESS4",
+    "reasons": [
+      "complete owning family: INVEST0010_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05105",
+    "id": "INVEST0010_CLUE4",
+    "reasons": [
+      "complete owning family: INVEST0010_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05106",
+    "id": "INVEST0010_WITNESS5",
+    "reasons": [
+      "complete owning family: INVEST0010_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05107",
+    "id": "INVEST0010_CLUE5",
+    "reasons": [
+      "complete owning family: INVEST0010_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05108",
+    "id": "INVEST0010_SUSPECTNAME1",
+    "reasons": [
+      "complete owning family: INVEST0010_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05109",
+    "id": "INVEST0010_SUSPECTDESC1",
+    "reasons": [
+      "complete owning family: INVEST0010_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05110",
+    "id": "INVEST0010_SUSPECTNAME2",
+    "reasons": [
+      "complete owning family: INVEST0010_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05111",
+    "id": "INVEST0010_SUSPECTDESC2",
+    "reasons": [
+      "complete owning family: INVEST0010_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05112",
+    "id": "INVEST0010_SUSPECTNAME3",
+    "reasons": [
+      "complete owning family: INVEST0010_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05113",
+    "id": "INVEST0010_SUSPECTDESC3",
+    "reasons": [
+      "complete owning family: INVEST0010_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05114",
+    "id": "INVEST0010_LOCATIONDESC1",
+    "reasons": [
+      "complete owning family: INVEST0010_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05115",
+    "id": "INVEST0010_LOCATIONDESC2",
+    "reasons": [
+      "complete owning family: INVEST0010_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05116",
+    "id": "INVEST0010_LOCATIONDESC3",
+    "reasons": [
+      "complete owning family: INVEST0010_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05159",
+    "id": "INVEST0013_TITLE",
+    "reasons": [
+      "complete owning family: INVEST0013_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05160",
+    "id": "INVEST0013_DESC",
+    "reasons": [
+      "complete owning family: INVEST0013_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05161",
+    "id": "INVEST0013_WITNESS1",
+    "reasons": [
+      "complete owning family: INVEST0013_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05162",
+    "id": "INVEST0013_CLUE1",
+    "reasons": [
+      "complete owning family: INVEST0013_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05163",
+    "id": "INVEST0013_WITNESS2",
+    "reasons": [
+      "complete owning family: INVEST0013_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05164",
+    "id": "INVEST0013_CLUE2",
+    "reasons": [
+      "complete owning family: INVEST0013_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05165",
+    "id": "INVEST0013_WITNESS3",
+    "reasons": [
+      "complete owning family: INVEST0013_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05166",
+    "id": "INVEST0013_CLUE3",
+    "reasons": [
+      "complete owning family: INVEST0013_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05167",
+    "id": "INVEST0013_WITNESS4",
+    "reasons": [
+      "complete owning family: INVEST0013_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05168",
+    "id": "INVEST0013_CLUE4",
+    "reasons": [
+      "complete owning family: INVEST0013_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05169",
+    "id": "INVEST0013_WITNESS5",
+    "reasons": [
+      "complete owning family: INVEST0013_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05170",
+    "id": "INVEST0013_CLUE5",
+    "reasons": [
+      "complete owning family: INVEST0013_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05171",
+    "id": "INVEST0013_SUSPECTNAME1",
+    "reasons": [
+      "complete owning family: INVEST0013_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05172",
+    "id": "INVEST0013_SUSPECTDESC1",
+    "reasons": [
+      "complete owning family: INVEST0013_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05173",
+    "id": "INVEST0013_SUSPECTNAME2",
+    "reasons": [
+      "complete owning family: INVEST0013_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05174",
+    "id": "INVEST0013_SUSPECTDESC2",
+    "reasons": [
+      "complete owning family: INVEST0013_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05175",
+    "id": "INVEST0013_SUSPECTNAME3",
+    "reasons": [
+      "complete owning family: INVEST0013_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05176",
+    "id": "INVEST0013_SUSPECTDESC3",
+    "reasons": [
+      "complete owning family: INVEST0013_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05177",
+    "id": "INVEST0013_LOCATIONDESC1",
+    "reasons": [
+      "complete owning family: INVEST0013_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05178",
+    "id": "INVEST0013_LOCATIONDESC2",
+    "reasons": [
+      "complete owning family: INVEST0013_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05179",
+    "id": "INVEST0013_LOCATIONDESC3",
+    "reasons": [
+      "complete owning family: INVEST0013_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05180",
+    "id": "INVEST0014_TITLE",
+    "reasons": [
+      "complete owning family: INVEST0014_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05181",
+    "id": "INVEST0014_DESC",
+    "reasons": [
+      "complete owning family: INVEST0014_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05182",
+    "id": "INVEST0014_WITNESS1",
+    "reasons": [
+      "complete owning family: INVEST0014_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05183",
+    "id": "INVEST0014_CLUE1",
+    "reasons": [
+      "complete owning family: INVEST0014_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05184",
+    "id": "INVEST0014_WITNESS2",
+    "reasons": [
+      "complete owning family: INVEST0014_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05185",
+    "id": "INVEST0014_CLUE2",
+    "reasons": [
+      "complete owning family: INVEST0014_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05186",
+    "id": "INVEST0014_WITNESS3",
+    "reasons": [
+      "complete owning family: INVEST0014_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05187",
+    "id": "INVEST0014_CLUE3",
+    "reasons": [
+      "complete owning family: INVEST0014_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05188",
+    "id": "INVEST0014_WITNESS4",
+    "reasons": [
+      "complete owning family: INVEST0014_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05189",
+    "id": "INVEST0014_CLUE4",
+    "reasons": [
+      "complete owning family: INVEST0014_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05190",
+    "id": "INVEST0014_WITNESS5",
+    "reasons": [
+      "complete owning family: INVEST0014_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05191",
+    "id": "INVEST0014_CLUE5",
+    "reasons": [
+      "complete owning family: INVEST0014_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05192",
+    "id": "INVEST0014_SUSPECTNAME1",
+    "reasons": [
+      "complete owning family: INVEST0014_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05193",
+    "id": "INVEST0014_SUSPECTDESC1",
+    "reasons": [
+      "complete owning family: INVEST0014_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05194",
+    "id": "INVEST0014_SUSPECTNAME2",
+    "reasons": [
+      "complete owning family: INVEST0014_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05195",
+    "id": "INVEST0014_SUSPECTDESC2",
+    "reasons": [
+      "complete owning family: INVEST0014_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05196",
+    "id": "INVEST0014_SUSPECTNAME3",
+    "reasons": [
+      "complete owning family: INVEST0014_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05197",
+    "id": "INVEST0014_SUSPECTDESC3",
+    "reasons": [
+      "complete owning family: INVEST0014_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05198",
+    "id": "INVEST0014_LOCATIONDESC1",
+    "reasons": [
+      "complete owning family: INVEST0014_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05199",
+    "id": "INVEST0014_LOCATIONDESC2",
+    "reasons": [
+      "complete owning family: INVEST0014_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05200",
+    "id": "INVEST0014_LOCATIONDESC3",
+    "reasons": [
+      "complete owning family: INVEST0014_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05201",
+    "id": "INVEST0015_TITLE",
+    "reasons": [
+      "complete owning family: INVEST0015_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05202",
+    "id": "INVEST0015_DESC",
+    "reasons": [
+      "complete owning family: INVEST0015_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05203",
+    "id": "INVEST0015_WITNESS1",
+    "reasons": [
+      "complete owning family: INVEST0015_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05204",
+    "id": "INVEST0015_CLUE1",
+    "reasons": [
+      "complete owning family: INVEST0015_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05205",
+    "id": "INVEST0015_WITNESS2",
+    "reasons": [
+      "complete owning family: INVEST0015_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05206",
+    "id": "INVEST0015_CLUE2",
+    "reasons": [
+      "complete owning family: INVEST0015_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05207",
+    "id": "INVEST0015_WITNESS3",
+    "reasons": [
+      "complete owning family: INVEST0015_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05208",
+    "id": "INVEST0015_CLUE3",
+    "reasons": [
+      "complete owning family: INVEST0015_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05209",
+    "id": "INVEST0015_WITNESS4",
+    "reasons": [
+      "complete owning family: INVEST0015_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05210",
+    "id": "INVEST0015_CLUE4",
+    "reasons": [
+      "complete owning family: INVEST0015_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05211",
+    "id": "INVEST0015_WITNESS5",
+    "reasons": [
+      "complete owning family: INVEST0015_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05212",
+    "id": "INVEST0015_CLUE5",
+    "reasons": [
+      "complete owning family: INVEST0015_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05213",
+    "id": "INVEST0015_SUSPECTNAME1",
+    "reasons": [
+      "complete owning family: INVEST0015_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05214",
+    "id": "INVEST0015_SUSPECTDESC1",
+    "reasons": [
+      "complete owning family: INVEST0015_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05215",
+    "id": "INVEST0015_SUSPECTNAME2",
+    "reasons": [
+      "complete owning family: INVEST0015_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05216",
+    "id": "INVEST0015_SUSPECTDESC2",
+    "reasons": [
+      "complete owning family: INVEST0015_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05217",
+    "id": "INVEST0015_SUSPECTNAME3",
+    "reasons": [
+      "complete owning family: INVEST0015_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05218",
+    "id": "INVEST0015_SUSPECTDESC3",
+    "reasons": [
+      "complete owning family: INVEST0015_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05219",
+    "id": "INVEST0015_LOCATIONDESC1",
+    "reasons": [
+      "complete owning family: INVEST0015_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05220",
+    "id": "INVEST0015_LOCATIONDESC2",
+    "reasons": [
+      "complete owning family: INVEST0015_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05221",
+    "id": "INVEST0015_LOCATIONDESC3",
+    "reasons": [
+      "complete owning family: INVEST0015_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05243",
+    "id": "INVEST0017_TITLE",
+    "reasons": [
+      "complete owning family: INVEST0017_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05244",
+    "id": "INVEST0017_DESC",
+    "reasons": [
+      "complete owning family: INVEST0017_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05245",
+    "id": "INVEST0017_WITNESS1",
+    "reasons": [
+      "complete owning family: INVEST0017_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05246",
+    "id": "INVEST0017_CLUE1",
+    "reasons": [
+      "complete owning family: INVEST0017_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05247",
+    "id": "INVEST0017_WITNESS2",
+    "reasons": [
+      "complete owning family: INVEST0017_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05248",
+    "id": "INVEST0017_CLUE2",
+    "reasons": [
+      "complete owning family: INVEST0017_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05249",
+    "id": "INVEST0017_WITNESS3",
+    "reasons": [
+      "complete owning family: INVEST0017_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05250",
+    "id": "INVEST0017_CLUE3",
+    "reasons": [
+      "complete owning family: INVEST0017_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05251",
+    "id": "INVEST0017_WITNESS4",
+    "reasons": [
+      "complete owning family: INVEST0017_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05252",
+    "id": "INVEST0017_CLUE4",
+    "reasons": [
+      "complete owning family: INVEST0017_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05253",
+    "id": "INVEST0017_WITNESS5",
+    "reasons": [
+      "complete owning family: INVEST0017_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05254",
+    "id": "INVEST0017_CLUE5",
+    "reasons": [
+      "complete owning family: INVEST0017_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05255",
+    "id": "INVEST0017_SUSPECTNAME1",
+    "reasons": [
+      "complete owning family: INVEST0017_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05256",
+    "id": "INVEST0017_SUSPECTDESC1",
+    "reasons": [
+      "complete owning family: INVEST0017_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05257",
+    "id": "INVEST0017_SUSPECTNAME2",
+    "reasons": [
+      "complete owning family: INVEST0017_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05258",
+    "id": "INVEST0017_SUSPECTDESC2",
+    "reasons": [
+      "complete owning family: INVEST0017_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05259",
+    "id": "INVEST0017_SUSPECTNAME3",
+    "reasons": [
+      "complete owning family: INVEST0017_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05260",
+    "id": "INVEST0017_SUSPECTDESC3",
+    "reasons": [
+      "complete owning family: INVEST0017_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05261",
+    "id": "INVEST0017_LOCATIONDESC1",
+    "reasons": [
+      "complete owning family: INVEST0017_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05262",
+    "id": "INVEST0017_LOCATIONDESC2",
+    "reasons": [
+      "complete owning family: INVEST0017_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05263",
+    "id": "INVEST0017_LOCATIONDESC3",
+    "reasons": [
+      "complete owning family: INVEST0017_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05327",
+    "id": "INVEST0021_TITLE",
+    "reasons": [
+      "complete owning family: INVEST0021_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05328",
+    "id": "INVEST0021_DESC",
+    "reasons": [
+      "complete owning family: INVEST0021_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05329",
+    "id": "INVEST0021_WITNESS1",
+    "reasons": [
+      "complete owning family: INVEST0021_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05330",
+    "id": "INVEST0021_CLUE1",
+    "reasons": [
+      "complete owning family: INVEST0021_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05331",
+    "id": "INVEST0021_WITNESS2",
+    "reasons": [
+      "complete owning family: INVEST0021_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05332",
+    "id": "INVEST0021_CLUE2",
+    "reasons": [
+      "complete owning family: INVEST0021_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05333",
+    "id": "INVEST0021_WITNESS3",
+    "reasons": [
+      "complete owning family: INVEST0021_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05334",
+    "id": "INVEST0021_CLUE3",
+    "reasons": [
+      "complete owning family: INVEST0021_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05335",
+    "id": "INVEST0021_WITNESS4",
+    "reasons": [
+      "complete owning family: INVEST0021_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05336",
+    "id": "INVEST0021_CLUE4",
+    "reasons": [
+      "complete owning family: INVEST0021_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05337",
+    "id": "INVEST0021_WITNESS5",
+    "reasons": [
+      "complete owning family: INVEST0021_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05338",
+    "id": "INVEST0021_CLUE5",
+    "reasons": [
+      "complete owning family: INVEST0021_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05339",
+    "id": "INVEST0021_SUSPECTNAME1",
+    "reasons": [
+      "complete owning family: INVEST0021_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05340",
+    "id": "INVEST0021_SUSPECTDESC1",
+    "reasons": [
+      "complete owning family: INVEST0021_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05341",
+    "id": "INVEST0021_SUSPECTNAME2",
+    "reasons": [
+      "complete owning family: INVEST0021_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05342",
+    "id": "INVEST0021_SUSPECTDESC2",
+    "reasons": [
+      "complete owning family: INVEST0021_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05343",
+    "id": "INVEST0021_SUSPECTNAME3",
+    "reasons": [
+      "complete owning family: INVEST0021_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05344",
+    "id": "INVEST0021_SUSPECTDESC3",
+    "reasons": [
+      "complete owning family: INVEST0021_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05345",
+    "id": "INVEST0021_LOCATIONDESC1",
+    "reasons": [
+      "complete owning family: INVEST0021_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05346",
+    "id": "INVEST0021_LOCATIONDESC2",
+    "reasons": [
+      "complete owning family: INVEST0021_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05347",
+    "id": "INVEST0021_LOCATIONDESC3",
+    "reasons": [
+      "complete owning family: INVEST0021_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05432",
+    "id": "INVEST0026_TITLE",
+    "reasons": [
+      "complete owning family: INVEST0026_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05433",
+    "id": "INVEST0026_DESC",
+    "reasons": [
+      "complete owning family: INVEST0026_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05434",
+    "id": "INVEST0026_WITNESS1",
+    "reasons": [
+      "complete owning family: INVEST0026_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05435",
+    "id": "INVEST0026_CLUE1",
+    "reasons": [
+      "complete owning family: INVEST0026_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05436",
+    "id": "INVEST0026_WITNESS2",
+    "reasons": [
+      "complete owning family: INVEST0026_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05437",
+    "id": "INVEST0026_CLUE2",
+    "reasons": [
+      "complete owning family: INVEST0026_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05438",
+    "id": "INVEST0026_WITNESS3",
+    "reasons": [
+      "complete owning family: INVEST0026_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05439",
+    "id": "INVEST0026_CLUE3",
+    "reasons": [
+      "complete owning family: INVEST0026_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05440",
+    "id": "INVEST0026_WITNESS4",
+    "reasons": [
+      "complete owning family: INVEST0026_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05441",
+    "id": "INVEST0026_CLUE4",
+    "reasons": [
+      "complete owning family: INVEST0026_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05442",
+    "id": "INVEST0026_WITNESS5",
+    "reasons": [
+      "complete owning family: INVEST0026_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05443",
+    "id": "INVEST0026_CLUE5",
+    "reasons": [
+      "complete owning family: INVEST0026_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05444",
+    "id": "INVEST0026_SUSPECTNAME1",
+    "reasons": [
+      "complete owning family: INVEST0026_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05445",
+    "id": "INVEST0026_SUSPECTDESC1",
+    "reasons": [
+      "complete owning family: INVEST0026_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05446",
+    "id": "INVEST0026_SUSPECTNAME2",
+    "reasons": [
+      "complete owning family: INVEST0026_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05447",
+    "id": "INVEST0026_SUSPECTDESC2",
+    "reasons": [
+      "complete owning family: INVEST0026_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05448",
+    "id": "INVEST0026_SUSPECTNAME3",
+    "reasons": [
+      "complete owning family: INVEST0026_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05449",
+    "id": "INVEST0026_SUSPECTDESC3",
+    "reasons": [
+      "complete owning family: INVEST0026_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05450",
+    "id": "INVEST0026_LOCATIONDESC1",
+    "reasons": [
+      "complete owning family: INVEST0026_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05451",
+    "id": "INVEST0026_LOCATIONDESC2",
+    "reasons": [
+      "complete owning family: INVEST0026_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05452",
+    "id": "INVEST0026_LOCATIONDESC3",
+    "reasons": [
+      "complete owning family: INVEST0026_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05495",
+    "id": "INVEST0029_TITLE",
+    "reasons": [
+      "complete owning family: INVEST0029_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05496",
+    "id": "INVEST0029_DESC",
+    "reasons": [
+      "complete owning family: INVEST0029_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05497",
+    "id": "INVEST0029_WITNESS1",
+    "reasons": [
+      "complete owning family: INVEST0029_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05498",
+    "id": "INVEST0029_CLUE1",
+    "reasons": [
+      "complete owning family: INVEST0029_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05499",
+    "id": "INVEST0029_WITNESS2",
+    "reasons": [
+      "complete owning family: INVEST0029_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05500",
+    "id": "INVEST0029_CLUE2",
+    "reasons": [
+      "complete owning family: INVEST0029_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05501",
+    "id": "INVEST0029_WITNESS3",
+    "reasons": [
+      "complete owning family: INVEST0029_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05502",
+    "id": "INVEST0029_CLUE3",
+    "reasons": [
+      "complete owning family: INVEST0029_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05503",
+    "id": "INVEST0029_WITNESS4",
+    "reasons": [
+      "complete owning family: INVEST0029_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05504",
+    "id": "INVEST0029_CLUE4",
+    "reasons": [
+      "complete owning family: INVEST0029_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05505",
+    "id": "INVEST0029_WITNESS5",
+    "reasons": [
+      "complete owning family: INVEST0029_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05506",
+    "id": "INVEST0029_CLUE5",
+    "reasons": [
+      "complete owning family: INVEST0029_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05507",
+    "id": "INVEST0029_SUSPECTNAME1",
+    "reasons": [
+      "complete owning family: INVEST0029_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05508",
+    "id": "INVEST0029_SUSPECTDESC1",
+    "reasons": [
+      "complete owning family: INVEST0029_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05509",
+    "id": "INVEST0029_SUSPECTNAME2",
+    "reasons": [
+      "complete owning family: INVEST0029_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05510",
+    "id": "INVEST0029_SUSPECTDESC2",
+    "reasons": [
+      "complete owning family: INVEST0029_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05511",
+    "id": "INVEST0029_SUSPECTNAME3",
+    "reasons": [
+      "complete owning family: INVEST0029_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05512",
+    "id": "INVEST0029_SUSPECTDESC3",
+    "reasons": [
+      "complete owning family: INVEST0029_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05513",
+    "id": "INVEST0029_LOCATIONDESC1",
+    "reasons": [
+      "complete owning family: INVEST0029_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05514",
+    "id": "INVEST0029_LOCATIONDESC2",
+    "reasons": [
+      "complete owning family: INVEST0029_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05515",
+    "id": "INVEST0029_LOCATIONDESC3",
+    "reasons": [
+      "complete owning family: INVEST0029_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05621",
+    "id": "INVEST0035_TITLE",
+    "reasons": [
+      "complete owning family: INVEST0035_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05622",
+    "id": "INVEST0035_DESC",
+    "reasons": [
+      "complete owning family: INVEST0035_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05623",
+    "id": "INVEST0035_WITNESS1",
+    "reasons": [
+      "complete owning family: INVEST0035_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05624",
+    "id": "INVEST0035_CLUE1",
+    "reasons": [
+      "complete owning family: INVEST0035_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05625",
+    "id": "INVEST0035_WITNESS2",
+    "reasons": [
+      "complete owning family: INVEST0035_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05626",
+    "id": "INVEST0035_CLUE2",
+    "reasons": [
+      "complete owning family: INVEST0035_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05627",
+    "id": "INVEST0035_WITNESS3",
+    "reasons": [
+      "complete owning family: INVEST0035_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05628",
+    "id": "INVEST0035_CLUE3",
+    "reasons": [
+      "complete owning family: INVEST0035_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05629",
+    "id": "INVEST0035_WITNESS4",
+    "reasons": [
+      "complete owning family: INVEST0035_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05630",
+    "id": "INVEST0035_CLUE4",
+    "reasons": [
+      "complete owning family: INVEST0035_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05631",
+    "id": "INVEST0035_WITNESS5",
+    "reasons": [
+      "complete owning family: INVEST0035_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05632",
+    "id": "INVEST0035_CLUE5",
+    "reasons": [
+      "complete owning family: INVEST0035_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05633",
+    "id": "INVEST0035_SUSPECTNAME1",
+    "reasons": [
+      "complete owning family: INVEST0035_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05634",
+    "id": "INVEST0035_SUSPECTDESC1",
+    "reasons": [
+      "complete owning family: INVEST0035_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05635",
+    "id": "INVEST0035_SUSPECTNAME2",
+    "reasons": [
+      "complete owning family: INVEST0035_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05636",
+    "id": "INVEST0035_SUSPECTDESC2",
+    "reasons": [
+      "complete owning family: INVEST0035_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05637",
+    "id": "INVEST0035_SUSPECTNAME3",
+    "reasons": [
+      "complete owning family: INVEST0035_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05638",
+    "id": "INVEST0035_SUSPECTDESC3",
+    "reasons": [
+      "complete owning family: INVEST0035_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05639",
+    "id": "INVEST0035_LOCATIONDESC1",
+    "reasons": [
+      "complete owning family: INVEST0035_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05640",
+    "id": "INVEST0035_LOCATIONDESC2",
+    "reasons": [
+      "complete owning family: INVEST0035_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05641",
+    "id": "INVEST0035_LOCATIONDESC3",
+    "reasons": [
+      "complete owning family: INVEST0035_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05912",
+    "id": "INVEST0049_LOCATIONDESC1",
+    "reasons": [
+      "explicit attribution, repetition, callback or actor proof"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05936",
+    "id": "INVEST0051_TITLE",
+    "reasons": [
+      "complete owning family: INVEST0051_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05937",
+    "id": "INVEST0051_DESC",
+    "reasons": [
+      "complete owning family: INVEST0051_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05938",
+    "id": "INVEST0051_WITNESS1",
+    "reasons": [
+      "complete owning family: INVEST0051_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05939",
+    "id": "INVEST0051_CLUE1",
+    "reasons": [
+      "complete owning family: INVEST0051_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05940",
+    "id": "INVEST0051_WITNESS2",
+    "reasons": [
+      "complete owning family: INVEST0051_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05941",
+    "id": "INVEST0051_CLUE2",
+    "reasons": [
+      "complete owning family: INVEST0051_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05942",
+    "id": "INVEST0051_WITNESS3",
+    "reasons": [
+      "complete owning family: INVEST0051_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05943",
+    "id": "INVEST0051_CLUE3",
+    "reasons": [
+      "complete owning family: INVEST0051_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05944",
+    "id": "INVEST0051_WITNESS4",
+    "reasons": [
+      "complete owning family: INVEST0051_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05945",
+    "id": "INVEST0051_CLUE4",
+    "reasons": [
+      "complete owning family: INVEST0051_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05946",
+    "id": "INVEST0051_WITNESS5",
+    "reasons": [
+      "complete owning family: INVEST0051_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05947",
+    "id": "INVEST0051_CLUE5",
+    "reasons": [
+      "complete owning family: INVEST0051_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05948",
+    "id": "INVEST0051_SUSPECTNAME1",
+    "reasons": [
+      "complete owning family: INVEST0051_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05949",
+    "id": "INVEST0051_SUSPECTDESC1",
+    "reasons": [
+      "complete owning family: INVEST0051_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05950",
+    "id": "INVEST0051_SUSPECTNAME2",
+    "reasons": [
+      "complete owning family: INVEST0051_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05951",
+    "id": "INVEST0051_SUSPECTDESC2",
+    "reasons": [
+      "complete owning family: INVEST0051_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05952",
+    "id": "INVEST0051_SUSPECTNAME3",
+    "reasons": [
+      "complete owning family: INVEST0051_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05953",
+    "id": "INVEST0051_SUSPECTDESC3",
+    "reasons": [
+      "complete owning family: INVEST0051_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05954",
+    "id": "INVEST0051_LOCATIONDESC1",
+    "reasons": [
+      "complete owning family: INVEST0051_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05955",
+    "id": "INVEST0051_LOCATIONDESC2",
+    "reasons": [
+      "complete owning family: INVEST0051_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/05956",
+    "id": "INVEST0051_LOCATIONDESC3",
+    "reasons": [
+      "complete owning family: INVEST0051_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06189",
+    "id": "INVEST0063_DESC",
+    "reasons": [
+      "explicit attribution, repetition, callback or actor proof"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06356",
+    "id": "GANG0010_MEMBER3",
+    "reasons": [
+      "explicit attribution, repetition, callback or actor proof"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06517",
+    "id": "SIDE0016_NAME",
+    "reasons": [
+      "complete owning family: SIDE0016_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06518",
+    "id": "SIDE0016_TEXT",
+    "reasons": [
+      "complete owning family: SIDE0016_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06519",
+    "id": "SIDE0016_RESULT",
+    "reasons": [
+      "complete owning family: SIDE0016_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06520",
+    "id": "SIDE0016_SPECIAL",
+    "reasons": [
+      "complete owning family: SIDE0016_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06561",
+    "id": "SIDE0027_NAME",
+    "reasons": [
+      "complete owning family: SIDE0027_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06562",
+    "id": "SIDE0027_TEXT",
+    "reasons": [
+      "complete owning family: SIDE0027_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06563",
+    "id": "SIDE0027_RESULT",
+    "reasons": [
+      "complete owning family: SIDE0027_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06564",
+    "id": "SIDE0027_SPECIAL",
+    "reasons": [
+      "complete owning family: SIDE0027_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06569",
+    "id": "SIDE0029_NAME",
+    "reasons": [
+      "complete owning family: SIDE0029_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06570",
+    "id": "SIDE0029_TEXT",
+    "reasons": [
+      "complete owning family: SIDE0029_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06571",
+    "id": "SIDE0029_RESULT",
+    "reasons": [
+      "complete owning family: SIDE0029_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/06572",
+    "id": "SIDE0029_SPECIAL",
+    "reasons": [
+      "complete owning family: SIDE0029_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/07617",
+    "id": "NEWS0198_TEXT",
+    "reasons": [
+      "explicit attribution, repetition, callback or actor proof"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08189",
+    "id": "SCENE0082_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08190",
+    "id": "SCENE0083_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08191",
+    "id": "SCENE0084_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08192",
+    "id": "SCENE0085_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08193",
+    "id": "SCENE0086_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08194",
+    "id": "SCENE0087_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08195",
+    "id": "SCENE0088_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08196",
+    "id": "SCENE0089_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08197",
+    "id": "SCENE0090_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08198",
+    "id": "SCENE0091_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08199",
+    "id": "SCENE0092_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08393",
+    "id": "SCENE0286_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08394",
+    "id": "SCENE0287_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08395",
+    "id": "SCENE0288_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08396",
+    "id": "SCENE0289_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08397",
+    "id": "SCENE0290_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08398",
+    "id": "SCENE0291_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08399",
+    "id": "SCENE0292_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08400",
+    "id": "SCENE0293_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08401",
+    "id": "SCENE0294_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08402",
+    "id": "SCENE0295_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08403",
+    "id": "SCENE0296_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08404",
+    "id": "SCENE0297_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08405",
+    "id": "SCENE0298_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08406",
+    "id": "SCENE0299_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08407",
+    "id": "SCENE0300_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08408",
+    "id": "SCENE0301_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08409",
+    "id": "SCENE0302_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08410",
+    "id": "SCENE0303_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08671",
+    "id": "SCENE0564_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08672",
+    "id": "SCENE0565_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08673",
+    "id": "SCENE0566_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08674",
+    "id": "SCENE0567_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08675",
+    "id": "SCENE0568_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08676",
+    "id": "SCENE0569_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08677",
+    "id": "SCENE0570_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08678",
+    "id": "SCENE0571_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08679",
+    "id": "SCENE0572_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08680",
+    "id": "SCENE0573_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08681",
+    "id": "SCENE0574_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08682",
+    "id": "SCENE0575_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08683",
+    "id": "SCENE0576_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08684",
+    "id": "SCENE0577_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08685",
+    "id": "SCENE0578_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08686",
+    "id": "SCENE0579_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08687",
+    "id": "SCENE0580_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08688",
+    "id": "SCENE0581_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08689",
+    "id": "SCENE0582_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08690",
+    "id": "SCENE0583_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08691",
+    "id": "SCENE0584_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08692",
+    "id": "SCENE0585_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08693",
+    "id": "SCENE0586_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08694",
+    "id": "SCENE0587_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08695",
+    "id": "SCENE0588_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08696",
+    "id": "SCENE0589_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08697",
+    "id": "SCENE0590_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08698",
+    "id": "SCENE0591_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08699",
+    "id": "SCENE0592_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08700",
+    "id": "SCENE0593_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08701",
+    "id": "SCENE0594_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08702",
+    "id": "SCENE0595_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08804",
+    "id": "SCENE0697_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08805",
+    "id": "SCENE0698_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08806",
+    "id": "SCENE0699_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08807",
+    "id": "SCENE0700_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08808",
+    "id": "SCENE0701_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08809",
+    "id": "SCENE0702_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08810",
+    "id": "SCENE0703_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08811",
+    "id": "SCENE0704_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08812",
+    "id": "SCENE0705_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08813",
+    "id": "SCENE0706_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08814",
+    "id": "SCENE0707_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08815",
+    "id": "SCENE0708_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08816",
+    "id": "SCENE0709_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08817",
+    "id": "SCENE0710_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08818",
+    "id": "SCENE0711_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08819",
+    "id": "SCENE0712_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08820",
+    "id": "SCENE0713_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08821",
+    "id": "SCENE0714_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08822",
+    "id": "SCENE0715_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08823",
+    "id": "SCENE0716_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08824",
+    "id": "SCENE0717_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08825",
+    "id": "SCENE0718_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08826",
+    "id": "SCENE0719_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08827",
+    "id": "SCENE0720_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08828",
+    "id": "SCENE0721_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08829",
+    "id": "SCENE0722_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08830",
+    "id": "SCENE0723_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08831",
+    "id": "SCENE0724_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08832",
+    "id": "SCENE0725_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08833",
+    "id": "SCENE0726_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08834",
+    "id": "SCENE0727_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08835",
+    "id": "SCENE0728_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08836",
+    "id": "SCENE0729_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08837",
+    "id": "SCENE0730_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08838",
+    "id": "SCENE0731_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08839",
+    "id": "SCENE0732_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08840",
+    "id": "SCENE0733_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08841",
+    "id": "SCENE0734_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08842",
+    "id": "SCENE0735_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08843",
+    "id": "SCENE0736_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08844",
+    "id": "SCENE0737_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08845",
+    "id": "SCENE0738_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08846",
+    "id": "SCENE0739_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08847",
+    "id": "SCENE0740_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08848",
+    "id": "SCENE0741_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08849",
+    "id": "SCENE0742_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08850",
+    "id": "SCENE0743_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08851",
+    "id": "SCENE0744_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08852",
+    "id": "SCENE0745_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08853",
+    "id": "SCENE0746_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08854",
+    "id": "SCENE0747_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08855",
+    "id": "SCENE0748_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08856",
+    "id": "SCENE0749_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08857",
+    "id": "SCENE0750_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08858",
+    "id": "SCENE0751_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08859",
+    "id": "SCENE0752_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08860",
+    "id": "SCENE0753_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08925",
+    "id": "SCENE0818_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08926",
+    "id": "SCENE0819_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08927",
+    "id": "SCENE0820_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08928",
+    "id": "SCENE0821_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08929",
+    "id": "SCENE0822_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08930",
+    "id": "SCENE0823_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08931",
+    "id": "SCENE0824_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08932",
+    "id": "SCENE0825_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08933",
+    "id": "SCENE0826_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08934",
+    "id": "SCENE0827_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08935",
+    "id": "SCENE0828_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08936",
+    "id": "SCENE0829_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08937",
+    "id": "SCENE0830_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08938",
+    "id": "SCENE0831_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08939",
+    "id": "SCENE0832_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08940",
+    "id": "SCENE0833_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08941",
+    "id": "SCENE0834_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08942",
+    "id": "SCENE0835_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08943",
+    "id": "SCENE0836_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08944",
+    "id": "SCENE0837_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08945",
+    "id": "SCENE0838_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08946",
+    "id": "SCENE0839_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08947",
+    "id": "SCENE0840_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08948",
+    "id": "SCENE0841_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08949",
+    "id": "SCENE0842_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08950",
+    "id": "SCENE0843_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08951",
+    "id": "SCENE0844_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08952",
+    "id": "SCENE0845_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08953",
+    "id": "SCENE0846_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08954",
+    "id": "SCENE0847_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08955",
+    "id": "SCENE0848_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08956",
+    "id": "SCENE0849_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08957",
+    "id": "SCENE0850_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08958",
+    "id": "SCENE0851_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08959",
+    "id": "SCENE0852_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08960",
+    "id": "SCENE0853_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08961",
+    "id": "SCENE0854_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08962",
+    "id": "SCENE0855_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08963",
+    "id": "SCENE0856_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08964",
+    "id": "SCENE0857_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08965",
+    "id": "SCENE0858_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08966",
+    "id": "SCENE0859_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08967",
+    "id": "SCENE0860_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08968",
+    "id": "SCENE0861_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08969",
+    "id": "SCENE0862_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08970",
+    "id": "SCENE0863_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/08971",
+    "id": "SCENE0864_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09058",
+    "id": "SCENE0951_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09059",
+    "id": "SCENE0952_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09060",
+    "id": "SCENE0953_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09061",
+    "id": "SCENE0954_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09062",
+    "id": "SCENE0955_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09063",
+    "id": "SCENE0956_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09064",
+    "id": "SCENE0957_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09065",
+    "id": "SCENE0958_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09066",
+    "id": "SCENE0959_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09067",
+    "id": "SCENE0960_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09068",
+    "id": "SCENE0961_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09069",
+    "id": "SCENE0962_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09070",
+    "id": "SCENE0963_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09071",
+    "id": "SCENE0964_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09072",
+    "id": "SCENE0965_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09073",
+    "id": "SCENE0966_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09074",
+    "id": "SCENE0967_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09075",
+    "id": "SCENE0968_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09076",
+    "id": "SCENE0969_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09077",
+    "id": "SCENE0970_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09078",
+    "id": "SCENE0971_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09310",
+    "id": "SCENE1203_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09311",
+    "id": "SCENE1204_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09312",
+    "id": "SCENE1205_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09313",
+    "id": "SCENE1206_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09314",
+    "id": "SCENE1207_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09315",
+    "id": "SCENE1208_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09316",
+    "id": "SCENE1209_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09317",
+    "id": "SCENE1210_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09318",
+    "id": "SCENE1211_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09319",
+    "id": "SCENE1212_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09320",
+    "id": "SCENE1213_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09321",
+    "id": "SCENE1214_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09322",
+    "id": "SCENE1215_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09323",
+    "id": "SCENE1216_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09324",
+    "id": "SCENE1217_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09325",
+    "id": "SCENE1218_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09326",
+    "id": "SCENE1219_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09327",
+    "id": "SCENE1220_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09328",
+    "id": "SCENE1221_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09329",
+    "id": "SCENE1222_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09330",
+    "id": "SCENE1223_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09502",
+    "id": "SCENE1395_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09503",
+    "id": "SCENE1396_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09504",
+    "id": "SCENE1397_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09505",
+    "id": "SCENE1398_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09506",
+    "id": "SCENE1399_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09507",
+    "id": "SCENE1400_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09508",
+    "id": "SCENE1401_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09509",
+    "id": "SCENE1402_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09510",
+    "id": "SCENE1403_TEXT",
+    "reasons": [
+      "actual StorySceneDatabase timeline owning a changed utterance"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09913",
+    "id": "MURDER5_TEXT",
+    "reasons": [
+      "explicit attribution, repetition, callback or actor proof"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09961",
+    "id": "CLIMAX0007_NAME",
+    "reasons": [
+      "complete owning family: CLIMAX0007_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09962",
+    "id": "CLIMAX0007_DESC",
+    "reasons": [
+      "complete owning family: CLIMAX0007_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09963",
+    "id": "CLIMAX0007_SHORT",
+    "reasons": [
+      "complete owning family: CLIMAX0007_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09964",
+    "id": "CLIMAX0007_INFO",
+    "reasons": [
+      "complete owning family: CLIMAX0007_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09965",
+    "id": "CLIMAX0008_NAME",
+    "reasons": [
+      "complete owning family: CLIMAX0008_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09966",
+    "id": "CLIMAX0008_DESC",
+    "reasons": [
+      "complete owning family: CLIMAX0008_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09967",
+    "id": "CLIMAX0008_SHORT",
+    "reasons": [
+      "complete owning family: CLIMAX0008_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09968",
+    "id": "CLIMAX0008_INFO",
+    "reasons": [
+      "complete owning family: CLIMAX0008_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10009",
+    "id": "CLIMAX1002_NAME",
+    "reasons": [
+      "complete owning family: CLIMAX1002_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10010",
+    "id": "CLIMAX1002_DESC",
+    "reasons": [
+      "complete owning family: CLIMAX1002_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10011",
+    "id": "CLIMAX1002_SHORT",
+    "reasons": [
+      "complete owning family: CLIMAX1002_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10012",
+    "id": "CLIMAX1002_INFO",
+    "reasons": [
+      "complete owning family: CLIMAX1002_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10041",
+    "id": "CLIMAX1010_NAME",
+    "reasons": [
+      "complete owning family: CLIMAX1010_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10042",
+    "id": "CLIMAX1010_DESC",
+    "reasons": [
+      "complete owning family: CLIMAX1010_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10043",
+    "id": "CLIMAX1010_SHORT",
+    "reasons": [
+      "complete owning family: CLIMAX1010_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10044",
+    "id": "CLIMAX1010_INFO",
+    "reasons": [
+      "complete owning family: CLIMAX1010_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10045",
+    "id": "CLIMAX1011_NAME",
+    "reasons": [
+      "complete owning family: CLIMAX1011_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10046",
+    "id": "CLIMAX1011_DESC",
+    "reasons": [
+      "complete owning family: CLIMAX1011_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10047",
+    "id": "CLIMAX1011_SHORT",
+    "reasons": [
+      "complete owning family: CLIMAX1011_"
+    ]
+  },
+  {
+    "uid": "TextDatabase/10048",
+    "id": "CLIMAX1011_INFO",
+    "reasons": [
+      "complete owning family: CLIMAX1011_"
+    ]
+  }
+]

@@ -1,0 +1,299 @@
+{
+  "status": "direct-author-draft-pending-full-semantic-acceptance",
+  "sourceTargetEvidence": [
+    {
+      "id": "INVEST0002_DESC",
+      "source": "An unknown vehicle struck librarian Klimek Kalinowski at a pedestrian crossing and drove off. The victim was found dead on the scene.",
+      "target": "Неизвестный автомобиль сбил библиотекаря Климека Калиновски на пешеходном переходе и скрылся. Пострадавшего обнаружили мёртвым на месте происшествия."
+    },
+    {
+      "id": "INVEST0002_WITNESS3",
+      "source": "Ms. Kalinowski",
+      "target": "Госпожа Калиновски"
+    },
+    {
+      "id": "INVEST0005_SUSPECTNAME1",
+      "source": "Kuan-Yin Lin",
+      "target": "Гуань-Инь Линь"
+    },
+    {
+      "id": "INVEST0005_SUSPECTDESC1",
+      "source": "chinese immigrant, recently expelled from the university.",
+      "target": "иммиграция из Китая; недавнее отчисление из университета."
+    },
+    {
+      "id": "INVEST0005_WITNESS5",
+      "source": "Mrs. Patterson",
+      "target": "Миссис Паттерсон"
+    },
+    {
+      "id": "INVEST0005_CLUE5",
+      "source": "Thomas Patterson, witness:\n\"I didn't see a weapon in his hands. I just saw him grab her bag and ride off.\"",
+      "target": "Томас Паттерсон, свидетель:\n«Оружия в руках мне не видно. Он хватает её сумку и уезжает — только это и вижу»."
+    },
+    {
+      "id": "INVEST0006_CLUE1",
+      "source": "Ning He is the faithful assistant Jin Yang, a founding member of the gang. He's entrusted with the most serious jobs.",
+      "target": "Нин Хэ — верный помощник Цзинь Ян. Цзинь Ян — в числе основателей банды. Ему доверяют самые серьёзные поручения."
+    },
+    {
+      "id": "INVEST0007_CLUE3",
+      "source": "Jin Yang typically pretends to be a regular restaurant visitor, and tells the buyer in advance which table to find her at.",
+      "target": "Обычно Цзинь Ян выдаёт себя за простую посетительницу ресторана и заранее сообщает покупателю, за каким столиком её найти."
+    },
+    {
+      "id": "INVEST0012_WITNESS1",
+      "source": "Ms. Ayers",
+      "target": "Госпожа Эйерс"
+    },
+    {
+      "id": "INVEST0012_CLUE1",
+      "source": "Micheal Ayers, nurse: \n\"I was about to go home when the building suddenly lost power, and it got really quiet. Then I heard a muffled noise like a little clap, from just down the street. The building had about ten employees. I didn't notice the smoke at first. And when I saw the fire I began to yell, but it was too late. Some people just didn't make it out.\"",
+      "target": "Майкл Эйерс, медсестра:\n«Я уже собиралась домой, когда в здании вдруг отключилось электричество и стало совсем тихо. Затем с улицы неподалёку послышался приглушённый звук, похожий на хлопок. В здании было около десяти сотрудников. Дым я заметила не сразу. Когда увидела огонь, закричала, но было поздно. Некоторые просто не успели выбраться»."
+    },
+    {
+      "id": "INVEST0013_CLUE3",
+      "source": "A note written in capital letters, with numerous errors: \"The skinheds beet me up on the way home from werk. They hit me with their fist and shout munkees like me can die. They beet me becase I can't fite becase I'm a yelow pussy. I'm tyred all the hate and fear, my shit job and this shit town... I don't want to live.\"",
+      "target": "Записка печатными буквами, с множеством ошибок: «СКИНХЕДЫ ИЗБИЛИ МИНЯ ПАДАРОГЕ ДАМОЙ С РАБОТЫ. БИЛИ КУЛАКАМИ И ОРАЛИ ШТО ТАКИМ ОБИЗЬЯНАМ КАК Я МОЖНО СДОХНУТЬ. БИЛИ ПАТАМУШТО Я НИУМЕЮ ДРАТСЯ ПАТАМУШТО Я ЖОЛТЫЙ ССЫКУН. Я УСТАЛ ОТ НЕНАВЕСТИ И СТРАХА, ОТ ГОВНЯНОЙ РАБОТЫ И ГОВНЯНОГО ГОРОДА... НИХАЧУ ЖЫТЬ»."
+    },
+    {
+      "id": "INVEST0014_CLUE4",
+      "source": "Adrian, a teenager in a corn costume: \n\"I was handing out leaflets in the park. I noticed two men drinking whiskey straight from the bottle, sitting on a bench near a roller coaster. And I saw a girl in a blue dress. She was playing near the hill, and then she bent down to pick up something from the ground. Then an elderly woman walked up, and she took the girl by the hand and they walked away. The woman walked like she was dizzy.\"",
+      "target": "Адриан, подросток в костюме кукурузы:\n«Раздаю листовки в парке. Замечаю двух мужчин: сидят на скамейке возле американских горок и пьют виски прямо из бутылки. Ещё вижу девочку в синем платье. Она играет у холма, потом нагибается что-то поднять с земли. Затем подходит пожилая женщина, берёт девочку за руку, и они уходят. Женщина идёт так, будто у неё кружится голова»."
+    },
+    {
+      "id": "INVEST0022_WITNESS1",
+      "source": "Artist",
+      "target": "Исполнитель"
+    },
+    {
+      "id": "INVEST0024_CLUE5",
+      "source": "Claire Barrett, passerby: \n\"I'm about to go inside, and suddenly this idiot jumps out and almost knocks me over. I didn't have time to yell anything, he just jumped on his bike and left...\"",
+      "target": "Клэр Барретт, прохожая:\n«Я собиралась зайти, и вдруг этот идиот выскакивает и чуть меня не сбивает. Я ничего крикнуть не успела: он вскочил на байк и уехал...»"
+    },
+    {
+      "id": "INVEST0025_CLUE1",
+      "source": "The incident occurred during the screening of the Jim Jarmusch film Stranger Than Paradise. The screen is ruined, and members of the audience suffered minor injuries in the panic, but fortunately no one was seriously hurt.",
+      "target": "Происшествие случилось на показе фильма Джима Джармуша «Более странно, чем в раю». Экран уничтожен, в возникшей панике зрители получили лёгкие травмы, но, к счастью, никто серьёзно не пострадал."
+    },
+    {
+      "id": "INVEST0027_CLUE4",
+      "source": "Nina Ware normally uses a jimmy stick to open car doors. But this thief is quite small and agile, and could climb into the cab through the opening in the trunk.",
+      "target": "Обычно Нина Уэр открывает автомобильные двери отмычкой. Но она маленькая и ловкая, вполне могла забраться в салон через проём багажника."
+    },
+    {
+      "id": "INVEST0032_CLUE1",
+      "source": "The Bishop is a mentally ill priest who has used his position in the church to turn it into a drug cartel. The Bishop personally presides over the production of every major party drug, and when the good work is complete, he sanctifies the product with a special ritual.",
+      "target": "Епископ — психически больной священник, который использовал своё положение в Церкви, чтобы превратить её в наркокартель. Епископ лично руководит производством всех основных клубных наркотиков, а когда благое дело завершено, освящает товар особым ритуалом."
+    },
+    {
+      "id": "INVEST0035_CLUE3",
+      "source": "Orson Sand and two accomplices drove to the Hell on Wheels car dealership in a red emergency vehicle.",
+      "target": "Орсон Сэнд и двое сообщников приехали к автосалону «Ад на колёсах» на красном автомобиле одной из экстренных служб."
+    },
+    {
+      "id": "INVEST0036_CLUE2",
+      "source": "Timothy Wayne is the owner of the Hell on Wheels car dealership, which helped Varga in the war against Sand. He was kidnapped by Orson Sand and his accomplices. They brought Wayne to the ranch in an ambulance, stripped him naked, and sat him next to the aviary beside the hunting dogs. There he waited for the arrival of Christopher G. Sand.",
+      "target": "Тимоти Уэйн — владелец автосалона «Ад на колёсах», помогавшего Варге в войне против Сэнда. Орсон Сэнд с сообщниками похитили его. Уэйна привезли на ранчо в машине скорой помощи, раздели догола и посадили рядом с вольером, возле охотничьих собак. Там он ждал приезда Кристофера Джи Сэнда."
+    },
+    {
+      "id": "INVEST0036_CLUE4",
+      "source": "Christopher G. Sand is a seasoned hunter and prefers hunting rifles. But in the case of Wayne Timothy he used a shotgun. He shot him in the stomach, so he could suffer a little before he died.",
+      "target": "Кристофер Джи Сэнд — опытный охотник, предпочитающий охотничьи винтовки. Но для Тимоти Уэйна он выбрал дробовик. Выстрелил в живот, чтобы тот немного помучился перед смертью."
+    },
+    {
+      "id": "INVEST0039_CLUE4",
+      "source": "The young teacher was focused on a book, and didn't notice as the kidnappers came up behind her and knocked her out.",
+      "target": "Молодая воспитательница увлеклась книгой. Похитители незаметно подошли сзади и вырубили её."
+    },
+    {
+      "id": "INVEST0041_CLUE1",
+      "source": "Hanna Nelson, victim:\n\"It was a quiet party. Me and Emily went there together, and we were dancing and having fun. A guy named John Zimmerman came up and offered to get us some drinks. I don't drink, but he insisted and he was so sweet, so I took a couple sips from the plastic cup he gave me. Then we danced with him, and Emily said we just had to have another drink, to toast our friendship, so I had one more. She gave me a little more of her drink, and then John wanted to go somewhere quieter. He took me by the hand and led me to a back room. Everything was a blur. When I woke up I was almost naked. And there was blood between my legs. – I used to be a virgin.\"",
+      "target": "Ханна Нельсон, пострадавшая:\n«Вечеринка была спокойная. Мы с Эмили пришли вместе, танцевали, веселились. Подошёл парень по имени Джон Циммерман и предложил принести выпить. Я не пью, но он настаивал и был такой милый, что я сделала пару глотков из пластикового стаканчика, который он дал. Потом мы с ним танцевали, а Эмили сказала, что надо выпить ещё — за нашу дружбу. Я выпила. Она дала мне ещё немного своего напитка, а потом Джон захотел пойти куда-нибудь потише. Взял за руку и отвёл в дальнюю комнату. Всё было как в тумане. Когда очнулась, я была почти голая. Между ног была кровь. Я ведь была девственницей»."
+    },
+    {
+      "id": "INVEST0041_CLUE2",
+      "source": "Emily Carr, victim's friend:\n\"Hanna loves to have fun at parties – she's a real Wild Child, I love her! She'll drink anything that comes past. When they started playing slow songs, that jerk John Zimmerman came up with some drinks and started pawing all over Hanna. They had a their fun, drank some more, and she took his hand and followed him to one of the back rooms. They were gone a long time, and I decided to go find Hanna. I found Zimmerman first. He was quickly buttoning his pants. Everything seemed really tense, like something bad happened. In one of the rooms I found by Hanna, half-naked, and her eyes were all glossed over. It was obvious: Zimmerman drugged her and raped her.\"",
+      "target": "Эмили Карр, подруга пострадавшей:\n«Ханна любит отрываться на вечеринках — настоящая оторва, обожаю её! Выпьет всё, что попадётся. Когда включили медленную музыку, этот придурок Джон Циммерман подошёл с выпивкой и начал лапать Ханну. Повеселились, ещё выпили, она взяла его за руку и пошла с ним в одну из дальних комнат. Их долго не было, и я решила найти Ханну. Сначала нашла Циммермана. Он торопливо застёгивал брюки. Обстановка была очень напряжённая, будто случилось что-то плохое. В одной из комнат нашла Ханну, полураздетую, с остекленевшими глазами. Всё очевидно: Циммерман её одурманил и изнасиловал»."
+    },
+    {
+      "id": "INVEST0042_CLUE3",
+      "source": "Mr. Sahak died from a gunshot to the chest. The beheading was all post mortem. The head was cut off slowly and with some difficulty. The whole shop floor was covered with blood, and his neck was a bloody mess.",
+      "target": "Мистер Саак погиб от выстрела в грудь. Голову отрезали уже после смерти, медленно и с некоторым трудом. Весь пол магазина был залит кровью, шея превратилась в кровавое месиво."
+    },
+    {
+      "id": "INVEST0044_WITNESS3",
+      "source": "The car gods",
+      "target": "Машина богов"
+    },
+    {
+      "id": "INVEST0046_CLUE5",
+      "source": "On the pavement near the church we found traces from three motorcycle tires.",
+      "target": "На дороге возле церкви обнаружены следы трёх мотоциклетных шин."
+    },
+    {
+      "id": "INVEST0048_CLUE3",
+      "source": "Simon Gorodnichev stored the stolen jewels in a small safe. The safe is hidden behind the \"Dead End\" road sign, which is hanging on the wall.",
+      "target": "Саймон Городничев спрятал украденные драгоценности в небольшом сейфе. Сейф находится за дорожным знаком «Тупик», висящим на стене."
+    },
+    {
+      "id": "INVEST0049_CLUE3",
+      "source": "Camera footage captured the whole night outside City Hall. The offender was tall, wearing baggy clothes, with a hat pulled down over their eyes. The individual is impossible to make out, but it's clear that he or she was wearing a backpack, with a large paint brush poking out.",
+      "target": "Камеры записали всю ночь у Мэрии. Высокий человек в мешковатой одежде и шапке, надвинутой на глаза. Кто это, разглядеть невозможно, но отчётливо виден рюкзак с торчащей большой малярной кистью."
+    },
+    {
+      "id": "INVEST0052_CLUE3",
+      "source": "Nikolai Dougan, representative of the Jesus Got Your Back insurance company: \n\"Mr. Soriano has big problems with his finances, and we believe he's trying to solve them by taking advantage of our fair company. It's not the first time we've been faced with fraud of this kind: the customer pays a small amount to an accomplice, who stages an attack and hijacks their car, in order to obtain an insurance payment. I should note, we do pay top dollar!\"",
+      "target": "Николай Дуган, представитель страховой компании «Иисус прикроет»:\n«У мистера Сориано большие финансовые трудности, и, по нашему мнению, он пытается решить их за счёт нашей честной компании. Мы не впервые сталкиваемся с подобным мошенничеством: клиент платит сообщнику небольшую сумму, тот инсценирует нападение и угоняет машину ради страховой выплаты. Замечу, платим мы весьма щедро!»"
+    },
+    {
+      "id": "INVEST0053_CLUE5",
+      "source": "When I saw the guys coming out of the bank, I started the engine, but then some Hare Krishna dude walked up, and started shoving his pamphlets through the window. Dumbass. He's trying to hand me this stupid shit! – Me! A righteous Catholic! Well, I took out my revolver and shot him in the face. Let God straighten him out. When we drove away, he was still writhing on the pavement there.",
+      "target": "Вижу, парни выходят из банка, завожу двигатель. Тут подходит какой-то кришнаит и суёт свои брошюрки в окно. Придурок. Эту тупую дрянь мне втюхивает! Мне! Праведному католику! Ну, достаю револьвер и стреляю ему в лицо. Пусть Бог сам с ним разбирается. Когда мы уезжали, он ещё корчился на асфальте."
+    },
+    {
+      "id": "INVEST0054_CLUE2",
+      "source": "We don't agree in advance who gets what percentage of the take. Almeida just reads out a poem by Manuel Bandeira, a different one each time, and then he starts to split up the loot. He says the verses suggest who deserves what amount. We agreed with his way of doing things, because Almeida has always been generous. Apparently, Bandeira's poetry teaches people not to be greedy. But Camargo was furious: he said Bandeira couldn't cut an apple in half, and it would be better if we trusted the careful and controlled prose of Erico Verissimo. I don't know which is better – in fact, I never read either one of them. And Camargo probably hasn't either, he just likes to show off.",
+      "target": "Заранее не договариваемся, кому какой процент. Алмейда просто читает стихотворение Мануэла Бандейры, каждый раз новое, а потом начинает делить добычу. Говорит, стихи подсказывают, кто сколько заслужил. Мы согласились: Алмейда всегда был щедрым. Видимо, поэзия Бандейры учит не жадничать. А Камарго бесился. Говорил, Бандейра даже яблоко пополам не поделит, лучше довериться выверенной и сдержанной прозе Эрику Верисиму. Не знаю, что лучше: мне, вообще-то, ни одного из них читать не доводилось. Да и Камарго, наверное, тоже, просто выпендриваться любит."
+    },
+    {
+      "id": "INVEST0057_CLUE5",
+      "source": "Near the back door to the sporting goods store, in the alley, was Tony Pringle's bright sports bike, on which he was trying to escape from Lindor Ibarra.",
+      "target": "Возле чёрного хода магазина спорттоваров, в переулке, стоял яркий спортивный байк Тони Прингла, на котором тот пытался уехать от Линдора Ибарры."
+    },
+    {
+      "id": "INVEST0064_DESC",
+      "source": "A distraught man threw a few grenades onto the street and disappeared. There were casualties.",
+      "target": "Мужчина в исступлении бросил на улицу несколько гранат и исчез. Есть пострадавшие."
+    }
+  ],
+  "decisions": [
+    {
+      "ids": [
+        "INVEST0002_DESC",
+        "INVEST0002_WITNESS3"
+      ],
+      "decision": "Use one undeclined Kalinowski rendering for father and daughter; do not infer an unprovided Polish feminine surname."
+    },
+    {
+      "ids": [
+        "INVEST0005_SUSPECTDESC1",
+        "INVEST0005_LOCATIONDESC1"
+      ],
+      "decision": "Neutral nominal/present profile wording: witnesses explicitly leave motorcyclist gender uncertain."
+    },
+    {
+      "ids": [
+        "INVEST0005_WITNESS5",
+        "INVEST0005_CLUE5"
+      ],
+      "decision": "Keep source Mrs and Thomas together without correcting either. Neutral quote avoids a given-name gender inference."
+    },
+    {
+      "ids": [
+        "INVEST0006_CLUE1",
+        "INVEST0007_DESC",
+        "INVEST0007_CLUE3"
+      ],
+      "decision": "Keep Jin Yang neutral before English first supplies her; later female forms follow that evidence."
+    },
+    {
+      "ids": [
+        "INVEST0012_WITNESS1",
+        "INVEST0012_CLUE1"
+      ],
+      "decision": "Keep Ms and the provided Micheal name; female voice follows honorific, not a correction to Michelle."
+    },
+    {
+      "id": "INVEST0013_CLUE3",
+      "decision": "Recreate intentional misspellings and capital-letter presentation; retain attributed racist/vulgar fictional wording. Full style-density acceptance pending."
+    },
+    {
+      "id": "INVEST0014_CLUE4",
+      "decision": "Historical present avoids teenager gender inference from name/costume."
+    },
+    {
+      "id": "INVEST0006_CLUE3",
+      "decision": "Awkward source timing that night before remains pending chronology review. Draft retains nighttime closing and an ongoing deal."
+    },
+    {
+      "id": "INVEST0022_WITNESS1",
+      "decision": "Artist is rendered as the operative/executor role in this crime workflow, not a fine-art occupation. Context reading remains pending full semantic acceptance."
+    },
+    {
+      "id": "INVEST0024_CLUE5",
+      "decision": "Bike does not by itself distinguish bicycle from motorcycle. Draft retains a broad borrowed bike term instead of asserting a pedal bicycle; verify source frame evidence before release."
+    },
+    {
+      "id": "INVEST0025_CLUE1",
+      "decision": "Real film title uses the established Russian title from general cultural knowledge; no shipped Russian game wording was consulted."
+    },
+    {
+      "id": "INVEST0027_CLUE4",
+      "decision": "Jimmy stick rendered as a generic lock-opening tool. Verify tool/frame contract in full semantic pass; do not replace it with an assumed destructive crowbar."
+    },
+    {
+      "id": "INVEST0032_CLUE1",
+      "decision": "Major party drug read in the English recreational/club-drug sense. Do not silently change the source to major batch; retain as a wording-review item."
+    },
+    {
+      "ids": [
+        "INVEST0035_CLUE3",
+        "INVEST0036_CLUE2"
+      ],
+      "decision": "Emergency vehicle stays generic in the earlier case. Ambulance is named only where English explicitly names it."
+    },
+    {
+      "id": "INVEST0036_CLUE4",
+      "decision": "The source Wayne Timothy name order is rendered in the already established Timothy Wayne order. Both identity components are preserved; the bound English is unchanged."
+    },
+    {
+      "id": "INVEST0039_CLUE4",
+      "decision": "Loss of consciousness is retained without inventing a specific strike or explicitly attributing it to the found cloth."
+    },
+    {
+      "ids": [
+        "INVEST0041_CLUE1",
+        "INVEST0041_CLUE2",
+        "INVEST0041_CLUE3"
+      ],
+      "decision": "Preserve contradictory drinking, agency and assault accounts. Do not turn witness allegations into examiner-confirmed perpetrator identity."
+    },
+    {
+      "id": "INVEST0044_WITNESS3",
+      "decision": "Awkward label The car gods rendered using the same clue explicit definition of the machine of the gods; no vehicle is invented. Context reading still awaits full semantic acceptance."
+    },
+    {
+      "id": "INVEST0048_CLUE3",
+      "decision": "Dead End is translated as the sign meaning. Verify recognition against unchanged artwork in final clue-image review."
+    },
+    {
+      "id": "INVEST0057_CLUE5",
+      "decision": "Sports bike remains broad bike wording pending actual frame confirmation; no unsupported bicycle/motorcycle assertion."
+    },
+    {
+      "id": "INVEST0052_CLUE3",
+      "decision": "Jesus Got Your Back uses the same independently authored insurance-company idiom as prior Jesus Got You Covered wording; bound English variants remain exact."
+    },
+    {
+      "ids": [
+        "INVEST0053_CLUE1",
+        "INVEST0053_CLUE2",
+        "INVEST0053_CLUE5",
+        "INVEST0054_CLUE2",
+        "INVEST0054_CLUE5"
+      ],
+      "decision": "Use natural neutral/present narration for unidentified first-person informants without guessing gender."
+    },
+    {
+      "id": "INVEST0064_DESC",
+      "decision": "Casualties remains injured/affected people rather than inventing confirmed deaths."
+    }
+  ],
+  "glossaryUnchanged": true,
+  "glossarySha256": "43624bb87654f84143e6e7db4516a96e11e200a6fb08895f1dd6a441aef01e15",
+  "fullSemanticAudit": "pending",
+  "independentReview": "not run",
+  "coverageThroughCase": 40,
+  "coverage": "All numbered investigation text fields assigned or exact empty; complete semantic acceptance pending."
+}

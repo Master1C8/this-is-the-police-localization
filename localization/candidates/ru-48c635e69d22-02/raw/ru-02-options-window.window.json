@@ -1,0 +1,18 @@
+{
+  "kCGWindowName": "Police RU Probe",
+  "kCGWindowLayer": 0,
+  "kCGWindowMemoryUsage": 2432,
+  "kCGWindowIsOnscreen": true,
+  "kCGWindowSharingState": 1,
+  "kCGWindowOwnerPID": 6496,
+  "kCGWindowOwnerName": "Police RU Probe",
+  "kCGWindowNumber": 523,
+  "kCGWindowStoreType": 1,
+  "kCGWindowBounds": {
+    "X": 0.0,
+    "Height": 928.0,
+    "Y": 31.0,
+    "Width": 1440.0
+  },
+  "kCGWindowAlpha": 1.0
+}

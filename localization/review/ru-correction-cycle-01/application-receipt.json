@@ -1,0 +1,17 @@
+{
+  "kind": "authored-corrections-applied-derived-draft-exact",
+  "changedOccurrences": 207,
+  "changedAuthoredFiles": 79,
+  "unchangedAuthoredFiles": 76,
+  "applicationPlanSha256": "8981c31ffd3bea8f647321b77fe60ccec1c3a90271ca09976dbf5b0933e711f0",
+  "candidateSha256": "48c635e69d223b7bf954c8675303760062d4aebd82d909c95b3130faae983971",
+  "derivedDraftSha256": "48c635e69d223b7bf954c8675303760062d4aebd82d909c95b3130faae983971",
+  "progressSha256": "10dafebda5af1de7975dbe12e2aa9eb83a7ea78e400458593358d4e000c55d7d",
+  "continuation": {
+    "verifiedPreviouslyAppliedFilesAtStart": 1,
+    "newlyWrittenFiles": 78,
+    "interruptionReceiptSha256": "41cd48ede1f0e9bb24f537687a755a467e16d1de6720e7f462a1ee309af3a970"
+  },
+  "semanticAcceptance": "pending dependency diff audit; independent reviewer unavailable",
+  "runtime": "pending final-text execution"
+}

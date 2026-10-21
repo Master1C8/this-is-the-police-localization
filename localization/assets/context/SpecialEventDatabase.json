@@ -1,0 +1,131 @@
+{
+  "assetPathId": 39288,
+  "data": {
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+      "m_FileID": 16777216,
+      "m_PathID": 10989076480
+    },
+    "m_Name": "SpecialEventDatabase",
+    "Items": [
+      {
+        "Id": "EVENT0001",
+        "Day": 9,
+        "LocationId": "LOCATION0016",
+        "MaxCops": 4,
+        "Swat": 1,
+        "PaddyWagon": 0,
+        "CiPDenyCHL": -120,
+        "TotemOfficerIcon": 2,
+        "TotemOfficerPrice": 9500,
+        "TotemMafiaIcon": 1,
+        "TotemMafiaPrice": 15000,
+        "QuestDisobeyCHL": -100,
+        "HearingDay": 11
+      },
+      {
+        "Id": "EVENT0002",
+        "Day": 26,
+        "LocationId": "LOCATION0085",
+        "MaxCops": 4,
+        "Swat": 1,
+        "PaddyWagon": 1,
+        "CiPDenyCHL": -120,
+        "TotemOfficerIcon": 3,
+        "TotemOfficerPrice": 12700,
+        "TotemMafiaIcon": 2,
+        "TotemMafiaPrice": 21000,
+        "QuestDisobeyCHL": -100,
+        "HearingDay": 28
+      },
+      {
+        "Id": "EVENT0003",
+        "Day": 61,
+        "LocationId": "LOCATION0043",
+        "MaxCops": 4,
+        "Swat": 1,
+        "PaddyWagon": 1,
+        "CiPDenyCHL": -120,
+        "TotemOfficerIcon": 4,
+        "TotemOfficerPrice": 15000,
+        "TotemMafiaIcon": 1,
+        "TotemMafiaPrice": 25000,
+        "QuestDisobeyCHL": -100,
+        "HearingDay": 63
+      },
+      {
+        "Id": "EVENT0004",
+        "Day": 102,
+        "LocationId": "LOCATION0085",
+        "MaxCops": 4,
+        "Swat": 1,
+        "PaddyWagon": 1,
+        "CiPDenyCHL": -120,
+        "TotemOfficerIcon": 5,
+        "TotemOfficerPrice": 20000,
+        "TotemMafiaIcon": 6,
+        "TotemMafiaPrice": 30000,
+        "QuestDisobeyCHL": -100,
+        "HearingDay": 104
+      },
+      {
+        "Id": "EVENT0005",
+        "Day": 163,
+        "LocationId": "LOCATION3026",
+        "MaxCops": 4,
+        "Swat": 1,
+        "PaddyWagon": 1,
+        "CiPDenyCHL": -120,
+        "TotemOfficerIcon": 0,
+        "TotemOfficerPrice": 0,
+        "TotemMafiaIcon": 0,
+        "TotemMafiaPrice": 0,
+        "QuestDisobeyCHL": -100,
+        "HearingDay": 164
+      },
+      {
+        "Id": "EVENT0006",
+        "Day": 159,
+        "LocationId": "LOCATION0067",
+        "MaxCops": 4,
+        "Swat": 1,
+        "PaddyWagon": 1,
+        "CiPDenyCHL": -120,
+        "TotemOfficerIcon": 0,
+        "TotemOfficerPrice": 0,
+        "TotemMafiaIcon": 0,
+        "TotemMafiaPrice": 0,
+        "QuestDisobeyCHL": -100,
+        "HearingDay": 160
+      }
+    ],
+    "LetterIcon": {
+      "m_FileID": 0,
+      "m_PathID": 6036
+    },
+    "CassetteIcon": {
+      "m_FileID": 0,
+      "m_PathID": 4752
+    },
+    "NoteIcon": {
+      "m_FileID": 0,
+      "m_PathID": 5872
+    },
+    "RecordingIcon": {
+      "m_FileID": 0,
+      "m_PathID": 4752
+    },
+    "DocumentsIcon": {
+      "m_FileID": 0,
+      "m_PathID": 5643
+    },
+    "TestimonyIcon": {
+      "m_FileID": 0,
+      "m_PathID": 5619
+    }
+  }
+}

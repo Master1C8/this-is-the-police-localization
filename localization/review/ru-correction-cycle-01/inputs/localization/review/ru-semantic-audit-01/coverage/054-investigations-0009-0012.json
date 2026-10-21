@@ -1,0 +1,106 @@
+{
+  "kind": "actual-source-target-semantic-read-receipt",
+  "reviewer": "assigned assistant; original author; not independent",
+  "auditManifestSha256": "5fbf56045003a449c1781ef51b34a369d580f8b8ffb24583a32c37ec8c0ec978",
+  "batch": "localization/ru/batches/054-investigations-0009-0012.jsonl",
+  "batchSha256": "fc1c81410cfb311269fc1c7093b4411a17851f8ff6c267caad1a60e3a8d7fa20",
+  "range": [
+    0,
+    57
+  ],
+  "reviewedFields": [
+    "complete English source",
+    "complete Russian target"
+  ],
+  "reviewedUids": [
+    "TextDatabase/05075",
+    "TextDatabase/05076",
+    "TextDatabase/05077",
+    "TextDatabase/05078",
+    "TextDatabase/05079",
+    "TextDatabase/05080",
+    "TextDatabase/05081",
+    "TextDatabase/05082",
+    "TextDatabase/05083",
+    "TextDatabase/05084",
+    "TextDatabase/05085",
+    "TextDatabase/05086",
+    "TextDatabase/05087",
+    "TextDatabase/05088",
+    "TextDatabase/05093",
+    "TextDatabase/05094",
+    "TextDatabase/05096",
+    "TextDatabase/05097",
+    "TextDatabase/05098",
+    "TextDatabase/05099",
+    "TextDatabase/05100",
+    "TextDatabase/05101",
+    "TextDatabase/05102",
+    "TextDatabase/05103",
+    "TextDatabase/05104",
+    "TextDatabase/05105",
+    "TextDatabase/05106",
+    "TextDatabase/05107",
+    "TextDatabase/05108",
+    "TextDatabase/05109",
+    "TextDatabase/05114",
+    "TextDatabase/05117",
+    "TextDatabase/05118",
+    "TextDatabase/05119",
+    "TextDatabase/05120",
+    "TextDatabase/05121",
+    "TextDatabase/05122",
+    "TextDatabase/05123",
+    "TextDatabase/05124",
+    "TextDatabase/05125",
+    "TextDatabase/05126",
+    "TextDatabase/05127",
+    "TextDatabase/05128",
+    "TextDatabase/05129",
+    "TextDatabase/05130",
+    "TextDatabase/05135",
+    "TextDatabase/05138",
+    "TextDatabase/05139",
+    "TextDatabase/05140",
+    "TextDatabase/05141",
+    "TextDatabase/05142",
+    "TextDatabase/05143",
+    "TextDatabase/05144",
+    "TextDatabase/05145",
+    "TextDatabase/05150",
+    "TextDatabase/05151",
+    "TextDatabase/05156",
+    "TextDatabase/05157"
+  ],
+  "fieldsRead": 58,
+  "findings": [
+    {
+      "id": "INVEST0010_CLUE5",
+      "type": "certainty-and-blunt-weapon",
+      "reason": "Apparently is an inference, not obvious certainty. Club is a heavy blunt weapon rather than an unspecified stick; retain comparison as hypothetical.",
+      "proposedReplacements": [
+        {
+          "before": "полицейской дубинкой или палкой",
+          "after": "полицейской дубинкой или дубиной"
+        },
+        {
+          "before": "Очевидно, преступник сначала",
+          "after": "По-видимому, преступник сначала"
+        }
+      ],
+      "uid": "TextDatabase/05107",
+      "observedTarget": "Кисть отделили от тела, когда Эдгар Санчес был ещё жив. Ровные края раны указывают, что её нанесли одним быстрым движением. Кровоподтёки в подколенной области оставлены твёрдым предметом, например полицейской дубинкой или палкой. Очевидно, преступник сначала заставил жертву опуститься на землю.",
+      "proposedTarget": "Кисть отделили от тела, когда Эдгар Санчес был ещё жив. Ровные края раны указывают, что её нанесли одним быстрым движением. Кровоподтёки в подколенной области оставлены твёрдым предметом, например полицейской дубинкой или дубиной. По-видимому, преступник сначала заставил жертву опуститься на землю.",
+      "status": "queued; apply after complete audit findings collected"
+    }
+  ],
+  "reviewNotes": [
+    "All 58 complete English/Russian pairs read in two bounded views without truncation. Four families: hospital painkiller theft, severed-hand shooting, banker hit-and-run and women's-center arson.",
+    "Hospital: 1:00 lunch and 13:03 camera, cart versus electrical-panel access, absent head physician and missing rubbish bags; source janitor truck is read as the same utility cart in surrounding hospital clues, not an invented road vehicle.",
+    "Homicide: right hand severed alive, smooth one-motion wound, knee bruises, three chest bullet holes, hostile-looking woman with AK-47 tattoo, long-haired figure uncertainty, expensive car and cane encounter; witness prejudice and uncertain offender sex stay attributed.",
+    "Hit-and-run: high-speed heavy vehicle, grille pattern, windshield fragments, gray paint, motorbike noise/tracks as distraction, gray jeep behind bikers, mafia suspect. Arson: three deaths/about ten employees, electricity loss before fire, former spouse motive/backpack/red sweater, accelerant through open window and cables forcibly pulled rather than cut.",
+    "Numeric, color, direction and cause clues preserved. Female titles/relationships explicitly retained; no diagnosis or legal guidance added. No existing Russian localization consulted; target unchanged. Frame order and runtime remain unaccepted."
+  ],
+  "runtimeLayout": "not established by this read",
+  "coverageMeaning": "58 actual source-target reads; not whole-corpus acceptance"
+}

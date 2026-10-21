@@ -1,0 +1,66 @@
+locale=RussianVNRevival
+group=Sandbox
+group=AudioOptions
+group=Campaign
+group=Options
+group=GraphicsOptions
+group=OtherOptions
+group=MainButtons
+label=Off; object=Item (0)
+label=Max; object=Item (10)
+label=Graphics; object=Text
+label=Low; object=Item (1)
+label=Off; object=Item (0)
+label=SystemCursor; object=Item (0)
+label=On; object=Item (1)
+label=Full; object=Item (2)
+label=Exit; object=Text
+label=Off; object=Item (0)
+label=Others; object=Text
+label=CustomCursor; object=Item (1)
+label=Options; object=Text
+label=Language; object=Text
+label=Graphics; object=Text
+label=Effects; object=Text
+label=On; object=Item (1)
+label=Back; object=Text
+label=Campaign; object=Text
+label=Audio; object=Text
+label=Resolution; object=Text
+label=Back; object=Text
+label=Off; object=Item (0)
+label=SafeArea; object=Text
+label=Cursor; object=Text
+label=Max; object=Item (10)
+label=Audio; object=Text
+label=Off; object=Item (0)
+label=Display; object=Text
+label=Vibration; object=Text
+label=AntiAliasing; object=Text
+label=Windowed; object=Item1
+label=LeaderboardsButton; object=Text
+label=Off; object=Item (0)
+label=On; object=Item2
+label=Back; object=Text
+label=Off; object=Item1
+label=NewGame; object=Text
+label=Off; object=Item (0)
+label=CutScenes; object=Text
+label=Options; object=Text
+label=VSync; object=Text
+label=SoundFx; object=Text
+label=Back; object=Text
+label=Gamepad; object=Text
+label=Music; object=Text
+label=Max; object=Item (10)
+label=Campaign; object=Text
+label=NewGame; object=Text
+label=AberrationEffect; object=Text
+label=Fullscreen; object=Item2
+label=Sandbox; object=Text
+label=Off; object=Item1
+label=Back; object=Text
+label=Back; object=Text
+label=On; object=Item2
+label=Others; object=Text
+label=Apply; object=Text

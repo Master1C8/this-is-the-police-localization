@@ -1,0 +1,57 @@
+{
+  "status": "passed-static-consumer-preflight-for-selected-corrections",
+  "candidateSha256": "48c635e69d223b7bf954c8675303760062d4aebd82d909c95b3130faae983971",
+  "correctionsSha256": "6507fd69989f9c590179d0dd6b8cfe97d7de2c0c27892f48195f15f8a031ecc2",
+  "sourceContract": "all10297 fields pass exact syntax/source/duplicate/credit contracts",
+  "fullProtectedStructure": "ru-correction-selected-structure-02.json passed all exports/installation/protected scalars and8originalslots for selected-draft-02",
+  "adjudication": "208proposals read;207corrections selected;4revised;1rejected",
+  "consumerContracts": [
+    "Ordinary crime,quest,investigation,news,offer,interrogation and narrative replacements preserve owning IDs and full fields; source/old/new all read.",
+    "First-gang exact caller chain and thirteen last-member name fixtures; neutral selector-safe agreement and conditional possibility.",
+    "Six numToFire formatting values preserve count; not a claim each value occurs in production.",
+    "All80 generated captions pass240 role-preserving .NET string.Format joins in own case groups; Before(first,second),After(first,second),Between(middle,first,second). Captions retain prior complete semantic reading.",
+    "Two actual StoryTextField non-narrating split/bold expressions replay singular nurse labels; visible label is not a binding key.",
+    "Prior adjudication001 records exact Snitch/SmartAss selected-employee consumers; no sex-limited selector.",
+    "Forgednote correction changes prefix only; deliberate uppercase text and all intentional errors retained."
+  ],
+  "fixtures": 261,
+  "independence": "author review only; independent audit unavailable",
+  "evidence": [
+    {
+      "path": "localization/review/ru-correction-cycle-01/selection-receipt-02.json",
+      "sha256": "99bcf9db97be0945a3859ce85a247b1689729304135509a13ade87c2acd6c373"
+    },
+    {
+      "path": "localization/review/ru-correction-cycle-01/adjudication/005-first-gang-quote-delta.json",
+      "sha256": "5aaf70def2eaef2b4ae5311bf3b77ccd85308e2c831bdfaa1e990dc77be6828b"
+    },
+    {
+      "path": "localization/review/ru-correction-cycle-01/consumer-format-fixtures-03.json",
+      "sha256": "ebc2cdebfce731c450b1cc0ccd01ad197c3ab0fd5667d87f66602688567f6e07"
+    },
+    {
+      "path": "localization/review/ru-correction-cycle-01/consumer-format-outputs-03.json",
+      "sha256": "5de4a99afcdff0cae0566f2f843a98870a96f634de4888b1d2ce6a2dec64e024"
+    },
+    {
+      "path": "localization/checks/ru-correction-selected-structure-02.json",
+      "sha256": "79910821af0c42fd383bb3dc6ae0ca37a960231c6b89b1ae8b159ef2b87c9314"
+    },
+    {
+      "path": "scripts/build-ru-consumer-fixtures.py",
+      "sha256": "83766fcfdbdfd2b58f432e42d08a0a1bc02d3710e641ce0a9c7c2776caffd954"
+    }
+  ],
+  "fixture01Observation": "Initial formatting stress fixture crossed case boundaries at group ends; retained as historical stress evidence. Recipe02 restricts every caption permutation to its actual case. Neither fixture executes CorrectOrder selection.",
+  "notEstablished": [
+    "Unity glyph/layout rendering",
+    "actual generated CorrectOrder selector execution",
+    "actual window/quest/story progression",
+    "independent dependency diff audit",
+    "editorial or release acceptance"
+  ],
+  "supersedes": "consumer-preflight-01.json; first-gang optional quote correction applied in review candidate",
+  "applicationAuthorizedByTask": true,
+  "readyForAuthoredInputApplication": true,
+  "deltaVerification": "Only13 first-gang outputs changed; optional outer quotes removed. Other248 outputs byte-identical; all261 fixture outputs match actual formatted expressions."
+}

@@ -1,0 +1,52 @@
+{
+  "kind": "actual-source-target-semantic-read-receipt",
+  "reviewer": "assigned assistant; original author; not independent",
+  "auditManifestSha256": "5fbf56045003a449c1781ef51b34a369d580f8b8ffb24583a32c37ec8c0ec978",
+  "batch": "localization/ru/batches/086-hearings-0027-0030.jsonl",
+  "batchSha256": "15cce034f1eb041761ca9a2f7168330926a806a5680216b5a0f40b23dcb29f38",
+  "range": [
+    0,
+    25
+  ],
+  "reviewedFields": [
+    "complete English source",
+    "complete Russian target"
+  ],
+  "reviewedUids": [
+    "TextDatabase/07042",
+    "TextDatabase/07043",
+    "TextDatabase/07044",
+    "TextDatabase/07045",
+    "TextDatabase/07046",
+    "TextDatabase/07047",
+    "TextDatabase/07048",
+    "TextDatabase/07051",
+    "TextDatabase/07052",
+    "TextDatabase/07053",
+    "TextDatabase/07054",
+    "TextDatabase/07055",
+    "TextDatabase/07056",
+    "TextDatabase/07057",
+    "TextDatabase/07060",
+    "TextDatabase/07061",
+    "TextDatabase/07062",
+    "TextDatabase/07063",
+    "TextDatabase/07064",
+    "TextDatabase/07065",
+    "TextDatabase/07066",
+    "TextDatabase/07069",
+    "TextDatabase/07070",
+    "TextDatabase/07071",
+    "TextDatabase/07074",
+    "TextDatabase/07075"
+  ],
+  "fieldsRead": 26,
+  "findings": [],
+  "reviewNotes": [
+    "All 26 complete pairs read without truncation. Hearings 0027-0030 preserve retirement/job defiance, adaptation, elderly deployment, health versus riot justifications, innocence versus weapons-access threat, and responsibility admission or mayor message.",
+    "Source his job in first-person answer understood in question/short-answer context as this position; Russian preserves intended referent without inventing another employer. All nonempty branches read; no objective correction found.",
+    "No existing Russian localization consulted. Target unchanged."
+  ],
+  "runtimeLayout": "not established by this read",
+  "coverageMeaning": "26 actual source-target reads; not whole-corpus acceptance"
+}

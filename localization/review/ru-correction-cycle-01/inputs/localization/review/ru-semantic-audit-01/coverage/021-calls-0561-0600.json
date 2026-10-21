@@ -1,0 +1,94 @@
+{
+  "kind": "actual-source-target-semantic-read-receipt",
+  "reviewer": "assigned assistant; original author; not independent",
+  "auditManifestSha256": "5fbf56045003a449c1781ef51b34a369d580f8b8ffb24583a32c37ec8c0ec978",
+  "batch": "localization/ru/batches/021-calls-0561-0600.jsonl",
+  "batchSha256": "c8c739e511021a9c897c7f09b680586c0ae29c6386d23fd36bd042d1b53daa10",
+  "range": [
+    0,
+    48
+  ],
+  "reviewedFields": [
+    "complete English source",
+    "complete Russian target"
+  ],
+  "reviewedUids": [
+    "TextDatabase/02786",
+    "TextDatabase/02787",
+    "TextDatabase/02788",
+    "TextDatabase/02789",
+    "TextDatabase/02790",
+    "TextDatabase/02792",
+    "TextDatabase/02794",
+    "TextDatabase/02795",
+    "TextDatabase/02796",
+    "TextDatabase/02798",
+    "TextDatabase/02799",
+    "TextDatabase/02800",
+    "TextDatabase/02802",
+    "TextDatabase/02804",
+    "TextDatabase/02806",
+    "TextDatabase/02808",
+    "TextDatabase/02809",
+    "TextDatabase/02810",
+    "TextDatabase/02812",
+    "TextDatabase/02813",
+    "TextDatabase/02814",
+    "TextDatabase/02816",
+    "TextDatabase/02818",
+    "TextDatabase/02820",
+    "TextDatabase/02822",
+    "TextDatabase/02823",
+    "TextDatabase/02824",
+    "TextDatabase/02826",
+    "TextDatabase/02827",
+    "TextDatabase/02828",
+    "TextDatabase/02830",
+    "TextDatabase/02832",
+    "TextDatabase/02834",
+    "TextDatabase/02836",
+    "TextDatabase/02838",
+    "TextDatabase/02840",
+    "TextDatabase/02841",
+    "TextDatabase/02842",
+    "TextDatabase/02844",
+    "TextDatabase/02846",
+    "TextDatabase/02848",
+    "TextDatabase/02850",
+    "TextDatabase/02852",
+    "TextDatabase/02854",
+    "TextDatabase/02856",
+    "TextDatabase/02858",
+    "TextDatabase/02860",
+    "TextDatabase/02862",
+    "TextDatabase/02864"
+  ],
+  "fieldsRead": 49,
+  "findings": [
+    {
+      "id": "CRIME0588_REPORT",
+      "type": "completed-versus-intended-action",
+      "reason": "Went to file for divorce while preparing the necessary paperwork does not establish that the filing is already complete.",
+      "proposedReplacements": [
+        {
+          "before": "Мистер Ширер подал на развод",
+          "after": "Мистер Ширер отправился оформлять развод"
+        }
+      ],
+      "uid": "TextDatabase/02841",
+      "observedTarget": "Мистер Ширер подал на развод и весь день готовил необходимые документы с адвокатами.",
+      "proposedTarget": "Мистер Ширер отправился оформлять развод и весь день готовил необходимые документы с адвокатами.",
+      "status": "queued; apply after complete audit findings collected"
+    }
+  ],
+  "reviewNotes": [
+    "All 49 complete English/Russian pairs read in three bounded views without truncation.",
+    "Read paired false alarms: borscht, Scotsman, military funeral, escaped veterinary cat, opera singing, firecrackers, birthday entertainers, car repair and divorce paperwork.",
+    "Female cashier in CRIME0564 and secretary in CRIME0573 are explicitly supported by source pronouns. Generic Russian occupation nouns do not themselves establish biological sex.",
+    "Checked sixth floor and safety net/no injury, five racing cars, four-hour disappearance, half-dozen tourists, 500 dollars/one week insomnia, more than one week missed school, five armed guards, twenty minutes rooftop gunfire and fifty protesters.",
+    "Preserved source explicit pistol in CRIME0594, possible armed suspects, attributed extortion, and prior actual injuries in CRIME0600.",
+    "No existing Russian localization consulted; target unchanged."
+  ],
+  "runtimeLayout": "not established by this read",
+  "coverageMeaning": "49 actual source-target reads; not whole-corpus acceptance"
+}

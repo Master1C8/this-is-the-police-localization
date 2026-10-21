@@ -1,0 +1,168 @@
+{
+  "target": "body:GangInterrogationDatabase::GetGangInterrogation",
+  "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "matches": [
+    {
+      "type": "GangInterrogationDatabase",
+      "method": "System.Collections.Generic.List\u00601\u003CGangInterrogationData\u003E GangInterrogationDatabase::GetGangInterrogation(System.String)",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "newobj",
+          "operand": "System.Void System.Collections.Generic.List\u00601\u003CGangInterrogationData\u003E::.ctor()"
+        },
+        {
+          "offset": 5,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 6,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 7,
+          "op": "ldfld",
+          "operand": "TData[] BaseDatabase\u00602\u003CGangInterrogationDatabase,GangInterrogationData\u003E::Items"
+        },
+        {
+          "offset": 12,
+          "op": "stloc.2",
+          "operand": null
+        },
+        {
+          "offset": 13,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 14,
+          "op": "stloc.3",
+          "operand": null
+        },
+        {
+          "offset": 15,
+          "op": "br",
+          "operand": "IL_0034: ldloc.3"
+        },
+        {
+          "offset": 20,
+          "op": "ldloc.2",
+          "operand": null
+        },
+        {
+          "offset": 21,
+          "op": "ldloc.3",
+          "operand": null
+        },
+        {
+          "offset": 22,
+          "op": "ldelem.ref",
+          "operand": null
+        },
+        {
+          "offset": 23,
+          "op": "stloc.1",
+          "operand": null
+        },
+        {
+          "offset": 24,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 25,
+          "op": "ldfld",
+          "operand": "System.String GangInterrogationData::GangId"
+        },
+        {
+          "offset": 30,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 31,
+          "op": "call",
+          "operand": "System.Boolean System.String::op_Equality(System.String,System.String)"
+        },
+        {
+          "offset": 36,
+          "op": "brfalse",
+          "operand": "IL_0030: ldloc.3"
+        },
+        {
+          "offset": 41,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 42,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 43,
+          "op": "callvirt",
+          "operand": "System.Void System.Collections.Generic.List\u00601\u003CGangInterrogationData\u003E::Add(!0)"
+        },
+        {
+          "offset": 48,
+          "op": "ldloc.3",
+          "operand": null
+        },
+        {
+          "offset": 49,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 50,
+          "op": "add",
+          "operand": null
+        },
+        {
+          "offset": 51,
+          "op": "stloc.3",
+          "operand": null
+        },
+        {
+          "offset": 52,
+          "op": "ldloc.3",
+          "operand": null
+        },
+        {
+          "offset": 53,
+          "op": "ldloc.2",
+          "operand": null
+        },
+        {
+          "offset": 54,
+          "op": "ldlen",
+          "operand": null
+        },
+        {
+          "offset": 55,
+          "op": "conv.i4",
+          "operand": null
+        },
+        {
+          "offset": 56,
+          "op": "blt",
+          "operand": "IL_0014: ldloc.2"
+        },
+        {
+          "offset": 61,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 62,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    }
+  ]
+}

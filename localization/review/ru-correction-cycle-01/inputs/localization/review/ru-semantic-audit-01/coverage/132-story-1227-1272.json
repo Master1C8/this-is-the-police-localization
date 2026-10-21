@@ -1,0 +1,55 @@
+{
+  "kind": "actual-source-target-semantic-read-receipt",
+  "reviewer": "assigned assistant; original author; not independent",
+  "auditManifestSha256": "5fbf56045003a449c1781ef51b34a369d580f8b8ffb24583a32c37ec8c0ec978",
+  "batch": "localization/ru/batches/132-story-1227-1272.jsonl",
+  "batchSha256": "be999427010548a431f4620e2b240d5d10dbb01132ce85df752058a6ddaaf355",
+  "range": [
+    0,
+    28
+  ],
+  "reviewedFields": [
+    "complete English source",
+    "complete Russian target"
+  ],
+  "reviewedUids": [
+    "TextDatabase/09334",
+    "TextDatabase/09336",
+    "TextDatabase/09338",
+    "TextDatabase/09340",
+    "TextDatabase/09342",
+    "TextDatabase/09345",
+    "TextDatabase/09348",
+    "TextDatabase/09349",
+    "TextDatabase/09350",
+    "TextDatabase/09353",
+    "TextDatabase/09354",
+    "TextDatabase/09355",
+    "TextDatabase/09356",
+    "TextDatabase/09357",
+    "TextDatabase/09358",
+    "TextDatabase/09359",
+    "TextDatabase/09360",
+    "TextDatabase/09361",
+    "TextDatabase/09362",
+    "TextDatabase/09364",
+    "TextDatabase/09365",
+    "TextDatabase/09366",
+    "TextDatabase/09369",
+    "TextDatabase/09371",
+    "TextDatabase/09373",
+    "TextDatabase/09374",
+    "TextDatabase/09375",
+    "TextDatabase/09377",
+    "TextDatabase/09379"
+  ],
+  "fieldsRead": 29,
+  "findings": [],
+  "reviewNotes": [
+    "All29 complete pairs read in two untruncated views. Nighttime Fry encounter, wife full name, rich partner buying investigator silence, Emma exoneration, refused information and beer/shoes/socks punishment retained.",
+    "Generic firearm not narrowed. Fry says he could have stayed away and came voluntarily; Jack threatens shooting without actually firing. No false death or physical assault inserted. No correction found.",
+    "No existing Russian localization consulted. Target unchanged."
+  ],
+  "runtimeLayout": "not established by this read",
+  "coverageMeaning": "29 actual source-target reads; not whole-corpus acceptance"
+}

@@ -1,0 +1,1776 @@
+{
+  "kind": "all-registered-author-adaptation-contracts-prepared-not-accepted",
+  "candidateSha256": "89e241de7730a07c642727e21abe4065d180dbf4b409249eb93918aeb9736919",
+  "registrySha256": "1e0e71969e8dda3fa0111ae60e43fad872347a78ad0e38d9416e2d9337ff1c76",
+  "preparedGroups": 439,
+  "requiredGroups": 439,
+  "unpreparedGroups": 0,
+  "contractFiles": {
+    "localization/review/ru-special-contracts-01/text-quest-contracts-02.json": "ae7cc247fcd1bd186df1d1c14a4e6b24100e4f759605cedfb126adfc74d99fbe",
+    "localization/review/ru-special-contracts-01/initial-contracts-rebound-01.json": "d3b1e5fdd43d2cb06fa36965a8b4165adf78c48e68f4ac7981ce097c8c12d1aa",
+    "localization/review/ru-special-contracts-02/remaining-contracts-01.json": "922aabdcbc4eea5fbc25a450627cc3515dc7283aa19998585191d7a022220515"
+  },
+  "caseBindings": [
+    {
+      "caseId": "text-quest/QUEST5001_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5001_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5002_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5002_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5002_3",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5003_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5004_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5004_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5005_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5005_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5006_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5006_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5007_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5008_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5008_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5008_3",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5009_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5009_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5010_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5010_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5010_3",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5011_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5011_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5012_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5012_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5013_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5014_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5015_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5016_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5017_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5017_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5018_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5019_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5020_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5021_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5022_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5023_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5024_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5024_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5024_3",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5025_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5025_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5026_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5026_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5027_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5027_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5028_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5028_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5029_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5030_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5030_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5031_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5031_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5032_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5032_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5033_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5033_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5034_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5035_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5036_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5037_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5038_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5039_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5039_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5040_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5040_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5041_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5042_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5043_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5043_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5044_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5045_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5046_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5046_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5047_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5047_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5048_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5048_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5049_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5049_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5050_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5051_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5051_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5052_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5052_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5053_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5054_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5055_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5056_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5056_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5057_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5057_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5058_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5059_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5059_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5060_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5060_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5061_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5061_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5063_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5063_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5064_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5064_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5065_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5067_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5067_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5068_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5068_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5070_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5070_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5071_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5072_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5072_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5073_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5074_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5075_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5075_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5076_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5077_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5077_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5078_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5078_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5079_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5079_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5079_3",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5080_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5081_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5082_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5083_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5084_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5085_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5086_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5086_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5087_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5089_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5089_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5090_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5091_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5091_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5091_3",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5092_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5092_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5095_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5095_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5096_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5096_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5096_3",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5097_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5097_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5098_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5098_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5099_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5099_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5100_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5100_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5101_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5101_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5101_3",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5102_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5103_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5104_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5104_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5105_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5105_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5106_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5107_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5107_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5108_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5109_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5110_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5110_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5111_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5111_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5112_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5112_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5113_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5113_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5114_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5115_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5116_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5117_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5117_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5118_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5119_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5120_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5121_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5122_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5122_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5123_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5124_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5124_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5125_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5126_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5126_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5127_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5127_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5127_3",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5128_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5129_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5129_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5131_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5132_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5133_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5133_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5134_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5134_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5135_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5135_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5137_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5138_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5139_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5140_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5140_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5141_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5141_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5142_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5143_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5144_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5144_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5145_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5145_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5146_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5146_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5147_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5147_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5147_3",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5148_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5148_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5149_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5150_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5151_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5151_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5151_3",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5152_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5153_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5153_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5153_3",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5154_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5155_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5155_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5156_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5157_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5158_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5159_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5159_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5160_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5160_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5161_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5161_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5162_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5162_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5163_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5164_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5165_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5165_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5166_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5167_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5168_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5169_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5170_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5170_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5171_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5172_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5173_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5173_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5174_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5175_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5176_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5176_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5177_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5178_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5178_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5179_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5179_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5179_3",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5180_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5180_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5181_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5181_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5182_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5182_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5183_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5185_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5186_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5186_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5187_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5188_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5189_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5189_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5190_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5190_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5191_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5191_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5191_3",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5192_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5193_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5193_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5194_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5195_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5195_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5196_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5196_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5198_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5199_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5199_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5200_1",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "text-quest/QUEST5200_2",
+      "contractFile": "localization/review/ru-special-contracts-01/text-quest-contracts-02.json"
+    },
+    {
+      "caseId": "investigation/INVEST0001",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0002",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0003",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0004",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0005",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0006",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0007",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0008",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0009",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0010",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0011",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0012",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0013",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0014",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0015",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0016",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0017",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0018",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0019",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0020",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0021",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0022",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0023",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0024",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0025",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0026",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0027",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0028",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0029",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0030",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0031",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0032",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0033",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0034",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0035",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0036",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0037",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0038",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0039",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0040",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0041",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0042",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0043",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0044",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0046",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0047",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0048",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0049",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0050",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0051",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0052",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0053",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0054",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0055",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0056",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0057",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0058",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0059",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0060",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0061",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0062",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "investigation/INVEST0063",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "interrogation/INTERQ0001",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "interrogation/INTERQ0002",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "interrogation/INTERQ0003",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "interrogation/INTERQ0004",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "interrogation/INTERQ0005",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "interrogation/INTERQ0006",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "interrogation/INTERQ0007",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "interrogation/INTERQ0008",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "interrogation/INTERQ0009",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "interrogation/INTERQ0010",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "interrogation/INTERQ0011",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "interrogation/INTERQ0012",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "interrogation/INTERQ0013",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "interrogation/INTERQ0014",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "interrogation/INTERQ0015",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "interrogation/INTERQ0016",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "interrogation/INTERQ0017",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "interrogation/INTERQ0018",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "interrogation/INTERQ0019",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "interrogation/INTERQ0020",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "interrogation/INTERQ0021",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "interrogation/INTERQ0022",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "interrogation/INTERQ0023",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "interrogation/INTERQ0024",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "interrogation/INTERQ0025",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "interrogation/INTERQ0026",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "interrogation/INTERQ0027",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "interrogation/INTERQ0028",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "interrogation/INTERQ0029",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "interrogation/INTERQ0030",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "interrogation/INTERQ0031",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "interrogation/INTERQ0032",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "interrogation/INTERQ0033",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "interrogation/INTERQ0034",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "interrogation/INTERQ0035",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "interrogation/INTERQ0036",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "interrogation/INTERQ0037",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "interrogation/INTERQ0038",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "interrogation/INTERQ0039",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "interrogation/INTERQ0040",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "interrogation/INTERQ0041",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "interrogation/INTERQ0042",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "interrogation/INTERQ0043",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "interrogation/INTERQ0044",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "interrogation/INTERQ0045",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "interrogation/INTERQ0046",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "interrogation/INTERQ0047",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "interrogation/INTERQ0048",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "interrogation/INTERQ0049",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "interrogation/INTERQ0050",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "interrogation/INTERQ0051",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "interrogation/INTERQ0052",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "psycho-test/PSYCHO0001",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "psycho-test/PSYCHO0002",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "psycho-test/PSYCHO0003",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "psycho-test/PSYCHO0004",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "psycho-test/PSYCHO0005",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "psycho-test/PSYCHO0006",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "psycho-test/PSYCHO0007",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "psycho-test/PSYCHO0008",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "psycho-test/PSYCHO0009",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "psycho-test/PSYCHO0010",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "serial-killer/MURDER1",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "serial-killer/MURDER2",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "serial-killer/MURDER3",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "serial-killer/MURDER4",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "serial-killer/MURDER5",
+      "contractFile": "localization/review/ru-special-contracts-02/remaining-contracts-01.json"
+    },
+    {
+      "caseId": "wordplay/copcake",
+      "contractFile": "localization/review/ru-special-contracts-01/initial-contracts-rebound-01.json"
+    },
+    {
+      "caseId": "language/forged-note",
+      "contractFile": "localization/review/ru-special-contracts-01/initial-contracts-rebound-01.json"
+    },
+    {
+      "caseId": "assembly/random-officers",
+      "contractFile": "localization/review/ru-special-contracts-01/initial-contracts-rebound-01.json"
+    }
+  ],
+  "sourceProfiles": "Three original zero-frame profiles explicitly retained; no ordered-frame tests invented for them.",
+  "semantic": "Pinned full read and adjudicated changes reconciled. Source-consumer policies and source solutions prepared; this index credits no new semantic reading.",
+  "independentReview": "unavailable; pending1692row dependency closure review",
+  "runtime": "Representative actual outcomes, picture/puzzle coherence, handwriting and current unhooked package remain pending.",
+  "sourceGate": "Registry preparation coverage complete. This does not independently close all source-discovery buckets, character-reference findings or native runtime requirements."
+}

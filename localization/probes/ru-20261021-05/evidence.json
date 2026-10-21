@@ -1,0 +1,156 @@
+{
+  "status": "bounded-picker-pixel-and-subtitle-runtime-passed-full-probe-gate-open",
+  "sourceSha256": "79e8b1fb2158655ed4f221629e3c41c87d1a821ed842d98d470cada0449e7c9c",
+  "patchedSha256": "f2b6a42723ae6a2d757e78c3081f65642a475f3fc255ad4f9b4bd569de83f22a",
+  "objectsCompared": 55732,
+  "changedObjectIds": [
+    39290
+  ],
+  "noopContainerAllObjectsExact": true,
+  "allEightOriginalLanguageSlotsExact": true,
+  "appendedSlot": 8,
+  "runtimeLocale": "RussianVNRevival",
+  "syntheticProbeRows": 10235,
+  "adapter": {
+    "status": "static-adapter-passed-runtime-pending",
+    "runtimeLocale": "RussianVNRevival",
+    "runtimeValue": 1000,
+    "publishingLocale": "ru",
+    "displayName": "Русский (VN Revival)",
+    "originalLanguagesPreserved": true,
+    "enumXmlRoundtrip": true,
+    "methodsCompared": 12986,
+    "disposableQABridge": true,
+    "qaBridgeSha256": "aa417a2948a4be82eb02307315aa6156e4294fd2d76f51badb93154861aa0c6d",
+    "changedMethods": [
+      "System.Boolean InvestigationDatabase::CheckForLanguageExclusivity(InvestigationData)",
+      "System.Void InputManager::Update()",
+      "System.Void TextDatabase::ChangeCulture(UnityEngine.SystemLanguage)"
+    ],
+    "files": [
+      {
+        "path": "UnityEngine.dll",
+        "sourceSha256": "5f3c9fdb48d95220acb924bc129eb56b4cff16757d1dcd68fdb8503af7eca51e",
+        "outputSha256": "4073c9dc0953fc16af914b975040f7343f33f6a2ff1835beabce886466b10364"
+      },
+      {
+        "path": "Assembly-CSharp.dll",
+        "sourceSha256": "cea2625276f2503b77c0b2d620f284288c3dce6d54726f8b38c184c3a81171b6",
+        "outputSha256": "c0deca60ea09fc552963c03b462cb94c9b573be681f289a667d078c6deb6bd2f"
+      }
+    ]
+  },
+  "officialRussianWordingConsulted": false,
+  "samples": {
+    "LocalizedLanguageName": "Русский (VN Revival)",
+    "NewGame": "ЁЖИК — «ЩУКА»",
+    "Continue": "ЙЦУКЕН 0123456789",
+    "Options": "ёЁ йЙ ъЪ ыЫ ьЬ",
+    "Exit": "ЖЩЦЧШ ЭЮЯ",
+    "SCENE1666_TEXT": "Проверка кириллицы: Ёжик, йод, подъезд, съёмка. «Щука» — 0123456789. Перенос длинной строки и пробелы.",
+    "SCENE1667_TEXT": "Следующая реплика: ЖЩЦЧШ, ёЁ, йЙ, ъЪ, ыЫ, ьЬ. Проверка смены субтитров."
+  },
+  "app": "/Users/antonkrutov/Desktop/This is police/localization/probes/ru-20261021-05/Police RU Probe.app",
+  "profile": "/Users/antonkrutov/Library/Application Support/VNRevivalQA/PoliceRUProbe20261021V5",
+  "profilePrepared": true,
+  "originalInstallationModified": false,
+  "screenshots": [
+    {
+      "path": "raw/dr-boyd-pixel.png",
+      "sha256": "5727f1b61e539f75e0f89fe12652eb1e0c96696e7ccf1dd8123a33d1689c82ff",
+      "acceptance": "Bounded actual-menu Cyrillic evidence, not complete font coverage"
+    },
+    {
+      "path": "raw/dr-boyd-after-return.png",
+      "sha256": "612c46ec463eebb990e301a30ba981590f2230bfa735188d6adffb371a8680cd",
+      "acceptance": "No menu transition observed; Return did not prove progression"
+    },
+    {
+      "path": "raw/wild-corruptionist-pixel.png",
+      "sha256": "651c4b30d23a9a6a354da644ba39da7f83a78f35ff3422147285e96d36af96db",
+      "acceptance": "Bounded actual-menu Cyrillic evidence; cursor overlaps sample"
+    },
+    {
+      "path": "raw/intro-restart-subtitle-01.png",
+      "sha256": "5263adb155bde3e06914511881b2184758678b959961dcb0cd19ea5533457d85",
+      "acceptance": "SCENE1667_TEXT in first restart, no fallback applied"
+    },
+    {
+      "path": "raw/intro-early-fallback-01.png",
+      "sha256": "fe416f32fd6ff4ee299f197d39884d87f34c06aa25cef07d287b7e75df5ed9d0",
+      "acceptance": "SCENE1666_TEXT with fallback, complete two-line sample and visible em dash"
+    },
+    {
+      "path": "raw/intro-early-fallback-02.png",
+      "sha256": "babb42fd10f82f9813058f511f61b1350d8dac2103210113850ca43e7c3333f0",
+      "acceptance": "Later original English SINTRO caption, confirms continued timed progression; not second synthetic caption"
+    }
+  ],
+  "builderSha256": "0bed1b1d1a6a996771ef0a8b07d7ee98c4a12ebc94600ea2c52ce70a2f363f7d",
+  "localeConfigSha256": "56075db1041e2d3c23f47fa714d30bec3bc8889f355c173011aab7c496da0d5b",
+  "fontProbeIndexSha256": "fb2a305afa671b6ba5d209a4684931598ed10d66f140af770187fcc790fd30b6",
+  "pixelProbeIndexSha256": "1cd82adf72fbe34f781cb0b096bf77580e5169bf5269012149bfe74cf7fbbac0",
+  "nextAction": "Finish remaining source/UI families, code-generated visible literals and LCD font requirement; verify interactive body/choice path and release font resources before mass translation.",
+  "pid": 66391,
+  "qaBridgeEnvironmentPath": "/Users/antonkrutov/Desktop/This is police/localization/probes/ru-20261021-05",
+  "nativePicker": {
+    "itemCount": 9,
+    "englishBoundary": "passed via native OptionsList callbacks",
+    "customBoundary": "passed via native OptionsList callbacks",
+    "savedLanguage": "RussianVNRevival",
+    "settingsSha256": "c8c9a5da81dee60dad55942969672d3a6c7ab4df660732c398b980a34cbf3d93",
+    "restartPersistence": "passed: actual game log loaded RussianVNRevival on both restarts, profile Settings.xml untouched by launcher and byte-identical after run",
+    "pointerInput": "not-tested; guarded native callback invocation",
+    "settingsAfterRestartsSha256": "c8c9a5da81dee60dad55942969672d3a6c7ab4df660732c398b980a34cbf3d93"
+  },
+  "pixelRuntime": {
+    "DrBoyd": "Synthetic ЁЖИК ЙОДЪ visible on native menu with new Cyrillic fallback; remaining gameplay fields not yet observed.",
+    "WildCorruptionist": "Synthetic ЁЖИКЪ visible in actual native menu with new Cyrillic fallback; cursor overlaps center, so complete glyph strip acceptance remains pending.",
+    "fontInputs": "font-probe/pixel-index.json",
+    "scope": "Synthetic renderer samples, not final game translation; original artwork unchanged."
+  },
+  "rejectedEvidence": [
+    {
+      "path": "raw/cyrillic-subtitles-initial.png",
+      "reason": "Shows main menu, not the requested subtitle scene; cannot prove subtitles or progression."
+    }
+  ],
+  "restartAttempts": [
+    {
+      "previousPid": 65926,
+      "previousExitVerified": true,
+      "pid": 66265,
+      "settingsBeforeSha256": "c8c9a5da81dee60dad55942969672d3a6c7ab4df660732c398b980a34cbf3d93",
+      "settingsRewrittenByLauncher": false,
+      "startedAtUnix": 1792527700.8009322
+    },
+    {
+      "previousPid": 66265,
+      "previousExitVerified": true,
+      "pid": 66391,
+      "settingsBeforeSha256": "c8c9a5da81dee60dad55942969672d3a6c7ab4df660732c398b980a34cbf3d93",
+      "settingsRewrittenByLauncher": false,
+      "startedAtUnix": 1792527873.5572312,
+      "hypothesis": "Apply fallback immediately after case-correct settings marker, before first timed subtitle; previous watcher used wrong case."
+    }
+  ],
+  "subtitleRuntime": {
+    "scene": "Startup / SINTRO",
+    "syntheticIds": [
+      "SCENE1666_TEXT",
+      "SCENE1667_TEXT"
+    ],
+    "firstRun": "First paragraph and next Cyrillic caption observed; U+2014 absent before fallback. Only second caption saved.",
+    "earlyFallbackRun": "SCENE1666_TEXT visibly wraps into two complete lines with Ё/й/ъ/ё, quotes, U+2014 and digits. Subsequent screenshot shows later normal English subtitle: timed progression continued.",
+    "progressionBoundary": "Actual audio-driven SubtitlePlayer and StoryTextField progression; interactive dialogue/choice advancement remains untested.",
+    "result": "bounded-subtitle-rendering-and-timed-progression-passed",
+    "releaseFontIntegration": "pending; temporary QA bridge must not ship"
+  },
+  "processStoppedVerified": true,
+  "profileSaveXmlExists": false,
+  "originalInstallationRecheck": {
+    "files": 90,
+    "allExact": true,
+    "manifestSha256": "02ae184d560cc3ce0ca93c2efb2ad1d85f6880ab9f4e17d231b76f3bd3c3d545"
+  }
+}

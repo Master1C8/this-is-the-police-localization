@@ -1,0 +1,200 @@
+{
+  "finding": "RU-IDR01-001",
+  "scope": "bounded selector candidates for coordinator repair-closure work; not new semantic coverage or complete affected-set claim",
+  "nativeChurchDatabaseIds": [
+    "CHURCH0001",
+    "CHURCH0002",
+    "CHURCH0003",
+    "CHURCH0004",
+    "CHURCH0005",
+    "CHURCH0006",
+    "CHURCH0007"
+  ],
+  "directMissionTexts": [
+    {
+      "uid": "TextDatabase/09929",
+      "id": "CHURCH0001_TEXT",
+      "alreadyInClosureActuallyRead": false
+    },
+    {
+      "uid": "TextDatabase/09930",
+      "id": "CHURCH0002_TEXT",
+      "alreadyInClosureActuallyRead": false
+    },
+    {
+      "uid": "TextDatabase/09931",
+      "id": "CHURCH0003_TEXT",
+      "alreadyInClosureActuallyRead": false
+    },
+    {
+      "uid": "TextDatabase/09932",
+      "id": "CHURCH0004_TEXT",
+      "alreadyInClosureActuallyRead": true
+    },
+    {
+      "uid": "TextDatabase/09933",
+      "id": "CHURCH0005_TEXT",
+      "alreadyInClosureActuallyRead": false
+    },
+    {
+      "uid": "TextDatabase/09934",
+      "id": "CHURCH0006_TEXT",
+      "alreadyInClosureActuallyRead": false
+    },
+    {
+      "uid": "TextDatabase/09935",
+      "id": "CHURCH0007_TEXT",
+      "alreadyInClosureActuallyRead": false
+    }
+  ],
+  "fixedCallerKeys": [
+    {
+      "uid": "TextDatabase/00937",
+      "id": "Proceed",
+      "alreadyInClosureActuallyRead": true
+    },
+    {
+      "uid": "TextDatabase/01323",
+      "id": "ChurchBishopName",
+      "alreadyInClosureActuallyRead": false
+    },
+    {
+      "uid": "TextDatabase/01324",
+      "id": "ChurchStartMessageTitle",
+      "alreadyInClosureActuallyRead": false
+    },
+    {
+      "uid": "TextDatabase/01325",
+      "id": "ChurchStartMessageText",
+      "alreadyInClosureActuallyRead": false
+    },
+    {
+      "uid": "TextDatabase/01326",
+      "id": "ChurchMissionTitle",
+      "alreadyInClosureActuallyRead": false
+    },
+    {
+      "uid": "TextDatabase/01327",
+      "id": "ChurchMissionMoneyMessage",
+      "alreadyInClosureActuallyRead": false
+    }
+  ],
+  "serviceFamilyKeys": [
+    {
+      "uid": "TextDatabase/01329",
+      "id": "ChurchServiceBlessTitle",
+      "alreadyInClosureActuallyRead": false
+    },
+    {
+      "uid": "TextDatabase/01330",
+      "id": "ChurchServiceBlessDescription",
+      "alreadyInClosureActuallyRead": false
+    },
+    {
+      "uid": "TextDatabase/01331",
+      "id": "ChurchServiceBlessBuyMessage",
+      "alreadyInClosureActuallyRead": false
+    },
+    {
+      "uid": "TextDatabase/01332",
+      "id": "ChurchServiceForgiveSinsTitle",
+      "alreadyInClosureActuallyRead": false
+    },
+    {
+      "uid": "TextDatabase/01333",
+      "id": "ChurchServiceForgiveSinsDescription",
+      "alreadyInClosureActuallyRead": false
+    },
+    {
+      "uid": "TextDatabase/01334",
+      "id": "ChurchServiceForgiveSinsBuyMessage",
+      "alreadyInClosureActuallyRead": false
+    },
+    {
+      "uid": "TextDatabase/01335",
+      "id": "ChurchServiceBurialTitle",
+      "alreadyInClosureActuallyRead": false
+    },
+    {
+      "uid": "TextDatabase/01336",
+      "id": "ChurchServiceBurialDescription",
+      "alreadyInClosureActuallyRead": false
+    },
+    {
+      "uid": "TextDatabase/01337",
+      "id": "ChurchServiceBurialBuyMessage",
+      "alreadyInClosureActuallyRead": false
+    },
+    {
+      "uid": "TextDatabase/01338",
+      "id": "ChurchServiceBurialInAbsentiaTitle",
+      "alreadyInClosureActuallyRead": false
+    },
+    {
+      "uid": "TextDatabase/01339",
+      "id": "ChurchServiceBurialInAbsentiaDescription",
+      "alreadyInClosureActuallyRead": false
+    },
+    {
+      "uid": "TextDatabase/01340",
+      "id": "ChurchServiceBurialInAbsentiaBuyMessage",
+      "alreadyInClosureActuallyRead": false
+    },
+    {
+      "uid": "TextDatabase/01341",
+      "id": "ChurchServicePrayTitle",
+      "alreadyInClosureActuallyRead": false
+    },
+    {
+      "uid": "TextDatabase/01342",
+      "id": "ChurchServicePrayDescription",
+      "alreadyInClosureActuallyRead": false
+    },
+    {
+      "uid": "TextDatabase/01343",
+      "id": "ChurchServicePrayBuyMessage",
+      "alreadyInClosureActuallyRead": false
+    },
+    {
+      "uid": "TextDatabase/01344",
+      "id": "ChurchServiceTouchRelicTitle",
+      "alreadyInClosureActuallyRead": true
+    },
+    {
+      "uid": "TextDatabase/01345",
+      "id": "ChurchServiceTouchRelicDescription",
+      "alreadyInClosureActuallyRead": true
+    },
+    {
+      "uid": "TextDatabase/01346",
+      "id": "ChurchServiceTouchRelicBuyMessage",
+      "alreadyInClosureActuallyRead": false
+    },
+    {
+      "uid": "TextDatabase/01347",
+      "id": "ChurchServiceHomilyTitle",
+      "alreadyInClosureActuallyRead": false
+    },
+    {
+      "uid": "TextDatabase/01348",
+      "id": "ChurchServiceHomilyDescription",
+      "alreadyInClosureActuallyRead": false
+    },
+    {
+      "uid": "TextDatabase/01349",
+      "id": "ChurchServiceHomilyBuyMessage",
+      "alreadyInClosureActuallyRead": false
+    }
+  ],
+  "actuallyAssessedClosureBishopRows": [
+    "TextDatabase/01344",
+    "TextDatabase/01345",
+    "TextDatabase/09932"
+  ],
+  "consumerEvidence": {
+    "localization/review/ui-code/ChurchMission.cs": "Description uses Id+_TEXT. Trigger start message, ordinary backlog sender and money message bind ChurchBishopName.",
+    "localization/review/ui-code/ChurchServicesExtensions.cs": "ChurchService+enum+Title/Description/BuyMessage are separate service display ranges; service text can mention Bishop.",
+    "localization/assets/context/ChurchDatabase.json": "Seven native CHURCH0001..0007 records supply direct mission description IDs."
+  },
+  "exclusions": "Gang0004 The Church is a distinct gang; it is not automatically this Bishop speaker. Other story/allusion dependencies require coordinator topology reconciliation; no complete affected set inferred from literal prefix."
+}

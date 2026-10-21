@@ -1,0 +1,40 @@
+{
+  "name": "NothingYouCouldDo SDF",
+  "atlas": "resources.assets-38776.png",
+  "glyphs": [
+    {
+      "id": 8212,
+      "x": 11.0,
+      "y": 11.0,
+      "width": 23.5625,
+      "height": 2.125,
+      "xOffset": 0.6875,
+      "yOffset": 7.9375,
+      "xAdvance": 25.4375,
+      "scale": 1.0
+    },
+    {
+      "id": 8222,
+      "x": 57.0,
+      "y": 11.0,
+      "width": 4.875,
+      "height": 6.5,
+      "xOffset": 1.6875,
+      "yOffset": 4.9375,
+      "xAdvance": 8.4375,
+      "scale": 1.0
+    },
+    {
+      "id": 8470,
+      "x": 84.0,
+      "y": 11.0,
+      "width": 33.0,
+      "height": 24.0,
+      "xOffset": 0.0,
+      "yOffset": 24.0,
+      "xAdvance": 35.0,
+      "scale": 1.0
+    }
+  ],
+  "spread": 8.0
+}

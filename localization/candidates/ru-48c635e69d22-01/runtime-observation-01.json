@@ -1,0 +1,56 @@
+{
+  "kind": "full-main-text-candidate-runtime-observation",
+  "candidateSha256": "48c635e69d223b7bf954c8675303760062d4aebd82d909c95b3130faae983971",
+  "buildEvidenceSha256": "7f371200403ff50ac32736adfb74d68470a42245d87762b6f528278bae07359c",
+  "runtimeLocale": "RussianVNRevival",
+  "actualLanguageCount": 9,
+  "mainMenuReached": true,
+  "fontApplyCommand": "pass",
+  "actuallyLoadedFontClones": 4,
+  "textObjectsRebound": 274,
+  "all12fontFacesRuntimeProven": false,
+  "runtimeLogSha256": "6f74f70ae21192c98ff643bdd202361d476655d961c5b0023d18f19d77ddca00",
+  "screenshots": [
+    {
+      "path": "raw/focused-state.png",
+      "sha256": "78241a1787c3362319a8a7b6e65db8b005d66436c4a6c251930cc84479fc1a9d",
+      "automatedResult": "capture produced file",
+      "visualReview": {
+        "status": "fail",
+        "reason": "macOS lock screen, no game pixels; reject as game evidence"
+      }
+    }
+  ],
+  "visualAcceptance": "not-run; blocked by locked console session",
+  "guardRepair": {
+    "liveState": "locked",
+    "captureGuard": "scripts/visual-qa/session-guard.py",
+    "captureGuardSha256": "bae2e628bfe9aaf45edcba31d8ff71f9314a6695ef226718f270b579b2f9fa3d",
+    "source": "ioreg explicit current-session CGSSessionScreenIsLocked true",
+    "controls": "locked/unlocked/missing flag/ambiguous session parser controls passed; no live unlocked positive control yet",
+    "integration": "Guard placed before focus/input in existing Oculix runner; not a second capture implementation."
+  },
+  "cleanup": {
+    "pid": 5589,
+    "verifiedProcessIdentityBeforeStop": true,
+    "signal": "SIGTERM",
+    "processStoppedVerified": true,
+    "ownerLegacyProfileHashesUnchangedDuringMonitoredInterval": true,
+    "ownerLegacyFilesAllPredateLaunch": true,
+    "prelaunchHashLimit": "Initial snapshot covered only nonexistent nested profile. Actual legacy profile content hashes were first recorded after launch; all observed mtimes predated launch. Post-monitoring hashes and complete file set stayed exact.",
+    "qaCampaignSavePresent": false
+  },
+  "automaticReview": {
+    "action": "snapshot command",
+    "firstDecision": "rejected; suspected writes to owner profile from stale20Oct default Unity log",
+    "evidenceResolution": "21Oct live run uses separate VNRevivalQA profile. Actual owner Settings.xml/Save.xml mtimes precede launch; current own Player.log confirms custom locale. Narrow same snapshot subsequently allowed.",
+    "status": "resolved; no approval question remains"
+  },
+  "pending": [
+    "62UI/code addendum bindings",
+    "actual text/glyph/layout visual review after owner unlocks screen",
+    "scene/choice progression",
+    "independent dependency audit unavailable",
+    "hidden newspaper mechanism and special-scene selector closure"
+  ]
+}

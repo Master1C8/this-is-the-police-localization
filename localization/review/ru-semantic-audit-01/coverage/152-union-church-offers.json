@@ -1,0 +1,53 @@
+{
+  "kind": "actual-source-target-semantic-read-receipt",
+  "reviewer": "assigned assistant; original author; not independent",
+  "auditManifestSha256": "5fbf56045003a449c1781ef51b34a369d580f8b8ffb24583a32c37ec8c0ec978",
+  "batch": "localization/ru/batches/152-union-church-offers.jsonl",
+  "batchSha256": "d1abe090a850ddfb46238375612936f5f889563bd339e106c04bbb841739abb0",
+  "range": [
+    0,
+    10
+  ],
+  "reviewedFields": [
+    "complete English source",
+    "complete Russian target"
+  ],
+  "reviewedUids": [
+    "TextDatabase/09925",
+    "TextDatabase/09926",
+    "TextDatabase/09927",
+    "TextDatabase/09928",
+    "TextDatabase/09929",
+    "TextDatabase/09930",
+    "TextDatabase/09931",
+    "TextDatabase/09932",
+    "TextDatabase/09933",
+    "TextDatabase/09934",
+    "TextDatabase/09935"
+  ],
+  "fieldsRead": 11,
+  "findings": [
+    {
+      "id": "LABOUR0001_TEXT",
+      "type": "unsupported-contact-gender",
+      "reason": "Labor Union contact source reference avi-carlos leaves gender/pronouns unknown; this offer does not establish sex. Reflexive surrender already preserves voluntary action without masculine sam.",
+      "uid": "TextDatabase/09925",
+      "observedTarget": "Мистер Бойд, я пытаюсь уладить небольшую проблему. Мой заместитель Пол Хиггинс откопал бумаги, которые могут повредить моей карьере. Грозится обнародовать их в ближайшие дни. Видимо, ждёт, что я сам сдамся полиции. Разобраться с этим предателем мне нетрудно, но нужно выиграть время. Не могли бы вы прислать к нам в офис отряд полицейских, изобразить обыск, может, даже мой арест? Тогда Хиггинс решит, что вопрос закрыт, и потеряет бдительность. Тут-то я и всажу ему нож в позвоночник. По-моему, вполне справедливо?",
+      "proposedTarget": "Мистер Бойд, я пытаюсь уладить небольшую проблему. Мой заместитель Пол Хиггинс откопал бумаги, которые могут повредить моей карьере. Грозится обнародовать их в ближайшие дни. Видимо, ждёт, что я сдамся полиции. Разобраться с этим предателем мне нетрудно, но нужно выиграть время. Не могли бы вы прислать к нам в офис отряд полицейских, изобразить обыск, может, даже мой арест? Тогда Хиггинс решит, что вопрос закрыт, и потеряет бдительность. Тут-то я и всажу ему нож в позвоночник. По-моему, вполне справедливо?",
+      "proposedReplacements": [
+        {
+          "before": "что я сам сдамся полиции.",
+          "after": "что я сдамся полиции."
+        }
+      ],
+      "status": "queued; not applied"
+    }
+  ],
+  "reviewNotes": [
+    "All11 complete long offers read without truncation. Four LaborUnion and seven Church requests preserve fake arrest/backstab,dead performer,union protection,inspector bribery,drug competition,construction torture,club raid,clinic coercion,rock-band hypocrisy,donation theft and garage reprisal. One unknown-contact gender finding queued.",
+    "Bishop is explicitly man in CHURCH0003 and English male voice case, so matching first-person church agreement supported. Stripper female she,Marcel elderly man,Miho his/he,male prostitutes explicit. Theological/racist/homophobic claims remain source-attributed villain speech.",
+    "No existing Russian localization consulted. Target unchanged."
+  ],
+  "runtimeLayout": "not established by this read",
+  "coverageMeaning": "11 actual source-target reads; not whole-corpus acceptance"
+}

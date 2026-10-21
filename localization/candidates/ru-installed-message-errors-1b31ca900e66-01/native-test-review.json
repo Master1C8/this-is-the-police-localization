@@ -1,0 +1,76 @@
+{
+  "kind": "actual-installed-runtime-message-and-error-ui-review",
+  "candidateSha256": "1b31ca900e66a14fcb8bed6070f1863e869293e189692b649eb9788c8e3c6259",
+  "status": "message-contracts-pass-error-callbacks-pass-error-reuse-visual-followup",
+  "mustNotShip": true,
+  "nativeProcess": 32035,
+  "installedProjection": null,
+  "messageBoundary": {
+    "engine": "actual GenericMessageWindow Show/ProcessMessage/AddCards/Close/OnClose; actual in-memory Backlog.AddMessage",
+    "passed": [
+      "leading/trailing whitespace trimmed after employee tag removal",
+      "one actual employee card initial and reopened; zero in queued plain message",
+      "stored raw message retains employee tag and surrounding whitespace",
+      "first and second native close callbacks in order",
+      "initial custom close caption Continue; queued reentry defaults to Close as shipped",
+      "same stored fields reopened through the exact forwarding used by BacklogMessageItem.ShowMessage"
+    ],
+    "limitation": "Reopen invokes GenericMessageWindow.Show with stored BacklogMessage fields directly; physical backlog item click not exercised. No campaign dispatch or disk storage."
+  },
+  "errorBoundary": {
+    "engine": "actual ScreenFade.ShowFullScreenMessage and FullScreenMessageWindow captions/SelectOption/Hide",
+    "fixtures": [
+      "SaveErrorMessage",
+      "LoadErrorMessage",
+      "LoadErrorMessageCorrupt"
+    ],
+    "bothChoicesPerFixture": true,
+    "limitation": "Storage calls replaced with safe recording callbacks; does not prove actual storage failure/retry I/O. Label strings match real production callers. First save-error visual accepted; reuse captures raced subsequent closing and are not visual acceptance."
+  },
+  "visualRead": {
+    "raw/ru-01-save-error.png": "Accepted: Russian message and both complete button captions, 1440x900.",
+    "raw/ru-02-load-error.png": "Not accepted: left caption absent during asynchronous capture/next-choice sequence; repeat with capture-completion guard.",
+    "raw/ru-03-corrupt-error.png": "Not accepted: both buttons absent during asynchronous capture/next-choice sequence; repeat with capture-completion guard.",
+    "raw/ru-04-message-card.png": "Accepted: complete title, sender, body, actual employee card surname and custom caption.",
+    "raw/ru-05-message-queued.png": "Accepted: complete localized text/default Close, no stale card.",
+    "raw/ru-06-message-reopened.png": "Accepted: full stored text, re-created employee card, default Close."
+  },
+  "captureRegression": {
+    "recipe": "scripts/send-probe-command.py",
+    "change": "Await complete PNG with all chunk CRCs and IEND before allowing next screen mutation. PASS capture request alone is insufficient.",
+    "positiveControl": "Three message captures completed with explicit hash/size receipts before subsequent queue/close commands.",
+    "remaining": "Repeat error reuse visual with corrected capture ordering."
+  },
+  "cleanup": {
+    "allExactPathProcessesStopped": true,
+    "allOwnerProfilesExact": true,
+    "campaignSaveCreated": false
+  },
+  "evidenceSha256": {
+    "cleanup-receipt.json": "cf4e9cca2eaa0b4b65f85e15e8fd59638358329ca8e67f49f11f073ce029d7b9",
+    "qa-command-history.jsonl": "29908033c687384c8c77876e280912193982d79e9fdbe8f3d7901756208346cc",
+    "qa-error-LoadErrorMessage-choice-0.txt": "1f7cd137ab1f8073bb2a0f4c9a86de21c1fe7e07cc09959c127d4305f29ccff5",
+    "qa-error-LoadErrorMessage-choice-1.txt": "233fed9377143efcdf0516c75b2db865bd5cbfc67ef7f91fda5b090252fd3493",
+    "qa-error-LoadErrorMessage-state.txt": "2a34c52a3f7b138201e0281d939fa86e362ccfa84342bc303a38f200e42df4fa",
+    "qa-error-LoadErrorMessageCorrupt-choice-0.txt": "1f7cd137ab1f8073bb2a0f4c9a86de21c1fe7e07cc09959c127d4305f29ccff5",
+    "qa-error-LoadErrorMessageCorrupt-choice-1.txt": "233fed9377143efcdf0516c75b2db865bd5cbfc67ef7f91fda5b090252fd3493",
+    "qa-error-LoadErrorMessageCorrupt-state.txt": "e14ced830caf9624384fb5c9ba853ee54513df04f409bbf42b8c7e6387909451",
+    "qa-error-SaveErrorMessage-choice-0.txt": "1f7cd137ab1f8073bb2a0f4c9a86de21c1fe7e07cc09959c127d4305f29ccff5",
+    "qa-error-SaveErrorMessage-choice-1.txt": "75bb0eab3c59d525fe31690458fc532e4588c65c41d9772b0d52db6fa42a2bb0",
+    "qa-error-SaveErrorMessage-state.txt": "85d5c46690d18948dc2ea5786bb6e06ef21e6587b16c3bce125c0afda37acd77",
+    "qa-message-initial.txt": "1f98bf3b9df124831f2c37fadb0e2a8e882a0b90480ddba56c5d47a476fbd8c1",
+    "qa-message-queued.txt": "f7249904532a213fa10dbc30805d5c5335970ea8f8e04609bbee5fd2d9ca33f3",
+    "qa-message-reopened.txt": "29047d49122c3e45892acd1c288b5c47186f7c7d8f7c3d9c4e0224049e91c189",
+    "qa-result.txt": "6e2a9e59645638ca4c39091fdf225abfa93a3895720bbef115a091b8f8b2b150",
+    "qa-staging.json": "321bcb5f4e8dd6e2761cfe4fada6b56567960ca2d73e8702c4e0a00a04a7ac7d",
+    "qa-state.txt": "432eecc2db9c53f8235d6454cf8ec2c23ecdfbadbfaebfac8a840e4fb29a926b"
+  },
+  "rawSha256": {
+    "ru-01-save-error.png": "cd9de98d4f40322bbb065ffe2d20437f3edc1792fa55843f08a5407bcab89c28",
+    "ru-02-load-error.png": "e10a21b2e8988ca44547551102953355e136d27ae5215ca46f56da9d1cbab174",
+    "ru-03-corrupt-error.png": "558a0f77111c68fbcffc90b0e6b7088734f40c5d8a44dd77fad89bf155236038",
+    "ru-04-message-card.png": "095843f26ff6311cc5f10ff4e197b1d9ac4f539c56850035e2fc49b4f16218e7",
+    "ru-05-message-queued.png": "d118aaec315b30af11f78747ce986a5bda1df380e43f744f49ed7ac81631a017",
+    "ru-06-message-reopened.png": "c528a204785d7a839dc969fe4fc20f4dc31f715cb3fdfcf53f713297524c06a6"
+  }
+}

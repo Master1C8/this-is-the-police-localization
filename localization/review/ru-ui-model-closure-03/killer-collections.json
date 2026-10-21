@@ -1,0 +1,128 @@
+{
+  "target": "body:SerialKillerEvent::.ctor",
+  "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "matches": [
+    {
+      "type": "SerialKillerEvent",
+      "method": "System.Void SerialKillerEvent::.ctor()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "call",
+          "operand": "System.Void System.Object::.ctor()"
+        },
+        {
+          "offset": 6,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 7,
+          "op": "newobj",
+          "operand": "System.Void System.Collections.Generic.List\u00601\u003CSerialKillerMurder\u003E::.ctor()"
+        },
+        {
+          "offset": 12,
+          "op": "call",
+          "operand": "System.Void SerialKillerEvent::set_Murders(System.Collections.Generic.List\u00601\u003CSerialKillerMurder\u003E)"
+        },
+        {
+          "offset": 17,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 18,
+          "op": "ldstr",
+          "operand": "SerialKillerWitnessName"
+        },
+        {
+          "offset": 23,
+          "op": "newobj",
+          "operand": "System.Void LocalizedTextCollection::.ctor(System.String)"
+        },
+        {
+          "offset": 28,
+          "op": "call",
+          "operand": "System.Void SerialKillerEvent::set_ExpertNames(LocalizedTextCollection)"
+        },
+        {
+          "offset": 33,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 34,
+          "op": "ldstr",
+          "operand": "SerialKillerWitnessText"
+        },
+        {
+          "offset": 39,
+          "op": "newobj",
+          "operand": "System.Void LocalizedTextCollection::.ctor(System.String)"
+        },
+        {
+          "offset": 44,
+          "op": "call",
+          "operand": "System.Void SerialKillerEvent::set_ExpertMessages(LocalizedTextCollection)"
+        },
+        {
+          "offset": 49,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 50,
+          "op": "newobj",
+          "operand": "System.Void System.Collections.Generic.List\u00601\u003CSystem.String\u003E::.ctor()"
+        },
+        {
+          "offset": 55,
+          "op": "call",
+          "operand": "System.Void SerialKillerEvent::set_DetectiveIds(System.Collections.Generic.List\u00601\u003CSystem.String\u003E)"
+        },
+        {
+          "offset": 60,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 61,
+          "op": "newobj",
+          "operand": "System.Void System.Collections.Generic.List\u00601\u003CSystem.Int32\u003E::.ctor()"
+        },
+        {
+          "offset": 66,
+          "op": "call",
+          "operand": "System.Void SerialKillerEvent::set_DetectiveXPs(System.Collections.Generic.List\u00601\u003CSystem.Int32\u003E)"
+        },
+        {
+          "offset": 71,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 72,
+          "op": "newobj",
+          "operand": "System.Void System.Collections.Generic.List\u00601\u003CEmployee\u003E::.ctor()"
+        },
+        {
+          "offset": 77,
+          "op": "call",
+          "operand": "System.Void SerialKillerEvent::set_Detectives(System.Collections.Generic.List\u00601\u003CEmployee\u003E)"
+        },
+        {
+          "offset": 82,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    }
+  ]
+}

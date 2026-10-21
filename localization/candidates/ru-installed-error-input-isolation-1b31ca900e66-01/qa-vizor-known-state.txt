@@ -1,0 +1,5 @@
+fixture=known day=63 text=Цепь крепка лишь настолько, насколько крепко её слабейшее звено. font=NothingYouCouldDo SDF VN Revival
+mafiaVisible=True
+CityHal unknown=False up=3 down=0
+Mafia unknown=False up=0 down=3
+PoliceStation unknown=False up=2 down=1

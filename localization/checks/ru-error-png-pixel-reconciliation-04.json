@@ -1,0 +1,91 @@
+{
+  "kind": "original-png-pixel-boundary-reconciliation",
+  "status": "pass-no-missing-error-buttons-in-original-files",
+  "rows": [
+    {
+      "path": "localization/candidates/ru-installed-message-errors-1b31ca900e66-01/raw/ru-01-save-error.png",
+      "sha256": "cd9de98d4f40322bbb065ffe2d20437f3edc1792fa55843f08a5407bcab89c28",
+      "regions": {
+        "retry": {
+          "rgbSha256": "53d59feef90dcc0bd3ff539375c0bc1c6e0466047ee44852f7e2e855a146420e",
+          "brightPixels": 567,
+          "box": [
+            416,
+            655,
+            715,
+            694
+          ]
+        },
+        "continue": {
+          "rgbSha256": "f0fe3fa52c5e3608c7e8b05c3813f5735f181ed043f4fd7e24c156d23c959e98",
+          "brightPixels": 1476,
+          "box": [
+            725,
+            655,
+            1024,
+            694
+          ]
+        }
+      }
+    },
+    {
+      "path": "localization/candidates/ru-installed-vizor-errors-1b31ca900e66-02/raw/ru-03-error-2-choice-0.png",
+      "sha256": "e10a21b2e8988ca44547551102953355e136d27ae5215ca46f56da9d1cbab174",
+      "regions": {
+        "retry": {
+          "rgbSha256": "53d59feef90dcc0bd3ff539375c0bc1c6e0466047ee44852f7e2e855a146420e",
+          "brightPixels": 567,
+          "box": [
+            416,
+            655,
+            715,
+            694
+          ]
+        },
+        "continue": {
+          "rgbSha256": "a149e5aafe93be934bc85ee066e4b974764a3d0d2769c0c1bbd1c0442b618892",
+          "brightPixels": 734,
+          "box": [
+            725,
+            655,
+            1024,
+            694
+          ]
+        }
+      }
+    },
+    {
+      "path": "localization/candidates/ru-installed-error-renderer-isolation-1b31ca900e66-01/raw/ru-01-corrupt-baseline.png",
+      "sha256": "558a0f77111c68fbcffc90b0e6b7088734f40c5d8a44dd77fad89bf155236038",
+      "regions": {
+        "retry": {
+          "rgbSha256": "53d59feef90dcc0bd3ff539375c0bc1c6e0466047ee44852f7e2e855a146420e",
+          "brightPixels": 567,
+          "box": [
+            416,
+            655,
+            715,
+            694
+          ]
+        },
+        "continue": {
+          "rgbSha256": "a149e5aafe93be934bc85ee066e4b974764a3d0d2769c0c1bbd1c0442b618892",
+          "brightPixels": 734,
+          "box": [
+            725,
+            655,
+            1024,
+            694
+          ]
+        }
+      }
+    }
+  ],
+  "proved": [
+    "Corruption Retry region is pixel-identical to accepted save-error Retry region",
+    "Corruption Continue region is pixel-identical to accepted load-error Continue region",
+    "Both source PNG regions contain bright border/caption pixels; prior absent-buttons visual statements are contradicted by actual saved files"
+  ],
+  "boundary": "Compares actual original PNG pixels, not a newly edited image or assumed presentation of a tool preview. Full OS observation separately reads complete Russian captions.",
+  "correction": "Earlier absent-button diagnoses and \u0451/font hypotheses were based on an incorrect interpretation of repeated previews. They are superseded; no production defect, wording change or renderer patch is established."
+}

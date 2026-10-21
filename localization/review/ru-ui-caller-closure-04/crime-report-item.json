@@ -1,0 +1,374 @@
+{
+  "target": "CrimeReportItem::Initialize",
+  "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "matches": [
+    {
+      "type": "SpecialAssignmentReportWindow",
+      "method": "System.Void SpecialAssignmentReportWindow::AddReportItem(System.String,System.Boolean)",
+      "hits": [
+        95
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldfld",
+          "operand": "UnityEngine.Transform SpecialAssignmentReportWindow::ReportListRoot"
+        },
+        {
+          "offset": 6,
+          "op": "callvirt",
+          "operand": "UnityEngine.Transform UnityEngine.Transform::get_parent()"
+        },
+        {
+          "offset": 11,
+          "op": "callvirt",
+          "operand": "UnityEngine.GameObject UnityEngine.Component::get_gameObject()"
+        },
+        {
+          "offset": 16,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 17,
+          "op": "callvirt",
+          "operand": "System.Void UnityEngine.GameObject::SetActive(System.Boolean)"
+        },
+        {
+          "offset": 22,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 23,
+          "op": "ldfld",
+          "operand": "CrimeReportItem SpecialAssignmentReportWindow::ReportItemTemplate"
+        },
+        {
+          "offset": 28,
+          "op": "callvirt",
+          "operand": "UnityEngine.GameObject UnityEngine.Component::get_gameObject()"
+        },
+        {
+          "offset": 33,
+          "op": "call",
+          "operand": "!!0 UnityEngine.Object::Instantiate\u003CUnityEngine.GameObject\u003E(!!0)"
+        },
+        {
+          "offset": 38,
+          "op": "callvirt",
+          "operand": "!!0 UnityEngine.GameObject::GetComponent\u003CCrimeReportItem\u003E()"
+        },
+        {
+          "offset": 43,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 44,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 45,
+          "op": "callvirt",
+          "operand": "UnityEngine.Transform UnityEngine.Component::get_transform()"
+        },
+        {
+          "offset": 50,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 51,
+          "op": "ldfld",
+          "operand": "UnityEngine.Transform SpecialAssignmentReportWindow::ReportListRoot"
+        },
+        {
+          "offset": 56,
+          "op": "callvirt",
+          "operand": "System.Void UnityEngine.Transform::SetParent(UnityEngine.Transform)"
+        },
+        {
+          "offset": 61,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 62,
+          "op": "callvirt",
+          "operand": "UnityEngine.Transform UnityEngine.Component::get_transform()"
+        },
+        {
+          "offset": 67,
+          "op": "ldc.r4",
+          "operand": "1"
+        },
+        {
+          "offset": 72,
+          "op": "ldc.r4",
+          "operand": "1"
+        },
+        {
+          "offset": 77,
+          "op": "ldc.r4",
+          "operand": "1"
+        },
+        {
+          "offset": 82,
+          "op": "newobj",
+          "operand": "System.Void UnityEngine.Vector3::.ctor(System.Single,System.Single,System.Single)"
+        },
+        {
+          "offset": 87,
+          "op": "callvirt",
+          "operand": "System.Void UnityEngine.Transform::set_localScale(UnityEngine.Vector3)"
+        },
+        {
+          "offset": 92,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 93,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 94,
+          "op": "ldarg.2",
+          "operand": null
+        },
+        {
+          "offset": 95,
+          "op": "callvirt",
+          "operand": "System.Void CrimeReportItem::Initialize(System.String,System.Boolean)"
+        },
+        {
+          "offset": 100,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 101,
+          "op": "callvirt",
+          "operand": "System.Void CrimeReportItem::Show()"
+        },
+        {
+          "offset": 106,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 107,
+          "op": "ldfld",
+          "operand": "System.Collections.Generic.List\u00601\u003CCrimeReportItem\u003E SpecialAssignmentReportWindow::reportItems"
+        },
+        {
+          "offset": 112,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 113,
+          "op": "callvirt",
+          "operand": "System.Void System.Collections.Generic.List\u00601\u003CCrimeReportItem\u003E::Add(!0)"
+        },
+        {
+          "offset": 118,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "CrimeReportWindow",
+      "method": "System.Void CrimeReportWindow::AddReportItem(System.String,System.Boolean)",
+      "hits": [
+        95
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldfld",
+          "operand": "UnityEngine.Transform CrimeReportWindow::ReportListRoot"
+        },
+        {
+          "offset": 6,
+          "op": "callvirt",
+          "operand": "UnityEngine.Transform UnityEngine.Transform::get_parent()"
+        },
+        {
+          "offset": 11,
+          "op": "callvirt",
+          "operand": "UnityEngine.GameObject UnityEngine.Component::get_gameObject()"
+        },
+        {
+          "offset": 16,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 17,
+          "op": "callvirt",
+          "operand": "System.Void UnityEngine.GameObject::SetActive(System.Boolean)"
+        },
+        {
+          "offset": 22,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 23,
+          "op": "ldfld",
+          "operand": "CrimeReportItem CrimeReportWindow::ReportItemTemplate"
+        },
+        {
+          "offset": 28,
+          "op": "callvirt",
+          "operand": "UnityEngine.GameObject UnityEngine.Component::get_gameObject()"
+        },
+        {
+          "offset": 33,
+          "op": "call",
+          "operand": "!!0 UnityEngine.Object::Instantiate\u003CUnityEngine.GameObject\u003E(!!0)"
+        },
+        {
+          "offset": 38,
+          "op": "callvirt",
+          "operand": "!!0 UnityEngine.GameObject::GetComponent\u003CCrimeReportItem\u003E()"
+        },
+        {
+          "offset": 43,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 44,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 45,
+          "op": "callvirt",
+          "operand": "UnityEngine.Transform UnityEngine.Component::get_transform()"
+        },
+        {
+          "offset": 50,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 51,
+          "op": "ldfld",
+          "operand": "UnityEngine.Transform CrimeReportWindow::ReportListRoot"
+        },
+        {
+          "offset": 56,
+          "op": "callvirt",
+          "operand": "System.Void UnityEngine.Transform::SetParent(UnityEngine.Transform)"
+        },
+        {
+          "offset": 61,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 62,
+          "op": "callvirt",
+          "operand": "UnityEngine.Transform UnityEngine.Component::get_transform()"
+        },
+        {
+          "offset": 67,
+          "op": "ldc.r4",
+          "operand": "1"
+        },
+        {
+          "offset": 72,
+          "op": "ldc.r4",
+          "operand": "1"
+        },
+        {
+          "offset": 77,
+          "op": "ldc.r4",
+          "operand": "1"
+        },
+        {
+          "offset": 82,
+          "op": "newobj",
+          "operand": "System.Void UnityEngine.Vector3::.ctor(System.Single,System.Single,System.Single)"
+        },
+        {
+          "offset": 87,
+          "op": "callvirt",
+          "operand": "System.Void UnityEngine.Transform::set_localScale(UnityEngine.Vector3)"
+        },
+        {
+          "offset": 92,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 93,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 94,
+          "op": "ldarg.2",
+          "operand": null
+        },
+        {
+          "offset": 95,
+          "op": "callvirt",
+          "operand": "System.Void CrimeReportItem::Initialize(System.String,System.Boolean)"
+        },
+        {
+          "offset": 100,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 101,
+          "op": "callvirt",
+          "operand": "System.Void CrimeReportItem::Show()"
+        },
+        {
+          "offset": 106,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 107,
+          "op": "ldfld",
+          "operand": "System.Collections.Generic.List\u00601\u003CCrimeReportItem\u003E CrimeReportWindow::reportItems"
+        },
+        {
+          "offset": 112,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 113,
+          "op": "callvirt",
+          "operand": "System.Void System.Collections.Generic.List\u00601\u003CCrimeReportItem\u003E::Add(!0)"
+        },
+        {
+          "offset": 118,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    }
+  ]
+}

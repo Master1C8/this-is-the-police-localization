@@ -1,0 +1,155 @@
+{
+  "target": "CrimeReportWindow::ShowTest",
+  "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "matches": [
+    {
+      "type": "CrimeReportTest/\u003CStart\u003Ec__Iterator35",
+      "method": "System.Boolean CrimeReportTest/\u003CStart\u003Ec__Iterator35::MoveNext()",
+      "hits": [
+        66
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldfld",
+          "operand": "System.Int32 CrimeReportTest/\u003CStart\u003Ec__Iterator35::$PC"
+        },
+        {
+          "offset": 6,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 7,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 8,
+          "op": "ldc.i4.m1",
+          "operand": null
+        },
+        {
+          "offset": 9,
+          "op": "stfld",
+          "operand": "System.Int32 CrimeReportTest/\u003CStart\u003Ec__Iterator35::$PC"
+        },
+        {
+          "offset": 14,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 15,
+          "op": "switch",
+          "operand": "IL_0021,IL_003d"
+        },
+        {
+          "offset": 28,
+          "op": "br",
+          "operand": "IL_004e: ldc.i4.0"
+        },
+        {
+          "offset": 33,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 34,
+          "op": "ldc.r4",
+          "operand": "1"
+        },
+        {
+          "offset": 39,
+          "op": "newobj",
+          "operand": "System.Void UnityEngine.WaitForSeconds::.ctor(System.Single)"
+        },
+        {
+          "offset": 44,
+          "op": "stfld",
+          "operand": "System.Object CrimeReportTest/\u003CStart\u003Ec__Iterator35::$current"
+        },
+        {
+          "offset": 49,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 50,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 51,
+          "op": "stfld",
+          "operand": "System.Int32 CrimeReportTest/\u003CStart\u003Ec__Iterator35::$PC"
+        },
+        {
+          "offset": 56,
+          "op": "br",
+          "operand": "IL_0050: ldc.i4.1"
+        },
+        {
+          "offset": 61,
+          "op": "call",
+          "operand": "T BaseWindowSingleton\u00601\u003CCrimeReportWindow\u003E::get_Instance()"
+        },
+        {
+          "offset": 66,
+          "op": "callvirt",
+          "operand": "System.Void CrimeReportWindow::ShowTest()"
+        },
+        {
+          "offset": 71,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 72,
+          "op": "ldc.i4.m1",
+          "operand": null
+        },
+        {
+          "offset": 73,
+          "op": "stfld",
+          "operand": "System.Int32 CrimeReportTest/\u003CStart\u003Ec__Iterator35::$PC"
+        },
+        {
+          "offset": 78,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 79,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 80,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 81,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 82,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 83,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    }
+  ]
+}

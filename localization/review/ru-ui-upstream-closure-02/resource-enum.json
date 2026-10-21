@@ -1,0 +1,34 @@
+[
+  {
+    "name": "ResourceTypes",
+    "parent": "System.Enum",
+    "fields": [
+      {
+        "name": "value__",
+        "type": "System.Int32",
+        "access": "Public, SpecialName, RTSpecialName"
+      },
+      {
+        "name": "Officer",
+        "type": "ResourceTypes",
+        "access": "Public, Static, Literal, HasDefault"
+      },
+      {
+        "name": "Detective",
+        "type": "ResourceTypes",
+        "access": "Public, Static, Literal, HasDefault"
+      },
+      {
+        "name": "Swat",
+        "type": "ResourceTypes",
+        "access": "Public, Static, Literal, HasDefault"
+      },
+      {
+        "name": "PaddyWagon",
+        "type": "ResourceTypes",
+        "access": "Public, Static, Literal, HasDefault"
+      }
+    ],
+    "methods": []
+  }
+]

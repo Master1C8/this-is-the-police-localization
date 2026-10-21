@@ -1,0 +1,1216 @@
+{
+  "target": "body:VizorButton",
+  "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "matches": [
+    {
+      "type": "VizorButton",
+      "method": "System.Void VizorButton::.ctor()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "call",
+          "operand": "System.Void NoFocusButton::.ctor()"
+        },
+        {
+          "offset": 6,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "VizorButton",
+      "method": "System.Void VizorButton::.cctor()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldstr",
+          "operand": "Hover"
+        },
+        {
+          "offset": 5,
+          "op": "call",
+          "operand": "System.Int32 UnityEngine.Animator::StringToHash(System.String)"
+        },
+        {
+          "offset": 10,
+          "op": "stsfld",
+          "operand": "System.Int32 VizorButton::HoverHash"
+        },
+        {
+          "offset": 15,
+          "op": "ldstr",
+          "operand": "IsVisible"
+        },
+        {
+          "offset": 20,
+          "op": "call",
+          "operand": "System.Int32 UnityEngine.Animator::StringToHash(System.String)"
+        },
+        {
+          "offset": 25,
+          "op": "stsfld",
+          "operand": "System.Int32 VizorButton::IsVisibleHash"
+        },
+        {
+          "offset": 30,
+          "op": "ldstr",
+          "operand": "IsOpened"
+        },
+        {
+          "offset": 35,
+          "op": "call",
+          "operand": "System.Int32 UnityEngine.Animator::StringToHash(System.String)"
+        },
+        {
+          "offset": 40,
+          "op": "stsfld",
+          "operand": "System.Int32 VizorButton::IsOpenedHash"
+        },
+        {
+          "offset": 45,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "VizorButton",
+      "method": "System.Void VizorButton::UnityEngine.EventSystems.IPointerEnterHandler.OnPointerEnter(UnityEngine.EventSystems.PointerEventData)",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldfld",
+          "operand": "System.Boolean VizorButton::isOpen"
+        },
+        {
+          "offset": 6,
+          "op": "brtrue",
+          "operand": "IL_001b: ret"
+        },
+        {
+          "offset": 11,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 12,
+          "op": "call",
+          "operand": "UnityEngine.UI.Button NoFocusButton::get_Button()"
+        },
+        {
+          "offset": 17,
+          "op": "callvirt",
+          "operand": "System.Boolean UnityEngine.UI.Selectable::get_interactable()"
+        },
+        {
+          "offset": 22,
+          "op": "brtrue",
+          "operand": "IL_001c: ldarg.0"
+        },
+        {
+          "offset": 27,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 28,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 29,
+          "op": "ldfld",
+          "operand": "VizorPaper VizorButton::vizorPaper"
+        },
+        {
+          "offset": 34,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 35,
+          "op": "callvirt",
+          "operand": "System.Void VizorPaper::Hover(System.Boolean)"
+        },
+        {
+          "offset": 40,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 41,
+          "op": "ldfld",
+          "operand": "UnityEngine.Animator VizorButton::VizorShadowAnimator"
+        },
+        {
+          "offset": 46,
+          "op": "ldsfld",
+          "operand": "System.Int32 VizorButton::HoverHash"
+        },
+        {
+          "offset": 51,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 52,
+          "op": "callvirt",
+          "operand": "System.Void UnityEngine.Animator::SetBool(System.Int32,System.Boolean)"
+        },
+        {
+          "offset": 57,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 58,
+          "op": "ldfld",
+          "operand": "UnityEngine.AudioClip VizorButton::HoverSound"
+        },
+        {
+          "offset": 63,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 64,
+          "op": "ldfld",
+          "operand": "UnityEngine.AudioSource VizorButton::AudioSource"
+        },
+        {
+          "offset": 69,
+          "op": "call",
+          "operand": "System.Void SoundUtility::PlayOneShot(UnityEngine.AudioClip,UnityEngine.AudioSource)"
+        },
+        {
+          "offset": 74,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "VizorButton",
+      "method": "System.Void VizorButton::UnityEngine.EventSystems.IPointerExitHandler.OnPointerExit(UnityEngine.EventSystems.PointerEventData)",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldfld",
+          "operand": "System.Boolean VizorButton::isOpen"
+        },
+        {
+          "offset": 6,
+          "op": "brtrue",
+          "operand": "IL_001b: ret"
+        },
+        {
+          "offset": 11,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 12,
+          "op": "call",
+          "operand": "UnityEngine.UI.Button NoFocusButton::get_Button()"
+        },
+        {
+          "offset": 17,
+          "op": "callvirt",
+          "operand": "System.Boolean UnityEngine.UI.Selectable::get_interactable()"
+        },
+        {
+          "offset": 22,
+          "op": "brtrue",
+          "operand": "IL_001c: ldarg.0"
+        },
+        {
+          "offset": 27,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 28,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 29,
+          "op": "ldfld",
+          "operand": "VizorPaper VizorButton::vizorPaper"
+        },
+        {
+          "offset": 34,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 35,
+          "op": "callvirt",
+          "operand": "System.Void VizorPaper::Hover(System.Boolean)"
+        },
+        {
+          "offset": 40,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 41,
+          "op": "ldfld",
+          "operand": "UnityEngine.Animator VizorButton::VizorShadowAnimator"
+        },
+        {
+          "offset": 46,
+          "op": "ldsfld",
+          "operand": "System.Int32 VizorButton::HoverHash"
+        },
+        {
+          "offset": 51,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 52,
+          "op": "callvirt",
+          "operand": "System.Void UnityEngine.Animator::SetBool(System.Int32,System.Boolean)"
+        },
+        {
+          "offset": 57,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 58,
+          "op": "ldfld",
+          "operand": "UnityEngine.AudioClip VizorButton::HoverOffSound"
+        },
+        {
+          "offset": 63,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 64,
+          "op": "ldfld",
+          "operand": "UnityEngine.AudioSource VizorButton::AudioSource"
+        },
+        {
+          "offset": 69,
+          "op": "call",
+          "operand": "System.Void SoundUtility::PlayOneShot(UnityEngine.AudioClip,UnityEngine.AudioSource)"
+        },
+        {
+          "offset": 74,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "VizorButton",
+      "method": "System.Void VizorButton::OnClick()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldfld",
+          "operand": "System.Boolean VizorButton::isOpen"
+        },
+        {
+          "offset": 6,
+          "op": "brtrue",
+          "operand": "IL_0016: ret"
+        },
+        {
+          "offset": 11,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 12,
+          "op": "ldfld",
+          "operand": "System.Boolean VizorButton::closing"
+        },
+        {
+          "offset": 17,
+          "op": "brfalse",
+          "operand": "IL_0017: ldarg.0"
+        },
+        {
+          "offset": 22,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 23,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 24,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 25,
+          "op": "call",
+          "operand": "System.Collections.IEnumerator VizorButton::OpenPaperCoroutine()"
+        },
+        {
+          "offset": 30,
+          "op": "call",
+          "operand": "UnityEngine.Coroutine UnityEngine.MonoBehaviour::StartCoroutine(System.Collections.IEnumerator)"
+        },
+        {
+          "offset": 35,
+          "op": "pop",
+          "operand": null
+        },
+        {
+          "offset": 36,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "VizorButton",
+      "method": "System.Void VizorButton::Awake()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "call",
+          "operand": "System.Void NoFocusButton::Awake()"
+        },
+        {
+          "offset": 6,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 7,
+          "op": "ldstr",
+          "operand": "Default"
+        },
+        {
+          "offset": 12,
+          "op": "call",
+          "operand": "System.Int32 UnityEngine.LayerMask::NameToLayer(System.String)"
+        },
+        {
+          "offset": 17,
+          "op": "stfld",
+          "operand": "System.Int32 VizorButton::defaultLayer"
+        },
+        {
+          "offset": 22,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 23,
+          "op": "ldstr",
+          "operand": "Overlay3D"
+        },
+        {
+          "offset": 28,
+          "op": "call",
+          "operand": "System.Int32 UnityEngine.LayerMask::NameToLayer(System.String)"
+        },
+        {
+          "offset": 33,
+          "op": "stfld",
+          "operand": "System.Int32 VizorButton::overlay3DLayer"
+        },
+        {
+          "offset": 38,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 39,
+          "op": "call",
+          "operand": "System.Void VizorButton::DisableButton()"
+        },
+        {
+          "offset": 44,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "VizorButton",
+      "method": "System.Void VizorButton::OnDisable()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldfld",
+          "operand": "VizorPaper VizorButton::vizorPaper"
+        },
+        {
+          "offset": 6,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 7,
+          "op": "call",
+          "operand": "System.Boolean UnityEngine.Object::op_Inequality(UnityEngine.Object,UnityEngine.Object)"
+        },
+        {
+          "offset": 12,
+          "op": "brfalse",
+          "operand": "IL_0022: ret"
+        },
+        {
+          "offset": 17,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 18,
+          "op": "ldfld",
+          "operand": "VizorPaper VizorButton::vizorPaper"
+        },
+        {
+          "offset": 23,
+          "op": "callvirt",
+          "operand": "UnityEngine.GameObject UnityEngine.Component::get_gameObject()"
+        },
+        {
+          "offset": 28,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 29,
+          "op": "callvirt",
+          "operand": "System.Void UnityEngine.GameObject::SetActive(System.Boolean)"
+        },
+        {
+          "offset": 34,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "VizorButton",
+      "method": "System.Collections.IEnumerator VizorButton::Start()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "newobj",
+          "operand": "System.Void VizorButton/\u003CStart\u003Ec__Iterator40::.ctor()"
+        },
+        {
+          "offset": 5,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 6,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 7,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 8,
+          "op": "stfld",
+          "operand": "VizorButton VizorButton/\u003CStart\u003Ec__Iterator40::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 13,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 14,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "VizorButton",
+      "method": "System.Collections.IEnumerator VizorButton::EnableButtonCoroutine()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "newobj",
+          "operand": "System.Void VizorButton/\u003CEnableButtonCoroutine\u003Ec__Iterator41::.ctor()"
+        },
+        {
+          "offset": 5,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 6,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 7,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 8,
+          "op": "stfld",
+          "operand": "VizorButton VizorButton/\u003CEnableButtonCoroutine\u003Ec__Iterator41::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 13,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 14,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "VizorButton",
+      "method": "System.Void VizorButton::DisableButton()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "call",
+          "operand": "UnityEngine.UI.Button NoFocusButton::get_Button()"
+        },
+        {
+          "offset": 6,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 7,
+          "op": "callvirt",
+          "operand": "System.Void UnityEngine.UI.Selectable::set_interactable(System.Boolean)"
+        },
+        {
+          "offset": 12,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 13,
+          "op": "ldfld",
+          "operand": "VizorPaper VizorButton::vizorPaper"
+        },
+        {
+          "offset": 18,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 19,
+          "op": "call",
+          "operand": "System.Boolean UnityEngine.Object::op_Inequality(UnityEngine.Object,UnityEngine.Object)"
+        },
+        {
+          "offset": 24,
+          "op": "brfalse",
+          "operand": "IL_0029: ldarg.0"
+        },
+        {
+          "offset": 29,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 30,
+          "op": "ldfld",
+          "operand": "VizorPaper VizorButton::vizorPaper"
+        },
+        {
+          "offset": 35,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 36,
+          "op": "callvirt",
+          "operand": "System.Void VizorPaper::SetIsVisible(System.Boolean)"
+        },
+        {
+          "offset": 41,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 42,
+          "op": "ldfld",
+          "operand": "UnityEngine.Animator VizorButton::VizorShadowAnimator"
+        },
+        {
+          "offset": 47,
+          "op": "ldsfld",
+          "operand": "System.Int32 VizorButton::IsVisibleHash"
+        },
+        {
+          "offset": 52,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 53,
+          "op": "callvirt",
+          "operand": "System.Void UnityEngine.Animator::SetBool(System.Int32,System.Boolean)"
+        },
+        {
+          "offset": 58,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 59,
+          "op": "ldfld",
+          "operand": "UnityEngine.Animator VizorButton::HintAnimator"
+        },
+        {
+          "offset": 64,
+          "op": "ldsfld",
+          "operand": "System.Int32 VizorButton::IsVisibleHash"
+        },
+        {
+          "offset": 69,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 70,
+          "op": "callvirt",
+          "operand": "System.Void UnityEngine.Animator::SetBool(System.Int32,System.Boolean)"
+        },
+        {
+          "offset": 75,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "VizorButton",
+      "method": "System.Void VizorButton::Update()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldfld",
+          "operand": "System.Boolean VizorButton::isOpen"
+        },
+        {
+          "offset": 6,
+          "op": "brfalse",
+          "operand": "IL_0016: ret"
+        },
+        {
+          "offset": 11,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 12,
+          "op": "ldfld",
+          "operand": "System.Boolean VizorButton::closing"
+        },
+        {
+          "offset": 17,
+          "op": "brfalse",
+          "operand": "IL_0017: ldarg.0"
+        },
+        {
+          "offset": 22,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 23,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 24,
+          "op": "dup",
+          "operand": null
+        },
+        {
+          "offset": 25,
+          "op": "ldfld",
+          "operand": "System.Single VizorButton::timeSinceOpen"
+        },
+        {
+          "offset": 30,
+          "op": "call",
+          "operand": "System.Single UnityEngine.Time::get_deltaTime()"
+        },
+        {
+          "offset": 35,
+          "op": "add",
+          "operand": null
+        },
+        {
+          "offset": 36,
+          "op": "stfld",
+          "operand": "System.Single VizorButton::timeSinceOpen"
+        },
+        {
+          "offset": 41,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 42,
+          "op": "ldfld",
+          "operand": "System.Single VizorButton::timeSinceOpen"
+        },
+        {
+          "offset": 47,
+          "op": "ldc.r4",
+          "operand": "1"
+        },
+        {
+          "offset": 52,
+          "op": "bge.un",
+          "operand": "IL_003a: call System.Boolean InputManager::get_AnyButtonDown()"
+        },
+        {
+          "offset": 57,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 58,
+          "op": "call",
+          "operand": "System.Boolean InputManager::get_AnyButtonDown()"
+        },
+        {
+          "offset": 63,
+          "op": "brfalse",
+          "operand": "IL_0058: ret"
+        },
+        {
+          "offset": 68,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 69,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 70,
+          "op": "stfld",
+          "operand": "System.Boolean VizorButton::isOpen"
+        },
+        {
+          "offset": 75,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 76,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 77,
+          "op": "call",
+          "operand": "System.Collections.IEnumerator VizorButton::ClosePaperCoroutine()"
+        },
+        {
+          "offset": 82,
+          "op": "call",
+          "operand": "UnityEngine.Coroutine UnityEngine.MonoBehaviour::StartCoroutine(System.Collections.IEnumerator)"
+        },
+        {
+          "offset": 87,
+          "op": "pop",
+          "operand": null
+        },
+        {
+          "offset": 88,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "VizorButton",
+      "method": "System.Collections.IEnumerator VizorButton::OpenPaperCoroutine()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "newobj",
+          "operand": "System.Void VizorButton/\u003COpenPaperCoroutine\u003Ec__Iterator42::.ctor()"
+        },
+        {
+          "offset": 5,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 6,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 7,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 8,
+          "op": "stfld",
+          "operand": "VizorButton VizorButton/\u003COpenPaperCoroutine\u003Ec__Iterator42::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 13,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 14,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "VizorButton",
+      "method": "System.Collections.IEnumerator VizorButton::ClosePaperCoroutine()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "newobj",
+          "operand": "System.Void VizorButton/\u003CClosePaperCoroutine\u003Ec__Iterator43::.ctor()"
+        },
+        {
+          "offset": 5,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 6,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 7,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 8,
+          "op": "stfld",
+          "operand": "VizorButton VizorButton/\u003CClosePaperCoroutine\u003Ec__Iterator43::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 13,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 14,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "VizorButton",
+      "method": "System.Boolean VizorButton::get_ShouldShowVizor()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 5,
+          "op": "callvirt",
+          "operand": "System.Int32 GameState::get_Day()"
+        },
+        {
+          "offset": 10,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 15,
+          "op": "ldfld",
+          "operand": "System.Int32 GameParametersDatabase::VizorStartingDay"
+        },
+        {
+          "offset": 20,
+          "op": "blt",
+          "operand": "IL_0031: ldc.i4.0"
+        },
+        {
+          "offset": 25,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 30,
+          "op": "callvirt",
+          "operand": "System.Int32 GameState::get_Day()"
+        },
+        {
+          "offset": 35,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 40,
+          "op": "ldfld",
+          "operand": "System.Int32 GameParametersDatabase::VizorEndDay"
+        },
+        {
+          "offset": 45,
+          "op": "clt",
+          "operand": null
+        },
+        {
+          "offset": 47,
+          "op": "br.s",
+          "operand": "IL_0032: ret"
+        },
+        {
+          "offset": 49,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 50,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "VizorButton",
+      "method": "System.Void VizorButton::SetLayer(UnityEngine.GameObject,System.Int32)",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldarg.2",
+          "operand": null
+        },
+        {
+          "offset": 2,
+          "op": "callvirt",
+          "operand": "System.Void UnityEngine.GameObject::set_layer(System.Int32)"
+        },
+        {
+          "offset": 7,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 8,
+          "op": "callvirt",
+          "operand": "UnityEngine.Transform UnityEngine.GameObject::get_transform()"
+        },
+        {
+          "offset": 13,
+          "op": "callvirt",
+          "operand": "System.Collections.IEnumerator UnityEngine.Transform::GetEnumerator()"
+        },
+        {
+          "offset": 18,
+          "op": "stloc.1",
+          "operand": null
+        },
+        {
+          "offset": 19,
+          "op": "br",
+          "operand": "IL_0031: ldloc.1"
+        },
+        {
+          "offset": 24,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 25,
+          "op": "callvirt",
+          "operand": "System.Object System.Collections.IEnumerator::get_Current()"
+        },
+        {
+          "offset": 30,
+          "op": "castclass",
+          "operand": "UnityEngine.Transform"
+        },
+        {
+          "offset": 35,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 36,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 37,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 38,
+          "op": "callvirt",
+          "operand": "UnityEngine.GameObject UnityEngine.Component::get_gameObject()"
+        },
+        {
+          "offset": 43,
+          "op": "ldarg.2",
+          "operand": null
+        },
+        {
+          "offset": 44,
+          "op": "call",
+          "operand": "System.Void VizorButton::SetLayer(UnityEngine.GameObject,System.Int32)"
+        },
+        {
+          "offset": 49,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 50,
+          "op": "callvirt",
+          "operand": "System.Boolean System.Collections.IEnumerator::MoveNext()"
+        },
+        {
+          "offset": 55,
+          "op": "brtrue",
+          "operand": "IL_0018: ldloc.1"
+        },
+        {
+          "offset": 60,
+          "op": "leave",
+          "operand": "IL_0053: ret"
+        },
+        {
+          "offset": 65,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 66,
+          "op": "isinst",
+          "operand": "System.IDisposable"
+        },
+        {
+          "offset": 71,
+          "op": "stloc.2",
+          "operand": null
+        },
+        {
+          "offset": 72,
+          "op": "ldloc.2",
+          "operand": null
+        },
+        {
+          "offset": 73,
+          "op": "brtrue.s",
+          "operand": "IL_004c: ldloc.2"
+        },
+        {
+          "offset": 75,
+          "op": "endfinally",
+          "operand": null
+        },
+        {
+          "offset": 76,
+          "op": "ldloc.2",
+          "operand": null
+        },
+        {
+          "offset": 77,
+          "op": "callvirt",
+          "operand": "System.Void System.IDisposable::Dispose()"
+        },
+        {
+          "offset": 82,
+          "op": "endfinally",
+          "operand": null
+        },
+        {
+          "offset": 83,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    }
+  ]
+}

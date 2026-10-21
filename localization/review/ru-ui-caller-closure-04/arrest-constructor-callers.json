@@ -1,0 +1,205 @@
+{
+  "target": "InvestigationArrest::.ctor",
+  "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "matches": [
+    {
+      "type": "Investigation",
+      "method": "System.Void Investigation::SpawnArrests()",
+      "hits": [
+        65
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldfld",
+          "operand": "System.Boolean Investigation::spawnedArrests"
+        },
+        {
+          "offset": 6,
+          "op": "brfalse",
+          "operand": "IL_000c: ldarg.0"
+        },
+        {
+          "offset": 11,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 12,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 13,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 14,
+          "op": "stfld",
+          "operand": "System.Boolean Investigation::spawnedArrests"
+        },
+        {
+          "offset": 19,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 20,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 21,
+          "op": "br",
+          "operand": "IL_004f: ldloc.0"
+        },
+        {
+          "offset": 26,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 27,
+          "op": "call",
+          "operand": "System.Collections.Generic.List\u00601\u003CSystem.Boolean\u003E Investigation::get_ArrestLocationsInvestigated()"
+        },
+        {
+          "offset": 32,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 33,
+          "op": "callvirt",
+          "operand": "!0 System.Collections.Generic.List\u00601\u003CSystem.Boolean\u003E::get_Item(System.Int32)"
+        },
+        {
+          "offset": 38,
+          "op": "brtrue",
+          "operand": "IL_004b: ldloc.0"
+        },
+        {
+          "offset": 43,
+          "op": "call",
+          "operand": "DayManager DayManager::get_Instance()"
+        },
+        {
+          "offset": 48,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 49,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 50,
+          "op": "ldfld",
+          "operand": "InvestigationData/InvestigationArrestData[] Investigation::arrests"
+        },
+        {
+          "offset": 55,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 56,
+          "op": "ldelem.ref",
+          "operand": null
+        },
+        {
+          "offset": 57,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 58,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 59,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 60,
+          "op": "callvirt",
+          "operand": "System.String Investigation::GetArrestDescription(System.Int32)"
+        },
+        {
+          "offset": 65,
+          "op": "newobj",
+          "operand": "System.Void InvestigationArrest::.ctor(Investigation,InvestigationData/InvestigationArrestData,System.Int32,System.String)"
+        },
+        {
+          "offset": 70,
+          "op": "callvirt",
+          "operand": "System.Void DayManager::AddArrest(InvestigationArrest)"
+        },
+        {
+          "offset": 75,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 76,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 77,
+          "op": "add",
+          "operand": null
+        },
+        {
+          "offset": 78,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 79,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 80,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 81,
+          "op": "ldfld",
+          "operand": "InvestigationData/InvestigationArrestData[] Investigation::arrests"
+        },
+        {
+          "offset": 86,
+          "op": "ldlen",
+          "operand": null
+        },
+        {
+          "offset": 87,
+          "op": "conv.i4",
+          "operand": null
+        },
+        {
+          "offset": 88,
+          "op": "blt",
+          "operand": "IL_001a: ldarg.0"
+        },
+        {
+          "offset": 93,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    }
+  ]
+}

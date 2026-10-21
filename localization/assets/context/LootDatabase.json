@@ -1,0 +1,72 @@
+{
+  "assetPathId": 39277,
+  "data": {
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+      "m_FileID": 16777216,
+      "m_PathID": 7767851008
+    },
+    "m_Name": "LootDatabase",
+    "Items": [
+      {
+        "Id": "LOOT_HEROIN",
+        "PriceMin": 8000,
+        "PriceMax": 12000
+      },
+      {
+        "Id": "LOOT_COCAINE",
+        "PriceMin": 5000,
+        "PriceMax": 8000
+      },
+      {
+        "Id": "LOOT_AUTOWEAPON",
+        "PriceMin": 2500,
+        "PriceMax": 5000
+      },
+      {
+        "Id": "LOOT_WEAPON",
+        "PriceMin": 1000,
+        "PriceMax": 2500
+      },
+      {
+        "Id": "LOOT_EXPLOSIVE",
+        "PriceMin": 7000,
+        "PriceMax": 10000
+      },
+      {
+        "Id": "LOOT_FICUS",
+        "PriceMin": 2,
+        "PriceMax": 10
+      },
+      {
+        "Id": "LOOT_MONEY",
+        "PriceMin": 1000,
+        "PriceMax": 10000
+      },
+      {
+        "Id": "LOOT_JEWELRY",
+        "PriceMin": 10000,
+        "PriceMax": 13000
+      },
+      {
+        "Id": "LOOT_PHARMACEUTICALS",
+        "PriceMin": 500,
+        "PriceMax": 2000
+      },
+      {
+        "Id": "LOOT_MARIJUANA",
+        "PriceMin": 300,
+        "PriceMax": 1000
+      },
+      {
+        "Id": "LOOT_ALCOHOL",
+        "PriceMin": 50,
+        "PriceMax": 500
+      }
+    ]
+  }
+}

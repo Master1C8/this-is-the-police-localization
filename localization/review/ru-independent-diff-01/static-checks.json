@@ -1,0 +1,19 @@
+{
+  "scope": "deterministic alignment/classification, not semantic read credit",
+  "sourceCount": 10297,
+  "candidateCount": 10297,
+  "uidOrderExact": true,
+  "duplicateUIDs": 0,
+  "candidateNullTargets": 0,
+  "closureRows": 1692,
+  "closureAlignmentFailures": [],
+  "sameIdDifferentTarget": [],
+  "emptyClosureExact": 281,
+  "nonemptyClosure": 1411,
+  "literalBracketClosureRows": [],
+  "lcdLengths": {
+    "VNR_CODE_CDPlayer_UpdateLCD_open": 7,
+    "VNR_CODE_CDPlayer_UpdateLCD_playing_start": 7
+  },
+  "limits": "No reinsertion, engine, gameplay, original-slot binary comparison or rendered-layout verification performed."
+}

@@ -1,0 +1,80 @@
+{"uid": "TextDatabase/04826", "ordinal": 4826, "id": "LOCATION0124_NAME", "source": "Market", "target": "Рынок", "protectedTokens": []}
+{"uid": "TextDatabase/04827", "ordinal": 4827, "id": "LOCATION0125_NAME", "source": "Butcher Shop", "target": "Мясная лавка", "protectedTokens": []}
+{"uid": "TextDatabase/04828", "ordinal": 4828, "id": "LOCATION0126_NAME", "source": "Milk Factory", "target": "Молочный завод", "protectedTokens": []}
+{"uid": "TextDatabase/04829", "ordinal": 4829, "id": "LOCATION0127_NAME", "source": "Nursing Home", "target": "Дом престарелых", "protectedTokens": []}
+{"uid": "TextDatabase/04830", "ordinal": 4830, "id": "LOCATION0128_NAME", "source": "Old House", "target": "Старый дом", "protectedTokens": []}
+{"uid": "TextDatabase/04831", "ordinal": 4831, "id": "LOCATION0129_NAME", "source": "Parking Lot", "target": "Парковка", "protectedTokens": []}
+{"uid": "TextDatabase/04832", "ordinal": 4832, "id": "LOCATION0130_NAME", "source": "Underground Parking Lot", "target": "Подземная парковка", "protectedTokens": []}
+{"uid": "TextDatabase/04833", "ordinal": 4833, "id": "LOCATION0131_NAME", "source": "Animal Shelter", "target": "Приют для животных", "protectedTokens": []}
+{"uid": "TextDatabase/04834", "ordinal": 4834, "id": "LOCATION0132_NAME", "source": "Photo Studio", "target": "Фотостудия", "protectedTokens": []}
+{"uid": "TextDatabase/04835", "ordinal": 4835, "id": "LOCATION0133_NAME", "source": "Registry Office", "target": "Бюро регистрации браков", "protectedTokens": []}
+{"uid": "TextDatabase/04836", "ordinal": 4836, "id": "LOCATION0134_NAME", "source": "Video Rental Shop", "target": "Видеопрокат", "protectedTokens": []}
+{"uid": "TextDatabase/04837", "ordinal": 4837, "id": "LOCATION0135_NAME", "source": "Transformer Vault", "target": "Трансформаторная подстанция", "protectedTokens": []}
+{"uid": "TextDatabase/04838", "ordinal": 4838, "id": "LOCATION0136_NAME", "source": "Storage Buildings", "target": "Складские здания", "protectedTokens": []}
+{"uid": "TextDatabase/04839", "ordinal": 4839, "id": "LOCATION0137_NAME", "source": "Sugar Daddy Cafe", "target": "Кафе «Сладкий папик»", "protectedTokens": []}
+{"uid": "TextDatabase/04840", "ordinal": 4840, "id": "LOCATION0138_NAME", "source": "Toilet", "target": "Туалет", "protectedTokens": []}
+{"uid": "TextDatabase/04841", "ordinal": 4841, "id": "LOCATION0139_NAME", "source": "Underground Crossing", "target": "Подземный переход", "protectedTokens": []}
+{"uid": "TextDatabase/04842", "ordinal": 4842, "id": "LOCATION0140_NAME", "source": "Veterinary Clinic", "target": "Ветеринарная клиника", "protectedTokens": []}
+{"uid": "TextDatabase/04843", "ordinal": 4843, "id": "LOCATION0141_NAME", "source": "Muslim Quarter", "target": "Мусульманский квартал", "protectedTokens": []}
+{"uid": "TextDatabase/04844", "ordinal": 4844, "id": "LOCATION0142_NAME", "source": "Entertainment District", "target": "Развлекательный квартал", "protectedTokens": []}
+{"uid": "TextDatabase/04845", "ordinal": 4845, "id": "LOCATION0143_NAME", "source": "Halo Beauty Salon", "target": "Салон красоты «Нимб»", "protectedTokens": []}
+{"uid": "TextDatabase/04846", "ordinal": 4846, "id": "LOCATION0144_NAME", "source": "Bordello", "target": "Бордель", "protectedTokens": []}
+{"uid": "TextDatabase/04847", "ordinal": 4847, "id": "LOCATION0145_NAME", "source": "Summer Camp", "target": "Летний лагерь", "protectedTokens": []}
+{"uid": "TextDatabase/04848", "ordinal": 4848, "id": "LOCATION0146_NAME", "source": "Constructuon Site", "target": "Стройплощадка", "protectedTokens": []}
+{"uid": "TextDatabase/04849", "ordinal": 4849, "id": "LOCATION0147_NAME", "source": "Foundry", "target": "Литейный завод", "protectedTokens": []}
+{"uid": "TextDatabase/04850", "ordinal": 4850, "id": "LOCATION0148_NAME", "source": "Ferris Wheel", "target": "Колесо обозрения", "protectedTokens": []}
+{"uid": "TextDatabase/04851", "ordinal": 4851, "id": "LOCATION0149_NAME", "source": "Forest", "target": "Лес", "protectedTokens": []}
+{"uid": "TextDatabase/04852", "ordinal": 4852, "id": "LOCATION0150_NAME", "source": "Fountains", "target": "Фонтаны", "protectedTokens": []}
+{"uid": "TextDatabase/04853", "ordinal": 4853, "id": "LOCATION0151_NAME", "source": "Ice Arena Hotel", "target": "Отель ледовой арены", "protectedTokens": []}
+{"uid": "TextDatabase/04854", "ordinal": 4854, "id": "LOCATION0152_NAME", "source": "Office Building", "target": "Офисное здание", "protectedTokens": []}
+{"uid": "TextDatabase/04855", "ordinal": 4855, "id": "LOCATION0153_NAME", "source": "Port", "target": "Порт", "protectedTokens": []}
+{"uid": "TextDatabase/04856", "ordinal": 4856, "id": "LOCATION0154_NAME", "source": "Post Office", "target": "Почта", "protectedTokens": []}
+{"uid": "TextDatabase/04857", "ordinal": 4857, "id": "LOCATION0155_NAME", "source": "Route 22", "target": "Шоссе 22", "protectedTokens": []}
+{"uid": "TextDatabase/04858", "ordinal": 4858, "id": "LOCATION0156_NAME", "source": "Slaughterhouse", "target": "Скотобойня", "protectedTokens": []}
+{"uid": "TextDatabase/04859", "ordinal": 4859, "id": "LOCATION0157_NAME", "source": "Freeburg Central Railway Station", "target": "Центральный железнодорожный вокзал Фрибурга", "protectedTokens": []}
+{"uid": "TextDatabase/04860", "ordinal": 4860, "id": "LOCATION0158_NAME", "source": "Trailer Park", "target": "Трейлерный парк", "protectedTokens": []}
+{"uid": "TextDatabase/04861", "ordinal": 4861, "id": "LOCATION0159_NAME", "source": "Freeburg Zoo", "target": "Зоопарк Фрибурга", "protectedTokens": []}
+{"uid": "TextDatabase/04862", "ordinal": 4862, "id": "LOCATION1001_NAME", "source": "Ghetto", "target": "Гетто", "protectedTokens": []}
+{"uid": "TextDatabase/04863", "ordinal": 4863, "id": "LOCATION1002_NAME", "source": "City Center", "target": "Центр города", "protectedTokens": []}
+{"uid": "TextDatabase/04864", "ordinal": 4864, "id": "LOCATION1003_NAME", "source": "Business Center", "target": "Бизнес-центр", "protectedTokens": []}
+{"uid": "TextDatabase/04865", "ordinal": 4865, "id": "LOCATION1004_NAME", "source": "Suburb", "target": "Пригород", "protectedTokens": []}
+{"uid": "TextDatabase/04866", "ordinal": 4866, "id": "LOCATION1005_NAME", "source": "City Center", "target": "Центр города", "protectedTokens": []}
+{"uid": "TextDatabase/04867", "ordinal": 4867, "id": "LOCATION2005_NAME", "source": "Countryside", "target": "Сельская местность", "protectedTokens": []}
+{"uid": "TextDatabase/04868", "ordinal": 4868, "id": "LOCATION2006_NAME", "source": "Country Houses", "target": "Загородные дома", "protectedTokens": []}
+{"uid": "TextDatabase/04869", "ordinal": 4869, "id": "LOCATION2007_NAME", "source": "Museum of Feelings and Fine Art", "target": "Музей чувств и изящных искусств", "protectedTokens": []}
+{"uid": "TextDatabase/04870", "ordinal": 4870, "id": "LOCATION2008_NAME", "source": "Freeburg Birth Control Union", "target": "Фрибургский союз планирования семьи", "protectedTokens": []}
+{"uid": "TextDatabase/04871", "ordinal": 4871, "id": "LOCATION2009_NAME", "source": "St John's Orphanage", "target": "Приют для сирот Святого Иоанна", "protectedTokens": []}
+{"uid": "TextDatabase/04872", "ordinal": 4872, "id": "LOCATION2010_NAME", "source": "The Skyway Golf Course", "target": "Поле для гольфа «Небесный путь»", "protectedTokens": []}
+{"uid": "TextDatabase/04873", "ordinal": 4873, "id": "LOCATION2011_NAME", "source": "Bilton Private Clinic", "target": "Частная клиника «Билтон»", "protectedTokens": []}
+{"uid": "TextDatabase/04874", "ordinal": 4874, "id": "LOCATION2012_NAME", "source": "Flying Brothers Circus", "target": "Цирк «Летающие братья»", "protectedTokens": []}
+{"uid": "TextDatabase/04875", "ordinal": 4875, "id": "LOCATION2013_NAME", "source": "The Old Colony", "target": "Старая колония", "protectedTokens": []}
+{"uid": "TextDatabase/04876", "ordinal": 4876, "id": "LOCATION2014_NAME", "source": "Soaps and Sparkles Car Wash", "target": "Автомойка «Мыло и блеск»", "protectedTokens": []}
+{"uid": "TextDatabase/04877", "ordinal": 4877, "id": "LOCATION2015_NAME", "source": "Vineyards", "target": "Виноградники", "protectedTokens": []}
+{"uid": "TextDatabase/04878", "ordinal": 4878, "id": "LOCATION2016_NAME", "source": "Dragon's Lair Club", "target": "Клуб «Логово дракона»", "protectedTokens": []}
+{"uid": "TextDatabase/04879", "ordinal": 4879, "id": "LOCATION3001_NAME", "source": "Beat Busters Dance Studio", "target": "Танцевальная студия «Укротители ритма»", "protectedTokens": []}
+{"uid": "TextDatabase/04880", "ordinal": 4880, "id": "LOCATION3002_NAME", "source": "Double Olive Pizza", "target": "Пиццерия «Две оливки»", "protectedTokens": []}
+{"uid": "TextDatabase/04881", "ordinal": 4881, "id": "LOCATION3003_NAME", "source": "Fifth Leg Animal Clinic", "target": "Ветклиника «Пятая лапа»", "protectedTokens": []}
+{"uid": "TextDatabase/04882", "ordinal": 4882, "id": "LOCATION3004_NAME", "source": "Fortune Bank", "target": "Банк «Фортуна»", "protectedTokens": []}
+{"uid": "TextDatabase/04883", "ordinal": 4883, "id": "LOCATION3005_NAME", "source": "Freeburg Tribune Office", "target": "Редакция «Фрибургской трибуны»", "protectedTokens": []}
+{"uid": "TextDatabase/04884", "ordinal": 4884, "id": "LOCATION3006_NAME", "source": "Atala Funeral Home", "target": "Похоронное бюро «Атала»", "protectedTokens": []}
+{"uid": "TextDatabase/04885", "ordinal": 4885, "id": "LOCATION3007_NAME", "source": "FurFur Store", "target": "Магазин «Мех-Мех»", "protectedTokens": []}
+{"uid": "TextDatabase/04886", "ordinal": 4886, "id": "LOCATION3008_NAME", "source": "Gorgon Hair Salon", "target": "Парикмахерская «Горгона»", "protectedTokens": []}
+{"uid": "TextDatabase/04887", "ordinal": 4887, "id": "LOCATION3009_NAME", "source": "Hell on Wheels Car Dealership", "target": "Автосалон «Ад на колёсах»", "protectedTokens": []}
+{"uid": "TextDatabase/04888", "ordinal": 4888, "id": "LOCATION3010_NAME", "source": "Holy House Pizza", "target": "Пиццерия «Святой дом»", "protectedTokens": []}
+{"uid": "TextDatabase/04889", "ordinal": 4889, "id": "LOCATION3011_NAME", "source": "Hot Dog Tent", "target": "Палатка с хот-догами", "protectedTokens": []}
+{"uid": "TextDatabase/04890", "ordinal": 4890, "id": "LOCATION3012_NAME", "source": "Break a Leg Insurance Company", "target": "Страховая компания «Ни пуха, ни перелома»", "protectedTokens": []}
+{"uid": "TextDatabase/04891", "ordinal": 4891, "id": "LOCATION3013_NAME", "source": "Jimbaton Bakery", "target": "Пекарня «Джимбатон»", "protectedTokens": []}
+{"uid": "TextDatabase/04892", "ordinal": 4892, "id": "LOCATION3014_NAME", "source": "Library", "target": "Библиотека", "protectedTokens": []}
+{"uid": "TextDatabase/04893", "ordinal": 4893, "id": "LOCATION3015_NAME", "source": "LifeWire Store", "target": "Магазин «ЛайфВайр»", "protectedTokens": []}
+{"uid": "TextDatabase/04894", "ordinal": 4894, "id": "LOCATION3016_NAME", "source": "Lucifer in the Sky with Lizards Night Club", "target": "Ночной клуб «Люцифер в небесах с ящерицами»", "protectedTokens": []}
+{"uid": "TextDatabase/04895", "ordinal": 4895, "id": "LOCATION3017_NAME", "source": "Magpie Publishing House", "target": "Издательство «Сорока»", "protectedTokens": []}
+{"uid": "TextDatabase/04896", "ordinal": 4896, "id": "LOCATION3018_NAME", "source": "Retirement Home", "target": "Пансионат для пожилых", "protectedTokens": []}
+{"uid": "TextDatabase/04897", "ordinal": 4897, "id": "LOCATION3019_NAME", "source": "Papa Carl's Pizza", "target": "Пиццерия «Папа Карл»", "protectedTokens": []}
+{"uid": "TextDatabase/04898", "ordinal": 4898, "id": "LOCATION3020_NAME", "source": "Pawnshop", "target": "Ломбард", "protectedTokens": []}
+{"uid": "TextDatabase/04899", "ordinal": 4899, "id": "LOCATION3021_NAME", "source": "Slice Pizza", "target": "Пиццерия «Кусочек»", "protectedTokens": []}
+{"uid": "TextDatabase/04900", "ordinal": 4900, "id": "LOCATION3022_NAME", "source": "Mrs. Sofa Furniture Store", "target": "Мебельный магазин «Миссис Софа»", "protectedTokens": []}
+{"uid": "TextDatabase/04901", "ordinal": 4901, "id": "LOCATION3023_NAME", "source": "Buddhist Temple", "target": "Буддийский храм", "protectedTokens": []}
+{"uid": "TextDatabase/04902", "ordinal": 4902, "id": "LOCATION3024_NAME", "source": "Twister Strip Club", "target": "Стрип-клуб «Твистер»", "protectedTokens": []}
+{"uid": "TextDatabase/04903", "ordinal": 4903, "id": "LOCATION3025_NAME", "source": "Unicorns of Arcadia Gay Club", "target": "Гей-клуб «Единороги Аркадии»", "protectedTokens": []}
+{"uid": "TextDatabase/04904", "ordinal": 4904, "id": "LOCATION3026_NAME", "source": "Veterans House", "target": "Дом ветеранов", "protectedTokens": []}
+{"uid": "TextDatabase/04905", "ordinal": 4905, "id": "LOCATION3027_NAME", "source": "Vynil", "target": "«Винил»", "protectedTokens": []}

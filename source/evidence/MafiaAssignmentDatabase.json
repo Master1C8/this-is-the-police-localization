@@ -1,0 +1,201 @@
+{
+  "assetPathId": 39278,
+  "data": {
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+      "m_FileID": 16777216,
+      "m_PathID": 18505269248
+    },
+    "m_Name": "MafiaAssignmentDatabase",
+    "Items": [
+      {
+        "Id": "MAFIAJOB0001",
+        "CrimeId": "CRIME0099",
+        "InvestigationId": "",
+        "NewMafia": 0,
+        "Time": 9.0,
+        "Reward": 2000
+      },
+      {
+        "Id": "MAFIAJOB0002",
+        "CrimeId": "CRIME0033",
+        "InvestigationId": "",
+        "NewMafia": 0,
+        "Time": 15.333333015441895,
+        "Reward": 4000
+      },
+      {
+        "Id": "MAFIAJOB0003",
+        "CrimeId": "CRIME0045",
+        "InvestigationId": "",
+        "NewMafia": 0,
+        "Time": 9.666666984558105,
+        "Reward": 8000
+      },
+      {
+        "Id": "MAFIAJOB0004",
+        "CrimeId": "CRIME0005",
+        "InvestigationId": "",
+        "NewMafia": 0,
+        "Time": 12.333333015441895,
+        "Reward": 6000
+      },
+      {
+        "Id": "MAFIAJOB0005",
+        "CrimeId": "CRIME5016",
+        "InvestigationId": "",
+        "NewMafia": 0,
+        "Time": 14.666666984558105,
+        "Reward": 1000
+      },
+      {
+        "Id": "MAFIAJOB0006",
+        "CrimeId": "CRIME5084",
+        "InvestigationId": "",
+        "NewMafia": 0,
+        "Time": 8.166666984558105,
+        "Reward": 1000
+      },
+      {
+        "Id": "MAFIAJOB0007",
+        "CrimeId": "",
+        "InvestigationId": "INVEST0024",
+        "NewMafia": 0,
+        "Time": 0.0,
+        "Reward": 6000
+      },
+      {
+        "Id": "MAFIAJOB0008",
+        "CrimeId": "CRIME5142",
+        "InvestigationId": "",
+        "NewMafia": 0,
+        "Time": 14.666666984558105,
+        "Reward": 2000
+      },
+      {
+        "Id": "MAFIAJOB0009",
+        "CrimeId": "CRIME0152",
+        "InvestigationId": "",
+        "NewMafia": 0,
+        "Time": 12.166666984558105,
+        "Reward": 6000
+      },
+      {
+        "Id": "MAFIAJOB0010",
+        "CrimeId": "CRIME0079",
+        "InvestigationId": "",
+        "NewMafia": 0,
+        "Time": 7.5,
+        "Reward": 2000
+      },
+      {
+        "Id": "MAFIAJOB0011",
+        "CrimeId": "CRIME0115",
+        "InvestigationId": "",
+        "NewMafia": 0,
+        "Time": 12.5,
+        "Reward": 4000
+      },
+      {
+        "Id": "MAFIAJOB0012",
+        "CrimeId": "CRIME5055",
+        "InvestigationId": "",
+        "NewMafia": 0,
+        "Time": 8.333333015441895,
+        "Reward": 6000
+      },
+      {
+        "Id": "MAFIAJOB0013",
+        "CrimeId": "CRIME5104",
+        "InvestigationId": "",
+        "NewMafia": 0,
+        "Time": 14.833333015441895,
+        "Reward": 1000
+      },
+      {
+        "Id": "MAFIAJOB0014",
+        "CrimeId": "CRIME0218",
+        "InvestigationId": "",
+        "NewMafia": 0,
+        "Time": 11.333333015441895,
+        "Reward": 3000
+      },
+      {
+        "Id": "MAFIAJOB0015",
+        "CrimeId": "",
+        "InvestigationId": "INVEST0014",
+        "NewMafia": 0,
+        "Time": 0.0,
+        "Reward": 5000
+      },
+      {
+        "Id": "MAFIAJOB0016",
+        "CrimeId": "CRIME5105",
+        "InvestigationId": "",
+        "NewMafia": 0,
+        "Time": 18.33333396911621,
+        "Reward": 7000
+      },
+      {
+        "Id": "MAFIAJOB0017",
+        "CrimeId": "CRIME0205",
+        "InvestigationId": "",
+        "NewMafia": 0,
+        "Time": 16.66666603088379,
+        "Reward": 3000
+      },
+      {
+        "Id": "MAFIAJOB0018",
+        "CrimeId": "CRIME0292",
+        "InvestigationId": "",
+        "NewMafia": 0,
+        "Time": 13.5,
+        "Reward": 2000
+      },
+      {
+        "Id": "MAFIAJOB0019",
+        "CrimeId": "CRIME5122",
+        "InvestigationId": "",
+        "NewMafia": 0,
+        "Time": 12.333333015441895,
+        "Reward": 3000
+      },
+      {
+        "Id": "MAFIAJOB0020",
+        "CrimeId": "CRIME0149",
+        "InvestigationId": "",
+        "NewMafia": 0,
+        "Time": 20.33333396911621,
+        "Reward": 5000
+      },
+      {
+        "Id": "MAFIAJOB0021",
+        "CrimeId": "CRIME0338",
+        "InvestigationId": "",
+        "NewMafia": 0,
+        "Time": 7.333333492279053,
+        "Reward": 3000
+      },
+      {
+        "Id": "MAFIAJOB0022",
+        "CrimeId": "CRIME5200",
+        "InvestigationId": "",
+        "NewMafia": 0,
+        "Time": 11.0,
+        "Reward": 2000
+      },
+      {
+        "Id": "MAFIAJOB0023",
+        "CrimeId": "CRIME0146",
+        "InvestigationId": "",
+        "NewMafia": 0,
+        "Time": 9.5,
+        "Reward": 500
+      }
+    ]
+  }
+}

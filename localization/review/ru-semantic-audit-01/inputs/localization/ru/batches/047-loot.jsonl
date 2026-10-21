@@ -1,0 +1,11 @@
+{"uid": "TextDatabase/04694", "ordinal": 4694, "id": "LOOT_HEROIN_NAME", "source": "Heroin", "target": "Героин", "protectedTokens": []}
+{"uid": "TextDatabase/04695", "ordinal": 4695, "id": "LOOT_COCAINE_NAME", "source": "Cocaine", "target": "Кокаин", "protectedTokens": []}
+{"uid": "TextDatabase/04696", "ordinal": 4696, "id": "LOOT_AUTOWEAPON_NAME", "source": "Automatic Weapon", "target": "Автоматическое оружие", "protectedTokens": []}
+{"uid": "TextDatabase/04697", "ordinal": 4697, "id": "LOOT_WEAPON_NAME", "source": "Non-Automatic Weapon", "target": "Неавтоматическое оружие", "protectedTokens": []}
+{"uid": "TextDatabase/04698", "ordinal": 4698, "id": "LOOT_EXPLOSIVE_NAME", "source": "Explosive", "target": "Взрывчатка", "protectedTokens": []}
+{"uid": "TextDatabase/04699", "ordinal": 4699, "id": "LOOT_FICUS_NAME", "source": "Ficus", "target": "Фикус", "protectedTokens": []}
+{"uid": "TextDatabase/04700", "ordinal": 4700, "id": "LOOT_MONEY_NAME", "source": "Money", "target": "Деньги", "protectedTokens": []}
+{"uid": "TextDatabase/04701", "ordinal": 4701, "id": "LOOT_JEWELRY_NAME", "source": "Jewelry", "target": "Драгоценности", "protectedTokens": []}
+{"uid": "TextDatabase/04702", "ordinal": 4702, "id": "LOOT_PHARMACEUTICALS_NAME", "source": "Pharmaceuticals", "target": "Медикаменты", "protectedTokens": []}
+{"uid": "TextDatabase/04703", "ordinal": 4703, "id": "LOOT_MARIJUANA_NAME", "source": "Weed", "target": "Травка", "protectedTokens": []}
+{"uid": "TextDatabase/04704", "ordinal": 4704, "id": "LOOT_ALCOHOL_NAME", "source": "Alcohol", "target": "Алкоголь", "protectedTokens": []}

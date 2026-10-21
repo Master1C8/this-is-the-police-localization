@@ -1,0 +1,90 @@
+{
+  "kind": "bounded-delta-closure-with-unreviewed-prior-dependencies-retained",
+  "candidateSha256": "89e241de7730a07c642727e21abe4065d180dbf4b409249eb93918aeb9736919",
+  "previousDirectory": "localization/review/ru-correction-cycle-01/closure-02",
+  "previousManifestSha256": "825cc2c4892cf4b18e6d7325e0fd93bb35bf06baa201997a518bc995be6087da",
+  "changedOccurrences": 1,
+  "closureOccurrences": 1692,
+  "nonemptyClosureOccurrences": 1411,
+  "componentCounts": {
+    "changed": 1,
+    "owning-context": 1115,
+    "repetitions": 211,
+    "concepts-referents": 494,
+    "runtime-bindings": 202,
+    "mandatory-regressions": 11,
+    "unreviewed-prior-corrections": 207
+  },
+  "addedOccurrences": 18,
+  "removedOccurrences": 0,
+  "artifacts": {
+    "changed.json": {
+      "sha256": "e46bff30b642eb58f6f9ae8bcd6fcb31b510b530c911ce6085a37cca75f35750",
+      "bytes": 147
+    },
+    "owning-context.json": {
+      "sha256": "7ef9a7052f2ba4577847206167006f95b35725108a38c4f349cb6a9e96321775",
+      "bytes": 166776
+    },
+    "repetitions.json": {
+      "sha256": "41aa2465f39de1a022a21fe7d6e8de90fe18aa845054590d55e630441b921e60",
+      "bytes": 36749
+    },
+    "concepts-referents.json": {
+      "sha256": "d9d8f9662e8ba5d51a500e75143c051df0e9a1a27c7737de7a52dc0bbcc8674e",
+      "bytes": 66760
+    },
+    "runtime-bindings.json": {
+      "sha256": "cdee44fc4a4beadc80eb2c9dbab3b80da7158a7011085ed5cb253d197937ad84",
+      "bytes": 35374
+    },
+    "mandatory-regressions.json": {
+      "sha256": "47374f316ee63f1575f0611bd028d6d798dbaf152defd5b1a0e352a498af9f16",
+      "bytes": 1524
+    },
+    "unreviewed-prior-corrections.json": {
+      "sha256": "7f915575181699ec34112b5112b5c5a13c1c3c426ca4d1d99a0ac79cce846286",
+      "bytes": 28006
+    },
+    "closure-ids.txt": {
+      "sha256": "046fdbfd13aae1be8dbbd529d7674d1a352df306a38ca5e51617bcd04fab715a",
+      "bytes": 32191
+    },
+    "changed-ids.txt": {
+      "sha256": "a5eb49a86c418796f20f109c04eb13ba40e7dacb7a1bf240185ca5aae6c4f8a7",
+      "bytes": 19
+    },
+    "added-ids.txt": {
+      "sha256": "4d0863d6fc435bbf9d78ba27f9d2d51889f8d4d58e5d32832c0ba0f6c878df25",
+      "bytes": 342
+    },
+    "removed-ids.txt": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "review-rows.jsonl": {
+      "sha256": "f225bd17c8509177a292976137006b53f19d8443e0ba926dbf224e8db561a44c",
+      "bytes": 747271
+    }
+  },
+  "newline": "UTF-8 LF; nonempty lists end in LF",
+  "independentReview": "unavailable; all1692 current closure rows remain pending independent review",
+  "authorDeltaReview": "localization/review/ru-correction-cycle-02/author-delta-review.json",
+  "contextComponents": {
+    "localization/review/ru-correction-cycle-02/evidence/special-assignment-il.json": "6eb9b8911e3e01b5718983c9a6ca193eae62bcd5b6202917040d625154b441ee",
+    "source/evidence/SpecialAssignmentDatabase.json": "5b8c00f021944d83d947b2e1c1037a61437a9954731f3c824da682423db5f28b",
+    "localization/review/ru-correction-cycle-01/application-receipt.json": "f16e856d1e96b496af6b600d7096330e1700a6466669c795e2723dd281b83153",
+    "localization/review/ru-correction-cycle-01/closure-02/manifest.json": "825cc2c4892cf4b18e6d7325e0fd93bb35bf06baa201997a518bc995be6087da",
+    "localization/review/ru-correction-cycle-01/closure-02/closure-ids.txt": "a456f056acdb5de31586885cac89fa73d15b7d757c920ccbef390858b373c2cc",
+    "source/glossary-ru.json": "43624bb87654f84143e6e7db4516a96e11e200a6fb08895f1dd6a441aef01e15",
+    "source/glossary.draft.json": "f763ac1a3cc869a123464834b35687c1d3e1d23b37758eb98b7579b8043e28cd",
+    "localization/review/mandatory-regressions.json": "f97b6e3eee7e268a0a2795f640d71f54abffc472e8cbd6e8f9e8ee820aa16427",
+    "scripts/apply-ru-delta.py": "a5dba0b7ffdffd896e5e46ccffeff949b548df29d12ce57a15a033b228a3aab4",
+    "localization/assets/text/source.en.jsonl": "06345d938d61582b97c96e7a076156afbfe40092d2e9208eb6b792dc316efe85",
+    "localization/assets/text/extensions/ui-source.en.jsonl": "e3ec511c28dc76d2169fd9d005088d5f68ea9cf9d2327ce149ee43b4479c39ce",
+    "localization/assets/text/extensions/code-source.en.jsonl": "b9413508fdb5fe7be593bc709b39a93af0fcf47898fe946cb4f5c1de1c05a152"
+  },
+  "recipeSha256": "71469679f53ae82bedbd8b001584a427db948eb655bb84a9e3edee481be7cfa3",
+  "semantics": "No new reading credited by generation. Prior full read and actual18row author delta read remain separate receipts.",
+  "nextReview": "A first independent review must cover the complete retained closure; no earlier independent coverage exists."
+}

@@ -1,0 +1,68 @@
+{"uid": "TextDatabase/06389", "ordinal": 6389, "id": "1-10a", "source": "Vehicular Accident", "target": "ДТП", "protectedTokens": []}
+{"uid": "TextDatabase/06390", "ordinal": 6390, "id": "1-10b", "source": "Hit and Run", "target": "Наезд и бегство с места ДТП", "protectedTokens": []}
+{"uid": "TextDatabase/06391", "ordinal": 6391, "id": "1-11", "source": "Reckless Driving", "target": "Опасное вождение", "protectedTokens": []}
+{"uid": "TextDatabase/06392", "ordinal": 6392, "id": "1-12", "source": "Driving Under the Influence", "target": "Вождение в состоянии опьянения", "protectedTokens": []}
+{"uid": "TextDatabase/06393", "ordinal": 6393, "id": "1-13a", "source": "Attempted Carjacking", "target": "Попытка угона", "protectedTokens": []}
+{"uid": "TextDatabase/06394", "ordinal": 6394, "id": "1-13b", "source": "Carjacking", "target": "Угон", "protectedTokens": []}
+{"uid": "TextDatabase/06395", "ordinal": 6395, "id": "2-10", "source": "Disorderly Conduct", "target": "Нарушение общественного порядка", "protectedTokens": []}
+{"uid": "TextDatabase/06396", "ordinal": 6396, "id": "2-11", "source": "Vandalism", "target": "Вандализм", "protectedTokens": []}
+{"uid": "TextDatabase/06397", "ordinal": 6397, "id": "2-12", "source": "Destruction of Property", "target": "Порча имущества", "protectedTokens": []}
+{"uid": "TextDatabase/06398", "ordinal": 6398, "id": "2-13", "source": "Noise Complaint", "target": "Жалоба на шум", "protectedTokens": []}
+{"uid": "TextDatabase/06399", "ordinal": 6399, "id": "2-14", "source": "Public Indecency", "target": "Непристойное поведение в общественном месте", "protectedTokens": []}
+{"uid": "TextDatabase/06400", "ordinal": 6400, "id": "2-15", "source": "Mass Riot", "target": "Массовые беспорядки", "protectedTokens": []}
+{"uid": "TextDatabase/06401", "ordinal": 6401, "id": "2-16", "source": "Unlawful Assembly", "target": "Незаконное собрание", "protectedTokens": []}
+{"uid": "TextDatabase/06402", "ordinal": 6402, "id": "3-10", "source": "Domestic Disturbance", "target": "Семейный скандал", "protectedTokens": []}
+{"uid": "TextDatabase/06403", "ordinal": 6403, "id": "3-11a", "source": "Fight", "target": "Драка", "protectedTokens": []}
+{"uid": "TextDatabase/06404", "ordinal": 6404, "id": "3-11b", "source": "Massive Fight", "target": "Массовая драка", "protectedTokens": []}
+{"uid": "TextDatabase/06405", "ordinal": 6405, "id": "4-10a", "source": "Attempted Murder", "target": "Покушение на убийство", "protectedTokens": []}
+{"uid": "TextDatabase/06406", "ordinal": 6406, "id": "4-10b", "source": "Homicide", "target": "Убийство", "protectedTokens": []}
+{"uid": "TextDatabase/06407", "ordinal": 6407, "id": "4-10c", "source": "Massacre", "target": "Массовое убийство", "protectedTokens": []}
+{"uid": "TextDatabase/06408", "ordinal": 6408, "id": "4-11", "source": "Suicide Threat", "target": "Угроза самоубийства", "protectedTokens": []}
+{"uid": "TextDatabase/06409", "ordinal": 6409, "id": "4-12a", "source": "Assault", "target": "Нападение", "protectedTokens": []}
+{"uid": "TextDatabase/06410", "ordinal": 6410, "id": "4-12b", "source": "Assault with a Deadly Weapon", "target": "Нападение со смертоносным оружием", "protectedTokens": []}
+{"uid": "TextDatabase/06411", "ordinal": 6411, "id": "4-12c", "source": "Assault with an Offensive Weapon", "target": "Нападение с оружием", "protectedTokens": []}
+{"uid": "TextDatabase/06412", "ordinal": 6412, "id": "4-13", "source": "Animal Assault", "target": "Нападение животного", "protectedTokens": []}
+{"uid": "TextDatabase/06413", "ordinal": 6413, "id": "4-14", "source": "Child Abuse", "target": "Жестокое обращение с ребёнком", "protectedTokens": []}
+{"uid": "TextDatabase/06414", "ordinal": 6414, "id": "4-15", "source": "Reckless Endangerment", "target": "Создание опасности по неосторожности", "protectedTokens": []}
+{"uid": "TextDatabase/06415", "ordinal": 6415, "id": "4-16", "source": "Animal Abuse", "target": "Жестокое обращение с животными", "protectedTokens": []}
+{"uid": "TextDatabase/06416", "ordinal": 6416, "id": "4-17", "source": "Threatening Phone Calls", "target": "Угрозы по телефону", "protectedTokens": []}
+{"uid": "TextDatabase/06417", "ordinal": 6417, "id": "5-10", "source": "Shooting", "target": "Стрельба", "protectedTokens": []}
+{"uid": "TextDatabase/06418", "ordinal": 6418, "id": "5-11", "source": "Firefight", "target": "Перестрелка", "protectedTokens": []}
+{"uid": "TextDatabase/06419", "ordinal": 6419, "id": "6-10", "source": "Harassment", "target": "Домогательства", "protectedTokens": []}
+{"uid": "TextDatabase/06420", "ordinal": 6420, "id": "6-11", "source": "Rape", "target": "Изнасилование", "protectedTokens": []}
+{"uid": "TextDatabase/06421", "ordinal": 6421, "id": "6-12", "source": "Prostitution", "target": "Проституция", "protectedTokens": []}
+{"uid": "TextDatabase/06422", "ordinal": 6422, "id": "6-13", "source": "Child Molestation", "target": "Растление ребёнка", "protectedTokens": []}
+{"uid": "TextDatabase/06423", "ordinal": 6423, "id": "7-10a", "source": "Hostage Situation", "target": "Захват заложников", "protectedTokens": []}
+{"uid": "TextDatabase/06424", "ordinal": 6424, "id": "7-10b", "source": "Hostage Situation with a Fatal Casualty", "target": "Захват заложников с гибелью человека", "protectedTokens": []}
+{"uid": "TextDatabase/06425", "ordinal": 6425, "id": "7-11", "source": "Imprisonment", "target": "Незаконное лишение свободы", "protectedTokens": []}
+{"uid": "TextDatabase/06426", "ordinal": 6426, "id": "7-12", "source": "Abduction", "target": "Похищение", "protectedTokens": []}
+{"uid": "TextDatabase/06427", "ordinal": 6427, "id": "7-13", "source": "Missing Person", "target": "Пропавший человек", "protectedTokens": []}
+{"uid": "TextDatabase/06428", "ordinal": 6428, "id": "8-10", "source": "Breaking and Entering", "target": "Проникновение со взломом", "protectedTokens": []}
+{"uid": "TextDatabase/06429", "ordinal": 6429, "id": "8-11", "source": "Trespassing", "target": "Незаконное проникновение", "protectedTokens": []}
+{"uid": "TextDatabase/06430", "ordinal": 6430, "id": "9-10a", "source": "Attempted Robbery", "target": "Попытка ограбления", "protectedTokens": []}
+{"uid": "TextDatabase/06431", "ordinal": 6431, "id": "9-10b", "source": "Robbery", "target": "Ограбление", "protectedTokens": []}
+{"uid": "TextDatabase/06432", "ordinal": 6432, "id": "9-10c", "source": "Armed Robbery", "target": "Вооружённое ограбление", "protectedTokens": []}
+{"uid": "TextDatabase/06433", "ordinal": 6433, "id": "9-11", "source": "Theft", "target": "Кража", "protectedTokens": []}
+{"uid": "TextDatabase/06434", "ordinal": 6434, "id": "9-12", "source": "Extortion", "target": "Вымогательство", "protectedTokens": []}
+{"uid": "TextDatabase/06435", "ordinal": 6435, "id": "9-13", "source": "Receiving Stolen Property", "target": "Получение краденого", "protectedTokens": []}
+{"uid": "TextDatabase/06436", "ordinal": 6436, "id": "10-10a", "source": "Bomb Threat", "target": "Угроза взрыва", "protectedTokens": []}
+{"uid": "TextDatabase/06437", "ordinal": 6437, "id": "10-10b", "source": "Explosion", "target": "Взрыв", "protectedTokens": []}
+{"uid": "TextDatabase/06438", "ordinal": 6438, "id": "10-11a", "source": "Terror Threat", "target": "Угроза теракта", "protectedTokens": []}
+{"uid": "TextDatabase/06439", "ordinal": 6439, "id": "10-11b", "source": "Terrorism", "target": "Терроризм", "protectedTokens": []}
+{"uid": "TextDatabase/06440", "ordinal": 6440, "id": "11-10", "source": "Smuggling", "target": "Контрабанда", "protectedTokens": []}
+{"uid": "TextDatabase/06441", "ordinal": 6441, "id": "11-11a", "source": "Drug Trafficking", "target": "Наркоторговля", "protectedTokens": []}
+{"uid": "TextDatabase/06442", "ordinal": 6442, "id": "11-11b", "source": "Drug Sales", "target": "Продажа наркотиков", "protectedTokens": []}
+{"uid": "TextDatabase/06443", "ordinal": 6443, "id": "11-11c", "source": "Drug Manufacturing", "target": "Производство наркотиков", "protectedTokens": []}
+{"uid": "TextDatabase/06444", "ordinal": 6444, "id": "11-11d", "source": "Drug Use", "target": "Употребление наркотиков", "protectedTokens": []}
+{"uid": "TextDatabase/06445", "ordinal": 6445, "id": "11-11e", "source": "Drug Possession", "target": "Хранение наркотиков", "protectedTokens": []}
+{"uid": "TextDatabase/06446", "ordinal": 6446, "id": "11-12", "source": "Human Trafficking", "target": "Торговля людьми", "protectedTokens": []}
+{"uid": "TextDatabase/06447", "ordinal": 6447, "id": "11-13", "source": "Illegal Arms Sales", "target": "Незаконная торговля оружием", "protectedTokens": []}
+{"uid": "TextDatabase/06448", "ordinal": 6448, "id": "12-10", "source": "Suspicious Individual", "target": "Подозрительная личность", "protectedTokens": []}
+{"uid": "TextDatabase/06449", "ordinal": 6449, "id": "12-11", "source": "Suspicious Item", "target": "Подозрительный предмет", "protectedTokens": []}
+{"uid": "TextDatabase/06450", "ordinal": 6450, "id": "13-10", "source": "Fraud", "target": "Мошенничество", "protectedTokens": []}
+{"uid": "TextDatabase/06451", "ordinal": 6451, "id": "13-11", "source": "Counterfeiting", "target": "Фальшивомонетничество", "protectedTokens": []}
+{"uid": "TextDatabase/06452", "ordinal": 6452, "id": "13-12", "source": "Police Impersonation", "target": "Выдача себя за полицейского", "protectedTokens": []}
+{"uid": "TextDatabase/06453", "ordinal": 6453, "id": "14-10", "source": "Abuse of Authority", "target": "Злоупотребление полномочиями", "protectedTokens": []}
+{"uid": "TextDatabase/06454", "ordinal": 6454, "id": "14-11", "source": "Abuse of Emergency Services", "target": "Злоупотребление вызовами экстренных служб", "protectedTokens": []}
+{"uid": "TextDatabase/06455", "ordinal": 6455, "id": "15-10", "source": "Illegal Business Activities", "target": "Незаконное предпринимательство", "protectedTokens": []}
+{"uid": "TextDatabase/06456", "ordinal": 6456, "id": "15-11", "source": "Illegal Sales", "target": "Незаконная торговля", "protectedTokens": []}

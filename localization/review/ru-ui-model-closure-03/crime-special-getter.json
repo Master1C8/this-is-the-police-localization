@@ -1,0 +1,5 @@
+{
+  "target": "body:CrimeResult::get_SpecialReport",
+  "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "matches": []
+}

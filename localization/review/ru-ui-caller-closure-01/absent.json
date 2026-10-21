@@ -1,0 +1,1146 @@
+{
+  "target": "AbsentEmployeeWindow::Show",
+  "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "matches": [
+    {
+      "type": "InYourFaceMission",
+      "method": "System.Void InYourFaceMission::ShowShiftMessage(System.Action)",
+      "hits": [
+        107
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldfld",
+          "operand": "System.Collections.Generic.List\u00601\u003CEmployee\u003E InYourFaceMission::chosenCops"
+        },
+        {
+          "offset": 6,
+          "op": "brtrue",
+          "operand": "IL_0012: ldarg.0"
+        },
+        {
+          "offset": 11,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 12,
+          "op": "callvirt",
+          "operand": "System.Void System.Action::Invoke()"
+        },
+        {
+          "offset": 17,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 18,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 19,
+          "op": "call",
+          "operand": "System.String InYourFaceMission::get_Result()"
+        },
+        {
+          "offset": 24,
+          "op": "ldstr",
+          "operand": "\u003Cb\u003E"
+        },
+        {
+          "offset": 29,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 30,
+          "op": "ldfld",
+          "operand": "System.Collections.Generic.List\u00601\u003CEmployee\u003E InYourFaceMission::chosenCops"
+        },
+        {
+          "offset": 35,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 36,
+          "op": "callvirt",
+          "operand": "!0 System.Collections.Generic.List\u00601\u003CEmployee\u003E::get_Item(System.Int32)"
+        },
+        {
+          "offset": 41,
+          "op": "callvirt",
+          "operand": "System.String Employee::get_Surname()"
+        },
+        {
+          "offset": 46,
+          "op": "ldstr",
+          "operand": "\u003C/b\u003E"
+        },
+        {
+          "offset": 51,
+          "op": "call",
+          "operand": "System.String System.String::Concat(System.String,System.String,System.String)"
+        },
+        {
+          "offset": 56,
+          "op": "ldstr",
+          "operand": "\u003Cb\u003E"
+        },
+        {
+          "offset": 61,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 62,
+          "op": "ldfld",
+          "operand": "System.Collections.Generic.List\u00601\u003CEmployee\u003E InYourFaceMission::chosenCops"
+        },
+        {
+          "offset": 67,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 68,
+          "op": "callvirt",
+          "operand": "!0 System.Collections.Generic.List\u00601\u003CEmployee\u003E::get_Item(System.Int32)"
+        },
+        {
+          "offset": 73,
+          "op": "callvirt",
+          "operand": "System.String Employee::get_Surname()"
+        },
+        {
+          "offset": 78,
+          "op": "ldstr",
+          "operand": "\u003C/b\u003E"
+        },
+        {
+          "offset": 83,
+          "op": "call",
+          "operand": "System.String System.String::Concat(System.String,System.String,System.String)"
+        },
+        {
+          "offset": 88,
+          "op": "call",
+          "operand": "System.String System.String::Format(System.String,System.Object,System.Object)"
+        },
+        {
+          "offset": 93,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 94,
+          "op": "call",
+          "operand": "T BaseWindowSingleton\u00601\u003CAbsentEmployeeWindow\u003E::get_Instance()"
+        },
+        {
+          "offset": 99,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 100,
+          "op": "ldfld",
+          "operand": "System.Collections.Generic.List\u00601\u003CEmployee\u003E InYourFaceMission::chosenCops"
+        },
+        {
+          "offset": 105,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 106,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 107,
+          "op": "callvirt",
+          "operand": "System.Void AbsentEmployeeWindow::Show(System.Collections.Generic.List\u00601\u003CEmployee\u003E,System.String,System.Action)"
+        },
+        {
+          "offset": 112,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 113,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 114,
+          "op": "stfld",
+          "operand": "System.Collections.Generic.List\u00601\u003CEmployee\u003E InYourFaceMission::chosenCops"
+        },
+        {
+          "offset": 119,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 120,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 125,
+          "op": "callvirt",
+          "operand": "System.Int32 GameState::get_Day()"
+        },
+        {
+          "offset": 130,
+          "op": "call",
+          "operand": "System.Void InYourFaceMission::set_MessageDay(System.Int32)"
+        },
+        {
+          "offset": 135,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "AbsentEmployeeWindow",
+      "method": "System.Void AbsentEmployeeWindow::Show(Employee,System.String,System.Action)",
+      "hits": [
+        52
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "callvirt",
+          "operand": "System.Boolean Employee::get_IsGoingToAcademy()"
+        },
+        {
+          "offset": 6,
+          "op": "brtrue",
+          "operand": "IL_0016: ldarg.3"
+        },
+        {
+          "offset": 11,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 12,
+          "op": "callvirt",
+          "operand": "System.Boolean Employee::get_IsGoingToBarbecue()"
+        },
+        {
+          "offset": 17,
+          "op": "brfalse",
+          "operand": "IL_0023: ldarg.0"
+        },
+        {
+          "offset": 22,
+          "op": "ldarg.3",
+          "operand": null
+        },
+        {
+          "offset": 23,
+          "op": "brfalse",
+          "operand": "IL_0022: ret"
+        },
+        {
+          "offset": 28,
+          "op": "ldarg.3",
+          "operand": null
+        },
+        {
+          "offset": 29,
+          "op": "callvirt",
+          "operand": "System.Void System.Action::Invoke()"
+        },
+        {
+          "offset": 34,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 35,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 36,
+          "op": "newobj",
+          "operand": "System.Void System.Collections.Generic.List\u00601\u003CEmployee\u003E::.ctor()"
+        },
+        {
+          "offset": 41,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 42,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 43,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 44,
+          "op": "callvirt",
+          "operand": "System.Void System.Collections.Generic.List\u00601\u003CEmployee\u003E::Add(!0)"
+        },
+        {
+          "offset": 49,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 50,
+          "op": "ldarg.2",
+          "operand": null
+        },
+        {
+          "offset": 51,
+          "op": "ldarg.3",
+          "operand": null
+        },
+        {
+          "offset": 52,
+          "op": "call",
+          "operand": "System.Void AbsentEmployeeWindow::Show(System.Collections.Generic.List\u00601\u003CEmployee\u003E,System.String,System.Action)"
+        },
+        {
+          "offset": 57,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "ShiftWindow",
+      "method": "System.Void ShiftWindow::ShowAbsentEmployeeMessage(System.Collections.Generic.List\u00601\u003CEmployee\u003E,System.Int32,System.Action)",
+      "hits": [
+        141
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "newobj",
+          "operand": "System.Void ShiftWindow/\u003CShowAbsentEmployeeMessage\u003Ec__AnonStorey10A::.ctor()"
+        },
+        {
+          "offset": 5,
+          "op": "stloc.1",
+          "operand": null
+        },
+        {
+          "offset": 6,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 7,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 8,
+          "op": "stfld",
+          "operand": "System.Collections.Generic.List\u00601\u003CEmployee\u003E ShiftWindow/\u003CShowAbsentEmployeeMessage\u003Ec__AnonStorey10A::list"
+        },
+        {
+          "offset": 13,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 14,
+          "op": "ldarg.2",
+          "operand": null
+        },
+        {
+          "offset": 15,
+          "op": "stfld",
+          "operand": "System.Int32 ShiftWindow/\u003CShowAbsentEmployeeMessage\u003Ec__AnonStorey10A::index"
+        },
+        {
+          "offset": 20,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 21,
+          "op": "ldarg.3",
+          "operand": null
+        },
+        {
+          "offset": 22,
+          "op": "stfld",
+          "operand": "System.Action ShiftWindow/\u003CShowAbsentEmployeeMessage\u003Ec__AnonStorey10A::callback"
+        },
+        {
+          "offset": 27,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 28,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 29,
+          "op": "stfld",
+          "operand": "ShiftWindow ShiftWindow/\u003CShowAbsentEmployeeMessage\u003Ec__AnonStorey10A::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 34,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 39,
+          "op": "callvirt",
+          "operand": "System.Int32 GameState::get_Day()"
+        },
+        {
+          "offset": 44,
+          "op": "ldc.i4.2",
+          "operand": null
+        },
+        {
+          "offset": 45,
+          "op": "ble",
+          "operand": "IL_0048: ldloc.1"
+        },
+        {
+          "offset": 50,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 51,
+          "op": "ldfld",
+          "operand": "System.Collections.Generic.List\u00601\u003CEmployee\u003E ShiftWindow/\u003CShowAbsentEmployeeMessage\u003Ec__AnonStorey10A::list"
+        },
+        {
+          "offset": 56,
+          "op": "callvirt",
+          "operand": "System.Int32 System.Collections.Generic.List\u00601\u003CEmployee\u003E::get_Count()"
+        },
+        {
+          "offset": 61,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 62,
+          "op": "ldfld",
+          "operand": "System.Int32 ShiftWindow/\u003CShowAbsentEmployeeMessage\u003Ec__AnonStorey10A::index"
+        },
+        {
+          "offset": 67,
+          "op": "bgt",
+          "operand": "IL_0054: ldloc.1"
+        },
+        {
+          "offset": 72,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 73,
+          "op": "ldfld",
+          "operand": "System.Action ShiftWindow/\u003CShowAbsentEmployeeMessage\u003Ec__AnonStorey10A::callback"
+        },
+        {
+          "offset": 78,
+          "op": "callvirt",
+          "operand": "System.Void System.Action::Invoke()"
+        },
+        {
+          "offset": 83,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 84,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 85,
+          "op": "ldfld",
+          "operand": "System.Collections.Generic.List\u00601\u003CEmployee\u003E ShiftWindow/\u003CShowAbsentEmployeeMessage\u003Ec__AnonStorey10A::list"
+        },
+        {
+          "offset": 90,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 91,
+          "op": "ldfld",
+          "operand": "System.Int32 ShiftWindow/\u003CShowAbsentEmployeeMessage\u003Ec__AnonStorey10A::index"
+        },
+        {
+          "offset": 96,
+          "op": "callvirt",
+          "operand": "!0 System.Collections.Generic.List\u00601\u003CEmployee\u003E::get_Item(System.Int32)"
+        },
+        {
+          "offset": 101,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 102,
+          "op": "call",
+          "operand": "T BaseWindowSingleton\u00601\u003CAbsentEmployeeWindow\u003E::get_Instance()"
+        },
+        {
+          "offset": 107,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 108,
+          "op": "ldstr",
+          "operand": "EmployeeAbsentMessage"
+        },
+        {
+          "offset": 113,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 118,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 119,
+          "op": "callvirt",
+          "operand": "System.String Employee::get_Surname()"
+        },
+        {
+          "offset": 124,
+          "op": "call",
+          "operand": "System.String System.String::Format(System.String,System.Object)"
+        },
+        {
+          "offset": 129,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 130,
+          "op": "ldftn",
+          "operand": "System.Void ShiftWindow/\u003CShowAbsentEmployeeMessage\u003Ec__AnonStorey10A::\u003C\u003Em__1A7()"
+        },
+        {
+          "offset": 136,
+          "op": "newobj",
+          "operand": "System.Void System.Action::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 141,
+          "op": "callvirt",
+          "operand": "System.Void AbsentEmployeeWindow::Show(Employee,System.String,System.Action)"
+        },
+        {
+          "offset": 146,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "ShiftWindow",
+      "method": "System.Void ShiftWindow::DoResignations(System.Action)",
+      "hits": [
+        192
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 5,
+          "op": "callvirt",
+          "operand": "System.Boolean GameState::get_IsSandbox()"
+        },
+        {
+          "offset": 10,
+          "op": "brtrue",
+          "operand": "IL_003c: ldarg.1"
+        },
+        {
+          "offset": 15,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 20,
+          "op": "callvirt",
+          "operand": "System.Int32 GameState::get_Day()"
+        },
+        {
+          "offset": 25,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 30,
+          "op": "ldfld",
+          "operand": "System.Int32 GameParametersDatabase::PsychoTestResultDay"
+        },
+        {
+          "offset": 35,
+          "op": "bne.un",
+          "operand": "IL_003c: ldarg.1"
+        },
+        {
+          "offset": 40,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 45,
+          "op": "callvirt",
+          "operand": "Jack GameState::get_Jack()"
+        },
+        {
+          "offset": 50,
+          "op": "callvirt",
+          "operand": "System.Boolean Jack::get_PsychoTestPassed()"
+        },
+        {
+          "offset": 55,
+          "op": "brtrue",
+          "operand": "IL_0043: ldnull"
+        },
+        {
+          "offset": 60,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 61,
+          "op": "callvirt",
+          "operand": "System.Void System.Action::Invoke()"
+        },
+        {
+          "offset": 66,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 67,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 68,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 69,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 74,
+          "op": "callvirt",
+          "operand": "Jack GameState::get_Jack()"
+        },
+        {
+          "offset": 79,
+          "op": "callvirt",
+          "operand": "System.Boolean Jack::get_HasPsychoVinyl()"
+        },
+        {
+          "offset": 84,
+          "op": "brfalse",
+          "operand": "IL_0065: ldarg.0"
+        },
+        {
+          "offset": 89,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 90,
+          "op": "call",
+          "operand": "Employee ShiftWindow::GetWorstFemaleCop()"
+        },
+        {
+          "offset": 95,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 96,
+          "op": "br",
+          "operand": "IL_006c: ldloc.0"
+        },
+        {
+          "offset": 101,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 102,
+          "op": "call",
+          "operand": "Employee ShiftWindow::GetBestMaleCop()"
+        },
+        {
+          "offset": 107,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 108,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 109,
+          "op": "brtrue",
+          "operand": "IL_0079: call GameState GameManager::get_State()"
+        },
+        {
+          "offset": 114,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 115,
+          "op": "callvirt",
+          "operand": "System.Void System.Action::Invoke()"
+        },
+        {
+          "offset": 120,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 121,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 126,
+          "op": "callvirt",
+          "operand": "EmployeeCollection GameState::get_Employees()"
+        },
+        {
+          "offset": 131,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 132,
+          "op": "callvirt",
+          "operand": "System.Void EmployeeCollection::FireLegally(Employee)"
+        },
+        {
+          "offset": 137,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 138,
+          "op": "stloc.1",
+          "operand": null
+        },
+        {
+          "offset": 139,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 140,
+          "op": "ldfld",
+          "operand": "System.Collections.Generic.Dictionary\u00602\u003CSystem.String,EmployeeCard\u003E ShiftWindow::cards"
+        },
+        {
+          "offset": 145,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 146,
+          "op": "callvirt",
+          "operand": "System.String Employee::get_Id()"
+        },
+        {
+          "offset": 151,
+          "op": "ldloca.s",
+          "operand": "V_1"
+        },
+        {
+          "offset": 153,
+          "op": "callvirt",
+          "operand": "System.Boolean System.Collections.Generic.Dictionary\u00602\u003CSystem.String,EmployeeCard\u003E::TryGetValue(!0,!1\u0026)"
+        },
+        {
+          "offset": 158,
+          "op": "brfalse",
+          "operand": "IL_00af: call T BaseWindowSingleton\u00601\u003CAbsentEmployeeWindow\u003E::get_Instance()"
+        },
+        {
+          "offset": 163,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 164,
+          "op": "callvirt",
+          "operand": "!!0 UnityEngine.Component::GetComponent\u003CUnityEngine.UI.Button\u003E()"
+        },
+        {
+          "offset": 169,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 170,
+          "op": "callvirt",
+          "operand": "System.Void UnityEngine.UI.Selectable::set_interactable(System.Boolean)"
+        },
+        {
+          "offset": 175,
+          "op": "call",
+          "operand": "T BaseWindowSingleton\u00601\u003CAbsentEmployeeWindow\u003E::get_Instance()"
+        },
+        {
+          "offset": 180,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 181,
+          "op": "ldstr",
+          "operand": "PsychoTestResignationMessage"
+        },
+        {
+          "offset": 186,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 191,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 192,
+          "op": "callvirt",
+          "operand": "System.Void AbsentEmployeeWindow::Show(Employee,System.String,System.Action)"
+        },
+        {
+          "offset": 197,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "ShiftWindow",
+      "method": "System.Void ShiftWindow::DoAtticusResignation(System.Action)",
+      "hits": [
+        182
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "newobj",
+          "operand": "System.Void ShiftWindow/\u003CDoAtticusResignation\u003Ec__AnonStorey10D::.ctor()"
+        },
+        {
+          "offset": 5,
+          "op": "stloc.2",
+          "operand": null
+        },
+        {
+          "offset": 6,
+          "op": "ldloc.2",
+          "operand": null
+        },
+        {
+          "offset": 7,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 8,
+          "op": "stfld",
+          "operand": "System.Action ShiftWindow/\u003CDoAtticusResignation\u003Ec__AnonStorey10D::callback"
+        },
+        {
+          "offset": 13,
+          "op": "ldloc.2",
+          "operand": null
+        },
+        {
+          "offset": 14,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 15,
+          "op": "stfld",
+          "operand": "ShiftWindow ShiftWindow/\u003CDoAtticusResignation\u003Ec__AnonStorey10D::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 20,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 25,
+          "op": "callvirt",
+          "operand": "Atticus GameState::get_Atticus()"
+        },
+        {
+          "offset": 30,
+          "op": "callvirt",
+          "operand": "System.Collections.Generic.List\u00601\u003CEmployee\u003E Atticus::get_FiredEmployees()"
+        },
+        {
+          "offset": 35,
+          "op": "callvirt",
+          "operand": "System.Int32 System.Collections.Generic.List\u00601\u003CEmployee\u003E::get_Count()"
+        },
+        {
+          "offset": 40,
+          "op": "brtrue",
+          "operand": "IL_0039: call GameState GameManager::get_State()"
+        },
+        {
+          "offset": 45,
+          "op": "ldloc.2",
+          "operand": null
+        },
+        {
+          "offset": 46,
+          "op": "ldfld",
+          "operand": "System.Action ShiftWindow/\u003CDoAtticusResignation\u003Ec__AnonStorey10D::callback"
+        },
+        {
+          "offset": 51,
+          "op": "callvirt",
+          "operand": "System.Void System.Action::Invoke()"
+        },
+        {
+          "offset": 56,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 57,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 62,
+          "op": "callvirt",
+          "operand": "Atticus GameState::get_Atticus()"
+        },
+        {
+          "offset": 67,
+          "op": "callvirt",
+          "operand": "System.Collections.Generic.List\u00601\u003CEmployee\u003E Atticus::get_FiredEmployees()"
+        },
+        {
+          "offset": 72,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 73,
+          "op": "callvirt",
+          "operand": "!0 System.Collections.Generic.List\u00601\u003CEmployee\u003E::get_Item(System.Int32)"
+        },
+        {
+          "offset": 78,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 79,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 84,
+          "op": "callvirt",
+          "operand": "Atticus GameState::get_Atticus()"
+        },
+        {
+          "offset": 89,
+          "op": "callvirt",
+          "operand": "System.Collections.Generic.List\u00601\u003CEmployee\u003E Atticus::get_FiredEmployees()"
+        },
+        {
+          "offset": 94,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 95,
+          "op": "callvirt",
+          "operand": "System.Void System.Collections.Generic.List\u00601\u003CEmployee\u003E::RemoveAt(System.Int32)"
+        },
+        {
+          "offset": 100,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 105,
+          "op": "callvirt",
+          "operand": "EmployeeCollection GameState::get_Employees()"
+        },
+        {
+          "offset": 110,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 111,
+          "op": "callvirt",
+          "operand": "System.Void EmployeeCollection::FireLegally(Employee)"
+        },
+        {
+          "offset": 116,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 117,
+          "op": "stloc.1",
+          "operand": null
+        },
+        {
+          "offset": 118,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 119,
+          "op": "ldfld",
+          "operand": "System.Collections.Generic.Dictionary\u00602\u003CSystem.String,EmployeeCard\u003E ShiftWindow::cards"
+        },
+        {
+          "offset": 124,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 125,
+          "op": "callvirt",
+          "operand": "System.String Employee::get_Id()"
+        },
+        {
+          "offset": 130,
+          "op": "ldloca.s",
+          "operand": "V_1"
+        },
+        {
+          "offset": 132,
+          "op": "callvirt",
+          "operand": "System.Boolean System.Collections.Generic.Dictionary\u00602\u003CSystem.String,EmployeeCard\u003E::TryGetValue(!0,!1\u0026)"
+        },
+        {
+          "offset": 137,
+          "op": "brfalse",
+          "operand": "IL_009a: call T BaseWindowSingleton\u00601\u003CAbsentEmployeeWindow\u003E::get_Instance()"
+        },
+        {
+          "offset": 142,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 143,
+          "op": "callvirt",
+          "operand": "!!0 UnityEngine.Component::GetComponent\u003CUnityEngine.UI.Button\u003E()"
+        },
+        {
+          "offset": 148,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 149,
+          "op": "callvirt",
+          "operand": "System.Void UnityEngine.UI.Selectable::set_interactable(System.Boolean)"
+        },
+        {
+          "offset": 154,
+          "op": "call",
+          "operand": "T BaseWindowSingleton\u00601\u003CAbsentEmployeeWindow\u003E::get_Instance()"
+        },
+        {
+          "offset": 159,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 160,
+          "op": "ldstr",
+          "operand": "AtticusResignationMessage"
+        },
+        {
+          "offset": 165,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 170,
+          "op": "ldloc.2",
+          "operand": null
+        },
+        {
+          "offset": 171,
+          "op": "ldftn",
+          "operand": "System.Void ShiftWindow/\u003CDoAtticusResignation\u003Ec__AnonStorey10D::\u003C\u003Em__1AB()"
+        },
+        {
+          "offset": 177,
+          "op": "newobj",
+          "operand": "System.Void System.Action::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 182,
+          "op": "callvirt",
+          "operand": "System.Void AbsentEmployeeWindow::Show(Employee,System.String,System.Action)"
+        },
+        {
+          "offset": 187,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    }
+  ]
+}

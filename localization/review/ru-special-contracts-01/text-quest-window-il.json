@@ -1,0 +1,1237 @@
+{
+  "target": "body:TextQuestWindow",
+  "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "matches": [
+    {
+      "type": "TextQuestWindow",
+      "method": "System.Void TextQuestWindow::.ctor()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldc.i4.3",
+          "operand": null
+        },
+        {
+          "offset": 2,
+          "op": "newarr",
+          "operand": "TextQuestAnswers"
+        },
+        {
+          "offset": 7,
+          "op": "stfld",
+          "operand": "TextQuestAnswers[] TextQuestWindow::answers"
+        },
+        {
+          "offset": 12,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 13,
+          "op": "call",
+          "operand": "System.Void BaseWindowSingleton\u00601\u003CTextQuestWindow\u003E::.ctor()"
+        },
+        {
+          "offset": 18,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "TextQuestWindow",
+      "method": "System.Void TextQuestWindow::Show(TextQuest,System.Action\u00601\u003CTextQuestAnswers\u003E)",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "newobj",
+          "operand": "System.Void TextQuestWindow/\u003CShow\u003Ec__AnonStorey102::.ctor()"
+        },
+        {
+          "offset": 5,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 6,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 7,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 8,
+          "op": "stfld",
+          "operand": "TextQuest TextQuestWindow/\u003CShow\u003Ec__AnonStorey102::quest"
+        },
+        {
+          "offset": 13,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 14,
+          "op": "ldarg.2",
+          "operand": null
+        },
+        {
+          "offset": 15,
+          "op": "stfld",
+          "operand": "System.Action\u00601\u003CTextQuestAnswers\u003E TextQuestWindow/\u003CShow\u003Ec__AnonStorey102::callback"
+        },
+        {
+          "offset": 20,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 21,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 22,
+          "op": "stfld",
+          "operand": "TextQuestWindow TextQuestWindow/\u003CShow\u003Ec__AnonStorey102::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 27,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 28,
+          "op": "call",
+          "operand": "UnityEngine.GameObject UnityEngine.Component::get_gameObject()"
+        },
+        {
+          "offset": 33,
+          "op": "callvirt",
+          "operand": "System.Boolean UnityEngine.GameObject::get_activeInHierarchy()"
+        },
+        {
+          "offset": 38,
+          "op": "brfalse",
+          "operand": "IL_005e: ldarg.0"
+        },
+        {
+          "offset": 43,
+          "op": "newobj",
+          "operand": "System.Void TextQuestWindow/\u003CShow\u003Ec__AnonStorey101::.ctor()"
+        },
+        {
+          "offset": 48,
+          "op": "stloc.1",
+          "operand": null
+        },
+        {
+          "offset": 49,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 50,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 51,
+          "op": "stfld",
+          "operand": "TextQuestWindow/\u003CShow\u003Ec__AnonStorey102 TextQuestWindow/\u003CShow\u003Ec__AnonStorey101::\u003C\u003Ef__ref$258"
+        },
+        {
+          "offset": 56,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 57,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 58,
+          "op": "stfld",
+          "operand": "TextQuestWindow TextQuestWindow/\u003CShow\u003Ec__AnonStorey101::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 63,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 64,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 65,
+          "op": "ldfld",
+          "operand": "System.Action\u00601\u003CTextQuestAnswers\u003E TextQuestWindow::callback"
+        },
+        {
+          "offset": 70,
+          "op": "stfld",
+          "operand": "System.Action\u00601\u003CTextQuestAnswers\u003E TextQuestWindow/\u003CShow\u003Ec__AnonStorey101::tempCallback"
+        },
+        {
+          "offset": 75,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 76,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 77,
+          "op": "ldftn",
+          "operand": "System.Void TextQuestWindow/\u003CShow\u003Ec__AnonStorey101::\u003C\u003Em__16A(TextQuestAnswers)"
+        },
+        {
+          "offset": 83,
+          "op": "newobj",
+          "operand": "System.Void System.Action\u00601\u003CTextQuestAnswers\u003E::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 88,
+          "op": "stfld",
+          "operand": "System.Action\u00601\u003CTextQuestAnswers\u003E TextQuestWindow::callback"
+        },
+        {
+          "offset": 93,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 94,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 95,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 96,
+          "op": "ldfld",
+          "operand": "System.Action\u00601\u003CTextQuestAnswers\u003E TextQuestWindow/\u003CShow\u003Ec__AnonStorey102::callback"
+        },
+        {
+          "offset": 101,
+          "op": "stfld",
+          "operand": "System.Action\u00601\u003CTextQuestAnswers\u003E TextQuestWindow::callback"
+        },
+        {
+          "offset": 106,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 107,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 108,
+          "op": "ldfld",
+          "operand": "TextQuest TextQuestWindow/\u003CShow\u003Ec__AnonStorey102::quest"
+        },
+        {
+          "offset": 113,
+          "op": "call",
+          "operand": "System.Void TextQuestWindow::Initailize(TextQuest)"
+        },
+        {
+          "offset": 118,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 119,
+          "op": "callvirt",
+          "operand": "System.Void BaseWindow::Open()"
+        },
+        {
+          "offset": 124,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 125,
+          "op": "call",
+          "operand": "System.Void TextQuestWindow::ShowTutorial()"
+        },
+        {
+          "offset": 130,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "TextQuestWindow",
+      "method": "System.Void TextQuestWindow::OnOptionSelected(System.Int32)",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 2,
+          "op": "stfld",
+          "operand": "System.Int32 TextQuestWindow::selectedIndex"
+        },
+        {
+          "offset": 7,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 8,
+          "op": "callvirt",
+          "operand": "System.Void BaseWindow::Close()"
+        },
+        {
+          "offset": 13,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "TextQuestWindow",
+      "method": "System.Void TextQuestWindow::OnClose()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldfld",
+          "operand": "System.Action\u00601\u003CTextQuestAnswers\u003E TextQuestWindow::callback"
+        },
+        {
+          "offset": 6,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 7,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 8,
+          "op": "brfalse",
+          "operand": "IL_0038: ret"
+        },
+        {
+          "offset": 13,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 14,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 15,
+          "op": "ldfld",
+          "operand": "TextQuestAnswers[] TextQuestWindow::answers"
+        },
+        {
+          "offset": 20,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 21,
+          "op": "ldfld",
+          "operand": "System.Int32 TextQuestWindow::selectedIndex"
+        },
+        {
+          "offset": 26,
+          "op": "ldelem.i4",
+          "operand": null
+        },
+        {
+          "offset": 27,
+          "op": "callvirt",
+          "operand": "System.Void System.Action\u00601\u003CTextQuestAnswers\u003E::Invoke(!0)"
+        },
+        {
+          "offset": 32,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 33,
+          "op": "ldfld",
+          "operand": "System.Action\u00601\u003CTextQuestAnswers\u003E TextQuestWindow::callback"
+        },
+        {
+          "offset": 38,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 39,
+          "op": "call",
+          "operand": "System.Boolean System.MulticastDelegate::op_Equality(System.MulticastDelegate,System.MulticastDelegate)"
+        },
+        {
+          "offset": 44,
+          "op": "brfalse",
+          "operand": "IL_0038: ret"
+        },
+        {
+          "offset": 49,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 50,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 51,
+          "op": "stfld",
+          "operand": "System.Action\u00601\u003CTextQuestAnswers\u003E TextQuestWindow::callback"
+        },
+        {
+          "offset": 56,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "TextQuestWindow",
+      "method": "System.Void TextQuestWindow::Awake()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "call",
+          "operand": "System.Void BaseWindowSingleton\u00601\u003CTextQuestWindow\u003E::Awake()"
+        },
+        {
+          "offset": 6,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "TextQuestWindow",
+      "method": "System.Void TextQuestWindow::Initailize(TextQuest)",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldfld",
+          "operand": "TMPro.TextMeshProUGUI TextQuestWindow::Title"
+        },
+        {
+          "offset": 6,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 7,
+          "op": "callvirt",
+          "operand": "System.String TextQuest::get_Title()"
+        },
+        {
+          "offset": 12,
+          "op": "ldstr",
+          "operand": ": "
+        },
+        {
+          "offset": 17,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 18,
+          "op": "callvirt",
+          "operand": "Location TextQuest::get_Location()"
+        },
+        {
+          "offset": 23,
+          "op": "callvirt",
+          "operand": "System.String Location::get_Name()"
+        },
+        {
+          "offset": 28,
+          "op": "call",
+          "operand": "System.String System.String::Concat(System.String,System.String,System.String)"
+        },
+        {
+          "offset": 33,
+          "op": "callvirt",
+          "operand": "System.Void TMPro.TMP_Text::set_text(System.String)"
+        },
+        {
+          "offset": 38,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 39,
+          "op": "ldfld",
+          "operand": "TMPro.TextMeshProUGUI TextQuestWindow::Title"
+        },
+        {
+          "offset": 44,
+          "op": "callvirt",
+          "operand": "System.String TMPro.TMP_Text::get_text()"
+        },
+        {
+          "offset": 49,
+          "op": "callvirt",
+          "operand": "System.Int32 System.String::get_Length()"
+        },
+        {
+          "offset": 54,
+          "op": "ldc.i4.s",
+          "operand": "30"
+        },
+        {
+          "offset": 56,
+          "op": "ble",
+          "operand": "IL_004e: ldarg.0"
+        },
+        {
+          "offset": 61,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 62,
+          "op": "ldfld",
+          "operand": "TMPro.TextMeshProUGUI TextQuestWindow::Title"
+        },
+        {
+          "offset": 67,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 68,
+          "op": "callvirt",
+          "operand": "System.String TextQuest::get_Title()"
+        },
+        {
+          "offset": 73,
+          "op": "callvirt",
+          "operand": "System.Void TMPro.TMP_Text::set_text(System.String)"
+        },
+        {
+          "offset": 78,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 79,
+          "op": "ldfld",
+          "operand": "TMPro.TextMeshProUGUI TextQuestWindow::Description"
+        },
+        {
+          "offset": 84,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 85,
+          "op": "callvirt",
+          "operand": "System.String TextQuest::get_Description()"
+        },
+        {
+          "offset": 90,
+          "op": "callvirt",
+          "operand": "System.Void TMPro.TMP_Text::set_text(System.String)"
+        },
+        {
+          "offset": 95,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 96,
+          "op": "callvirt",
+          "operand": "SVGImporter.SVGAsset TextQuest::get_VectorImage()"
+        },
+        {
+          "offset": 101,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 102,
+          "op": "call",
+          "operand": "System.Boolean UnityEngine.Object::op_Inequality(UnityEngine.Object,UnityEngine.Object)"
+        },
+        {
+          "offset": 107,
+          "op": "brfalse",
+          "operand": "IL_0092: ldarg.0"
+        },
+        {
+          "offset": 112,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 113,
+          "op": "ldfld",
+          "operand": "SVGImporter.SVGImage TextQuestWindow::QuestVector"
+        },
+        {
+          "offset": 118,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 119,
+          "op": "callvirt",
+          "operand": "System.Void UnityEngine.Behaviour::set_enabled(System.Boolean)"
+        },
+        {
+          "offset": 124,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 125,
+          "op": "ldfld",
+          "operand": "SVGImporter.SVGImage TextQuestWindow::QuestVector"
+        },
+        {
+          "offset": 130,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 131,
+          "op": "callvirt",
+          "operand": "SVGImporter.SVGAsset TextQuest::get_VectorImage()"
+        },
+        {
+          "offset": 136,
+          "op": "callvirt",
+          "operand": "System.Void SVGImporter.SVGImage::set_vectorGraphics(SVGImporter.SVGAsset)"
+        },
+        {
+          "offset": 141,
+          "op": "br",
+          "operand": "IL_00af: ldarg.0"
+        },
+        {
+          "offset": 146,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 147,
+          "op": "ldfld",
+          "operand": "SVGImporter.SVGImage TextQuestWindow::QuestVector"
+        },
+        {
+          "offset": 152,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 153,
+          "op": "callvirt",
+          "operand": "System.Void UnityEngine.Behaviour::set_enabled(System.Boolean)"
+        },
+        {
+          "offset": 158,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 159,
+          "op": "ldfld",
+          "operand": "UnityEngine.UI.Image TextQuestWindow::QuestImage"
+        },
+        {
+          "offset": 164,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 165,
+          "op": "callvirt",
+          "operand": "UnityEngine.Sprite TextQuest::get_Image()"
+        },
+        {
+          "offset": 170,
+          "op": "callvirt",
+          "operand": "System.Void UnityEngine.UI.Image::set_sprite(UnityEngine.Sprite)"
+        },
+        {
+          "offset": 175,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 176,
+          "op": "call",
+          "operand": "System.Void TextQuestWindow::RandomizeAnswers()"
+        },
+        {
+          "offset": 181,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 182,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 183,
+          "op": "br",
+          "operand": "IL_00db: ldloc.0"
+        },
+        {
+          "offset": 188,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 189,
+          "op": "ldfld",
+          "operand": "TMPro.TextMeshProUGUI[] TextQuestWindow::OptionTexts"
+        },
+        {
+          "offset": 194,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 195,
+          "op": "ldelem.ref",
+          "operand": null
+        },
+        {
+          "offset": 196,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 197,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 198,
+          "op": "ldfld",
+          "operand": "TextQuestAnswers[] TextQuestWindow::answers"
+        },
+        {
+          "offset": 203,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 204,
+          "op": "ldelem.i4",
+          "operand": null
+        },
+        {
+          "offset": 205,
+          "op": "callvirt",
+          "operand": "System.String TextQuest::GetAnswerText(TextQuestAnswers)"
+        },
+        {
+          "offset": 210,
+          "op": "callvirt",
+          "operand": "System.Void TMPro.TMP_Text::set_text(System.String)"
+        },
+        {
+          "offset": 215,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 216,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 217,
+          "op": "add",
+          "operand": null
+        },
+        {
+          "offset": 218,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 219,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 220,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 221,
+          "op": "ldfld",
+          "operand": "TextQuestAnswers[] TextQuestWindow::answers"
+        },
+        {
+          "offset": 226,
+          "op": "ldlen",
+          "operand": null
+        },
+        {
+          "offset": 227,
+          "op": "conv.i4",
+          "operand": null
+        },
+        {
+          "offset": 228,
+          "op": "blt",
+          "operand": "IL_00bc: ldarg.0"
+        },
+        {
+          "offset": 233,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "TextQuestWindow",
+      "method": "System.Void TextQuestWindow::RandomizeAnswers()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldc.i4.3",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "newobj",
+          "operand": "System.Void System.Collections.Generic.List\u00601\u003CTextQuestAnswers\u003E::.ctor(System.Int32)"
+        },
+        {
+          "offset": 6,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 7,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 8,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 9,
+          "op": "callvirt",
+          "operand": "System.Void System.Collections.Generic.List\u00601\u003CTextQuestAnswers\u003E::Add(!0)"
+        },
+        {
+          "offset": 14,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 15,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 16,
+          "op": "callvirt",
+          "operand": "System.Void System.Collections.Generic.List\u00601\u003CTextQuestAnswers\u003E::Add(!0)"
+        },
+        {
+          "offset": 21,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 22,
+          "op": "ldc.i4.2",
+          "operand": null
+        },
+        {
+          "offset": 23,
+          "op": "callvirt",
+          "operand": "System.Void System.Collections.Generic.List\u00601\u003CTextQuestAnswers\u003E::Add(!0)"
+        },
+        {
+          "offset": 28,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 29,
+          "op": "stloc.1",
+          "operand": null
+        },
+        {
+          "offset": 30,
+          "op": "br",
+          "operand": "IL_004a: ldloc.1"
+        },
+        {
+          "offset": 35,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 36,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 37,
+          "op": "callvirt",
+          "operand": "System.Int32 System.Collections.Generic.List\u00601\u003CTextQuestAnswers\u003E::get_Count()"
+        },
+        {
+          "offset": 42,
+          "op": "call",
+          "operand": "System.Int32 UnityEngine.Random::Range(System.Int32,System.Int32)"
+        },
+        {
+          "offset": 47,
+          "op": "stloc.2",
+          "operand": null
+        },
+        {
+          "offset": 48,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 49,
+          "op": "ldfld",
+          "operand": "TextQuestAnswers[] TextQuestWindow::answers"
+        },
+        {
+          "offset": 54,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 55,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 56,
+          "op": "ldloc.2",
+          "operand": null
+        },
+        {
+          "offset": 57,
+          "op": "callvirt",
+          "operand": "!0 System.Collections.Generic.List\u00601\u003CTextQuestAnswers\u003E::get_Item(System.Int32)"
+        },
+        {
+          "offset": 62,
+          "op": "stelem.i4",
+          "operand": null
+        },
+        {
+          "offset": 63,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 64,
+          "op": "ldloc.2",
+          "operand": null
+        },
+        {
+          "offset": 65,
+          "op": "callvirt",
+          "operand": "System.Void System.Collections.Generic.List\u00601\u003CTextQuestAnswers\u003E::RemoveAt(System.Int32)"
+        },
+        {
+          "offset": 70,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 71,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 72,
+          "op": "add",
+          "operand": null
+        },
+        {
+          "offset": 73,
+          "op": "stloc.1",
+          "operand": null
+        },
+        {
+          "offset": 74,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 75,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 76,
+          "op": "ldfld",
+          "operand": "TextQuestAnswers[] TextQuestWindow::answers"
+        },
+        {
+          "offset": 81,
+          "op": "ldlen",
+          "operand": null
+        },
+        {
+          "offset": 82,
+          "op": "conv.i4",
+          "operand": null
+        },
+        {
+          "offset": 83,
+          "op": "blt",
+          "operand": "IL_0023: ldc.i4.0"
+        },
+        {
+          "offset": 88,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "TextQuestWindow",
+      "method": "System.Void TextQuestWindow::ShowTutorial()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "call",
+          "operand": "GameSettings GameSettings::get_Current()"
+        },
+        {
+          "offset": 5,
+          "op": "callvirt",
+          "operand": "TutorialSettings GameSettings::get_Tutorial()"
+        },
+        {
+          "offset": 10,
+          "op": "callvirt",
+          "operand": "System.Boolean TutorialSettings::get_IsEnabled()"
+        },
+        {
+          "offset": 15,
+          "op": "brfalse",
+          "operand": "IL_003e: ret"
+        },
+        {
+          "offset": 20,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 25,
+          "op": "callvirt",
+          "operand": "System.Int32 GameState::get_Day()"
+        },
+        {
+          "offset": 30,
+          "op": "ldc.i4.2",
+          "operand": null
+        },
+        {
+          "offset": 31,
+          "op": "bne.un",
+          "operand": "IL_003e: ret"
+        },
+        {
+          "offset": 36,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 37,
+          "op": "ldfld",
+          "operand": "System.Boolean TextQuestWindow::shownTutorial"
+        },
+        {
+          "offset": 42,
+          "op": "brtrue",
+          "operand": "IL_003e: ret"
+        },
+        {
+          "offset": 47,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 52,
+          "op": "callvirt",
+          "operand": "System.Boolean GameState::get_IsSandbox()"
+        },
+        {
+          "offset": 57,
+          "op": "brfalse",
+          "operand": "IL_003f: ldarg.0"
+        },
+        {
+          "offset": 62,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 63,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 64,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 65,
+          "op": "stfld",
+          "operand": "System.Boolean TextQuestWindow::shownTutorial"
+        },
+        {
+          "offset": 70,
+          "op": "ldstr",
+          "operand": "TextQuestTutorialTitle"
+        },
+        {
+          "offset": 75,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 80,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 81,
+          "op": "ldstr",
+          "operand": "TextQuestTutorial"
+        },
+        {
+          "offset": 86,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 91,
+          "op": "stloc.1",
+          "operand": null
+        },
+        {
+          "offset": 92,
+          "op": "ldstr",
+          "operand": "Proceed"
+        },
+        {
+          "offset": 97,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 102,
+          "op": "stloc.2",
+          "operand": null
+        },
+        {
+          "offset": 103,
+          "op": "call",
+          "operand": "GenericTutorialSingletonWindow GenericTutorialSingletonWindow::get_Instance()"
+        },
+        {
+          "offset": 108,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 109,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 110,
+          "op": "ldloc.2",
+          "operand": null
+        },
+        {
+          "offset": 111,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 112,
+          "op": "callvirt",
+          "operand": "System.Void GenericTutorialWindow::Show(System.String,System.String,System.String,System.Action)"
+        },
+        {
+          "offset": 117,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    }
+  ]
+}

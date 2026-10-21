@@ -1,0 +1,78 @@
+{
+  "kind": "actual-source-target-semantic-read-receipt",
+  "reviewer": "assigned assistant; original author; not independent",
+  "auditManifestSha256": "5fbf56045003a449c1781ef51b34a369d580f8b8ffb24583a32c37ec8c0ec978",
+  "batch": "localization/ru/batches/091-press-0025-0031.jsonl",
+  "batchSha256": "8c3a3cf35a203411648e532fc59a9a12158ee6c528e0bd05b8ac389cc2f1afa1",
+  "range": [
+    0,
+    36
+  ],
+  "reviewedFields": [
+    "complete English source",
+    "complete Russian target"
+  ],
+  "reviewedUids": [
+    "TextDatabase/07294",
+    "TextDatabase/07295",
+    "TextDatabase/07296",
+    "TextDatabase/07297",
+    "TextDatabase/07298",
+    "TextDatabase/07299",
+    "TextDatabase/07300",
+    "TextDatabase/07303",
+    "TextDatabase/07312",
+    "TextDatabase/07321",
+    "TextDatabase/07322",
+    "TextDatabase/07323",
+    "TextDatabase/07324",
+    "TextDatabase/07325",
+    "TextDatabase/07326",
+    "TextDatabase/07327",
+    "TextDatabase/07330",
+    "TextDatabase/07331",
+    "TextDatabase/07332",
+    "TextDatabase/07333",
+    "TextDatabase/07334",
+    "TextDatabase/07335",
+    "TextDatabase/07336",
+    "TextDatabase/07339",
+    "TextDatabase/07340",
+    "TextDatabase/07341",
+    "TextDatabase/07342",
+    "TextDatabase/07343",
+    "TextDatabase/07344",
+    "TextDatabase/07345",
+    "TextDatabase/07348",
+    "TextDatabase/07349",
+    "TextDatabase/07350",
+    "TextDatabase/07351",
+    "TextDatabase/07352",
+    "TextDatabase/07353",
+    "TextDatabase/07354"
+  ],
+  "fieldsRead": 37,
+  "findings": [
+    {
+      "id": "PRESS0028_SHORT2",
+      "type": "temporal-meaning",
+      "reason": "Imminent means about to occur, not simply inevitable. Keep proximity of arrest.",
+      "uid": "TextDatabase/07324",
+      "observedTarget": "Арест был неизбежен.",
+      "proposedTarget": "Арест был близок.",
+      "proposedReplacements": [
+        {
+          "before": "Арест был неизбежен.",
+          "after": "Арест был близок."
+        }
+      ],
+      "status": "queued; not applied"
+    }
+  ],
+  "reviewNotes": [
+    "All 37 complete pairs read in two untruncated views. Repeated five-victim/mayor allegation block consistent with earlier copies; two-week failure, detective deaths, panic, public truth and refusal to retire retained. One imminent versus inevitable temporal distinction queued.",
+    "No existing Russian localization consulted. Target unchanged."
+  ],
+  "runtimeLayout": "not established by this read",
+  "coverageMeaning": "37 actual source-target reads; not whole-corpus acceptance"
+}

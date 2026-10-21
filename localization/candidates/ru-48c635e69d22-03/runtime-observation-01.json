@@ -1,0 +1,133 @@
+{
+  "status": "partial-runtime-and-specific-frame-visual-checks-passed; not-release-acceptance",
+  "candidateSha256": "48c635e69d223b7bf954c8675303760062d4aebd82d909c95b3130faae983971",
+  "extensionContractResults": {
+    "status": "pass",
+    "languages": 9,
+    "codeChecks": 171,
+    "uiChecks": 2961,
+    "codeFixtures": 15,
+    "uiFixtures": 47,
+    "error": "",
+    "restoredLanguage": true,
+    "boundary": "Real generated helpers and UITextLocalizer executed in Unity Mono. Temporary inactive TMP objects test behavior; serialized prefab association is separately verified by binary readback. No original developer/network operations or campaign progression executed."
+  },
+  "extensionContractResultsSha256": "3671506d19d7fbc18c31823b9b09afc87973e3f5fe10104351908d0b9d6323eb",
+  "sceneRoutes": {
+    "agree": "result1->S05-1; natural completion verified",
+    "refuse": "result2->S05-2; natural completion verified",
+    "choiceMechanism": "Native buttons, actual callback and StoryScenePlayer; prepared in-memory test campaign. No campaign save."
+  },
+  "screens": [
+    {
+      "path": "localization/candidates/ru-48c635e69d22-02/raw/ru-01-main-menu.png",
+      "sha256": "6d677d710a3ab53210fd670123c1f935daf553a3c063ec7a91617abef69b7866",
+      "visualReview": "rejected",
+      "reason": "Full desktop capture contains OS Dock."
+    },
+    {
+      "path": "localization/candidates/ru-48c635e69d22-02/raw/ru-02-options-window.png",
+      "sha256": "540174622513e105fd46da86cee4915ca1bb643e2ffffb823ef76fab03884614",
+      "visualReview": "pass",
+      "reason": "Actual displayed Russian text read: no obvious missing glyphs, clipped letters, collapsed spaces or overflow in this frame."
+    },
+    {
+      "path": "localization/candidates/ru-48c635e69d22-02/raw/ru-03-language-settings.png",
+      "sha256": "412b96ecbbef39369e0792613851c286b278803b4f25621181ed2bbd9ff296e0",
+      "visualReview": "pass",
+      "reason": "Actual displayed Russian text read: no obvious missing glyphs, clipped letters, collapsed spaces or overflow in this frame."
+    },
+    {
+      "path": "localization/candidates/ru-48c635e69d22-02/raw/ru-04-drboyd.png",
+      "sha256": "66ec0e7c864871ce8297320d75c2ccbbb1d7a3ddf3ab166f2e2ba13a9d5e2923",
+      "visualReview": "pass",
+      "reason": "Actual displayed Russian text read: no obvious missing glyphs, clipped letters, collapsed spaces or overflow in this frame."
+    },
+    {
+      "path": "localization/candidates/ru-48c635e69d22-03/raw/ru-05-story-dialogue.png",
+      "sha256": "92382f6081bba4e6fa0163ed8f99f191c85861f20a3b08077932f2344d28f2a2",
+      "visualReview": "pass",
+      "reason": "Actual displayed Russian text read: no obvious missing glyphs, clipped letters, collapsed spaces or overflow in this frame."
+    },
+    {
+      "path": "localization/candidates/ru-48c635e69d22-03/raw/ru-06-story-choice.png",
+      "sha256": "c2a8a4ab785e4904a658c449acf9f21550210e099fc8c24e4c8d97bfced10a74",
+      "visualReview": "pass",
+      "reason": "Actual displayed Russian text read: no obvious missing glyphs, clipped letters, collapsed spaces or overflow in this frame."
+    },
+    {
+      "path": "localization/candidates/ru-48c635e69d22-03/raw/ru-07-speaker-dialogue.png",
+      "sha256": "10bee92da95057c1ec70ce5781cc4db168fb42d339a07fab3112132792da632f",
+      "visualReview": "not-accepted-for-text-evidence",
+      "reason": "Captured a natural gap between subtitles; no visible localized text."
+    },
+    {
+      "path": "localization/candidates/ru-48c635e69d22-03/raw/ru-08-speaker-dialogue-active.png",
+      "sha256": "34619bd5c2fa825b47e2f8e585a9d9720de207000cd50c50587573288f74a091",
+      "visualReview": "pass",
+      "reason": "Actual displayed Russian text read: no obvious missing glyphs, clipped letters, collapsed spaces or overflow in this frame."
+    },
+    {
+      "path": "localization/candidates/ru-48c635e69d22-03/raw/ru-09-refuse-speaker-dialogue.png",
+      "sha256": "fbffd84e38eb1d16045192711c73050a7c5a158592a5bc65a97957918db0f8cf",
+      "visualReview": "not-accepted-for-text-evidence",
+      "reason": "Captured a natural gap between subtitles; no visible localized text."
+    }
+  ],
+  "acceptedTextFrames": 6,
+  "previousRunApplicability": {
+    "candidate02and03RenderingPayloadExact": {
+      "resources.assets": "9b2d6acdd2790ff513cf7ae215211c7283827fc4c5e5b612ff1c51f694fa1d7d",
+      "level5": "d263f1b83255dec6f3c37f5e6375ffcf6b13f09000102495dc8736f109295b7f",
+      "level12": "1c251cc3810ef410a4be83792df9a398a58b272909bc5ec68151eee046c8bd77",
+      "level13": "e804a36422324f36cc6d68f23e2327fe524704a00f6c13a7b1290048aa34f316",
+      "level18": "6aa95ee8596fe7e9d9b0cc295887eca5e123ef04ebd4abda823e07a335ce0643",
+      "level20": "61cb5b9f02b13d88014ebcde5af5cd00a424da5b5e7a638327194f78a5c54ef9",
+      "Managed/Assembly-CSharp.dll": "d04abe6701bf1f3037f720f4a9743008097c2d323d9c242ee1fafa2f6d6432b2",
+      "Managed/UnityEngine.dll": "4073c9dc0953fc16af914b975040f7343f33f6a2ff1835beabce886466b10364"
+    },
+    "fontFilesExact": {
+      "index.json": "e5a10724f62fb57f62f74a85c7245d89c0d1963613d7887e7e94453c29c63796",
+      "resources.assets-38772.json": "4f87f6bdcb5e811941f2822a516a02599072ac3918de63503feb04d32fef698c",
+      "resources.assets-38772.png": "602c42db992d083ca1f816616e427fdcc6b95fe5758afe88aa0a20590ab46cad",
+      "resources.assets-38773.json": "46146204e01c7c04d58eabf81c2c5a3406db949c315c792121455f99cc05a867",
+      "resources.assets-38773.png": "513a722ae73bf2530bbfdc01a5209dec66f09abbd313767c729eb8fb675f49c1",
+      "resources.assets-38775.json": "fbdef104ce70942ad93f81fbab9a5cf243d8c2eeead47277fa05daaee494915f",
+      "resources.assets-38775.png": "363f52ceffc352c3cef8440dadf079b929e2a508ef04de100b06126f4ad692eb",
+      "resources.assets-38776.json": "fbcb5afcfc92ad16a769481ab7a202fe34398781eb3bf14af2ecf26a13dcb9e6",
+      "resources.assets-38776.png": "b4205c5366e3f4463790f54f6ed5910d056715c70e17c7dc667807ec92d5c3c4",
+      "resources.assets-38777.json": "8314ebdc82c0786e51413c0380bc50ca0c6b66429a05454d2cab6fc2a9524a9e",
+      "resources.assets-38777.png": "eace79fad3cd6e6b03a8abbad7cbacd01711eb3f3f878ddb3444e06acc52dc84",
+      "resources.assets-38778.json": "ca891d6634d59e8630137b5f55b34959e4b89ad7330bc8b6ae7e7ad12ec3229a",
+      "resources.assets-38778.png": "bc85e2eedf7a5b249f7cc7e59d738b03b82e63743f293248fed62e7f5d5ab3a1",
+      "sharedassets0.assets-137.json": "a8311142fe5b7fcf5a3e7df3c2ae01ede0acbd9b350b3efe5de5ef9c5bc05405",
+      "sharedassets0.assets-137.png": "22a885ac1039ce955e593be6c2fed3d339393df634811bd48df37cdbec915f11",
+      "sharedassets0.assets-138.json": "6878bcf95293d1182effde4586d1507b01a3a430555679a83c5ac56e47c79eaf",
+      "sharedassets0.assets-138.png": "8812a335ade71fca45a91c58e917f1b93d6e0a7d6e2813201818cdced51fe9de",
+      "sharedassets0.assets-139.json": "366237af932de666827fd793f0d0c023d0c1c6364a3312130db173ded429a41a",
+      "sharedassets0.assets-139.png": "4a6efd4925a9e5d3fe864b9f0af5dbd7203e1a4467753c2ba4649e0849038a2e",
+      "sharedassets0.assets-149.json": "31fb648f068316251a514952dd1dbaa06803e5e1763444e911a7b475d22dfef5",
+      "sharedassets0.assets-149.png": "92b0b4bae6a963805d302c934c2b98930e3572b6a1d3f97568b3eeec0b090d83",
+      "sharedassets2.assets-1351.json": "b1b0bdb6edaad782ad9a6eac90dc7efe0b09edebf712df75efd376dc9af84a26",
+      "sharedassets2.assets-1351.png": "b54acffb18c357b60515ceee00d3da6eaf11fe15318144f116c895e7f40977e1",
+      "sharedassets2.assets-1352.json": "55a3cb2676e6729bb342e6ac5b0d46b43dc5e2607ce92e323a84d8785bcff212",
+      "sharedassets2.assets-1352.png": "9c3ff0d9a354df5d29072d33810ddfbd19b81a5a940dd3c1aba6df6e6eb24db6",
+      "vn-revival-digital-38774.json": "c0f94f7971e171890978d67c6fa6f0f3e4b39d1d11513bc309297066df2af707",
+      "vn-revival-digital-38774.png": "e6a5fe9486c48d03e8c53d59820617cd5e37ba9c422855366ab3984a4e62ac52",
+      "vn-revival-pixel-117.json": "724b248628476757297521aa7e304cc01a7fb0f42de9a697a4a1450d4d2add4e",
+      "vn-revival-pixel-117.png": "54934a438e854b5cc7d3e027895f6ed5cabcbf58d122c2c9e435fae72c8c4138",
+      "vn-revival-pixel-248.json": "1115e9c9bf08849be6fd11b12a8e29e02f11f1a0ddffc0c27266417cbae76506",
+      "vn-revival-pixel-248.png": "85cf47c51fd5f040f065b33399123ea816bac493f55c7aa7afc8dcf2a0f5c428"
+    },
+    "difference": "QA harness assembly and isolated product/profile identity; original localized rendering payload exact."
+  },
+  "fonts": "Four main font clones loaded; DrBoyd pixel fallback verified in candidate02. All12face final rendering, Numero/lower quote occurrences and persistent release loader remain pending.",
+  "capture": "Oculix default; exact PID window capture prevents Dock. One Oculix mouse initialization failure documented; input-free native window capture used for remaining frames. Later Oculix succeeded on candidate03.",
+  "cleanupReceiptSha256": "7c153c615134d01a72f7d62caa8fa3a7144430d669c961bc955efa0746937e04",
+  "limits": [
+    "Native62fixture checks use inactive temporary TMP components, not every original prefab route/layout.",
+    "Two empty subtitle-gap frames rejected for text evidence; speaker-label pixels not accepted.",
+    "Remaining source/special-scene contracts, independent editorial diff review, final font integration and release packaging are unfinished.",
+    "Canonical Git integration unavailable: project has no Git repository. No repository created."
+  ]
+}

@@ -1,0 +1,957 @@
+{
+  "target": "DebugItem::set_Label",
+  "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "matches": [
+    {
+      "type": "DebugOverlay",
+      "method": "System.Void DebugOverlay::InitializeItems()",
+      "hits": [
+        30,
+        220,
+        512
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldfld",
+          "operand": "DebugItem DebugOverlay::ItemTemplate"
+        },
+        {
+          "offset": 6,
+          "op": "callvirt",
+          "operand": "UnityEngine.GameObject UnityEngine.Component::get_gameObject()"
+        },
+        {
+          "offset": 11,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 12,
+          "op": "callvirt",
+          "operand": "System.Void UnityEngine.GameObject::SetActive(System.Boolean)"
+        },
+        {
+          "offset": 17,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 18,
+          "op": "call",
+          "operand": "DebugItem DebugOverlay::AddNewItem()"
+        },
+        {
+          "offset": 23,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 24,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 25,
+          "op": "ldstr",
+          "operand": "TL"
+        },
+        {
+          "offset": 30,
+          "op": "callvirt",
+          "operand": "System.Void DebugItem::set_Label(System.String)"
+        },
+        {
+          "offset": 35,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 36,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 41,
+          "op": "ldfld",
+          "operand": "System.Int32 GameParametersDatabase::TLThresholdForComplaint1"
+        },
+        {
+          "offset": 46,
+          "op": "conv.r4",
+          "operand": null
+        },
+        {
+          "offset": 47,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 52,
+          "op": "ldfld",
+          "operand": "System.Int32 GameParametersDatabase::MaxTL"
+        },
+        {
+          "offset": 57,
+          "op": "conv.r4",
+          "operand": null
+        },
+        {
+          "offset": 58,
+          "op": "div",
+          "operand": null
+        },
+        {
+          "offset": 59,
+          "op": "call",
+          "operand": "UnityEngine.Color UnityEngine.Color::get_red()"
+        },
+        {
+          "offset": 64,
+          "op": "callvirt",
+          "operand": "System.Void DebugItem::AddTick(System.Single,UnityEngine.Color)"
+        },
+        {
+          "offset": 69,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 70,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 75,
+          "op": "ldfld",
+          "operand": "System.Int32 GameParametersDatabase::TLThresholdForComplaint2"
+        },
+        {
+          "offset": 80,
+          "op": "conv.r4",
+          "operand": null
+        },
+        {
+          "offset": 81,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 86,
+          "op": "ldfld",
+          "operand": "System.Int32 GameParametersDatabase::MaxTL"
+        },
+        {
+          "offset": 91,
+          "op": "conv.r4",
+          "operand": null
+        },
+        {
+          "offset": 92,
+          "op": "div",
+          "operand": null
+        },
+        {
+          "offset": 93,
+          "op": "call",
+          "operand": "UnityEngine.Color UnityEngine.Color::get_red()"
+        },
+        {
+          "offset": 98,
+          "op": "callvirt",
+          "operand": "System.Void DebugItem::AddTick(System.Single,UnityEngine.Color)"
+        },
+        {
+          "offset": 103,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 104,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 109,
+          "op": "ldfld",
+          "operand": "System.Int32 GameParametersDatabase::TLThresholdForSnitchWarning"
+        },
+        {
+          "offset": 114,
+          "op": "conv.r4",
+          "operand": null
+        },
+        {
+          "offset": 115,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 120,
+          "op": "ldfld",
+          "operand": "System.Int32 GameParametersDatabase::MaxTL"
+        },
+        {
+          "offset": 125,
+          "op": "conv.r4",
+          "operand": null
+        },
+        {
+          "offset": 126,
+          "op": "div",
+          "operand": null
+        },
+        {
+          "offset": 127,
+          "op": "call",
+          "operand": "UnityEngine.Color UnityEngine.Color::get_magenta()"
+        },
+        {
+          "offset": 132,
+          "op": "callvirt",
+          "operand": "System.Void DebugItem::AddTick(System.Single,UnityEngine.Color)"
+        },
+        {
+          "offset": 137,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 138,
+          "op": "ldsfld",
+          "operand": "DebugItem/GetValueDelegate DebugOverlay::\u003C\u003Ef__am$cacheB"
+        },
+        {
+          "offset": 143,
+          "op": "brtrue.s",
+          "operand": "IL_00a2: ldsfld DebugItem/GetValueDelegate DebugOverlay::\u003C\u003Ef__am$cacheB"
+        },
+        {
+          "offset": 145,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 146,
+          "op": "ldftn",
+          "operand": "System.Single DebugOverlay::\u003CInitializeItems\u003Em__8A()"
+        },
+        {
+          "offset": 152,
+          "op": "newobj",
+          "operand": "System.Void DebugItem/GetValueDelegate::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 157,
+          "op": "stsfld",
+          "operand": "DebugItem/GetValueDelegate DebugOverlay::\u003C\u003Ef__am$cacheB"
+        },
+        {
+          "offset": 162,
+          "op": "ldsfld",
+          "operand": "DebugItem/GetValueDelegate DebugOverlay::\u003C\u003Ef__am$cacheB"
+        },
+        {
+          "offset": 167,
+          "op": "callvirt",
+          "operand": "System.Void DebugItem::OnGetValue(DebugItem/GetValueDelegate)"
+        },
+        {
+          "offset": 172,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 173,
+          "op": "ldsfld",
+          "operand": "DebugItem/SetValueDelegate DebugOverlay::\u003C\u003Ef__am$cacheC"
+        },
+        {
+          "offset": 178,
+          "op": "brtrue.s",
+          "operand": "IL_00c5: ldsfld DebugItem/SetValueDelegate DebugOverlay::\u003C\u003Ef__am$cacheC"
+        },
+        {
+          "offset": 180,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 181,
+          "op": "ldftn",
+          "operand": "System.Void DebugOverlay::\u003CInitializeItems\u003Em__8B(System.Single)"
+        },
+        {
+          "offset": 187,
+          "op": "newobj",
+          "operand": "System.Void DebugItem/SetValueDelegate::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 192,
+          "op": "stsfld",
+          "operand": "DebugItem/SetValueDelegate DebugOverlay::\u003C\u003Ef__am$cacheC"
+        },
+        {
+          "offset": 197,
+          "op": "ldsfld",
+          "operand": "DebugItem/SetValueDelegate DebugOverlay::\u003C\u003Ef__am$cacheC"
+        },
+        {
+          "offset": 202,
+          "op": "callvirt",
+          "operand": "System.Void DebugItem::OnSetValue(DebugItem/SetValueDelegate)"
+        },
+        {
+          "offset": 207,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 208,
+          "op": "call",
+          "operand": "DebugItem DebugOverlay::AddNewItem()"
+        },
+        {
+          "offset": 213,
+          "op": "stloc.1",
+          "operand": null
+        },
+        {
+          "offset": 214,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 215,
+          "op": "ldstr",
+          "operand": "CHL"
+        },
+        {
+          "offset": 220,
+          "op": "callvirt",
+          "operand": "System.Void DebugItem::set_Label(System.String)"
+        },
+        {
+          "offset": 225,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 226,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 231,
+          "op": "ldfld",
+          "operand": "System.Int32 GameParametersDatabase::CHLThresholdFor1Requests"
+        },
+        {
+          "offset": 236,
+          "op": "conv.r4",
+          "operand": null
+        },
+        {
+          "offset": 237,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 242,
+          "op": "ldfld",
+          "operand": "System.Int32 GameParametersDatabase::MaxCHL"
+        },
+        {
+          "offset": 247,
+          "op": "conv.r4",
+          "operand": null
+        },
+        {
+          "offset": 248,
+          "op": "div",
+          "operand": null
+        },
+        {
+          "offset": 249,
+          "op": "call",
+          "operand": "UnityEngine.Color UnityEngine.Color::get_green()"
+        },
+        {
+          "offset": 254,
+          "op": "callvirt",
+          "operand": "System.Void DebugItem::AddTick(System.Single,UnityEngine.Color)"
+        },
+        {
+          "offset": 259,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 260,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 265,
+          "op": "ldfld",
+          "operand": "System.Int32 GameParametersDatabase::CHLThresholdFor2Requests"
+        },
+        {
+          "offset": 270,
+          "op": "conv.r4",
+          "operand": null
+        },
+        {
+          "offset": 271,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 276,
+          "op": "ldfld",
+          "operand": "System.Int32 GameParametersDatabase::MaxCHL"
+        },
+        {
+          "offset": 281,
+          "op": "conv.r4",
+          "operand": null
+        },
+        {
+          "offset": 282,
+          "op": "div",
+          "operand": null
+        },
+        {
+          "offset": 283,
+          "op": "call",
+          "operand": "UnityEngine.Color UnityEngine.Color::get_green()"
+        },
+        {
+          "offset": 288,
+          "op": "callvirt",
+          "operand": "System.Void DebugItem::AddTick(System.Single,UnityEngine.Color)"
+        },
+        {
+          "offset": 293,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 294,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 299,
+          "op": "ldfld",
+          "operand": "System.Int32 GameParametersDatabase::CHLThresholdFor3Requests"
+        },
+        {
+          "offset": 304,
+          "op": "conv.r4",
+          "operand": null
+        },
+        {
+          "offset": 305,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 310,
+          "op": "ldfld",
+          "operand": "System.Int32 GameParametersDatabase::MaxCHL"
+        },
+        {
+          "offset": 315,
+          "op": "conv.r4",
+          "operand": null
+        },
+        {
+          "offset": 316,
+          "op": "div",
+          "operand": null
+        },
+        {
+          "offset": 317,
+          "op": "call",
+          "operand": "UnityEngine.Color UnityEngine.Color::get_green()"
+        },
+        {
+          "offset": 322,
+          "op": "callvirt",
+          "operand": "System.Void DebugItem::AddTick(System.Single,UnityEngine.Color)"
+        },
+        {
+          "offset": 327,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 328,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 333,
+          "op": "ldfld",
+          "operand": "System.Int32 GameParametersDatabase::CHLThresholdFor4Requests"
+        },
+        {
+          "offset": 338,
+          "op": "conv.r4",
+          "operand": null
+        },
+        {
+          "offset": 339,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 344,
+          "op": "ldfld",
+          "operand": "System.Int32 GameParametersDatabase::MaxCHL"
+        },
+        {
+          "offset": 349,
+          "op": "conv.r4",
+          "operand": null
+        },
+        {
+          "offset": 350,
+          "op": "div",
+          "operand": null
+        },
+        {
+          "offset": 351,
+          "op": "call",
+          "operand": "UnityEngine.Color UnityEngine.Color::get_green()"
+        },
+        {
+          "offset": 356,
+          "op": "callvirt",
+          "operand": "System.Void DebugItem::AddTick(System.Single,UnityEngine.Color)"
+        },
+        {
+          "offset": 361,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 362,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 367,
+          "op": "ldfld",
+          "operand": "System.Int32 GameParametersDatabase::CHLThresholdForNewspapers"
+        },
+        {
+          "offset": 372,
+          "op": "conv.r4",
+          "operand": null
+        },
+        {
+          "offset": 373,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 378,
+          "op": "ldfld",
+          "operand": "System.Int32 GameParametersDatabase::MaxCHL"
+        },
+        {
+          "offset": 383,
+          "op": "conv.r4",
+          "operand": null
+        },
+        {
+          "offset": 384,
+          "op": "div",
+          "operand": null
+        },
+        {
+          "offset": 385,
+          "op": "call",
+          "operand": "UnityEngine.Color UnityEngine.Color::get_magenta()"
+        },
+        {
+          "offset": 390,
+          "op": "callvirt",
+          "operand": "System.Void DebugItem::AddTick(System.Single,UnityEngine.Color)"
+        },
+        {
+          "offset": 395,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 396,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 401,
+          "op": "ldfld",
+          "operand": "System.Int32 GameParametersDatabase::CHLThresholdForPenalties"
+        },
+        {
+          "offset": 406,
+          "op": "conv.r4",
+          "operand": null
+        },
+        {
+          "offset": 407,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 412,
+          "op": "ldfld",
+          "operand": "System.Int32 GameParametersDatabase::MaxCHL"
+        },
+        {
+          "offset": 417,
+          "op": "conv.r4",
+          "operand": null
+        },
+        {
+          "offset": 418,
+          "op": "div",
+          "operand": null
+        },
+        {
+          "offset": 419,
+          "op": "call",
+          "operand": "UnityEngine.Color UnityEngine.Color::get_red()"
+        },
+        {
+          "offset": 424,
+          "op": "callvirt",
+          "operand": "System.Void DebugItem::AddTick(System.Single,UnityEngine.Color)"
+        },
+        {
+          "offset": 429,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 430,
+          "op": "ldsfld",
+          "operand": "DebugItem/GetValueDelegate DebugOverlay::\u003C\u003Ef__am$cacheD"
+        },
+        {
+          "offset": 435,
+          "op": "brtrue.s",
+          "operand": "IL_01c6: ldsfld DebugItem/GetValueDelegate DebugOverlay::\u003C\u003Ef__am$cacheD"
+        },
+        {
+          "offset": 437,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 438,
+          "op": "ldftn",
+          "operand": "System.Single DebugOverlay::\u003CInitializeItems\u003Em__8C()"
+        },
+        {
+          "offset": 444,
+          "op": "newobj",
+          "operand": "System.Void DebugItem/GetValueDelegate::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 449,
+          "op": "stsfld",
+          "operand": "DebugItem/GetValueDelegate DebugOverlay::\u003C\u003Ef__am$cacheD"
+        },
+        {
+          "offset": 454,
+          "op": "ldsfld",
+          "operand": "DebugItem/GetValueDelegate DebugOverlay::\u003C\u003Ef__am$cacheD"
+        },
+        {
+          "offset": 459,
+          "op": "callvirt",
+          "operand": "System.Void DebugItem::OnGetValue(DebugItem/GetValueDelegate)"
+        },
+        {
+          "offset": 464,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 465,
+          "op": "ldsfld",
+          "operand": "DebugItem/SetValueDelegate DebugOverlay::\u003C\u003Ef__am$cacheE"
+        },
+        {
+          "offset": 470,
+          "op": "brtrue.s",
+          "operand": "IL_01e9: ldsfld DebugItem/SetValueDelegate DebugOverlay::\u003C\u003Ef__am$cacheE"
+        },
+        {
+          "offset": 472,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 473,
+          "op": "ldftn",
+          "operand": "System.Void DebugOverlay::\u003CInitializeItems\u003Em__8D(System.Single)"
+        },
+        {
+          "offset": 479,
+          "op": "newobj",
+          "operand": "System.Void DebugItem/SetValueDelegate::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 484,
+          "op": "stsfld",
+          "operand": "DebugItem/SetValueDelegate DebugOverlay::\u003C\u003Ef__am$cacheE"
+        },
+        {
+          "offset": 489,
+          "op": "ldsfld",
+          "operand": "DebugItem/SetValueDelegate DebugOverlay::\u003C\u003Ef__am$cacheE"
+        },
+        {
+          "offset": 494,
+          "op": "callvirt",
+          "operand": "System.Void DebugItem::OnSetValue(DebugItem/SetValueDelegate)"
+        },
+        {
+          "offset": 499,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 500,
+          "op": "call",
+          "operand": "DebugItem DebugOverlay::AddNewItem()"
+        },
+        {
+          "offset": 505,
+          "op": "stloc.2",
+          "operand": null
+        },
+        {
+          "offset": 506,
+          "op": "ldloc.2",
+          "operand": null
+        },
+        {
+          "offset": 507,
+          "op": "ldstr",
+          "operand": "ML"
+        },
+        {
+          "offset": 512,
+          "op": "callvirt",
+          "operand": "System.Void DebugItem::set_Label(System.String)"
+        },
+        {
+          "offset": 517,
+          "op": "ldloc.2",
+          "operand": null
+        },
+        {
+          "offset": 518,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 523,
+          "op": "ldfld",
+          "operand": "System.Int32 GameParametersDatabase::MafiaSuspicionThreshold"
+        },
+        {
+          "offset": 528,
+          "op": "conv.r4",
+          "operand": null
+        },
+        {
+          "offset": 529,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 534,
+          "op": "ldfld",
+          "operand": "System.Int32 GameParametersDatabase::MaxMafiaLoyalty"
+        },
+        {
+          "offset": 539,
+          "op": "conv.r4",
+          "operand": null
+        },
+        {
+          "offset": 540,
+          "op": "div",
+          "operand": null
+        },
+        {
+          "offset": 541,
+          "op": "call",
+          "operand": "UnityEngine.Color UnityEngine.Color::get_magenta()"
+        },
+        {
+          "offset": 546,
+          "op": "callvirt",
+          "operand": "System.Void DebugItem::AddTick(System.Single,UnityEngine.Color)"
+        },
+        {
+          "offset": 551,
+          "op": "ldloc.2",
+          "operand": null
+        },
+        {
+          "offset": 552,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 557,
+          "op": "ldfld",
+          "operand": "System.Int32 GameParametersDatabase::MafiaDissatisfactionThreshold"
+        },
+        {
+          "offset": 562,
+          "op": "conv.r4",
+          "operand": null
+        },
+        {
+          "offset": 563,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 568,
+          "op": "ldfld",
+          "operand": "System.Int32 GameParametersDatabase::MaxMafiaLoyalty"
+        },
+        {
+          "offset": 573,
+          "op": "conv.r4",
+          "operand": null
+        },
+        {
+          "offset": 574,
+          "op": "div",
+          "operand": null
+        },
+        {
+          "offset": 575,
+          "op": "call",
+          "operand": "UnityEngine.Color UnityEngine.Color::get_red()"
+        },
+        {
+          "offset": 580,
+          "op": "callvirt",
+          "operand": "System.Void DebugItem::AddTick(System.Single,UnityEngine.Color)"
+        },
+        {
+          "offset": 585,
+          "op": "ldloc.2",
+          "operand": null
+        },
+        {
+          "offset": 586,
+          "op": "ldsfld",
+          "operand": "DebugItem/GetValueDelegate DebugOverlay::\u003C\u003Ef__am$cacheF"
+        },
+        {
+          "offset": 591,
+          "op": "brtrue.s",
+          "operand": "IL_0262: ldsfld DebugItem/GetValueDelegate DebugOverlay::\u003C\u003Ef__am$cacheF"
+        },
+        {
+          "offset": 593,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 594,
+          "op": "ldftn",
+          "operand": "System.Single DebugOverlay::\u003CInitializeItems\u003Em__8E()"
+        },
+        {
+          "offset": 600,
+          "op": "newobj",
+          "operand": "System.Void DebugItem/GetValueDelegate::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 605,
+          "op": "stsfld",
+          "operand": "DebugItem/GetValueDelegate DebugOverlay::\u003C\u003Ef__am$cacheF"
+        },
+        {
+          "offset": 610,
+          "op": "ldsfld",
+          "operand": "DebugItem/GetValueDelegate DebugOverlay::\u003C\u003Ef__am$cacheF"
+        },
+        {
+          "offset": 615,
+          "op": "callvirt",
+          "operand": "System.Void DebugItem::OnGetValue(DebugItem/GetValueDelegate)"
+        },
+        {
+          "offset": 620,
+          "op": "ldloc.2",
+          "operand": null
+        },
+        {
+          "offset": 621,
+          "op": "ldsfld",
+          "operand": "DebugItem/SetValueDelegate DebugOverlay::\u003C\u003Ef__am$cache10"
+        },
+        {
+          "offset": 626,
+          "op": "brtrue.s",
+          "operand": "IL_0285: ldsfld DebugItem/SetValueDelegate DebugOverlay::\u003C\u003Ef__am$cache10"
+        },
+        {
+          "offset": 628,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 629,
+          "op": "ldftn",
+          "operand": "System.Void DebugOverlay::\u003CInitializeItems\u003Em__8F(System.Single)"
+        },
+        {
+          "offset": 635,
+          "op": "newobj",
+          "operand": "System.Void DebugItem/SetValueDelegate::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 640,
+          "op": "stsfld",
+          "operand": "DebugItem/SetValueDelegate DebugOverlay::\u003C\u003Ef__am$cache10"
+        },
+        {
+          "offset": 645,
+          "op": "ldsfld",
+          "operand": "DebugItem/SetValueDelegate DebugOverlay::\u003C\u003Ef__am$cache10"
+        },
+        {
+          "offset": 650,
+          "op": "callvirt",
+          "operand": "System.Void DebugItem::OnSetValue(DebugItem/SetValueDelegate)"
+        },
+        {
+          "offset": 655,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    }
+  ]
+}

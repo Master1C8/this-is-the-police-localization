@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "locale": "ru",
+  "sourceLocale": "en",
+  "author": "Assigned assistant directly; no Astra, subagents or external translation services",
+  "ownerApproved": {
+    "date": "2026-10-21",
+    "copcake": {
+      "rendering": "копкейк",
+      "reason": "cop + cupcake rendered through коп + капкейк; owner chose it over ментёнок."
+    },
+    "original-dentist": {
+      "rendering": "Дантист",
+      "reason": "Owner chose the concise nickname over Стоматолог; apply also to Ethan Palmer and Jordan Dawson references."
+    },
+    "jackass-comic": {
+      "rendering": "«Осёл»",
+      "reason": "Owner chose the animal/fool double meaning over Ишак; preserve title function."
+    }
+  },
+  "conventions": {
+    "names": "Russian phonetic forms, stable across inflection and cross-references. G. in Christopher G. Sand is represented by the letter name Джи; no full middle name invented. Robespierre uses the established Russian form Робеспьер. Ordinary name meanings were not invented as character puns.",
+    "organizationNames": "Semantic translation for descriptive gang names; Язычники-гангстеры unpacks the evidenced pagan/gangsters blend. Утерус Магна is a Russian-script rendering of the Latin proper name, without adding unsupported etymology to its definition.",
+    "gender": "Preserve male/female facts separately from pronouns. Unknown gender or pronouns remain explicit; use neutral formulations where required. Eleonora retains unestablished gender and she/her; profession/title alone is not gender evidence.",
+    "reveals": "Preserve initial unidentified caller, Robespierre identity, original/copycat distinction and mistaken male profile. Do not reveal them earlier in future game text.",
+    "distinctions": "Полицейский vs Детектив; Стукач vs Информатор; Штурм vs crime-category нападение; Церковь gang vs religious organization; Лора vs Лана. Names in inflected references are grammatical variants of the same mapping.",
+    "intentionalSourceLiterals": [
+      "Badges",
+      "FEDERAL 1",
+      "FEDERAL 2"
+    ]
+  },
+  "sourceBinding": "Owner explicitly requested translation of these exact published 80 English entries. Existing English-source preparation gaps are not silently relabeled as accepted source audits."
+}

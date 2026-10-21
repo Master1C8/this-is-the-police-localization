@@ -1,0 +1,215 @@
+{
+  "target": "body:VizorRating::GetRating",
+  "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "matches": [
+    {
+      "type": "VizorRating",
+      "method": "System.Int32 VizorRating::GetRating()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldfld",
+          "operand": "VizorRatingTypes VizorRating::Type"
+        },
+        {
+          "offset": 6,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 7,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 8,
+          "op": "switch",
+          "operand": "IL_001e,IL_0025,IL_002c"
+        },
+        {
+          "offset": 25,
+          "op": "br",
+          "operand": "IL_0033: ldstr \u0022Invalid rating type: \u0022"
+        },
+        {
+          "offset": 30,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 31,
+          "op": "call",
+          "operand": "System.Int32 VizorRating::GetCityHallRating()"
+        },
+        {
+          "offset": 36,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 37,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 38,
+          "op": "call",
+          "operand": "System.Int32 VizorRating::GetMafiaRating()"
+        },
+        {
+          "offset": 43,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 44,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 45,
+          "op": "call",
+          "operand": "System.Int32 VizorRating::GetPoliceStationRating()"
+        },
+        {
+          "offset": 50,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 51,
+          "op": "ldstr",
+          "operand": "Invalid rating type: "
+        },
+        {
+          "offset": 56,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 57,
+          "op": "ldfld",
+          "operand": "VizorRatingTypes VizorRating::Type"
+        },
+        {
+          "offset": 62,
+          "op": "box",
+          "operand": "VizorRatingTypes"
+        },
+        {
+          "offset": 67,
+          "op": "call",
+          "operand": "System.String System.String::Concat(System.Object,System.Object)"
+        },
+        {
+          "offset": 72,
+          "op": "newobj",
+          "operand": "System.Void System.ApplicationException::.ctor(System.String)"
+        },
+        {
+          "offset": 77,
+          "op": "throw",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "VizorRating",
+      "method": "System.Int32 VizorRating::GetRating(System.Int32,System.Int32,System.Int32,System.Int32)",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldarg.s",
+          "operand": "rating3"
+        },
+        {
+          "offset": 3,
+          "op": "blt",
+          "operand": "IL_000a: ldarg.1"
+        },
+        {
+          "offset": 8,
+          "op": "ldc.i4.3",
+          "operand": null
+        },
+        {
+          "offset": 9,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 10,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 11,
+          "op": "ldarg.3",
+          "operand": null
+        },
+        {
+          "offset": 12,
+          "op": "blt",
+          "operand": "IL_0013: ldarg.1"
+        },
+        {
+          "offset": 17,
+          "op": "ldc.i4.2",
+          "operand": null
+        },
+        {
+          "offset": 18,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 19,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 20,
+          "op": "ldarg.2",
+          "operand": null
+        },
+        {
+          "offset": 21,
+          "op": "blt",
+          "operand": "IL_001c: ldc.i4.0"
+        },
+        {
+          "offset": 26,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 27,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 28,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 29,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    }
+  ]
+}

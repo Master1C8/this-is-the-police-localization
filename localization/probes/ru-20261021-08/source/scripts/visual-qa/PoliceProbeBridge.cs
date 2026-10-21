@@ -1,0 +1,181 @@
+// Disposable QA bridge. Never include this assembly or Tick hook in a release.
+using System;
+using System.IO;
+using System.Reflection;
+using System.Text;
+using UnityEngine;
+using UnityEngine.UI;
+using UnityEngine.SceneManagement;
+using TMPro;
+
+public static class PoliceProbeBridge
+{
+    private static int frames;
+    private static int storyChoiceResult = -1;
+    private static string storyBranch = "";
+    public static void Tick()
+    {
+        if (++frames % 15 != 0) return;
+        string root = Environment.GetEnvironmentVariable("POLICE_PROBE_DIR");
+        if (String.IsNullOrEmpty(root)) return;
+        string request = Path.Combine(root, "qa-command.txt");
+        if (!File.Exists(request)) return;
+        string payload = File.ReadAllText(request).Trim();
+        int separator=payload.IndexOf('|');
+        string command=separator<0 ? payload : payload.Substring(separator+1);
+        File.Delete(request);
+        try
+        {
+            if (command == "snapshot")
+            {
+                var s = new StringBuilder();
+                s.AppendLine("locale=" + GameSettings.Current.Language);
+                s.AppendLine("scene="+SceneManager.GetActiveScene().name);
+                s.AppendLine("languageCount="+TextDatabase.Instance.Languages.Length);
+                foreach (var g in UnityEngine.Object.FindObjectsOfType<MainMenuGroup>())
+                    s.AppendLine("group="+g.name);
+                var key = typeof(UITextLocalizer).GetField("TextId", BindingFlags.NonPublic|BindingFlags.Instance);
+                foreach (var l in UnityEngine.Object.FindObjectsOfType<UITextLocalizer>())
+                    s.AppendLine("label="+key.GetValue(l)+"; object="+l.gameObject.name);
+                File.WriteAllText(Path.Combine(root,"qa-state.txt"),s.ToString());
+            }
+            else if (command == "font-probe") FontProbe.Apply(root);
+            else if(command=="story:S05")
+            {
+                if((int)GameSettings.Current.Language!=1000 || StoryScenePlayer.IsPlaying)throw new Exception("Expected custom locale and no active story");
+                if(!GameManager.GameInitialized)GameManager.NewGame();
+                storyChoiceResult=-1;storyBranch="";
+                // Disposable renderer route: actual S05 callback value selects
+                // the same branch resource as DayStartScreen. No campaign save.
+                StoryScenePlayer.PlayScene("S05",delegate(int result) {
+                    storyChoiceResult=result;
+                    if(result!=1 && result!=2)throw new Exception("Unexpected S05 choice");
+                    storyBranch=result==1 ? "S05-1" : "S05-2";
+                    File.WriteAllText(Path.Combine(root,"qa-story-callback.txt"),"result="+result+" branch="+storyBranch);
+                    StoryScenePlayer.PlayScene(storyBranch,null);
+                });
+            }
+            else if(command=="story:skip")
+            {
+                var player=UnityEngine.Object.FindObjectOfType<StoryScenePlayer>();
+                var scene=UnityEngine.Object.FindObjectOfType<StoryScene>();
+                if(player==null || scene==null || (string)typeof(StoryScene).GetField("SceneId",BindingFlags.NonPublic|BindingFlags.Instance).GetValue(scene)!="S05")throw new Exception("Expected active S05");
+                player.Skip();
+            }
+            else if(command=="story:state")
+            {
+                var s=new StringBuilder();s.AppendLine("choiceResult="+storyChoiceResult+" branch="+storyBranch);
+                foreach(var scene in UnityEngine.Object.FindObjectsOfType<StoryScene>())
+                    s.AppendLine("story="+typeof(StoryScene).GetField("SceneId",BindingFlags.NonPublic|BindingFlags.Instance).GetValue(scene)+" showingChoice="+scene.IsShowingChoice+" finished="+scene.IsFinished);
+                foreach(var text in UnityEngine.Object.FindObjectsOfType<TextMeshProUGUI>())
+                    if(text.gameObject.activeInHierarchy && text.text.Length>0)
+                        s.AppendLine("text="+text.text.Replace("\n","\\n")+" font="+(text.font==null ? "null" : text.font.name));
+                File.WriteAllText(Path.Combine(root,"qa-story-state.txt"),s.ToString());
+            }
+            else if(command=="music:CD" || command=="music:Cassette")
+            {
+                GameManager.NewGame();GameManager.InitializeNewDay();
+                GameManager.State.Day=command=="music:CD" ? GameParametersDatabase.Instance.SecondBlackoutEndDay : GameParametersDatabase.Instance.ComaEndDay;
+                GameManager.State.Jack.ClearMusicLibrary();GameManager.State.Jack.InitializeNewDay();
+                if(GameManager.State.Jack.UnlockedVinyls.Count==0)throw new Exception("Music fixture has no records");
+                GameLevelManager.LoadLevel("MusicRoom",false);
+            }
+            else if(command=="cover:show")
+            {
+                if(SceneManager.GetActiveScene().name!="MusicRoom" || MusicRoom.Instance==null || CoverWindow.Instance==null)throw new Exception("Not in native music room");
+                CoverWindow.Instance.Show(0,null);
+            }
+            else if(command=="sample:lcd")
+            {
+                var player=UnityEngine.Object.FindObjectOfType<CDPlayer>();
+                if(SceneManager.GetActiveScene().name!="MusicRoom" || player==null)throw new Exception("No active CD player");
+                var text=(TextMeshPro)typeof(CDPlayer).GetField("LCDText",BindingFlags.NonPublic|BindingFlags.Instance).GetValue(player);
+                if(text.font==null || !text.font.name.StartsWith("LCDMonoWinTT"))throw new Exception("Unexpected LCD font role");
+                // Freeze only this disposable caption updater. This proves the
+                // actual 3D renderer, not final translated playback behavior.
+                player.enabled=false;text.text=" ЁЖИКЪ ";
+                Debug.Log("POLICE_LCD_SAMPLE renderer="+text.GetType().Name+" font="+text.font.name+" size="+text.fontSize);
+            }
+            else if(command=="sample:cassette")
+            {
+                if(SceneManager.GetActiveScene().name!="MusicRoom")throw new Exception("Not in music room");
+                int n=0;
+                foreach(var item in UnityEngine.Object.FindObjectsOfType<CassetteCoverWindowItem>())
+                    foreach(var name in new string[]{"Title","Artist","Description"}) {
+                        var text=(TextMeshPro)typeof(CassetteCoverWindowItem).GetField(name,BindingFlags.NonPublic|BindingFlags.Instance).GetValue(item);
+                        text.text=name=="Title" ? "Ёжик — «Щука»" : name=="Artist" ? "Йод, подъезд, съёмка" : "Проверка кириллицы: Ёжик и йод. Подъезд, съёмка, «Щука» — 0123456789. Перенос строк и пробелы. ЖЩЦЧШ, ёЁ, йЙ, ъЪ, ыЫ, ьЬ.";
+                        Debug.Log("POLICE_CASSETTE_SAMPLE field="+name+" font="+text.font.name+" size="+text.fontSize);n++;
+                    }
+                if(n==0)throw new Exception("No active native cassette cover fields");
+            }
+            else if (command.StartsWith("picker:"))
+            {
+                var manager=UnityEngine.Object.FindObjectOfType<OptionsManager>();
+                if(manager==null)throw new Exception("No native options manager");
+                var list=(OptionsList)typeof(OptionsManager).GetField("Language",BindingFlags.NonPublic|BindingFlags.Instance).GetValue(manager);
+                if(list.Count!=9)throw new Exception("Expected nine initialized language items");
+                if(command=="picker:english") {
+                    list.CurrentIndex=1;list.PreviousItem();
+                    if(GameSettings.Current.Language!=SystemLanguage.English)throw new Exception("Native value callback did not select English");
+                    FontProbe.Restore();
+                } else if(command=="picker:custom") {
+                    list.CurrentIndex=7;list.NextItem();
+                    if((int)GameSettings.Current.Language!=1000)throw new Exception("Native value callback did not select custom locale");
+                    FontProbe.Apply(root);
+                } else if(command=="picker:save") manager.SaveSettings();
+                else if(command!="picker:state") throw new Exception("Unsupported picker command");
+                File.WriteAllText(Path.Combine(root,"qa-picker.txt"),"count="+list.Count+" index="+list.CurrentIndex+" language="+GameSettings.Current.Language+" label="+list.CurrentItem);
+            }
+            else if(command=="minigame:DrBoyd" || command=="minigame:WildCorruptionist")
+            {
+                if(!GameManager.GameInitialized)GameManager.NewGame();
+                GameLevelManager.LoadLevel(command.Substring(9),false);
+            }
+            else if(command=="sample:pixel")
+            {
+                int n=0;
+                foreach(var text in UnityEngine.Object.FindObjectsOfType<TextMeshProUGUI>())
+                    if(text.font!=null && text.font.name.StartsWith("Silkscreen")) {
+                        if(text.text=="Game A") {text.text="ЁЖИКЪ";n++;}
+                        else if(text.text=="Score") {text.text="ЙОДЪ";n++;}
+                        else if(text.text=="Level\nCleared") {text.text="ЩЁЛК\nЦЧШЬ";n++;}
+                        else if(text.text=="One Player Mode") {text.text="ЁЖИК ЙОДЪ";n++;}
+                    }
+                if(n==0)throw new Exception("No expected pixel-role source labels found");
+                Debug.Log("POLICE_PIXEL_SAMPLE changed fields="+n);
+            }
+            else if (command.StartsWith("click:"))
+            {
+                string id = command.Substring(6);
+                var key=typeof(UITextLocalizer).GetField("TextId",BindingFlags.NonPublic|BindingFlags.Instance);
+                Button match=null;
+                foreach(var l in UnityEngine.Object.FindObjectsOfType<UITextLocalizer>())
+                    if ((string)key.GetValue(l)==id)
+                    {
+                        var b=l.GetComponentInParent<Button>();
+                        if(b!=null && b.interactable && b.gameObject.activeInHierarchy)
+                        {
+                            if(match!=null && match!=b)throw new Exception("Ambiguous active button: "+id);
+                            match=b;
+                        }
+                    }
+                if(match==null)throw new Exception("No active button: "+id);
+                match.onClick.Invoke();
+            }
+            else if (command.StartsWith("group:"))
+            {
+                var manager=UnityEngine.Object.FindObjectOfType<MainMenuGroupManager>();
+                if(manager==null)throw new Exception("Not on main menu");
+                manager.ShowGroup(command.Substring(6));
+            }
+            else throw new Exception("Unsupported QA command");
+            File.WriteAllText(Path.Combine(root,"qa-result.txt"),"PASS "+payload);
+            Debug.Log("POLICE_PROBE_BRIDGE PASS "+payload);
+        }
+        catch(Exception e)
+        {
+            File.WriteAllText(Path.Combine(root,"qa-result.txt"),"FAIL "+payload+" "+e);
+            Debug.LogError("POLICE_PROBE_BRIDGE FAIL "+payload+" "+e);
+        }
+    }
+}

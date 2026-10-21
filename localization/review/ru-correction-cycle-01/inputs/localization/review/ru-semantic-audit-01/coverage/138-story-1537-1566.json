@@ -1,0 +1,45 @@
+{
+  "kind": "actual-source-target-semantic-read-receipt",
+  "reviewer": "assigned assistant; original author; not independent",
+  "auditManifestSha256": "5fbf56045003a449c1781ef51b34a369d580f8b8ffb24583a32c37ec8c0ec978",
+  "batch": "localization/ru/batches/138-story-1537-1566.jsonl",
+  "batchSha256": "53d9697b50ca79719c02de4fee88abb9138316b1869b62a2f66d5908efdad6ae",
+  "range": [
+    0,
+    18
+  ],
+  "reviewedFields": [
+    "complete English source",
+    "complete Russian target"
+  ],
+  "reviewedUids": [
+    "TextDatabase/09644",
+    "TextDatabase/09645",
+    "TextDatabase/09649",
+    "TextDatabase/09650",
+    "TextDatabase/09651",
+    "TextDatabase/09652",
+    "TextDatabase/09653",
+    "TextDatabase/09655",
+    "TextDatabase/09656",
+    "TextDatabase/09657",
+    "TextDatabase/09659",
+    "TextDatabase/09660",
+    "TextDatabase/09661",
+    "TextDatabase/09664",
+    "TextDatabase/09666",
+    "TextDatabase/09668",
+    "TextDatabase/09669",
+    "TextDatabase/09672",
+    "TextDatabase/09673"
+  ],
+  "fieldsRead": 19,
+  "findings": [],
+  "reviewNotes": [
+    "All19 complete pairs read without truncation. Rogers hook metaphor, police-operation demand, homophobic slur, at-least-dozen bullets,18-month offer versus Jack lifetime demand and final reversal retained.",
+    "Concrete register checked against ru-story-decisions.draft.json: SCENE1545/1565/1554/1559 decision explicitly specifies Rogers familiar and Jack formal. Current late formal forms conform; no global casual-address assumption imposed. No correction found.",
+    "No existing Russian localization consulted. Target unchanged."
+  ],
+  "runtimeLayout": "not established by this read",
+  "coverageMeaning": "19 actual source-target reads; not whole-corpus acceptance"
+}

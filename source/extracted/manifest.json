@@ -1,0 +1,256 @@
+{
+  "schemaVersion": 1,
+  "sourceLocale": "en",
+  "unityVersion": "5.4.5f1",
+  "unityPyVersion": "1.25.4",
+  "typeTreeGeneratorAPIVersion": "0.0.10",
+  "textAssetPathId": 39290,
+  "textRows": 10235,
+  "uniqueTextIds": 10210,
+  "sourceWordsWhitespaceSplit": 134537,
+  "languagesSystemLanguageValues": [
+    10,
+    15,
+    30,
+    14,
+    28,
+    34,
+    6,
+    22
+  ],
+  "defaultLanguage": 10,
+  "byteConsumption": {
+    "consumed": 7566764,
+    "total": 7566764
+  },
+  "inputs": [
+    {
+      "path": "/Applications/This Is the Police.app/Contents/Resources/Data/resources.assets",
+      "sha256": "79e8b1fb2158655ed4f221629e3c41c87d1a821ed842d98d470cada0449e7c9c"
+    },
+    {
+      "path": "/Applications/This Is the Police.app/Contents/Resources/Data/globalgamemanagers.assets",
+      "sha256": "e09927b97087c7d41b215f1d1e98fe552bc115053b0f49382ae191ae3c9d6d75"
+    },
+    {
+      "path": "/Applications/This Is the Police.app/Contents/Resources/Data/Managed/Assembly-CSharp.dll",
+      "sha256": "cea2625276f2503b77c0b2d620f284288c3dce6d54726f8b38c184c3a81171b6"
+    }
+  ],
+  "databases": [
+    {
+      "name": "AtticusDatabase",
+      "pathId": 39257,
+      "status": "extracted",
+      "items": 9
+    },
+    {
+      "name": "ChurchDatabase",
+      "pathId": 39259,
+      "status": "extracted",
+      "items": 7
+    },
+    {
+      "name": "ClimaxAssaultDatabase",
+      "pathId": 39260,
+      "status": "extracted",
+      "items": 28
+    },
+    {
+      "name": "ClimaxDatabase",
+      "pathId": 39261,
+      "status": "extracted",
+      "items": 33
+    },
+    {
+      "name": "CreditsDatabase",
+      "pathId": 39262,
+      "status": "extracted",
+      "items": 1299
+    },
+    {
+      "name": "CrimeDatabase",
+      "pathId": 39263,
+      "status": "extracted",
+      "items": 900
+    },
+    {
+      "name": "DayOffReasonDatabase",
+      "pathId": 39264,
+      "status": "extracted",
+      "items": 43
+    },
+    {
+      "name": "EmployeeDatabase",
+      "pathId": 39265,
+      "status": "extracted",
+      "items": 314
+    },
+    {
+      "name": "GameParametersDatabase",
+      "pathId": 39266,
+      "status": "extracted",
+      "items": 0
+    },
+    {
+      "name": "GangDatabase",
+      "pathId": 39267,
+      "status": "extracted",
+      "items": 13
+    },
+    {
+      "name": "GangInterrogationDatabase",
+      "pathId": 39268,
+      "status": "extracted",
+      "items": 52
+    },
+    {
+      "name": "GangTortureDatabase",
+      "pathId": 39269,
+      "status": "extracted",
+      "items": 30
+    },
+    {
+      "name": "HearingDatabase",
+      "pathId": 39271,
+      "status": "extracted",
+      "items": 30
+    },
+    {
+      "name": "InYourFaceDatabase",
+      "pathId": 39272,
+      "status": "extracted",
+      "items": 8
+    },
+    {
+      "name": "InputIconsDatabase",
+      "pathId": 39273,
+      "status": "extracted",
+      "items": 37
+    },
+    {
+      "name": "InvestigationDatabase",
+      "pathId": 39274,
+      "status": "extracted",
+      "items": 62
+    },
+    {
+      "name": "LabourUnionDatabase",
+      "pathId": 39275,
+      "status": "extracted",
+      "items": 4
+    },
+    {
+      "name": "LocationDatabase",
+      "pathId": 39276,
+      "status": "extracted",
+      "items": 202
+    },
+    {
+      "name": "LootDatabase",
+      "pathId": 39277,
+      "status": "extracted",
+      "items": 11
+    },
+    {
+      "name": "MafiaAssignmentDatabase",
+      "pathId": 39278,
+      "status": "extracted",
+      "items": 23
+    },
+    {
+      "name": "MafiaWarsDatabase",
+      "pathId": 39279,
+      "status": "extracted",
+      "items": 60
+    },
+    {
+      "name": "NewspaperDatabase",
+      "pathId": 39280,
+      "status": "extracted",
+      "items": 419
+    },
+    {
+      "name": "PressConferenceDatabase",
+      "pathId": 39281,
+      "status": "extracted",
+      "items": 38
+    },
+    {
+      "name": "PsychoTestDatabase",
+      "pathId": 39282,
+      "status": "extracted",
+      "items": 10
+    },
+    {
+      "name": "RGIDatabase",
+      "pathId": 39283,
+      "status": "extracted",
+      "items": 5
+    },
+    {
+      "name": "SendCopAssignmentDatabase",
+      "pathId": 39284,
+      "status": "extracted",
+      "items": 48
+    },
+    {
+      "name": "SerialKillerDatabase",
+      "pathId": 39285,
+      "status": "extracted",
+      "items": 5,
+      "reader": "verified-field-order"
+    },
+    {
+      "name": "SideQuestDatabase",
+      "pathId": 39286,
+      "status": "extracted",
+      "items": 32
+    },
+    {
+      "name": "SpecialAssignmentDatabase",
+      "pathId": 39287,
+      "status": "extracted",
+      "items": 15
+    },
+    {
+      "name": "SpecialEventDatabase",
+      "pathId": 39288,
+      "status": "extracted",
+      "items": 6
+    },
+    {
+      "name": "StorySceneDatabase",
+      "pathId": 39289,
+      "status": "extracted",
+      "items": 1684
+    },
+    {
+      "name": "TextQuestDatabase",
+      "pathId": 39291,
+      "status": "extracted",
+      "items": 307
+    },
+    {
+      "name": "VinylCatalogDatabase",
+      "pathId": 39292,
+      "status": "extracted",
+      "items": 6
+    },
+    {
+      "name": "VinylDatabase",
+      "pathId": 39293,
+      "status": "extracted",
+      "items": 49
+    },
+    {
+      "name": "WeatherDatabase",
+      "pathId": 39294,
+      "status": "extracted",
+      "items": 180
+    }
+  ],
+  "scope": "Glossary evidence only; not an accepted game-translation inventory or reinsertion pipeline.",
+  "runtime": "not-run",
+  "reinsertion": "not-run"
+}

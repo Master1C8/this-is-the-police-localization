@@ -1,0 +1,24 @@
+{
+  "status": "passed-text-contract-only",
+  "sourceOccurrences": 10297,
+  "validatorFile": "scripts/validate-localization-assets.py",
+  "validatorSha256": "8380b7b6b48fe4e2ad2dacf1d76eb0df2c4c933f8685db5bd04e9cec8a98a3f8",
+  "method": "Exact validate_candidate AST function executed with its standard-library imports. Binary extraction dependencies intentionally not loaded.",
+  "candidateSha256": "cd4bc7a1c1d2ed9f6b5ce4ad8e2cee0955b65939e3745cad995e97a7e5bbe8f1",
+  "checks": [
+    "exact source fields and ordering",
+    "nonempty targets",
+    "placeholder and tag multiplicities",
+    "excluded source values",
+    "story speaker separators",
+    "last-wins duplicate equality"
+  ],
+  "notEstablished": [
+    "semantic adjudication",
+    "actual consumer joins",
+    "all exported bytes",
+    "Unity binary reinsertion",
+    "font/layout",
+    "actual game runtime"
+  ]
+}

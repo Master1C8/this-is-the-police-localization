@@ -1,0 +1,11 @@
+{
+  "staticEvidenceSha256": "de704c46ad3a73235e52404fd6873ff3e528200e8cf81f447c1ea454becf2216",
+  "sourceFiles": {
+    "NuGet.Config": "2142cfb2dfa2c7feefbe40fabcc68b0dfecadafa99a1db9b70239d977cf2a7ef",
+    "FontAdapter.csproj": "3a00033ad0c5d75f9476f576deb386931654c7c24d0f843947fcfff1b66bb806",
+    "Program.cs": "7a7922799865acb7592b6b6f5a8833b3f5c3af8c23100ad2c4de17fa6bca1940"
+  },
+  "adapterExecutableSha256": "e31c3caa5b04eb35b897af00ed3c6873b14f1b0af46a150830827840a7c97466",
+  "embeddedResourceReadback": "All30 embedded resources compared byte hashes to pinned font build before adapter write. Exact dictionary checks are in frozen Program.cs.",
+  "runtime": "pending on candidate04"
+}

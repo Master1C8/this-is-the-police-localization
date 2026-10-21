@@ -1,0 +1,473 @@
+{
+  "schemaVersion": 1,
+  "game": "this-is-the-police",
+  "locale": "ru",
+  "standard": "standard-localization",
+  "reviewer": "Assigned assistant; author self-review",
+  "independent": false,
+  "sourceCliFingerprint": "1ac8f64c523d866e6af1b579d1b23256c5bdc0bc0405fb331ba46079f70c38da",
+  "sourceRawSha256": "f763ac1a3cc869a123464834b35687c1d3e1d23b37758eb98b7579b8043e28cd",
+  "decisionsRawSha256": "ae921efc1ca342fd6d7653fb3049067bdf4db80ec8a5bca17a9f9fdcdb76ab0e",
+  "protocolRawSha256": "5319d645d57ec7abc0c2b136d42ce4d2b14ce1e7f2e64a621bc64d62d63ef03a",
+  "fields": [
+    "term",
+    "meaning"
+  ],
+  "dimensions": [
+    "fidelity",
+    "native-language"
+  ],
+  "scopeNote": "Human/model semantic readings are the basis of this receipt. The script only records their IDs, versions and linkage; it does not perform semantic review.",
+  "layer": 1,
+  "kind": "complete-baseline-with-findings",
+  "targetSnapshot": "draft-v1.json",
+  "targetRawSha256": "a4e11df37910c57b28cca6c86ca40e4dd9374ac9dd2d085bac0f103c672edb28",
+  "reviewedIds": [
+    "jack-boyd",
+    "stewart-rogers",
+    "francis-kendrick",
+    "christopher-sand",
+    "vicus-varga",
+    "laura-boyd",
+    "sally-markham",
+    "lana-berman",
+    "troy-starr",
+    "kevin-paulsen",
+    "eugene-chaffee",
+    "mr-fry",
+    "freeburg",
+    "city-hall",
+    "sands",
+    "vargas",
+    "prosecutors-office",
+    "professionalism",
+    "stripes",
+    "officer",
+    "detective",
+    "swat",
+    "paddy-wagon",
+    "job-slot",
+    "investigation",
+    "frame",
+    "snitch",
+    "informant",
+    "municipal-assignment",
+    "mafia-assignment",
+    "crime-trap",
+    "investigation-trap",
+    "hearing",
+    "political-views",
+    "assault-operation",
+    "assaulter",
+    "breacher",
+    "water-assaulter",
+    "mercutio-pond",
+    "iago-stadium",
+    "chaffee-house",
+    "st-johns-cathedral",
+    "university-of-freeburg",
+    "museum-of-feelings",
+    "corn-monument",
+    "atticus-tower",
+    "bank-of-freeburg",
+    "rubinovich-casino",
+    "brodvell-asylum",
+    "desire-park",
+    "diamond-dogs",
+    "freeburg-tribune",
+    "red-masks",
+    "atala-funeral-home",
+    "keylesses",
+    "the-church-gang",
+    "snow-warriors",
+    "pagangsters",
+    "wheels-of-empire",
+    "uterus-magna",
+    "traveling-circus",
+    "guardian-angels",
+    "flesh-and-bone",
+    "emma",
+    "martin-stett",
+    "ethan-palmer",
+    "kruchinsky",
+    "steve",
+    "agent-avrahami",
+    "agent-roberts",
+    "original-dentist",
+    "jordan-dawson",
+    "ron-atticus",
+    "bishop-of-freeburg",
+    "atticus-corp",
+    "labor-union",
+    "church-institution",
+    "copcake",
+    "jackass-comic",
+    "eleonora-waterbury"
+  ],
+  "entryDigests": {
+    "jack-boyd": {
+      "source": "a307a0d5a329bb40a794d938f9b76507467918c4663ce5fdf3e07317fdb14b07",
+      "target": "3abb20222963a166529a0c0b7010655c6109cc2aa3756c599e2b3630f72d88c5"
+    },
+    "stewart-rogers": {
+      "source": "ca546415fcf19c78f21df9e7a7906e43c8ab6223b508bca91cae1e46feb65a51",
+      "target": "62d8d5b5e0dbe4f16e513b2463ba57f91e53081a25a658fae06b976a4ae9a75e"
+    },
+    "francis-kendrick": {
+      "source": "8d1572f1e3c3bbeadf8ae27e95463dc2c60d086e480eb4e3c03c27dccc11f2fd",
+      "target": "744c51a41c711d6efcd03e2a5c6a3e9bc9765f6d1227c1b06143697224539980"
+    },
+    "christopher-sand": {
+      "source": "c18fc421583eb5149cbbf05fa76aaedffef099ea25786bb4350d7b6b83923c8e",
+      "target": "3ab1b661e302777290fb8082e4a446f2253fd469de268ef9427cc676c1227491"
+    },
+    "vicus-varga": {
+      "source": "008b87e121382ee867df7c0c5697c2bf9a2f5998dabc026098a7974bd38f896c",
+      "target": "3e11a6228210235a0f3209b919d77e5ed7bd0f75a87083006bc6102776e6af41"
+    },
+    "laura-boyd": {
+      "source": "23558ec35aca4d2ac49456aa32bf8095bfff53ba0d190f6115029020a7a884dd",
+      "target": "1775a4a36ab1699e9665f2cbc3cf23cf92cc2a6a644cc08fa5c4b96aee297e78"
+    },
+    "sally-markham": {
+      "source": "d16ead09c67c09d6c5408a5a194a8d6566b9ec6038c3dc3accd020ad0b3160cf",
+      "target": "f64b9b1a753cd5ce32b275fffce214f76211ae7f08cfdd8f8f3af71b35576663"
+    },
+    "lana-berman": {
+      "source": "d28479f586b72c070b74273f0f445ad53841588a2d1da409f707a53b71225a6c",
+      "target": "9a23d1a42e9389f038d14f5e8c91e6950f560fa352882e93bf783866e7eaaef4"
+    },
+    "troy-starr": {
+      "source": "c7143e39cf2b3285cb4467ed2d4e032bce2063350c5909c3e1a3972962a1cd37",
+      "target": "a1167db370743330a376f4a26672668ccb2af7da5b9df2a9c3c5143d22c97d4c"
+    },
+    "kevin-paulsen": {
+      "source": "4788a8d45f908ae0d3a0fbd10a529901368331f43f0f4df0e460e6fac8327675",
+      "target": "71c3a5736b271a8688fc0911d3d078b3ee01ff90e460bcd37fd044336d398a28"
+    },
+    "eugene-chaffee": {
+      "source": "bdaf5dbf2f87f49b6da0fdbd12545d8448d4ca8093cf30816a702c1c80e32e79",
+      "target": "825383262abc7f9f0e235bf73d3a427001cdda00f27d63bf62b06a2af3559ce2"
+    },
+    "mr-fry": {
+      "source": "d47351ff138d845ff6f496db868439bb54c9ca8f75bebfa3b2a39957ed593099",
+      "target": "b94bee9da83c6b34789e501564e8960709f06cf731075be20ed28c3b7ea44354"
+    },
+    "freeburg": {
+      "source": "9b6e055e110875d68ec150080b9e40c6445c8c42b78d3829100b86285e051fec",
+      "target": "1c8061894a210fd9f9eb2169f5e3990feb9bbd25ef86506babfff660295996ac"
+    },
+    "city-hall": {
+      "source": "ff668f22788ee6f8760cc6e58108f9c02fe7f21e32697660ddb93039d70a5c37",
+      "target": "325d56ea54039943e47ed67d88fe72b9c6fd7c2478229e0a8ab756defef7676f"
+    },
+    "sands": {
+      "source": "95938b3f931711b41ee817503459c5e0386016625c5b103045fa42552abb5c7a",
+      "target": "9abe92e926af30c8b41c9c45c52985ecf648a492658acf2c2aae04e683100e51"
+    },
+    "vargas": {
+      "source": "ee98beadd19ca2e8eec5abc041c379c384952daf480a5f302d362dea3e4e6771",
+      "target": "611e802131e80c797cb2ceab28f91caa856fd6f67e50aab010b415903f829429"
+    },
+    "prosecutors-office": {
+      "source": "a8441951928781e8a039f8fe57e05b05ff57a44cf0f50b8964a3a1b5f12b7bd9",
+      "target": "82aa49b122b0590f3f1fff851389c3c420ba5b44c108f03fd0f91e3e1cb1bc25"
+    },
+    "professionalism": {
+      "source": "0464554937fc1eada9d4635f6229da470bc9b90ad028fc1eb62641375d985c13",
+      "target": "fb870409df1d5fce4f3632605df20630129dae4b3a78a42b52a540761cee3c08"
+    },
+    "stripes": {
+      "source": "890ce4b29e530d972d56b8d3af0f240e9c1868a9082f11864cd8837ef2439d33",
+      "target": "d4a44a5608b5359ea3132375677e1f72e0caff6470c456e19f4a8b83323b41d4"
+    },
+    "officer": {
+      "source": "5942def8c23b5cefa70aea045797f3f65a2e4dfa73d1310f59bbd20f30c628ad",
+      "target": "9e4e1252c7ea7205748322ea3abe52e484e974ac52ce727ebf8019a1ceeb598d"
+    },
+    "detective": {
+      "source": "7ca4fef2ccedba4f832a7a79031528d61c01dc329614c4cafab596c234a1188c",
+      "target": "1d68c27da222ea61f5e703635e2e1158a9c6b12eb94499b4a5d1a4b46ced4d21"
+    },
+    "swat": {
+      "source": "5315cbd0b622b484387778e2a0961c2e94254d69832a8a0703c08424b16eefab",
+      "target": "ea8a127040556dad1e11ff0ae7d2575ab222fd39444d755cf3adf8e140dd633d"
+    },
+    "paddy-wagon": {
+      "source": "d4655ce8adf44a9312c505de8a70ec3b212fd9681a882cfbe680859fe7925c6f",
+      "target": "ba2ad8cfb847ba97b569bd7edf0b0a18aaccc5850155fe0704887c794bac55d6"
+    },
+    "job-slot": {
+      "source": "54bb9fd8d2151069169823d237a11fc09eb0cffa1123579c88dc67169c013d52",
+      "target": "705a566d992b79a66041ce24752fb33f7564d87edd39b4f4759770dfda55996c"
+    },
+    "investigation": {
+      "source": "f3457e204890d30e964158ffced70e265c21d404febcda4076fcf2a594da604e",
+      "target": "51327034d8ce057716ec7744fe63a3f21f8e3d1bd4830e5c3afc98ed47212e22"
+    },
+    "frame": {
+      "source": "f0848c84f232747184820baabbc36d1d4221acc4cd8a8ede8a37bf1937d1ed27",
+      "target": "8ef3cf8f906607ffb2fc1b841e60707e77c6e887fafaed7ea406900f63dec078"
+    },
+    "snitch": {
+      "source": "156cb716051333d5dda087c08bf3bef921cdc638f5c3d9641472bb2a12b91e8a",
+      "target": "7288118a9a51f9d36e0b5384cb053b3cd2296ceb90343cdf3ffb7999c5a68e56"
+    },
+    "informant": {
+      "source": "7ea14400fad7ef770f9ebe1bdffb32fc0a1424f01d8d4eb814770a7ad227f4c5",
+      "target": "3a658e22efcd498243430586ae940e832d41af6871f7419991adffa34ec06100"
+    },
+    "municipal-assignment": {
+      "source": "678fc38960c88d1372d92839af534cf9d119fce1990805ce17aeb2471a9a6a55",
+      "target": "dbd817f9a77cc53d47a29b4601c44b5e4e32b2b44f224fc84b7450b0f80277fe"
+    },
+    "mafia-assignment": {
+      "source": "5753162f814a9a61d3ff6ba8cabfc04ab523c87e74cecf8f48d25c0a0bd6e614",
+      "target": "6b104c1a5f1b8ce78e75438af26996f8654aac51a1c0ad95568f1e1953f55161"
+    },
+    "crime-trap": {
+      "source": "7716ba14b8b072923613b6129a3b9349fc7d818116bee2356d5e812c88d13b58",
+      "target": "b20d40e155a9cdbeedc5cd690d8eeddcc068d642c71327b57b9cc0c3b91c725a"
+    },
+    "investigation-trap": {
+      "source": "e544303742068521e9c6ccaadf538e97e85d99d145d7f2fd17ad50b958da6841",
+      "target": "073b12f3c820b465fcb87927753eeb6b5342c7cb0cd252ff224d0d6c4d8d7e5c"
+    },
+    "hearing": {
+      "source": "17031ac214b3822c715bebe695a6a6674102b05294ae99a8ce112072d57a85a2",
+      "target": "ec8127ef3018bc3984db721cd918a56965f738bb3b051902bbf1244406cbf87f"
+    },
+    "political-views": {
+      "source": "24d92a9558536589e0ccf7035d16a77ef8ddbd01feac233880123d9e0e3d8c48",
+      "target": "d6bea47ebeff32c7e13f372d0fac0475f91fddc0c036495f5e30f57127712230"
+    },
+    "assault-operation": {
+      "source": "bddc3e771a59b18e479a9bbce2a7030681e1612199786dd12dd92f09972f0746",
+      "target": "bc38e28671602b19d923f58fb0c0c399cc9bc029a254b216804ca0954b1f909a"
+    },
+    "assaulter": {
+      "source": "655d7c0148b080b3f109e3c38a44f6e61203ed4ea82da30a6676effb85e763e3",
+      "target": "8587ceb30db0d50fb4689f46762c2241de05fe6ce7c88d916707976a4c40608e"
+    },
+    "breacher": {
+      "source": "21cb502f6f27125b5525df7121f20b918b9cce57de2fe0d7f84601c4c255acd3",
+      "target": "6c5646a9e8d67a8f4a6808da23b846468c6ea5d0098eaef88c595901fcd784bc"
+    },
+    "water-assaulter": {
+      "source": "2de345885b3fed46efde6f2ef18094fc375465d61eaf772be76f54fae758ea45",
+      "target": "4c3753608c9c08c8474e0d0358e0aa851baddc1c951b5cd91df379e88160eae7"
+    },
+    "mercutio-pond": {
+      "source": "f9d3be7a2f5d0d973a121c25490c9653c5f2635ea940634742b4e572a4b43d97",
+      "target": "b265312f23b3727d1cb6a61fb6595bc6b3ad40c6aca4d4cc1ecba331ad20b8d1"
+    },
+    "iago-stadium": {
+      "source": "85d8b2f3a14f72d685f5c8fc85b3717580cd2ec675d2bc1752d892a988624ac0",
+      "target": "65432582524a6ba761726afd39c9d8a4ca5faa433f95047c937e07dce56237ac"
+    },
+    "chaffee-house": {
+      "source": "4693ab4b58067f904dd7df686114803629d3b318417aac90e2669b57b2606a0c",
+      "target": "cc8bdb5d952e006b186859df6ae129b43896833afb4853ae8b5a0d480fdc0c71"
+    },
+    "st-johns-cathedral": {
+      "source": "5b932b091636543f964bf27500cbe83e43198d3382128977668cdb6d02865237",
+      "target": "4fed340ba2ac5596685d5a6eea16fc275a42aa5af9f43473780be7d5c7adf379"
+    },
+    "university-of-freeburg": {
+      "source": "ad5fe9d60516ac5e3b9fee0f48869465ca5b894ab6fb7db9fe27ad552d111630",
+      "target": "4bd0c0961ee2c8d23e274de6fe49b22e38fd149150e9472219567b55de9c6549"
+    },
+    "museum-of-feelings": {
+      "source": "eb9cb8fdc7fb1882fb3a42fd22deb0d1970e7bf41a55eba3d4a58914ecb7ca0c",
+      "target": "094b96294ac28b04c6d6432d7d74a904536b90488e67169fe30163907b91ce8e"
+    },
+    "corn-monument": {
+      "source": "107e7012f9df9ab41091f3108bc36e7d73506244231b97f62fff5c58daebd61a",
+      "target": "8d00ad4b9614f28e2ab5841d516222f7d5a89e09804c5043eac8355feddb391b"
+    },
+    "atticus-tower": {
+      "source": "933a17852557e2e7cc1682dc68314b0d391c1326b938142ca7fa4656453dd529",
+      "target": "3fca6cf6984a08eeaa7b58cf5c0a8c21c84dff257f725c797e8ef235a870ee2b"
+    },
+    "bank-of-freeburg": {
+      "source": "41c4f374d7ecb1a31b952c471b83e34a780e64d49f4b1428e2189ca5eb11e87b",
+      "target": "64672f80f61abaa6b449895a302dae48deb5a5146054e9dcebe38e243b721a2f"
+    },
+    "rubinovich-casino": {
+      "source": "b71ec5d2c9afafebce6174f9a924321eab5c74f03a8e6af19fbaac88120d2744",
+      "target": "9060dcd54e0b0836e752a57a02fda0243031411326d578f47f855873d93c3d61"
+    },
+    "brodvell-asylum": {
+      "source": "8d2903746963272a09bad2fdf4eee2677dcc8c5b2eea08dae3e1af9670722762",
+      "target": "2dc2b2f868783c13fbee4c5bca24712201586b7e1faeeb1bfe4d7f8cadec63ec"
+    },
+    "desire-park": {
+      "source": "203413e7ac2341c418dc3f7bf2f84eda80d8da7de4e17f50115ddbf05740b565",
+      "target": "9fc4daf1692f73f62e45476483bade29de3e88b5c8cc951cf01b6146485c9ccd"
+    },
+    "diamond-dogs": {
+      "source": "b9aa993e230e8367646e76aa1a51beede38d0ccf45ac9d508f8b64fa095c2ba5",
+      "target": "213e151160bba4c48b5573ab34b57f9aacba5dea7423ae7e6178eb42848502a9"
+    },
+    "freeburg-tribune": {
+      "source": "56e2c679126600991c62589f2595003879b53ff3b32ce82257d6faa8b1e07e99",
+      "target": "3f9b8d5aaa7943c69a8c3db83d6ed01a4bd72ba27b1d9ba5a1ec8f119a353c96"
+    },
+    "red-masks": {
+      "source": "d9e142cb8b99cf7a72b67256db8e8df7c8c81024ab7b5a93cda30462973cdfdb",
+      "target": "839dad07ee99280f8796ffcba738d7ad98671de49175a491b260210e93d2d475"
+    },
+    "atala-funeral-home": {
+      "source": "1a2f612d777872714c4bf3f64317ec1f060ccc2340bf131a1757c93b690979a3",
+      "target": "761a2bc5acebb57c9e794a769510d956443d5b646d616afcde9e1d30962c2249"
+    },
+    "keylesses": {
+      "source": "b519723905e42e1907adb4c8e2b912b8fedcf87f3269eac9f3306e9c8495e4ad",
+      "target": "1affd406bacbc3a99cc925ff1192ac1cf59c04e36c75eaa3f1592ae1516d7ba8"
+    },
+    "the-church-gang": {
+      "source": "fa9a811dc38a55aa8e08d483c77bdf89d0eff8d9d36f91e0a0cab060d2bdf46a",
+      "target": "b8a984d88803ac50abdc70ae40ad2d786c34c1e4993ac36eaff767fad351aff4"
+    },
+    "snow-warriors": {
+      "source": "1c1dce11338b802e7ebfc2ac68534d5e8ba205890d0a9d24486c00333a8e0c3b",
+      "target": "0c707143fdc2e90cf88de0fb026f467249bf56083276f47656283636ae7bebd5"
+    },
+    "pagangsters": {
+      "source": "089ed22e3bbfa1903674e07aa2ce1de0ee821e47c3499ad8ba2f7f4832ddb74b",
+      "target": "9c4952f5b06cfcdeecba83a2f7d30bf224e01839207db42a8cdc314694ac0deb"
+    },
+    "wheels-of-empire": {
+      "source": "918f9d04995b976fa9c4a90031b31a646bb9b3a5ed5544e020861ee8b61ade75",
+      "target": "7b49f0bcf574aee615b14ffbfd189efcc96b29ab117c7e98f58be04e5e70f521"
+    },
+    "uterus-magna": {
+      "source": "cab45ad87fdd1424e3c0f01c477f8299243a27ba40cbdbf1fc8543339b5fc3f5",
+      "target": "ae11fd9a41c5d2f05452630e8f3318f6d8cfc70c6a7765c8c1c1fab5915973b8"
+    },
+    "traveling-circus": {
+      "source": "26ac366e66c6f0a85344aaa66d7757cc23119bb0fa14dd1548321734d5d5da63",
+      "target": "0055d0f9723fa2a82ce0608c01ccc8116d250da393e51958d4d2ed034d54f80b"
+    },
+    "guardian-angels": {
+      "source": "9cc8d598ae017600d9f01410960d628da7ce8191e29bace41ee0915472ce489d",
+      "target": "078ff062ffff8177cb5acbeecba4bf1b0e92dbe297424e2f1b3338ce0ac0b096"
+    },
+    "flesh-and-bone": {
+      "source": "541a83f105c5dea2959e41fce2f1875b88786333bf07934311b7ad888a13c1ab",
+      "target": "c9819e4ab97576dd20b7d14e80baf76e40c14cd5be488454398f1661b3d3dc72"
+    },
+    "emma": {
+      "source": "5832689600ed494e3ed9a72963e9cef15413ade59f3fdf6714f3725ff728973b",
+      "target": "75889c5d145db542c4895aea71d307951e65b0f7c4488e587193fe6734848551"
+    },
+    "martin-stett": {
+      "source": "1433182ae275a3267c1728d723da9e6b7818820060f9bc333f8fb7adad7b7342",
+      "target": "bdb64b03cb515f094cf82b578a377f598eb84a28caf641e5c430c3377716b4bd"
+    },
+    "ethan-palmer": {
+      "source": "c1ae6c08fa7bb50726bfea381915024b206144956dbb0ca83694cda3ec72aa04",
+      "target": "65ad8ce317beee36e660d983311c08f4c6c0505f4930906fe9176185c55f2878"
+    },
+    "kruchinsky": {
+      "source": "e63248e1e06919e8e2d9ec24d7ce4a41ba1205d0f8ae38ea844f03964c9f9f00",
+      "target": "9d7183a6b851237043278a28647df070ce90be45ebd74b7d64fdddf5955fc040"
+    },
+    "steve": {
+      "source": "1c4cfd61cceff74c4bcbad755663c9cfcd7b3c748abd659fe767980d5f249155",
+      "target": "ff98218262f48a347aff6bb0b2ddfae23e9b6aa4a247560f0902d28e896d9901"
+    },
+    "agent-avrahami": {
+      "source": "87d2928ebfaf52c7263aac4754222f57abe8cee67c05e7afc96e9168425af33d",
+      "target": "a83ab1b1680d4f71567c4a1d0f8c7810e1de263dcdc636bbb33aaa129f3a1c46"
+    },
+    "agent-roberts": {
+      "source": "14b56e7d9b4e5631e0e6621e1df7044ff3df4af7870bcb4a2aa858d0c57a2978",
+      "target": "5d82ec9b494e02bfae3f62d35f94fc51856cfed07aba89bf5bf85f21f852ac84"
+    },
+    "original-dentist": {
+      "source": "50b56d34a2e24361e604b1421d195f2870211ccc220b23ce187e7a5abe409d37",
+      "target": "4ad3b4b3d2eeff9c0b4c7c0ce6b1b44842fd89634c7f70125593455f973c2210"
+    },
+    "jordan-dawson": {
+      "source": "f20812b682a8913e5061f8db2dfa5b32f8ee2d04d62d6922328cac7f2c59fe34",
+      "target": "8f562579c0b31b3bd3a27778ac3df114bf32c0a33b91040356bac0bab5f9fc5d"
+    },
+    "ron-atticus": {
+      "source": "1a70c95dfbbadf91828095bbe542a30727555bc3d8229a368e5006bbb41724b7",
+      "target": "0a200a64f150007e1a44b2352816f58d17929284a5f0df08c8706dda6caebfce"
+    },
+    "bishop-of-freeburg": {
+      "source": "3ede5d5df5d8ff5756f63f2421da1f4b63bf7a9b449f8cf3a9a7384294f95151",
+      "target": "54331a4dc47f617f4c1f0f57c91924941b3d013e22341ebba8a02c704c2991e6"
+    },
+    "atticus-corp": {
+      "source": "3069139103f668d0957e0c4030c3e17153295ebd187c44193baff158dbf56a6d",
+      "target": "efbc86a57138d692c5dfb5e18777ab3b5dd48f82d096060debe7724dcd4bcbd2"
+    },
+    "labor-union": {
+      "source": "6fa75a4c16677605e98fddc854bf1b2c7ffdd257aeb29e088831a6917caba837",
+      "target": "c2b8dfdf3bfd80b6afb092faf84a2209f88e6df4d7031ab117ac2e90dfd9df3e"
+    },
+    "church-institution": {
+      "source": "0e788118477b173b1aa729a5ff5842ae9e1d22a9aab292826d5f419d1d8cb5dd",
+      "target": "7a2889cb60556613fb50a05b6bef61d538f9279a07148745a32be6531c962e41"
+    },
+    "copcake": {
+      "source": "8713369c9bb96574448d24e440c26efd8db7b22daf1179dd7af3622d32afde74",
+      "target": "ae828791e1151668d7f1a74d6d8972d548290a146b813d9b0f4658b10f906343"
+    },
+    "jackass-comic": {
+      "source": "4e0bfacca5ff50ad0dbec3b51c781019bab5724223a1b04bcb1db3a27de8bd9d",
+      "target": "6647ea73741e3600851198c2baec508cb17f8fc5cc4b271b8241e87f83a97e1b"
+    },
+    "eleonora-waterbury": {
+      "source": "f72469316bff1db59594e618e16cc53333dc62535450af4a158ae0153f091de2",
+      "target": "7ad3e91421a0bc9cc411069d91d05125bce82be3016bd6ee7d77540960ae29c2"
+    }
+  },
+  "readRecord": "All 80 English terms/meanings compared against directly authored Russian wording; separate complete Russian-only read of draft v1. Findings collected before the correction batch.",
+  "findings": [
+    {
+      "id": "laura-boyd",
+      "finding": "Avoid implying Jack initiated a separation; estranged describes the relationship.",
+      "resolution": "State that their relationship has deteriorated."
+    },
+    {
+      "id": "lana-berman",
+      "finding": "Unidentified does not establish deliberate anonymous calling.",
+      "resolution": "Describe delayed disclosure of identity."
+    },
+    {
+      "id": "paddy-wagon",
+      "finding": "Avoid narrowing prisoners to detained suspects.",
+      "resolution": "Use заключённых as the source-level general category."
+    },
+    {
+      "id": "political-views",
+      "finding": "Allegiance is support, not necessarily formal membership.",
+      "resolution": "State which side the employee supports."
+    },
+    {
+      "id": "water-assaulter",
+      "finding": "Deployed by water does not establish that the attack itself is made from water.",
+      "resolution": "State transport/deployment to the target by water."
+    },
+    {
+      "id": "original-dentist",
+      "finding": "First serial killer could imply first-ever killer instead of original nickname holder.",
+      "resolution": "Anchor first to bearing the Dentist nickname."
+    },
+    {
+      "id": "labor-union",
+      "finding": "The two service categories should read naturally and preserve police-employment scope.",
+      "resolution": "Use staffing services to police and help with political matters."
+    },
+    {
+      "id": "eleonora-waterbury",
+      "finding": "Avoid masculine attributive agreement beside established she/her while retaining unknown gender.",
+      "resolution": "Use a neutral present-tense clause and retain doctor title."
+    }
+  ],
+  "clean": false
+}

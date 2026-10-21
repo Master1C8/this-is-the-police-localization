@@ -1,0 +1,57 @@
+[
+  {
+    "name": "AssaultUnits",
+    "parent": "System.Enum",
+    "fields": [
+      {
+        "name": "value__",
+        "type": "System.Int32",
+        "access": "Public, SpecialName, RTSpecialName",
+        "constant": null
+      },
+      {
+        "name": "None",
+        "type": "AssaultUnits",
+        "access": "Public, Static, Literal, HasDefault",
+        "constant": 0
+      },
+      {
+        "name": "TeamLead",
+        "type": "AssaultUnits",
+        "access": "Public, Static, Literal, HasDefault",
+        "constant": 1
+      },
+      {
+        "name": "Assault",
+        "type": "AssaultUnits",
+        "access": "Public, Static, Literal, HasDefault",
+        "constant": 2
+      },
+      {
+        "name": "Breacher",
+        "type": "AssaultUnits",
+        "access": "Public, Static, Literal, HasDefault",
+        "constant": 3
+      },
+      {
+        "name": "Sniper",
+        "type": "AssaultUnits",
+        "access": "Public, Static, Literal, HasDefault",
+        "constant": 4
+      },
+      {
+        "name": "WaterAssault",
+        "type": "AssaultUnits",
+        "access": "Public, Static, Literal, HasDefault",
+        "constant": 5
+      },
+      {
+        "name": "ArmoredVehicle",
+        "type": "AssaultUnits",
+        "access": "Public, Static, Literal, HasDefault",
+        "constant": 6
+      }
+    ],
+    "methods": []
+  }
+]

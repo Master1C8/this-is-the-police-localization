@@ -1,0 +1,253 @@
+{
+  "target": "body:RGInvestigationClueTexts::GetText",
+  "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "matches": [
+    {
+      "type": "RGInvestigationClueTexts",
+      "method": "System.String RGInvestigationClueTexts::GetText(RGInvestigationClue)",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "callvirt",
+          "operand": "RGIClueTypes RGInvestigationClue::get_ClueType()"
+        },
+        {
+          "offset": 6,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 7,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 8,
+          "op": "switch",
+          "operand": "IL_001e,IL_0046,IL_006e"
+        },
+        {
+          "offset": 25,
+          "op": "br",
+          "operand": "IL_00a2: newobj System.Void System.Exception::.ctor()"
+        },
+        {
+          "offset": 30,
+          "op": "ldstr",
+          "operand": "RGIEvidenceBefore"
+        },
+        {
+          "offset": 35,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 40,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 41,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 42,
+          "op": "callvirt",
+          "operand": "System.Int32 RGInvestigationClue::get_First()"
+        },
+        {
+          "offset": 47,
+          "op": "call",
+          "operand": "System.String RGInvestigationClueTexts::GetName(System.Int32)"
+        },
+        {
+          "offset": 52,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 53,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 54,
+          "op": "callvirt",
+          "operand": "System.Int32 RGInvestigationClue::get_Second()"
+        },
+        {
+          "offset": 59,
+          "op": "call",
+          "operand": "System.String RGInvestigationClueTexts::GetName(System.Int32)"
+        },
+        {
+          "offset": 64,
+          "op": "call",
+          "operand": "System.String System.String::Format(System.String,System.Object,System.Object)"
+        },
+        {
+          "offset": 69,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 70,
+          "op": "ldstr",
+          "operand": "RGIEvidenceAfter"
+        },
+        {
+          "offset": 75,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 80,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 81,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 82,
+          "op": "callvirt",
+          "operand": "System.Int32 RGInvestigationClue::get_First()"
+        },
+        {
+          "offset": 87,
+          "op": "call",
+          "operand": "System.String RGInvestigationClueTexts::GetName(System.Int32)"
+        },
+        {
+          "offset": 92,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 93,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 94,
+          "op": "callvirt",
+          "operand": "System.Int32 RGInvestigationClue::get_Second()"
+        },
+        {
+          "offset": 99,
+          "op": "call",
+          "operand": "System.String RGInvestigationClueTexts::GetName(System.Int32)"
+        },
+        {
+          "offset": 104,
+          "op": "call",
+          "operand": "System.String System.String::Format(System.String,System.Object,System.Object)"
+        },
+        {
+          "offset": 109,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 110,
+          "op": "ldstr",
+          "operand": "RGIEvidenceBetween"
+        },
+        {
+          "offset": 115,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 120,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 121,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 122,
+          "op": "callvirt",
+          "operand": "System.Int32 RGInvestigationClue::get_Middle()"
+        },
+        {
+          "offset": 127,
+          "op": "call",
+          "operand": "System.String RGInvestigationClueTexts::GetName(System.Int32)"
+        },
+        {
+          "offset": 132,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 133,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 134,
+          "op": "callvirt",
+          "operand": "System.Int32 RGInvestigationClue::get_First()"
+        },
+        {
+          "offset": 139,
+          "op": "call",
+          "operand": "System.String RGInvestigationClueTexts::GetName(System.Int32)"
+        },
+        {
+          "offset": 144,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 145,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 146,
+          "op": "callvirt",
+          "operand": "System.Int32 RGInvestigationClue::get_Second()"
+        },
+        {
+          "offset": 151,
+          "op": "call",
+          "operand": "System.String RGInvestigationClueTexts::GetName(System.Int32)"
+        },
+        {
+          "offset": 156,
+          "op": "call",
+          "operand": "System.String System.String::Format(System.String,System.Object,System.Object,System.Object)"
+        },
+        {
+          "offset": 161,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 162,
+          "op": "newobj",
+          "operand": "System.Void System.Exception::.ctor()"
+        },
+        {
+          "offset": 167,
+          "op": "throw",
+          "operand": null
+        }
+      ]
+    }
+  ]
+}

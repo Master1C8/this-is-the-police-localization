@@ -1,0 +1,40 @@
+{
+  "name": "Lato-Black SDF",
+  "atlas": "sharedassets2.assets-1351.png",
+  "glyphs": [
+    {
+      "id": 8212,
+      "x": 11.0,
+      "y": 11.0,
+      "width": 51.8125,
+      "height": 6.625,
+      "xOffset": 5.3125,
+      "yOffset": 22.5,
+      "xAdvance": 62.5625,
+      "scale": 1.0
+    },
+    {
+      "id": 8222,
+      "x": 85.0,
+      "y": 11.0,
+      "width": 22.0625,
+      "height": 21.1875,
+      "xOffset": 2.0,
+      "yOffset": 10.375,
+      "xAdvance": 25.5625,
+      "scale": 1.0
+    },
+    {
+      "id": 8470,
+      "x": 130.0,
+      "y": 11.0,
+      "width": 65.0,
+      "height": 46.0,
+      "xOffset": 4.0,
+      "yOffset": 46.0,
+      "xAdvance": 71.296875,
+      "scale": 1.0
+    }
+  ],
+  "spread": 8.0
+}

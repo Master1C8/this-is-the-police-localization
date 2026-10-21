@@ -1,0 +1,85 @@
+{
+  "kind": "supplemental-source-glossary-evidence-no-source-wording-change",
+  "sourceGlossarySha256": "f763ac1a3cc869a123464834b35687c1d3e1d23b37758eb98b7579b8043e28cd",
+  "sourceCorpusSha256": "06345d938d61582b97c96e7a076156afbfe40092d2e9208eb6b792dc316efe85",
+  "entries": {
+    "laura-boyd": [
+      {
+        "id": "SCENE0145_TEXT",
+        "source": "But a month after Laura left, all I could do was – quietly ask them not to bother me. Today I'm a little rougher still, shut the door on his nose this time.",
+        "sourceSha256": "7dc23edaec23befb68006c9e0c05ba7e0c6147edba8cfc67e439635a4ff4f74c"
+      }
+    ],
+    "ethan-palmer": [
+      {
+        "id": "SCENE0973_TEXT",
+        "source": "JACK: Yes, the work is definitely piling on. Truth is, if I didn't have Palmer helping me catch this psycho, I don't know what I'd do.",
+        "sourceSha256": "015903f27db4044226b7d08190a45660e9e382f54c81823d7dd7290719d111fb"
+      },
+      {
+        "id": "SCENE0976_TEXT",
+        "source": "JACK: You know, when he got here, I...",
+        "sourceSha256": "949133e6ffa3295eea5a6400bbb0c03c9cd5653b9073755dfc8ed1b91a87f637"
+      }
+    ],
+    "crime-trap": [
+      {
+        "id": "MafiaCrimeTrapDescription",
+        "source": "The Mafia will falsify a special Crime in Progress report, and all the officers who arrive at the scene will be killed (up to 3 cops).",
+        "sourceSha256": "09237ab31b4ee2ef0a56889f978fa4faf22de8e4007afac9b38199909d04e087"
+      }
+    ],
+    "investigation-trap": [
+      {
+        "id": "MafiaInvestigationTrapDescription",
+        "source": "The Mafia will falsify a special investigation and the detective who arrives at the scene will be killed (only 1 detective).",
+        "sourceSha256": "7aaa15e935e7b2b5da756b1a17083d2b66a9d70b9020d55d055391b55fdb04f2"
+      }
+    ],
+    "informant": [
+      {
+        "id": "ClimaxTutorialText1Mayor",
+        "source": "Jack, I'm doing all your work for you again. Over the next couple weeks, my assistants will send you names of certain people who might have information about Chaffee's filthy restaurant. If you're going to properly plan the operation and strike a decisive blow, you'll need to gather as much information as possible. Some of these folks might not feel like talking, so you may need to send more than one or two detectives. Plus, some of them might get the jitters, decide not to share their information with us, even try to flee the city – so see to it quickly.",
+        "sourceSha256": "b408f927e34567549a1e487c129eb248d1520551d80732949838dd95881ab2d1"
+      },
+      {
+        "id": "ClimaxTutorialText1Chaffee",
+        "source": "Mr. Boyd, I decided to make the challenge a little easier for you. Unfortunately, our friend Troy Starr can't risk his cover by prying too deeply into City Hall's security details, but I found another solution. Over the next two weeks, you will be directed to certain people who may possess useful information – useful, that is, for planning the assault on City Hall. Some of these people might not feel like talking, so you may need to send more than one or two detectives. Plus, some of them might get cold feet, and decide not to share their information with us, even try to flee the city – so don't delay.",
+        "sourceSha256": "0f8cc2da2ebb243d6e94453a39cfdd312cbd927fffe290741bb7c8e3795245bb"
+      }
+    ],
+    "assault-operation": [
+      {
+        "id": "ClimaxTutorialText2",
+        "source": "Twelve positions are marked on the location, where you'll need to place your available forces. Some of these points are poorly protected and are suitable for an assault, while others will stand up to a tank. To figure out which spots are weakest, interrogate people and gather information.",
+        "sourceSha256": "88e3beaa10e4be1a23ef3eed1993f99742a52d6c484320b85c2c40ec078f6c03"
+      },
+      {
+        "id": "ClimaxTutorialText3",
+        "source": "You can send up to three fighters to each point, based on what they're good at, and the information you've been able to collect.",
+        "sourceSha256": "115506f4728685a4f53d0d8e7a6a213ec0fe4d99ef3741099b94ce566c87f1a3"
+      },
+      {
+        "id": "ClimaxTutorialText5",
+        "source": "The assault will happen at night. Make sure you arrange your forces wisely, then move in. Remember – there's no room for error.",
+        "sourceSha256": "83908153e6cf551cb83cc8bdc93e7a8d0b51adec4d33858733c971e2665da88f"
+      }
+    ]
+  },
+  "adjudication": [
+    {
+      "entry": "ethan-palmer",
+      "historicalReference": "source/scene-roster-findings-20261020.md:21",
+      "rejectedClaim": "SCENE0830 he supports Ethan Palmer pronouns",
+      "reason": "Palmer is the speaker; He is such a joker refers to Jack following Jack joke. SCENE0973 names Palmer and0976 Jack says when he got here, supporting Palmer he/him in actual exchange.",
+      "wordingImpact": "None; canonical meaning remains supported."
+    }
+  ],
+  "runtimeEvidence": {
+    "churchMission": {
+      "path": "localization/review/ui-code/ChurchMission.cs",
+      "sha256": "08961a454873e4d9f3b9292c9c157348003fac1beabe6a22e0e87eb844714961",
+      "finding": "Church mission description binds data.Id + _TEXT; messages and money sender use ChurchBishopName. Supports institutional contact binding; does not merge criminal gang Bishop identity."
+    }
+  }
+}

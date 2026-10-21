@@ -1,0 +1,19 @@
+{
+  "status": "passed-structure-not-semantic-acceptance",
+  "calls": {
+    "sourceFields": 1800,
+    "nonemptyDescriptions": 892,
+    "nonemptyReports": 179,
+    "exactEmptyFields": 729,
+    "nullTargets": 0
+  },
+  "quests": {
+    "sourceFields": 1228,
+    "completeFourFieldStages": 307,
+    "nullTargets": 0
+  },
+  "lootNames": 11,
+  "locationNamesThroughOrdinal4905": 201,
+  "draftSha256": "fd55e3041336b0230e9a0bb1c71ba3185da5b768dc2b93a877525fae6bab36a4",
+  "limits": "Coverage only for named families/range; full corpus still incomplete and complete semantic/runtime acceptance pending."
+}

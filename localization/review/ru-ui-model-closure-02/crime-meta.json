@@ -1,0 +1,210 @@
+[
+  {
+    "name": "Crime",
+    "parent": "TimedAssignment",
+    "fields": [
+      {
+        "name": "data",
+        "type": "CrimeData",
+        "access": "Private",
+        "constant": null
+      },
+      {
+        "name": "maxCops",
+        "type": "System.Int32",
+        "access": "Private",
+        "constant": null
+      },
+      {
+        "name": "reinforcements",
+        "type": "System.Int32",
+        "access": "Private",
+        "constant": null
+      },
+      {
+        "name": "scores",
+        "type": "System.Int32[]",
+        "access": "Private",
+        "constant": null
+      },
+      {
+        "name": "textQuests",
+        "type": "System.Collections.Generic.List\u00601\u003CTextQuest\u003E",
+        "access": "Private",
+        "constant": null
+      },
+      {
+        "name": "possibleResults",
+        "type": "System.Collections.Generic.List\u00601\u003CCrimeResults\u003E",
+        "access": "Private",
+        "constant": null
+      },
+      {
+        "name": "\u003CResult\u003Ek__BackingField",
+        "type": "CrimeResult",
+        "access": "Private",
+        "constant": null
+      },
+      {
+        "name": "\u003CCops\u003Ek__BackingField",
+        "type": "System.Collections.Generic.List\u00601\u003CEmployee\u003E",
+        "access": "Private",
+        "constant": null
+      },
+      {
+        "name": "\u003CReinforcement\u003Ek__BackingField",
+        "type": "Reinforcement",
+        "access": "Private",
+        "constant": null
+      },
+      {
+        "name": "\u003C\u003Ef__am$cache9",
+        "type": "System.Predicate\u00601\u003CResource\u003E",
+        "access": "Private, Static",
+        "constant": null
+      }
+    ],
+    "methods": [
+      {
+        "name": "System.Void Crime::.ctor()",
+        "access": "Public, HideBySig, SpecialName, RTSpecialName"
+      },
+      {
+        "name": "System.String Crime::get_CrimeType()",
+        "access": "Public, HideBySig, SpecialName"
+      },
+      {
+        "name": "System.String Crime::get_Title()",
+        "access": "Public, Virtual, HideBySig, SpecialName"
+      },
+      {
+        "name": "System.Int32 Crime::get_MaxCops()",
+        "access": "Public, HideBySig, SpecialName"
+      },
+      {
+        "name": "System.Boolean Crime::get_CanSendSwat()",
+        "access": "Public, HideBySig, SpecialName"
+      },
+      {
+        "name": "System.Boolean Crime::get_CanSendPaddyWagon()",
+        "access": "Public, HideBySig, SpecialName"
+      },
+      {
+        "name": "CrimeResult Crime::get_Result()",
+        "access": "Public, HideBySig, SpecialName"
+      },
+      {
+        "name": "System.Void Crime::set_Result(CrimeResult)",
+        "access": "Private, HideBySig, SpecialName"
+      },
+      {
+        "name": "System.Boolean Crime::get_IsFalseAlarm()",
+        "access": "Public, HideBySig, SpecialName"
+      },
+      {
+        "name": "System.Collections.Generic.List\u00601\u003CEmployee\u003E Crime::get_Cops()",
+        "access": "Public, HideBySig, SpecialName"
+      },
+      {
+        "name": "System.Void Crime::set_Cops(System.Collections.Generic.List\u00601\u003CEmployee\u003E)",
+        "access": "Private, HideBySig, SpecialName"
+      },
+      {
+        "name": "System.Boolean Crime::get_CivilianCanDie()",
+        "access": "Public, HideBySig, SpecialName"
+      },
+      {
+        "name": "System.Int32 Crime::get_NumReinforcements()",
+        "access": "Public, HideBySig, SpecialName"
+      },
+      {
+        "name": "Reinforcement Crime::get_Reinforcement()",
+        "access": "Public, HideBySig, SpecialName"
+      },
+      {
+        "name": "System.Void Crime::set_Reinforcement(Reinforcement)",
+        "access": "Private, HideBySig, SpecialName"
+      },
+      {
+        "name": "System.Void Crime::Initialize(CrimeData)",
+        "access": "Public, HideBySig"
+      },
+      {
+        "name": "System.Void Crime::OverrideSlots(System.Int32,System.Int32,System.Int32[])",
+        "access": "Public, HideBySig"
+      },
+      {
+        "name": "CrimeData Crime::GetData()",
+        "access": "Assembly, HideBySig"
+      },
+      {
+        "name": "System.Void Crime::OnUpdate(System.Single)",
+        "access": "Family, Virtual, HideBySig"
+      },
+      {
+        "name": "System.Void Crime::OnOfficersArrived()",
+        "access": "Family, Virtual, HideBySig"
+      },
+      {
+        "name": "System.Void Crime::DoOfficersArrived()",
+        "access": "Private, HideBySig"
+      },
+      {
+        "name": "System.Void Crime::GetCops()",
+        "access": "Private, HideBySig"
+      },
+      {
+        "name": "System.Void Crime::RunTextQuests(System.Action,System.Int32)",
+        "access": "Private, HideBySig"
+      },
+      {
+        "name": "System.Void Crime::FailBecauseNoCopsArrived()",
+        "access": "Family, Virtual, HideBySig"
+      },
+      {
+        "name": "System.Void Crime::Simulate()",
+        "access": "Private, HideBySig"
+      },
+      {
+        "name": "System.Void Crime::ExecuteResult(CrimeResults)",
+        "access": "Private, HideBySig"
+      },
+      {
+        "name": "System.Single Crime::CalculateSRM()",
+        "access": "Private, HideBySig"
+      },
+      {
+        "name": "System.Void Crime::GeneratePossibleResults()",
+        "access": "Private, HideBySig"
+      },
+      {
+        "name": "System.Void Crime::\u003COnOfficersArrived\u003Em__3E()",
+        "access": "Private, HideBySig"
+      },
+      {
+        "name": "System.Void Crime::\u003COnOfficersArrived\u003Em__3F()",
+        "access": "Private, HideBySig"
+      },
+      {
+        "name": "System.Void Crime::\u003COnOfficersArrived\u003Em__40()",
+        "access": "Private, HideBySig"
+      },
+      {
+        "name": "System.Void Crime::\u003CDoOfficersArrived\u003Em__41()",
+        "access": "Private, HideBySig"
+      },
+      {
+        "name": "System.Boolean Crime::\u003CGetCops\u003Em__42(Resource)",
+        "access": "Private, Static, HideBySig"
+      },
+      {
+        "name": "System.Void Crime::\u003CExecuteResult\u003Em__44()",
+        "access": "Private, HideBySig"
+      },
+      {
+        "name": "System.Void Crime::\u003COnOfficersArrived\u003Em__45()",
+        "access": "Private, HideBySig"
+      }
+    ]
+  }
+]

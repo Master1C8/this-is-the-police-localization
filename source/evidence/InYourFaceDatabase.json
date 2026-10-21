@@ -1,0 +1,81 @@
+{
+  "assetPathId": 39272,
+  "data": {
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+      "m_FileID": 16777216,
+      "m_PathID": 1124073472
+    },
+    "m_Name": "InYourFaceDatabase",
+    "Items": [
+      {
+        "Id": "INFACE001",
+        "Day": 19,
+        "Time": 12.0,
+        "HasOption": 1,
+        "Money": 0,
+        "Reward": 0
+      },
+      {
+        "Id": "INFACE002",
+        "Day": 25,
+        "Time": 12.0,
+        "HasOption": 1,
+        "Money": 300,
+        "Reward": 0
+      },
+      {
+        "Id": "INFACE003",
+        "Day": 76,
+        "Time": 12.0,
+        "HasOption": 0,
+        "Money": 0,
+        "Reward": 400
+      },
+      {
+        "Id": "INFACE004",
+        "Day": 161,
+        "Time": 12.0,
+        "HasOption": 1,
+        "Money": 0,
+        "Reward": 45000
+      },
+      {
+        "Id": "INFACE005",
+        "Day": 16,
+        "Time": 15.0,
+        "HasOption": 1,
+        "Money": 0,
+        "Reward": 0
+      },
+      {
+        "Id": "INFACE006",
+        "Day": 20,
+        "Time": 13.0,
+        "HasOption": 1,
+        "Money": 0,
+        "Reward": 0
+      },
+      {
+        "Id": "INFACE007",
+        "Day": 91,
+        "Time": 19.0,
+        "HasOption": 1,
+        "Money": 15000,
+        "Reward": 0
+      },
+      {
+        "Id": "INFACE008",
+        "Day": 8,
+        "Time": 11.0,
+        "HasOption": 0,
+        "Money": 0,
+        "Reward": 0
+      }
+    ]
+  }
+}

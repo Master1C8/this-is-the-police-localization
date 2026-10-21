@@ -1,0 +1,63 @@
+{
+  "target": "body:GangMember::get_Name",
+  "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "matches": [
+    {
+      "type": "GangMember",
+      "method": "System.String GangMember::get_Name()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "call",
+          "operand": "Gang GangMember::get_Gang()"
+        },
+        {
+          "offset": 6,
+          "op": "callvirt",
+          "operand": "System.String Gang::get_Id()"
+        },
+        {
+          "offset": 11,
+          "op": "ldstr",
+          "operand": "_MEMBER"
+        },
+        {
+          "offset": 16,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 17,
+          "op": "call",
+          "operand": "System.Int32 GangMember::get_Index()"
+        },
+        {
+          "offset": 22,
+          "op": "box",
+          "operand": "System.Int32"
+        },
+        {
+          "offset": 27,
+          "op": "call",
+          "operand": "System.String System.String::Concat(System.Object,System.Object,System.Object)"
+        },
+        {
+          "offset": 32,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 37,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    }
+  ]
+}

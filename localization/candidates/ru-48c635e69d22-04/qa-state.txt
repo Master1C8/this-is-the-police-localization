@@ -1,0 +1,8 @@
+locale=RussianVNRevival
+scene=MusicRoom
+mainMenuInitialized=True introPlaying=False startupPresent=False
+languageCount=9
+label=Back; object=Text
+label=Catalog; object=Text
+label=MusicRoomHint; object=Text
+label=GoToMap; object=Text

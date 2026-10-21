@@ -1,0 +1,101 @@
+choiceResult=1 branch=S05-1
+text=OFF font=Roboto-Black SDF
+text=40% font=Roboto-Black SDF
+text=Max font=Roboto-Black SDF
+text=Graphics font=Roboto-Black SDF
+text=97% font=Roboto-Black SDF
+text=Low font=Roboto-Black SDF
+text=OFF font=Roboto-Black SDF
+text=System font=Roboto-Black SDF
+text=30% font=Roboto-Black SDF
+text=4X font=Roboto-Black SDF
+text=Version: 1.1.3.0 font=Roboto-Regular SDF
+text=10% font=Roboto-Black SDF
+text=ON font=Roboto-Black SDF
+text=Full font=Roboto-Black SDF
+text=ЖЩЦЧШ ЭЮЯ font=Roboto-Black SDF
+text=OFF font=Roboto-Black SDF
+text=Others font=Roboto-Black SDF
+text=Custom font=Roboto-Black SDF
+text=10% font=Roboto-Black SDF
+text=ёЁ йЙ ъЪ ыЫ ьЬ font=Roboto-Black SDF
+text=Language font=Roboto-Black SDF
+text=90% font=Roboto-Black SDF
+text=96% font=Roboto-Black SDF
+text=Graphics font=Roboto-Black SDF
+text=Effects font=Roboto-Black SDF
+text=ON font=Roboto-Black SDF
+text=Back font=Roboto-Black SDF
+text=80% font=Roboto-Black SDF
+text=Story font=Roboto-Black SDF
+text=Audio font=Roboto-Black SDF
+text=Resolution font=Roboto-Black SDF
+text=Back font=Roboto-Black SDF
+text=OFF font=Roboto-Black SDF
+text=Safe Area font=Roboto-Black SDF
+text=80% font=Roboto-Black SDF
+text=40% font=Roboto-Black SDF
+text=Cursor font=Roboto-Black SDF
+text=98% font=Roboto-Black SDF
+text=Max font=Roboto-Black SDF
+text=40% font=Roboto-Black SDF
+text=Audio font=Roboto-Black SDF
+text=OFF font=Roboto-Black SDF
+text=30% font=Roboto-Black SDF
+text=Display font=Roboto-Black SDF
+text=Vibration font=Roboto-Black SDF
+text=20% font=Roboto-Black SDF
+text=Anti-Aliasing font=Roboto-Black SDF
+text=60% font=Roboto-Black SDF
+text=Windowed font=Roboto-Black SDF
+text=Leaderboards font=Roboto-Black SDF
+text=OFF font=Roboto-Black SDF
+text=92% font=Roboto-Black SDF
+text=8X font=Roboto-Black SDF
+text=50% font=Roboto-Black SDF
+text=ON font=Roboto-Black SDF
+text=Back font=Roboto-Black SDF
+text=OFF font=Roboto-Black SDF
+text=60% font=Roboto-Black SDF
+text=30% font=Roboto-Black SDF
+text=ЁЖИК — «ЩУКА» font=Roboto-Black SDF
+text=OFF font=Roboto-Black SDF
+text=CutScenes font=Roboto-Black SDF
+text=70% font=Roboto-Black SDF
+text=93% font=Roboto-Black SDF
+text=ёЁ йЙ ъЪ ыЫ ьЬ font=Roboto-Black SDF
+text=VSync font=Roboto-Black SDF
+text=Sound Fx font=Roboto-Black SDF
+text=20% font=Roboto-Black SDF
+text=90% font=Roboto-Black SDF
+text=50% font=Roboto-Black SDF
+text=20% font=Roboto-Black SDF
+text=90% font=Roboto-Black SDF
+text=Back font=Roboto-Black SDF
+text=Gamepad font=Roboto-Black SDF
+text=Music font=Roboto-Black SDF
+text=91% font=Roboto-Black SDF
+text=94% font=Roboto-Black SDF
+text=70% font=Roboto-Black SDF
+text=Max font=Roboto-Black SDF
+text=Story font=Roboto-Black SDF
+text=95% font=Roboto-Black SDF
+text=90% font=Roboto-Black SDF
+text=10% font=Roboto-Black SDF
+text=99% font=Roboto-Black SDF
+text=80% font=Roboto-Black SDF
+text=70% font=Roboto-Black SDF
+text=ЁЖИК — «ЩУКА» font=Roboto-Black SDF
+text=Aberration font=Roboto-Black SDF
+text=2X font=Roboto-Black SDF
+text=Fullscreen font=Roboto-Black SDF
+text=Sandbox font=Roboto-Black SDF
+text=60% font=Roboto-Black SDF
+text=OFF font=Roboto-Black SDF
+text=Back font=Roboto-Black SDF
+text=Back font=Roboto-Black SDF
+text=50% font=Roboto-Black SDF
+text=100% font=Roboto-Black SDF
+text=ON font=Roboto-Black SDF
+text=Others font=Roboto-Black SDF
+text=Apply font=Roboto-Black SDF

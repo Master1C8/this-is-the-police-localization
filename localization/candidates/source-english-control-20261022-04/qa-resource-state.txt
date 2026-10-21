@@ -1,0 +1,45 @@
+card=ResourceCardSwat(Clone) resource=Swat
+TimerOvelay=Timer
+TimerOvelay2=Timer2
+Siren=Siren
+Button=ResourceCardSwat(Clone)
+card=ResourceCardEmployee(Clone) resource=Employee
+TimerOvelay=Timer
+TimerOvelay2=Timer2
+Siren=Siren
+Button=ResourceCardEmployee(Clone)
+card=ResourceCardEmployee(Clone) resource=Employee
+TimerOvelay=Timer
+TimerOvelay2=Timer2
+Siren=Siren
+Button=ResourceCardEmployee(Clone)
+card=ResourceCardEmployee(Clone) resource=Employee
+TimerOvelay=Timer
+TimerOvelay2=Timer2
+Siren=Siren
+Button=ResourceCardEmployee(Clone)
+card=ResourceCardEmployee(Clone) resource=Employee
+TimerOvelay=Timer
+TimerOvelay2=Timer2
+Siren=Siren
+Button=ResourceCardEmployee(Clone)
+card=ResourceCardEmployee(Clone) resource=Employee
+TimerOvelay=Timer
+TimerOvelay2=Timer2
+Siren=Siren
+Button=ResourceCardEmployee(Clone)
+card=ResourceCardEmployee(Clone) resource=Employee
+TimerOvelay=Timer
+TimerOvelay2=Timer2
+Siren=Siren
+Button=ResourceCardEmployee(Clone)
+card=ResourceCardEmployee(Clone) resource=Employee
+TimerOvelay=Timer
+TimerOvelay2=Timer2
+Siren=Siren
+Button=ResourceCardEmployee(Clone)
+card=ResourceCardEmployee(Clone) resource=Employee
+TimerOvelay=Timer
+TimerOvelay2=Timer2
+Siren=Siren
+Button=ResourceCardEmployee(Clone)

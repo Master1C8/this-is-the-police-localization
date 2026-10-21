@@ -1,0 +1,4 @@
+fixture=SaveErrorMessage
+MessageText=Не удалось сохранить игру. active=True enabled=True color=RGBA(1,000, 1,000, 1,000, 1,000) canvasAlpha=1 characters=26 font=Roboto-Black SDF VN Revival
+Option1Text=Повторить active=True enabled=True color=RGBA(1,000, 1,000, 1,000, 1,000) canvasAlpha=1 characters=9 font=Roboto-Bold SDF VN Revival
+Option2Text=Продолжить без сохранения active=True enabled=True color=RGBA(1,000, 1,000, 1,000, 1,000) canvasAlpha=1 characters=25 font=Roboto-Bold SDF VN Revival

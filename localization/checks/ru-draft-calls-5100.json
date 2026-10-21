@@ -1,0 +1,10 @@
+{
+  "status": "passed-structure-not-semantic-acceptance",
+  "family": "CRIME5001..CRIME5100",
+  "nonemptyDescriptions": 96,
+  "nonemptyReports": 1,
+  "emptyFieldsPreserved": 103,
+  "missingOrNullFamilyTargets": [],
+  "draftSha256": "1d244b7504eb7fdc1aecaa6fb4de58bca306ce2e77cbcb328c4dda2fa9421add",
+  "limits": "Field coverage and protected-value checks only; complete semantic audit and final wording runtime pending."
+}

@@ -1,0 +1,3392 @@
+{
+  "kind": "syntactic-message-caller-discovery-not-dataflow-acceptance",
+  "inputs": [
+    {
+      "file": "AssaultSuccessScreen.cs",
+      "sha256": "e7d49da8aa6534fed978351e0f7f11623c20cb90aff050eecaf0a67801bb931c"
+    },
+    {
+      "file": "Atticus.cs",
+      "sha256": "e700d58db497b8007df02627aa54e2c1266790f31994b6f49e487111abcd52d3"
+    },
+    {
+      "file": "AtticusMission.cs",
+      "sha256": "11bdd1b2611271cac3a2b77c93f2645992adf5199b94c2ef6ff8c73497860778"
+    },
+    {
+      "file": "BacklogMessageItem.cs",
+      "sha256": "83af850743d9c9daf67b0f58053231595382da46e02f75f3a0cbb1e4a21cefca"
+    },
+    {
+      "file": "ChurchMission.cs",
+      "sha256": "08961a454873e4d9f3b9292c9c157348003fac1beabe6a22e0e87eb844714961"
+    },
+    {
+      "file": "CityHall.cs",
+      "sha256": "6bb0fbb00e82afe94528cd790cd9d8174c1b73f2140d9820d7ea18763620771d"
+    },
+    {
+      "file": "CityHallSideQuest22Assignment.cs",
+      "sha256": "4651ef3f8d20e75dc1f4604c9500ad4b222a420d73a127581ef7d371289b6072"
+    },
+    {
+      "file": "ClimaxEvent.cs",
+      "sha256": "4267a1be7c11baca99e6d5c1da512b28e0646b1f78f65167e6f3b50e262a51a3"
+    },
+    {
+      "file": "Deputy.cs",
+      "sha256": "100e54d2fba06bbd539e012005267f263939bd35aff678f9679aa255e4ab3dec"
+    },
+    {
+      "file": "EmployeeCollection.cs",
+      "sha256": "dc474a50929f4ac01558aa02b6b8b273634b42ffae4a29d0974611c500f1cdd3"
+    },
+    {
+      "file": "EndTheDayButton.cs",
+      "sha256": "6ca230ba3766c9f24a71fdd7f8098529f6862b6416c380d4fde85ba29c183d2c"
+    },
+    {
+      "file": "GenericMessageWindow.cs",
+      "sha256": "28bec1d297f9deae9e2198b02be8646af453d8b91d1b2215b4a83efe496c7a16"
+    },
+    {
+      "file": "GenericMessageWithPortraitWindow.cs",
+      "sha256": "049bcba69bea73b8a0a042443edacbf0d2dd001e8083c6ed61517038ecc1a014"
+    },
+    {
+      "file": "InYourFaceMission.cs",
+      "sha256": "4a70c40c010474dcd709a689253ba0711238cca97efec37053b4d5a8ab9f5715"
+    },
+    {
+      "file": "Inspection.cs",
+      "sha256": "6240fd8a365e1e44f15113dfa768e86960226db3f72650efb3887ca2b16b414d"
+    },
+    {
+      "file": "Jack.cs",
+      "sha256": "7700a71982f637cc744a9a8ab2d25ef7db37c916b691549f25ed97efbe3b8b2a"
+    },
+    {
+      "file": "LabourUnion.cs",
+      "sha256": "b4024c3520f6f43a1d6545bf64e0359cbc6e6ca7a2d3d3ac5bbc58cdc53ef4ce"
+    },
+    {
+      "file": "LabourUnionMission.cs",
+      "sha256": "69370bf98640a982995bc2184b2eddffdf8c71b4a008bc3c61c8b88904f9c9e8"
+    },
+    {
+      "file": "LastDayManager.cs",
+      "sha256": "3e83192e8f44e91f77331fa2bff7d1ff2c3cfd4808e1fe19d16b3a5321bfb297"
+    },
+    {
+      "file": "MadDoctor.cs",
+      "sha256": "eb4e0c27f514bad6f8d11dd28a63c4b11dcc86fc6aaa86ebdc30113c831f21e8"
+    },
+    {
+      "file": "Mafia.cs",
+      "sha256": "a5a45bde06b1ee7b1676d834977bcb3ef6fa37f3e165f57f47293f69b7935003"
+    },
+    {
+      "file": "MafiaWars.cs",
+      "sha256": "8f8c811ea0b69fd862a8c9c6d1596fc096f1e3606db769d0af97d01ba9a6d7e4"
+    },
+    {
+      "file": "MafiaWarsAssignment.cs",
+      "sha256": "d70df7599ede47902da7ddf21b01a5e586477312d6403443d9f0852dd7337177"
+    },
+    {
+      "file": "MafiaWarsScreen.cs",
+      "sha256": "a1079906e3f4c080f32a5f6a8e5f8554984518f80d6175cfe49ef21df0da0bc8"
+    },
+    {
+      "file": "MapCardList.cs",
+      "sha256": "2651041f6836b38e48f2485bbda80b20d750622d6a96e455517deaf897a8706f"
+    },
+    {
+      "file": "MoneyRecievedWindow.cs",
+      "sha256": "24058ebbbd2f08b5a99fc0d4fe6c45922a64e5923599bccc03e7df65b59efb93"
+    },
+    {
+      "file": "Riot.cs",
+      "sha256": "af8fa4ddaeead83ca811c896da505e06235e88d74f68f8053d5a150d32c2303a"
+    },
+    {
+      "file": "SandboxGame.cs",
+      "sha256": "d7cd7acccc7da4bd9d066e9655f0eb4bddf1ea2371f1e7c9274ceb9cba634a99"
+    },
+    {
+      "file": "SerialKillerEvent.cs",
+      "sha256": "1aac2f5d3b787dac144c8ec7f849e2231b16e339653e71fa627dd9090daf2ae8"
+    },
+    {
+      "file": "SerialKillerInvestigationScreen.cs",
+      "sha256": "26e0eb79e514725c4d2f4f729558d8cb5c1eb49e845da3df55a302f5f7088db6"
+    },
+    {
+      "file": "SideQuest.cs",
+      "sha256": "0f4b0283e8fce451279d3e169a2f32088632b814abad9060f2b43d3159239ed4"
+    },
+    {
+      "file": "SideQuestReportWindow.cs",
+      "sha256": "c11098ddf5561b330e05a6c4c73028282d334a40c116727fcdb3d3af412db2a1"
+    },
+    {
+      "file": "Snitch.cs",
+      "sha256": "2da025cebf86fa997fb9c8ece81730cbea792337ed84c880410ca4e7ca9b0f9a"
+    },
+    {
+      "file": "SpecialEventManager.cs",
+      "sha256": "f109a9064640844b0b3939c5ebe7c8bcca9dc095813c0e616b748211e8270101"
+    }
+  ],
+  "calls": 77,
+  "methods": [
+    {
+      "uid": "AssaultSuccessScreen.cs:206",
+      "file": "AssaultSuccessScreen.cs",
+      "method": "SuccessCoroutine",
+      "firstLine": 12,
+      "lastLine": 56,
+      "source": "private IEnumerator SuccessCoroutine()\n\t{\n\t\tAssaultPlans plan = GameManager.State.Climax.AssaultPlan;\n\t\tyield return new WaitForSeconds(4f);\n\t\tstring title = string.Empty;\n\t\tstring message = string.Empty;\n\t\tstring image = string.Empty;\n\t\tif (plan == AssaultPlans.CityHouse)\n\t\t{\n\t\t\ttitle = TextDatabase.GetLocalizedText(\u0022ClimaxCityHallSuccessTilte\u0022);\n\t\t\tmessage = TextDatabase.GetLocalizedText(\u0022ClimaxCityHallSuccessMessage\u0022);\n\t\t\timage = \u0022Messages/Climax/CityHall\u0022;\n\t\t}\n\t\telse\n\t\t{\n\t\t\ttitle = TextDatabase.GetLocalizedText(\u0022ClimaxSlaughterHouseSuccessTilte\u0022);\n\t\t\tmessage = TextDatabase.GetLocalizedText(\u0022ClimaxSlaughterHouseSuccessMessage\u0022);\n\t\t\timage = \u0022Messages/Climax/SlaughterHouse\u0022;\n\t\t}\n\t\tbool waiting = true;\n\t\tBaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(title, string.Empty, message, image, string.Empty, saveTobacklog: false, delegate\n\t\t{\n\t\t\twaiting = false;\n\t\t});\n\t\tyield return new WaitWhile(() =\u003E waiting);\n\t\tstring sender = string.Empty;\n\t\tstring letterMessage = string.Empty;\n\t\tif (plan == AssaultPlans.CityHouse)\n\t\t{\n\t\t\tsender = TextDatabase.GetLocalizedText(\u0022ClimaxCityHallSuccessSender\u0022);\n\t\t\tletterMessage = TextDatabase.GetLocalizedText(\u0022ClimaxCityHallSuccessMessage2\u0022);\n\t\t}\n\t\telse\n\t\t{\n\t\t\tsender = TextDatabase.GetLocalizedText(\u0022ClimaxSlaughterHouseSuccessSender\u0022);\n\t\t\tletterMessage = TextDatabase.GetLocalizedText(\u0022ClimaxSlaughterHouseSuccessMessage2\u0022);\n\t\t}\n\t\twaiting = true;\n\t\tBaseWindowSingleton\u003CClimaxLetterWindow\u003E.Instance.Show(letterMessage, sender, delegate\n\t\t{\n\t\t\twaiting = false;\n\t\t});\n\t\tyield return new WaitWhile(() =\u003E waiting);\n\t\tGameLevelManager.LoadLevel(\u0022DayStart\u0022, checkpoint: true);\n\t}",
+      "calls": [
+        {
+          "line": 32,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "title"
+            },
+            {
+              "name": null,
+              "expression": "string.Empty"
+            },
+            {
+              "name": null,
+              "expression": "message"
+            },
+            {
+              "name": null,
+              "expression": "image"
+            },
+            {
+              "name": null,
+              "expression": "string.Empty"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "false"
+            },
+            {
+              "name": null,
+              "expression": "\u003Ccallback; see complete method\u003E"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "Atticus.cs:1520",
+      "file": "Atticus.cs",
+      "method": "StartTheDay",
+      "firstLine": 62,
+      "lastLine": 121,
+      "source": "public void StartTheDay()\n\t{\n\t\tif (GameManager.State.IsSandbox || GameManager.State.Day \u003C GameParametersDatabase.Instance.AtticusTriggerStartDay || RefusedQuest)\n\t\t{\n\t\t\treturn;\n\t\t}\n\t\tif (!IsAvailable \u0026\u0026 !IsDefeated \u0026\u0026 !RefusedQuest)\n\t\t{\n\t\t\tif (GameManager.State.Day \u003E GameParametersDatabase.Instance.AtticusTriggerEndDay)\n\t\t\t{\n\t\t\t\tRefusedQuest = true;\n\t\t\t\treturn;\n\t\t\t}\n\t\t\tAtticusMission assignment = new AtticusMission(AtticusDatabase.Instance.Items[0], triggerMission: true);\n\t\t\tDayManager.Instance.AddAssignmentInstanly(assignment);\n\t\t\tDispatchWindowSingletone\u003CAtticusMissionDispatchWindow\u003E.PreloadWindow();\n\t\t\treturn;\n\t\t}\n\t\tif (IsAvailable)\n\t\t{\n\t\t\tList\u003CAtticusData\u003E itemsForDay = AtticusDatabase.Instance.GetItemsForDay(GameManager.State.Day, GameManager.State.TimeOfDay.Hour);\n\t\t\tforeach (AtticusData item in itemsForDay)\n\t\t\t{\n\t\t\t\tAtticusMission assignment2 = new AtticusMission(item, triggerMission: false);\n\t\t\t\tDayManager.Instance.ScheduleAssignment(assignment2);\n\t\t\t}\n\t\t\tif (itemsForDay.Count \u003E 0)\n\t\t\t{\n\t\t\t\tDispatchWindowSingletone\u003CAtticusMissionDispatchWindow\u003E.PreloadWindow();\n\t\t\t}\n\t\t}\n\t\tif (IsAvailable \u0026\u0026 !SweetWarsDone)\n\t\t{\n\t\t\tSideQuestData sideQuestData = SideQuestDatabase.Instance[GameParametersDatabase.Instance.SweetWarQuestId];\n\t\t\tif (GameManager.State.Day == sideQuestData.Day)\n\t\t\t{\n\t\t\t\tDayManager.Instance.DoActionWhenStartingDay(delegate(Action callback)\n\t\t\t\t{\n\t\t\t\t\tstring localizedText = TextDatabase.GetLocalizedText(\u0022SweetWarWarningMessageTitle\u0022);\n\t\t\t\t\tstring localizedText2 = TextDatabase.GetLocalizedText(\u0022SweetWarWarningMessageMessage\u0022);\n\t\t\t\t\tstring localizedText3 = TextDatabase.GetLocalizedText(\u0022AtticusBoss\u0022);\n\t\t\t\t\tsweetWarMessageBacklogId = BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(localizedText, localizedText3, localizedText2, \u0022Messages/SweetWar/AtticusWarning\u0022, null, saveTobacklog: true, callback);\n\t\t\t\t\tUpdateBacklog();\n\t\t\t\t});\n\t\t\t}\n\t\t}\n\t\tif (SweetFactoryIncome \u003E 0)\n\t\t{\n\t\t\tstring title = TextDatabase.GetLocalizedText(\u0022SweetFactoryIncomeTitle\u0022);\n\t\t\tstring from = TextDatabase.GetLocalizedText(GameParametersDatabase.Instance.SweetWarQuestId \u002B \u0022_NAME\u0022);\n\t\t\tstring message = TextDatabase.GetLocalizedText(\u0022SweetFactoryIncomeMessage\u0022);\n\t\t\tMessageList.Instance.AddNewMessage(title, from, delegate\n\t\t\t{\n\t\t\t\tint sweetFactoryIncome = SweetFactoryIncome;\n\t\t\t\tGameManager.State.Jack.Earn(sweetFactoryIncome);\n\t\t\t\tSweetFactoryIncome = 0;\n\t\t\t\tBaseWindowSingleton\u003CMoneyRecievedWindow\u003E.Instance.Show(title, from, message, \u0022Messages/IllegalMoney\u0022, sweetFactoryIncome, \u0022Sounds/Illegal Money\u0022);\n\t\t\t});\n\t\t}\n\t}",
+      "calls": [
+        {
+          "line": 103,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "localizedText"
+            },
+            {
+              "name": null,
+              "expression": "localizedText3"
+            },
+            {
+              "name": null,
+              "expression": "localizedText2"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Messages/SweetWar/AtticusWarning\u0022"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "true"
+            },
+            {
+              "name": null,
+              "expression": "callback"
+            }
+          ]
+        },
+        {
+          "line": 118,
+          "receiver": "BaseWindowSingleton\u003CMoneyRecievedWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "title"
+            },
+            {
+              "name": null,
+              "expression": "from"
+            },
+            {
+              "name": null,
+              "expression": "message"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Messages/IllegalMoney\u0022"
+            },
+            {
+              "name": null,
+              "expression": "sweetFactoryIncome"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Sounds/Illegal Money\u0022"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "AtticusMission.cs:1658",
+      "file": "AtticusMission.cs",
+      "method": "OnOfficersArrived",
+      "firstLine": 59,
+      "lastLine": 80,
+      "source": "protected override void OnOfficersArrived()\n\t{\n\t\tif (IsTriggerMission)\n\t\t{\n\t\t\tGameManager.State.Atticus.IsAvailable = true;\n\t\t\tClickableBuildingSingleton\u003CAtticusCorpBuildingOnTheMap\u003E.Instance.Enable();\n\t\t\tstring localizedText = TextDatabase.GetLocalizedText(\u0022AtticusStartMessageTitle\u0022);\n\t\t\tstring localizedText2 = TextDatabase.GetLocalizedText(\u0022AtticusStartMessageText\u0022);\n\t\t\tstring localizedText3 = TextDatabase.GetLocalizedText(\u0022AtticusBoss\u0022);\n\t\t\tstring localizedText4 = TextDatabase.GetLocalizedText(\u0022Proceed\u0022);\n\t\t\tBaseWindowSingleton\u003CGenericMessageWithPortraitWindow\u003E.Instance.Show(localizedText, localizedText3, localizedText2, localizedText4, \u0022Atticus/AtticusBoss\u0022, delegate\n\t\t\t{\n\t\t\t\tShowMoneyMessage();\n\t\t\t});\n\t\t}\n\t\telse\n\t\t{\n\t\t\tstring localizedText5 = TextDatabase.GetLocalizedText(\u0022AtticusBoss\u0022);\n\t\t\tMessageList.Instance.AddNewMessage(Title, localizedText5, ShowMoneyMessage);\n\t\t}\n\t\tFinishCall(successfullyArrived: true, goBackInstantly: false);\n\t}",
+      "calls": [
+        {
+          "line": 69,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWithPortraitWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "localizedText"
+            },
+            {
+              "name": null,
+              "expression": "localizedText3"
+            },
+            {
+              "name": null,
+              "expression": "localizedText2"
+            },
+            {
+              "name": null,
+              "expression": "localizedText4"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Atticus/AtticusBoss\u0022"
+            },
+            {
+              "name": null,
+              "expression": "\u003Ccallback; see complete method\u003E"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "AtticusMission.cs:2616",
+      "file": "AtticusMission.cs",
+      "method": "ShowMoneyMessage",
+      "firstLine": 82,
+      "lastLine": 90,
+      "source": "private void ShowMoneyMessage()\n\t{\n\t\tstring localizedText = TextDatabase.GetLocalizedText(\u0022AtticusMissionMoneyMessage\u0022);\n\t\tstring localizedText2 = TextDatabase.GetLocalizedText(\u0022AtticusBoss\u0022);\n\t\tBaseWindowSingleton\u003CMoneyRecievedWindow\u003E.Instance.Show(Title, localizedText2, localizedText, \u0022Messages/IllegalMoney\u0022, Money, \u0022Sounds/Illegal Money\u0022, delegate\n\t\t{\n\t\t\tGameManager.State.Jack.Earn(Money);\n\t\t});\n\t}",
+      "calls": [
+        {
+          "line": 86,
+          "receiver": "BaseWindowSingleton\u003CMoneyRecievedWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "Title"
+            },
+            {
+              "name": null,
+              "expression": "localizedText2"
+            },
+            {
+              "name": null,
+              "expression": "localizedText"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Messages/IllegalMoney\u0022"
+            },
+            {
+              "name": null,
+              "expression": "Money"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Sounds/Illegal Money\u0022"
+            },
+            {
+              "name": null,
+              "expression": "\u003Ccallback; see complete method\u003E"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "BacklogMessageItem.cs:618",
+      "file": "BacklogMessageItem.cs",
+      "method": "ShowMessage",
+      "firstLine": 36,
+      "lastLine": 39,
+      "source": "public void ShowMessage()\n\t{\n\t\tBaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(message.Title, message.Sender, message.Text, message.ImagePath, message.AudioPath, saveTobacklog: false, null);\n\t}",
+      "calls": [
+        {
+          "line": 38,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "message.Title"
+            },
+            {
+              "name": null,
+              "expression": "message.Sender"
+            },
+            {
+              "name": null,
+              "expression": "message.Text"
+            },
+            {
+              "name": null,
+              "expression": "message.ImagePath"
+            },
+            {
+              "name": null,
+              "expression": "message.AudioPath"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "false"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "ChurchMission.cs:1647",
+      "file": "ChurchMission.cs",
+      "method": "OnOfficersArrived",
+      "firstLine": 59,
+      "lastLine": 80,
+      "source": "protected override void OnOfficersArrived()\n\t{\n\t\tif (IsTriggerMission)\n\t\t{\n\t\t\tGameManager.State.Church.IsAvailable = true;\n\t\t\tClickableBuildingSingleton\u003CChurchBuildingOnTheMap\u003E.Instance.Enable();\n\t\t\tstring localizedText = TextDatabase.GetLocalizedText(\u0022ChurchStartMessageTitle\u0022);\n\t\t\tstring localizedText2 = TextDatabase.GetLocalizedText(\u0022ChurchStartMessageText\u0022);\n\t\t\tstring localizedText3 = TextDatabase.GetLocalizedText(\u0022ChurchBishopName\u0022);\n\t\t\tstring localizedText4 = TextDatabase.GetLocalizedText(\u0022Proceed\u0022);\n\t\t\tBaseWindowSingleton\u003CGenericMessageWithPortraitWindow\u003E.Instance.Show(localizedText, localizedText3, localizedText2, localizedText4, \u0022Church/Bishop\u0022, delegate\n\t\t\t{\n\t\t\t\tShowMoneyMessage();\n\t\t\t});\n\t\t}\n\t\telse\n\t\t{\n\t\t\tstring localizedText5 = TextDatabase.GetLocalizedText(\u0022ChurchBishopName\u0022);\n\t\t\tMessageList.Instance.AddNewMessage(Title, localizedText5, ShowMoneyMessage);\n\t\t}\n\t\tFinishCall(successfullyArrived: true, goBackInstantly: false);\n\t}",
+      "calls": [
+        {
+          "line": 69,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWithPortraitWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "localizedText"
+            },
+            {
+              "name": null,
+              "expression": "localizedText3"
+            },
+            {
+              "name": null,
+              "expression": "localizedText2"
+            },
+            {
+              "name": null,
+              "expression": "localizedText4"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Church/Bishop\u0022"
+            },
+            {
+              "name": null,
+              "expression": "\u003Ccallback; see complete method\u003E"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "ChurchMission.cs:2601",
+      "file": "ChurchMission.cs",
+      "method": "ShowMoneyMessage",
+      "firstLine": 82,
+      "lastLine": 90,
+      "source": "private void ShowMoneyMessage()\n\t{\n\t\tstring localizedText = TextDatabase.GetLocalizedText(\u0022ChurchMissionMoneyMessage\u0022);\n\t\tstring localizedText2 = TextDatabase.GetLocalizedText(\u0022ChurchBishopName\u0022);\n\t\tBaseWindowSingleton\u003CMoneyRecievedWindow\u003E.Instance.Show(Title, localizedText2, localizedText, \u0022Messages/IllegalMoney\u0022, Money, \u0022Sounds/Illegal Money\u0022, delegate\n\t\t{\n\t\t\tGameManager.State.Jack.Earn(Money);\n\t\t});\n\t}",
+      "calls": [
+        {
+          "line": 86,
+          "receiver": "BaseWindowSingleton\u003CMoneyRecievedWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "Title"
+            },
+            {
+              "name": null,
+              "expression": "localizedText2"
+            },
+            {
+              "name": null,
+              "expression": "localizedText"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Messages/IllegalMoney\u0022"
+            },
+            {
+              "name": null,
+              "expression": "Money"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Sounds/Illegal Money\u0022"
+            },
+            {
+              "name": null,
+              "expression": "\u003Ccallback; see complete method\u003E"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "CityHall.cs:7870",
+      "file": "CityHall.cs",
+      "method": "DoSideQuest28",
+      "firstLine": 302,
+      "lastLine": 318,
+      "source": "private void DoSideQuest28()\n\t{\n\t\tif (Sidequest28RewardPending)\n\t\t{\n\t\t\tSidequest28RewardPending = false;\n\t\t\tstring title = TextDatabase.GetLocalizedText(\u0022SideQuest28CHTitle\u0022);\n\t\t\tstring sender = TextDatabase.GetLocalizedText(\u0022CityHall\u0022);\n\t\t\tMessageList.Instance.AddNewMessage(title, sender, delegate\n\t\t\t{\n\t\t\t\tstring localizedText = TextDatabase.GetLocalizedText(\u0022SIDE0028_SPECIAL\u0022);\n\t\t\t\tstring imagePath = \u0022Messages/SpecialEvents/MayorSatisfied\u0022;\n\t\t\t\tBaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(title, sender, localizedText, imagePath, \u0022Sounds/Phone Ring\u0022, saveTobacklog: false, null);\n\t\t\t\tLoyalty \u002B= 15;\n\t\t\t\tGameManager.State.Employees.CopSlots \u002B= 2;\n\t\t\t});\n\t\t}\n\t}",
+      "calls": [
+        {
+          "line": 313,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "title"
+            },
+            {
+              "name": null,
+              "expression": "sender"
+            },
+            {
+              "name": null,
+              "expression": "localizedText"
+            },
+            {
+              "name": null,
+              "expression": "imagePath"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Sounds/Phone Ring\u0022"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "false"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "CityHall.cs:8550",
+      "file": "CityHall.cs",
+      "method": "CheckForTorture",
+      "firstLine": 320,
+      "lastLine": 367,
+      "source": "private void CheckForTorture()\n\t{\n\t\tif (!TortureUsed)\n\t\t{\n\t\t\treturn;\n\t\t}\n\t\tint chlPenalty = 0;\n\t\tstring message = string.Empty;\n\t\tint salaryPenalty = 0;\n\t\tif (SuspectDiedUnderTorture)\n\t\t{\n\t\t\tchlPenalty = GameParametersDatabase.Instance.TortureDeathCHLPenalty;\n\t\t\tsalaryPenalty = GameParametersDatabase.Instance.TortureDeathSalaryPenaltyPercent;\n\t\t\tmessage = string.Format(TextDatabase.GetLocalizedText(\u0022CHTortureDeathWarningMessage\u0022), Mathf.Abs(salaryPenalty));\n\t\t}\n\t\telse if (SuspectFaintedUnderTorture)\n\t\t{\n\t\t\tchlPenalty = GameParametersDatabase.Instance.TortureFaintCHLPenalty;\n\t\t\tmessage = TextDatabase.GetLocalizedText(\u0022CHTortureFaintWarningMessage\u0022);\n\t\t}\n\t\telse\n\t\t{\n\t\t\tchlPenalty = GameParametersDatabase.Instance.TortureCHLPenalty;\n\t\t\tmessage = TextDatabase.GetLocalizedText(\u0022CHTortureWarningMessage\u0022);\n\t\t}\n\t\tDayManager.Instance.DoActionWhenStartingDay(delegate(Action callback)\n\t\t{\n\t\t\tstring localizedText = TextDatabase.GetLocalizedText(\u0022CHTortureWarningTitle\u0022);\n\t\t\tstring localizedText2 = TextDatabase.GetLocalizedText(\u0022CityHall\u0022);\n\t\t\tstring imagePath = \u0022Messages/SpecialEvents/MayorDisappointed\u0022;\n\t\t\tBaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(localizedText, localizedText2, message, imagePath, \u0022Sounds/Phone Ring\u0022, saveTobacklog: false, delegate\n\t\t\t{\n\t\t\t\tLoyalty \u002B= chlPenalty;\n\t\t\t\tGameManager.State.Jack.Salary \u002B= Mathf.RoundToInt((float)salaryPenalty / 100f * (float)GameManager.State.Jack.Salary);\n\t\t\t\tif (SuspectDiedUnderTorture)\n\t\t\t\t{\n\t\t\t\t\tBaseWindowSingleton\u003CEmployeeSlotPenaltyWindow\u003E.Instance.Show(1, callback);\n\t\t\t\t}\n\t\t\t\telse\n\t\t\t\t{\n\t\t\t\t\tcallback();\n\t\t\t\t}\n\t\t\t\tTortureUsed = false;\n\t\t\t\tSuspectFaintedUnderTorture = false;\n\t\t\t\tSuspectDiedUnderTorture = false;\n\t\t\t});\n\t\t});\n\t}",
+      "calls": [
+        {
+          "line": 350,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "localizedText"
+            },
+            {
+              "name": null,
+              "expression": "localizedText2"
+            },
+            {
+              "name": null,
+              "expression": "message"
+            },
+            {
+              "name": null,
+              "expression": "imagePath"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Sounds/Phone Ring\u0022"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "false"
+            },
+            {
+              "name": null,
+              "expression": "\u003Ccallback; see complete method\u003E"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "CityHall.cs:10841",
+      "file": "CityHall.cs",
+      "method": "ShowNewAssignmentMessage",
+      "firstLine": 382,
+      "lastLine": 392,
+      "source": "private void ShowNewAssignmentMessage(SpecialAssignment assignment)\n\t{\n\t\tAssignments.Add(assignment);\n\t\tMessageList.Instance.AddNewMessage(assignment.Title, TextDatabase.GetLocalizedText(\u0022CityHallRequestResultMessageText\u0022), delegate\n\t\t{\n\t\t\tint backlogMessageId = BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(assignment.Title, TextDatabase.GetLocalizedText(\u0022CityHallRequestResultMessageText\u0022), assignment.Message, \u0022SpecialAssignments/\u0022 \u002B assignment.Id, null, saveTobacklog: true, delegate\n\t\t\t{\n\t\t\t});\n\t\t\tassignment.SetBacklogMessageId(backlogMessageId);\n\t\t});\n\t}",
+      "calls": [
+        {
+          "line": 387,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "assignment.Title"
+            },
+            {
+              "name": null,
+              "expression": "TextDatabase.GetLocalizedText(\u0022CityHallRequestResultMessageText\u0022)"
+            },
+            {
+              "name": null,
+              "expression": "assignment.Message"
+            },
+            {
+              "name": null,
+              "expression": "\u0022SpecialAssignments/\u0022 \u002B assignment.Id"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "true"
+            },
+            {
+              "name": null,
+              "expression": "\u003Ccallback; see complete method\u003E"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "CityHall.cs:11416",
+      "file": "CityHall.cs",
+      "method": "ShowAssignmentWarningMessage",
+      "firstLine": 394,
+      "lastLine": 400,
+      "source": "private void ShowAssignmentWarningMessage(SpecialAssignment assignment)\n\t{\n\t\tMessageList.Instance.AddNewMessage(assignment.Title, TextDatabase.GetLocalizedText(\u0022CityHallRequestResultMessageText\u0022), delegate\n\t\t{\n\t\t\tBaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(assignment.Title, TextDatabase.GetLocalizedText(\u0022CityHallRequestResultMessageText\u0022), assignment.Warning, \u0022SpecialAssignments/\u0022 \u002B assignment.Id, null, saveTobacklog: false, null);\n\t\t});\n\t}",
+      "calls": [
+        {
+          "line": 398,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "assignment.Title"
+            },
+            {
+              "name": null,
+              "expression": "TextDatabase.GetLocalizedText(\u0022CityHallRequestResultMessageText\u0022)"
+            },
+            {
+              "name": null,
+              "expression": "assignment.Warning"
+            },
+            {
+              "name": null,
+              "expression": "\u0022SpecialAssignments/\u0022 \u002B assignment.Id"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "false"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "CityHallSideQuest22Assignment.cs:479",
+      "file": "CityHallSideQuest22Assignment.cs",
+      "method": "StartTheDay",
+      "firstLine": 28,
+      "lastLine": 72,
+      "source": "public void StartTheDay()\n\t{\n\t\tif (CopIds.Count == 0)\n\t\t{\n\t\t\treturn;\n\t\t}\n\t\tif (Deadline == 0)\n\t\t{\n\t\t\tstring title = TextDatabase.GetLocalizedText(\u0022SideQuest22CHTitle\u0022);\n\t\t\tstring from = TextDatabase.GetLocalizedText(\u0022CityHall\u0022);\n\t\t\tMessageList.Instance.AddNewMessage(title, from, delegate\n\t\t\t{\n\t\t\t\tstring localizedText = TextDatabase.GetLocalizedText(\u0022SIDE0022_SPECIAL\u0022);\n\t\t\t\tlocalizedText = localizedText.Replace(\u0022\u003CRandomSurname1\u003E\u0022, \u0022\u003Cb\u003E\u0022 \u002B GameManager.State.Employees[CopIds[0]].Surname \u002B \u0022\u003C/b\u003E\u0022);\n\t\t\t\tlocalizedText = localizedText.Replace(\u0022\u003CRandomSurname2\u003E\u0022, \u0022\u003Cb\u003E\u0022 \u002B GameManager.State.Employees[CopIds[1]].Surname \u002B \u0022\u003C/b\u003E\u0022);\n\t\t\t\tstring imagePath = \u0022Messages/SpecialEvents/MayorDisappointed\u0022;\n\t\t\t\tstring audioPath = \u0022Sounds/Phone Ring\u0022;\n\t\t\t\tBacklogId = BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(title, from, localizedText, CopIds, imagePath, audioPath, saveTobacklog: true, null);\n\t\t\t\tGameManager.State.Backlog.SetMessageProgress(BacklogId, BacklogItemProgress.InProgress);\n\t\t\t});\n\t\t\tDeadline = GameManager.State.Day \u002B 1;\n\t\t\treturn;\n\t\t}\n\t\tbool flag = true;\n\t\tforeach (string copId in CopIds)\n\t\t{\n\t\t\tEmployee employee = GameManager.State.Employees[copId];\n\t\t\tif (employee != null \u0026\u0026 !employee.IsUnderInvestigation \u0026\u0026 !employee.IsDead \u0026\u0026 !employee.IsFired)\n\t\t\t{\n\t\t\t\tflag = false;\n\t\t\t\tbreak;\n\t\t\t}\n\t\t}\n\t\tif (flag)\n\t\t{\n\t\t\tGameManager.State.Backlog.SetMessageProgress(BacklogId, BacklogItemProgress.Success);\n\t\t\tCopIds.Clear();\n\t\t}\n\t\telse if (GameManager.State.Day \u003E= Deadline)\n\t\t{\n\t\t\tGameManager.State.Backlog.SetMessageProgress(BacklogId, BacklogItemProgress.Fail);\n\t\t\tGameManager.State.CityHall.Loyalty -= 10;\n\t\t\tCopIds.Clear();\n\t\t}\n\t}",
+      "calls": [
+        {
+          "line": 45,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "title"
+            },
+            {
+              "name": null,
+              "expression": "from"
+            },
+            {
+              "name": null,
+              "expression": "localizedText"
+            },
+            {
+              "name": null,
+              "expression": "CopIds"
+            },
+            {
+              "name": null,
+              "expression": "imagePath"
+            },
+            {
+              "name": null,
+              "expression": "audioPath"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "true"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "ClimaxEvent.cs:4157",
+      "file": "ClimaxEvent.cs",
+      "method": "ShowMessage",
+      "firstLine": 142,
+      "lastLine": 156,
+      "source": "private void ShowMessage(float time)\n\t{\n\t\tif (!messageShown \u0026\u0026 IsFirstDay)\n\t\t{\n\t\t\tmessageShown = true;\n\t\t\tDayManager.Instance.ScheduleAction(time \u002B 0.1f, delegate\n\t\t\t{\n\t\t\t\tstring localizedText = TextDatabase.GetLocalizedText(\u0022ClimaxTutorialTitle1\u0022);\n\t\t\t\tstring imagePath = ((AssaultPlan != AssaultPlans.CityHouse) ? \u0022Messages/Climax/SlaughterHouse Tutorial\u0022 : \u0022Messages/Climax/CityHall Tutorial\u0022);\n\t\t\t\tstring text = ((AssaultPlan != AssaultPlans.CityHouse) ? TextDatabase.GetLocalizedText(\u0022RogersSenderName\u0022) : TextDatabase.GetLocalizedText(\u0022ChaffeeSenderName\u0022));\n\t\t\t\tstring message = ((AssaultPlan != AssaultPlans.CityHouse) ? TextDatabase.GetLocalizedText(\u0022ClimaxTutorialText1Mayor\u0022) : TextDatabase.GetLocalizedText(\u0022ClimaxTutorialText1Chaffee\u0022));\n\t\t\t\tBaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(localizedText, text, message, imagePath, string.Empty, saveTobacklog: true, null, TextDatabase.GetLocalizedText(\u0022Proceed\u0022));\n\t\t\t});\n\t\t}\n\t}",
+      "calls": [
+        {
+          "line": 153,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "localizedText"
+            },
+            {
+              "name": null,
+              "expression": "text"
+            },
+            {
+              "name": null,
+              "expression": "message"
+            },
+            {
+              "name": null,
+              "expression": "imagePath"
+            },
+            {
+              "name": null,
+              "expression": "string.Empty"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "true"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            },
+            {
+              "name": null,
+              "expression": "TextDatabase.GetLocalizedText(\u0022Proceed\u0022)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "Deputy.cs:3431",
+      "file": "Deputy.cs",
+      "method": "StartTheDay",
+      "firstLine": 125,
+      "lastLine": 152,
+      "source": "public void StartTheDay()\n\t{\n\t\tforeach (AcademyResult academyResult in academyResults)\n\t\t{\n\t\t\tacademyResult.ShowGraduationMessage();\n\t\t}\n\t\tacademyResults.Clear();\n\t\tif (GameManager.State.Day == GameParametersDatabase.Instance.SmartAssStartingDay)\n\t\t{\n\t\t\tDayManager.Instance.DoActionWhenStartingDay(delegate(Action callback)\n\t\t\t{\n\t\t\t\tstring localizedText = TextDatabase.GetLocalizedText(\u0022SmartAssDeputyMessageTitle\u0022);\n\t\t\t\tstring localizedText2 = TextDatabase.GetLocalizedText(\u0022SmartAssDeputyMessageText\u0022);\n\t\t\t\tstring localizedText3 = TextDatabase.GetLocalizedText(\u0022DeputyName\u0022);\n\t\t\t\tBaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(localizedText, localizedText3, localizedText2, \u0022Messages/SmartAssCops\u0022, null, saveTobacklog: true, callback);\n\t\t\t});\n\t\t}\n\t\tif (GameManager.State.Day == GameParametersDatabase.Instance.BarWithFreeDrinksStartDay)\n\t\t{\n\t\t\tDayManager.Instance.DoActionWhenStartingDay(delegate(Action callback)\n\t\t\t{\n\t\t\t\tstring localizedText = TextDatabase.GetLocalizedText(\u0022BarWithFreeDrinksTitle\u0022);\n\t\t\t\tstring localizedText2 = TextDatabase.GetLocalizedText(\u0022BarWithFreeDrinksMessage\u0022);\n\t\t\t\tstring localizedText3 = TextDatabase.GetLocalizedText(\u0022DeputyName\u0022);\n\t\t\t\tBaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(localizedText, localizedText3, localizedText2, \u0022Messages/BarWithFreeDrinks\u0022, null, saveTobacklog: true, callback);\n\t\t\t});\n\t\t}\n\t}",
+      "calls": [
+        {
+          "line": 139,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "localizedText"
+            },
+            {
+              "name": null,
+              "expression": "localizedText3"
+            },
+            {
+              "name": null,
+              "expression": "localizedText2"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Messages/SmartAssCops\u0022"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "true"
+            },
+            {
+              "name": null,
+              "expression": "callback"
+            }
+          ]
+        },
+        {
+          "line": 149,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "localizedText"
+            },
+            {
+              "name": null,
+              "expression": "localizedText3"
+            },
+            {
+              "name": null,
+              "expression": "localizedText2"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Messages/BarWithFreeDrinks\u0022"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "true"
+            },
+            {
+              "name": null,
+              "expression": "callback"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "Deputy.cs:6632",
+      "file": "Deputy.cs",
+      "method": "BuyNames",
+      "firstLine": 210,
+      "lastLine": 220,
+      "source": "public void BuyNames()\n\t{\n\t\tPayForService(DeputyServices.BuyNames);\n\t\tBoughtTheNames = true;\n\t\tMessageList.Instance.ScheduleNewMessage(TextDatabase.GetLocalizedText(\u0022WitnessNamesTitle\u0022), TextDatabase.GetLocalizedText(\u0022Deputy\u0022), delegate\n\t\t{\n\t\t\tGameManager.State.LabourUnion.KnowTheNames = true;\n\t\t\tstring localizedText = TextDatabase.GetLocalizedText(\u0022WitnessNamesMessage\u0022);\n\t\t\tBaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(TextDatabase.GetLocalizedText(\u0022WitnessNamesTitle\u0022), TextDatabase.GetLocalizedText(\u0022Deputy\u0022), localizedText, GameManager.State.LabourUnion.WitnessIds, \u0022Messages/WitnessNames\u0022, null, saveTobacklog: true, null);\n\t\t}, null, GameManager.State.HoursPassed \u002B 1f);\n\t}",
+      "calls": [
+        {
+          "line": 218,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "TextDatabase.GetLocalizedText(\u0022WitnessNamesTitle\u0022)"
+            },
+            {
+              "name": null,
+              "expression": "TextDatabase.GetLocalizedText(\u0022Deputy\u0022)"
+            },
+            {
+              "name": null,
+              "expression": "localizedText"
+            },
+            {
+              "name": null,
+              "expression": "GameManager.State.LabourUnion.WitnessIds"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Messages/WitnessNames\u0022"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "true"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "EmployeeCollection.cs:13093",
+      "file": "EmployeeCollection.cs",
+      "method": "DoChurchRageQuit",
+      "firstLine": 555,
+      "lastLine": 568,
+      "source": "private void DoChurchRageQuit()\n\t{\n\t\tif (BoughtTotemAgainstChurch)\n\t\t{\n\t\t\tBoughtTotemAgainstChurch = false;\n\t\t\tDayManager.Instance.DoActionWhenStartingDay(delegate(Action callback)\n\t\t\t{\n\t\t\t\tstring localizedText = TextDatabase.GetLocalizedText(\u0022BlameChurchQuitTitle\u0022);\n\t\t\t\tstring localizedText2 = TextDatabase.GetLocalizedText(\u0022BlameChurchQuitFrom\u0022);\n\t\t\t\tstring localizedText3 = TextDatabase.GetLocalizedText(\u0022BlameChurchQuitMessage\u0022);\n\t\t\t\tBaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(localizedText, localizedText2, localizedText3, rageQuitCopIds, \u0022Messages/BlameChurchRageQuit\u0022, string.Empty, saveTobacklog: true, callback);\n\t\t\t});\n\t\t}\n\t}",
+      "calls": [
+        {
+          "line": 565,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "localizedText"
+            },
+            {
+              "name": null,
+              "expression": "localizedText2"
+            },
+            {
+              "name": null,
+              "expression": "localizedText3"
+            },
+            {
+              "name": null,
+              "expression": "rageQuitCopIds"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Messages/BlameChurchRageQuit\u0022"
+            },
+            {
+              "name": null,
+              "expression": "string.Empty"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "true"
+            },
+            {
+              "name": null,
+              "expression": "callback"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "EndTheDayButton.cs:659",
+      "file": "EndTheDayButton.cs",
+      "method": "OnClick",
+      "firstLine": 35,
+      "lastLine": 59,
+      "source": "protected override void OnClick()\n\t{\n\t\tif (MessageList.Instance.NumUnreadMessages \u003E 0)\n\t\t{\n\t\t\tMessageList.Instance.ShowNotification();\n\t\t\treturn;\n\t\t}\n\t\tif (!GameManager.State.IsSandbox \u0026\u0026 GameManager.State.Day == GameParametersDatabase.Instance.SerialKillerDeadline)\n\t\t{\n\t\t\tGameManager.State.SerialKiller.ScheduleEndPressConference();\n\t\t}\n\t\tif (!GameManager.State.IsSandbox \u0026\u0026 GameManager.State.Day == GameParametersDatabase.Instance.FullDayStartingDay - 1)\n\t\t{\n\t\t\tstring localizedText = TextDatabase.GetLocalizedText(\u0022LongerDaysTitle\u0022);\n\t\t\tstring localizedText2 = TextDatabase.GetLocalizedText(\u0022LongerDaysMessage\u0022);\n\t\t\tBaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(localizedText, null, localizedText2, \u0022Messages/PileOfWork\u0022, null, saveTobacklog: false, delegate\n\t\t\t{\n\t\t\t\tLoadNextLevel();\n\t\t\t});\n\t\t}\n\t\telse\n\t\t{\n\t\t\tLoadNextLevel();\n\t\t}\n\t}",
+      "calls": [
+        {
+          "line": 50,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "localizedText"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            },
+            {
+              "name": null,
+              "expression": "localizedText2"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Messages/PileOfWork\u0022"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "false"
+            },
+            {
+              "name": null,
+              "expression": "\u003Ccallback; see complete method\u003E"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "InYourFaceMission.cs:1587",
+      "file": "InYourFaceMission.cs",
+      "method": "Show",
+      "firstLine": 77,
+      "lastLine": 105,
+      "source": "public void Show(Action acceptCallback)\n\t{\n\t\tif (data.HasOption)\n\t\t{\n\t\t\tstring localizedText = TextDatabase.GetLocalizedText(Id \u002B \u0022_Yes\u0022);\n\t\t\tstring localizedText2 = TextDatabase.GetLocalizedText(Id \u002B \u0022_No\u0022);\n\t\t\tBaseWindowSingleton\u003CConfirmationWithImageWindow\u003E.Instance.Show(Title, Sender, Text, InYourFaceDatabase.GetImagePath(Id), data.Money, localizedText, localizedText2, delegate(bool accepted)\n\t\t\t{\n\t\t\t\tif (accepted)\n\t\t\t\t{\n\t\t\t\t\tAccept();\n\t\t\t\t\tacceptCallback();\n\t\t\t\t}\n\t\t\t\telse\n\t\t\t\t{\n\t\t\t\t\tRefuse();\n\t\t\t\t}\n\t\t\t});\n\t\t}\n\t\telse\n\t\t{\n\t\t\tBacklogMessageId = BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(Title, Sender, Text, InYourFaceDatabase.GetImagePath(Id), string.Empty, saveTobacklog: true, delegate\n\t\t\t{\n\t\t\t\tGameManager.State.Backlog.SetMessageProgress(BacklogMessageId, BacklogItemProgress.InProgress);\n\t\t\t\tAccept();\n\t\t\t\tacceptCallback();\n\t\t\t});\n\t\t}\n\t}",
+      "calls": [
+        {
+          "line": 98,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "Title"
+            },
+            {
+              "name": null,
+              "expression": "Sender"
+            },
+            {
+              "name": null,
+              "expression": "Text"
+            },
+            {
+              "name": null,
+              "expression": "InYourFaceDatabase.GetImagePath(Id)"
+            },
+            {
+              "name": null,
+              "expression": "string.Empty"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "true"
+            },
+            {
+              "name": null,
+              "expression": "\u003Ccallback; see complete method\u003E"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "InYourFaceMission.cs:4047",
+      "file": "InYourFaceMission.cs",
+      "method": "StartTheDay",
+      "firstLine": 175,
+      "lastLine": 265,
+      "source": "public void StartTheDay()\n\t{\n\t\tif (!IsAccepted || IsDone)\n\t\t{\n\t\t\treturn;\n\t\t}\n\t\tif (Id == \u0022INFACE003\u0022)\n\t\t{\n\t\t\tList\u003CEmployee\u003E list = GameManager.State.Employees.DeadEmployees.FindAll((Employee c) =\u003E c.DayDied \u003E= DayAccepted \u0026\u0026 c.DayDied \u003C= DayAccepted \u002B 2);\n\t\t\tList\u003CEmployee\u003E list2 = list.FindAll((Employee c) =\u003E c.Gender == GenderTypes.Male);\n\t\t\tList\u003CEmployee\u003E list3 = list.FindAll((Employee c) =\u003E c.Gender == GenderTypes.Female);\n\t\t\tif (list2.Count \u003E= 2 || list3.Count \u003E= 2)\n\t\t\t{\n\t\t\t\tIsDone = true;\n\t\t\t\tMessageList.Instance.AddNewMessage(Title, Sender, GiveReward);\n\t\t\t\tGameManager.State.Backlog.SetMessageProgress(BacklogMessageId, BacklogItemProgress.Success);\n\t\t\t}\n\t\t\telse if (GameManager.State.Day \u003E= DayAccepted \u002B 3)\n\t\t\t{\n\t\t\t\tGameManager.State.Backlog.SetMessageProgress(BacklogMessageId, BacklogItemProgress.Fail);\n\t\t\t\tIsDone = true;\n\t\t\t}\n\t\t}\n\t\tif (Id == \u0022INFACE004\u0022)\n\t\t{\n\t\t\tIsDone = true;\n\t\t\tDayManager.Instance.ScheduleAction(GameUtilities.DataTimeToGameTime(12f), delegate\n\t\t\t{\n\t\t\t\tGameManager.State.BadGasoline = true;\n\t\t\t\tBaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(Title, string.Empty, Result, \u0022Messages/Bad Gasoline\u0022, string.Empty, saveTobacklog: true, null);\n\t\t\t});\n\t\t}\n\t\tif (Id == \u0022INFACE006\u0022 \u0026\u0026 detectivesFuckedUp)\n\t\t{\n\t\t\tIsDone = true;\n\t\t\tstring from = TextDatabase.GetLocalizedText(\u0022DeputyName\u0022);\n\t\t\tstring id = ((UnityEngine.Random.Range(0, 100) \u003E= 50) ? GameParametersDatabase.Instance.InYourFaceDetectiveId2 : GameParametersDatabase.Instance.InYourFaceDetectiveId1);\n\t\t\tEmployee employee = GameManager.State.Employees[id];\n\t\t\tstring message = string.Format(Result, employee.FullName);\n\t\t\tDayManager.Instance.DoActionWhenStartingDay(delegate(Action callback)\n\t\t\t{\n\t\t\t\tBaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(Title, from, message, \u0022InYourFace/INFACE006_FAIL\u0022, string.Empty, saveTobacklog: true, callback);\n\t\t\t});\n\t\t}\n\t\tif (!(Id == \u0022INFACE008\u0022))\n\t\t{\n\t\t\treturn;\n\t\t}\n\t\tstring message2 = TextDatabase.GetLocalizedText(\u0022INFACE008_CopSelect\u0022);\n\t\tstring customYes = TextDatabase.GetLocalizedText(\u0022INFACE008_CopSelect_Yes\u0022);\n\t\tstring customNo = TextDatabase.GetLocalizedText(\u0022INFACE008_CopSelect_No\u0022);\n\t\tDayManager.Instance.DoActionWhenStartingDay(delegate\n\t\t{\n\t\t\tBaseWindowSingleton\u003CConfirmationWithImageWindow\u003E.Instance.Show(Title, Sender, Text, InYourFaceDatabase.GetImagePath(Id), data.Money, customYes, customNo, delegate(bool accepted)\n\t\t\t{\n\t\t\t\tIsDone = true;\n\t\t\t\tif (accepted)\n\t\t\t\t{\n\t\t\t\t\tBaseWindowSingleton\u003CCopSelectionWindow\u003E.Instance.Show(Title, message2, 3, currentShift: true, (Employee e) =\u003E e.TravelTimer == 0f \u0026\u0026 !e.IsFired \u0026\u0026 !e.IsDead, delegate(List\u003CEmployee\u003E list4)\n\t\t\t\t\t{\n\t\t\t\t\t\tif (list4.Count \u003E 0)\n\t\t\t\t\t\t{\n\t\t\t\t\t\t\tList\u003Cstring\u003E list5 = new List\u003Cstring\u003E();\n\t\t\t\t\t\t\tforeach (Employee item in list4)\n\t\t\t\t\t\t\t{\n\t\t\t\t\t\t\t\tlist5.Add(item.Id);\n\t\t\t\t\t\t\t}\n\t\t\t\t\t\t\tif (UnityEngine.Random.Range(0, 100) \u003C 50)\n\t\t\t\t\t\t\t{\n\t\t\t\t\t\t\t\tforeach (Employee item2 in list4)\n\t\t\t\t\t\t\t\t{\n\t\t\t\t\t\t\t\t\titem2.Professionalism *= 3;\n\t\t\t\t\t\t\t\t}\n\t\t\t\t\t\t\t\tBaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(Title, string.Empty, Result, list5, InYourFaceDatabase.GetImagePath(Id), string.Empty, saveTobacklog: false, null);\n\t\t\t\t\t\t\t}\n\t\t\t\t\t\t\telse\n\t\t\t\t\t\t\t{\n\t\t\t\t\t\t\t\tforeach (Employee item3 in list4)\n\t\t\t\t\t\t\t\t{\n\t\t\t\t\t\t\t\t\titem3.Professionalism = 5;\n\t\t\t\t\t\t\t\t}\n\t\t\t\t\t\t\t\tstring localizedText = TextDatabase.GetLocalizedText(\u0022INFACE008_Failure\u0022);\n\t\t\t\t\t\t\t\tBaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(Title, string.Empty, localizedText, list5, InYourFaceDatabase.GetImagePath(Id), string.Empty, saveTobacklog: false, null);\n\t\t\t\t\t\t\t}\n\t\t\t\t\t\t\tMapCardList.Instance.SortCards();\n\t\t\t\t\t\t}\n\t\t\t\t\t});\n\t\t\t\t}\n\t\t\t});\n\t\t});\n\t}",
+      "calls": [
+        {
+          "line": 204,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "Title"
+            },
+            {
+              "name": null,
+              "expression": "string.Empty"
+            },
+            {
+              "name": null,
+              "expression": "Result"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Messages/Bad Gasoline\u0022"
+            },
+            {
+              "name": null,
+              "expression": "string.Empty"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "true"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            }
+          ]
+        },
+        {
+          "line": 216,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "Title"
+            },
+            {
+              "name": null,
+              "expression": "from"
+            },
+            {
+              "name": null,
+              "expression": "message"
+            },
+            {
+              "name": null,
+              "expression": "\u0022InYourFace/INFACE006_FAIL\u0022"
+            },
+            {
+              "name": null,
+              "expression": "string.Empty"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "true"
+            },
+            {
+              "name": null,
+              "expression": "callback"
+            }
+          ]
+        },
+        {
+          "line": 248,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "Title"
+            },
+            {
+              "name": null,
+              "expression": "string.Empty"
+            },
+            {
+              "name": null,
+              "expression": "Result"
+            },
+            {
+              "name": null,
+              "expression": "list5"
+            },
+            {
+              "name": null,
+              "expression": "InYourFaceDatabase.GetImagePath(Id)"
+            },
+            {
+              "name": null,
+              "expression": "string.Empty"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "false"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            }
+          ]
+        },
+        {
+          "line": 257,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "Title"
+            },
+            {
+              "name": null,
+              "expression": "string.Empty"
+            },
+            {
+              "name": null,
+              "expression": "localizedText"
+            },
+            {
+              "name": null,
+              "expression": "list5"
+            },
+            {
+              "name": null,
+              "expression": "InYourFaceDatabase.GetImagePath(Id)"
+            },
+            {
+              "name": null,
+              "expression": "string.Empty"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "false"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "InYourFaceMission.cs:8058",
+      "file": "InYourFaceMission.cs",
+      "method": "Accept",
+      "firstLine": 280,
+      "lastLine": 324,
+      "source": "private void Accept()\n\t{\n\t\tIsAccepted = true;\n\t\tDayAccepted = GameManager.State.Day;\n\t\tif (data.Money \u003E 0)\n\t\t{\n\t\t\tGameManager.State.Jack.Spend(data.Money);\n\t\t}\n\t\tswitch (Id)\n\t\t{\n\t\tcase \u0022INFACE001\u0022:\n\t\t\tGetCurrentShiftCops();\n\t\t\tbreak;\n\t\tcase \u0022INFACE002\u0022:\n\t\t\tGetCurrentShiftCops();\n\t\t\tGameManager.State.Employees.TeamLoyalty = GameParametersDatabase.Instance.MaxTL;\n\t\t\tbreak;\n\t\tcase \u0022INFACE003\u0022:\n\t\t\tbreak;\n\t\tcase \u0022INFACE004\u0022:\n\t\t\tGiveReward();\n\t\t\tbreak;\n\t\tcase \u0022INFACE005\u0022:\n\t\t\tGameManager.State.Employees.CopSlots \u002B= 3;\n\t\t\tGameManager.State.Employees.HireInstantly(GameParametersDatabase.Instance.InYourFaceCopId);\n\t\t\tIsDone = true;\n\t\t\tbreak;\n\t\tcase \u0022INFACE006\u0022:\n\t\t\tGameManager.State.Employees.DetectivesSlots \u002B= 2;\n\t\t\tGameManager.State.Employees.HireInstantly(GameParametersDatabase.Instance.InYourFaceDetectiveId1);\n\t\t\tGameManager.State.Employees.HireInstantly(GameParametersDatabase.Instance.InYourFaceDetectiveId2);\n\t\t\tbreak;\n\t\tcase \u0022INFACE007\u0022:\n\t\t\tBaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(Title, Sender, Result, InYourFaceDatabase.GetImagePath(Id), string.Empty, saveTobacklog: false, delegate\n\t\t\t{\n\t\t\t\tEmployee employee = GameManager.State.Employees.HireInstantly(CopIds[0]);\n\t\t\t\temployee.Professionalism = 5;\n\t\t\t\temployee.Alcoholism = 50f;\n\t\t\t\temployee.AlcoholismTendency = 50f;\n\t\t\t\temployee.CannotBeFiredOrKilled = true;\n\t\t\t\tIsDone = true;\n\t\t\t});\n\t\t\tbreak;\n\t\t}\n\t}",
+      "calls": [
+        {
+          "line": 313,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "Title"
+            },
+            {
+              "name": null,
+              "expression": "Sender"
+            },
+            {
+              "name": null,
+              "expression": "Result"
+            },
+            {
+              "name": null,
+              "expression": "InYourFaceDatabase.GetImagePath(Id)"
+            },
+            {
+              "name": null,
+              "expression": "string.Empty"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "false"
+            },
+            {
+              "name": null,
+              "expression": "\u003Ccallback; see complete method\u003E"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "InYourFaceMission.cs:9444",
+      "file": "InYourFaceMission.cs",
+      "method": "Refuse",
+      "firstLine": 326,
+      "lastLine": 337,
+      "source": "private void Refuse()\n\t{\n\t\tswitch (Id)\n\t\t{\n\t\tcase \u0022INFACE007\u0022:\n\t\t{\n\t\t\tstring localizedText = TextDatabase.GetLocalizedText(\u0022INFACE007_Refuse\u0022);\n\t\t\tBaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(Title, Sender, localizedText, InYourFaceDatabase.GetImagePath(Id), string.Empty, saveTobacklog: false, null);\n\t\t\tbreak;\n\t\t}\n\t\t}\n\t}",
+      "calls": [
+        {
+          "line": 333,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "Title"
+            },
+            {
+              "name": null,
+              "expression": "Sender"
+            },
+            {
+              "name": null,
+              "expression": "localizedText"
+            },
+            {
+              "name": null,
+              "expression": "InYourFaceDatabase.GetImagePath(Id)"
+            },
+            {
+              "name": null,
+              "expression": "string.Empty"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "false"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "InYourFaceMission.cs:9780",
+      "file": "InYourFaceMission.cs",
+      "method": "GiveReward",
+      "firstLine": 339,
+      "lastLine": 344,
+      "source": "private void GiveReward()\n\t{\n\t\tGameManager.State.Jack.Earn(data.Reward);\n\t\tstring localizedText = TextDatabase.GetLocalizedText(\u0022SideQuestMoneyMessage\u0022);\n\t\tBaseWindowSingleton\u003CMoneyRecievedWindow\u003E.Instance.Show(Title, Sender, localizedText, InYourFaceDatabase.GetImagePath(Id), data.Reward, \u0022Sounds/Illegal Money\u0022);\n\t}",
+      "calls": [
+        {
+          "line": 343,
+          "receiver": "BaseWindowSingleton\u003CMoneyRecievedWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "Title"
+            },
+            {
+              "name": null,
+              "expression": "Sender"
+            },
+            {
+              "name": null,
+              "expression": "localizedText"
+            },
+            {
+              "name": null,
+              "expression": "InYourFaceDatabase.GetImagePath(Id)"
+            },
+            {
+              "name": null,
+              "expression": "data.Reward"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Sounds/Illegal Money\u0022"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "Inspection.cs:1470",
+      "file": "Inspection.cs",
+      "method": "StartInspection",
+      "firstLine": 76,
+      "lastLine": 92,
+      "source": "private void StartInspection()\n\t{\n\t\tIsInspecting = true;\n\t\tInspectionDay = 1;\n\t\tDaysInBadRelations = 0;\n\t\tstring localizedText = TextDatabase.GetLocalizedText(\u0022InspectorsArrivedTitle\u0022);\n\t\tstring title = TextDatabase.GetLocalizedText(\u0022Inspection\u0022);\n\t\tstring message = TextDatabase.GetLocalizedText(\u0022InspectorsArrivedMessage\u0022);\n\t\tstring image = \u0022Messages/Inspection/Arrived\u0022;\n\t\tMessageList.Instance.AddNewMessage(title, localizedText, delegate\n\t\t{\n\t\t\tBaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(title, null, message, image, null, saveTobacklog: false, delegate\n\t\t\t{\n\t\t\t});\n\t\t});\n\t\tScheduleCopsForQuestioning();\n\t}",
+      "calls": [
+        {
+          "line": 87,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "title"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            },
+            {
+              "name": null,
+              "expression": "message"
+            },
+            {
+              "name": null,
+              "expression": "image"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "false"
+            },
+            {
+              "name": null,
+              "expression": "\u003Ccallback; see complete method\u003E"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "Inspection.cs:2817",
+      "file": "Inspection.cs",
+      "method": "ShowCityHallPenaltyMessage",
+      "firstLine": 125,
+      "lastLine": 138,
+      "source": "private void ShowCityHallPenaltyMessage()\n\t{\n\t\tDayManager.Instance.DoActionWhenStartingDay(delegate(Action callback)\n\t\t{\n\t\t\tstring localizedText = TextDatabase.GetLocalizedText(\u0022CityHallPenaltyTitle\u0022);\n\t\t\tstring localizedText2 = TextDatabase.GetLocalizedText(\u0022CityHallPenaltyMessage\u0022);\n\t\t\tstring localizedText3 = TextDatabase.GetLocalizedText(\u0022CityHallRequestResultMessageText\u0022);\n\t\t\tstring imagePath = \u0022Messages/SpecialEvents/MayorDisappointed\u0022;\n\t\t\tBaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(localizedText, localizedText3, localizedText2, imagePath, \u0022Sounds/Phone Ring\u0022, saveTobacklog: false, delegate\n\t\t\t{\n\t\t\t\tBaseWindowSingleton\u003CEmployeeSlotPenaltyWindow\u003E.Instance.Show(1, callback);\n\t\t\t});\n\t\t});\n\t}",
+      "calls": [
+        {
+          "line": 133,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "localizedText"
+            },
+            {
+              "name": null,
+              "expression": "localizedText3"
+            },
+            {
+              "name": null,
+              "expression": "localizedText2"
+            },
+            {
+              "name": null,
+              "expression": "imagePath"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Sounds/Phone Ring\u0022"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "false"
+            },
+            {
+              "name": null,
+              "expression": "\u003Ccallback; see complete method\u003E"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "Inspection.cs:3930",
+      "file": "Inspection.cs",
+      "method": "ShowMessageForQuestioning",
+      "firstLine": 150,
+      "lastLine": 158,
+      "source": "private void ShowMessageForQuestioning()\n\t{\n\t\tstring localizedText = TextDatabase.GetLocalizedText(\u0022Inspection\u0022);\n\t\tstring localizedText2 = TextDatabase.GetLocalizedText(\u0022InspectionQuestioningCopsMessage\u0022);\n\t\tstring imagePath = \u0022Messages/Inspection/Questioning\u0022;\n\t\tBaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(localizedText, null, localizedText2, CopsForQuestioningIds, imagePath, null, saveTobacklog: false, delegate\n\t\t{\n\t\t});\n\t}",
+      "calls": [
+        {
+          "line": 155,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "localizedText"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            },
+            {
+              "name": null,
+              "expression": "localizedText2"
+            },
+            {
+              "name": null,
+              "expression": "CopsForQuestioningIds"
+            },
+            {
+              "name": null,
+              "expression": "imagePath"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "false"
+            },
+            {
+              "name": null,
+              "expression": "\u003Ccallback; see complete method\u003E"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "Inspection.cs:4374",
+      "file": "Inspection.cs",
+      "method": "ShowInspectionPenaltyMessage",
+      "firstLine": 160,
+      "lastLine": 174,
+      "source": "private void ShowInspectionPenaltyMessage()\n\t{\n\t\tstring localizedText = TextDatabase.GetLocalizedText(\u0022InspectionPenaltyTitle\u0022);\n\t\tstring title = TextDatabase.GetLocalizedText(\u0022Inspection\u0022);\n\t\tstring message = string.Format(TextDatabase.GetLocalizedText(\u0022InspectionPenaltyMessage\u0022), -GameParametersDatabase.Instance.CHInspectionMoneyPenaltyPercentage);\n\t\tstring image = \u0022Messages/Inspection/Penalty\u0022;\n\t\tMessageList.Instance.AddNewMessage(title, localizedText, delegate\n\t\t{\n\t\t\tBaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(title, null, message, image, null, saveTobacklog: false, delegate\n\t\t\t{\n\t\t\t\tJack jack = GameManager.State.Jack;\n\t\t\t\tjack.Money \u002B= Mathf.RoundToInt((float)jack.Money * ((float)GameParametersDatabase.Instance.CHInspectionMoneyPenaltyPercentage / 100f));\n\t\t\t});\n\t\t});\n\t}",
+      "calls": [
+        {
+          "line": 168,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "title"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            },
+            {
+              "name": null,
+              "expression": "message"
+            },
+            {
+              "name": null,
+              "expression": "image"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "false"
+            },
+            {
+              "name": null,
+              "expression": "\u003Ccallback; see complete method\u003E"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "Inspection.cs:5175",
+      "file": "Inspection.cs",
+      "method": "ScheduleGoingAwayMessage",
+      "firstLine": 176,
+      "lastLine": 191,
+      "source": "private void ScheduleGoingAwayMessage()\n\t{\n\t\tstring localizedText = TextDatabase.GetLocalizedText(\u0022InspectionGoingAwayTitle\u0022);\n\t\tstring title = TextDatabase.GetLocalizedText(\u0022Inspection\u0022);\n\t\tstring message = TextDatabase.GetLocalizedText(\u0022InspectionGoingAwayMessage\u0022);\n\t\tstring image = \u0022Messages/Inspection/GoingAway\u0022;\n\t\tMessageList.Instance.ScheduleNewMessage(title, localizedText, delegate\n\t\t{\n\t\t\tBaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(title, null, message, image, null, saveTobacklog: false, delegate\n\t\t\t{\n\t\t\t});\n\t\t}, delegate\n\t\t{\n\t\t\tIsInspecting = false;\n\t\t}, 15f - GameManager.State.DayStartHour);\n\t}",
+      "calls": [
+        {
+          "line": 184,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "title"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            },
+            {
+              "name": null,
+              "expression": "message"
+            },
+            {
+              "name": null,
+              "expression": "image"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "false"
+            },
+            {
+              "name": null,
+              "expression": "\u003Ccallback; see complete method\u003E"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "Jack.cs:2886",
+      "file": "Jack.cs",
+      "method": "StartTheDay",
+      "firstLine": 142,
+      "lastLine": 175,
+      "source": "public void StartTheDay()\n\t{\n\t\tif (OutstandingSalray \u003E 0)\n\t\t{\n\t\t\tDoSalary();\n\t\t\tDoDeadSoulSalary();\n\t\t}\n\t\tif (OutstandingWarnings \u003E 0)\n\t\t{\n\t\t\tWarningsReceived \u002B= OutstandingWarnings;\n\t\t\tOutstandingWarnings = 0;\n\t\t\tDoWarningPenalty();\n\t\t}\n\t\tif (GameManager.State.Employees.CurrentShift.FindAll((Employee c) =\u003E c.Type == ResourceTypes.Officer \u0026\u0026 !c.IsDead).Count \u003C 2)\n\t\t{\n\t\t\tArrestReason = ArrestReasons.TooFewCops;\n\t\t}\n\t\tDoPsychoTest();\n\t\tif (ArrestReason != ArrestReasons.None)\n\t\t{\n\t\t\tArrest();\n\t\t}\n\t\tif (GameManager.State.Day == GameParametersDatabase.Instance.HealthMessageDay)\n\t\t{\n\t\t\tDayManager.Instance.ScheduleAction(16f, delegate\n\t\t\t{\n\t\t\t\tstring localizedText = TextDatabase.GetLocalizedText(\u0022HealthMessageTitle\u0022);\n\t\t\t\tstring localizedText2 = TextDatabase.GetLocalizedText(\u0022HealthMessageSender\u0022);\n\t\t\t\tstring localizedText3 = TextDatabase.GetLocalizedText(\u0022HealthMessageText\u0022);\n\t\t\t\tBaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(localizedText, localizedText2, localizedText3, \u0022Messages/WorkLess\u0022, string.Empty, saveTobacklog: true, null);\n\t\t\t});\n\t\t}\n\t\tEarn(0);\n\t}",
+      "calls": [
+        {
+          "line": 171,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "localizedText"
+            },
+            {
+              "name": null,
+              "expression": "localizedText2"
+            },
+            {
+              "name": null,
+              "expression": "localizedText3"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Messages/WorkLess\u0022"
+            },
+            {
+              "name": null,
+              "expression": "string.Empty"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "true"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "Jack.cs:4728",
+      "file": "Jack.cs",
+      "method": "Arrest",
+      "firstLine": 226,
+      "lastLine": 256,
+      "source": "private void Arrest()\n\t{\n\t\tif (GameManager.State.HoursPassed \u003E 0.1f)\n\t\t{\n\t\t\treturn;\n\t\t}\n\t\tDayManager.Instance.DoActionWhenStartingDay(delegate\n\t\t{\n\t\t\tstring localizedText = TextDatabase.GetLocalizedText(\u0022ArrestMessageTitle\u0022);\n\t\t\tstring localizedText2 = TextDatabase.GetLocalizedText(\u0022ArrestMessageText\u0022);\n\t\t\tstring localizedText3 = TextDatabase.GetLocalizedText(\u0022Secretary\u0022);\n\t\t\tBaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(localizedText, localizedText3, localizedText2, \u0022Messages/Secretary\u0022, null, saveTobacklog: true, delegate\n\t\t\t{\n\t\t\t\tstring sceneId = ((GameManager.State.Day \u003E= GameParametersDatabase.Instance.ComaEndDay) ? \u0022SARRESTNEW\u0022 : \u0022SARREST\u0022);\n\t\t\t\tStoryScenePlayer.PlayScene(sceneId, delegate\n\t\t\t\t{\n\t\t\t\t\tstring localizedText4 = TextDatabase.GetLocalizedText(\u0022ArrestDescription\u0022 \u002B ArrestReason);\n\t\t\t\t\tBaseWindowSingleton\u003CGameOverWindow\u003E.Instance.Show(TextDatabase.GetLocalizedText(\u0022GameOverJailMessage\u0022), localizedText4);\n\t\t\t\t\tMyAnalytics.CustomEvent(\u0022JackArrested\u0022, new Dictionary\u003Cstring, object\u003E\n\t\t\t\t\t{\n\t\t\t\t\t\t{ \u0022count\u0022, 1 },\n\t\t\t\t\t\t{ \u0022num_warnings\u0022, WarningsReceived },\n\t\t\t\t\t\t{\n\t\t\t\t\t\t\t\u0022num_cops\u0022,\n\t\t\t\t\t\t\tGameManager.State.Employees.CurrentShift.FindAll((Employee e) =\u003E e.Type == ResourceTypes.Officer \u0026\u0026 !e.IsDead).Count\n\t\t\t\t\t\t}\n\t\t\t\t\t});\n\t\t\t\t});\n\t\t\t});\n\t\t});\n\t}",
+      "calls": [
+        {
+          "line": 237,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "localizedText"
+            },
+            {
+              "name": null,
+              "expression": "localizedText3"
+            },
+            {
+              "name": null,
+              "expression": "localizedText2"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Messages/Secretary\u0022"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "true"
+            },
+            {
+              "name": null,
+              "expression": "\u003Ccallback; see complete method\u003E"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "Jack.cs:6014",
+      "file": "Jack.cs",
+      "method": "DoWarningPenalty",
+      "firstLine": 258,
+      "lastLine": 291,
+      "source": "private void DoWarningPenalty()\n\t{\n\t\tstring title = TextDatabase.GetLocalizedText(\u0022UnionComplaintTitle\u0022);\n\t\tstring sender = TextDatabase.GetLocalizedText(\u0022ProsecutorOffice\u0022);\n\t\tif (WarningsReceived == 1)\n\t\t{\n\t\t\tDayManager.Instance.ScheduleAction(0f, delegate\n\t\t\t{\n\t\t\t\tSalary \u002B= Mathf.RoundToInt((float)Salary * ((float)GameParametersDatabase.Instance.SalaryPenaltyPercent1 / 100f));\n\t\t\t\tstring message = string.Format(TextDatabase.GetLocalizedText(\u0022UnionComplaintResultMessage1\u0022), Mathf.Abs(GameParametersDatabase.Instance.SalaryPenaltyPercent1));\n\t\t\t\tBaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(title, sender, message, \u0022Messages/SpecialEvents/HearingReminder\u0022, \u0022Sounds/Court Order\u0022, saveTobacklog: true, null);\n\t\t\t});\n\t\t}\n\t\telse if (WarningsReceived == 2)\n\t\t{\n\t\t\tDayManager.Instance.ScheduleAction(0f, delegate\n\t\t\t{\n\t\t\t\tSalary \u002B= Mathf.RoundToInt((float)Salary * ((float)GameParametersDatabase.Instance.SalaryPenaltyPercent2 / 100f));\n\t\t\t\tstring message = string.Format(TextDatabase.GetLocalizedText(\u0022UnionComplaintResultMessage2\u0022), Mathf.Abs(GameParametersDatabase.Instance.SalaryPenaltyPercent2));\n\t\t\t\tList\u003CEmployee\u003E list = GameManager.State.Employees.ReduceStaff();\n\t\t\t\tList\u003Cstring\u003E list2 = new List\u003Cstring\u003E();\n\t\t\t\tforeach (Employee item in list)\n\t\t\t\t{\n\t\t\t\t\tlist2.Add(item.Id);\n\t\t\t\t}\n\t\t\t\tBaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(title, sender, message, list2, \u0022Messages/SpecialEvents/HearingReminder\u0022, \u0022Sounds/Court Order\u0022, saveTobacklog: true, null);\n\t\t\t});\n\t\t}\n\t\telse\n\t\t{\n\t\t\tArrestReason = ArrestReasons.TooManyWarnings;\n\t\t\tArrest();\n\t\t}\n\t}",
+      "calls": [
+        {
+          "line": 268,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "title"
+            },
+            {
+              "name": null,
+              "expression": "sender"
+            },
+            {
+              "name": null,
+              "expression": "message"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Messages/SpecialEvents/HearingReminder\u0022"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Sounds/Court Order\u0022"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "true"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            }
+          ]
+        },
+        {
+          "line": 283,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "title"
+            },
+            {
+              "name": null,
+              "expression": "sender"
+            },
+            {
+              "name": null,
+              "expression": "message"
+            },
+            {
+              "name": null,
+              "expression": "list2"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Messages/SpecialEvents/HearingReminder\u0022"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Sounds/Court Order\u0022"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "true"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "Jack.cs:7812",
+      "file": "Jack.cs",
+      "method": "DoSalary",
+      "firstLine": 305,
+      "lastLine": 313,
+      "source": "private void DoSalary()\n\t{\n\t\tMessageList.Instance.AddNewMessage(TextDatabase.GetLocalizedText(\u0022SalaryTitle\u0022), TextDatabase.GetLocalizedText(\u0022SalarySender\u0022), delegate\n\t\t{\n\t\t\tBaseWindowSingleton\u003CMoneyRecievedWindow\u003E.Instance.ShowSalary(OutstandingSalray);\n\t\t\tEarn(OutstandingSalray);\n\t\t\tOutstandingSalray = 0;\n\t\t});\n\t}",
+      "calls": [
+        {
+          "line": 309,
+          "receiver": "BaseWindowSingleton\u003CMoneyRecievedWindow\u003E.Instance.ShowSalary",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "OutstandingSalray"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "Jack.cs:9502",
+      "file": "Jack.cs",
+      "method": "DoPsychoTest",
+      "firstLine": 360,
+      "lastLine": 391,
+      "source": "private void DoPsychoTest()\n\t{\n\t\tif (GameManager.State.IsSandbox)\n\t\t{\n\t\t\treturn;\n\t\t}\n\t\tif (GameManager.State.Day == GameParametersDatabase.Instance.PsychoTestMessageDay)\n\t\t{\n\t\t\tMessageList.Instance.ScheduleNewMessage(TextDatabase.GetLocalizedText(\u0022PsychoTestMessageTitle\u0022), TextDatabase.GetLocalizedText(\u0022CityHall\u0022), delegate\n\t\t\t{\n\t\t\t\tBaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(TextDatabase.GetLocalizedText(\u0022PsychoTestMessageTitle\u0022), TextDatabase.GetLocalizedText(\u0022CityHall\u0022), TextDatabase.GetLocalizedText(\u0022PsychoTestMessageText\u0022), \u0022Messages/PsychoTest/Psychiatrist Invitation\u0022, string.Empty, saveTobacklog: false, null);\n\t\t\t}, null, GameManager.State.DayLengthInHours - 1f);\n\t\t}\n\t\tif (GameManager.State.Day != GameParametersDatabase.Instance.PsychoTestResultDay)\n\t\t{\n\t\t\treturn;\n\t\t}\n\t\tif (PsychoTestPassed)\n\t\t{\n\t\t\tMessageList.Instance.AddNewMessage(TextDatabase.GetLocalizedText(\u0022PsychoTestMessageTitle\u0022), TextDatabase.GetLocalizedText(\u0022PsychoTestTherapistName\u0022), delegate\n\t\t\t{\n\t\t\t\tBaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(TextDatabase.GetLocalizedText(\u0022PsychoTestGoodResultMessageTitle\u0022), TextDatabase.GetLocalizedText(\u0022PsychoTestTherapistName\u0022), TextDatabase.GetLocalizedText(\u0022PsychoTestGoodResultMessageText\u0022), \u0022Messages/PsychoTest/Psychiatrist Result Good\u0022, string.Empty, saveTobacklog: false, null);\n\t\t\t});\n\t\t}\n\t\telse\n\t\t{\n\t\t\tMessageList.Instance.AddNewMessage(TextDatabase.GetLocalizedText(\u0022PsychoTestMessageTitle\u0022), TextDatabase.GetLocalizedText(\u0022CityHall\u0022), delegate\n\t\t\t{\n\t\t\t\tBaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(TextDatabase.GetLocalizedText(\u0022PsychoTestBadResultMessageTitle\u0022), TextDatabase.GetLocalizedText(\u0022CityHall\u0022), TextDatabase.GetLocalizedText(\u0022PsychoTestBadResultMessageText\u0022), \u0022Messages/PsychoTest/Psychiatrist Result Bad\u0022, string.Empty, saveTobacklog: false, null);\n\t\t\t});\n\t\t}\n\t}",
+      "calls": [
+        {
+          "line": 370,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "TextDatabase.GetLocalizedText(\u0022PsychoTestMessageTitle\u0022)"
+            },
+            {
+              "name": null,
+              "expression": "TextDatabase.GetLocalizedText(\u0022CityHall\u0022)"
+            },
+            {
+              "name": null,
+              "expression": "TextDatabase.GetLocalizedText(\u0022PsychoTestMessageText\u0022)"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Messages/PsychoTest/Psychiatrist Invitation\u0022"
+            },
+            {
+              "name": null,
+              "expression": "string.Empty"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "false"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            }
+          ]
+        },
+        {
+          "line": 381,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "TextDatabase.GetLocalizedText(\u0022PsychoTestGoodResultMessageTitle\u0022)"
+            },
+            {
+              "name": null,
+              "expression": "TextDatabase.GetLocalizedText(\u0022PsychoTestTherapistName\u0022)"
+            },
+            {
+              "name": null,
+              "expression": "TextDatabase.GetLocalizedText(\u0022PsychoTestGoodResultMessageText\u0022)"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Messages/PsychoTest/Psychiatrist Result Good\u0022"
+            },
+            {
+              "name": null,
+              "expression": "string.Empty"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "false"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            }
+          ]
+        },
+        {
+          "line": 388,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "TextDatabase.GetLocalizedText(\u0022PsychoTestBadResultMessageTitle\u0022)"
+            },
+            {
+              "name": null,
+              "expression": "TextDatabase.GetLocalizedText(\u0022CityHall\u0022)"
+            },
+            {
+              "name": null,
+              "expression": "TextDatabase.GetLocalizedText(\u0022PsychoTestBadResultMessageText\u0022)"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Messages/PsychoTest/Psychiatrist Result Bad\u0022"
+            },
+            {
+              "name": null,
+              "expression": "string.Empty"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "false"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "LabourUnion.cs:5627",
+      "file": "LabourUnion.cs",
+      "method": "ShowComplaintMessage",
+      "firstLine": 210,
+      "lastLine": 218,
+      "source": "private void ShowComplaintMessage()\n\t{\n\t\tstring title = TextDatabase.GetLocalizedText(\u0022UnionComplaintTitle\u0022);\n\t\tstring sender = TextDatabase.GetLocalizedText(\u0022LabourUnion\u0022);\n\t\tMessageList.Instance.AddNewMessage(title, sender, delegate\n\t\t{\n\t\t\tBaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(title, sender, TextDatabase.GetLocalizedText(\u0022UnionComplaintMessage1\u0022), \u0022Messages/UnionComplaint1\u0022, null, saveTobacklog: false, null);\n\t\t});\n\t}",
+      "calls": [
+        {
+          "line": 216,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "title"
+            },
+            {
+              "name": null,
+              "expression": "sender"
+            },
+            {
+              "name": null,
+              "expression": "TextDatabase.GetLocalizedText(\u0022UnionComplaintMessage1\u0022)"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Messages/UnionComplaint1\u0022"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "false"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "LabourUnion.cs:6071",
+      "file": "LabourUnion.cs",
+      "method": "ProcessComplaints",
+      "firstLine": 220,
+      "lastLine": 256,
+      "source": "private void ProcessComplaints()\n\t{\n\t\tif (!FiledAComplaint)\n\t\t{\n\t\t\treturn;\n\t\t}\n\t\tstring localizedText = TextDatabase.GetLocalizedText(\u0022UnionComplaintTitle\u0022);\n\t\tif (ComplaintStep == 0 \u0026\u0026 GameManager.State.Day \u003E= ComplaintDay \u002B 1)\n\t\t{\n\t\t\tComplaintStep = 1;\n\t\t\tstring sender = TextDatabase.GetLocalizedText(\u0022LabourUnion\u0022);\n\t\t\tMessageList.Instance.AddNewMessage(localizedText, sender, delegate\n\t\t\t{\n\t\t\t\tBaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(TextDatabase.GetLocalizedText(\u0022UnionComplaintTitle\u0022), sender, TextDatabase.GetLocalizedText(\u0022UnionComplaintMessage2\u0022), \u0022Messages/UnionComplaint2\u0022, null, saveTobacklog: false, null);\n\t\t\t});\n\t\t}\n\t\tif (ComplaintStep == 1 \u0026\u0026 GameManager.State.Day \u003E= ComplaintDay \u002B 2)\n\t\t{\n\t\t\tComplaintStep = 2;\n\t\t\tSelectWitnesses();\n\t\t\tstring sender2 = TextDatabase.GetLocalizedText(\u0022ProsecutorOffice\u0022);\n\t\t\tstring message = string.Format(TextDatabase.GetLocalizedText(\u0022UnionComplaintMessage3\u0022), GetInterrogationDate());\n\t\t\tif (GameManager.State.Employees.Snitch.HaveSnitch)\n\t\t\t{\n\t\t\t\tmessage = message \u002B \u0022\\n\\n\u0022 \u002B GetSnitchMessage();\n\t\t\t}\n\t\t\tMessageList.Instance.AddNewMessage(localizedText, sender2, delegate\n\t\t\t{\n\t\t\t\tHearingMessageBacklogId = BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(TextDatabase.GetLocalizedText(\u0022UnionComplaintTitle\u0022), sender2, message, \u0022Messages/SpecialEvents/HearingReminder\u0022, \u0022Sounds/Court Order\u0022, saveTobacklog: true, null);\n\t\t\t\tGameManager.State.Backlog.SetMessageProgress(HearingMessageBacklogId, BacklogItemProgress.InProgress);\n\t\t\t});\n\t\t}\n\t\tif (ComplaintStep == 2 \u0026\u0026 GameManager.State.Day \u003E= InterrogationDay)\n\t\t{\n\t\t\tDoInterrogation();\n\t\t}\n\t}",
+      "calls": [
+        {
+          "line": 233,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "TextDatabase.GetLocalizedText(\u0022UnionComplaintTitle\u0022)"
+            },
+            {
+              "name": null,
+              "expression": "sender"
+            },
+            {
+              "name": null,
+              "expression": "TextDatabase.GetLocalizedText(\u0022UnionComplaintMessage2\u0022)"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Messages/UnionComplaint2\u0022"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "false"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            }
+          ]
+        },
+        {
+          "line": 248,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "TextDatabase.GetLocalizedText(\u0022UnionComplaintTitle\u0022)"
+            },
+            {
+              "name": null,
+              "expression": "sender2"
+            },
+            {
+              "name": null,
+              "expression": "message"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Messages/SpecialEvents/HearingReminder\u0022"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Sounds/Court Order\u0022"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "true"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "LabourUnionMission.cs:1692",
+      "file": "LabourUnionMission.cs",
+      "method": "OnOfficersArrived",
+      "firstLine": 59,
+      "lastLine": 80,
+      "source": "protected override void OnOfficersArrived()\n\t{\n\t\tif (IsTriggerMission)\n\t\t{\n\t\t\tGameManager.State.LabourUnion.IsAvailable = true;\n\t\t\tClickableBuildingSingleton\u003CLabourUnionBuildingOnTheMap\u003E.Instance.Enable();\n\t\t\tstring localizedText = TextDatabase.GetLocalizedText(\u0022LabourUnionStartMessageTitle\u0022);\n\t\t\tstring localizedText2 = TextDatabase.GetLocalizedText(\u0022LabourUnionStartMessageText\u0022);\n\t\t\tstring localizedText3 = TextDatabase.GetLocalizedText(\u0022LabourUnionChiefName\u0022);\n\t\t\tstring localizedText4 = TextDatabase.GetLocalizedText(\u0022Proceed\u0022);\n\t\t\tBaseWindowSingleton\u003CGenericMessageWithPortraitWindow\u003E.Instance.Show(localizedText, localizedText3, localizedText2, localizedText4, \u0022LabourUnion/LabourChief\u0022, delegate\n\t\t\t{\n\t\t\t\tShowMoneyMessage();\n\t\t\t});\n\t\t}\n\t\telse\n\t\t{\n\t\t\tstring localizedText5 = TextDatabase.GetLocalizedText(\u0022LabourUnionChiefName\u0022);\n\t\t\tMessageList.Instance.AddNewMessage(Title, localizedText5, ShowMoneyMessage);\n\t\t}\n\t\tFinishCall(successfullyArrived: true, goBackInstantly: false);\n\t}",
+      "calls": [
+        {
+          "line": 69,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWithPortraitWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "localizedText"
+            },
+            {
+              "name": null,
+              "expression": "localizedText3"
+            },
+            {
+              "name": null,
+              "expression": "localizedText2"
+            },
+            {
+              "name": null,
+              "expression": "localizedText4"
+            },
+            {
+              "name": null,
+              "expression": "\u0022LabourUnion/LabourChief\u0022"
+            },
+            {
+              "name": null,
+              "expression": "\u003Ccallback; see complete method\u003E"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "LabourUnionMission.cs:2684",
+      "file": "LabourUnionMission.cs",
+      "method": "ShowMoneyMessage",
+      "firstLine": 82,
+      "lastLine": 90,
+      "source": "private void ShowMoneyMessage()\n\t{\n\t\tstring localizedText = TextDatabase.GetLocalizedText(\u0022LabourUnionMissionMoneyMessage\u0022);\n\t\tstring localizedText2 = TextDatabase.GetLocalizedText(\u0022LabourUnionChiefName\u0022);\n\t\tBaseWindowSingleton\u003CMoneyRecievedWindow\u003E.Instance.Show(Title, localizedText2, localizedText, \u0022Messages/IllegalMoney\u0022, Money, \u0022Sounds/Illegal Money\u0022, delegate\n\t\t{\n\t\t\tGameManager.State.Jack.Earn(Money);\n\t\t});\n\t}",
+      "calls": [
+        {
+          "line": 86,
+          "receiver": "BaseWindowSingleton\u003CMoneyRecievedWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "Title"
+            },
+            {
+              "name": null,
+              "expression": "localizedText2"
+            },
+            {
+              "name": null,
+              "expression": "localizedText"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Messages/IllegalMoney\u0022"
+            },
+            {
+              "name": null,
+              "expression": "Money"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Sounds/Illegal Money\u0022"
+            },
+            {
+              "name": null,
+              "expression": "\u003Ccallback; see complete method\u003E"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "LastDayManager.cs:1146",
+      "file": "LastDayManager.cs",
+      "method": "ShowMessages",
+      "firstLine": 51,
+      "lastLine": 72,
+      "source": "private void ShowMessages()\n\t{\n\t\tif (GameManager.State.Climax.AssaultPlan == AssaultPlans.CityHouse)\n\t\t{\n\t\t\tstring title = TextDatabase.GetLocalizedText(\u0022FinalMessageChaffeeTitle\u0022);\n\t\t\tstring from = TextDatabase.GetLocalizedText(\u0022ChaffeeSenderName\u0022);\n\t\t\tstring localizedText = TextDatabase.GetLocalizedText(\u0022FinalMessageChaffee\u0022);\n\t\t\tBaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(title, from, localizedText, \u0022Messages/Climax/Chaffe Message\u0022, string.Empty, saveTobacklog: false, delegate\n\t\t\t{\n\t\t\t\tstring localizedText5 = TextDatabase.GetLocalizedText(\u0022FinalMessageChaffeeMoney\u0022);\n\t\t\t\tGameManager.State.Jack.Earn(GameParametersDatabase.Instance.ClimaxChaffeReward);\n\t\t\t\tBaseWindowSingleton\u003CMoneyRecievedWindow\u003E.Instance.Show(title, from, localizedText5, \u0022Messages/Climax/Chaffe Money\u0022, GameParametersDatabase.Instance.ClimaxChaffeReward, string.Empty, LoadNextScene);\n\t\t\t});\n\t\t}\n\t\telse\n\t\t{\n\t\t\tstring localizedText2 = TextDatabase.GetLocalizedText(\u0022FinalMessageRogersTitle\u0022);\n\t\t\tstring localizedText3 = TextDatabase.GetLocalizedText(\u0022RogersSenderName\u0022);\n\t\t\tstring localizedText4 = TextDatabase.GetLocalizedText(\u0022FinalMessageRogers\u0022);\n\t\t\tBaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(localizedText2, localizedText3, localizedText4, \u0022Messages/Climax/Rogers Message\u0022, string.Empty, saveTobacklog: false, LoadNextScene);\n\t\t}\n\t}",
+      "calls": [
+        {
+          "line": 58,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "title"
+            },
+            {
+              "name": null,
+              "expression": "from"
+            },
+            {
+              "name": null,
+              "expression": "localizedText"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Messages/Climax/Chaffe Message\u0022"
+            },
+            {
+              "name": null,
+              "expression": "string.Empty"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "false"
+            },
+            {
+              "name": null,
+              "expression": "\u003Ccallback; see complete method\u003E"
+            }
+          ]
+        },
+        {
+          "line": 62,
+          "receiver": "BaseWindowSingleton\u003CMoneyRecievedWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "title"
+            },
+            {
+              "name": null,
+              "expression": "from"
+            },
+            {
+              "name": null,
+              "expression": "localizedText5"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Messages/Climax/Chaffe Money\u0022"
+            },
+            {
+              "name": null,
+              "expression": "GameParametersDatabase.Instance.ClimaxChaffeReward"
+            },
+            {
+              "name": null,
+              "expression": "string.Empty"
+            },
+            {
+              "name": null,
+              "expression": "LoadNextScene"
+            }
+          ]
+        },
+        {
+          "line": 70,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "localizedText2"
+            },
+            {
+              "name": null,
+              "expression": "localizedText3"
+            },
+            {
+              "name": null,
+              "expression": "localizedText4"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Messages/Climax/Rogers Message\u0022"
+            },
+            {
+              "name": null,
+              "expression": "string.Empty"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "false"
+            },
+            {
+              "name": null,
+              "expression": "LoadNextScene"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "MadDoctor.cs:679",
+      "file": "MadDoctor.cs",
+      "method": "StartTheDay",
+      "firstLine": 41,
+      "lastLine": 67,
+      "source": "public void StartTheDay()\n\t{\n\t\tif (GameManager.State.IsSandbox)\n\t\t{\n\t\t\treturn;\n\t\t}\n\t\tint day = GameManager.State.Day;\n\t\tif (day \u003E= GameParametersDatabase.Instance.MadDoctorStartDay \u0026\u0026 !ShownFirstMessage)\n\t\t{\n\t\t\tShownFirstMessage = true;\n\t\t\tstring title = TextDatabase.GetLocalizedText(\u0022MadDoctorMessageTitle1\u0022);\n\t\t\tstring message = TextDatabase.GetLocalizedText(\u0022MadDoctorMessageText1\u0022);\n\t\t\tstring from = TextDatabase.GetLocalizedText(\u0022MadDoctorName\u0022);\n\t\t\tMessageList.Instance.ScheduleNewMessage(from, title, delegate\n\t\t\t{\n\t\t\t\tBaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(title, from, message, \u0022Messages/MadDoctor\u0022, \u0022Sounds/MadDoctor\u0022, saveTobacklog: true, null);\n\t\t\t}, null, 3f);\n\t\t}\n\t\tif (day \u003E= GameParametersDatabase.Instance.MadDoctorEndDay \u0026\u0026 !AskedForBodies)\n\t\t{\n\t\t\tDayManager.Instance.ScheduleAction(15f, delegate\n\t\t\t{\n\t\t\t\tAskedForBodies = true;\n\t\t\t\tBaseWindowSingleton\u003CMadDoctorMessageWindow\u003E.Instance.Show(HaveTheBodies, TakeBodies);\n\t\t\t});\n\t\t}\n\t}",
+      "calls": [
+        {
+          "line": 56,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "title"
+            },
+            {
+              "name": null,
+              "expression": "from"
+            },
+            {
+              "name": null,
+              "expression": "message"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Messages/MadDoctor\u0022"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Sounds/MadDoctor\u0022"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "true"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "MadDoctor.cs:1650",
+      "file": "MadDoctor.cs",
+      "method": "TakeBodies",
+      "firstLine": 69,
+      "lastLine": 100,
+      "source": "public void TakeBodies()\n\t{\n\t\tList\u003CEmployee\u003E list = GameManager.State.Employees.Employees.FindAll((Employee e) =\u003E e.IsDead \u0026\u0026 !e.IsDeclaredDead);\n\t\tint num = 0;\n\t\tint num2 = 0;\n\t\tforeach (Employee item in list)\n\t\t{\n\t\t\tif (item.Gender == GenderTypes.Male)\n\t\t\t{\n\t\t\t\tif (num \u003C 2)\n\t\t\t\t{\n\t\t\t\t\tnum\u002B\u002B;\n\t\t\t\t\titem.DeclareDead();\n\t\t\t\t}\n\t\t\t}\n\t\t\telse if (num2 \u003C 1)\n\t\t\t{\n\t\t\t\tnum2\u002B\u002B;\n\t\t\t\titem.DeclareDead();\n\t\t\t}\n\t\t\tif (num \u003E= 2 \u0026\u0026 num2 \u003E= 1)\n\t\t\t{\n\t\t\t\tbreak;\n\t\t\t}\n\t\t}\n\t\tint madDoctorReward = GameParametersDatabase.Instance.MadDoctorReward;\n\t\tGameManager.State.Jack.Earn(madDoctorReward);\n\t\tstring localizedText = TextDatabase.GetLocalizedText(\u0022MadDoctorMoneyTitle\u0022);\n\t\tstring localizedText2 = TextDatabase.GetLocalizedText(\u0022MadDoctorMoneyText\u0022);\n\t\tstring localizedText3 = TextDatabase.GetLocalizedText(\u0022MadDoctorName\u0022);\n\t\tBaseWindowSingleton\u003CMoneyRecievedWindow\u003E.Instance.Show(localizedText, localizedText3, localizedText2, \u0022Messages/IllegalMoney\u0022, madDoctorReward, \u0022Sounds/Illegal Money\u0022);\n\t}",
+      "calls": [
+        {
+          "line": 99,
+          "receiver": "BaseWindowSingleton\u003CMoneyRecievedWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "localizedText"
+            },
+            {
+              "name": null,
+              "expression": "localizedText3"
+            },
+            {
+              "name": null,
+              "expression": "localizedText2"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Messages/IllegalMoney\u0022"
+            },
+            {
+              "name": null,
+              "expression": "madDoctorReward"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Sounds/Illegal Money\u0022"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "Mafia.cs:10516",
+      "file": "Mafia.cs",
+      "method": "AddCrimeAssignment",
+      "firstLine": 427,
+      "lastLine": 444,
+      "source": "public void AddCrimeAssignment(MafiaAssignment assignment)\n\t{\n\t\tif (assignment.ShouldShowUp)\n\t\t{\n\t\t\tMessageList.Instance.ScheduleNewMessage(TextDatabase.GetLocalizedText(\u0022MafiaAssignmentMessageTitle\u0022), assignment.From, delegate\n\t\t\t{\n\t\t\t\tstring localizedText = TextDatabase.GetLocalizedText(\u0022MafiaAssignmentTitle\u0022);\n\t\t\t\tstring text = assignment.From;\n\t\t\t\tstring imagePath = \u0022Messages/MafiAssignment\u0022;\n\t\t\t\tstring message = string.Format(TextDatabase.GetLocalizedText(\u0022MafiaCrimeAssignmentText\u0022), \u0022\u003Cb\u003E\u0022 \u002B assignment.LocationName \u002B \u0022\u003C/b\u003E\u0022, \u0022\u003Cb\u003E\u0022 \u002B assignment.CrimeTime \u002B \u0022\u003C/b\u003E\u0022, \u0022\u003Cb\u003E\u0022 \u002B TextFormatter.Money(assignment.Reward) \u002B \u0022\u003C/b\u003E\u0022);\n\t\t\t\tint backlogMessageId = BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(localizedText, text, message, imagePath, null, saveTobacklog: true, null);\n\t\t\t\tassignment.SetBacklogMessageId(backlogMessageId);\n\t\t\t}, delegate\n\t\t\t{\n\t\t\t\tAssignments.Add(assignment);\n\t\t\t}, assignment.Time);\n\t\t}\n\t}",
+      "calls": [
+        {
+          "line": 437,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "localizedText"
+            },
+            {
+              "name": null,
+              "expression": "text"
+            },
+            {
+              "name": null,
+              "expression": "message"
+            },
+            {
+              "name": null,
+              "expression": "imagePath"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "true"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "Mafia.cs:11447",
+      "file": "Mafia.cs",
+      "method": "AddInvestigationAssignment",
+      "firstLine": 446,
+      "lastLine": 466,
+      "source": "public void AddInvestigationAssignment(MafiaAssignment assignment, Investigation investigation)\n\t{\n\t\tif (assignment.ShouldShowUp)\n\t\t{\n\t\t\tstring timeString = GameManager.State.TimeOfDay.ToString(\u0022HH:mm\u0022);\n\t\t\tassignment.DeadlineDay = GameManager.State.Day \u002B 1;\n\t\t\tassignment.DeadlineTime = GameManager.State.HoursPassed;\n\t\t\tDebug.Log(\u0022\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E Mafia assignment!!!\u0022);\n\t\t\tMessageList.Instance.AddNewMessage(TextDatabase.GetLocalizedText(\u0022MafiaAssignmentMessageTitle\u0022), assignment.From, delegate\n\t\t\t{\n\t\t\t\tstring localizedText = TextDatabase.GetLocalizedText(\u0022MafiaAssignmentTitle\u0022);\n\t\t\t\tstring text = assignment.From;\n\t\t\t\tstring imagePath = \u0022Messages/MafiAssignment\u0022;\n\t\t\t\tstring message = string.Format(TextDatabase.GetLocalizedText(\u0022MafiaInvestigationAssignmentText\u0022), \u0022\u003Cb\u003E\u0022 \u002B investigation.Title \u002B \u0022\u003C/b\u003E\u0022, \u0022\u003Cb\u003E\u0022 \u002B TextFormatter.Money(assignment.Reward) \u002B \u0022\u003C/b\u003E\u0022, \u0022\u003Cb\u003E\u0022 \u002B timeString \u002B \u0022\u003C/b\u003E\u0022);\n\t\t\t\tint backlogMessageId = BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(localizedText, text, message, imagePath, null, saveTobacklog: true, null);\n\t\t\t\tDebug.Log(\u0022\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E\u003E Mafia assignment added!!!\u0022);\n\t\t\t\tAssignments.Add(assignment);\n\t\t\t\tassignment.SetBacklogMessageId(backlogMessageId);\n\t\t\t});\n\t\t}\n\t}",
+      "calls": [
+        {
+          "line": 460,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "localizedText"
+            },
+            {
+              "name": null,
+              "expression": "text"
+            },
+            {
+              "name": null,
+              "expression": "message"
+            },
+            {
+              "name": null,
+              "expression": "imagePath"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "true"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "Mafia.cs:12723",
+      "file": "Mafia.cs",
+      "method": "SucceedAssignment",
+      "firstLine": 468,
+      "lastLine": 480,
+      "source": "private void SucceedAssignment(MafiaAssignment assignment)\n\t{\n\t\tAssignmentsCompleted\u002B\u002B;\n\t\tassignment.Succeed();\n\t\tif (assignment.IsCrimeAssignment)\n\t\t{\n\t\t\tAssignments.Remove(assignment);\n\t\t}\n\t\tMessageList.Instance.AddNewMessage(TextDatabase.GetLocalizedText(\u0022MafiaAssignmentSuccessMessageTitle\u0022), assignment.From, delegate\n\t\t{\n\t\t\tBaseWindowSingleton\u003CMoneyRecievedWindow\u003E.Instance.ShowAssignmentReward(assignment);\n\t\t});\n\t}",
+      "calls": [
+        {
+          "line": 478,
+          "receiver": "BaseWindowSingleton\u003CMoneyRecievedWindow\u003E.Instance.ShowAssignmentReward",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "assignment"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "Mafia.cs:13308",
+      "file": "Mafia.cs",
+      "method": "ShowAssignmentFailMessage",
+      "firstLine": 489,
+      "lastLine": 499,
+      "source": "private static void ShowAssignmentFailMessage(MafiaAssignment assignment)\n\t{\n\t\tMessageList.Instance.AddNewMessage(TextDatabase.GetLocalizedText(\u0022MafiaAssignmentFailedMessageTitle\u0022), assignment.From, delegate\n\t\t{\n\t\t\tstring localizedText = TextDatabase.GetLocalizedText(\u0022MafiaAssignmentFailedTitle\u0022);\n\t\t\tstring text = assignment.From;\n\t\t\tstring imagePath = \u0022Messages/MafiaAssignmentFailed\u0022;\n\t\t\tstring message = ((!assignment.IsCrimeAssignment) ? TextDatabase.GetLocalizedText(\u0022MafiaInvestigationAssignmentFailedText\u0022) : TextDatabase.GetLocalizedText(\u0022MafiaCrimeAssignmentFailedText\u0022));\n\t\t\tBaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(localizedText, text, message, imagePath, null, saveTobacklog: false, null);\n\t\t});\n\t}",
+      "calls": [
+        {
+          "line": 497,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "localizedText"
+            },
+            {
+              "name": null,
+              "expression": "text"
+            },
+            {
+              "name": null,
+              "expression": "message"
+            },
+            {
+              "name": null,
+              "expression": "imagePath"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "false"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "Mafia.cs:14038",
+      "file": "Mafia.cs",
+      "method": "ShowDissatisfactionMessage",
+      "firstLine": 501,
+      "lastLine": 510,
+      "source": "private void ShowDissatisfactionMessage()\n\t{\n\t\tstring title = TextDatabase.GetLocalizedText(\u0022MafiaDissatisfiedTitle\u0022);\n\t\tMessageList.Instance.AddNewMessage(title, TextDatabase.GetLocalizedText(\u0022MafiaDissatisfiedMessage\u0022), delegate\n\t\t{\n\t\t\tstring imagePath = \u0022Messages/MafiaDissatisfied\u0022;\n\t\t\tstring localizedText = TextDatabase.GetLocalizedText(\u0022MafiaDissatisfiedText\u0022);\n\t\t\tBaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(title, null, localizedText, imagePath, null, saveTobacklog: true, null);\n\t\t});\n\t}",
+      "calls": [
+        {
+          "line": 508,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "title"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            },
+            {
+              "name": null,
+              "expression": "localizedText"
+            },
+            {
+              "name": null,
+              "expression": "imagePath"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "true"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "MafiaWars.cs:978",
+      "file": "MafiaWars.cs",
+      "method": "StartTheDay",
+      "firstLine": 37,
+      "lastLine": 48,
+      "source": "public void StartTheDay()\n\t{\n\t\tif (IsStartOfMafiaWars)\n\t\t{\n\t\t\tDayManager.Instance.DoActionWhenStartingDay(delegate(Action callback)\n\t\t\t{\n\t\t\t\tstring localizedText = TextDatabase.GetLocalizedText(\u0022MafiaWarsBeginTitle\u0022);\n\t\t\t\tstring localizedText2 = TextDatabase.GetLocalizedText(\u0022MafiaWarsBeginMessage\u0022);\n\t\t\t\tBaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(localizedText, null, localizedText2, \u0022Messages/MafiaWars/MafiaWarsBegin\u0022, null, saveTobacklog: false, callback);\n\t\t\t});\n\t\t}\n\t}",
+      "calls": [
+        {
+          "line": 45,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "localizedText"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            },
+            {
+              "name": null,
+              "expression": "localizedText2"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Messages/MafiaWars/MafiaWarsBegin\u0022"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "false"
+            },
+            {
+              "name": null,
+              "expression": "callback"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "MafiaWarsAssignment.cs:1934",
+      "file": "MafiaWarsAssignment.cs",
+      "method": "ShowMoneyMessage",
+      "firstLine": 77,
+      "lastLine": 86,
+      "source": "private void ShowMoneyMessage()\n\t{\n\t\tint reward = Random.Range(GameParametersDatabase.Instance.SandboxMafiaAssignmentsMinReward, GameParametersDatabase.Instance.SandboxMafiaAssignmentsMaxReward) / 100 * 100;\n\t\tstring localizedText = TextDatabase.GetLocalizedText(\u0022MafiaAssignmentRewardMessage\u0022);\n\t\tstring newMafiaBossName = GameManager.State.Mafia.NewMafiaBossName;\n\t\tBaseWindowSingleton\u003CMoneyRecievedWindow\u003E.Instance.Show(Title, newMafiaBossName, localizedText, \u0022Messages/IllegalMoney\u0022, reward, \u0022Sounds/Illegal Money\u0022, delegate\n\t\t{\n\t\t\tGameManager.State.Jack.Earn(reward);\n\t\t});\n\t}",
+      "calls": [
+        {
+          "line": 82,
+          "receiver": "BaseWindowSingleton\u003CMoneyRecievedWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "Title"
+            },
+            {
+              "name": null,
+              "expression": "newMafiaBossName"
+            },
+            {
+              "name": null,
+              "expression": "localizedText"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Messages/IllegalMoney\u0022"
+            },
+            {
+              "name": null,
+              "expression": "reward"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Sounds/Illegal Money\u0022"
+            },
+            {
+              "name": null,
+              "expression": "\u003Ccallback; see complete method\u003E"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "MafiaWarsScreen.cs:1144",
+      "file": "MafiaWarsScreen.cs",
+      "method": "Start",
+      "firstLine": 60,
+      "lastLine": 104,
+      "source": "private IEnumerator Start()\n\t{\n\t\tif (TestMode)\n\t\t{\n\t\t\tGameManager.State.Mafia.Wars.OldMafiaPoints = 12;\n\t\t\tGameManager.State.Mafia.Wars.NewMafiaPoints = 5;\n\t\t}\n\t\tSandsPoints.text = GameManager.State.Mafia.Wars.OldMafiaPoints.ToString();\n\t\tVargasPoints.text = GameManager.State.Mafia.Wars.NewMafiaPoints.ToString();\n\t\tif (GameManager.State.Day == GameParametersDatabase.Instance.MafiaWarsStartDay)\n\t\t{\n\t\t\tyield return new WaitForSeconds(1f);\n\t\t\tyield return StartCoroutine(ShowTutorial());\n\t\t}\n\t\tyield return new WaitForSeconds(1f);\n\t\tStartCoroutine(ThrowOldMafiaChips());\n\t\tStartCoroutine(ThrowNewMafiaChips());\n\t\tyield return new WaitForSeconds(2f);\n\t\tif (GameManager.State.Mafia.Wars.IsLastDayOfWars)\n\t\t{\n\t\t\tstring title;\n\t\t\tstring message;\n\t\t\tstring image;\n\t\t\tif (GameManager.State.Mafia.Wars.NewMafiaWon)\n\t\t\t{\n\t\t\t\ttitle = TextDatabase.GetLocalizedText(\u0022MafiaWarsVargasWonTitle\u0022);\n\t\t\t\tmessage = TextDatabase.GetLocalizedText(\u0022MafiaWarsVargasWonMessage\u0022);\n\t\t\t\timage = \u0022Messages/MafiaWars/VargasWon\u0022;\n\t\t\t}\n\t\t\telse\n\t\t\t{\n\t\t\t\ttitle = TextDatabase.GetLocalizedText(\u0022MafiaWarsSandsWonTitle\u0022);\n\t\t\t\tmessage = TextDatabase.GetLocalizedText(\u0022MafiaWarsSandsWonMessage\u0022);\n\t\t\t\timage = \u0022Messages/MafiaWars/SandsWon\u0022;\n\t\t\t}\n\t\t\tBaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(title, null, message, image, null, saveTobacklog: false, delegate\n\t\t\t{\n\t\t\t\tGoToShift();\n\t\t\t});\n\t\t}\n\t\telse\n\t\t{\n\t\t\tContinueButton.interactable = true;\n\t\t}\n\t}",
+      "calls": [
+        {
+          "line": 95,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "title"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            },
+            {
+              "name": null,
+              "expression": "message"
+            },
+            {
+              "name": null,
+              "expression": "image"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "false"
+            },
+            {
+              "name": null,
+              "expression": "\u003Ccallback; see complete method\u003E"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "MapCardList.cs:2184",
+      "file": "MapCardList.cs",
+      "method": "Start",
+      "firstLine": 92,
+      "lastLine": 125,
+      "source": "private IEnumerator Start()\n\t{\n\t\tyield return new WaitForSeconds(1f);\n\t\tList\u003CEmployee\u003E sortedList = new List\u003CEmployee\u003E(GameManager.State.Employees.CurrentShiftCops);\n\t\tsortedList.Sort((Employee a, Employee b) =\u003E ((IComparable\u003CEmployee\u003E)b).CompareTo(a));\n\t\tforeach (Employee item in sortedList)\n\t\t{\n\t\t\tResourceCard newCard = UnityEngine.Object.Instantiate(EmployeeCardTemplate.gameObject).GetComponent\u003CResourceCard\u003E();\n\t\t\tnewCard.GetComponent\u003CEmployeeCard\u003E().Initialize(item);\n\t\t\tnewCard.transform.SetParent(List);\n\t\t\tnewCard.transform.localScale = Vector3.one;\n\t\t\tnewCard.Enter();\n\t\t\tUpdateCardSizes();\n\t\t\tyield return new WaitForSeconds(0.3f);\n\t\t}\n\t\tyield return new WaitForSeconds(0.3f);\n\t\tAddSwatCard();\n\t\tUpdateCardSizes();\n\t\tyield return new WaitForSeconds(0.3f);\n\t\tif (GameManager.State.Day == GameParametersDatabase.Instance.PaddyWagonGiveawayDay \u0026\u0026 !GameManager.State.PaddyWagon.IsActivated)\n\t\t{\n\t\t\tstring title = TextDatabase.GetLocalizedText(\u0022PaddyWagonMessageTitle\u0022);\n\t\t\tstring text = TextDatabase.GetLocalizedText(\u0022PaddyWagonMessageText\u0022);\n\t\t\tstring image = \u0022Messages/PaddyWagon\u0022;\n\t\t\tBaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(title, null, text, image, null, saveTobacklog: true, delegate\n\t\t\t{\n\t\t\t\tGameManager.State.PaddyWagon.IsActivated = true;\n\t\t\t\tAddPaddyWagonCard();\n\t\t\t\tUpdateCardSizes();\n\t\t\t});\n\t\t}\n\t\tAddPaddyWagonCard();\n\t\tUpdateCardSizes();\n\t}",
+      "calls": [
+        {
+          "line": 116,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "title"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            },
+            {
+              "name": null,
+              "expression": "text"
+            },
+            {
+              "name": null,
+              "expression": "image"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "true"
+            },
+            {
+              "name": null,
+              "expression": "\u003Ccallback; see complete method\u003E"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "Riot.cs:3686",
+      "file": "Riot.cs",
+      "method": "ShowDissapointmentMessage",
+      "firstLine": 137,
+      "lastLine": 140,
+      "source": "private void ShowDissapointmentMessage()\n\t{\n\t\tBaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(SpecialEvent.Title, TextDatabase.GetLocalizedText(\u0022SpecialEventDisobeyFrom\u0022), TextDatabase.GetLocalizedText(\u0022SpecialEventDisobeyMessage\u0022), \u0022Messages/SpecialEvents/MayorDisappointed\u0022, \u0022Sounds/Phone Ring\u0022, saveTobacklog: false, null);\n\t}",
+      "calls": [
+        {
+          "line": 139,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "SpecialEvent.Title"
+            },
+            {
+              "name": null,
+              "expression": "TextDatabase.GetLocalizedText(\u0022SpecialEventDisobeyFrom\u0022)"
+            },
+            {
+              "name": null,
+              "expression": "TextDatabase.GetLocalizedText(\u0022SpecialEventDisobeyMessage\u0022)"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Messages/SpecialEvents/MayorDisappointed\u0022"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Sounds/Phone Ring\u0022"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "false"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "Riot.cs:4026",
+      "file": "Riot.cs",
+      "method": "ShowHearingMessage",
+      "firstLine": 142,
+      "lastLine": 152,
+      "source": "private void ShowHearingMessage()\n\t{\n\t\tstring localizedText = TextDatabase.GetLocalizedText(data.Id \u002B \u0022_HEARING\u0022);\n\t\tlocalizedText = localizedText \u002B \u0022\\n\\n\u003Cb\u003E\u0022 \u002B string.Format(TextDatabase.GetLocalizedText(\u0022SpecialEventHearingDate\u0022), GameUtilities.DateToStringShort(SpecialEvent.HearingDate)) \u002B \u0022\u003C/b\u003E\u0022;\n\t\tstring localizedText2 = TextDatabase.GetLocalizedText(\u0022ProsecutorOffice\u0022);\n\t\tint backlogMessageId = BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(SpecialEvent.Title, localizedText2, localizedText, \u0022Messages/SpecialEvents/HearingMessage\u0022, \u0022Sounds/Court Order\u0022, saveTobacklog: true, delegate\n\t\t{\n\t\t\tGameManager.State.SpecialEvents.ScheduleHearing();\n\t\t});\n\t\tSpecialEvent.SetBacklogMessageId(backlogMessageId);\n\t}",
+      "calls": [
+        {
+          "line": 147,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "SpecialEvent.Title"
+            },
+            {
+              "name": null,
+              "expression": "localizedText2"
+            },
+            {
+              "name": null,
+              "expression": "localizedText"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Messages/SpecialEvents/HearingMessage\u0022"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Sounds/Court Order\u0022"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "true"
+            },
+            {
+              "name": null,
+              "expression": "\u003Ccallback; see complete method\u003E"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "SandboxGame.cs:3786",
+      "file": "SandboxGame.cs",
+      "method": "StartTheDay",
+      "firstLine": 129,
+      "lastLine": 150,
+      "source": "public void StartTheDay()\n\t{\n\t\tif (GameManager.State.Employees.NumCops \u003E GameManager.State.Employees.CopSlots)\n\t\t{\n\t\t\tint diff = GameManager.State.Employees.NumCops - GameManager.State.Employees.CopSlots;\n\t\t\tDayManager.Instance.ScheduleAction(0f, delegate\n\t\t\t{\n\t\t\t\tBaseWindowSingleton\u003CEmployeeSlotPenaltyWindow\u003E.Instance.Show(diff, delegate\n\t\t\t\t{\n\t\t\t\t\tGameManager.State.Employees.CopSlots \u002B= diff;\n\t\t\t\t});\n\t\t\t});\n\t\t}\n\t\tif (GameManager.State.Day % GameParametersDatabase.Instance.SandboxJPIncreaseDays == 0)\n\t\t{\n\t\t\tDayManager.Instance.ScheduleAction(0f, delegate\n\t\t\t{\n\t\t\t\tBaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(TextDatabase.GetLocalizedText(\u0022SandboxDifficultyTitle\u0022), null, TextDatabase.GetLocalizedText(\u0022SandboxDifficultyMessage\u0022), \u0022Messages/SandboxIncreasedDifficulty\u0022, null, saveTobacklog: false, null);\n\t\t\t});\n\t\t}\n\t\tCheckForShootingRange();\n\t}",
+      "calls": [
+        {
+          "line": 146,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "TextDatabase.GetLocalizedText(\u0022SandboxDifficultyTitle\u0022)"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            },
+            {
+              "name": null,
+              "expression": "TextDatabase.GetLocalizedText(\u0022SandboxDifficultyMessage\u0022)"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Messages/SandboxIncreasedDifficulty\u0022"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "false"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "SerialKillerEvent.cs:3995",
+      "file": "SerialKillerEvent.cs",
+      "method": "SelectARatCop",
+      "firstLine": 189,
+      "lastLine": 203,
+      "source": "public void SelectARatCop()\n\t{\n\t\tratCop = GameManager.State.Employees.CurrentShiftCops.FindAll((Employee e) =\u003E !e.IsDead \u0026\u0026 !e.IsFired).GetRandomItem();\n\t\tif (ratCop != null)\n\t\t{\n\t\t\tRatCop = ratCop.Id;\n\t\t\tstring title = TextDatabase.GetLocalizedText(\u0022SerialKillerDeputyMessageTitle\u0022);\n\t\t\tstring from = TextDatabase.GetLocalizedText(\u0022Deputy\u0022);\n\t\t\tMessageList.Instance.ScheduleNewMessage(title, from, delegate\n\t\t\t{\n\t\t\t\tstring message = string.Format(TextDatabase.GetLocalizedText(\u0022SerialKillerDeputyMessageText\u0022), ratCop.Surname);\n\t\t\t\tBaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(title, from, message, \u0022SerialKiller/DeputyMessage\u0022, \u0022Sounds/Phone Ring\u0022, saveTobacklog: true, null);\n\t\t\t}, null, GameManager.State.HoursPassed \u002B 3f);\n\t\t}\n\t}",
+      "calls": [
+        {
+          "line": 200,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "title"
+            },
+            {
+              "name": null,
+              "expression": "from"
+            },
+            {
+              "name": null,
+              "expression": "message"
+            },
+            {
+              "name": null,
+              "expression": "\u0022SerialKiller/DeputyMessage\u0022"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Sounds/Phone Ring\u0022"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "true"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "SerialKillerEvent.cs:5786",
+      "file": "SerialKillerEvent.cs",
+      "method": "ForceCollaborationIfRatIsAlive",
+      "firstLine": 245,
+      "lastLine": 266,
+      "source": "private void ForceCollaborationIfRatIsAlive()\n\t{\n\t\tif (shownRatMessage)\n\t\t{\n\t\t\treturn;\n\t\t}\n\t\tshownRatMessage = true;\n\t\tif (EventDayIndex != 3 || IsCollaboaratingWithFeds || ratCop == null || ratCop.IsDead)\n\t\t{\n\t\t\treturn;\n\t\t}\n\t\tstring from = TextDatabase.GetLocalizedText(\u0022CityHall\u0022);\n\t\tstring title = TextDatabase.GetLocalizedText(\u0022SerialKillerCHRatTitle\u0022);\n\t\tMessageList.Instance.AddNewMessage(title, from, delegate\n\t\t{\n\t\t\tstring localizedText = TextDatabase.GetLocalizedText(\u0022SerialKillerCHRatMessage\u0022);\n\t\t\tBaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(title, from, localizedText, \u0022Messages/SpecialEvents/MayorDisappointed\u0022, \u0022Sounds/Phone Ring\u0022, saveTobacklog: true, delegate\n\t\t\t{\n\t\t\t\tIsCollaboaratingWithFeds = true;\n\t\t\t});\n\t\t});\n\t}",
+      "calls": [
+        {
+          "line": 261,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "title"
+            },
+            {
+              "name": null,
+              "expression": "from"
+            },
+            {
+              "name": null,
+              "expression": "localizedText"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Messages/SpecialEvents/MayorDisappointed\u0022"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Sounds/Phone Ring\u0022"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "true"
+            },
+            {
+              "name": null,
+              "expression": "\u003Ccallback; see complete method\u003E"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "SerialKillerEvent.cs:8524",
+      "file": "SerialKillerEvent.cs",
+      "method": "GiveBonus",
+      "firstLine": 349,
+      "lastLine": 360,
+      "source": "private void GiveBonus(float multiplier)\n\t{\n\t\tstring sender = TextDatabase.GetLocalizedText(\u0022CityHall\u0022);\n\t\tstring title = TextDatabase.GetLocalizedText(\u0022SerialKillerSuccessTitle\u0022);\n\t\tstring messsage = TextDatabase.GetLocalizedText(\u0022SerialKillerSuccessMessage\u0022);\n\t\tint money = Mathf.RoundToInt((float)GameParametersDatabase.Instance.SerialKillerSuccessBonus * multiplier);\n\t\tGameManager.State.Jack.Money \u002B= money;\n\t\tDayManager.Instance.DoActionWhenStartingDay(delegate(Action callback)\n\t\t{\n\t\t\tBaseWindowSingleton\u003CMoneyRecievedWindow\u003E.Instance.Show(title, sender, messsage, \u0022Messages/LegalMoney\u0022, money, \u0022Sounds/Salary\u0022, callback);\n\t\t});\n\t}",
+      "calls": [
+        {
+          "line": 358,
+          "receiver": "BaseWindowSingleton\u003CMoneyRecievedWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "title"
+            },
+            {
+              "name": null,
+              "expression": "sender"
+            },
+            {
+              "name": null,
+              "expression": "messsage"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Messages/LegalMoney\u0022"
+            },
+            {
+              "name": null,
+              "expression": "money"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Sounds/Salary\u0022"
+            },
+            {
+              "name": null,
+              "expression": "callback"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "SerialKillerEvent.cs:9165",
+      "file": "SerialKillerEvent.cs",
+      "method": "GiveFines",
+      "firstLine": 362,
+      "lastLine": 384,
+      "source": "private void GiveFines(float multiplier)\n\t{\n\t\tstring sender = TextDatabase.GetLocalizedText(\u0022CityHall\u0022);\n\t\tint salaryPenalty = Mathf.RoundToInt((float)GameParametersDatabase.Instance.SerialKillerSalaryPenaltyPercent * multiplier);\n\t\tint moneyPenalty = Mathf.RoundToInt((float)GameParametersDatabase.Instance.SerialKillerFailMoneyPenalty * multiplier);\n\t\tstring title = TextDatabase.GetLocalizedText(\u0022SerialKillerFailureTitle\u0022);\n\t\tstring messsage = string.Format(TextDatabase.GetLocalizedText(\u0022SerialKillerFailureMessage\u0022), Mathf.Abs(salaryPenalty));\n\t\tList\u003CEmployee\u003E list = GameManager.State.Employees.ReduceStaff();\n\t\tList\u003Cstring\u003E ids = new List\u003Cstring\u003E();\n\t\tforeach (Employee item in list)\n\t\t{\n\t\t\tids.Add(item.Id);\n\t\t}\n\t\tDayManager.Instance.DoActionWhenStartingDay(delegate(Action callback)\n\t\t{\n\t\t\tBaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(title, sender, messsage, ids, \u0022Messages/SpecialEvents/MayorDisappointed\u0022, \u0022Sounds/Phone Ring\u0022, saveTobacklog: true, delegate\n\t\t\t{\n\t\t\t\tGameManager.State.Jack.Salary \u002B= Mathf.RoundToInt((float)salaryPenalty / 100f * (float)GameManager.State.Jack.Salary);\n\t\t\t\tGameManager.State.Jack.Money \u002B= moneyPenalty;\n\t\t\t\tcallback();\n\t\t\t});\n\t\t});\n\t}",
+      "calls": [
+        {
+          "line": 377,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "title"
+            },
+            {
+              "name": null,
+              "expression": "sender"
+            },
+            {
+              "name": null,
+              "expression": "messsage"
+            },
+            {
+              "name": null,
+              "expression": "ids"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Messages/SpecialEvents/MayorDisappointed\u0022"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Sounds/Phone Ring\u0022"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "true"
+            },
+            {
+              "name": null,
+              "expression": "\u003Ccallback; see complete method\u003E"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "SerialKillerInvestigationScreen.cs:2729",
+      "file": "SerialKillerInvestigationScreen.cs",
+      "method": "UpdateSolution",
+      "firstLine": 139,
+      "lastLine": 165,
+      "source": "private void UpdateSolution()\n\t{\n\t\tSerialKillerEvent serialKiller = GameManager.State.SerialKiller;\n\t\tfor (int i = 0; i \u003C CrimeSequenceList.childCount; i\u002B\u002B)\n\t\t{\n\t\t\tSerialKillerFrameSlot component = CrimeSequenceList.GetChild(i).GetComponent\u003CSerialKillerFrameSlot\u003E();\n\t\t\tif (component.Frame == null)\n\t\t\t{\n\t\t\t\treturn;\n\t\t\t}\n\t\t\tSerialKillerMurder murder = component.Frame.Murder;\n\t\t\tif (murder.SelectedFrameIndex != murder.RightFrameIndex || murder.FrameOrderInSequence != i \u002B 1)\n\t\t\t{\n\t\t\t\treturn;\n\t\t\t}\n\t\t}\n\t\tserialKiller.SuspectFound = true;\n\t\tSolvedWindow.Show(delegate\n\t\t{\n\t\t\tClose();\n\t\t\tBaseWindowSingleton\u003CInvestigationsWindow\u003E.Instance.Close();\n\t\t\tstring localizedText = TextDatabase.GetLocalizedText(\u0022SerialKillerSolvedTitle\u0022);\n\t\t\tstring localizedText2 = TextDatabase.GetLocalizedText(\u0022SerialKillerSolvedMessage\u0022);\n\t\t\tstring localizedText3 = TextDatabase.GetLocalizedText(\u0022Deputy\u0022);\n\t\t\tBaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(localizedText, localizedText3, localizedText2, \u0022SerialKiller/DeputyMessage\u0022, null, saveTobacklog: false, null);\n\t\t});\n\t}",
+      "calls": [
+        {
+          "line": 163,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "localizedText"
+            },
+            {
+              "name": null,
+              "expression": "localizedText3"
+            },
+            {
+              "name": null,
+              "expression": "localizedText2"
+            },
+            {
+              "name": null,
+              "expression": "\u0022SerialKiller/DeputyMessage\u0022"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "false"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "SideQuest.cs:4746",
+      "file": "SideQuest.cs",
+      "method": "OnOfficersArrived",
+      "firstLine": 196,
+      "lastLine": 339,
+      "source": "protected override void OnOfficersArrived()\n\t{\n\t\tint num = data.NumLeave;\n\t\tList\u003CEmployee\u003E sortedEmployeeList = GetSortedEmployeeList(onlyFromThisShift: true);\n\t\twhile (sortedEmployeeList.Count \u003E 0 \u0026\u0026 num \u003E 0)\n\t\t{\n\t\t\tEmployee employee = sortedEmployeeList[UnityEngine.Random.Range(0, sortedEmployeeList.Count)];\n\t\t\tsortedEmployeeList.Remove(employee);\n\t\t\tLeavingEmployees.Add(employee);\n\t\t\treportCops.Add(employee);\n\t\t\tGameManager.State.Employees.LeaveForce(employee);\n\t\t\tnum--;\n\t\t}\n\t\tfor (int i = 0; i \u003C sortedEmployeeList.Count; i\u002B\u002B)\n\t\t{\n\t\t\tEmployee employee2 = sortedEmployeeList[i];\n\t\t\tif (data.Drunk \u0026\u0026 !employee2.IsDrunk)\n\t\t\t{\n\t\t\t\tAddDrunk(employee2);\n\t\t\t}\n\t\t\tif (data.Energy != 0)\n\t\t\t{\n\t\t\t\tAddEnergy(employee2, data.Energy);\n\t\t\t}\n\t\t\tif (data.Professionalism != 0)\n\t\t\t{\n\t\t\t\tAddProfessionalism(employee2, data.Professionalism);\n\t\t\t}\n\t\t}\n\t\tif (data.Id == \u0022SIDE0015\u0022)\n\t\t{\n\t\t\tEmployee randomItem = sortedEmployeeList.GetRandomItem();\n\t\t\trandomItem.Alcoholism *= 2f;\n\t\t\trandomItem.Stay();\n\t\t\treportCops.Add(randomItem);\n\t\t}\n\t\tif (data.Id == \u0022SIDE0017\u0022)\n\t\t{\n\t\t\tEmployee randomItem2 = sortedEmployeeList.GetRandomItem();\n\t\t\trandomItem2.Kill();\n\t\t\treportCops.Add(randomItem2);\n\t\t\tDeadEmployees.Add(randomItem2);\n\t\t\tforeach (Employee item in sortedEmployeeList)\n\t\t\t{\n\t\t\t\tif (item != randomItem2)\n\t\t\t\t{\n\t\t\t\t\tint pChange = -(Mathf.RoundToInt((float)item.Professionalism * 0.666f) / 5) * 5;\n\t\t\t\t\tAddProfessionalism(item, pChange);\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t\tif (data.Id == \u0022SIDE0020\u0022)\n\t\t{\n\t\t\tEmployee randomItem3 = sortedEmployeeList.GetRandomItem();\n\t\t\trandomItem3.Kill();\n\t\t\treportCops.Add(randomItem3);\n\t\t\tDeadEmployees.Add(randomItem3);\n\t\t\tforeach (Employee item2 in sortedEmployeeList)\n\t\t\t{\n\t\t\t\tif (item2 != randomItem3)\n\t\t\t\t{\n\t\t\t\t\titem2.Stay();\n\t\t\t\t\tNoComebackEmployees.Add(item2);\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t\tif (data.Id == \u0022SIDE0022\u0022)\n\t\t{\n\t\t\tList\u003CEmployee\u003E randomItems = sortedEmployeeList.GetRandomItems(2);\n\t\t\tGameManager.State.CityHall.AddSideQuest22Mission(randomItems);\n\t\t}\n\t\tif (data.Id == \u0022SIDE0023\u0022)\n\t\t{\n\t\t\tList\u003CEmployee\u003E list = sortedEmployeeList.FindAll((Employee c) =\u003E c.Gender == GenderTypes.Female);\n\t\t\tif (list.Count \u003E 0)\n\t\t\t{\n\t\t\t\tlist.Sort((Employee c1, Employee c2) =\u003E c2.Professionalism - c1.Professionalism);\n\t\t\t\tEmployee quittinCop = list[0];\n\t\t\t\tresultAction = delegate\n\t\t\t\t{\n\t\t\t\t\tGameManager.State.Employees.LeaveForce(quittinCop);\n\t\t\t\t\tstring localizedText = TextDatabase.GetLocalizedText(base.Id \u002B \u0022_SPECIAL\u0022);\n\t\t\t\t\tstring[] ids = new string[1] { quittinCop.Id };\n\t\t\t\t\tBaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(Title, quittinCop.FullName, localizedText, ids, \u0022Messages/SideQuest23Quit\u0022, string.Empty, saveTobacklog: false, null);\n\t\t\t\t};\n\t\t\t}\n\t\t}\n\t\tif (data.Id == \u0022SIDE0028\u0022)\n\t\t{\n\t\t\tGameManager.State.CityHall.OnSideQuest28Done();\n\t\t}\n\t\tif (data.Id == \u0022SIDE0029\u0022)\n\t\t{\n\t\t\tList\u003CEmployee\u003E list2 = sortedEmployeeList.FindAll((Employee c) =\u003E c.Race == RaceGroups.Asian);\n\t\t\tif (list2.Count \u003E 0)\n\t\t\t{\n\t\t\t\tforeach (Employee item3 in list2)\n\t\t\t\t{\n\t\t\t\t\tAddProfessionalism(item3, 600);\n\t\t\t\t\tAddEnergy(item3, -item3.Energy);\n\t\t\t\t\treportCops.Add(item3);\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t\tif (data.Id == \u0022SIDE0030\u0022)\n\t\t{\n\t\t\tList\u003CEmployee\u003E list3 = ListRandomizer.Randomize(sortedEmployeeList);\n\t\t\tfor (int num2 = 0; num2 \u003C 4; num2\u002B\u002B)\n\t\t\t{\n\t\t\t\tEmployee employee3 = list3[num2];\n\t\t\t\tif (num2 \u003C 2)\n\t\t\t\t{\n\t\t\t\t\tPromoteCop(employee3);\n\t\t\t\t\tcontinue;\n\t\t\t\t}\n\t\t\t\tSendToAcademy(employee3);\n\t\t\t\treportCops.Add(employee3);\n\t\t\t}\n\t\t}\n\t\tGameManager.State.Jack.Earn(Money);\n\t\tif (!CheckForSweetWar())\n\t\t{\n\t\t\tMessageList.Instance.AddNewMessage(Name, TextDatabase.GetLocalizedText(\u0022SideQuestReportMessage\u0022), delegate\n\t\t\t{\n\t\t\t\tBaseWindowSingleton\u003CSideQuestReportWindow\u003E.Instance.Show(this);\n\t\t\t});\n\t\t}\n\t\tforeach (Employee leavingEmployee in LeavingEmployees)\n\t\t{\n\t\t\tleavingEmployee.Stay();\n\t\t}\n\t\tif (data.DontComeBack)\n\t\t{\n\t\t\tforeach (Employee item4 in sortedEmployeeList)\n\t\t\t{\n\t\t\t\titem4.Stay();\n\t\t\t\tif (!Changes.ContainsKey(item4.Id) \u0026\u0026 !LeavingEmployees.Contains(item4))\n\t\t\t\t{\n\t\t\t\t\tNoComebackEmployees.Add(item4);\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t\tFinishCall(successfullyArrived: true, goBackInstantly: false);\n\t}",
+      "calls": [
+        {
+          "line": 279,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "Title"
+            },
+            {
+              "name": null,
+              "expression": "quittinCop.FullName"
+            },
+            {
+              "name": null,
+              "expression": "localizedText"
+            },
+            {
+              "name": null,
+              "expression": "ids"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Messages/SideQuest23Quit\u0022"
+            },
+            {
+              "name": null,
+              "expression": "string.Empty"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "false"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "SideQuest.cs:9960",
+      "file": "SideQuest.cs",
+      "method": "CheckForSweetWar",
+      "firstLine": 390,
+      "lastLine": 415,
+      "source": "private bool CheckForSweetWar()\n\t{\n\t\tif (base.Id != GameParametersDatabase.Instance.SweetWarQuestId)\n\t\t{\n\t\t\treturn false;\n\t\t}\n\t\tGameManager.State.Atticus.Defeat();\n\t\tClickableBuildingSingleton\u003CAtticusCorpBuildingOnTheMap\u003E.Instance.Disable();\n\t\tstring title = TextDatabase.GetLocalizedText(\u0022SweetWarLadyMessageTitle\u0022);\n\t\tstring from = Name;\n\t\tMessageList.Instance.AddNewMessage(from, title, delegate\n\t\t{\n\t\t\tstring localizedText = TextDatabase.GetLocalizedText(\u0022SweetWarLadyMessageText\u0022);\n\t\t\tBaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(title, from, localizedText, \u0022Messages/SweetWar/CopsDefeatAtticus\u0022, null, saveTobacklog: true, null);\n\t\t});\n\t\tstring title2 = TextDatabase.GetLocalizedText(\u0022SweetWarAtticusDefeatMessageTitle\u0022);\n\t\tstring from2 = TextDatabase.GetLocalizedText(\u0022AtticusBoss\u0022);\n\t\tstring message = TextDatabase.GetLocalizedText(\u0022SweetWarAtticusDefeatMessageText\u0022);\n\t\tMessageList.Instance.ScheduleNewMessage(from2, title2, delegate\n\t\t{\n\t\t\tBaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(title2, from2, message, \u0022Messages/SweetWar/AtticusDefeated\u0022, null, saveTobacklog: true, null);\n\t\t}, delegate\n\t\t{\n\t\t}, GameManager.State.HoursPassed \u002B 0.5f);\n\t\treturn true;\n\t}",
+      "calls": [
+        {
+          "line": 403,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "title"
+            },
+            {
+              "name": null,
+              "expression": "from"
+            },
+            {
+              "name": null,
+              "expression": "localizedText"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Messages/SweetWar/CopsDefeatAtticus\u0022"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "true"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            }
+          ]
+        },
+        {
+          "line": 410,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "title2"
+            },
+            {
+              "name": null,
+              "expression": "from2"
+            },
+            {
+              "name": null,
+              "expression": "message"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Messages/SweetWar/AtticusDefeated\u0022"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "true"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "SideQuestReportWindow.cs:2470",
+      "file": "SideQuestReportWindow.cs",
+      "method": "OnClose",
+      "firstLine": 106,
+      "lastLine": 123,
+      "source": "protected override void OnClose()\n\t{\n\t\tbase.OnClose();\n\t\tClearAll();\n\t\tif (sideQuest.Money \u003E 0)\n\t\t{\n\t\t\tBaseWindowSingleton\u003CMoneyRecievedWindow\u003E.Instance.Show(TextDatabase.GetLocalizedText(\u0022SideQuestMoneyTitle\u0022), sideQuest.Name, sideQuest.MoneyMessage, \u0022Messages/IllegalMoney\u0022, sideQuest.Money, \u0022Sounds/Illegal Money\u0022, sideQuest.ResultsShown);\n\t\t}\n\t\telse\n\t\t{\n\t\t\tsideQuest.ResultsShown();\n\t\t}\n\t\tif (sideQuest.Id == GameParametersDatabase.Instance.PaddyWagonSideQuest)\n\t\t{\n\t\t\tGameManager.State.PaddyWagon.IsActivated = true;\n\t\t\tMapCardList.Instance.AddPaddyWagonCard();\n\t\t}\n\t}",
+      "calls": [
+        {
+          "line": 112,
+          "receiver": "BaseWindowSingleton\u003CMoneyRecievedWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "TextDatabase.GetLocalizedText(\u0022SideQuestMoneyTitle\u0022)"
+            },
+            {
+              "name": null,
+              "expression": "sideQuest.Name"
+            },
+            {
+              "name": null,
+              "expression": "sideQuest.MoneyMessage"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Messages/IllegalMoney\u0022"
+            },
+            {
+              "name": null,
+              "expression": "sideQuest.Money"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Sounds/Illegal Money\u0022"
+            },
+            {
+              "name": null,
+              "expression": "sideQuest.ResultsShown"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "Snitch.cs:1905",
+      "file": "Snitch.cs",
+      "method": "DoPayDay",
+      "firstLine": 71,
+      "lastLine": 95,
+      "source": "private void DoPayDay()\n\t{\n\t\tif (CanHireNewSnitch || !IsPayDay)\n\t\t{\n\t\t\treturn;\n\t\t}\n\t\tif (GameManager.State.Jack.Money \u003E= GameParametersDatabase.Instance.SnitchSalary)\n\t\t{\n\t\t\tGameManager.State.Jack.Spend(GameParametersDatabase.Instance.SnitchSalary);\n\t\t\tMessageList.Instance.AddNewMessage(TextDatabase.GetLocalizedText(\u0022SnitchPayDayMessageShort\u0022), TextDatabase.GetLocalizedText(\u0022SnitchMessageFrom\u0022), delegate\n\t\t\t{\n\t\t\t\tstring message = string.Format(TextDatabase.GetLocalizedText(\u0022SnitchPayDayMessage\u0022), TextFormatter.Money(GameParametersDatabase.Instance.SnitchSalary));\n\t\t\t\tBaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(TextDatabase.GetLocalizedText(\u0022SnitchMessageTitle\u0022), TextDatabase.GetLocalizedText(\u0022SnitchMessageFrom\u0022), message, \u0022Messages/Snitch/SnitchPayday\u0022, null, saveTobacklog: false, null);\n\t\t\t});\n\t\t}\n\t\telse\n\t\t{\n\t\t\tCurrentSnitch.IsSnitch = false;\n\t\t\tCurrentSnitch = null;\n\t\t\tMessageList.Instance.AddNewMessage(TextDatabase.GetLocalizedText(\u0022SnitchNotPaidMessageShort\u0022), TextDatabase.GetLocalizedText(\u0022SnitchMessageFrom\u0022), delegate\n\t\t\t{\n\t\t\t\tBaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(TextDatabase.GetLocalizedText(\u0022SnitchMessageTitle\u0022), TextDatabase.GetLocalizedText(\u0022SnitchMessageFrom\u0022), TextDatabase.GetLocalizedText(\u0022SnitchNotPaidMessage\u0022), \u0022Messages/Snitch/SnitchNoMoney\u0022, null, saveTobacklog: false, null);\n\t\t\t});\n\t\t}\n\t}",
+      "calls": [
+        {
+          "line": 83,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "TextDatabase.GetLocalizedText(\u0022SnitchMessageTitle\u0022)"
+            },
+            {
+              "name": null,
+              "expression": "TextDatabase.GetLocalizedText(\u0022SnitchMessageFrom\u0022)"
+            },
+            {
+              "name": null,
+              "expression": "message"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Messages/Snitch/SnitchPayday\u0022"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "false"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            }
+          ]
+        },
+        {
+          "line": 92,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "TextDatabase.GetLocalizedText(\u0022SnitchMessageTitle\u0022)"
+            },
+            {
+              "name": null,
+              "expression": "TextDatabase.GetLocalizedText(\u0022SnitchMessageFrom\u0022)"
+            },
+            {
+              "name": null,
+              "expression": "TextDatabase.GetLocalizedText(\u0022SnitchNotPaidMessage\u0022)"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Messages/Snitch/SnitchNoMoney\u0022"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "false"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "Snitch.cs:3266",
+      "file": "Snitch.cs",
+      "method": "DoWarnings",
+      "firstLine": 97,
+      "lastLine": 111,
+      "source": "private void DoWarnings()\n\t{\n\t\tif (MessageList.Instance == null || CanHireNewSnitch || !GameManager.State.LabourUnion.HadRecentIllegalActivity)\n\t\t{\n\t\t\treturn;\n\t\t}\n\t\tif (!TLWasLow \u0026\u0026 TLIsLow)\n\t\t{\n\t\t\tMessageList.Instance.AddNewMessage(TextDatabase.GetLocalizedText(\u0022SnitchStaffWarningMessageShort\u0022), TextDatabase.GetLocalizedText(\u0022SnitchMessageFrom\u0022), delegate\n\t\t\t{\n\t\t\t\tBaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(TextDatabase.GetLocalizedText(\u0022SnitchMessageTitle\u0022), TextDatabase.GetLocalizedText(\u0022SnitchMessageFrom\u0022), TextDatabase.GetLocalizedText(\u0022SnitchStaffWarningMessage\u0022), \u0022Messages/Snitch/SnitchWarning\u0022, null, saveTobacklog: true, null);\n\t\t\t});\n\t\t}\n\t\tTLWasLow = TLIsLow;\n\t}",
+      "calls": [
+        {
+          "line": 107,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "TextDatabase.GetLocalizedText(\u0022SnitchMessageTitle\u0022)"
+            },
+            {
+              "name": null,
+              "expression": "TextDatabase.GetLocalizedText(\u0022SnitchMessageFrom\u0022)"
+            },
+            {
+              "name": null,
+              "expression": "TextDatabase.GetLocalizedText(\u0022SnitchStaffWarningMessage\u0022)"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Messages/Snitch/SnitchWarning\u0022"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "true"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "Snitch.cs:3960",
+      "file": "Snitch.cs",
+      "method": "DoPoliticalStruggleMessage",
+      "firstLine": 113,
+      "lastLine": 124,
+      "source": "private void DoPoliticalStruggleMessage()\n\t{\n\t\tif ((GameManager.State.IsSandbox \u0026\u0026 GameManager.State.Day == GameParametersDatabase.Instance.SandboxPoliticalStruggleStartDay) || (!GameManager.State.IsSandbox \u0026\u0026 GameManager.State.Day == GameParametersDatabase.Instance.PoliticalStruggleStartDay))\n\t\t{\n\t\t\tDayManager.Instance.DoActionWhenStartingDay(delegate(Action callback)\n\t\t\t{\n\t\t\t\tstring localizedText = TextDatabase.GetLocalizedText(\u0022PoliticalStruggleTitle\u0022);\n\t\t\t\tstring localizedText2 = TextDatabase.GetLocalizedText(\u0022PoliticalStruggleMessage\u0022);\n\t\t\t\tBaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(localizedText, string.Empty, localizedText2, \u0022Messages/Political Struggle\u0022, string.Empty, saveTobacklog: true, callback);\n\t\t\t});\n\t\t}\n\t}",
+      "calls": [
+        {
+          "line": 121,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "localizedText"
+            },
+            {
+              "name": null,
+              "expression": "string.Empty"
+            },
+            {
+              "name": null,
+              "expression": "localizedText2"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Messages/Political Struggle\u0022"
+            },
+            {
+              "name": null,
+              "expression": "string.Empty"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "true"
+            },
+            {
+              "name": null,
+              "expression": "callback"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "SpecialEventManager.cs:2277",
+      "file": "SpecialEventManager.cs",
+      "method": "AddEvent",
+      "firstLine": 106,
+      "lastLine": 127,
+      "source": "public void AddEvent(SpecialEventData data, int hearingDayOverride = 0)\n\t{\n\t\tTodayEvent = new SpecialEvent();\n\t\tTodayEvent.Initialize(data);\n\t\tTodayEvent.HearingDayOverride = hearingDayOverride;\n\t\tDayManager.Instance.DoActionWhenStartingDay(delegate(Action callback)\n\t\t{\n\t\t\tstring localizedText = TextDatabase.GetLocalizedText(data.Id \u002B \u0022_TITLE\u0022);\n\t\t\tstring localizedText2 = TextDatabase.GetLocalizedText(data.Id \u002B \u0022_ORDER\u0022);\n\t\t\tint backlogId = 0;\n\t\t\tbacklogId = BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(localizedText, TextDatabase.GetLocalizedText(\u0022SpecialEventOrderFrom\u0022), localizedText2, \u0022Messages/SpecialEvents/NewOrder\u0022, null, saveTobacklog: true, delegate\n\t\t\t{\n\t\t\t\triot = new Riot(data, TodayEvent, delegate(bool done)\n\t\t\t\t{\n\t\t\t\t\tGameManager.State.Backlog.SetMessageProgress(backlogId, (!done) ? BacklogItemProgress.Fail : BacklogItemProgress.Success);\n\t\t\t\t});\n\t\t\t\tMap.AddNewRiotPin(riot);\n\t\t\t\tcallback();\n\t\t\t});\n\t\t\tGameManager.State.Backlog.SetMessageProgress(backlogId, BacklogItemProgress.InProgress);\n\t\t});\n\t}",
+      "calls": [
+        {
+          "line": 116,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "localizedText"
+            },
+            {
+              "name": null,
+              "expression": "TextDatabase.GetLocalizedText(\u0022SpecialEventOrderFrom\u0022)"
+            },
+            {
+              "name": null,
+              "expression": "localizedText2"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Messages/SpecialEvents/NewOrder\u0022"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "true"
+            },
+            {
+              "name": null,
+              "expression": "\u003Ccallback; see complete method\u003E"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "SpecialEventManager.cs:3314",
+      "file": "SpecialEventManager.cs",
+      "method": "ShowWarning",
+      "firstLine": 129,
+      "lastLine": 141,
+      "source": "private void ShowWarning(SpecialEvent hearing)\n\t{\n\t\tif (hearing.DaysToHearing \u003C= 3)\n\t\t{\n\t\t\tstring from = TextDatabase.GetLocalizedText(\u0022ProsecutorOffice\u0022);\n\t\t\tMessageList.Instance.AddNewMessage(hearing.Title, from, delegate\n\t\t\t{\n\t\t\t\tstring localizedText = TextDatabase.GetLocalizedText(\u0022SpecialEventHearingReminderMessage\u0022);\n\t\t\t\tlocalizedText = localizedText \u002B \u0022\\n\\n\u003Cb\u003E\u0022 \u002B string.Format(TextDatabase.GetLocalizedText(\u0022SpecialEventHearingReminderDate\u0022), GameUtilities.DateToStringShort(hearing.HearingDate), hearing.DaysToHearing) \u002B \u0022\u003C/b\u003E\u0022;\n\t\t\t\tBaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show(hearing.Title, from, localizedText, \u0022Messages/SpecialEvents/HearingReminder\u0022, \u0022Sounds/Court Order\u0022, saveTobacklog: false, null);\n\t\t\t});\n\t\t}\n\t}",
+      "calls": [
+        {
+          "line": 138,
+          "receiver": "BaseWindowSingleton\u003CGenericMessageWindow\u003E.Instance.Show",
+          "arguments": [
+            {
+              "name": null,
+              "expression": "hearing.Title"
+            },
+            {
+              "name": null,
+              "expression": "from"
+            },
+            {
+              "name": null,
+              "expression": "localizedText"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Messages/SpecialEvents/HearingReminder\u0022"
+            },
+            {
+              "name": null,
+              "expression": "\u0022Sounds/Court Order\u0022"
+            },
+            {
+              "name": "saveTobacklog",
+              "expression": "false"
+            },
+            {
+              "name": null,
+              "expression": "null"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "otherMentions": [
+    {
+      "file": "GenericMessageWindow.cs",
+      "line": 8,
+      "text": "BaseWindowSingleton\u003CGenericMessageWindow\u003E",
+      "kind": "SimpleBaseType"
+    },
+    {
+      "file": "GenericMessageWithPortraitWindow.cs",
+      "line": 6,
+      "text": "BaseWindowSingleton\u003CGenericMessageWithPortraitWindow\u003E",
+      "kind": "SimpleBaseType"
+    },
+    {
+      "file": "MoneyRecievedWindow.cs",
+      "line": 7,
+      "text": "BaseWindowSingleton\u003CMoneyRecievedWindow\u003E",
+      "kind": "SimpleBaseType"
+    }
+  ],
+  "errors": [],
+  "limitations": "Complete methods are preserved for manual dataflow review. Unclassified mentions require inspection. This is not a C# semantic model or runtime execution; arbitrary reflection is not proven absent."
+}

@@ -1,0 +1,1064 @@
+{
+  "target": "GangInterrogationAnswerItem::Show",
+  "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "matches": [
+    {
+      "type": "GangInterrogationScreen/\u003CShowQuestions\u003Ec__Iterator4A",
+      "method": "System.Boolean GangInterrogationScreen/\u003CShowQuestions\u003Ec__Iterator4A::MoveNext()",
+      "hits": [
+        100
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldfld",
+          "operand": "System.Int32 GangInterrogationScreen/\u003CShowQuestions\u003Ec__Iterator4A::$PC"
+        },
+        {
+          "offset": 6,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 7,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 8,
+          "op": "ldc.i4.m1",
+          "operand": null
+        },
+        {
+          "offset": 9,
+          "op": "stfld",
+          "operand": "System.Int32 GangInterrogationScreen/\u003CShowQuestions\u003Ec__Iterator4A::$PC"
+        },
+        {
+          "offset": 14,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 15,
+          "op": "stloc.1",
+          "operand": null
+        },
+        {
+          "offset": 16,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 17,
+          "op": "switch",
+          "operand": "IL_002f,IL_0091,IL_00a5,IL_0151,IL_0174"
+        },
+        {
+          "offset": 42,
+          "op": "br",
+          "operand": "IL_019b: ldc.i4.0"
+        },
+        {
+          "offset": 47,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 48,
+          "op": "ldfld",
+          "operand": "GangInterrogationScreen GangInterrogationScreen/\u003CShowQuestions\u003Ec__Iterator4A::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 53,
+          "op": "ldfld",
+          "operand": "System.Boolean GangInterrogationScreen::firstQuestion"
+        },
+        {
+          "offset": 58,
+          "op": "brfalse",
+          "operand": "IL_0075: ldarg.0"
+        },
+        {
+          "offset": 63,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 64,
+          "op": "ldfld",
+          "operand": "GangInterrogationScreen GangInterrogationScreen/\u003CShowQuestions\u003Ec__Iterator4A::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 69,
+          "op": "ldfld",
+          "operand": "GangInterrogationAnswerItem GangInterrogationScreen::Answer"
+        },
+        {
+          "offset": 74,
+          "op": "ldstr",
+          "operand": "\u003Cb\u003E{0}...\u003C/b\u003E"
+        },
+        {
+          "offset": 79,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 80,
+          "op": "ldfld",
+          "operand": "GangInterrogationScreen GangInterrogationScreen/\u003CShowQuestions\u003Ec__Iterator4A::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 85,
+          "op": "ldfld",
+          "operand": "GangInterrogation GangInterrogationScreen::interrogation"
+        },
+        {
+          "offset": 90,
+          "op": "callvirt",
+          "operand": "System.String GangInterrogation::get_Name()"
+        },
+        {
+          "offset": 95,
+          "op": "call",
+          "operand": "System.String System.String::Format(System.String,System.Object)"
+        },
+        {
+          "offset": 100,
+          "op": "callvirt",
+          "operand": "System.Void GangInterrogationAnswerItem::Show(System.String)"
+        },
+        {
+          "offset": 105,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 106,
+          "op": "ldfld",
+          "operand": "GangInterrogationScreen GangInterrogationScreen/\u003CShowQuestions\u003Ec__Iterator4A::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 111,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 112,
+          "op": "stfld",
+          "operand": "System.Boolean GangInterrogationScreen::firstQuestion"
+        },
+        {
+          "offset": 117,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 118,
+          "op": "ldc.r4",
+          "operand": "0,5"
+        },
+        {
+          "offset": 123,
+          "op": "newobj",
+          "operand": "System.Void UnityEngine.WaitForSeconds::.ctor(System.Single)"
+        },
+        {
+          "offset": 128,
+          "op": "stfld",
+          "operand": "System.Object GangInterrogationScreen/\u003CShowQuestions\u003Ec__Iterator4A::$current"
+        },
+        {
+          "offset": 133,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 134,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 135,
+          "op": "stfld",
+          "operand": "System.Int32 GangInterrogationScreen/\u003CShowQuestions\u003Ec__Iterator4A::$PC"
+        },
+        {
+          "offset": 140,
+          "op": "br",
+          "operand": "IL_019d: ldc.i4.1"
+        },
+        {
+          "offset": 145,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 146,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 147,
+          "op": "ldfld",
+          "operand": "GangInterrogationQuestionPack GangInterrogationScreen/\u003CShowQuestions\u003Ec__Iterator4A::pack"
+        },
+        {
+          "offset": 152,
+          "op": "callvirt",
+          "operand": "System.Collections.Generic.List\u00601/Enumerator\u003C!0\u003E System.Collections.Generic.List\u00601\u003CGangInterrogationQuestion\u003E::GetEnumerator()"
+        },
+        {
+          "offset": 157,
+          "op": "stfld",
+          "operand": "System.Collections.Generic.List\u00601/Enumerator\u003CGangInterrogationQuestion\u003E GangInterrogationScreen/\u003CShowQuestions\u003Ec__Iterator4A::\u003C$s_461\u003E__0"
+        },
+        {
+          "offset": 162,
+          "op": "ldc.i4.s",
+          "operand": "-3"
+        },
+        {
+          "offset": 164,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 165,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 166,
+          "op": "ldc.i4.2",
+          "operand": null
+        },
+        {
+          "offset": 167,
+          "op": "sub",
+          "operand": null
+        },
+        {
+          "offset": 168,
+          "op": "switch",
+          "operand": "IL_010b"
+        },
+        {
+          "offset": 177,
+          "op": "br",
+          "operand": "IL_010b: ldarg.0"
+        },
+        {
+          "offset": 182,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 183,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 184,
+          "op": "ldflda",
+          "operand": "System.Collections.Generic.List\u00601/Enumerator\u003CGangInterrogationQuestion\u003E GangInterrogationScreen/\u003CShowQuestions\u003Ec__Iterator4A::\u003C$s_461\u003E__0"
+        },
+        {
+          "offset": 189,
+          "op": "call",
+          "operand": "!0 System.Collections.Generic.List\u00601/Enumerator\u003CGangInterrogationQuestion\u003E::get_Current()"
+        },
+        {
+          "offset": 194,
+          "op": "stfld",
+          "operand": "GangInterrogationQuestion GangInterrogationScreen/\u003CShowQuestions\u003Ec__Iterator4A::\u003Cquestion\u003E__1"
+        },
+        {
+          "offset": 199,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 200,
+          "op": "ldfld",
+          "operand": "GangInterrogationQuestion GangInterrogationScreen/\u003CShowQuestions\u003Ec__Iterator4A::\u003Cquestion\u003E__1"
+        },
+        {
+          "offset": 205,
+          "op": "callvirt",
+          "operand": "System.Boolean GangInterrogationQuestion::get_IsUsed()"
+        },
+        {
+          "offset": 210,
+          "op": "brfalse",
+          "operand": "IL_00dc: ldarg.0"
+        },
+        {
+          "offset": 215,
+          "op": "br",
+          "operand": "IL_010b: ldarg.0"
+        },
+        {
+          "offset": 220,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 221,
+          "op": "ldfld",
+          "operand": "GangInterrogationScreen GangInterrogationScreen/\u003CShowQuestions\u003Ec__Iterator4A::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 226,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 227,
+          "op": "ldfld",
+          "operand": "GangInterrogationQuestion GangInterrogationScreen/\u003CShowQuestions\u003Ec__Iterator4A::\u003Cquestion\u003E__1"
+        },
+        {
+          "offset": 232,
+          "op": "call",
+          "operand": "System.Void GangInterrogationScreen::AddQuestion(GangInterrogationQuestion)"
+        },
+        {
+          "offset": 237,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 238,
+          "op": "ldc.r4",
+          "operand": "0,1"
+        },
+        {
+          "offset": 243,
+          "op": "newobj",
+          "operand": "System.Void UnityEngine.WaitForSeconds::.ctor(System.Single)"
+        },
+        {
+          "offset": 248,
+          "op": "stfld",
+          "operand": "System.Object GangInterrogationScreen/\u003CShowQuestions\u003Ec__Iterator4A::$current"
+        },
+        {
+          "offset": 253,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 254,
+          "op": "ldc.i4.2",
+          "operand": null
+        },
+        {
+          "offset": 255,
+          "op": "stfld",
+          "operand": "System.Int32 GangInterrogationScreen/\u003CShowQuestions\u003Ec__Iterator4A::$PC"
+        },
+        {
+          "offset": 260,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 261,
+          "op": "stloc.1",
+          "operand": null
+        },
+        {
+          "offset": 262,
+          "op": "leave",
+          "operand": "IL_019d: ldc.i4.1"
+        },
+        {
+          "offset": 267,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 268,
+          "op": "ldflda",
+          "operand": "System.Collections.Generic.List\u00601/Enumerator\u003CGangInterrogationQuestion\u003E GangInterrogationScreen/\u003CShowQuestions\u003Ec__Iterator4A::\u003C$s_461\u003E__0"
+        },
+        {
+          "offset": 273,
+          "op": "call",
+          "operand": "System.Boolean System.Collections.Generic.List\u00601/Enumerator\u003CGangInterrogationQuestion\u003E::MoveNext()"
+        },
+        {
+          "offset": 278,
+          "op": "brtrue",
+          "operand": "IL_00b6: ldarg.0"
+        },
+        {
+          "offset": 283,
+          "op": "leave",
+          "operand": "IL_0135: ldarg.0"
+        },
+        {
+          "offset": 288,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 289,
+          "op": "brfalse.s",
+          "operand": "IL_0124: ldarg.0"
+        },
+        {
+          "offset": 291,
+          "op": "endfinally",
+          "operand": null
+        },
+        {
+          "offset": 292,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 293,
+          "op": "ldfld",
+          "operand": "System.Collections.Generic.List\u00601/Enumerator\u003CGangInterrogationQuestion\u003E GangInterrogationScreen/\u003CShowQuestions\u003Ec__Iterator4A::\u003C$s_461\u003E__0"
+        },
+        {
+          "offset": 298,
+          "op": "box",
+          "operand": "System.Collections.Generic.List\u00601/Enumerator\u003CGangInterrogationQuestion\u003E"
+        },
+        {
+          "offset": 303,
+          "op": "callvirt",
+          "operand": "System.Void System.IDisposable::Dispose()"
+        },
+        {
+          "offset": 308,
+          "op": "endfinally",
+          "operand": null
+        },
+        {
+          "offset": 309,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 310,
+          "op": "ldc.r4",
+          "operand": "0,5"
+        },
+        {
+          "offset": 315,
+          "op": "newobj",
+          "operand": "System.Void UnityEngine.WaitForSeconds::.ctor(System.Single)"
+        },
+        {
+          "offset": 320,
+          "op": "stfld",
+          "operand": "System.Object GangInterrogationScreen/\u003CShowQuestions\u003Ec__Iterator4A::$current"
+        },
+        {
+          "offset": 325,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 326,
+          "op": "ldc.i4.3",
+          "operand": null
+        },
+        {
+          "offset": 327,
+          "op": "stfld",
+          "operand": "System.Int32 GangInterrogationScreen/\u003CShowQuestions\u003Ec__Iterator4A::$PC"
+        },
+        {
+          "offset": 332,
+          "op": "br",
+          "operand": "IL_019d: ldc.i4.1"
+        },
+        {
+          "offset": 337,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 338,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 339,
+          "op": "ldftn",
+          "operand": "System.Boolean GangInterrogationScreen/\u003CShowQuestions\u003Ec__Iterator4A::\u003C\u003Em__1D5()"
+        },
+        {
+          "offset": 345,
+          "op": "newobj",
+          "operand": "System.Void System.Func\u00601\u003CSystem.Boolean\u003E::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 350,
+          "op": "newobj",
+          "operand": "System.Void UnityEngine.WaitUntil::.ctor(System.Func\u00601\u003CSystem.Boolean\u003E)"
+        },
+        {
+          "offset": 355,
+          "op": "stfld",
+          "operand": "System.Object GangInterrogationScreen/\u003CShowQuestions\u003Ec__Iterator4A::$current"
+        },
+        {
+          "offset": 360,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 361,
+          "op": "ldc.i4.4",
+          "operand": null
+        },
+        {
+          "offset": 362,
+          "op": "stfld",
+          "operand": "System.Int32 GangInterrogationScreen/\u003CShowQuestions\u003Ec__Iterator4A::$PC"
+        },
+        {
+          "offset": 367,
+          "op": "br",
+          "operand": "IL_019d: ldc.i4.1"
+        },
+        {
+          "offset": 372,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 373,
+          "op": "ldfld",
+          "operand": "GangInterrogationScreen GangInterrogationScreen/\u003CShowQuestions\u003Ec__Iterator4A::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 378,
+          "op": "ldfld",
+          "operand": "InterrogationOptions GangInterrogationScreen::Options"
+        },
+        {
+          "offset": 383,
+          "op": "callvirt",
+          "operand": "System.Void InterrogationOptions::SelectList()"
+        },
+        {
+          "offset": 388,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 389,
+          "op": "ldfld",
+          "operand": "GangInterrogationScreen GangInterrogationScreen/\u003CShowQuestions\u003Ec__Iterator4A::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 394,
+          "op": "ldfld",
+          "operand": "ListHint GangInterrogationScreen::Hint"
+        },
+        {
+          "offset": 399,
+          "op": "callvirt",
+          "operand": "System.Void ListHint::ShowSelectHint()"
+        },
+        {
+          "offset": 404,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 405,
+          "op": "ldc.i4.m1",
+          "operand": null
+        },
+        {
+          "offset": 406,
+          "op": "stfld",
+          "operand": "System.Int32 GangInterrogationScreen/\u003CShowQuestions\u003Ec__Iterator4A::$PC"
+        },
+        {
+          "offset": 411,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 412,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 413,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 414,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 415,
+          "op": "ldloc.2",
+          "operand": null
+        },
+        {
+          "offset": 416,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "GangInterrogationScreen/\u003CShowAnswer\u003Ec__Iterator4B",
+      "method": "System.Boolean GangInterrogationScreen/\u003CShowAnswer\u003Ec__Iterator4B::MoveNext()",
+      "hits": [
+        117
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldfld",
+          "operand": "System.Int32 GangInterrogationScreen/\u003CShowAnswer\u003Ec__Iterator4B::$PC"
+        },
+        {
+          "offset": 6,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 7,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 8,
+          "op": "ldc.i4.m1",
+          "operand": null
+        },
+        {
+          "offset": 9,
+          "op": "stfld",
+          "operand": "System.Int32 GangInterrogationScreen/\u003CShowAnswer\u003Ec__Iterator4B::$PC"
+        },
+        {
+          "offset": 14,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 15,
+          "op": "switch",
+          "operand": "IL_0029,IL_0096,IL_00c9,IL_0105"
+        },
+        {
+          "offset": 36,
+          "op": "br",
+          "operand": "IL_012d: ldc.i4.0"
+        },
+        {
+          "offset": 41,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 42,
+          "op": "ldfld",
+          "operand": "GangInterrogationScreen GangInterrogationScreen/\u003CShowAnswer\u003Ec__Iterator4B::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 47,
+          "op": "ldfld",
+          "operand": "ListHint GangInterrogationScreen::Hint"
+        },
+        {
+          "offset": 52,
+          "op": "callvirt",
+          "operand": "System.Void ListHint::HideHints()"
+        },
+        {
+          "offset": 57,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 58,
+          "op": "ldfld",
+          "operand": "GangInterrogationQuestion GangInterrogationScreen/\u003CShowAnswer\u003Ec__Iterator4B::question"
+        },
+        {
+          "offset": 63,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 64,
+          "op": "callvirt",
+          "operand": "System.Void GangInterrogationQuestion::set_IsUsed(System.Boolean)"
+        },
+        {
+          "offset": 69,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 70,
+          "op": "ldfld",
+          "operand": "GangInterrogationScreen GangInterrogationScreen/\u003CShowAnswer\u003Ec__Iterator4B::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 75,
+          "op": "ldfld",
+          "operand": "GangInterrogationAnswerItem GangInterrogationScreen::Answer"
+        },
+        {
+          "offset": 80,
+          "op": "ldstr",
+          "operand": "\u003Cb\u003E{0}:\u003C/b\u003E {1}"
+        },
+        {
+          "offset": 85,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 86,
+          "op": "ldfld",
+          "operand": "GangInterrogationScreen GangInterrogationScreen/\u003CShowAnswer\u003Ec__Iterator4B::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 91,
+          "op": "ldfld",
+          "operand": "GangInterrogation GangInterrogationScreen::interrogation"
+        },
+        {
+          "offset": 96,
+          "op": "callvirt",
+          "operand": "System.String GangInterrogation::get_Name()"
+        },
+        {
+          "offset": 101,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 102,
+          "op": "ldfld",
+          "operand": "GangInterrogationQuestion GangInterrogationScreen/\u003CShowAnswer\u003Ec__Iterator4B::question"
+        },
+        {
+          "offset": 107,
+          "op": "callvirt",
+          "operand": "System.String GangInterrogationQuestion::get_Answer()"
+        },
+        {
+          "offset": 112,
+          "op": "call",
+          "operand": "System.String System.String::Format(System.String,System.Object,System.Object)"
+        },
+        {
+          "offset": 117,
+          "op": "callvirt",
+          "operand": "System.Void GangInterrogationAnswerItem::Show(System.String)"
+        },
+        {
+          "offset": 122,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 123,
+          "op": "ldc.r4",
+          "operand": "0,75"
+        },
+        {
+          "offset": 128,
+          "op": "newobj",
+          "operand": "System.Void UnityEngine.WaitForSeconds::.ctor(System.Single)"
+        },
+        {
+          "offset": 133,
+          "op": "stfld",
+          "operand": "System.Object GangInterrogationScreen/\u003CShowAnswer\u003Ec__Iterator4B::$current"
+        },
+        {
+          "offset": 138,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 139,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 140,
+          "op": "stfld",
+          "operand": "System.Int32 GangInterrogationScreen/\u003CShowAnswer\u003Ec__Iterator4B::$PC"
+        },
+        {
+          "offset": 145,
+          "op": "br",
+          "operand": "IL_012f: ldc.i4.1"
+        },
+        {
+          "offset": 150,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 151,
+          "op": "ldfld",
+          "operand": "GangInterrogationScreen GangInterrogationScreen/\u003CShowAnswer\u003Ec__Iterator4B::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 156,
+          "op": "ldfld",
+          "operand": "ListHint GangInterrogationScreen::Hint"
+        },
+        {
+          "offset": 161,
+          "op": "callvirt",
+          "operand": "System.Void ListHint::ShowContinueHint()"
+        },
+        {
+          "offset": 166,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 167,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 168,
+          "op": "ldftn",
+          "operand": "System.Boolean GangInterrogationScreen/\u003CShowAnswer\u003Ec__Iterator4B::\u003C\u003Em__1D6()"
+        },
+        {
+          "offset": 174,
+          "op": "newobj",
+          "operand": "System.Void System.Func\u00601\u003CSystem.Boolean\u003E::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 179,
+          "op": "newobj",
+          "operand": "System.Void UnityEngine.WaitUntil::.ctor(System.Func\u00601\u003CSystem.Boolean\u003E)"
+        },
+        {
+          "offset": 184,
+          "op": "stfld",
+          "operand": "System.Object GangInterrogationScreen/\u003CShowAnswer\u003Ec__Iterator4B::$current"
+        },
+        {
+          "offset": 189,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 190,
+          "op": "ldc.i4.2",
+          "operand": null
+        },
+        {
+          "offset": 191,
+          "op": "stfld",
+          "operand": "System.Int32 GangInterrogationScreen/\u003CShowAnswer\u003Ec__Iterator4B::$PC"
+        },
+        {
+          "offset": 196,
+          "op": "br",
+          "operand": "IL_012f: ldc.i4.1"
+        },
+        {
+          "offset": 201,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 202,
+          "op": "ldfld",
+          "operand": "GangInterrogationScreen GangInterrogationScreen/\u003CShowAnswer\u003Ec__Iterator4B::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 207,
+          "op": "ldfld",
+          "operand": "ListHint GangInterrogationScreen::Hint"
+        },
+        {
+          "offset": 212,
+          "op": "callvirt",
+          "operand": "System.Void ListHint::HideHints()"
+        },
+        {
+          "offset": 217,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 218,
+          "op": "ldfld",
+          "operand": "GangInterrogationScreen GangInterrogationScreen/\u003CShowAnswer\u003Ec__Iterator4B::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 223,
+          "op": "ldfld",
+          "operand": "InterrogationOptions GangInterrogationScreen::Options"
+        },
+        {
+          "offset": 228,
+          "op": "callvirt",
+          "operand": "System.Void InterrogationOptions::ExitAllButtons()"
+        },
+        {
+          "offset": 233,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 234,
+          "op": "ldc.r4",
+          "operand": "0,5"
+        },
+        {
+          "offset": 239,
+          "op": "newobj",
+          "operand": "System.Void UnityEngine.WaitForSeconds::.ctor(System.Single)"
+        },
+        {
+          "offset": 244,
+          "op": "stfld",
+          "operand": "System.Object GangInterrogationScreen/\u003CShowAnswer\u003Ec__Iterator4B::$current"
+        },
+        {
+          "offset": 249,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 250,
+          "op": "ldc.i4.3",
+          "operand": null
+        },
+        {
+          "offset": 251,
+          "op": "stfld",
+          "operand": "System.Int32 GangInterrogationScreen/\u003CShowAnswer\u003Ec__Iterator4B::$PC"
+        },
+        {
+          "offset": 256,
+          "op": "br",
+          "operand": "IL_012f: ldc.i4.1"
+        },
+        {
+          "offset": 261,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 262,
+          "op": "ldfld",
+          "operand": "GangInterrogationScreen GangInterrogationScreen/\u003CShowAnswer\u003Ec__Iterator4B::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 267,
+          "op": "ldfld",
+          "operand": "InterrogationOptions GangInterrogationScreen::Options"
+        },
+        {
+          "offset": 272,
+          "op": "callvirt",
+          "operand": "System.Void InterrogationOptions::ClearButtons()"
+        },
+        {
+          "offset": 277,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 278,
+          "op": "ldfld",
+          "operand": "GangInterrogationScreen GangInterrogationScreen/\u003CShowAnswer\u003Ec__Iterator4B::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 283,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 284,
+          "op": "ldfld",
+          "operand": "GangInterrogationQuestion GangInterrogationScreen/\u003CShowAnswer\u003Ec__Iterator4B::question"
+        },
+        {
+          "offset": 289,
+          "op": "stfld",
+          "operand": "GangInterrogationQuestion GangInterrogationScreen::selectedQuestion"
+        },
+        {
+          "offset": 294,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 295,
+          "op": "ldc.i4.m1",
+          "operand": null
+        },
+        {
+          "offset": 296,
+          "op": "stfld",
+          "operand": "System.Int32 GangInterrogationScreen/\u003CShowAnswer\u003Ec__Iterator4B::$PC"
+        },
+        {
+          "offset": 301,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 302,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 303,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 304,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 305,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 306,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    }
+  ]
+}

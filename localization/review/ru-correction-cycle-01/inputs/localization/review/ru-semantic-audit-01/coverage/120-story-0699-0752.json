@@ -1,0 +1,100 @@
+{
+  "kind": "actual-source-target-semantic-read-receipt",
+  "reviewer": "assigned assistant; original author; not independent",
+  "auditManifestSha256": "5fbf56045003a449c1781ef51b34a369d580f8b8ffb24583a32c37ec8c0ec978",
+  "batch": "localization/ru/batches/120-story-0699-0752.jsonl",
+  "batchSha256": "0720851602226d1ae272c44932805adb89fead0f1553da541189fe490c748e90",
+  "range": [
+    0,
+    41
+  ],
+  "reviewedFields": [
+    "complete English source",
+    "complete Russian target"
+  ],
+  "reviewedUids": [
+    "TextDatabase/08806",
+    "TextDatabase/08807",
+    "TextDatabase/08808",
+    "TextDatabase/08809",
+    "TextDatabase/08810",
+    "TextDatabase/08811",
+    "TextDatabase/08813",
+    "TextDatabase/08815",
+    "TextDatabase/08816",
+    "TextDatabase/08818",
+    "TextDatabase/08820",
+    "TextDatabase/08821",
+    "TextDatabase/08822",
+    "TextDatabase/08823",
+    "TextDatabase/08824",
+    "TextDatabase/08825",
+    "TextDatabase/08826",
+    "TextDatabase/08827",
+    "TextDatabase/08828",
+    "TextDatabase/08829",
+    "TextDatabase/08831",
+    "TextDatabase/08832",
+    "TextDatabase/08833",
+    "TextDatabase/08835",
+    "TextDatabase/08836",
+    "TextDatabase/08837",
+    "TextDatabase/08838",
+    "TextDatabase/08839",
+    "TextDatabase/08840",
+    "TextDatabase/08841",
+    "TextDatabase/08842",
+    "TextDatabase/08843",
+    "TextDatabase/08845",
+    "TextDatabase/08846",
+    "TextDatabase/08849",
+    "TextDatabase/08850",
+    "TextDatabase/08851",
+    "TextDatabase/08852",
+    "TextDatabase/08854",
+    "TextDatabase/08855",
+    "TextDatabase/08858",
+    "TextDatabase/08859"
+  ],
+  "fieldsRead": 42,
+  "findings": [
+    {
+      "id": "SCENE0715_TEXT",
+      "type": "refried-versus-overcooked",
+      "reason": "Refried means fried again, not overcooked. Preserve Jack criticism of serving twice-fried veal.",
+      "uid": "TextDatabase/08822",
+      "observedTarget": "ДЖЕК: Кажется, слышал о вас. У вас ресторан и скотобойня. И подаёте вы пережаренные стейки из телятины.",
+      "proposedTarget": "ДЖЕК: Кажется, слышал о вас. У вас ресторан и скотобойня. И подаёте вы стейки из телятины, обжаренные по второму разу.",
+      "proposedReplacements": [
+        {
+          "before": "И подаёте вы пережаренные стейки из телятины.",
+          "after": "И подаёте вы стейки из телятины, обжаренные по второму разу."
+        }
+      ],
+      "status": "queued; not applied"
+    },
+    {
+      "id": "SCENE0716_TEXT",
+      "type": "refried-versus-overcooked",
+      "reason": "Chaffee repeats the same twice-fried veal phrase. Repair the pair together; do not substitute overcooked for fried again.",
+      "uid": "TextDatabase/08823",
+      "observedTarget": "ЧАФФИ: Ну, пережаренные телячьи стейки — не единственное моё дело. Но, пожалуй, именно ими я больше всего известен.",
+      "proposedTarget": "ЧАФФИ: Ну, обжаренные по второму разу телячьи стейки — не единственное моё дело. Но, пожалуй, именно ими я больше всего известен.",
+      "proposedReplacements": [
+        {
+          "before": "пережаренные телячьи стейки",
+          "after": "обжаренные по второму разу телячьи стейки"
+        }
+      ],
+      "status": "queued; not applied"
+    }
+  ],
+  "reviewNotes": [
+    "All42 complete pairs read in two untruncated views. Fry mailbox exchange, Chaffee/Starr introductions, mayor phone insult callback, family-cafe beer negotiation, Monica insult,82-year Rogers joke and Robespierre reveal retained. Two linked refried-veal lexical errors queued.",
+    "Source my-team grouping fix in batch117 does not change any protected command or service token; content only. Chaffee formal/Jack formal, Starr/Jack formal and familiar Chaffee/Starr registers consistent.",
+    "SCENE0744 hidden newspaper messages remains source promise, not mechanism proof; preserve separate open boundary. Copcake callback in SCENE0748 and letter repeats match approved wordplay decision; no new alphabet adapter claimed.",
+    "No existing Russian localization consulted. Target unchanged."
+  ],
+  "runtimeLayout": "not established by this read",
+  "coverageMeaning": "42 actual source-target reads; not whole-corpus acceptance"
+}

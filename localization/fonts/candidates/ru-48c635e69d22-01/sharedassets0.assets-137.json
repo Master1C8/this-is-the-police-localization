@@ -1,0 +1,40 @@
+{
+  "name": "Roboto-Bold SDF",
+  "atlas": "sharedassets0.assets-137.png",
+  "glyphs": [
+    {
+      "id": 8212,
+      "x": 11.0,
+      "y": 11.0,
+      "width": 54.9375,
+      "height": 7.375,
+      "xOffset": 4.8125,
+      "yOffset": 26.6875,
+      "xAdvance": 65.5625,
+      "scale": 1.0
+    },
+    {
+      "id": 8222,
+      "x": 88.0,
+      "y": 11.0,
+      "width": 20.75,
+      "height": 17.5,
+      "xOffset": 1.8125,
+      "yOffset": 8.0625,
+      "xAdvance": 24.1875,
+      "scale": 1.0
+    },
+    {
+      "id": 8470,
+      "x": 131.0,
+      "y": 11.0,
+      "width": 62.0,
+      "height": 47.0,
+      "xOffset": 4.0,
+      "yOffset": 47.0,
+      "xAdvance": 68.346875,
+      "scale": 1.0
+    }
+  ],
+  "spread": 8.0
+}

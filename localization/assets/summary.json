@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "game": "this-is-the-police",
+  "sourceLocale": "en",
+  "unityVersion": "5.4.5f1",
+  "textRows": 10235,
+  "uniqueTextKeys": 10210,
+  "sourceWordsWhitespaceSplit": 134537,
+  "creditsRows": 0,
+  "cataloguedObjects": 5550,
+  "uiLocalizers": 964,
+  "uiInitialValues": 2170,
+  "fontAssets": 32,
+  "vectors": 1171,
+  "textureExports": 2467,
+  "failures": 0,
+  "dependencies": {
+    "UnityPy": "1.25.4",
+    "TypeTreeGeneratorAPI": "0.0.10"
+  },
+  "translationReadiness": "needs-review",
+  "runtime": "not-run",
+  "containerReinsertion": "not-run",
+  "emptyTextures": 3,
+  "excludedCreditsRows": 1299,
+  "imageTranslationAssignments": 0,
+  "visualAssetsRole": "technical-reference-only; excluded by owner"
+}

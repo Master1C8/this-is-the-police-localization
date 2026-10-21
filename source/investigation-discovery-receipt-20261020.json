@@ -1,0 +1,1170 @@
+{
+  "schemaVersion": 1,
+  "status": "source-discovery-read; not an editorial-layer receipt",
+  "threadId": "01a159c5-225c-7f51-8ceb-05d6be0565ec",
+  "reviewer": "author self-review; CLI launcher records gpt-6-astra, medium",
+  "scope": "275 complete investigation-source labels and CLUE fields; drafting/factual findings, not complete corpus coverage",
+  "readFields": [
+    {
+      "sourceKey": "INVEST0001_WITNESS1",
+      "clueKey": "INVEST0001_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0001_WITNESS2",
+      "clueKey": "INVEST0001_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0001_WITNESS3",
+      "clueKey": "INVEST0001_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0001_WITNESS4",
+      "clueKey": "INVEST0001_CLUE4"
+    },
+    {
+      "sourceKey": "INVEST0001_WITNESS5",
+      "clueKey": "INVEST0001_CLUE5"
+    },
+    {
+      "sourceKey": "INVEST0002_WITNESS1",
+      "clueKey": "INVEST0002_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0002_WITNESS2",
+      "clueKey": "INVEST0002_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0002_WITNESS3",
+      "clueKey": "INVEST0002_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0002_WITNESS4",
+      "clueKey": "INVEST0002_CLUE4"
+    },
+    {
+      "sourceKey": "INVEST0002_WITNESS5",
+      "clueKey": "INVEST0002_CLUE5"
+    },
+    {
+      "sourceKey": "INVEST0003_WITNESS1",
+      "clueKey": "INVEST0003_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0003_WITNESS2",
+      "clueKey": "INVEST0003_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0003_WITNESS3",
+      "clueKey": "INVEST0003_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0003_WITNESS4",
+      "clueKey": "INVEST0003_CLUE4"
+    },
+    {
+      "sourceKey": "INVEST0003_WITNESS5",
+      "clueKey": "INVEST0003_CLUE5"
+    },
+    {
+      "sourceKey": "INVEST0004_WITNESS1",
+      "clueKey": "INVEST0004_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0004_WITNESS2",
+      "clueKey": "INVEST0004_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0004_WITNESS3",
+      "clueKey": "INVEST0004_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0004_WITNESS4",
+      "clueKey": "INVEST0004_CLUE4"
+    },
+    {
+      "sourceKey": "INVEST0004_WITNESS5",
+      "clueKey": "INVEST0004_CLUE5"
+    },
+    {
+      "sourceKey": "INVEST0005_WITNESS1",
+      "clueKey": "INVEST0005_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0005_WITNESS2",
+      "clueKey": "INVEST0005_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0005_WITNESS3",
+      "clueKey": "INVEST0005_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0005_WITNESS4",
+      "clueKey": "INVEST0005_CLUE4"
+    },
+    {
+      "sourceKey": "INVEST0005_WITNESS5",
+      "clueKey": "INVEST0005_CLUE5"
+    },
+    {
+      "sourceKey": "INVEST0006_WITNESS1",
+      "clueKey": "INVEST0006_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0006_WITNESS2",
+      "clueKey": "INVEST0006_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0006_WITNESS3",
+      "clueKey": "INVEST0006_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0006_WITNESS4",
+      "clueKey": "INVEST0006_CLUE4"
+    },
+    {
+      "sourceKey": "INVEST0006_WITNESS5",
+      "clueKey": "INVEST0006_CLUE5"
+    },
+    {
+      "sourceKey": "INVEST0007_WITNESS1",
+      "clueKey": "INVEST0007_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0007_WITNESS2",
+      "clueKey": "INVEST0007_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0007_WITNESS3",
+      "clueKey": "INVEST0007_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0007_WITNESS4",
+      "clueKey": "INVEST0007_CLUE4"
+    },
+    {
+      "sourceKey": "INVEST0007_WITNESS5",
+      "clueKey": "INVEST0007_CLUE5"
+    },
+    {
+      "sourceKey": "INVEST0008_WITNESS1",
+      "clueKey": "INVEST0008_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0008_WITNESS2",
+      "clueKey": "INVEST0008_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0008_WITNESS3",
+      "clueKey": "INVEST0008_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0008_WITNESS4",
+      "clueKey": "INVEST0008_CLUE4"
+    },
+    {
+      "sourceKey": "INVEST0008_WITNESS5",
+      "clueKey": "INVEST0008_CLUE5"
+    },
+    {
+      "sourceKey": "INVEST0009_WITNESS1",
+      "clueKey": "INVEST0009_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0009_WITNESS2",
+      "clueKey": "INVEST0009_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0009_WITNESS3",
+      "clueKey": "INVEST0009_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0009_WITNESS4",
+      "clueKey": "INVEST0009_CLUE4"
+    },
+    {
+      "sourceKey": "INVEST0009_WITNESS5",
+      "clueKey": "INVEST0009_CLUE5"
+    },
+    {
+      "sourceKey": "INVEST0010_WITNESS1",
+      "clueKey": "INVEST0010_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0010_WITNESS2",
+      "clueKey": "INVEST0010_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0010_WITNESS3",
+      "clueKey": "INVEST0010_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0010_WITNESS4",
+      "clueKey": "INVEST0010_CLUE4"
+    },
+    {
+      "sourceKey": "INVEST0010_WITNESS5",
+      "clueKey": "INVEST0010_CLUE5"
+    },
+    {
+      "sourceKey": "INVEST0011_WITNESS1",
+      "clueKey": "INVEST0011_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0011_WITNESS2",
+      "clueKey": "INVEST0011_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0011_WITNESS3",
+      "clueKey": "INVEST0011_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0011_WITNESS4",
+      "clueKey": "INVEST0011_CLUE4"
+    },
+    {
+      "sourceKey": "INVEST0011_WITNESS5",
+      "clueKey": "INVEST0011_CLUE5"
+    },
+    {
+      "sourceKey": "INVEST0012_WITNESS1",
+      "clueKey": "INVEST0012_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0012_WITNESS2",
+      "clueKey": "INVEST0012_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0012_WITNESS3",
+      "clueKey": "INVEST0012_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0013_WITNESS1",
+      "clueKey": "INVEST0013_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0013_WITNESS2",
+      "clueKey": "INVEST0013_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0013_WITNESS3",
+      "clueKey": "INVEST0013_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0013_WITNESS4",
+      "clueKey": "INVEST0013_CLUE4"
+    },
+    {
+      "sourceKey": "INVEST0013_WITNESS5",
+      "clueKey": "INVEST0013_CLUE5"
+    },
+    {
+      "sourceKey": "INVEST0014_WITNESS1",
+      "clueKey": "INVEST0014_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0014_WITNESS2",
+      "clueKey": "INVEST0014_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0014_WITNESS3",
+      "clueKey": "INVEST0014_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0014_WITNESS4",
+      "clueKey": "INVEST0014_CLUE4"
+    },
+    {
+      "sourceKey": "INVEST0014_WITNESS5",
+      "clueKey": "INVEST0014_CLUE5"
+    },
+    {
+      "sourceKey": "INVEST0015_WITNESS1",
+      "clueKey": "INVEST0015_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0015_WITNESS2",
+      "clueKey": "INVEST0015_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0015_WITNESS3",
+      "clueKey": "INVEST0015_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0015_WITNESS4",
+      "clueKey": "INVEST0015_CLUE4"
+    },
+    {
+      "sourceKey": "INVEST0015_WITNESS5",
+      "clueKey": "INVEST0015_CLUE5"
+    },
+    {
+      "sourceKey": "INVEST0016_WITNESS1",
+      "clueKey": "INVEST0016_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0016_WITNESS2",
+      "clueKey": "INVEST0016_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0016_WITNESS3",
+      "clueKey": "INVEST0016_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0016_WITNESS4",
+      "clueKey": "INVEST0016_CLUE4"
+    },
+    {
+      "sourceKey": "INVEST0016_WITNESS5",
+      "clueKey": "INVEST0016_CLUE5"
+    },
+    {
+      "sourceKey": "INVEST0017_WITNESS1",
+      "clueKey": "INVEST0017_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0017_WITNESS2",
+      "clueKey": "INVEST0017_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0017_WITNESS3",
+      "clueKey": "INVEST0017_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0017_WITNESS4",
+      "clueKey": "INVEST0017_CLUE4"
+    },
+    {
+      "sourceKey": "INVEST0017_WITNESS5",
+      "clueKey": "INVEST0017_CLUE5"
+    },
+    {
+      "sourceKey": "INVEST0018_WITNESS1",
+      "clueKey": "INVEST0018_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0018_WITNESS2",
+      "clueKey": "INVEST0018_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0018_WITNESS3",
+      "clueKey": "INVEST0018_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0018_WITNESS4",
+      "clueKey": "INVEST0018_CLUE4"
+    },
+    {
+      "sourceKey": "INVEST0018_WITNESS5",
+      "clueKey": "INVEST0018_CLUE5"
+    },
+    {
+      "sourceKey": "INVEST0019_WITNESS1",
+      "clueKey": "INVEST0019_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0019_WITNESS2",
+      "clueKey": "INVEST0019_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0019_WITNESS3",
+      "clueKey": "INVEST0019_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0019_WITNESS4",
+      "clueKey": "INVEST0019_CLUE4"
+    },
+    {
+      "sourceKey": "INVEST0019_WITNESS5",
+      "clueKey": "INVEST0019_CLUE5"
+    },
+    {
+      "sourceKey": "INVEST0020_WITNESS1",
+      "clueKey": "INVEST0020_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0020_WITNESS2",
+      "clueKey": "INVEST0020_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0020_WITNESS3",
+      "clueKey": "INVEST0020_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0020_WITNESS4",
+      "clueKey": "INVEST0020_CLUE4"
+    },
+    {
+      "sourceKey": "INVEST0020_WITNESS5",
+      "clueKey": "INVEST0020_CLUE5"
+    },
+    {
+      "sourceKey": "INVEST0021_WITNESS1",
+      "clueKey": "INVEST0021_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0021_WITNESS2",
+      "clueKey": "INVEST0021_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0021_WITNESS3",
+      "clueKey": "INVEST0021_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0021_WITNESS4",
+      "clueKey": "INVEST0021_CLUE4"
+    },
+    {
+      "sourceKey": "INVEST0021_WITNESS5",
+      "clueKey": "INVEST0021_CLUE5"
+    },
+    {
+      "sourceKey": "INVEST0022_WITNESS1",
+      "clueKey": "INVEST0022_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0022_WITNESS2",
+      "clueKey": "INVEST0022_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0022_WITNESS3",
+      "clueKey": "INVEST0022_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0022_WITNESS4",
+      "clueKey": "INVEST0022_CLUE4"
+    },
+    {
+      "sourceKey": "INVEST0022_WITNESS5",
+      "clueKey": "INVEST0022_CLUE5"
+    },
+    {
+      "sourceKey": "INVEST0023_WITNESS1",
+      "clueKey": "INVEST0023_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0023_WITNESS2",
+      "clueKey": "INVEST0023_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0023_WITNESS3",
+      "clueKey": "INVEST0023_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0023_WITNESS4",
+      "clueKey": "INVEST0023_CLUE4"
+    },
+    {
+      "sourceKey": "INVEST0023_WITNESS5",
+      "clueKey": "INVEST0023_CLUE5"
+    },
+    {
+      "sourceKey": "INVEST0024_WITNESS1",
+      "clueKey": "INVEST0024_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0024_WITNESS2",
+      "clueKey": "INVEST0024_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0024_WITNESS3",
+      "clueKey": "INVEST0024_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0024_WITNESS4",
+      "clueKey": "INVEST0024_CLUE4"
+    },
+    {
+      "sourceKey": "INVEST0024_WITNESS5",
+      "clueKey": "INVEST0024_CLUE5"
+    },
+    {
+      "sourceKey": "INVEST0025_WITNESS1",
+      "clueKey": "INVEST0025_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0025_WITNESS2",
+      "clueKey": "INVEST0025_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0025_WITNESS3",
+      "clueKey": "INVEST0025_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0025_WITNESS4",
+      "clueKey": "INVEST0025_CLUE4"
+    },
+    {
+      "sourceKey": "INVEST0025_WITNESS5",
+      "clueKey": "INVEST0025_CLUE5"
+    },
+    {
+      "sourceKey": "INVEST0026_WITNESS1",
+      "clueKey": "INVEST0026_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0026_WITNESS2",
+      "clueKey": "INVEST0026_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0026_WITNESS3",
+      "clueKey": "INVEST0026_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0026_WITNESS4",
+      "clueKey": "INVEST0026_CLUE4"
+    },
+    {
+      "sourceKey": "INVEST0026_WITNESS5",
+      "clueKey": "INVEST0026_CLUE5"
+    },
+    {
+      "sourceKey": "INVEST0027_WITNESS1",
+      "clueKey": "INVEST0027_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0027_WITNESS2",
+      "clueKey": "INVEST0027_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0027_WITNESS3",
+      "clueKey": "INVEST0027_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0027_WITNESS4",
+      "clueKey": "INVEST0027_CLUE4"
+    },
+    {
+      "sourceKey": "INVEST0027_WITNESS5",
+      "clueKey": "INVEST0027_CLUE5"
+    },
+    {
+      "sourceKey": "INVEST0028_WITNESS1",
+      "clueKey": "INVEST0028_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0028_WITNESS2",
+      "clueKey": "INVEST0028_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0028_WITNESS3",
+      "clueKey": "INVEST0028_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0028_WITNESS4",
+      "clueKey": "INVEST0028_CLUE4"
+    },
+    {
+      "sourceKey": "INVEST0028_WITNESS5",
+      "clueKey": "INVEST0028_CLUE5"
+    },
+    {
+      "sourceKey": "INVEST0029_WITNESS1",
+      "clueKey": "INVEST0029_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0029_WITNESS2",
+      "clueKey": "INVEST0029_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0029_WITNESS3",
+      "clueKey": "INVEST0029_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0029_WITNESS4",
+      "clueKey": "INVEST0029_CLUE4"
+    },
+    {
+      "sourceKey": "INVEST0029_WITNESS5",
+      "clueKey": "INVEST0029_CLUE5"
+    },
+    {
+      "sourceKey": "INVEST0030_WITNESS1",
+      "clueKey": "INVEST0030_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0030_WITNESS2",
+      "clueKey": "INVEST0030_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0030_WITNESS3",
+      "clueKey": "INVEST0030_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0030_WITNESS4",
+      "clueKey": "INVEST0030_CLUE4"
+    },
+    {
+      "sourceKey": "INVEST0030_WITNESS5",
+      "clueKey": "INVEST0030_CLUE5"
+    },
+    {
+      "sourceKey": "INVEST0031_WITNESS1",
+      "clueKey": "INVEST0031_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0031_WITNESS2",
+      "clueKey": "INVEST0031_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0031_WITNESS3",
+      "clueKey": "INVEST0031_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0031_WITNESS4",
+      "clueKey": "INVEST0031_CLUE4"
+    },
+    {
+      "sourceKey": "INVEST0031_WITNESS5",
+      "clueKey": "INVEST0031_CLUE5"
+    },
+    {
+      "sourceKey": "INVEST0032_WITNESS1",
+      "clueKey": "INVEST0032_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0032_WITNESS2",
+      "clueKey": "INVEST0032_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0032_WITNESS3",
+      "clueKey": "INVEST0032_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0032_WITNESS4",
+      "clueKey": "INVEST0032_CLUE4"
+    },
+    {
+      "sourceKey": "INVEST0032_WITNESS5",
+      "clueKey": "INVEST0032_CLUE5"
+    },
+    {
+      "sourceKey": "INVEST0033_WITNESS1",
+      "clueKey": "INVEST0033_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0033_WITNESS2",
+      "clueKey": "INVEST0033_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0033_WITNESS3",
+      "clueKey": "INVEST0033_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0033_WITNESS4",
+      "clueKey": "INVEST0033_CLUE4"
+    },
+    {
+      "sourceKey": "INVEST0033_WITNESS5",
+      "clueKey": "INVEST0033_CLUE5"
+    },
+    {
+      "sourceKey": "INVEST0034_WITNESS1",
+      "clueKey": "INVEST0034_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0034_WITNESS2",
+      "clueKey": "INVEST0034_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0034_WITNESS3",
+      "clueKey": "INVEST0034_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0034_WITNESS4",
+      "clueKey": "INVEST0034_CLUE4"
+    },
+    {
+      "sourceKey": "INVEST0034_WITNESS5",
+      "clueKey": "INVEST0034_CLUE5"
+    },
+    {
+      "sourceKey": "INVEST0035_WITNESS1",
+      "clueKey": "INVEST0035_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0035_WITNESS2",
+      "clueKey": "INVEST0035_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0035_WITNESS3",
+      "clueKey": "INVEST0035_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0035_WITNESS4",
+      "clueKey": "INVEST0035_CLUE4"
+    },
+    {
+      "sourceKey": "INVEST0035_WITNESS5",
+      "clueKey": "INVEST0035_CLUE5"
+    },
+    {
+      "sourceKey": "INVEST0036_WITNESS1",
+      "clueKey": "INVEST0036_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0036_WITNESS2",
+      "clueKey": "INVEST0036_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0036_WITNESS3",
+      "clueKey": "INVEST0036_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0036_WITNESS4",
+      "clueKey": "INVEST0036_CLUE4"
+    },
+    {
+      "sourceKey": "INVEST0036_WITNESS5",
+      "clueKey": "INVEST0036_CLUE5"
+    },
+    {
+      "sourceKey": "INVEST0037_WITNESS1",
+      "clueKey": "INVEST0037_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0037_WITNESS2",
+      "clueKey": "INVEST0037_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0037_WITNESS3",
+      "clueKey": "INVEST0037_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0037_WITNESS4",
+      "clueKey": "INVEST0037_CLUE4"
+    },
+    {
+      "sourceKey": "INVEST0037_WITNESS5",
+      "clueKey": "INVEST0037_CLUE5"
+    },
+    {
+      "sourceKey": "INVEST0038_WITNESS1",
+      "clueKey": "INVEST0038_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0038_WITNESS2",
+      "clueKey": "INVEST0038_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0038_WITNESS3",
+      "clueKey": "INVEST0038_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0038_WITNESS4",
+      "clueKey": "INVEST0038_CLUE4"
+    },
+    {
+      "sourceKey": "INVEST0038_WITNESS5",
+      "clueKey": "INVEST0038_CLUE5"
+    },
+    {
+      "sourceKey": "INVEST0039_WITNESS1",
+      "clueKey": "INVEST0039_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0039_WITNESS2",
+      "clueKey": "INVEST0039_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0039_WITNESS3",
+      "clueKey": "INVEST0039_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0039_WITNESS4",
+      "clueKey": "INVEST0039_CLUE4"
+    },
+    {
+      "sourceKey": "INVEST0039_WITNESS5",
+      "clueKey": "INVEST0039_CLUE5"
+    },
+    {
+      "sourceKey": "INVEST0040_WITNESS1",
+      "clueKey": "INVEST0040_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0040_WITNESS2",
+      "clueKey": "INVEST0040_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0040_WITNESS3",
+      "clueKey": "INVEST0040_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0040_WITNESS4",
+      "clueKey": "INVEST0040_CLUE4"
+    },
+    {
+      "sourceKey": "INVEST0040_WITNESS5",
+      "clueKey": "INVEST0040_CLUE5"
+    },
+    {
+      "sourceKey": "INVEST0041_WITNESS1",
+      "clueKey": "INVEST0041_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0041_WITNESS2",
+      "clueKey": "INVEST0041_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0041_WITNESS3",
+      "clueKey": "INVEST0041_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0041_WITNESS4",
+      "clueKey": "INVEST0041_CLUE4"
+    },
+    {
+      "sourceKey": "INVEST0041_WITNESS5",
+      "clueKey": "INVEST0041_CLUE5"
+    },
+    {
+      "sourceKey": "INVEST0042_WITNESS1",
+      "clueKey": "INVEST0042_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0042_WITNESS2",
+      "clueKey": "INVEST0042_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0042_WITNESS3",
+      "clueKey": "INVEST0042_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0043_WITNESS1",
+      "clueKey": "INVEST0043_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0043_WITNESS2",
+      "clueKey": "INVEST0043_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0043_WITNESS3",
+      "clueKey": "INVEST0043_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0044_WITNESS1",
+      "clueKey": "INVEST0044_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0044_WITNESS2",
+      "clueKey": "INVEST0044_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0044_WITNESS3",
+      "clueKey": "INVEST0044_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0044_WITNESS4",
+      "clueKey": "INVEST0044_CLUE4"
+    },
+    {
+      "sourceKey": "INVEST0046_WITNESS1",
+      "clueKey": "INVEST0046_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0046_WITNESS2",
+      "clueKey": "INVEST0046_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0046_WITNESS3",
+      "clueKey": "INVEST0046_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0046_WITNESS4",
+      "clueKey": "INVEST0046_CLUE4"
+    },
+    {
+      "sourceKey": "INVEST0046_WITNESS5",
+      "clueKey": "INVEST0046_CLUE5"
+    },
+    {
+      "sourceKey": "INVEST0047_WITNESS1",
+      "clueKey": "INVEST0047_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0047_WITNESS2",
+      "clueKey": "INVEST0047_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0047_WITNESS3",
+      "clueKey": "INVEST0047_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0047_WITNESS4",
+      "clueKey": "INVEST0047_CLUE4"
+    },
+    {
+      "sourceKey": "INVEST0047_WITNESS5",
+      "clueKey": "INVEST0047_CLUE5"
+    },
+    {
+      "sourceKey": "INVEST0048_WITNESS1",
+      "clueKey": "INVEST0048_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0048_WITNESS2",
+      "clueKey": "INVEST0048_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0048_WITNESS3",
+      "clueKey": "INVEST0048_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0049_WITNESS1",
+      "clueKey": "INVEST0049_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0049_WITNESS2",
+      "clueKey": "INVEST0049_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0049_WITNESS3",
+      "clueKey": "INVEST0049_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0050_WITNESS1",
+      "clueKey": "INVEST0050_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0050_WITNESS2",
+      "clueKey": "INVEST0050_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0050_WITNESS3",
+      "clueKey": "INVEST0050_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0050_WITNESS4",
+      "clueKey": "INVEST0050_CLUE4"
+    },
+    {
+      "sourceKey": "INVEST0050_WITNESS5",
+      "clueKey": "INVEST0050_CLUE5"
+    },
+    {
+      "sourceKey": "INVEST0051_WITNESS1",
+      "clueKey": "INVEST0051_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0051_WITNESS2",
+      "clueKey": "INVEST0051_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0051_WITNESS3",
+      "clueKey": "INVEST0051_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0051_WITNESS4",
+      "clueKey": "INVEST0051_CLUE4"
+    },
+    {
+      "sourceKey": "INVEST0052_WITNESS1",
+      "clueKey": "INVEST0052_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0052_WITNESS2",
+      "clueKey": "INVEST0052_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0052_WITNESS3",
+      "clueKey": "INVEST0052_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0052_WITNESS4",
+      "clueKey": "INVEST0052_CLUE4"
+    },
+    {
+      "sourceKey": "INVEST0052_WITNESS5",
+      "clueKey": "INVEST0052_CLUE5"
+    },
+    {
+      "sourceKey": "INVEST0053_WITNESS1",
+      "clueKey": "INVEST0053_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0053_WITNESS2",
+      "clueKey": "INVEST0053_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0053_WITNESS3",
+      "clueKey": "INVEST0053_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0053_WITNESS4",
+      "clueKey": "INVEST0053_CLUE4"
+    },
+    {
+      "sourceKey": "INVEST0053_WITNESS5",
+      "clueKey": "INVEST0053_CLUE5"
+    },
+    {
+      "sourceKey": "INVEST0054_WITNESS1",
+      "clueKey": "INVEST0054_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0054_WITNESS2",
+      "clueKey": "INVEST0054_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0054_WITNESS3",
+      "clueKey": "INVEST0054_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0054_WITNESS4",
+      "clueKey": "INVEST0054_CLUE4"
+    },
+    {
+      "sourceKey": "INVEST0054_WITNESS5",
+      "clueKey": "INVEST0054_CLUE5"
+    },
+    {
+      "sourceKey": "INVEST0055_WITNESS1",
+      "clueKey": "INVEST0055_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0055_WITNESS2",
+      "clueKey": "INVEST0055_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0055_WITNESS3",
+      "clueKey": "INVEST0055_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0056_WITNESS1",
+      "clueKey": "INVEST0056_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0056_WITNESS2",
+      "clueKey": "INVEST0056_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0056_WITNESS3",
+      "clueKey": "INVEST0056_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0056_WITNESS4",
+      "clueKey": "INVEST0056_CLUE4"
+    },
+    {
+      "sourceKey": "INVEST0057_WITNESS1",
+      "clueKey": "INVEST0057_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0057_WITNESS2",
+      "clueKey": "INVEST0057_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0057_WITNESS3",
+      "clueKey": "INVEST0057_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0057_WITNESS4",
+      "clueKey": "INVEST0057_CLUE4"
+    },
+    {
+      "sourceKey": "INVEST0057_WITNESS5",
+      "clueKey": "INVEST0057_CLUE5"
+    },
+    {
+      "sourceKey": "INVEST0058_WITNESS1",
+      "clueKey": "INVEST0058_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0058_WITNESS2",
+      "clueKey": "INVEST0058_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0058_WITNESS3",
+      "clueKey": "INVEST0058_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0059_WITNESS1",
+      "clueKey": "INVEST0059_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0059_WITNESS2",
+      "clueKey": "INVEST0059_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0059_WITNESS3",
+      "clueKey": "INVEST0059_CLUE3"
+    },
+    {
+      "sourceKey": "INVEST0059_WITNESS4",
+      "clueKey": "INVEST0059_CLUE4"
+    },
+    {
+      "sourceKey": "INVEST0060_WITNESS1",
+      "clueKey": "INVEST0060_CLUE1"
+    },
+    {
+      "sourceKey": "INVEST0060_WITNESS2",
+      "clueKey": "INVEST0060_CLUE2"
+    },
+    {
+      "sourceKey": "INVEST0060_WITNESS3",
+      "clueKey": "INVEST0060_CLUE3"
+    }
+  ],
+  "truncationRecovery": "INVEST0053_CLUE5 reread completely in a separate call",
+  "findingsFile": "investigation-roster-findings-20261020.md",
+  "findingsSha256": "64d590af7d6263d6e4080148d82d079146472d2fed01ef14b70ae698781294ed",
+  "sourceTextRawSha256": "c77a08c64277400f7ddee1ef6c8d08fcca34b5249cbd1877476173d725555c6b",
+  "inputDraftRawSha256": "c14d30f11dedad6b7406274574aa99a87e05a0260b414e0bc1750f0abda7b029",
+  "outputDraftRawSha256": "2e9b8d48eb6471b01663c748be1d92dc1791c8c4a29c30a0643a2e4b92ff1b86",
+  "changedExistingIds": [
+    "invest0009-witness2",
+    "invest0015-witness5",
+    "gang0005-member5",
+    "gang0008-member2"
+  ],
+  "addedIds": [
+    "invest0014-witness4",
+    "invest0015-witness1",
+    "invest0030-witness1",
+    "invest0010-witness5",
+    "invest0011-witness2",
+    "invest0013-witness2",
+    "invest0015-witness2",
+    "invest0015-witness4",
+    "invest0017-witness1",
+    "invest0017-witness2",
+    "invest0017-witness3",
+    "invest0019-witness2",
+    "invest0021-witness2",
+    "invest0025-witness1",
+    "invest0030-witness3",
+    "invest0037-witness3",
+    "invest0038-witness3",
+    "invest0040-witness4",
+    "invest0041-witness4",
+    "invest0042-witness3",
+    "invest0050-witness3",
+    "invest0055-witness2"
+  ],
+  "editorialLayers": {
+    "layer1": "not-run",
+    "layer2": "not-run"
+  },
+  "decompiler": {
+    "version": "ilspycmd 9.1.0.7988",
+    "runtime": "8.0.31 arm64",
+    "assemblySha256": "cea2625276f2503b77c0b2d620f284288c3dce6d54726f8b38c184c3a81171b6"
+  },
+  "consumerEvidence": {
+    "Gang.cs": "54df183f7ac348e7a41219053c9ebeeef7e367b15c09a4f91761d5f50c4e6cbc",
+    "GangMember.cs": "f2b8ab1b4ac4c7e95e789b024181628a5abe87c94fb01ab02061eeddf612c13d",
+    "GangInterrogation.cs": "5c50c634fcf5279d381edf781e63349f843c7c1bbdbaf1998c3f01df9b9e3b40",
+    "GenderTypes.cs": "4f0ef7c48315534c8662546dea2fe5ea8ab419d10051ce911401f41a652ccd0e",
+    "StaticInvestigation.cs": "7d25a464a147c879813d7effd1aaea2e943c119002fefe55ca054e06944d4d8f"
+  },
+  "additionalUnreadEvidence": [
+    "evidence/RGInvestigationClueTexts.cs"
+  ],
+  "checks": {
+    "candidateStructure": "passed; 644 unique IDs, exact original 622-ID prefix, nonempty schema fields",
+    "evidenceReferences": "passed; text keys and employee record gender values resolve",
+    "protectedSource": "unchanged; CLI source fingerprint 25a18880ae988db6dc4df7843b76503bfdbf41ea57a96f74ecc4bb5dee4c4e4c",
+    "semanticAcceptance": "not established by these checks"
+  }
+}

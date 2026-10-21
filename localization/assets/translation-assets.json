@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "scopeFile": "localization/scope.json",
+  "scopeSha256": "464f8a56b76b0b7f5b16eb85ce72aa7940cfcb3b7ad3f0da0ad8b40c5c2e15d9",
+  "translationInputs": [
+    {
+      "path": "text/source.en.jsonl",
+      "kind": "game-text",
+      "sourceLocale": "en",
+      "occurrences": 10235,
+      "sha256": "06345d938d61582b97c96e7a076156afbfe40092d2e9208eb6b792dc316efe85"
+    },
+    {
+      "path": "text/extensions/ui-source.en.jsonl",
+      "kind": "serialized-logical-text",
+      "occurrences": 47,
+      "sha256": "e3ec511c28dc76d2169fd9d005088d5f68ea9cf9d2327ce149ee43b4479c39ce",
+      "sourceLocale": "en"
+    },
+    {
+      "path": "text/extensions/code-source.en.jsonl",
+      "kind": "code-visible-text",
+      "occurrences": 15,
+      "sha256": "b9413508fdb5fe7be593bc709b39a93af0fcf47898fe946cb4f5c1de1c05a152",
+      "sourceLocale": "en"
+    }
+  ],
+  "excluded": {
+    "credits": true,
+    "rasterTextures": true,
+    "vectorImages": true
+  },
+  "imageTranslationAssignments": 0,
+  "creditsTranslationAssignments": 0,
+  "technicalReferences": "All other extracted assets are context, engine evidence or preserved originals; they are not translation assignments.",
+  "readiness": "Source/UI classification and renderer gates remain separate; inclusion is not editorial acceptance. Main-table opening credits have an explicit preserve-English policy."
+}

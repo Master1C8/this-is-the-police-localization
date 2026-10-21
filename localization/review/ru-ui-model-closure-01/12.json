@@ -1,0 +1,43 @@
+{
+  "target": "body:Gang::.ctor",
+  "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "matches": [
+    {
+      "type": "Gang",
+      "method": "System.Void Gang::.ctor()",
+      "hits": [],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "call",
+          "operand": "System.Void System.Object::.ctor()"
+        },
+        {
+          "offset": 6,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 7,
+          "op": "newobj",
+          "operand": "System.Void System.Collections.Generic.List\u00601\u003CGangMember\u003E::.ctor()"
+        },
+        {
+          "offset": 12,
+          "op": "call",
+          "operand": "System.Void Gang::set_Members(System.Collections.Generic.List\u00601\u003CGangMember\u003E)"
+        },
+        {
+          "offset": 17,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    }
+  ]
+}

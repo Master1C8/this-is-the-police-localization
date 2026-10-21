@@ -1,0 +1,15 @@
+{
+  "rolePolicy": {
+    "serviceSpeaker": "Native CHURCH0001..0007 through ChurchMission.Description (Id+_TEXT), with ChurchBishopName service/backlog/money bindings. Approved neutral wording remains binding except where source expressly encodes gender.",
+    "gangSpeaker": "Gang0004-member1 is independently male/he-him in source/reference-list. Identity with service contact unconfirmed in reference-list and glossary-sources.md. No gang pronoun evidence transferred.",
+    "CHURCH0003_TEXT": "Independently accepted explicit-source exception: «I'm a man of broad views» directly self-describes a man within this utterance. Current «я человек широких взглядов и давно смирился» retains that information through masculine agreement without adding sex inference. This does not authorize masculine past/adjective forms in other source-neutral service utterances."
+  },
+  "correctedUnits": {
+    "CHURCH0002_TEXT": "«моё решение — возвести» expresses completed decision and retained current intent, with planned foundation, developer price rise, schedule threat, orders and concrete threat preserved; no personal gender marker.",
+    "CHURCH0004_TEXT": "«давно закрываю глаза» carries ongoing present-perfect tolerance; «мне быстро удалось найти» preserves speaker agency, successful replacement and unaffected production; «Не сомневаюсь» preserves certainty. Three avoidable personal markers removed; source-explicit male new doctor still correctly he/him.",
+    "CHURCH0005_TEXT": "Wanting, invitation, initial behavior, overdose/orgy discovery, completed cancellation and refund demand precede refusal. «Приглашение от меня получила» and «Концерт мною отменён» explicitly retain speaker agency; the coordinated refund-demand passive continues that speaker action. Concert past cancellation is expressed as a completed result, not a new prospective order. Repeated «музыкантам/музыканты» is understandable and no objective correction is warranted. Masculine humble band members/prostitutes are explicit source facts, not the service speaker."
+  },
+  "otherDeltaRows": "All27 service labels/messages/descriptions and14 screened potentially related criminal/news/event rows plus7direct descriptions read in full. Terminology, eulogies/phone distinction, prices/gift, drug colors/rituals, forged-letter allegation/modality, blackmail attribution and white-jeep mention retained. These are screened separate roles, not a merger proof.",
+  "priorFinding": "RU-IDR01-001 resolved in current candidate by three directly authored repairs after expanded owning-family screening; previous review remains immutable.",
+  "authorScreeningReconciliation": "All48 author-screening before rows verified equal pinned baseline. Current48source/target rows actually read; all3 complete before/after replacements separately read from adjudication. No model-read credit inferred from author receipts."
+}

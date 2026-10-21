@@ -1,0 +1,100 @@
+{
+  "kind": "working-music-decisions-not-final-acceptance",
+  "sourcePreservation": [
+    {
+      "id": "VINYL0032_ARTIST",
+      "value": "Pearce-Pickering Barrelhouse Jazz Band",
+      "reason": "Unchanged group/stage name"
+    },
+    {
+      "id": "VINYL0036_ARTIST",
+      "value": "Pearce-Pickering Barrelhouse Jazz Band",
+      "reason": "Unchanged group/stage name"
+    },
+    {
+      "id": "VINYL0038_ARTIST",
+      "value": "OGRE",
+      "reason": "Unchanged group/stage name"
+    },
+    {
+      "id": "VINYL0039_ARTIST",
+      "value": "OGRE",
+      "reason": "Unchanged group/stage name"
+    },
+    {
+      "id": "VINYL0040_ARTIST",
+      "value": "OGRE",
+      "reason": "Unchanged group/stage name"
+    },
+    {
+      "id": "VINYL0046_TITLE",
+      "value": "Sweet Ginger Green",
+      "reason": "Provisional official title; final editorial decision pending"
+    },
+    {
+      "id": "VINYL0046_ARTIST",
+      "value": "Pearce-Pickering Ragtime Five",
+      "reason": "Unchanged group/stage name"
+    },
+    {
+      "id": "VINYL0048_ARTIST",
+      "value": "Original Salty Dogs",
+      "reason": "Unchanged group/stage name"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "VINYL0009_TITLE",
+      "decision": "Translate the supplied French title meaning; retain the supplied Chopin attribution without adding a musicological authorship claim or correction."
+    },
+    {
+      "ids": [
+        "VINYL0004_TITLE",
+        "VINYL0008_TITLE",
+        "VINYL0014_TITLE"
+      ],
+      "decision": "English C major, C minor and B major mapped to Russian tonal names. Do not read English B as German B-flat."
+    },
+    {
+      "id": "VINYL0035_REVIEW",
+      "decision": "All family members retain the threatened beheading, not just the messenger."
+    },
+    {
+      "id": "VINYL0040_REVIEW",
+      "decision": "Repaired initial obligation wording. Narrator chooses to save tape first, then sick wife; speaker gender not inferred from having a wife."
+    },
+    {
+      "id": "VINYL0034_REVIEW",
+      "decision": "Historical-present retelling avoids unproven narrator gender. Awkward source asked about the miracle of the universe currently read as asking for a miracle; this distinction remains pending final semantic decision."
+    },
+    {
+      "ids": [
+        "VINYL0030_TITLE",
+        "VINYL0033_TITLE",
+        "VINYL0045_TITLE",
+        "VINYL0046_TITLE"
+      ],
+      "decision": "Chimin, Singin Em and Mirkbo title readings are working drafts; Sweet Ginger Green remains original because current sources do not establish the intended proper-name/wordplay reading. No final title acceptance claimed."
+    }
+  ],
+  "externalChecks": [
+    {
+      "url": "https://musopen.org/music/composer/frederic-chopin/pieces/",
+      "use": "Primary music catalog confirms supplied Nocturne Oubliee title spelling and source attribution; Russian auto-translations not adopted."
+    },
+    {
+      "url": "https://www.qobuz.com/us-en/album/riverboat-days-bob-barnard/d853o6ks15641",
+      "use": "Distributor catalog for Old Mirkbo Reach and album context; no lyrics or translated wording used."
+    },
+    {
+      "url": "https://open.spotify.com/album/6VAANj1fWYAbQ3D5ED7EnQ",
+      "use": "Official distributed Riverboat Days track/artist metadata; not evidence for an official Russian title."
+    },
+    {
+      "url": "https://www.stompoff.dickbaker.org/Stomp%20Off%20Index.pdf",
+      "use": "Label discography lists Sweet Ginger Green with Tom Pickering; does not resolve title meaning."
+    }
+  ],
+  "existingRussianGameLocalizationConsulted": false,
+  "finalSemanticAcceptance": "pending"
+}

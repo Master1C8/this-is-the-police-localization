@@ -1,0 +1,87 @@
+{
+  "kind": "bounded-author-native-UI-upstream-source-role-closure",
+  "uiDecisionGroup": 7,
+  "serializedWitnessLabels": 12,
+  "sourceAssemblySha256": "cea2625276f2503b77c0b2d620f284288c3dce6d54726f8b38c184c3a81171b6",
+  "candidateSha256": "1b31ca900e66a14fcb8bed6070f1863e869293e189692b649eb9788c8e3c6259",
+  "actualILMethodsRead": 5,
+  "evidence": {
+    "collection-index.json": "ce1600a53f77f8aeb3476c71c282621ab9749f7d7f7ddd61f33f8e3357a57252",
+    "witness-setters.json": "774b50ca2589a073a1d70ad343988e5c497381c1bee41c34b9eb8a6207cf105a",
+    "pattern-index.json": "425a33709b1879680e3089ab177c9e4ceca64e37bdeef364335f0a6bfbb9b86d",
+    "expert-setters.json": "a23ccdcd4fac35779762b8eed91cc251858f36e84d6bd4e636564cd8d726ebb4"
+  },
+  "decisions": [
+    "StaticInvestigation.Initialize sets WitnessNames to LocalizedTextCollection(Id+_WITNESS), before the native investigation screen reads names.",
+    "RGInvestigation.Initialize uses LocalizedTextCollectionPattern(RGIClueTitle); its indexer localizes the pattern first, then formats index+1. RGISuspectName uses the same path.",
+    "SerialKillerEvent constructor sets ExpertNames prefix SerialKillerWitnessName. The ordinary collection indexer appends index+1 and calls TextDatabase.GetLocalizedText.",
+    "All recorded canonical direct witness/expert collection setters therefore resolve English-visible text through the full shared main table. Mock DRUNKEN WITNESS labels are replaced before use; no new fixed source text found.",
+    "Empty SerialKillerWitnessName5 source/target stays empty; no invented expert name."
+  ],
+  "boundedSourceTargetReadback": [
+    {
+      "uid": "TextDatabase/01263",
+      "ordinal": 1263,
+      "id": "SerialKillerWitnessName1",
+      "source": "Detectives",
+      "target": "Детективы",
+      "protectedTokens": []
+    },
+    {
+      "uid": "TextDatabase/01265",
+      "ordinal": 1265,
+      "id": "SerialKillerWitnessName2",
+      "source": "Medical Examiner",
+      "target": "Судмедэксперт",
+      "protectedTokens": []
+    },
+    {
+      "uid": "TextDatabase/01267",
+      "ordinal": 1267,
+      "id": "SerialKillerWitnessName3",
+      "source": "Blood Expert",
+      "target": "Эксперт по следам крови",
+      "protectedTokens": []
+    },
+    {
+      "uid": "TextDatabase/01269",
+      "ordinal": 1269,
+      "id": "SerialKillerWitnessName4",
+      "source": "Criminal Profiler",
+      "target": "Криминальный психолог",
+      "protectedTokens": []
+    },
+    {
+      "uid": "TextDatabase/01271",
+      "ordinal": 1271,
+      "id": "SerialKillerWitnessName5",
+      "source": "",
+      "target": "",
+      "protectedTokens": []
+    },
+    {
+      "uid": "TextDatabase/01617",
+      "ordinal": 1617,
+      "id": "RGISuspectName",
+      "source": "Suspect {0}",
+      "target": "Подозреваемый {0}",
+      "protectedTokens": [
+        "{0}"
+      ]
+    },
+    {
+      "uid": "TextDatabase/01618",
+      "ordinal": 1618,
+      "id": "RGIClueTitle",
+      "source": "Clue {0}",
+      "target": "Улика {0}",
+      "protectedTokens": [
+        "{0}"
+      ]
+    }
+  ],
+  "newTranslationGenerated": false,
+  "newWholeTextSemanticReadsCredited": 0,
+  "independentReview": "not-run for this source-role closure; current accepted text unaffected",
+  "limits": "Canonical direct setter/dataflow proof only; no new native investigation outcome or broad full-source gate inferred."
+}

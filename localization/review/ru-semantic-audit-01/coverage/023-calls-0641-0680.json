@@ -1,0 +1,108 @@
+{
+  "kind": "actual-source-target-semantic-read-receipt",
+  "reviewer": "assigned assistant; original author; not independent",
+  "auditManifestSha256": "5fbf56045003a449c1781ef51b34a369d580f8b8ffb24583a32c37ec8c0ec978",
+  "batch": "localization/ru/batches/023-calls-0641-0680.jsonl",
+  "batchSha256": "fb1a27aa954a484513892bd15a887d02ff307d0349baf11b2a463963c2f26049",
+  "range": [
+    0,
+    47
+  ],
+  "reviewedFields": [
+    "complete English source",
+    "complete Russian target"
+  ],
+  "reviewedUids": [
+    "TextDatabase/02946",
+    "TextDatabase/02948",
+    "TextDatabase/02949",
+    "TextDatabase/02950",
+    "TextDatabase/02952",
+    "TextDatabase/02953",
+    "TextDatabase/02954",
+    "TextDatabase/02956",
+    "TextDatabase/02958",
+    "TextDatabase/02960",
+    "TextDatabase/02962",
+    "TextDatabase/02964",
+    "TextDatabase/02966",
+    "TextDatabase/02967",
+    "TextDatabase/02968",
+    "TextDatabase/02970",
+    "TextDatabase/02972",
+    "TextDatabase/02974",
+    "TextDatabase/02975",
+    "TextDatabase/02976",
+    "TextDatabase/02978",
+    "TextDatabase/02980",
+    "TextDatabase/02982",
+    "TextDatabase/02984",
+    "TextDatabase/02985",
+    "TextDatabase/02986",
+    "TextDatabase/02988",
+    "TextDatabase/02990",
+    "TextDatabase/02991",
+    "TextDatabase/02992",
+    "TextDatabase/02994",
+    "TextDatabase/02996",
+    "TextDatabase/02998",
+    "TextDatabase/03000",
+    "TextDatabase/03001",
+    "TextDatabase/03002",
+    "TextDatabase/03004",
+    "TextDatabase/03006",
+    "TextDatabase/03008",
+    "TextDatabase/03010",
+    "TextDatabase/03012",
+    "TextDatabase/03013",
+    "TextDatabase/03014",
+    "TextDatabase/03016",
+    "TextDatabase/03018",
+    "TextDatabase/03020",
+    "TextDatabase/03022",
+    "TextDatabase/03024"
+  ],
+  "fieldsRead": 48,
+  "findings": [
+    {
+      "id": "CRIME0641_DESC",
+      "type": "characterization",
+      "reason": "Vicious describes cruelty, not the experience or seasoned status conveyed by матёрые.",
+      "proposedReplacements": [
+        {
+          "before": "«Матёрые преступники»",
+          "after": "«Жестокие преступники»"
+        }
+      ],
+      "uid": "TextDatabase/02946",
+      "observedTarget": "Мужчина случайно зашёл в подсобку и увидел, как подозрительные люди печатают банкноты на станках. «Матёрые преступники» тут же схватили его, под дулом оружия вывели наружу и велели забыть об увиденном.",
+      "proposedTarget": "Мужчина случайно зашёл в подсобку и увидел, как подозрительные люди печатают банкноты на станках. «Жестокие преступники» тут же схватили его, под дулом оружия вывели наружу и велели забыть об увиденном.",
+      "status": "queued; apply after complete audit findings collected"
+    },
+    {
+      "id": "CRIME0674_REPORT",
+      "type": "unestablished-client-gender",
+      "reason": "Female-style bag does not establish that the client who forgot it was a woman.",
+      "proposedReplacements": [
+        {
+          "before": "Обычная женская сумочка: торопившаяся клиентка забыла её в салоне.",
+          "after": "Кто-то из клиентов салона в спешке забыл обычную женскую сумочку."
+        }
+      ],
+      "uid": "TextDatabase/03013",
+      "observedTarget": "Динамита в сумке не оказалось. Обычная женская сумочка: торопившаяся клиентка забыла её в салоне.",
+      "proposedTarget": "Динамита в сумке не оказалось. Кто-то из клиентов салона в спешке забыл обычную женскую сумочку.",
+      "status": "queued; apply after complete audit findings collected"
+    }
+  ],
+  "reviewNotes": [
+    "All 48 complete English/Russian pairs read in three bounded views without truncation.",
+    "Paired false alarms reviewed: athlete equipment bags, recycled-paper tickets, romantic prison disappearance, convicted rapist innocence claim, pomegranates/grenades, eye drops, squirrel and forgotten salon bag.",
+    "Pomegranate/grenade homonym remains distinguishable in Russian from vegetable-vendor context and the explicit modifier combat for grenades.",
+    "Checked two unattended bags, couple hundred tickets, three knife intruders, five drugged lake swimmers, two life sentences, two mango customers, twenty bucks, three hundred years and bridge drag racers.",
+    "Explicit female old parishioner and hairdresser supported in source/follow-up. No client gender inferred from a handbag.",
+    "Preserved hostage-body disposal, threatened torture/abuse, armed false-money printing, war trophies with live ammunition and attributed threat to bury a funeral-home vandal. No existing Russian localization consulted; target unchanged."
+  ],
+  "runtimeLayout": "not established by this read",
+  "coverageMeaning": "48 actual source-target reads; not whole-corpus acceptance"
+}

@@ -1,0 +1,8 @@
+BuyConfirmationMessage
+ComingSoonDateSubtitle
+ComingSoonDiscountSubtitle
+PreorderBuyMessage
+CatalogTutorial2
+PokerQuitMessage
+PokerLostMessage
+SandboxPokerQuitMessage

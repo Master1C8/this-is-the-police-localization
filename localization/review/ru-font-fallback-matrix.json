@@ -1,0 +1,419 @@
+{
+  "schemaVersion": 1,
+  "status": "static-glyph-chain-only; actual face readability acceptance is separate",
+  "requiredCodepoints": [
+    1025,
+    1040,
+    1041,
+    1042,
+    1043,
+    1044,
+    1045,
+    1046,
+    1047,
+    1048,
+    1049,
+    1050,
+    1051,
+    1052,
+    1053,
+    1054,
+    1055,
+    1056,
+    1057,
+    1058,
+    1059,
+    1060,
+    1061,
+    1062,
+    1063,
+    1064,
+    1065,
+    1066,
+    1067,
+    1068,
+    1069,
+    1070,
+    1071,
+    1072,
+    1073,
+    1074,
+    1075,
+    1076,
+    1077,
+    1078,
+    1079,
+    1080,
+    1081,
+    1082,
+    1083,
+    1084,
+    1085,
+    1086,
+    1087,
+    1088,
+    1089,
+    1090,
+    1091,
+    1092,
+    1093,
+    1094,
+    1095,
+    1096,
+    1097,
+    1098,
+    1099,
+    1100,
+    1101,
+    1102,
+    1103,
+    1105
+  ],
+  "probeFontIndexSha256": "148e35975367352a9fe1d1ef107cfdd5e2b3def2b10154237432e9bb048ceeb8",
+  "fonts": [
+    {
+      "asset": "resources.assets",
+      "pathId": 38770,
+      "name": "Chasing The Waves Snow Pen SDF",
+      "sourceSha256": "2787edb1835e2afe1cce67696b97336518875e93f73d3f54aab825e6d5ce3ad7",
+      "primaryRuMissing": 66,
+      "effectiveRuMissingWithProbe": 66,
+      "fallbackChain": []
+    },
+    {
+      "asset": "resources.assets",
+      "pathId": 38771,
+      "name": "ZhiXiu Lin Regular Script SDF",
+      "sourceSha256": "7a74932846f99fafd6d73eecd6f2fa4a9ba93b1172e879358e5273b571a6b008",
+      "primaryRuMissing": 66,
+      "effectiveRuMissingWithProbe": 66,
+      "fallbackChain": []
+    },
+    {
+      "asset": "resources.assets",
+      "pathId": 38772,
+      "name": "GiveYouGlory SDF",
+      "sourceSha256": "af7184cef21b26be671e050dfb503cb0b052337df3a334d76080f447fd8f1e05",
+      "primaryRuMissing": 66,
+      "effectiveRuMissingWithProbe": 0,
+      "fallbackChain": [
+        "MarckScript-Regular SDF",
+        "ZhiXiu Lin Regular Script SDF",
+        "NanumBrushScript-Regular SDF",
+        "ZhiXiu Lin Regular Script SDF",
+        "NanumBrushScript-Regular SDF",
+        "Aihara Hude Moji Kaisho SDF"
+      ]
+    },
+    {
+      "asset": "resources.assets",
+      "pathId": 38773,
+      "name": "GloriaHallelujah SDF",
+      "sourceSha256": "edf9b85bb94a10aebc48c623e553bc226533508bd3e83036be06fe50f54cae30",
+      "primaryRuMissing": 66,
+      "effectiveRuMissingWithProbe": 0,
+      "fallbackChain": [
+        "MarckScript-Regular SDF",
+        "ZhiXiu Lin Regular Script SDF",
+        "NanumBrushScript-Regular SDF",
+        "ZhiXiu Lin Regular Script SDF",
+        "NanumBrushScript-Regular SDF",
+        "Dining Message SDF"
+      ]
+    },
+    {
+      "asset": "resources.assets",
+      "pathId": 38774,
+      "name": "LCDMonoWinTT SDF",
+      "sourceSha256": "f483106a85620fe4e50330b9e9ae655314cc4a5de68c0955b75b3739800daf67",
+      "primaryRuMissing": 66,
+      "effectiveRuMissingWithProbe": 0,
+      "fallbackChain": []
+    },
+    {
+      "asset": "resources.assets",
+      "pathId": 38775,
+      "name": "MarckScript-Regular SDF",
+      "sourceSha256": "058b274afa746c51073a80fc51cac3e900da3e72227ca6dbaa51f6b16c8c4f60",
+      "primaryRuMissing": 0,
+      "effectiveRuMissingWithProbe": 0,
+      "fallbackChain": [
+        "ZhiXiu Lin Regular Script SDF",
+        "NanumBrushScript-Regular SDF"
+      ]
+    },
+    {
+      "asset": "resources.assets",
+      "pathId": 38776,
+      "name": "NothingYouCouldDo SDF",
+      "sourceSha256": "a6e44f5af32b0c2102ff5881cb5617f3eb45770abebc2e6188531d54210f0f72",
+      "primaryRuMissing": 66,
+      "effectiveRuMissingWithProbe": 0,
+      "fallbackChain": [
+        "MarckScript-Regular SDF",
+        "ZhiXiu Lin Regular Script SDF",
+        "NanumBrushScript-Regular SDF",
+        "Chasing The Waves Snow Pen SDF",
+        "NanumBrushScript-Regular SDF",
+        "Dining Message SDF"
+      ]
+    },
+    {
+      "asset": "resources.assets",
+      "pathId": 38777,
+      "name": "RobotoCondensed-Regular SDF",
+      "sourceSha256": "8128e456a7ec6e1289a32a4843393d62d014d2e238dbff2a8f1df757747c3da3",
+      "primaryRuMissing": 0,
+      "effectiveRuMissingWithProbe": 0,
+      "fallbackChain": [
+        "SourceHanSans-Normal SDF",
+        "UnDotum SDF",
+        "Ume Gothic SDF"
+      ]
+    },
+    {
+      "asset": "resources.assets",
+      "pathId": 38778,
+      "name": "RobotoSlab-Regular SDF",
+      "sourceSha256": "8f71d97b8f7babe8adbfc467fe8a3efad5a99d0c1f19cc22f6534d124b858d06",
+      "primaryRuMissing": 0,
+      "effectiveRuMissingWithProbe": 0,
+      "fallbackChain": [
+        "SourceHanSans-Normal SDF",
+        "Ume Gothic SDF"
+      ]
+    },
+    {
+      "asset": "resources.assets",
+      "pathId": 38779,
+      "name": "Aihara Hude Moji Kaisho SDF",
+      "sourceSha256": "c83c2b89252702480acf27d685fb1e5541f1e171fbe5fa08f5d0f70816bb3bcb",
+      "primaryRuMissing": 66,
+      "effectiveRuMissingWithProbe": 66,
+      "fallbackChain": []
+    },
+    {
+      "asset": "resources.assets",
+      "pathId": 38780,
+      "name": "Dining Message SDF",
+      "sourceSha256": "a9d0cbbd930f6b418e52110f036494c59d44890a8f6e6ba9c4a00cbd4ff8c76a",
+      "primaryRuMissing": 66,
+      "effectiveRuMissingWithProbe": 66,
+      "fallbackChain": []
+    },
+    {
+      "asset": "resources.assets",
+      "pathId": 38781,
+      "name": "NanumBrushScript-Regular SDF",
+      "sourceSha256": "93664531bd8da7169fcf8a599abaab5dd2c2d9aac36db977e6374a93b2fb2df6",
+      "primaryRuMissing": 66,
+      "effectiveRuMissingWithProbe": 66,
+      "fallbackChain": []
+    },
+    {
+      "asset": "sharedassets0.assets",
+      "pathId": 133,
+      "name": "SourceHanSans-Bold SDF",
+      "sourceSha256": "2fe44c98b60dba897b5a1896631e2b278745eecc90ab906ba2a1525402e2eb85",
+      "primaryRuMissing": 66,
+      "effectiveRuMissingWithProbe": 66,
+      "fallbackChain": []
+    },
+    {
+      "asset": "sharedassets0.assets",
+      "pathId": 134,
+      "name": "SourceHanSans-ExtraLight SDF",
+      "sourceSha256": "d5cebfb1d2aeb534bc1ec452d05f3a261a9d64f1bc765a9d939c7ea31d3e67a9",
+      "primaryRuMissing": 66,
+      "effectiveRuMissingWithProbe": 66,
+      "fallbackChain": []
+    },
+    {
+      "asset": "sharedassets0.assets",
+      "pathId": 135,
+      "name": "SourceHanSans-Heavy Bold SDF",
+      "sourceSha256": "81c8c92fe9df97b49e0acb0b6ea0baf90361187ef84912b36b14bfc47cd9e677",
+      "primaryRuMissing": 66,
+      "effectiveRuMissingWithProbe": 66,
+      "fallbackChain": []
+    },
+    {
+      "asset": "sharedassets0.assets",
+      "pathId": 136,
+      "name": "SourceHanSans-Normal SDF",
+      "sourceSha256": "616d7d684f4d2ed0793a82809fc5b4786da774cecc93c27ecf5fe1162922b3db",
+      "primaryRuMissing": 66,
+      "effectiveRuMissingWithProbe": 66,
+      "fallbackChain": []
+    },
+    {
+      "asset": "sharedassets0.assets",
+      "pathId": 137,
+      "name": "Roboto-Bold SDF",
+      "sourceSha256": "7aedbd0892e502f8dcec6ae2b5c44c061437a70101d4ca43c0c78001149f9151",
+      "primaryRuMissing": 0,
+      "effectiveRuMissingWithProbe": 0,
+      "fallbackChain": [
+        "SourceHanSans-Bold SDF",
+        "UnDotumBold SDF",
+        "Ume Gothic Bold SDF"
+      ]
+    },
+    {
+      "asset": "sharedassets0.assets",
+      "pathId": 138,
+      "name": "Roboto-Regular SDF",
+      "sourceSha256": "78d52fb642160527e48427b6faa289f28f18912edbf2d8bec8b6be5b71751744",
+      "primaryRuMissing": 0,
+      "effectiveRuMissingWithProbe": 0,
+      "fallbackChain": [
+        "SourceHanSans-Normal SDF",
+        "UnDotum SDF",
+        "Ume Gothic SDF"
+      ]
+    },
+    {
+      "asset": "sharedassets0.assets",
+      "pathId": 139,
+      "name": "Roboto-Thin SDF",
+      "sourceSha256": "0f35b713fbcc0ae1538a4d8b52df2b02a9217e4b468f93c6cee01b208f6f73ef",
+      "primaryRuMissing": 0,
+      "effectiveRuMissingWithProbe": 0,
+      "fallbackChain": [
+        "SourceHanSans-ExtraLight SDF",
+        "Baekmuk Dotum SDF",
+        "Chogokuboso Gothic SDF"
+      ]
+    },
+    {
+      "asset": "sharedassets0.assets",
+      "pathId": 140,
+      "name": "Chogokuboso Gothic SDF",
+      "sourceSha256": "49bb1d862f6ceb1274181ccc41ea136e7edc62fb3c6b0155f6eed8e0e1ce1ffc",
+      "primaryRuMissing": 66,
+      "effectiveRuMissingWithProbe": 66,
+      "fallbackChain": []
+    },
+    {
+      "asset": "sharedassets0.assets",
+      "pathId": 141,
+      "name": "Kei SDF",
+      "sourceSha256": "5753cdf86a24bda8b69beba65e1f29c33c9e4a5c291276e60607ad4eafee5eef",
+      "primaryRuMissing": 66,
+      "effectiveRuMissingWithProbe": 66,
+      "fallbackChain": []
+    },
+    {
+      "asset": "sharedassets0.assets",
+      "pathId": 142,
+      "name": "Ume Gothic Bold SDF",
+      "sourceSha256": "604540bca7c7959ed60403f43fc2f42e35b1d4636b1d9187ef1bbbada57633bc",
+      "primaryRuMissing": 66,
+      "effectiveRuMissingWithProbe": 66,
+      "fallbackChain": []
+    },
+    {
+      "asset": "sharedassets0.assets",
+      "pathId": 143,
+      "name": "Ume Gothic SDF",
+      "sourceSha256": "7488fbeeff1d1bc6ffc1e8b62dfbcfc02299617e6c4c7867b9ef518c823ba816",
+      "primaryRuMissing": 66,
+      "effectiveRuMissingWithProbe": 66,
+      "fallbackChain": []
+    },
+    {
+      "asset": "sharedassets0.assets",
+      "pathId": 144,
+      "name": "Baekmuk Dotum SDF",
+      "sourceSha256": "49454b69a8766bf44fd2593b3c7e6e1b6c6219cb3494aa00367a08175d686da6",
+      "primaryRuMissing": 66,
+      "effectiveRuMissingWithProbe": 66,
+      "fallbackChain": []
+    },
+    {
+      "asset": "sharedassets0.assets",
+      "pathId": 145,
+      "name": "Baekmuk Headline SDF",
+      "sourceSha256": "d058e5553a0f7a2e22632eb98b0a249796ef93752bd38b04967a72bdf14677da",
+      "primaryRuMissing": 66,
+      "effectiveRuMissingWithProbe": 66,
+      "fallbackChain": []
+    },
+    {
+      "asset": "sharedassets0.assets",
+      "pathId": 146,
+      "name": "UnDotum SDF",
+      "sourceSha256": "41e099b86ecc4dda299ba253ad43deed3e945347ebde2ce6d6d6516223303a0f",
+      "primaryRuMissing": 66,
+      "effectiveRuMissingWithProbe": 66,
+      "fallbackChain": []
+    },
+    {
+      "asset": "sharedassets0.assets",
+      "pathId": 147,
+      "name": "UnDotumBold SDF",
+      "sourceSha256": "ff4251892f47439958fc7c3a74baf7ae95f6c9f870672df587ce572d84b81a8b",
+      "primaryRuMissing": 66,
+      "effectiveRuMissingWithProbe": 66,
+      "fallbackChain": []
+    },
+    {
+      "asset": "sharedassets0.assets",
+      "pathId": 149,
+      "name": "Roboto-Black SDF",
+      "sourceSha256": "1ba71140d70f86e963dcbc0e8405adaa297ed5d481eac56ba91c6191159ff74b",
+      "primaryRuMissing": 0,
+      "effectiveRuMissingWithProbe": 0,
+      "fallbackChain": [
+        "SourceHanSans-Heavy Bold SDF",
+        "Baekmuk Headline SDF",
+        "Kei SDF"
+      ]
+    },
+    {
+      "asset": "sharedassets12.assets",
+      "pathId": 248,
+      "name": "Silkscreen SDF",
+      "sourceSha256": "13ec3993699f6d5b17e4c167da7ae1d6301a0222e805221d409a8b8ee940cdc4",
+      "primaryRuMissing": 66,
+      "effectiveRuMissingWithProbe": 0,
+      "fallbackChain": []
+    },
+    {
+      "asset": "sharedassets13.assets",
+      "pathId": 117,
+      "name": "Silkscreen-Bold SDF",
+      "sourceSha256": "c2b1ceaf345dc5c6559b0645c5e857bc8b6ba22b1c320cea862f4ddc77f8ecd6",
+      "primaryRuMissing": 66,
+      "effectiveRuMissingWithProbe": 0,
+      "fallbackChain": []
+    },
+    {
+      "asset": "sharedassets2.assets",
+      "pathId": 1351,
+      "name": "Lato-Black SDF",
+      "sourceSha256": "6714cc3b97241b2c9f23a0c8ff38ba5d060b3274114eefc3e46defaa394fca54",
+      "primaryRuMissing": 0,
+      "effectiveRuMissingWithProbe": 0,
+      "fallbackChain": [
+        "SourceHanSans-Heavy Bold SDF",
+        "Baekmuk Headline SDF",
+        "Kei SDF"
+      ]
+    },
+    {
+      "asset": "sharedassets2.assets",
+      "pathId": 1352,
+      "name": "OpenSans-ExtraBold SDF",
+      "sourceSha256": "f66a689f9b7b8bf7e421e47650ad4d292030cca05fb5b836e2bef051f8f06f21",
+      "primaryRuMissing": 0,
+      "effectiveRuMissingWithProbe": 0,
+      "fallbackChain": [
+        "SourceHanSans-Heavy Bold SDF",
+        "Baekmuk Headline SDF",
+        "Kei SDF"
+      ]
+    }
+  ],
+  "limits": "Asian-only standalone faces may have no Russian glyphs; locale role reachability is not inferred. No final-corpus glyph audit. Handwriting already resolves to packaged MarckScript via its original fallback chain."
+}

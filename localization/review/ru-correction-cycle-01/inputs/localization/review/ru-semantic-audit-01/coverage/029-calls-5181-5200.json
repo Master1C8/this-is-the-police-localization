@@ -1,0 +1,97 @@
+{
+  "kind": "actual-source-target-semantic-read-receipt",
+  "reviewer": "assigned assistant; original author; not independent",
+  "auditManifestSha256": "5fbf56045003a449c1781ef51b34a369d580f8b8ffb24583a32c37ec8c0ec978",
+  "batch": "localization/ru/batches/029-calls-5181-5200.jsonl",
+  "batchSha256": "7ef6d552790141dba013b430d647bfbbad42d3d2666d7b119db329528624c664",
+  "range": [
+    0,
+    18
+  ],
+  "reviewedFields": [
+    "complete English source",
+    "complete Russian target"
+  ],
+  "reviewedUids": [
+    "TextDatabase/03426",
+    "TextDatabase/03428",
+    "TextDatabase/03430",
+    "TextDatabase/03432",
+    "TextDatabase/03434",
+    "TextDatabase/03436",
+    "TextDatabase/03438",
+    "TextDatabase/03440",
+    "TextDatabase/03442",
+    "TextDatabase/03444",
+    "TextDatabase/03446",
+    "TextDatabase/03448",
+    "TextDatabase/03450",
+    "TextDatabase/03452",
+    "TextDatabase/03454",
+    "TextDatabase/03456",
+    "TextDatabase/03460",
+    "TextDatabase/03462",
+    "TextDatabase/03464"
+  ],
+  "fieldsRead": 19,
+  "findings": [
+    {
+      "id": "CRIME5187_DESC",
+      "type": "certainty",
+      "reason": "Could kill someone is a possible consequence, not guaranteed.",
+      "proposedReplacements": [
+        {
+          "before": "Уронят эту штуку — кого-нибудь убьют",
+          "after": "Уронят эту штуку — могут кого-нибудь убить"
+        }
+      ],
+      "uid": "TextDatabase/03438",
+      "observedTarget": "Несколько пьяных качков навесили на штангу предельный вес и теперь пытаются как можно дольше удержать её на весу. «Они уже пришли в стельку пьяные и продолжают пить. Уронят эту штуку — кого-нибудь убьют».",
+      "proposedTarget": "Несколько пьяных качков навесили на штангу предельный вес и теперь пытаются как можно дольше удержать её на весу. «Они уже пришли в стельку пьяные и продолжают пить. Уронят эту штуку — могут кого-нибудь убить».",
+      "status": "queued; apply after complete audit findings collected"
+    },
+    {
+      "id": "CRIME5191_DESC",
+      "type": "unestablished-friend-gender-and-action",
+      "reason": "Friend is not identified as female; retain witness claim about smoking substances rather than dropping the action.",
+      "proposedReplacements": [
+        {
+          "before": "Стефани Агилар шла к подруге",
+          "after": "Стефани Агилар собиралась нанести дружеский визит"
+        },
+        {
+          "before": "Видимо, ангельская пыль или клей.",
+          "after": "Видимо, курили ангельскую пыль или клей."
+        }
+      ],
+      "uid": "TextDatabase/03446",
+      "observedTarget": "Стефани Агилар шла к подруге, но перепутала дверь и попала в соседнюю квартиру, где обнаружила крупную нарколабораторию. «Все лежали без сознания, — рассказывает пожилая женщина. — Видимо, ангельская пыль или клей. Думаю, меня даже не заметили».",
+      "proposedTarget": "Стефани Агилар собиралась нанести дружеский визит, но перепутала дверь и попала в соседнюю квартиру, где обнаружила крупную нарколабораторию. «Все лежали без сознания, — рассказывает пожилая женщина. — Видимо, курили ангельскую пыль или клей. Думаю, меня даже не заметили».",
+      "status": "queued; apply after complete audit findings collected"
+    },
+    {
+      "id": "CRIME5195_DESC",
+      "type": "count",
+      "reason": "About three dozen is about 36, not about 30.",
+      "proposedReplacements": [
+        {
+          "before": "около трёх десятков наркоманов",
+          "after": "около тридцати шести наркоманов"
+        }
+      ],
+      "uid": "TextDatabase/03454",
+      "observedTarget": "Информатор сообщил адрес одного из крупнейших наркопритонов города. По нашим сведениям, внутри около трёх десятков наркоманов, многие вооружены. Только за последние сутки там застрелили троих, а тела бросили гнить в углу.",
+      "proposedTarget": "Информатор сообщил адрес одного из крупнейших наркопритонов города. По нашим сведениям, внутри около тридцати шести наркоманов, многие вооружены. Только за последние сутки там застрелили троих, а тела бросили гнить в углу.",
+      "status": "queued; apply after complete audit findings collected"
+    }
+  ],
+  "reviewNotes": [
+    "All 19 complete English/Russian pairs read in one bounded view without truncation.",
+    "Explicit male Drew Bogdanovich and female Stephanie Aguilar are supported by source pronouns/descriptions. Unnamed friend gender remains unknown.",
+    "Checked seven armed animal activists and one immediate death, twelve money-printing machines, four armed apartment claimants, three people shot dead in the drug house, about ten farm visitors, three diners/two attackers/one death/two returning fire and about twelve suspected trafficked workers.",
+    "Retained explicit revolver and pistols, Molotov cocktails, dynamite-on-cat allegation, large fire with children present, possible lethal barbell fall, ambiguous crash migrant status and garage retreat.",
+    "Unusual smoking-glue witness statement preserved rather than silently rationalized. No existing Russian localization consulted; target unchanged."
+  ],
+  "runtimeLayout": "not established by this read",
+  "coverageMeaning": "19 actual source-target reads; not whole-corpus acceptance"
+}

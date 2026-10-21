@@ -1,0 +1,1626 @@
+[
+  {
+    "asset": "resources.assets",
+    "pathId": 41173,
+    "type": "MonoBehaviour",
+    "bytes": 712,
+    "class": "TextMeshPro",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 13880
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 162
+      },
+      "m_Name": "",
+      "m_Material": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_Color": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "m_RaycastTarget": 1,
+      "m_OnCullStateChanged": {
+        "m_PersistentCalls": {
+          "m_Calls": []
+        },
+        "m_TypeName": "UnityEngine.UI.MaskableGraphic+CullStateChangedEvent, UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null"
+      },
+      "m_text": "Sample text",
+      "m_isRightToLeft": 0,
+      "m_fontAsset": {
+        "m_FileID": 0,
+        "m_PathID": 38776
+      },
+      "m_sharedMaterial": {
+        "m_FileID": 0,
+        "m_PathID": 30
+      },
+      "m_fontSharedMaterials": [],
+      "m_fontMaterial": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_fontMaterials": [],
+      "m_fontColor32": {
+        "rgba": 4278190080
+      },
+      "m_fontColor": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 1.0
+      },
+      "m_enableVertexGradient": 0,
+      "m_fontColorGradient": {
+        "topLeft": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "topRight": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "bottomLeft": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "bottomRight": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        }
+      },
+      "m_fontColorGradientPreset": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_tintAllSprites": 0,
+      "m_overrideHtmlColors": 0,
+      "m_faceColor": {
+        "rgba": 4294967295
+      },
+      "m_outlineColor": {
+        "rgba": 4278190080
+      },
+      "m_fontSize": 8.0,
+      "m_fontSizeBase": 8.0,
+      "m_fontWeight": 400,
+      "m_enableAutoSizing": 0,
+      "m_fontSizeMin": 18.0,
+      "m_fontSizeMax": 72.0,
+      "m_fontStyle": 0,
+      "m_textAlignment": 4,
+      "m_characterSpacing": 0.0,
+      "m_lineSpacing": 0.0,
+      "m_lineSpacingMax": 0.0,
+      "m_paragraphSpacing": 0.0,
+      "m_charWidthMaxAdj": 0.0,
+      "m_enableWordWrapping": 0,
+      "m_wordWrappingRatios": 0.4000000059604645,
+      "m_enableAdaptiveJustification": 0,
+      "m_overflowMode": 0,
+      "m_enableKerning": 1,
+      "m_enableExtraPadding": 0,
+      "checkPaddingRequired": 0,
+      "m_isRichText": 1,
+      "m_parseCtrlCharacters": 1,
+      "m_isOrthographic": 0,
+      "m_isCullingEnabled": 0,
+      "m_ignoreCulling": 1,
+      "m_horizontalMapping": 0,
+      "m_verticalMapping": 0,
+      "m_useMaxVisibleDescender": 1,
+      "m_pageToDisplay": 1,
+      "m_margin": {
+        "x": 0.20000000298023224,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "m_textInfo": {
+        "textComponent": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "characterCount": 0,
+        "spriteCount": 0,
+        "spaceCount": 0,
+        "wordCount": 0,
+        "linkCount": 0,
+        "lineCount": 0,
+        "pageCount": 0,
+        "materialCount": 0
+      },
+      "m_havePropertiesChanged": 1,
+      "m_isUsingLegacyAnimationComponent": 0,
+      "m_isVolumetricText": 0,
+      "m_isInputParsingRequired": 1,
+      "m_inputSource": 0,
+      "m_uvOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_uvLineOffset": 0.0,
+      "m_hasFontAssetChanged": 0,
+      "m_renderer": {
+        "m_FileID": 0,
+        "m_PathID": 16288
+      },
+      "m_subTextObjects": [
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      ],
+      "m_maskType": 0,
+      "m_lineLength": 0.0,
+      "m_anchor": 10
+    },
+    "classification": "needs-review",
+    "reason": "World-space renderer omitted by old UI-only export; runtime may overwrite."
+  },
+  {
+    "asset": "resources.assets",
+    "pathId": 42310,
+    "type": "MonoBehaviour",
+    "bytes": 716,
+    "class": "TextMeshPro",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 14029
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 162
+      },
+      "m_Name": "",
+      "m_Material": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_Color": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "m_RaycastTarget": 1,
+      "m_OnCullStateChanged": {
+        "m_PersistentCalls": {
+          "m_Calls": []
+        },
+        "m_TypeName": "UnityEngine.UI.MaskableGraphic+CullStateChangedEvent, UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null"
+      },
+      "m_text": "Frank Sinatra",
+      "m_isRightToLeft": 0,
+      "m_fontAsset": {
+        "m_FileID": 2,
+        "m_PathID": 139
+      },
+      "m_sharedMaterial": {
+        "m_FileID": 2,
+        "m_PathID": 10
+      },
+      "m_fontSharedMaterials": [],
+      "m_fontMaterial": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_fontMaterials": [],
+      "m_fontColor32": {
+        "rgba": 4294967295
+      },
+      "m_fontColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "m_enableVertexGradient": 0,
+      "m_fontColorGradient": {
+        "topLeft": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "topRight": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "bottomLeft": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "bottomRight": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        }
+      },
+      "m_fontColorGradientPreset": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_tintAllSprites": 0,
+      "m_overrideHtmlColors": 0,
+      "m_faceColor": {
+        "rgba": 4294967295
+      },
+      "m_outlineColor": {
+        "rgba": 4278190080
+      },
+      "m_fontSize": 12.0,
+      "m_fontSizeBase": 12.0,
+      "m_fontWeight": 400,
+      "m_enableAutoSizing": 0,
+      "m_fontSizeMin": 18.0,
+      "m_fontSizeMax": 72.0,
+      "m_fontStyle": 0,
+      "m_textAlignment": 0,
+      "m_characterSpacing": 0.0,
+      "m_lineSpacing": 0.0,
+      "m_lineSpacingMax": 0.0,
+      "m_paragraphSpacing": 0.0,
+      "m_charWidthMaxAdj": 0.0,
+      "m_enableWordWrapping": 1,
+      "m_wordWrappingRatios": 0.4000000059604645,
+      "m_enableAdaptiveJustification": 0,
+      "m_overflowMode": 0,
+      "m_enableKerning": 1,
+      "m_enableExtraPadding": 0,
+      "checkPaddingRequired": 0,
+      "m_isRichText": 1,
+      "m_parseCtrlCharacters": 1,
+      "m_isOrthographic": 0,
+      "m_isCullingEnabled": 0,
+      "m_ignoreCulling": 1,
+      "m_horizontalMapping": 0,
+      "m_verticalMapping": 0,
+      "m_useMaxVisibleDescender": 1,
+      "m_pageToDisplay": 1,
+      "m_margin": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "m_textInfo": {
+        "textComponent": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "characterCount": 0,
+        "spriteCount": 0,
+        "spaceCount": 0,
+        "wordCount": 0,
+        "linkCount": 0,
+        "lineCount": 0,
+        "pageCount": 0,
+        "materialCount": 0
+      },
+      "m_havePropertiesChanged": 1,
+      "m_isUsingLegacyAnimationComponent": 0,
+      "m_isVolumetricText": 0,
+      "m_isInputParsingRequired": 1,
+      "m_inputSource": 0,
+      "m_uvOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_uvLineOffset": 0.0,
+      "m_hasFontAssetChanged": 0,
+      "m_renderer": {
+        "m_FileID": 0,
+        "m_PathID": 16267
+      },
+      "m_subTextObjects": [
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      ],
+      "m_maskType": 0,
+      "m_lineLength": 0.0,
+      "m_anchor": 10
+    },
+    "classification": "needs-review",
+    "reason": "World-space renderer omitted by old UI-only export; runtime may overwrite."
+  },
+  {
+    "asset": "resources.assets",
+    "pathId": 42547,
+    "type": "MonoBehaviour",
+    "bytes": 708,
+    "class": "TextMeshPro",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 15106
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 162
+      },
+      "m_Name": "",
+      "m_Material": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_Color": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "m_RaycastTarget": 1,
+      "m_OnCullStateChanged": {
+        "m_PersistentCalls": {
+          "m_Calls": []
+        },
+        "m_TypeName": "UnityEngine.UI.MaskableGraphic+CullStateChangedEvent, UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null"
+      },
+      "m_text": "01:03",
+      "m_isRightToLeft": 0,
+      "m_fontAsset": {
+        "m_FileID": 0,
+        "m_PathID": 38774
+      },
+      "m_sharedMaterial": {
+        "m_FileID": 0,
+        "m_PathID": 32
+      },
+      "m_fontSharedMaterials": [],
+      "m_fontMaterial": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_fontMaterials": [],
+      "m_fontColor32": {
+        "rgba": 4278190080
+      },
+      "m_fontColor": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 1.0
+      },
+      "m_enableVertexGradient": 0,
+      "m_fontColorGradient": {
+        "topLeft": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "topRight": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "bottomLeft": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "bottomRight": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        }
+      },
+      "m_fontColorGradientPreset": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_tintAllSprites": 0,
+      "m_overrideHtmlColors": 0,
+      "m_faceColor": {
+        "rgba": 4294967295
+      },
+      "m_outlineColor": {
+        "rgba": 4278190080
+      },
+      "m_fontSize": 30.0,
+      "m_fontSizeBase": 30.0,
+      "m_fontWeight": 400,
+      "m_enableAutoSizing": 0,
+      "m_fontSizeMin": 18.0,
+      "m_fontSizeMax": 72.0,
+      "m_fontStyle": 0,
+      "m_textAlignment": 5,
+      "m_characterSpacing": 0.0,
+      "m_lineSpacing": 0.0,
+      "m_lineSpacingMax": 0.0,
+      "m_paragraphSpacing": 0.0,
+      "m_charWidthMaxAdj": 0.0,
+      "m_enableWordWrapping": 0,
+      "m_wordWrappingRatios": 0.4000000059604645,
+      "m_enableAdaptiveJustification": 0,
+      "m_overflowMode": 0,
+      "m_enableKerning": 1,
+      "m_enableExtraPadding": 0,
+      "checkPaddingRequired": 0,
+      "m_isRichText": 1,
+      "m_parseCtrlCharacters": 1,
+      "m_isOrthographic": 0,
+      "m_isCullingEnabled": 0,
+      "m_ignoreCulling": 1,
+      "m_horizontalMapping": 0,
+      "m_verticalMapping": 0,
+      "m_useMaxVisibleDescender": 1,
+      "m_pageToDisplay": 1,
+      "m_margin": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "m_textInfo": {
+        "textComponent": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "characterCount": 0,
+        "spriteCount": 0,
+        "spaceCount": 0,
+        "wordCount": 0,
+        "linkCount": 0,
+        "lineCount": 0,
+        "pageCount": 0,
+        "materialCount": 0
+      },
+      "m_havePropertiesChanged": 1,
+      "m_isUsingLegacyAnimationComponent": 0,
+      "m_isVolumetricText": 0,
+      "m_isInputParsingRequired": 1,
+      "m_inputSource": 0,
+      "m_uvOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_uvLineOffset": 0.0,
+      "m_hasFontAssetChanged": 0,
+      "m_renderer": {
+        "m_FileID": 0,
+        "m_PathID": 16303
+      },
+      "m_subTextObjects": [
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      ],
+      "m_maskType": 0,
+      "m_lineLength": 0.0,
+      "m_anchor": 10
+    },
+    "classification": "needs-review",
+    "reason": "World-space renderer omitted by old UI-only export; runtime may overwrite."
+  },
+  {
+    "asset": "resources.assets",
+    "pathId": 47318,
+    "type": "MonoBehaviour",
+    "bytes": 716,
+    "class": "TextMeshPro",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 14221
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 162
+      },
+      "m_Name": "",
+      "m_Material": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_Color": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "m_RaycastTarget": 1,
+      "m_OnCullStateChanged": {
+        "m_PersistentCalls": {
+          "m_Calls": []
+        },
+        "m_TypeName": "UnityEngine.UI.MaskableGraphic+CullStateChangedEvent, UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null"
+      },
+      "m_text": "Come fly with me",
+      "m_isRightToLeft": 0,
+      "m_fontAsset": {
+        "m_FileID": 0,
+        "m_PathID": 38777
+      },
+      "m_sharedMaterial": {
+        "m_FileID": 0,
+        "m_PathID": 28
+      },
+      "m_fontSharedMaterials": [],
+      "m_fontMaterial": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_fontMaterials": [],
+      "m_fontColor32": {
+        "rgba": 4294967295
+      },
+      "m_fontColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "m_enableVertexGradient": 0,
+      "m_fontColorGradient": {
+        "topLeft": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "topRight": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "bottomLeft": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "bottomRight": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        }
+      },
+      "m_fontColorGradientPreset": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_tintAllSprites": 0,
+      "m_overrideHtmlColors": 0,
+      "m_faceColor": {
+        "rgba": 4294967295
+      },
+      "m_outlineColor": {
+        "rgba": 4278190080
+      },
+      "m_fontSize": 15.0,
+      "m_fontSizeBase": 15.0,
+      "m_fontWeight": 400,
+      "m_enableAutoSizing": 0,
+      "m_fontSizeMin": 18.0,
+      "m_fontSizeMax": 72.0,
+      "m_fontStyle": 17,
+      "m_textAlignment": 0,
+      "m_characterSpacing": 0.0,
+      "m_lineSpacing": 0.0,
+      "m_lineSpacingMax": 0.0,
+      "m_paragraphSpacing": 0.0,
+      "m_charWidthMaxAdj": 0.0,
+      "m_enableWordWrapping": 1,
+      "m_wordWrappingRatios": 0.4000000059604645,
+      "m_enableAdaptiveJustification": 0,
+      "m_overflowMode": 0,
+      "m_enableKerning": 1,
+      "m_enableExtraPadding": 0,
+      "checkPaddingRequired": 0,
+      "m_isRichText": 1,
+      "m_parseCtrlCharacters": 1,
+      "m_isOrthographic": 0,
+      "m_isCullingEnabled": 0,
+      "m_ignoreCulling": 1,
+      "m_horizontalMapping": 0,
+      "m_verticalMapping": 0,
+      "m_useMaxVisibleDescender": 1,
+      "m_pageToDisplay": 1,
+      "m_margin": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "m_textInfo": {
+        "textComponent": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "characterCount": 0,
+        "spriteCount": 0,
+        "spaceCount": 0,
+        "wordCount": 0,
+        "linkCount": 0,
+        "lineCount": 0,
+        "pageCount": 0,
+        "materialCount": 0
+      },
+      "m_havePropertiesChanged": 1,
+      "m_isUsingLegacyAnimationComponent": 0,
+      "m_isVolumetricText": 0,
+      "m_isInputParsingRequired": 1,
+      "m_inputSource": 0,
+      "m_uvOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_uvLineOffset": 0.0,
+      "m_hasFontAssetChanged": 0,
+      "m_renderer": {
+        "m_FileID": 0,
+        "m_PathID": 16241
+      },
+      "m_subTextObjects": [
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      ],
+      "m_maskType": 0,
+      "m_lineLength": 0.0,
+      "m_anchor": 10
+    },
+    "classification": "needs-review",
+    "reason": "World-space renderer omitted by old UI-only export; runtime may overwrite."
+  },
+  {
+    "asset": "resources.assets",
+    "pathId": 48205,
+    "type": "MonoBehaviour",
+    "bytes": 712,
+    "class": "TextMeshPro",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 15022
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 162
+      },
+      "m_Name": "",
+      "m_Material": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_Color": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "m_RaycastTarget": 1,
+      "m_OnCullStateChanged": {
+        "m_PersistentCalls": {
+          "m_Calls": []
+        },
+        "m_TypeName": "UnityEngine.UI.MaskableGraphic+CullStateChangedEvent, UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null"
+      },
+      "m_text": "Sample text",
+      "m_isRightToLeft": 0,
+      "m_fontAsset": {
+        "m_FileID": 0,
+        "m_PathID": 38776
+      },
+      "m_sharedMaterial": {
+        "m_FileID": 0,
+        "m_PathID": 30
+      },
+      "m_fontSharedMaterials": [],
+      "m_fontMaterial": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_fontMaterials": [],
+      "m_fontColor32": {
+        "rgba": 4278190080
+      },
+      "m_fontColor": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 1.0
+      },
+      "m_enableVertexGradient": 0,
+      "m_fontColorGradient": {
+        "topLeft": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "topRight": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "bottomLeft": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "bottomRight": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        }
+      },
+      "m_fontColorGradientPreset": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_tintAllSprites": 0,
+      "m_overrideHtmlColors": 0,
+      "m_faceColor": {
+        "rgba": 4294967295
+      },
+      "m_outlineColor": {
+        "rgba": 4278190080
+      },
+      "m_fontSize": 8.0,
+      "m_fontSizeBase": 8.0,
+      "m_fontWeight": 400,
+      "m_enableAutoSizing": 0,
+      "m_fontSizeMin": 18.0,
+      "m_fontSizeMax": 72.0,
+      "m_fontStyle": 0,
+      "m_textAlignment": 4,
+      "m_characterSpacing": 0.0,
+      "m_lineSpacing": 0.0,
+      "m_lineSpacingMax": 0.0,
+      "m_paragraphSpacing": 0.0,
+      "m_charWidthMaxAdj": 0.0,
+      "m_enableWordWrapping": 0,
+      "m_wordWrappingRatios": 0.4000000059604645,
+      "m_enableAdaptiveJustification": 0,
+      "m_overflowMode": 0,
+      "m_enableKerning": 1,
+      "m_enableExtraPadding": 0,
+      "checkPaddingRequired": 0,
+      "m_isRichText": 1,
+      "m_parseCtrlCharacters": 1,
+      "m_isOrthographic": 0,
+      "m_isCullingEnabled": 0,
+      "m_ignoreCulling": 1,
+      "m_horizontalMapping": 0,
+      "m_verticalMapping": 0,
+      "m_useMaxVisibleDescender": 1,
+      "m_pageToDisplay": 1,
+      "m_margin": {
+        "x": 0.20000000298023224,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "m_textInfo": {
+        "textComponent": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "characterCount": 0,
+        "spriteCount": 0,
+        "spaceCount": 0,
+        "wordCount": 0,
+        "linkCount": 0,
+        "lineCount": 0,
+        "pageCount": 0,
+        "materialCount": 0
+      },
+      "m_havePropertiesChanged": 1,
+      "m_isUsingLegacyAnimationComponent": 0,
+      "m_isVolumetricText": 0,
+      "m_isInputParsingRequired": 1,
+      "m_inputSource": 0,
+      "m_uvOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_uvLineOffset": 0.0,
+      "m_hasFontAssetChanged": 0,
+      "m_renderer": {
+        "m_FileID": 0,
+        "m_PathID": 16283
+      },
+      "m_subTextObjects": [
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      ],
+      "m_maskType": 0,
+      "m_lineLength": 0.0,
+      "m_anchor": 10
+    },
+    "classification": "needs-review",
+    "reason": "World-space renderer omitted by old UI-only export; runtime may overwrite."
+  },
+  {
+    "asset": "resources.assets",
+    "pathId": 50730,
+    "type": "MonoBehaviour",
+    "bytes": 712,
+    "class": "TextMeshPro",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 13323
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 162
+      },
+      "m_Name": "",
+      "m_Material": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_Color": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "m_RaycastTarget": 1,
+      "m_OnCullStateChanged": {
+        "m_PersistentCalls": {
+          "m_Calls": []
+        },
+        "m_TypeName": "UnityEngine.UI.MaskableGraphic+CullStateChangedEvent, UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null"
+      },
+      "m_text": "Sample text",
+      "m_isRightToLeft": 0,
+      "m_fontAsset": {
+        "m_FileID": 0,
+        "m_PathID": 38776
+      },
+      "m_sharedMaterial": {
+        "m_FileID": 0,
+        "m_PathID": 30
+      },
+      "m_fontSharedMaterials": [],
+      "m_fontMaterial": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_fontMaterials": [],
+      "m_fontColor32": {
+        "rgba": 4278190080
+      },
+      "m_fontColor": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 1.0
+      },
+      "m_enableVertexGradient": 0,
+      "m_fontColorGradient": {
+        "topLeft": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "topRight": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "bottomLeft": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "bottomRight": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        }
+      },
+      "m_fontColorGradientPreset": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_tintAllSprites": 0,
+      "m_overrideHtmlColors": 0,
+      "m_faceColor": {
+        "rgba": 4294967295
+      },
+      "m_outlineColor": {
+        "rgba": 4278190080
+      },
+      "m_fontSize": 8.0,
+      "m_fontSizeBase": 8.0,
+      "m_fontWeight": 400,
+      "m_enableAutoSizing": 0,
+      "m_fontSizeMin": 18.0,
+      "m_fontSizeMax": 72.0,
+      "m_fontStyle": 0,
+      "m_textAlignment": 4,
+      "m_characterSpacing": 0.0,
+      "m_lineSpacing": 0.0,
+      "m_lineSpacingMax": 0.0,
+      "m_paragraphSpacing": 0.0,
+      "m_charWidthMaxAdj": 0.0,
+      "m_enableWordWrapping": 0,
+      "m_wordWrappingRatios": 0.4000000059604645,
+      "m_enableAdaptiveJustification": 0,
+      "m_overflowMode": 0,
+      "m_enableKerning": 1,
+      "m_enableExtraPadding": 0,
+      "checkPaddingRequired": 0,
+      "m_isRichText": 1,
+      "m_parseCtrlCharacters": 1,
+      "m_isOrthographic": 0,
+      "m_isCullingEnabled": 0,
+      "m_ignoreCulling": 1,
+      "m_horizontalMapping": 0,
+      "m_verticalMapping": 0,
+      "m_useMaxVisibleDescender": 1,
+      "m_pageToDisplay": 1,
+      "m_margin": {
+        "x": 0.20000000298023224,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "m_textInfo": {
+        "textComponent": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "characterCount": 0,
+        "spriteCount": 0,
+        "spaceCount": 0,
+        "wordCount": 0,
+        "linkCount": 0,
+        "lineCount": 0,
+        "pageCount": 0,
+        "materialCount": 0
+      },
+      "m_havePropertiesChanged": 1,
+      "m_isUsingLegacyAnimationComponent": 0,
+      "m_isVolumetricText": 0,
+      "m_isInputParsingRequired": 1,
+      "m_inputSource": 0,
+      "m_uvOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_uvLineOffset": 0.0,
+      "m_hasFontAssetChanged": 0,
+      "m_renderer": {
+        "m_FileID": 0,
+        "m_PathID": 16262
+      },
+      "m_subTextObjects": [
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      ],
+      "m_maskType": 0,
+      "m_lineLength": 0.0,
+      "m_anchor": 10
+    },
+    "classification": "needs-review",
+    "reason": "World-space renderer omitted by old UI-only export; runtime may overwrite."
+  },
+  {
+    "asset": "resources.assets",
+    "pathId": 54670,
+    "type": "MonoBehaviour",
+    "bytes": 908,
+    "class": "TextMeshPro",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 11400
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 162
+      },
+      "m_Name": "",
+      "m_Material": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_Color": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "m_RaycastTarget": 1,
+      "m_OnCullStateChanged": {
+        "m_PersistentCalls": {
+          "m_Calls": []
+        },
+        "m_TypeName": "UnityEngine.UI.MaskableGraphic+CullStateChangedEvent, UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null"
+      },
+      "m_text": "Sinatra's first collaboration with arranger/conductor Billy May, Come Fly with Me was designed as a musical trip around the world. Sammy Cahn and Jimmy Van Heusen wrote the title track at Sinatra's request.",
+      "m_isRightToLeft": 0,
+      "m_fontAsset": {
+        "m_FileID": 2,
+        "m_PathID": 139
+      },
+      "m_sharedMaterial": {
+        "m_FileID": 2,
+        "m_PathID": 10
+      },
+      "m_fontSharedMaterials": [],
+      "m_fontMaterial": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_fontMaterials": [],
+      "m_fontColor32": {
+        "rgba": 4294967295
+      },
+      "m_fontColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "m_enableVertexGradient": 0,
+      "m_fontColorGradient": {
+        "topLeft": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "topRight": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "bottomLeft": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "bottomRight": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        }
+      },
+      "m_fontColorGradientPreset": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_tintAllSprites": 0,
+      "m_overrideHtmlColors": 0,
+      "m_faceColor": {
+        "rgba": 4294967295
+      },
+      "m_outlineColor": {
+        "rgba": 4278190080
+      },
+      "m_fontSize": 10.0,
+      "m_fontSizeBase": 10.0,
+      "m_fontWeight": 400,
+      "m_enableAutoSizing": 0,
+      "m_fontSizeMin": 18.0,
+      "m_fontSizeMax": 72.0,
+      "m_fontStyle": 0,
+      "m_textAlignment": 0,
+      "m_characterSpacing": 0.0,
+      "m_lineSpacing": 0.0,
+      "m_lineSpacingMax": 0.0,
+      "m_paragraphSpacing": 0.0,
+      "m_charWidthMaxAdj": 0.0,
+      "m_enableWordWrapping": 1,
+      "m_wordWrappingRatios": 0.4000000059604645,
+      "m_enableAdaptiveJustification": 0,
+      "m_overflowMode": 0,
+      "m_enableKerning": 1,
+      "m_enableExtraPadding": 0,
+      "checkPaddingRequired": 0,
+      "m_isRichText": 1,
+      "m_parseCtrlCharacters": 1,
+      "m_isOrthographic": 0,
+      "m_isCullingEnabled": 0,
+      "m_ignoreCulling": 1,
+      "m_horizontalMapping": 0,
+      "m_verticalMapping": 0,
+      "m_useMaxVisibleDescender": 1,
+      "m_pageToDisplay": 1,
+      "m_margin": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "m_textInfo": {
+        "textComponent": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "characterCount": 0,
+        "spriteCount": 0,
+        "spaceCount": 0,
+        "wordCount": 0,
+        "linkCount": 0,
+        "lineCount": 0,
+        "pageCount": 0,
+        "materialCount": 0
+      },
+      "m_havePropertiesChanged": 1,
+      "m_isUsingLegacyAnimationComponent": 0,
+      "m_isVolumetricText": 0,
+      "m_isInputParsingRequired": 1,
+      "m_inputSource": 0,
+      "m_uvOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_uvLineOffset": 0.0,
+      "m_hasFontAssetChanged": 0,
+      "m_renderer": {
+        "m_FileID": 0,
+        "m_PathID": 16300
+      },
+      "m_subTextObjects": [
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      ],
+      "m_maskType": 0,
+      "m_lineLength": 0.0,
+      "m_anchor": 10
+    },
+    "classification": "needs-review",
+    "reason": "World-space renderer omitted by old UI-only export; runtime may overwrite."
+  },
+  {
+    "asset": "resources.assets",
+    "pathId": 55153,
+    "type": "MonoBehaviour",
+    "bytes": 712,
+    "class": "TextMeshPro",
+    "data": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 15641
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 162
+      },
+      "m_Name": "",
+      "m_Material": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_Color": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "m_RaycastTarget": 1,
+      "m_OnCullStateChanged": {
+        "m_PersistentCalls": {
+          "m_Calls": []
+        },
+        "m_TypeName": "UnityEngine.UI.MaskableGraphic+CullStateChangedEvent, UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null"
+      },
+      "m_text": "Sample text",
+      "m_isRightToLeft": 0,
+      "m_fontAsset": {
+        "m_FileID": 0,
+        "m_PathID": 38776
+      },
+      "m_sharedMaterial": {
+        "m_FileID": 0,
+        "m_PathID": 30
+      },
+      "m_fontSharedMaterials": [],
+      "m_fontMaterial": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_fontMaterials": [],
+      "m_fontColor32": {
+        "rgba": 4278190080
+      },
+      "m_fontColor": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 1.0
+      },
+      "m_enableVertexGradient": 0,
+      "m_fontColorGradient": {
+        "topLeft": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "topRight": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "bottomLeft": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "bottomRight": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        }
+      },
+      "m_fontColorGradientPreset": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_tintAllSprites": 0,
+      "m_overrideHtmlColors": 0,
+      "m_faceColor": {
+        "rgba": 4294967295
+      },
+      "m_outlineColor": {
+        "rgba": 4278190080
+      },
+      "m_fontSize": 8.0,
+      "m_fontSizeBase": 8.0,
+      "m_fontWeight": 400,
+      "m_enableAutoSizing": 0,
+      "m_fontSizeMin": 18.0,
+      "m_fontSizeMax": 72.0,
+      "m_fontStyle": 0,
+      "m_textAlignment": 4,
+      "m_characterSpacing": 0.0,
+      "m_lineSpacing": 0.0,
+      "m_lineSpacingMax": 0.0,
+      "m_paragraphSpacing": 0.0,
+      "m_charWidthMaxAdj": 0.0,
+      "m_enableWordWrapping": 0,
+      "m_wordWrappingRatios": 0.4000000059604645,
+      "m_enableAdaptiveJustification": 0,
+      "m_overflowMode": 0,
+      "m_enableKerning": 1,
+      "m_enableExtraPadding": 0,
+      "checkPaddingRequired": 0,
+      "m_isRichText": 1,
+      "m_parseCtrlCharacters": 1,
+      "m_isOrthographic": 0,
+      "m_isCullingEnabled": 0,
+      "m_ignoreCulling": 1,
+      "m_horizontalMapping": 0,
+      "m_verticalMapping": 0,
+      "m_useMaxVisibleDescender": 1,
+      "m_pageToDisplay": 1,
+      "m_margin": {
+        "x": 0.20000000298023224,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "m_textInfo": {
+        "textComponent": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "characterCount": 0,
+        "spriteCount": 0,
+        "spaceCount": 0,
+        "wordCount": 0,
+        "linkCount": 0,
+        "lineCount": 0,
+        "pageCount": 0,
+        "materialCount": 0
+      },
+      "m_havePropertiesChanged": 1,
+      "m_isUsingLegacyAnimationComponent": 0,
+      "m_isVolumetricText": 0,
+      "m_isInputParsingRequired": 1,
+      "m_inputSource": 0,
+      "m_uvOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_uvLineOffset": 0.0,
+      "m_hasFontAssetChanged": 0,
+      "m_renderer": {
+        "m_FileID": 0,
+        "m_PathID": 16261
+      },
+      "m_subTextObjects": [
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      ],
+      "m_maskType": 0,
+      "m_lineLength": 0.0,
+      "m_anchor": 10
+    },
+    "classification": "needs-review",
+    "reason": "World-space renderer omitted by old UI-only export; runtime may overwrite."
+  }
+]

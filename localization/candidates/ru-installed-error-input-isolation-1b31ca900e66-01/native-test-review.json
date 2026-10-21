@@ -1,0 +1,64 @@
+{
+  "kind": "same-window-text-input-isolation-and-vizor-positive-controls",
+  "candidateSha256": "1b31ca900e66a14fcb8bed6070f1863e869293e189692b649eb9788c8e3c6259",
+  "nativeProcess": 34049,
+  "status": "vizor-final-positive-controls-pass-corruption-dialog-rendering-unresolved",
+  "errorIsolation": {
+    "heldEqual": [
+      "same open native FullScreenMessageWindow",
+      "custom locale1000",
+      "same option labels and safe callback",
+      "no close/reopen between four variants",
+      "complete PNG before each next mutation"
+    ],
+    "observations": {
+      "raw/ru-01-corrupt-control.png": "Authored Russian with \u0451: message visible, both buttons absent.",
+      "raw/ru-02-corrupt-no-yo.png": "Diagnostic replacement \u0451\u2192\u0435: message and both Russian buttons visible.",
+      "raw/ru-03-corrupt-english.png": "English source message in same RU window: message visible, both buttons absent.",
+      "raw/ru-04-corrupt-restore.png": "Authored Russian restored: exact PNG hash equals first control, both buttons absent."
+    },
+    "conclusion": "Rendered state changes with this bounded input sequence. This does not prove an \u0451-specific glyph defect: English control also lacks buttons. Production wording/fonts/payload unchanged. Do not substitute spelling as a per-string workaround.",
+    "nextBoundary": [
+      "Compare native Unity CaptureScreenshot with actual app/window screenshot before calling this a visible product defect.",
+      "Inspect per-graphic actual rendering material, mesh alpha, clipping, depth and canvas state rather than shared font material alone.",
+      "Hold text and window constant while disabling/restoring locale font clones or forcing canvas/layout rebuild in disposable QA only."
+    ]
+  },
+  "vizor": {
+    "status": "pass-for-bounded-note-contract",
+    "positiveControls": [
+      "fully initialized DET0002 marked IsSnitch=true satisfies native HaveSnitch (not dead/fired) before native Initialize",
+      "native police rating exactly2up1down at teamLoyalty60",
+      "native mafia section hidden when IsEliminated=true; remaining labels reposition through original layout"
+    ],
+    "visualRead": [
+      "raw/ru-05-vizor-known.png: complete headings, 3up cityhall,3down mafia,2up1down police,longest proverb complete; accepted",
+      "raw/ru-06-vizor-mafia-hidden.png: mafia row absent, cityhall/police complete,longest proverb complete; accepted"
+    ],
+    "inMemoryOnly": true
+  },
+  "cleanup": {
+    "allExactPathProcessesStopped": true,
+    "allOwnerProfilesExact": true,
+    "campaignSaveCreated": false
+  },
+  "evidenceSha256": {
+    "cleanup-receipt.json": "6af81a01f9bc2a7ebfee5259a9ac615885cbee2f11b758ed224aefffc378d494",
+    "qa-command-history.jsonl": "f70d084501689511916ebf43f6e9771d839cf659e75b23f1431a6c7f27f700e7",
+    "qa-error-LoadErrorMessageCorrupt-choice-1.txt": "233fed9377143efcdf0516c75b2db865bd5cbfc67ef7f91fda5b090252fd3493",
+    "qa-error-LoadErrorMessageCorrupt-state.txt": "5954e2b2bc06f8e0cc4b9ca4a744314e20ae3af919debc7a80b8e1bf5264f437",
+    "qa-result.txt": "f9da894914d8d71be07f2acda3e595bd334e886e2180b86ef509731d8277c0c2",
+    "qa-staging.json": "43a4b2f6eb16d48c984a496026688ac73bc64d280e77c29d2006c46e5909f022",
+    "qa-state.txt": "432eecc2db9c53f8235d6454cf8ec2c23ecdfbadbfaebfac8a840e4fb29a926b",
+    "qa-vizor-known-state.txt": "4437f35ac572311cae7e3521197391c65fa0be27232bafd3af7c169357b4a436",
+    "qa-vizor-mafia-hidden-state.txt": "a9e24c6a6be5691b59022cc6fa6ff9d1295888ecd1489c82d97e852aae1a9713"
+  },
+  "rawSha256": {
+    "ru-01-corrupt-control.png": "558a0f77111c68fbcffc90b0e6b7088734f40c5d8a44dd77fad89bf155236038",
+    "ru-02-corrupt-no-yo.png": "13b65b9c3d39c616d15972c8fd8d59ac000ffd4944978d34ed6f59bf01a00214",
+    "ru-03-corrupt-english.png": "88c912c6dba00c536d7e490f15e876fc18d871fcb221c1fc4474ce070c7742bd",
+    "ru-04-corrupt-restore.png": "558a0f77111c68fbcffc90b0e6b7088734f40c5d8a44dd77fad89bf155236038",
+    "ru-05-vizor-known.png": "50f189487046d75c070ee689dd06c4428c5ffed0ee1291f3e099235a9820344f",
+    "ru-06-vizor-mafia-hidden.png": "cb760faa62f57fc3b0daefbe5e59f9f3a1ad831893d95a8b7f6821e548f5b488"
+  }
+}

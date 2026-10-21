@@ -1,0 +1,27 @@
+{
+  "kind": "current-candidate-bounded-vizor-note-native-acceptance",
+  "status": "pass",
+  "candidateSha256": "1b31ca900e66a14fcb8bed6070f1863e869293e189692b649eb9788c8e3c6259",
+  "nineAuthoredProverbsRetainedExact": true,
+  "contract": [
+    "actual native day-start/newspaper note initialization and button opening",
+    "actual visibility predicate 62false,63true,177true,178false",
+    "native random authored proverb4 and forced longest authored proverb7 layout on original render-to-texture paper",
+    "native known3/0/2 ratings, unknown police questionmark, eliminated mafia rowhidden",
+    "handwritten Cyrillic including \u0451, punctuation and spaces visible; no clipping in reviewed four note frames"
+  ],
+  "exclusionsPreserved": "Original decorative columns/paper/images/SVGs unchanged. Font atlases and runtime text are separate technical assets.",
+  "limits": [
+    "Attribution to Chaffee is chronology inference, not explicit stored identity.",
+    "Does not prove all unrelated hidden features or a whole campaign playthrough.",
+    "All nine source/target proverb meanings retained from author semantic review; only representative actual frames are visually credited."
+  ],
+  "evidenceSha256": {
+    "localization/review/ru-special-contracts-01/vizor-note-contract.json": "1f07a1525c40464b6ccd64a14c2687e4b53450920e3db0071f5b41a358d88a27",
+    "localization/review/newspaper-message-boundary.json": "b57d94eab878209fc91e4a4a6012eb4378621b735ef5ed8ada760c74db40a65a",
+    "localization/candidates/ru-installed-vizor-errors-1b31ca900e66-02/native-test-review.json": "89c423045683202dfe37005cc4a6b28f7e5194b2a4898635c51246b1f11c67ad",
+    "localization/candidates/ru-installed-error-input-isolation-1b31ca900e66-01/native-test-review.json": "c7fb934b559e3600f861181e5d81c84d10a517494c7c16945ceeeb3e5c797d3a"
+  },
+  "releaseReady": false,
+  "unrelatedRemainingGate": "corruption-message button rendered-state diagnosis and final release/integration"
+}

@@ -1,0 +1,5 @@
+fixture=native day=63 text=Дарёному коню в зубы не смотрят. font=NothingYouCouldDo SDF VN Revival
+mafiaVisible=True
+CityHal unknown=False up=3 down=0
+Mafia unknown=False up=3 down=0
+PoliceStation unknown=True up=0 down=0

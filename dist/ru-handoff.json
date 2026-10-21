@@ -1,0 +1,70 @@
+{
+  "kind": "local-russian-localization-handoff",
+  "status": "local-work-verified-canonical-git-integrated",
+  "candidateSha256": "1b31ca900e66a14fcb8bed6070f1863e869293e189692b649eb9788c8e3c6259",
+  "files": {
+    "dist/This Is the Police RU Installer.zip": {
+      "sha256": "71f942e788d5eecc8d0575eca80588bc0072b4c7a1bb0fe507525df5f457deea",
+      "bytes": 5481851
+    },
+    "dist/This Is the Police RU Text Assets.zip": {
+      "sha256": "0ce2985ef10d8d6707123aa792d7f836469d7213dcdd2558f8c49b86419ad053",
+      "bytes": 1598191
+    },
+    "dist/ru-local-delivery-manifest.json": {
+      "sha256": "41844675471478c40c395971f86ee673df8d399ba808e6b8ab13c73d5413f442",
+      "bytes": 3808
+    },
+    "dist/ru-editable-assets-manifest.json": {
+      "sha256": "e23af39d464c3385972e90d4bc1e9563b058bd8117018142dc1fafa427850e8c",
+      "bytes": 560
+    },
+    "localization/checks/ru-final-acceptance-04.json": {
+      "sha256": "5c74f79ab54dd2970085a9cc20861d4b49ac26b27c27231ac3703299615850ad",
+      "bytes": 16697
+    },
+    "localization/review/ru-final-semantic-coverage-04.json": {
+      "sha256": "f5861ad18b9b9a896a0dd6c7688c751c27c81e1e0b6b3989f1bf0c43261dcbae",
+      "bytes": 1836
+    },
+    "localization/review/ru-source-gate-consolidation-02.json": {
+      "sha256": "3249cea8047161b76058bd4f5f1b42528b45bb62ef609c219f72bf07e2bae677",
+      "bytes": 5128
+    }
+  },
+  "installSteps": [
+    "Open dist/This Is the Police RU Installer.app.",
+    "Select the original GOG macOS This Is the Police1.1.3.0 app. The installer creates its separate owned application copy and preserves the selected source.",
+    "Launch the installed This Is the Police VN Revival app and select Русский (VN Revival) in the language selector."
+  ],
+  "compatibility": {
+    "validatedGameBuild": "GOG macOS1.1.3.0 / Unity5.4.5f1",
+    "installerMacOSMinimum": "14.0",
+    "installerArchitectures": [
+      "arm64",
+      "x86_64"
+    ],
+    "notarized": false
+  },
+  "preserved": [
+    "all eight original locales, including shipped Russian",
+    "original application140files",
+    "owner profiles and campaign saves",
+    "credits and raster/SVG artwork"
+  ],
+  "limits": [
+    "Historical backlog entries remain previously rendered saved strings.",
+    "Native evidence is bounded representative/shared-mechanism coverage, not an entire campaign playthrough.",
+    "Installer and text pack are local deliverables; no publication/deployment performed."
+  ],
+  "remainingRequiredWork": null,
+  "allTaskGameProcessesStopped": true,
+  "scope": "Russian task only; unrelated multilingual owner work preserved.",
+  "canonicalIntegration": {
+    "branch": "main",
+    "authorName": "Master1C8",
+    "authorEmail": "antonkrutov89@gmail.com",
+    "scope": "Local Russian delivery; no remote or publication. Confirm the committed tree with git log/status.",
+    "supersedes": "Historical Git-pending status in the pinned acceptance and delivery manifests; their content hashes remain unchanged."
+  }
+}

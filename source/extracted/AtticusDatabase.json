@@ -1,0 +1,98 @@
+{
+  "assetPathId": 39257,
+  "data": {
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+      "m_FileID": 16777216,
+      "m_PathID": 13488881664
+    },
+    "m_Name": "AtticusDatabase",
+    "Items": [
+      {
+        "Id": "ATTICUS0001",
+        "LocationId": "LOCATION0001",
+        "Day": 0,
+        "Time": 0.0,
+        "Duration": 0.0,
+        "NumCops": 6,
+        "Money": 12000
+      },
+      {
+        "Id": "ATTICUS0002",
+        "LocationId": "LOCATION0027",
+        "Day": 86,
+        "Time": 16.33333396911621,
+        "Duration": 60.0,
+        "NumCops": 4,
+        "Money": 8000
+      },
+      {
+        "Id": "ATTICUS0003",
+        "LocationId": "LOCATION0014",
+        "Day": 90,
+        "Time": 16.16666603088379,
+        "Duration": 60.0,
+        "NumCops": 3,
+        "Money": 6000
+      },
+      {
+        "Id": "ATTICUS0004",
+        "LocationId": "LOCATION0027",
+        "Day": 93,
+        "Time": 11.833333015441895,
+        "Duration": 60.0,
+        "NumCops": 3,
+        "Money": 6000
+      },
+      {
+        "Id": "ATTICUS0005",
+        "LocationId": "LOCATION0051",
+        "Day": 97,
+        "Time": 12.333333015441895,
+        "Duration": 60.0,
+        "NumCops": 4,
+        "Money": 8000
+      },
+      {
+        "Id": "ATTICUS0006",
+        "LocationId": "LOCATION0002",
+        "Day": 103,
+        "Time": 16.33333396911621,
+        "Duration": 60.0,
+        "NumCops": 6,
+        "Money": 12000
+      },
+      {
+        "Id": "ATTICUS0007",
+        "LocationId": "LOCATION0027",
+        "Day": 159,
+        "Time": 13.333333015441895,
+        "Duration": 60.0,
+        "NumCops": 1,
+        "Money": 2000
+      },
+      {
+        "Id": "ATTICUS0008",
+        "LocationId": "LOCATION0027",
+        "Day": 162,
+        "Time": 12.083333015441895,
+        "Duration": 60.0,
+        "NumCops": 4,
+        "Money": 8000
+      },
+      {
+        "Id": "ATTICUS0009",
+        "LocationId": "LOCATION0079",
+        "Day": 174,
+        "Time": 18.16666603088379,
+        "Duration": 60.0,
+        "NumCops": 5,
+        "Money": 10000
+      }
+    ]
+  }
+}

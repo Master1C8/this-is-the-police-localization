@@ -1,0 +1,4000 @@
+{
+  "target": "GenericTutorialWindow::Show",
+  "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "matches": [
+    {
+      "type": "AssaultScreenTutorials",
+      "method": "System.Void AssaultScreenTutorials::ShowTutorial(System.Int32,System.Action)",
+      "hits": [
+        64
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldstr",
+          "operand": "ClimaxTutorialTitle"
+        },
+        {
+          "offset": 5,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 6,
+          "op": "box",
+          "operand": "System.Int32"
+        },
+        {
+          "offset": 11,
+          "op": "call",
+          "operand": "System.String System.String::Concat(System.Object,System.Object)"
+        },
+        {
+          "offset": 16,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 21,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 22,
+          "op": "ldstr",
+          "operand": "ClimaxTutorialText"
+        },
+        {
+          "offset": 27,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 28,
+          "op": "box",
+          "operand": "System.Int32"
+        },
+        {
+          "offset": 33,
+          "op": "call",
+          "operand": "System.String System.String::Concat(System.Object,System.Object)"
+        },
+        {
+          "offset": 38,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 43,
+          "op": "stloc.1",
+          "operand": null
+        },
+        {
+          "offset": 44,
+          "op": "ldstr",
+          "operand": "Proceed"
+        },
+        {
+          "offset": 49,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 54,
+          "op": "stloc.2",
+          "operand": null
+        },
+        {
+          "offset": 55,
+          "op": "call",
+          "operand": "GenericTutorialSingletonWindow GenericTutorialSingletonWindow::get_Instance()"
+        },
+        {
+          "offset": 60,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 61,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 62,
+          "op": "ldloc.2",
+          "operand": null
+        },
+        {
+          "offset": 63,
+          "op": "ldarg.2",
+          "operand": null
+        },
+        {
+          "offset": 64,
+          "op": "callvirt",
+          "operand": "System.Void GenericTutorialWindow::Show(System.String,System.String,System.String,System.Action)"
+        },
+        {
+          "offset": 69,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "CrimeDispatchWindow/\u003CShowTutorial\u003Ec__Iterator34",
+      "method": "System.Boolean CrimeDispatchWindow/\u003CShowTutorial\u003Ec__Iterator34::MoveNext()",
+      "hits": [
+        153,
+        277
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldfld",
+          "operand": "System.Int32 CrimeDispatchWindow/\u003CShowTutorial\u003Ec__Iterator34::$PC"
+        },
+        {
+          "offset": 6,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 7,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 8,
+          "op": "ldc.i4.m1",
+          "operand": null
+        },
+        {
+          "offset": 9,
+          "op": "stfld",
+          "operand": "System.Int32 CrimeDispatchWindow/\u003CShowTutorial\u003Ec__Iterator34::$PC"
+        },
+        {
+          "offset": 14,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 15,
+          "op": "switch",
+          "operand": "IL_0025,IL_00ba,IL_0136"
+        },
+        {
+          "offset": 32,
+          "op": "br",
+          "operand": "IL_013d: ldc.i4.0"
+        },
+        {
+          "offset": 37,
+          "op": "call",
+          "operand": "GameSettings GameSettings::get_Current()"
+        },
+        {
+          "offset": 42,
+          "op": "callvirt",
+          "operand": "TutorialSettings GameSettings::get_Tutorial()"
+        },
+        {
+          "offset": 47,
+          "op": "callvirt",
+          "operand": "System.Boolean TutorialSettings::get_IsEnabled()"
+        },
+        {
+          "offset": 52,
+          "op": "brfalse",
+          "operand": "IL_0058: br IL_013d"
+        },
+        {
+          "offset": 57,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 58,
+          "op": "ldfld",
+          "operand": "CrimeDispatchWindow CrimeDispatchWindow/\u003CShowTutorial\u003Ec__Iterator34::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 63,
+          "op": "ldfld",
+          "operand": "System.Boolean CrimeDispatchWindow::tutorialShown"
+        },
+        {
+          "offset": 68,
+          "op": "brtrue",
+          "operand": "IL_0058: br IL_013d"
+        },
+        {
+          "offset": 73,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 78,
+          "op": "callvirt",
+          "operand": "System.Boolean GameState::get_IsSandbox()"
+        },
+        {
+          "offset": 83,
+          "op": "brfalse",
+          "operand": "IL_005d: call GameState GameManager::get_State()"
+        },
+        {
+          "offset": 88,
+          "op": "br",
+          "operand": "IL_013d: ldc.i4.0"
+        },
+        {
+          "offset": 93,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 98,
+          "op": "callvirt",
+          "operand": "System.Int32 GameState::get_Day()"
+        },
+        {
+          "offset": 103,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 108,
+          "op": "ldfld",
+          "operand": "System.Int32 GameParametersDatabase::GameIntroductionDay"
+        },
+        {
+          "offset": 113,
+          "op": "bne.un",
+          "operand": "IL_00bf: call GameState GameManager::get_State()"
+        },
+        {
+          "offset": 118,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 119,
+          "op": "ldfld",
+          "operand": "CrimeDispatchWindow CrimeDispatchWindow/\u003CShowTutorial\u003Ec__Iterator34::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 124,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 125,
+          "op": "stfld",
+          "operand": "System.Boolean CrimeDispatchWindow::tutorialShown"
+        },
+        {
+          "offset": 130,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 131,
+          "op": "ldfld",
+          "operand": "CrimeDispatchWindow CrimeDispatchWindow/\u003CShowTutorial\u003Ec__Iterator34::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 136,
+          "op": "ldfld",
+          "operand": "GenericTutorialWindow CrimeDispatchWindow::CiPTutorialWindow"
+        },
+        {
+          "offset": 141,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 142,
+          "op": "ldftn",
+          "operand": "System.Void CrimeDispatchWindow/\u003CShowTutorial\u003Ec__Iterator34::\u003C\u003Em__165()"
+        },
+        {
+          "offset": 148,
+          "op": "newobj",
+          "operand": "System.Void System.Action::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 153,
+          "op": "callvirt",
+          "operand": "System.Void GenericTutorialWindow::Show(System.Action)"
+        },
+        {
+          "offset": 158,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 159,
+          "op": "ldc.r4",
+          "operand": "0,5"
+        },
+        {
+          "offset": 164,
+          "op": "newobj",
+          "operand": "System.Void UnityEngine.WaitForSeconds::.ctor(System.Single)"
+        },
+        {
+          "offset": 169,
+          "op": "stfld",
+          "operand": "System.Object CrimeDispatchWindow/\u003CShowTutorial\u003Ec__Iterator34::$current"
+        },
+        {
+          "offset": 174,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 175,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 176,
+          "op": "stfld",
+          "operand": "System.Int32 CrimeDispatchWindow/\u003CShowTutorial\u003Ec__Iterator34::$PC"
+        },
+        {
+          "offset": 181,
+          "op": "br",
+          "operand": "IL_013f: ldc.i4.1"
+        },
+        {
+          "offset": 186,
+          "op": "br",
+          "operand": "IL_0136: ldarg.0"
+        },
+        {
+          "offset": 191,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 196,
+          "op": "callvirt",
+          "operand": "System.Int32 GameState::get_Day()"
+        },
+        {
+          "offset": 201,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 206,
+          "op": "ldfld",
+          "operand": "System.Int32 GameParametersDatabase::PaddyWagonIntroductionDay"
+        },
+        {
+          "offset": 211,
+          "op": "bne.un",
+          "operand": "IL_0136: ldarg.0"
+        },
+        {
+          "offset": 216,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 217,
+          "op": "ldfld",
+          "operand": "CrimeDispatchWindow CrimeDispatchWindow/\u003CShowTutorial\u003Ec__Iterator34::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 222,
+          "op": "call",
+          "operand": "Assignment DispatchWindow::get_Assignment()"
+        },
+        {
+          "offset": 227,
+          "op": "isinst",
+          "operand": "Crime"
+        },
+        {
+          "offset": 232,
+          "op": "callvirt",
+          "operand": "System.Boolean Crime::get_CanSendPaddyWagon()"
+        },
+        {
+          "offset": 237,
+          "op": "brfalse",
+          "operand": "IL_0136: ldarg.0"
+        },
+        {
+          "offset": 242,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 243,
+          "op": "ldfld",
+          "operand": "CrimeDispatchWindow CrimeDispatchWindow/\u003CShowTutorial\u003Ec__Iterator34::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 248,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 249,
+          "op": "stfld",
+          "operand": "System.Boolean CrimeDispatchWindow::tutorialShown"
+        },
+        {
+          "offset": 254,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 255,
+          "op": "ldfld",
+          "operand": "CrimeDispatchWindow CrimeDispatchWindow/\u003CShowTutorial\u003Ec__Iterator34::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 260,
+          "op": "ldfld",
+          "operand": "GenericTutorialWindow CrimeDispatchWindow::PaddyWagonTutorialWindow"
+        },
+        {
+          "offset": 265,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 266,
+          "op": "ldftn",
+          "operand": "System.Void CrimeDispatchWindow/\u003CShowTutorial\u003Ec__Iterator34::\u003C\u003Em__166()"
+        },
+        {
+          "offset": 272,
+          "op": "newobj",
+          "operand": "System.Void System.Action::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 277,
+          "op": "callvirt",
+          "operand": "System.Void GenericTutorialWindow::Show(System.Action)"
+        },
+        {
+          "offset": 282,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 283,
+          "op": "ldc.r4",
+          "operand": "0,5"
+        },
+        {
+          "offset": 288,
+          "op": "newobj",
+          "operand": "System.Void UnityEngine.WaitForSeconds::.ctor(System.Single)"
+        },
+        {
+          "offset": 293,
+          "op": "stfld",
+          "operand": "System.Object CrimeDispatchWindow/\u003CShowTutorial\u003Ec__Iterator34::$current"
+        },
+        {
+          "offset": 298,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 299,
+          "op": "ldc.i4.2",
+          "operand": null
+        },
+        {
+          "offset": 300,
+          "op": "stfld",
+          "operand": "System.Int32 CrimeDispatchWindow/\u003CShowTutorial\u003Ec__Iterator34::$PC"
+        },
+        {
+          "offset": 305,
+          "op": "br",
+          "operand": "IL_013f: ldc.i4.1"
+        },
+        {
+          "offset": 310,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 311,
+          "op": "ldc.i4.m1",
+          "operand": null
+        },
+        {
+          "offset": 312,
+          "op": "stfld",
+          "operand": "System.Int32 CrimeDispatchWindow/\u003CShowTutorial\u003Ec__Iterator34::$PC"
+        },
+        {
+          "offset": 317,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 318,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 319,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 320,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 321,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 322,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "CrimeReportWindow",
+      "method": "System.Void CrimeReportWindow::ShowTutorial()",
+      "hits": [
+        95
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "call",
+          "operand": "GameSettings GameSettings::get_Current()"
+        },
+        {
+          "offset": 5,
+          "op": "callvirt",
+          "operand": "TutorialSettings GameSettings::get_Tutorial()"
+        },
+        {
+          "offset": 10,
+          "op": "callvirt",
+          "operand": "System.Boolean TutorialSettings::get_IsEnabled()"
+        },
+        {
+          "offset": 15,
+          "op": "brfalse",
+          "operand": "IL_003e: ret"
+        },
+        {
+          "offset": 20,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 25,
+          "op": "callvirt",
+          "operand": "System.Int32 GameState::get_Day()"
+        },
+        {
+          "offset": 30,
+          "op": "ldc.i4.2",
+          "operand": null
+        },
+        {
+          "offset": 31,
+          "op": "bne.un",
+          "operand": "IL_003e: ret"
+        },
+        {
+          "offset": 36,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 37,
+          "op": "ldfld",
+          "operand": "System.Boolean CrimeReportWindow::shownTutorial"
+        },
+        {
+          "offset": 42,
+          "op": "brtrue",
+          "operand": "IL_003e: ret"
+        },
+        {
+          "offset": 47,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 52,
+          "op": "callvirt",
+          "operand": "System.Boolean GameState::get_IsSandbox()"
+        },
+        {
+          "offset": 57,
+          "op": "brfalse",
+          "operand": "IL_003f: ldarg.0"
+        },
+        {
+          "offset": 62,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 63,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 64,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 65,
+          "op": "stfld",
+          "operand": "System.Boolean CrimeReportWindow::shownTutorial"
+        },
+        {
+          "offset": 70,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 71,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 72,
+          "op": "stfld",
+          "operand": "System.Boolean CrimeReportWindow::showingTutorial"
+        },
+        {
+          "offset": 77,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 78,
+          "op": "ldfld",
+          "operand": "GenericTutorialWindow CrimeReportWindow::TutorialWindow"
+        },
+        {
+          "offset": 83,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 84,
+          "op": "ldftn",
+          "operand": "System.Void CrimeReportWindow::\u003CShowTutorial\u003Em__169()"
+        },
+        {
+          "offset": 90,
+          "op": "newobj",
+          "operand": "System.Void System.Action::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 95,
+          "op": "callvirt",
+          "operand": "System.Void GenericTutorialWindow::Show(System.Action)"
+        },
+        {
+          "offset": 100,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "TextQuestWindow",
+      "method": "System.Void TextQuestWindow::ShowTutorial()",
+      "hits": [
+        112
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "call",
+          "operand": "GameSettings GameSettings::get_Current()"
+        },
+        {
+          "offset": 5,
+          "op": "callvirt",
+          "operand": "TutorialSettings GameSettings::get_Tutorial()"
+        },
+        {
+          "offset": 10,
+          "op": "callvirt",
+          "operand": "System.Boolean TutorialSettings::get_IsEnabled()"
+        },
+        {
+          "offset": 15,
+          "op": "brfalse",
+          "operand": "IL_003e: ret"
+        },
+        {
+          "offset": 20,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 25,
+          "op": "callvirt",
+          "operand": "System.Int32 GameState::get_Day()"
+        },
+        {
+          "offset": 30,
+          "op": "ldc.i4.2",
+          "operand": null
+        },
+        {
+          "offset": 31,
+          "op": "bne.un",
+          "operand": "IL_003e: ret"
+        },
+        {
+          "offset": 36,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 37,
+          "op": "ldfld",
+          "operand": "System.Boolean TextQuestWindow::shownTutorial"
+        },
+        {
+          "offset": 42,
+          "op": "brtrue",
+          "operand": "IL_003e: ret"
+        },
+        {
+          "offset": 47,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 52,
+          "op": "callvirt",
+          "operand": "System.Boolean GameState::get_IsSandbox()"
+        },
+        {
+          "offset": 57,
+          "op": "brfalse",
+          "operand": "IL_003f: ldarg.0"
+        },
+        {
+          "offset": 62,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 63,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 64,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 65,
+          "op": "stfld",
+          "operand": "System.Boolean TextQuestWindow::shownTutorial"
+        },
+        {
+          "offset": 70,
+          "op": "ldstr",
+          "operand": "TextQuestTutorialTitle"
+        },
+        {
+          "offset": 75,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 80,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 81,
+          "op": "ldstr",
+          "operand": "TextQuestTutorial"
+        },
+        {
+          "offset": 86,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 91,
+          "op": "stloc.1",
+          "operand": null
+        },
+        {
+          "offset": 92,
+          "op": "ldstr",
+          "operand": "Proceed"
+        },
+        {
+          "offset": 97,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 102,
+          "op": "stloc.2",
+          "operand": null
+        },
+        {
+          "offset": 103,
+          "op": "call",
+          "operand": "GenericTutorialSingletonWindow GenericTutorialSingletonWindow::get_Instance()"
+        },
+        {
+          "offset": 108,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 109,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 110,
+          "op": "ldloc.2",
+          "operand": null
+        },
+        {
+          "offset": 111,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 112,
+          "op": "callvirt",
+          "operand": "System.Void GenericTutorialWindow::Show(System.String,System.String,System.String,System.Action)"
+        },
+        {
+          "offset": 117,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "ShiftWindow",
+      "method": "System.Void ShiftWindow::DoLateTutorials(System.Action)",
+      "hits": [
+        83
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 5,
+          "op": "callvirt",
+          "operand": "System.Boolean GameState::get_IsSandbox()"
+        },
+        {
+          "offset": 10,
+          "op": "brfalse",
+          "operand": "IL_0016: call GameSettings GameSettings::get_Current()"
+        },
+        {
+          "offset": 15,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 16,
+          "op": "callvirt",
+          "operand": "System.Void System.Action::Invoke()"
+        },
+        {
+          "offset": 21,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 22,
+          "op": "call",
+          "operand": "GameSettings GameSettings::get_Current()"
+        },
+        {
+          "offset": 27,
+          "op": "callvirt",
+          "operand": "TutorialSettings GameSettings::get_Tutorial()"
+        },
+        {
+          "offset": 32,
+          "op": "callvirt",
+          "operand": "System.Boolean TutorialSettings::get_IsEnabled()"
+        },
+        {
+          "offset": 37,
+          "op": "brtrue",
+          "operand": "IL_0031: call GameState GameManager::get_State()"
+        },
+        {
+          "offset": 42,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 43,
+          "op": "callvirt",
+          "operand": "System.Void System.Action::Invoke()"
+        },
+        {
+          "offset": 48,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 49,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 54,
+          "op": "callvirt",
+          "operand": "System.Int32 GameState::get_Day()"
+        },
+        {
+          "offset": 59,
+          "op": "ldc.i4.3",
+          "operand": null
+        },
+        {
+          "offset": 60,
+          "op": "bne.un",
+          "operand": "IL_0059: ldarg.1"
+        },
+        {
+          "offset": 65,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 66,
+          "op": "ldfld",
+          "operand": "System.Boolean ShiftWindow::IsShiftStart"
+        },
+        {
+          "offset": 71,
+          "op": "brfalse",
+          "operand": "IL_0059: ldarg.1"
+        },
+        {
+          "offset": 76,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 77,
+          "op": "ldfld",
+          "operand": "GenericTutorialWindow ShiftWindow::PromotionTutorial"
+        },
+        {
+          "offset": 82,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 83,
+          "op": "callvirt",
+          "operand": "System.Void GenericTutorialWindow::Show(System.Action)"
+        },
+        {
+          "offset": 88,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 89,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 90,
+          "op": "callvirt",
+          "operand": "System.Void System.Action::Invoke()"
+        },
+        {
+          "offset": 95,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "ShiftWindow",
+      "method": "System.Void ShiftWindow::ShowTutorialMessage(System.String,System.Int32,System.Action)",
+      "hits": [
+        62
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldarg.2",
+          "operand": null
+        },
+        {
+          "offset": 2,
+          "op": "box",
+          "operand": "System.Int32"
+        },
+        {
+          "offset": 7,
+          "op": "ldstr",
+          "operand": "Title"
+        },
+        {
+          "offset": 12,
+          "op": "call",
+          "operand": "System.String System.String::Concat(System.Object,System.Object,System.Object)"
+        },
+        {
+          "offset": 17,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 22,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 23,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 24,
+          "op": "ldarg.2",
+          "operand": null
+        },
+        {
+          "offset": 25,
+          "op": "box",
+          "operand": "System.Int32"
+        },
+        {
+          "offset": 30,
+          "op": "call",
+          "operand": "System.String System.String::Concat(System.Object,System.Object)"
+        },
+        {
+          "offset": 35,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 40,
+          "op": "stloc.1",
+          "operand": null
+        },
+        {
+          "offset": 41,
+          "op": "ldstr",
+          "operand": "Proceed"
+        },
+        {
+          "offset": 46,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 51,
+          "op": "stloc.2",
+          "operand": null
+        },
+        {
+          "offset": 52,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 53,
+          "op": "ldfld",
+          "operand": "GenericTutorialWindow ShiftWindow::GenericTutorialWindow"
+        },
+        {
+          "offset": 58,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 59,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 60,
+          "op": "ldloc.2",
+          "operand": null
+        },
+        {
+          "offset": 61,
+          "op": "ldarg.3",
+          "operand": null
+        },
+        {
+          "offset": 62,
+          "op": "callvirt",
+          "operand": "System.Void GenericTutorialWindow::Show(System.String,System.String,System.String,System.Action)"
+        },
+        {
+          "offset": 67,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "InvestigationReportWindow",
+      "method": "System.Void InvestigationReportWindow::ShowTutorial()",
+      "hits": [
+        86
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "call",
+          "operand": "GameSettings GameSettings::get_Current()"
+        },
+        {
+          "offset": 5,
+          "op": "callvirt",
+          "operand": "TutorialSettings GameSettings::get_Tutorial()"
+        },
+        {
+          "offset": 10,
+          "op": "callvirt",
+          "operand": "System.Boolean TutorialSettings::get_IsEnabled()"
+        },
+        {
+          "offset": 15,
+          "op": "brfalse",
+          "operand": "IL_0047: ret"
+        },
+        {
+          "offset": 20,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 25,
+          "op": "callvirt",
+          "operand": "System.Int32 GameState::get_Day()"
+        },
+        {
+          "offset": 30,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 35,
+          "op": "ldfld",
+          "operand": "System.Int32 GameParametersDatabase::InvestigationIntroductionDay"
+        },
+        {
+          "offset": 40,
+          "op": "bne.un",
+          "operand": "IL_0047: ret"
+        },
+        {
+          "offset": 45,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 46,
+          "op": "ldfld",
+          "operand": "System.Boolean InvestigationReportWindow::tutorialShown"
+        },
+        {
+          "offset": 51,
+          "op": "brtrue",
+          "operand": "IL_0047: ret"
+        },
+        {
+          "offset": 56,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 61,
+          "op": "callvirt",
+          "operand": "System.Boolean GameState::get_IsSandbox()"
+        },
+        {
+          "offset": 66,
+          "op": "brfalse",
+          "operand": "IL_0048: ldarg.0"
+        },
+        {
+          "offset": 71,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 72,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 73,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 74,
+          "op": "stfld",
+          "operand": "System.Boolean InvestigationReportWindow::tutorialShown"
+        },
+        {
+          "offset": 79,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 80,
+          "op": "ldfld",
+          "operand": "GenericTutorialWindow InvestigationReportWindow::TutorialWindow"
+        },
+        {
+          "offset": 85,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 86,
+          "op": "callvirt",
+          "operand": "System.Void GenericTutorialWindow::Show(System.Action)"
+        },
+        {
+          "offset": 91,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "MusicRoomTutorial",
+      "method": "System.Void MusicRoomTutorial::ShowTutorial(System.Action)",
+      "hits": [
+        157
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "call",
+          "operand": "GameSettings GameSettings::get_Current()"
+        },
+        {
+          "offset": 5,
+          "op": "callvirt",
+          "operand": "TutorialSettings GameSettings::get_Tutorial()"
+        },
+        {
+          "offset": 10,
+          "op": "callvirt",
+          "operand": "System.Boolean TutorialSettings::get_IsEnabled()"
+        },
+        {
+          "offset": 15,
+          "op": "brfalse",
+          "operand": "IL_002e: ldarg.1"
+        },
+        {
+          "offset": 20,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 21,
+          "op": "ldfld",
+          "operand": "System.Boolean MusicRoomTutorial::shownTutorial"
+        },
+        {
+          "offset": 26,
+          "op": "brtrue",
+          "operand": "IL_002e: ldarg.1"
+        },
+        {
+          "offset": 31,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 36,
+          "op": "callvirt",
+          "operand": "System.Boolean GameState::get_IsSandbox()"
+        },
+        {
+          "offset": 41,
+          "op": "brfalse",
+          "operand": "IL_0035: call GameState GameManager::get_State()"
+        },
+        {
+          "offset": 46,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 47,
+          "op": "callvirt",
+          "operand": "System.Void System.Action::Invoke()"
+        },
+        {
+          "offset": 52,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 53,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 58,
+          "op": "callvirt",
+          "operand": "System.Int32 GameState::get_Day()"
+        },
+        {
+          "offset": 63,
+          "op": "ldc.i4.3",
+          "operand": null
+        },
+        {
+          "offset": 64,
+          "op": "bne.un",
+          "operand": "IL_00a2: call VinylCatalogDatabase VinylCatalogDatabase::get_Instance()"
+        },
+        {
+          "offset": 69,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 70,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 71,
+          "op": "stfld",
+          "operand": "System.Boolean MusicRoomTutorial::shownTutorial"
+        },
+        {
+          "offset": 76,
+          "op": "call",
+          "operand": "MusicRoom MusicRoom::get_Instance()"
+        },
+        {
+          "offset": 81,
+          "op": "callvirt",
+          "operand": "System.Void MusicRoom::OnWindowOpened()"
+        },
+        {
+          "offset": 86,
+          "op": "ldstr",
+          "operand": "MusicRoomTutorialTitle"
+        },
+        {
+          "offset": 91,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 96,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 97,
+          "op": "ldstr",
+          "operand": "MusicRoomTutorial"
+        },
+        {
+          "offset": 102,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 107,
+          "op": "stloc.1",
+          "operand": null
+        },
+        {
+          "offset": 108,
+          "op": "ldstr",
+          "operand": "Proceed"
+        },
+        {
+          "offset": 113,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 118,
+          "op": "stloc.2",
+          "operand": null
+        },
+        {
+          "offset": 119,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 120,
+          "op": "ldfld",
+          "operand": "GenericTutorialWindow MusicRoomTutorial::TutorialWindow"
+        },
+        {
+          "offset": 125,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 126,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 127,
+          "op": "ldloc.2",
+          "operand": null
+        },
+        {
+          "offset": 128,
+          "op": "ldsfld",
+          "operand": "System.Action MusicRoomTutorial::\u003C\u003Ef__am$cache4"
+        },
+        {
+          "offset": 133,
+          "op": "brtrue.s",
+          "operand": "IL_0098: ldsfld System.Action MusicRoomTutorial::\u003C\u003Ef__am$cache4"
+        },
+        {
+          "offset": 135,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 136,
+          "op": "ldftn",
+          "operand": "System.Void MusicRoomTutorial::\u003CShowTutorial\u003Em__22D()"
+        },
+        {
+          "offset": 142,
+          "op": "newobj",
+          "operand": "System.Void System.Action::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 147,
+          "op": "stsfld",
+          "operand": "System.Action MusicRoomTutorial::\u003C\u003Ef__am$cache4"
+        },
+        {
+          "offset": 152,
+          "op": "ldsfld",
+          "operand": "System.Action MusicRoomTutorial::\u003C\u003Ef__am$cache4"
+        },
+        {
+          "offset": 157,
+          "op": "callvirt",
+          "operand": "System.Void GenericTutorialWindow::Show(System.String,System.String,System.String,System.Action)"
+        },
+        {
+          "offset": 162,
+          "op": "call",
+          "operand": "VinylCatalogDatabase VinylCatalogDatabase::get_Instance()"
+        },
+        {
+          "offset": 167,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 172,
+          "op": "callvirt",
+          "operand": "System.Int32 GameState::get_Day()"
+        },
+        {
+          "offset": 177,
+          "op": "callvirt",
+          "operand": "System.Int32 VinylCatalogDatabase::GetCurrentIssue(System.Int32)"
+        },
+        {
+          "offset": 182,
+          "op": "stloc.3",
+          "operand": null
+        },
+        {
+          "offset": 183,
+          "op": "ldloc.3",
+          "operand": null
+        },
+        {
+          "offset": 184,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 185,
+          "op": "bne.un",
+          "operand": "IL_00f7: ret"
+        },
+        {
+          "offset": 190,
+          "op": "ldloc.3",
+          "operand": null
+        },
+        {
+          "offset": 191,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 196,
+          "op": "callvirt",
+          "operand": "Jack GameState::get_Jack()"
+        },
+        {
+          "offset": 201,
+          "op": "callvirt",
+          "operand": "System.Int32 Jack::get_LastCatalogOpened()"
+        },
+        {
+          "offset": 206,
+          "op": "ble",
+          "operand": "IL_00f7: ret"
+        },
+        {
+          "offset": 211,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 212,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 213,
+          "op": "stfld",
+          "operand": "System.Boolean MusicRoomTutorial::shownTutorial"
+        },
+        {
+          "offset": 218,
+          "op": "call",
+          "operand": "MusicRoom MusicRoom::get_Instance()"
+        },
+        {
+          "offset": 223,
+          "op": "callvirt",
+          "operand": "System.Void MusicRoom::OnWindowOpened()"
+        },
+        {
+          "offset": 228,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 229,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 230,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 231,
+          "op": "ldftn",
+          "operand": "System.Void MusicRoomTutorial::\u003CShowTutorial\u003Em__22E()"
+        },
+        {
+          "offset": 237,
+          "op": "newobj",
+          "operand": "System.Void System.Action::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 242,
+          "op": "call",
+          "operand": "System.Void MusicRoomTutorial::ShowCatalogMessage(System.Int32,System.Action)"
+        },
+        {
+          "offset": 247,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "MusicRoomTutorial",
+      "method": "System.Void MusicRoomTutorial::ShowCatalogMessage(System.Int32,System.Action)",
+      "hits": [
+        65
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldstr",
+          "operand": "CatalogTutorial{0}Title"
+        },
+        {
+          "offset": 5,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 6,
+          "op": "box",
+          "operand": "System.Int32"
+        },
+        {
+          "offset": 11,
+          "op": "call",
+          "operand": "System.String System.String::Format(System.String,System.Object)"
+        },
+        {
+          "offset": 16,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 21,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 22,
+          "op": "ldstr",
+          "operand": "CatalogTutorial{0}"
+        },
+        {
+          "offset": 27,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 28,
+          "op": "box",
+          "operand": "System.Int32"
+        },
+        {
+          "offset": 33,
+          "op": "call",
+          "operand": "System.String System.String::Format(System.String,System.Object)"
+        },
+        {
+          "offset": 38,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 43,
+          "op": "stloc.1",
+          "operand": null
+        },
+        {
+          "offset": 44,
+          "op": "ldstr",
+          "operand": "Proceed"
+        },
+        {
+          "offset": 49,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 54,
+          "op": "stloc.2",
+          "operand": null
+        },
+        {
+          "offset": 55,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 56,
+          "op": "ldfld",
+          "operand": "GenericTutorialWindow MusicRoomTutorial::TutorialWindow"
+        },
+        {
+          "offset": 61,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 62,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 63,
+          "op": "ldloc.2",
+          "operand": null
+        },
+        {
+          "offset": 64,
+          "op": "ldarg.2",
+          "operand": null
+        },
+        {
+          "offset": 65,
+          "op": "callvirt",
+          "operand": "System.Void GenericTutorialWindow::Show(System.String,System.String,System.String,System.Action)"
+        },
+        {
+          "offset": 70,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "PokerGameManager",
+      "method": "System.Void PokerGameManager::Quit()",
+      "hits": [
+        118,
+        233
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 5,
+          "op": "callvirt",
+          "operand": "System.Boolean GameState::get_IsSandbox()"
+        },
+        {
+          "offset": 10,
+          "op": "brfalse",
+          "operand": "IL_00f3: call GameState GameManager::get_State()"
+        },
+        {
+          "offset": 15,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 16,
+          "op": "call",
+          "operand": "PokerGame PokerGameManager::get_Game()"
+        },
+        {
+          "offset": 21,
+          "op": "callvirt",
+          "operand": "PokerPlayerHuman PokerGame::get_HumanPlayer()"
+        },
+        {
+          "offset": 26,
+          "op": "callvirt",
+          "operand": "System.Boolean PokerPlayer::get_HasLost()"
+        },
+        {
+          "offset": 31,
+          "op": "brfalse",
+          "operand": "IL_00a8: ldarg.0"
+        },
+        {
+          "offset": 36,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 37,
+          "op": "call",
+          "operand": "PokerGame PokerGameManager::get_Game()"
+        },
+        {
+          "offset": 42,
+          "op": "callvirt",
+          "operand": "System.Int32 PokerGame::get_NumPlayersLeft()"
+        },
+        {
+          "offset": 47,
+          "op": "ldc.i4.2",
+          "operand": null
+        },
+        {
+          "offset": 48,
+          "op": "bge",
+          "operand": "IL_0080: call GameState GameManager::get_State()"
+        },
+        {
+          "offset": 53,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 54,
+          "op": "ldfld",
+          "operand": "GenericTutorialWindow PokerGameManager::MessageWindow"
+        },
+        {
+          "offset": 59,
+          "op": "ldstr",
+          "operand": "PokerMessageTitle"
+        },
+        {
+          "offset": 64,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 69,
+          "op": "ldstr",
+          "operand": "SandboxPokerLostMessage2"
+        },
+        {
+          "offset": 74,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 79,
+          "op": "ldstr",
+          "operand": "Proceed"
+        },
+        {
+          "offset": 84,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 89,
+          "op": "ldsfld",
+          "operand": "System.Action PokerGameManager::\u003C\u003Ef__am$cacheC"
+        },
+        {
+          "offset": 94,
+          "op": "brtrue.s",
+          "operand": "IL_0071: ldsfld System.Action PokerGameManager::\u003C\u003Ef__am$cacheC"
+        },
+        {
+          "offset": 96,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 97,
+          "op": "ldftn",
+          "operand": "System.Void PokerGameManager::\u003CQuit\u003Em__235()"
+        },
+        {
+          "offset": 103,
+          "op": "newobj",
+          "operand": "System.Void System.Action::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 108,
+          "op": "stsfld",
+          "operand": "System.Action PokerGameManager::\u003C\u003Ef__am$cacheC"
+        },
+        {
+          "offset": 113,
+          "op": "ldsfld",
+          "operand": "System.Action PokerGameManager::\u003C\u003Ef__am$cacheC"
+        },
+        {
+          "offset": 118,
+          "op": "callvirt",
+          "operand": "System.Void GenericTutorialWindow::Show(System.String,System.String,System.String,System.Action)"
+        },
+        {
+          "offset": 123,
+          "op": "br",
+          "operand": "IL_00a3: br IL_00ee"
+        },
+        {
+          "offset": 128,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 133,
+          "op": "callvirt",
+          "operand": "EmployeeCollection GameState::get_Employees()"
+        },
+        {
+          "offset": 138,
+          "op": "dup",
+          "operand": null
+        },
+        {
+          "offset": 139,
+          "op": "callvirt",
+          "operand": "System.Int32 EmployeeCollection::get_CopSlots()"
+        },
+        {
+          "offset": 144,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 145,
+          "op": "sub",
+          "operand": null
+        },
+        {
+          "offset": 146,
+          "op": "callvirt",
+          "operand": "System.Void EmployeeCollection::set_CopSlots(System.Int32)"
+        },
+        {
+          "offset": 151,
+          "op": "ldstr",
+          "operand": "Map"
+        },
+        {
+          "offset": 156,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 157,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 158,
+          "op": "call",
+          "operand": "System.Void GameLevelManager::LoadLevel(System.String,System.Boolean,System.Action)"
+        },
+        {
+          "offset": 163,
+          "op": "br",
+          "operand": "IL_00ee: br IL_011e"
+        },
+        {
+          "offset": 168,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 169,
+          "op": "ldfld",
+          "operand": "GenericTutorialWindow PokerGameManager::MessageWindow"
+        },
+        {
+          "offset": 174,
+          "op": "ldstr",
+          "operand": "PokerMessageTitle"
+        },
+        {
+          "offset": 179,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 184,
+          "op": "ldstr",
+          "operand": "SandboxPokerWinMessage"
+        },
+        {
+          "offset": 189,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 194,
+          "op": "ldstr",
+          "operand": "Proceed"
+        },
+        {
+          "offset": 199,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 204,
+          "op": "ldsfld",
+          "operand": "System.Action PokerGameManager::\u003C\u003Ef__am$cacheD"
+        },
+        {
+          "offset": 209,
+          "op": "brtrue.s",
+          "operand": "IL_00e4: ldsfld System.Action PokerGameManager::\u003C\u003Ef__am$cacheD"
+        },
+        {
+          "offset": 211,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 212,
+          "op": "ldftn",
+          "operand": "System.Void PokerGameManager::\u003CQuit\u003Em__236()"
+        },
+        {
+          "offset": 218,
+          "op": "newobj",
+          "operand": "System.Void System.Action::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 223,
+          "op": "stsfld",
+          "operand": "System.Action PokerGameManager::\u003C\u003Ef__am$cacheD"
+        },
+        {
+          "offset": 228,
+          "op": "ldsfld",
+          "operand": "System.Action PokerGameManager::\u003C\u003Ef__am$cacheD"
+        },
+        {
+          "offset": 233,
+          "op": "callvirt",
+          "operand": "System.Void GenericTutorialWindow::Show(System.String,System.String,System.String,System.Action)"
+        },
+        {
+          "offset": 238,
+          "op": "br",
+          "operand": "IL_011e: ret"
+        },
+        {
+          "offset": 243,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 248,
+          "op": "callvirt",
+          "operand": "Jack GameState::get_Jack()"
+        },
+        {
+          "offset": 253,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 254,
+          "op": "call",
+          "operand": "PokerGame PokerGameManager::get_Game()"
+        },
+        {
+          "offset": 259,
+          "op": "callvirt",
+          "operand": "PokerPlayerHuman PokerGame::get_HumanPlayer()"
+        },
+        {
+          "offset": 264,
+          "op": "callvirt",
+          "operand": "System.Int32 PokerPlayer::get_Money()"
+        },
+        {
+          "offset": 269,
+          "op": "callvirt",
+          "operand": "System.Void Jack::Earn(System.Int32)"
+        },
+        {
+          "offset": 274,
+          "op": "ldstr",
+          "operand": "DayStart"
+        },
+        {
+          "offset": 279,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 280,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 281,
+          "op": "call",
+          "operand": "System.Void GameLevelManager::LoadLevel(System.String,System.Boolean,System.Action)"
+        },
+        {
+          "offset": 286,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "SandboxStartScreen/\u003CStart\u003Ec__Iterator7F",
+      "method": "System.Boolean SandboxStartScreen/\u003CStart\u003Ec__Iterator7F::MoveNext()",
+      "hits": [
+        161
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldfld",
+          "operand": "System.Int32 SandboxStartScreen/\u003CStart\u003Ec__Iterator7F::$PC"
+        },
+        {
+          "offset": 6,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 7,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 8,
+          "op": "ldc.i4.m1",
+          "operand": null
+        },
+        {
+          "offset": 9,
+          "op": "stfld",
+          "operand": "System.Int32 SandboxStartScreen/\u003CStart\u003Ec__Iterator7F::$PC"
+        },
+        {
+          "offset": 14,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 15,
+          "op": "switch",
+          "operand": "IL_0021,IL_0042"
+        },
+        {
+          "offset": 28,
+          "op": "br",
+          "operand": "IL_00ad: ldc.i4.0"
+        },
+        {
+          "offset": 33,
+          "op": "call",
+          "operand": "System.Void GameManager::InitializeNewDay()"
+        },
+        {
+          "offset": 38,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 39,
+          "op": "ldc.r4",
+          "operand": "0,5"
+        },
+        {
+          "offset": 44,
+          "op": "newobj",
+          "operand": "System.Void UnityEngine.WaitForSeconds::.ctor(System.Single)"
+        },
+        {
+          "offset": 49,
+          "op": "stfld",
+          "operand": "System.Object SandboxStartScreen/\u003CStart\u003Ec__Iterator7F::$current"
+        },
+        {
+          "offset": 54,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 55,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 56,
+          "op": "stfld",
+          "operand": "System.Int32 SandboxStartScreen/\u003CStart\u003Ec__Iterator7F::$PC"
+        },
+        {
+          "offset": 61,
+          "op": "br",
+          "operand": "IL_00af: ldc.i4.1"
+        },
+        {
+          "offset": 66,
+          "op": "call",
+          "operand": "GameSettings GameSettings::get_Current()"
+        },
+        {
+          "offset": 71,
+          "op": "callvirt",
+          "operand": "TutorialSettings GameSettings::get_Tutorial()"
+        },
+        {
+          "offset": 76,
+          "op": "callvirt",
+          "operand": "System.Boolean TutorialSettings::get_SandboxShown()"
+        },
+        {
+          "offset": 81,
+          "op": "brfalse",
+          "operand": "IL_006c: ldarg.0"
+        },
+        {
+          "offset": 86,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 87,
+          "op": "ldfld",
+          "operand": "SandboxStartScreen SandboxStartScreen/\u003CStart\u003Ec__Iterator7F::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 92,
+          "op": "ldfld",
+          "operand": "SandboxStartWindow SandboxStartScreen::StartWindow"
+        },
+        {
+          "offset": 97,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 98,
+          "op": "callvirt",
+          "operand": "System.Void SandboxStartWindow::Show(System.Action)"
+        },
+        {
+          "offset": 103,
+          "op": "br",
+          "operand": "IL_00a6: ldarg.0"
+        },
+        {
+          "offset": 108,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 109,
+          "op": "ldfld",
+          "operand": "SandboxStartScreen SandboxStartScreen/\u003CStart\u003Ec__Iterator7F::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 114,
+          "op": "ldfld",
+          "operand": "GenericTutorialWindow SandboxStartScreen::MessageWindow"
+        },
+        {
+          "offset": 119,
+          "op": "ldstr",
+          "operand": "NewSandbox"
+        },
+        {
+          "offset": 124,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 129,
+          "op": "ldstr",
+          "operand": "SandboxStartMessage1"
+        },
+        {
+          "offset": 134,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 139,
+          "op": "ldstr",
+          "operand": "Proceed"
+        },
+        {
+          "offset": 144,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 149,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 150,
+          "op": "ldftn",
+          "operand": "System.Void SandboxStartScreen/\u003CStart\u003Ec__Iterator7F::\u003C\u003Em__250()"
+        },
+        {
+          "offset": 156,
+          "op": "newobj",
+          "operand": "System.Void System.Action::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 161,
+          "op": "callvirt",
+          "operand": "System.Void GenericTutorialWindow::Show(System.String,System.String,System.String,System.Action)"
+        },
+        {
+          "offset": 166,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 167,
+          "op": "ldc.i4.m1",
+          "operand": null
+        },
+        {
+          "offset": 168,
+          "op": "stfld",
+          "operand": "System.Int32 SandboxStartScreen/\u003CStart\u003Ec__Iterator7F::$PC"
+        },
+        {
+          "offset": 173,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 174,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 175,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 176,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 177,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 178,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "SandboxStartScreen/\u003CStart\u003Ec__Iterator7F",
+      "method": "System.Void SandboxStartScreen/\u003CStart\u003Ec__Iterator7F::\u003C\u003Em__251()",
+      "hits": [
+        70
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldfld",
+          "operand": "SandboxStartScreen SandboxStartScreen/\u003CStart\u003Ec__Iterator7F::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 6,
+          "op": "ldfld",
+          "operand": "GenericTutorialWindow SandboxStartScreen::MessageWindow"
+        },
+        {
+          "offset": 11,
+          "op": "ldstr",
+          "operand": "SandboxWindowTitle"
+        },
+        {
+          "offset": 16,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 21,
+          "op": "ldstr",
+          "operand": "SandboxStartMessage2"
+        },
+        {
+          "offset": 26,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 31,
+          "op": "ldstr",
+          "operand": "Proceed"
+        },
+        {
+          "offset": 36,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 41,
+          "op": "ldsfld",
+          "operand": "System.Action SandboxStartScreen/\u003CStart\u003Ec__Iterator7F::\u003C\u003Ef__am$cache3"
+        },
+        {
+          "offset": 46,
+          "op": "brtrue.s",
+          "operand": "IL_0041: ldsfld System.Action SandboxStartScreen/\u003CStart\u003Ec__Iterator7F::\u003C\u003Ef__am$cache3"
+        },
+        {
+          "offset": 48,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 49,
+          "op": "ldftn",
+          "operand": "System.Void SandboxStartScreen/\u003CStart\u003Ec__Iterator7F::\u003C\u003Em__252()"
+        },
+        {
+          "offset": 55,
+          "op": "newobj",
+          "operand": "System.Void System.Action::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 60,
+          "op": "stsfld",
+          "operand": "System.Action SandboxStartScreen/\u003CStart\u003Ec__Iterator7F::\u003C\u003Ef__am$cache3"
+        },
+        {
+          "offset": 65,
+          "op": "ldsfld",
+          "operand": "System.Action SandboxStartScreen/\u003CStart\u003Ec__Iterator7F::\u003C\u003Ef__am$cache3"
+        },
+        {
+          "offset": 70,
+          "op": "callvirt",
+          "operand": "System.Void GenericTutorialWindow::Show(System.String,System.String,System.String,System.Action)"
+        },
+        {
+          "offset": 75,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "ArrestTutorials",
+      "method": "System.Void ArrestTutorials::ArrestWindowOpened()",
+      "hits": [
+        94
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "call",
+          "operand": "GameSettings GameSettings::get_Current()"
+        },
+        {
+          "offset": 5,
+          "op": "callvirt",
+          "operand": "TutorialSettings GameSettings::get_Tutorial()"
+        },
+        {
+          "offset": 10,
+          "op": "callvirt",
+          "operand": "System.Boolean TutorialSettings::get_ShownArrest()"
+        },
+        {
+          "offset": 15,
+          "op": "brfalse",
+          "operand": "IL_0015: call GameSettings GameSettings::get_Current()"
+        },
+        {
+          "offset": 20,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 21,
+          "op": "call",
+          "operand": "GameSettings GameSettings::get_Current()"
+        },
+        {
+          "offset": 26,
+          "op": "callvirt",
+          "operand": "TutorialSettings GameSettings::get_Tutorial()"
+        },
+        {
+          "offset": 31,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 32,
+          "op": "callvirt",
+          "operand": "System.Void TutorialSettings::set_ShownArrest(System.Boolean)"
+        },
+        {
+          "offset": 37,
+          "op": "call",
+          "operand": "GameSettings GameSettings::get_Current()"
+        },
+        {
+          "offset": 42,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 43,
+          "op": "callvirt",
+          "operand": "System.Void GameSettings::Save(System.Action\u00601\u003CStorageResults\u003E)"
+        },
+        {
+          "offset": 48,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 49,
+          "op": "ldfld",
+          "operand": "ArrestDispatchWindow ArrestTutorials::ArrestWindow"
+        },
+        {
+          "offset": 54,
+          "op": "callvirt",
+          "operand": "System.Void DispatchWindow::DeactivateCardList()"
+        },
+        {
+          "offset": 59,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 60,
+          "op": "ldfld",
+          "operand": "GenericTutorialWindow ArrestTutorials::ArrestTutorialWindow"
+        },
+        {
+          "offset": 65,
+          "op": "ldsfld",
+          "operand": "System.Action ArrestTutorials::\u003C\u003Ef__am$cache2"
+        },
+        {
+          "offset": 70,
+          "op": "brtrue.s",
+          "operand": "IL_0059: ldsfld System.Action ArrestTutorials::\u003C\u003Ef__am$cache2"
+        },
+        {
+          "offset": 72,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 73,
+          "op": "ldftn",
+          "operand": "System.Void ArrestTutorials::\u003CArrestWindowOpened\u003Em__271()"
+        },
+        {
+          "offset": 79,
+          "op": "newobj",
+          "operand": "System.Void System.Action::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 84,
+          "op": "stsfld",
+          "operand": "System.Action ArrestTutorials::\u003C\u003Ef__am$cache2"
+        },
+        {
+          "offset": 89,
+          "op": "ldsfld",
+          "operand": "System.Action ArrestTutorials::\u003C\u003Ef__am$cache2"
+        },
+        {
+          "offset": 94,
+          "op": "callvirt",
+          "operand": "System.Void GenericTutorialWindow::Show(System.Action)"
+        },
+        {
+          "offset": 99,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "GameTutorialManager",
+      "method": "System.Boolean GameTutorialManager::ShowCiPTutorial(Assignment)",
+      "hits": [
+        63
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "call",
+          "operand": "GameState GameManager::get_State()"
+        },
+        {
+          "offset": 5,
+          "op": "callvirt",
+          "operand": "System.Int32 GameState::get_Day()"
+        },
+        {
+          "offset": 10,
+          "op": "call",
+          "operand": "GameParametersDatabase GameParametersDatabase::get_Instance()"
+        },
+        {
+          "offset": 15,
+          "op": "ldfld",
+          "operand": "System.Int32 GameParametersDatabase::GameIntroductionDay"
+        },
+        {
+          "offset": 20,
+          "op": "bne.un",
+          "operand": "IL_0024: ldc.i4.0"
+        },
+        {
+          "offset": 25,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 26,
+          "op": "ldfld",
+          "operand": "System.Boolean GameTutorialManager::shownCiPTutorial"
+        },
+        {
+          "offset": 31,
+          "op": "brfalse",
+          "operand": "IL_0026: ldarg.0"
+        },
+        {
+          "offset": 36,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 37,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 38,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 39,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 40,
+          "op": "stfld",
+          "operand": "System.Boolean GameTutorialManager::showingAssignmentTutorial"
+        },
+        {
+          "offset": 45,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 46,
+          "op": "ldfld",
+          "operand": "GenericTutorialWindow GameTutorialManager::CiPTutorialWindow"
+        },
+        {
+          "offset": 51,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 52,
+          "op": "ldftn",
+          "operand": "System.Void GameTutorialManager::\u003CShowCiPTutorial\u003Em__272()"
+        },
+        {
+          "offset": 58,
+          "op": "newobj",
+          "operand": "System.Void System.Action::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 63,
+          "op": "callvirt",
+          "operand": "System.Void GenericTutorialWindow::Show(System.Action)"
+        },
+        {
+          "offset": 68,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 69,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "GameTutorialManager",
+      "method": "System.Void GameTutorialManager::ShowInvestigationMessage(System.Int32,System.Action)",
+      "hits": [
+        64
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldstr",
+          "operand": "InvestigationTutorial{0}Title"
+        },
+        {
+          "offset": 5,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 6,
+          "op": "box",
+          "operand": "System.Int32"
+        },
+        {
+          "offset": 11,
+          "op": "call",
+          "operand": "System.String System.String::Format(System.String,System.Object)"
+        },
+        {
+          "offset": 16,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 21,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 22,
+          "op": "ldstr",
+          "operand": "InvestigationTutorial{0}"
+        },
+        {
+          "offset": 27,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 28,
+          "op": "box",
+          "operand": "System.Int32"
+        },
+        {
+          "offset": 33,
+          "op": "call",
+          "operand": "System.String System.String::Format(System.String,System.Object)"
+        },
+        {
+          "offset": 38,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 43,
+          "op": "stloc.1",
+          "operand": null
+        },
+        {
+          "offset": 44,
+          "op": "ldstr",
+          "operand": "Proceed"
+        },
+        {
+          "offset": 49,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 54,
+          "op": "stloc.2",
+          "operand": null
+        },
+        {
+          "offset": 55,
+          "op": "call",
+          "operand": "GenericTutorialSingletonWindow GenericTutorialSingletonWindow::get_Instance()"
+        },
+        {
+          "offset": 60,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 61,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 62,
+          "op": "ldloc.2",
+          "operand": null
+        },
+        {
+          "offset": 63,
+          "op": "ldarg.2",
+          "operand": null
+        },
+        {
+          "offset": 64,
+          "op": "callvirt",
+          "operand": "System.Void GenericTutorialWindow::Show(System.String,System.String,System.String,System.Action)"
+        },
+        {
+          "offset": 69,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "GameTutorialManager",
+      "method": "System.Void GameTutorialManager::ShowTutorialMessage(System.String,System.Int32,System.Action)",
+      "hits": [
+        61
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldarg.2",
+          "operand": null
+        },
+        {
+          "offset": 2,
+          "op": "box",
+          "operand": "System.Int32"
+        },
+        {
+          "offset": 7,
+          "op": "ldstr",
+          "operand": "Title"
+        },
+        {
+          "offset": 12,
+          "op": "call",
+          "operand": "System.String System.String::Concat(System.Object,System.Object,System.Object)"
+        },
+        {
+          "offset": 17,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 22,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 23,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 24,
+          "op": "ldarg.2",
+          "operand": null
+        },
+        {
+          "offset": 25,
+          "op": "box",
+          "operand": "System.Int32"
+        },
+        {
+          "offset": 30,
+          "op": "call",
+          "operand": "System.String System.String::Concat(System.Object,System.Object)"
+        },
+        {
+          "offset": 35,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 40,
+          "op": "stloc.1",
+          "operand": null
+        },
+        {
+          "offset": 41,
+          "op": "ldstr",
+          "operand": "Proceed"
+        },
+        {
+          "offset": 46,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 51,
+          "op": "stloc.2",
+          "operand": null
+        },
+        {
+          "offset": 52,
+          "op": "call",
+          "operand": "GenericTutorialSingletonWindow GenericTutorialSingletonWindow::get_Instance()"
+        },
+        {
+          "offset": 57,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 58,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 59,
+          "op": "ldloc.2",
+          "operand": null
+        },
+        {
+          "offset": 60,
+          "op": "ldarg.3",
+          "operand": null
+        },
+        {
+          "offset": 61,
+          "op": "callvirt",
+          "operand": "System.Void GenericTutorialWindow::Show(System.String,System.String,System.String,System.Action)"
+        },
+        {
+          "offset": 66,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "GameTutorialManager/\u003CStart\u003Ec__Iterator91",
+      "method": "System.Void GameTutorialManager/\u003CStart\u003Ec__Iterator91::\u003C\u003Em__27F()",
+      "hits": [
+        95
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldfld",
+          "operand": "GameTutorialManager GameTutorialManager/\u003CStart\u003Ec__Iterator91::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 6,
+          "op": "ldfld",
+          "operand": "System.Boolean GameTutorialManager::shownReinforcementTutorial"
+        },
+        {
+          "offset": 11,
+          "op": "brtrue",
+          "operand": "IL_0064: ret"
+        },
+        {
+          "offset": 16,
+          "op": "call",
+          "operand": "T DispatchWindowSingletone\u00601\u003CReinforcementsDispatchWindow\u003E::get_Instance()"
+        },
+        {
+          "offset": 21,
+          "op": "callvirt",
+          "operand": "System.Void DispatchWindow::DeactivateCardList()"
+        },
+        {
+          "offset": 26,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 27,
+          "op": "ldfld",
+          "operand": "GameTutorialManager GameTutorialManager/\u003CStart\u003Ec__Iterator91::\u003C\u003Ef__this"
+        },
+        {
+          "offset": 32,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 33,
+          "op": "stfld",
+          "operand": "System.Boolean GameTutorialManager::shownReinforcementTutorial"
+        },
+        {
+          "offset": 38,
+          "op": "ldstr",
+          "operand": "ReinforcementTutorialTitle"
+        },
+        {
+          "offset": 43,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 48,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 49,
+          "op": "ldstr",
+          "operand": "ReinforcementTutorial"
+        },
+        {
+          "offset": 54,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 59,
+          "op": "stloc.1",
+          "operand": null
+        },
+        {
+          "offset": 60,
+          "op": "ldstr",
+          "operand": "Proceed"
+        },
+        {
+          "offset": 65,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 70,
+          "op": "stloc.2",
+          "operand": null
+        },
+        {
+          "offset": 71,
+          "op": "call",
+          "operand": "GenericTutorialSingletonWindow GenericTutorialSingletonWindow::get_Instance()"
+        },
+        {
+          "offset": 76,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 77,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 78,
+          "op": "ldloc.2",
+          "operand": null
+        },
+        {
+          "offset": 79,
+          "op": "call",
+          "operand": "T DispatchWindowSingletone\u00601\u003CReinforcementsDispatchWindow\u003E::get_Instance()"
+        },
+        {
+          "offset": 84,
+          "op": "ldftn",
+          "operand": "System.Void DispatchWindow::ActivateCardList()"
+        },
+        {
+          "offset": 90,
+          "op": "newobj",
+          "operand": "System.Void System.Action::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 95,
+          "op": "callvirt",
+          "operand": "System.Void GenericTutorialWindow::Show(System.String,System.String,System.String,System.Action)"
+        },
+        {
+          "offset": 100,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "GangScreenTutorial",
+      "method": "System.Void GangScreenTutorial::ShowTutorialMessage(System.String,System.Int32,System.Action)",
+      "hits": [
+        61
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldarg.2",
+          "operand": null
+        },
+        {
+          "offset": 2,
+          "op": "box",
+          "operand": "System.Int32"
+        },
+        {
+          "offset": 7,
+          "op": "ldstr",
+          "operand": "Title"
+        },
+        {
+          "offset": 12,
+          "op": "call",
+          "operand": "System.String System.String::Concat(System.Object,System.Object,System.Object)"
+        },
+        {
+          "offset": 17,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 22,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 23,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 24,
+          "op": "ldarg.2",
+          "operand": null
+        },
+        {
+          "offset": 25,
+          "op": "box",
+          "operand": "System.Int32"
+        },
+        {
+          "offset": 30,
+          "op": "call",
+          "operand": "System.String System.String::Concat(System.Object,System.Object)"
+        },
+        {
+          "offset": 35,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 40,
+          "op": "stloc.1",
+          "operand": null
+        },
+        {
+          "offset": 41,
+          "op": "ldstr",
+          "operand": "Proceed"
+        },
+        {
+          "offset": 46,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 51,
+          "op": "stloc.2",
+          "operand": null
+        },
+        {
+          "offset": 52,
+          "op": "call",
+          "operand": "GenericTutorialSingletonWindow GenericTutorialSingletonWindow::get_Instance()"
+        },
+        {
+          "offset": 57,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 58,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 59,
+          "op": "ldloc.2",
+          "operand": null
+        },
+        {
+          "offset": 60,
+          "op": "ldarg.3",
+          "operand": null
+        },
+        {
+          "offset": 61,
+          "op": "callvirt",
+          "operand": "System.Void GenericTutorialWindow::Show(System.String,System.String,System.String,System.Action)"
+        },
+        {
+          "offset": 66,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "GenericTutorialWindow",
+      "method": "System.Void GenericTutorialWindow::Show(System.String,System.String,System.String,System.Action)",
+      "hits": [
+        39
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldfld",
+          "operand": "TMPro.TextMeshProUGUI GenericTutorialWindow::Title"
+        },
+        {
+          "offset": 6,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 7,
+          "op": "callvirt",
+          "operand": "System.Void TMPro.TMP_Text::set_text(System.String)"
+        },
+        {
+          "offset": 12,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 13,
+          "op": "ldfld",
+          "operand": "TMPro.TextMeshProUGUI GenericTutorialWindow::Text"
+        },
+        {
+          "offset": 18,
+          "op": "ldarg.2",
+          "operand": null
+        },
+        {
+          "offset": 19,
+          "op": "callvirt",
+          "operand": "System.Void TMPro.TMP_Text::set_text(System.String)"
+        },
+        {
+          "offset": 24,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 25,
+          "op": "ldfld",
+          "operand": "TMPro.TextMeshProUGUI GenericTutorialWindow::ButtonText"
+        },
+        {
+          "offset": 30,
+          "op": "ldarg.3",
+          "operand": null
+        },
+        {
+          "offset": 31,
+          "op": "callvirt",
+          "operand": "System.Void TMPro.TMP_Text::set_text(System.String)"
+        },
+        {
+          "offset": 36,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 37,
+          "op": "ldarg.s",
+          "operand": "callback"
+        },
+        {
+          "offset": 39,
+          "op": "call",
+          "operand": "System.Void GenericTutorialWindow::Show(System.Action)"
+        },
+        {
+          "offset": 44,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "GenericTutorialWindow",
+      "method": "System.Void GenericTutorialWindow::OnClose()",
+      "hits": [
+        35
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "call",
+          "operand": "System.Void BaseWindow::OnClose()"
+        },
+        {
+          "offset": 6,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 7,
+          "op": "ldfld",
+          "operand": "GenericTutorialWindow GenericTutorialWindow::NextWindow"
+        },
+        {
+          "offset": 12,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 13,
+          "op": "call",
+          "operand": "System.Boolean UnityEngine.Object::op_Inequality(UnityEngine.Object,UnityEngine.Object)"
+        },
+        {
+          "offset": 18,
+          "op": "brfalse",
+          "operand": "IL_002d: ldarg.0"
+        },
+        {
+          "offset": 23,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 24,
+          "op": "ldfld",
+          "operand": "GenericTutorialWindow GenericTutorialWindow::NextWindow"
+        },
+        {
+          "offset": 29,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 30,
+          "op": "ldfld",
+          "operand": "System.Action GenericTutorialWindow::callback"
+        },
+        {
+          "offset": 35,
+          "op": "callvirt",
+          "operand": "System.Void GenericTutorialWindow::Show(System.Action)"
+        },
+        {
+          "offset": 40,
+          "op": "br",
+          "operand": "IL_0043: ret"
+        },
+        {
+          "offset": 45,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 46,
+          "op": "ldfld",
+          "operand": "System.Action GenericTutorialWindow::callback"
+        },
+        {
+          "offset": 51,
+          "op": "brfalse",
+          "operand": "IL_0043: ret"
+        },
+        {
+          "offset": 56,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 57,
+          "op": "ldfld",
+          "operand": "System.Action GenericTutorialWindow::callback"
+        },
+        {
+          "offset": 62,
+          "op": "callvirt",
+          "operand": "System.Void System.Action::Invoke()"
+        },
+        {
+          "offset": 67,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "InvestigationScreenTutorial",
+      "method": "System.Void InvestigationScreenTutorial::InvestigationScreenOpened()",
+      "hits": [
+        42,
+        120
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "ldfld",
+          "operand": "InvestigationScreen InvestigationScreenTutorial::InvestigationScreen"
+        },
+        {
+          "offset": 6,
+          "op": "callvirt",
+          "operand": "Investigation InvestigationScreen::get_Investigation()"
+        },
+        {
+          "offset": 11,
+          "op": "brtrue",
+          "operand": "IL_0011: ldarg.0"
+        },
+        {
+          "offset": 16,
+          "op": "ret",
+          "operand": null
+        },
+        {
+          "offset": 17,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 18,
+          "op": "ldfld",
+          "operand": "System.Boolean InvestigationScreenTutorial::shownFirstTutorial"
+        },
+        {
+          "offset": 23,
+          "op": "brtrue",
+          "operand": "IL_0034: ldarg.0"
+        },
+        {
+          "offset": 28,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 29,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 30,
+          "op": "stfld",
+          "operand": "System.Boolean InvestigationScreenTutorial::shownFirstTutorial"
+        },
+        {
+          "offset": 35,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 36,
+          "op": "ldfld",
+          "operand": "GenericTutorialWindow InvestigationScreenTutorial::Tutorial1"
+        },
+        {
+          "offset": 41,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 42,
+          "op": "callvirt",
+          "operand": "System.Void GenericTutorialWindow::Show(System.Action)"
+        },
+        {
+          "offset": 47,
+          "op": "br",
+          "operand": "IL_0094: ret"
+        },
+        {
+          "offset": 52,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 53,
+          "op": "ldfld",
+          "operand": "System.Boolean InvestigationScreenTutorial::shownSecondTutorial"
+        },
+        {
+          "offset": 58,
+          "op": "brtrue",
+          "operand": "IL_0094: ret"
+        },
+        {
+          "offset": 63,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 64,
+          "op": "ldfld",
+          "operand": "InvestigationScreen InvestigationScreenTutorial::InvestigationScreen"
+        },
+        {
+          "offset": 69,
+          "op": "callvirt",
+          "operand": "Investigation InvestigationScreen::get_Investigation()"
+        },
+        {
+          "offset": 74,
+          "op": "callvirt",
+          "operand": "System.Collections.Generic.List\u00601\u003CSystem.Int32\u003E Investigation::get_FramesFound()"
+        },
+        {
+          "offset": 79,
+          "op": "callvirt",
+          "operand": "System.Int32 System.Collections.Generic.List\u00601\u003CSystem.Int32\u003E::get_Count()"
+        },
+        {
+          "offset": 84,
+          "op": "ldc.i4.0",
+          "operand": null
+        },
+        {
+          "offset": 85,
+          "op": "ble",
+          "operand": "IL_0094: ret"
+        },
+        {
+          "offset": 90,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 91,
+          "op": "ldc.i4.1",
+          "operand": null
+        },
+        {
+          "offset": 92,
+          "op": "stfld",
+          "operand": "System.Boolean InvestigationScreenTutorial::shownSecondTutorial"
+        },
+        {
+          "offset": 97,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 98,
+          "op": "ldfld",
+          "operand": "GenericTutorialWindow InvestigationScreenTutorial::Tutorial2"
+        },
+        {
+          "offset": 103,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 104,
+          "op": "ldfld",
+          "operand": "InvestigationScreen InvestigationScreenTutorial::InvestigationScreen"
+        },
+        {
+          "offset": 109,
+          "op": "ldftn",
+          "operand": "System.Void InvestigationScreen::ActivateCurrentGroup()"
+        },
+        {
+          "offset": 115,
+          "op": "newobj",
+          "operand": "System.Void System.Action::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 120,
+          "op": "callvirt",
+          "operand": "System.Void GenericTutorialWindow::Show(System.Action)"
+        },
+        {
+          "offset": 125,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 126,
+          "op": "ldfld",
+          "operand": "SequenceSolvedWindow InvestigationScreenTutorial::SequenceSolvedWindow"
+        },
+        {
+          "offset": 131,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 132,
+          "op": "ldftn",
+          "operand": "System.Void InvestigationScreenTutorial::SequenceSolvedWindowOpened()"
+        },
+        {
+          "offset": 138,
+          "op": "newobj",
+          "operand": "System.Void WindowEvent::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 143,
+          "op": "callvirt",
+          "operand": "System.Void BaseWindow::add_OnOpenEvent(WindowEvent)"
+        },
+        {
+          "offset": 148,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "InvestigationScreenTutorial",
+      "method": "System.Void InvestigationScreenTutorial::SequenceSolvedWindowOpened()",
+      "hits": [
+        42
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldstr",
+          "operand": "ArrestTutorial1Title"
+        },
+        {
+          "offset": 5,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 10,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 11,
+          "op": "ldstr",
+          "operand": "ArrestTutorial1"
+        },
+        {
+          "offset": 16,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 21,
+          "op": "stloc.1",
+          "operand": null
+        },
+        {
+          "offset": 22,
+          "op": "ldstr",
+          "operand": "Proceed"
+        },
+        {
+          "offset": 27,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 32,
+          "op": "stloc.2",
+          "operand": null
+        },
+        {
+          "offset": 33,
+          "op": "call",
+          "operand": "GenericTutorialSingletonWindow GenericTutorialSingletonWindow::get_Instance()"
+        },
+        {
+          "offset": 38,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 39,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 40,
+          "op": "ldloc.2",
+          "operand": null
+        },
+        {
+          "offset": 41,
+          "op": "ldnull",
+          "operand": null
+        },
+        {
+          "offset": 42,
+          "op": "callvirt",
+          "operand": "System.Void GenericTutorialWindow::Show(System.String,System.String,System.String,System.Action)"
+        },
+        {
+          "offset": 47,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "PoliceStationHireTutorial",
+      "method": "System.Void PoliceStationHireTutorial::ShowTutorialMessage(System.Int32)",
+      "hits": [
+        76
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldstr",
+          "operand": "HiringTutorial{0}Title"
+        },
+        {
+          "offset": 5,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 6,
+          "op": "box",
+          "operand": "System.Int32"
+        },
+        {
+          "offset": 11,
+          "op": "call",
+          "operand": "System.String System.String::Format(System.String,System.Object)"
+        },
+        {
+          "offset": 16,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 21,
+          "op": "stloc.0",
+          "operand": null
+        },
+        {
+          "offset": 22,
+          "op": "ldstr",
+          "operand": "HiringTutorial{0}"
+        },
+        {
+          "offset": 27,
+          "op": "ldarg.1",
+          "operand": null
+        },
+        {
+          "offset": 28,
+          "op": "box",
+          "operand": "System.Int32"
+        },
+        {
+          "offset": 33,
+          "op": "call",
+          "operand": "System.String System.String::Format(System.String,System.Object)"
+        },
+        {
+          "offset": 38,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 43,
+          "op": "stloc.1",
+          "operand": null
+        },
+        {
+          "offset": 44,
+          "op": "ldstr",
+          "operand": "Proceed"
+        },
+        {
+          "offset": 49,
+          "op": "call",
+          "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+        },
+        {
+          "offset": 54,
+          "op": "stloc.2",
+          "operand": null
+        },
+        {
+          "offset": 55,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 56,
+          "op": "ldfld",
+          "operand": "GenericTutorialWindow PoliceStationHireTutorial::TutorialWindow"
+        },
+        {
+          "offset": 61,
+          "op": "ldloc.0",
+          "operand": null
+        },
+        {
+          "offset": 62,
+          "op": "ldloc.1",
+          "operand": null
+        },
+        {
+          "offset": 63,
+          "op": "ldloc.2",
+          "operand": null
+        },
+        {
+          "offset": 64,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 65,
+          "op": "ldftn",
+          "operand": "System.Void PoliceStationHireTutorial::\u003CShowTutorialMessage\u003Em__288()"
+        },
+        {
+          "offset": 71,
+          "op": "newobj",
+          "operand": "System.Void System.Action::.ctor(System.Object,System.IntPtr)"
+        },
+        {
+          "offset": 76,
+          "op": "callvirt",
+          "operand": "System.Void GenericTutorialWindow::Show(System.String,System.String,System.String,System.Action)"
+        },
+        {
+          "offset": 81,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    },
+    {
+      "type": "TutorialStartWindow",
+      "method": "System.Void TutorialStartWindow::OnClose()",
+      "hits": [
+        38
+      ],
+      "instructions": [
+        {
+          "offset": 0,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 1,
+          "op": "call",
+          "operand": "System.Void BaseWindow::OnClose()"
+        },
+        {
+          "offset": 6,
+          "op": "call",
+          "operand": "GameSettings GameSettings::get_Current()"
+        },
+        {
+          "offset": 11,
+          "op": "callvirt",
+          "operand": "TutorialSettings GameSettings::get_Tutorial()"
+        },
+        {
+          "offset": 16,
+          "op": "callvirt",
+          "operand": "System.Boolean TutorialSettings::get_IsEnabled()"
+        },
+        {
+          "offset": 21,
+          "op": "brfalse",
+          "operand": "IL_0030: ldarg.0"
+        },
+        {
+          "offset": 26,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 27,
+          "op": "ldfld",
+          "operand": "GenericTutorialWindow TutorialStartWindow::NextWindow"
+        },
+        {
+          "offset": 32,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 33,
+          "op": "ldfld",
+          "operand": "System.Action TutorialStartWindow::callback"
+        },
+        {
+          "offset": 38,
+          "op": "callvirt",
+          "operand": "System.Void GenericTutorialWindow::Show(System.Action)"
+        },
+        {
+          "offset": 43,
+          "op": "br",
+          "operand": "IL_003b: ret"
+        },
+        {
+          "offset": 48,
+          "op": "ldarg.0",
+          "operand": null
+        },
+        {
+          "offset": 49,
+          "op": "ldfld",
+          "operand": "System.Action TutorialStartWindow::callback"
+        },
+        {
+          "offset": 54,
+          "op": "callvirt",
+          "operand": "System.Void System.Action::Invoke()"
+        },
+        {
+          "offset": 59,
+          "op": "ret",
+          "operand": null
+        }
+      ]
+    }
+  ]
+}

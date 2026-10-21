@@ -1,0 +1,64 @@
+{
+  "files": [
+    {
+      "path": "localization/review/ru-independent-diff-01/REVIEW.md",
+      "sha256": "78054e2f2741b15bdbfea53bcbcb3d02f87d476ff227e5332b5ccda41350f3fe",
+      "bytes": 1393
+    },
+    {
+      "path": "localization/review/ru-independent-diff-01/bishop-dependency-candidates.json",
+      "sha256": "efe806d164937491c048e8309f6080f2cdfcf221318d68b95dea7cb2282fff48",
+      "bytes": 5806
+    },
+    {
+      "path": "localization/review/ru-independent-diff-01/context-provenance.json",
+      "sha256": "1ccfd655d174d200153edb60e29fc04880dc171e19b13dca3764df53ab22955f",
+      "bytes": 4904
+    },
+    {
+      "path": "localization/review/ru-independent-diff-01/coverage.jsonl",
+      "sha256": "02ac684291ea5d8713c6e369cb87251e185b42b82fa94958a19479d004c141e4",
+      "bytes": 54568
+    },
+    {
+      "path": "localization/review/ru-independent-diff-01/decision-notes.json",
+      "sha256": "4220409b500e0d6001477691cb49546d0c3de9640b00796ffd2c008bbcfb7b7c",
+      "bytes": 1674
+    },
+    {
+      "path": "localization/review/ru-independent-diff-01/findings.json",
+      "sha256": "9c61b2b04d6537802a520f16035906a8b6219cdc713ea0c2e14300400df1ce02",
+      "bytes": 4750
+    },
+    {
+      "path": "localization/review/ru-independent-diff-01/input-verification.json",
+      "sha256": "0aff98f6cb9b482017a4f255852e0077b2762c502978377d45054cd7ec95b2b9",
+      "bytes": 7611
+    },
+    {
+      "path": "localization/review/ru-independent-diff-01/regression-reconciliation.json",
+      "sha256": "98baf4e034b5186001b7240e629a85c0470fe44f75a6637d295e15ec190c8f07",
+      "bytes": 5124
+    },
+    {
+      "path": "localization/review/ru-independent-diff-01/review.json",
+      "sha256": "71a23c606bbd4b67420981c12f61839f24966baa68b7df10f706e577160cc7a6",
+      "bytes": 3233
+    },
+    {
+      "path": "localization/review/ru-independent-diff-01/row-classifications.jsonl",
+      "sha256": "76c8133a5a750bb7d98900f2a48238c8991a26968ad8b66c57c010be398a66a2",
+      "bytes": 496487
+    },
+    {
+      "path": "localization/review/ru-independent-diff-01/static-checks.json",
+      "sha256": "8db7188894d821f020d3435900fec9cc0c2177a57b3c2d70f847ec6fe09be2cb",
+      "bytes": 628
+    },
+    {
+      "path": "localization/review/ru-independent-diff-01/usage.json",
+      "sha256": "3821c2620bb464961a5cfa8e2978e75b48be51009f6a457288b3487ad7746b88",
+      "bytes": 657
+    }
+  ]
+}

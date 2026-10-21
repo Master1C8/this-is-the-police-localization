@@ -1,0 +1,18 @@
+{
+  "verification": [
+    {
+      "path": "scripts/apply-ru-delta.py",
+      "oldHashMatch": true,
+      "newHashMatch": true,
+      "exactRecordedDiffMatch": true
+    },
+    {
+      "path": "scripts/build-ru-delta-closure.py",
+      "oldHashMatch": true,
+      "newHashMatch": true,
+      "exactRecordedDiffMatch": true
+    }
+  ],
+  "independentAssessment": "Application changes configure only report/preflight/acceptance strings through decision.get defaults; parsing, target application, os.replace and assembly calls unchanged. Closure change imports both historical prior-correction component names into prior-corrections and configures reason/report strings. Previous and current sets independently verified: all1692 prior IDs retained plus44, zero lost. No source, glossary, extraction, alignment, reinsertion or runtime-binding mechanism changed; no full-restart trigger established.",
+  "priorEvidenceVersioning": "Old script bytes match historical hashes in cycle03/recipe-before; new current hashes are bound here and in closure03. Prior receipts are historical and not required to equal newly configured report scripts."
+}

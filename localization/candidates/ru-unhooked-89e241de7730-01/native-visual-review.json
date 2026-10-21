@@ -1,0 +1,160 @@
+{
+  "candidateSha256": "89e241de7730a07c642727e21abe4065d180dbf4b409249eb93918aeb9736919",
+  "scope": "Three naturally progressing narration frames, natural MainMenu arrival and one native Settings transition in current unhooked app",
+  "automatedResult": "pass",
+  "visualReview": {
+    "status": "pass",
+    "independent": false
+  },
+  "frames": [
+    {
+      "file": "raw/ru-01-unhooked-initial.png",
+      "sha256": "e27773a6c91c96e8320991d62e2bb6af496c7067311a2ce60e6f4dd735cb4330",
+      "nativeDimensions": [
+        2880,
+        1856
+      ],
+      "uid": "TextDatabase/09774",
+      "id": "SCENE1667_TEXT",
+      "visibleTarget": "Кто-то скажет, что начальнику полиции в таком заведении делать нечего...",
+      "visualReview": {
+        "status": "pass",
+        "reviewer": "author",
+        "observed": "Visible own Russian wording matches current candidate; Cyrillic, spaces and punctuation readable; one/two lines fit; no missing glyph boxes, clipping or OS notification overlays observed."
+      }
+    },
+    {
+      "file": "raw/ru-02-unhooked-native-progression.png",
+      "sha256": "1902b076f9820a3635151c42f4e7bdaa3fa7a2ef17d013e6c345b1ef53f4337c",
+      "nativeDimensions": [
+        2880,
+        1856
+      ],
+      "uid": "TextDatabase/09779",
+      "id": "SCENE1672_TEXT",
+      "visibleTarget": "На своё шестидесятилетие я хотел сделать исключение, но большинство коллег годятся мне в сыновья и предпочли бы просто снять проституток.",
+      "visualReview": {
+        "status": "pass",
+        "reviewer": "author",
+        "observed": "Visible own Russian wording matches current candidate; Cyrillic, spaces and punctuation readable; one/two lines fit; no missing glyph boxes, clipping or OS notification overlays observed."
+      }
+    },
+    {
+      "file": "raw/ru-03-unhooked-native-state.png",
+      "sha256": "d176238dea9606bdccd9be7aaa8c66990b517dde3711fedb9b470855ff84df61",
+      "nativeDimensions": [
+        2880,
+        1856
+      ],
+      "uid": "TextDatabase/09784",
+      "id": "SCENE1677_TEXT",
+      "visibleTarget": "Мои молодые коллеги, может, и назовут это лицемерием, но я называю это старыми добрыми манерами. Хорошие манеры, а остальное — без слов.",
+      "visualReview": {
+        "status": "pass",
+        "reviewer": "author",
+        "observed": "Visible own Russian wording matches current candidate; Cyrillic, spaces and punctuation readable; one/two lines fit; no missing glyph boxes, clipping or OS notification overlays observed."
+      }
+    },
+    {
+      "file": "raw/ru-05-unhooked-after-transition.png",
+      "sha256": "67e669a08496e0317d8e23494bcb22b123556f2d74e63aa686add94d419390c9",
+      "nativeDimensions": [
+        2880,
+        1856
+      ],
+      "screen": "Main menu",
+      "visibleLabels": [
+        "СЮЖЕТ",
+        "НАСТРОЙКИ",
+        "ВЫХОД",
+        "Версия: 1.1.3.0"
+      ],
+      "visualReview": {
+        "status": "pass",
+        "reviewer": "author",
+        "observed": "Own Russian labels readable and fit native buttons; no missing glyph boxes, clipping or OS notification overlay observed."
+      }
+    },
+    {
+      "file": "raw/ru-08-unhooked-settings.png",
+      "sha256": "b52a5b5096b47c08f7f73c5d52d6d9e42c6ff60af4046de4ee3a0e33242ad18f",
+      "nativeDimensions": [
+        2880,
+        1856
+      ],
+      "screen": "Settings categories",
+      "visibleLabels": [
+        "НАСТРОЙКИ",
+        "ГРАФИКА",
+        "ЗВУК",
+        "ПРОЧЕЕ",
+        "НАЗАД"
+      ],
+      "visualReview": {
+        "status": "pass",
+        "reviewer": "author",
+        "observed": "Own Russian labels readable and fit native buttons; no missing glyph boxes, clipping or OS notification overlay observed."
+      }
+    }
+  ],
+  "progression": "Native intro completed and reached MainMenu without skip/scene commands; Oculix native click opened Settings. Later Other-category navigation not established.",
+  "pending": [
+    "Native language picker and persistence in final unhooked app",
+    "Other screens/fonts/special scenes",
+    "Independent editorial delta review"
+  ],
+  "notClaimed": [
+    "Whole game visual acceptance",
+    "All narrative choices or all startup lines inspected",
+    "Final distribution readiness"
+  ],
+  "rejectedFrames": [
+    {
+      "file": "raw/ru-04-unhooked-native-state.png",
+      "reason": "Black transition frame contains no game text; not credited as menu or visual coverage."
+    }
+  ],
+  "automationLimits": {
+    "oculix": "First settings attempt rejected due OpenCV image type mismatch before input. Both buffers normalized to BGR; subsequent calibrated native click succeeded. Next runner failed at Mouse.init before script input.",
+    "cuaFallback": "Bound exact existing app path after verified Oculix incompatibility. Four coordinate clicks on Other, including a held click and one after Raise/Tab focus check, did not establish transition; no more repeated clicks. One Tab and one AX Raise used. No locale choice or campaign start invoked.",
+    "cuaImages": "Tool-only diagnostic images include OS control overlay; not accepted as final screenshot evidence.",
+    "productDefect": "Not established; input automation boundary differs from successful Oculix native click. Original InputManager.Update remains exact and no game patch added."
+  },
+  "cleanup": {
+    "pid": 12210,
+    "signalSent": true,
+    "processStoppedVerified": true,
+    "ownerProfiles": [
+      {
+        "path": "/Users/antonkrutov/Library/Application Support/unity.Weappy.This Is The Police",
+        "filesBefore": 6,
+        "filesAfter": 6,
+        "exact": true
+      },
+      {
+        "path": "/Users/antonkrutov/Library/Application Support/Weappy/This Is The Police",
+        "filesBefore": 0,
+        "filesAfter": 0,
+        "exact": true
+      }
+    ],
+    "allOwnerProfilesExact": true,
+    "qaProfile": "/Users/antonkrutov/Library/Application Support/VNRevivalQA/PoliceRUProbe20261022Current01",
+    "qaProfileFiles": {
+      "Settings.xml": "821314a1d4c0889dedd81c384955a663ccbb1de835b7886f5fa75fc4f991707a",
+      "Unity/ff1a2040-ae3d-4ec0-a9fb-dfcdd9d3fa84/Analytics/config": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "Unity/ff1a2040-ae3d-4ec0-a9fb-dfcdd9d3fa84/Analytics/values": "e2258f343753a86426c652fc7a7ffce86b48e7195b281cbedaa1913a8492f614"
+    },
+    "campaignSaveCreated": false,
+    "candidateSha256": "89e241de7730a07c642727e21abe4065d180dbf4b409249eb93918aeb9736919",
+    "managedSha256": {
+      "Assembly-CSharp.dll": "7ae61f7a74d33f57b4da2a80dcfecd3d237a8a58efd3396daeee8b9d399fbf36",
+      "UnityEngine.dll": "4073c9dc0953fc16af914b975040f7343f33f6a2ff1835beabce886466b10364",
+      "VnrFontRuntime.dll": "bf565c3aff32d91652456228ed289d8969795e9674ace6a53b2e3f22655045bf"
+    }
+  },
+  "recipeHashes": {
+    "scripts/visual-qa/capture-window.py": "1661afa0b371097c7d4aa7501448c496574afb5f05caec7d910644b469a78a76",
+    "scripts/visual-qa/probe.sikuli/probe.py": "10fb75779d46dfc6ea7e10cc72ffb8eb4cab92faf74dd4f62a543041d126f940"
+  }
+}

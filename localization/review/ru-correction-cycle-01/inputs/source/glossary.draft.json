@@ -1,0 +1,562 @@
+[
+  {
+    "id": "jack-boyd",
+    "priority": "P0",
+    "term": "Jack Boyd",
+    "meaning": "Male; he/him. Player character and Freeburg's police chief, newly sixty at the opening. Gruff, sardonic first-person narration.",
+    "category": "Characters"
+  },
+  {
+    "id": "stewart-rogers",
+    "priority": "P0",
+    "term": "Stewart Rogers",
+    "meaning": "Male; he/him. Mayor of Freeburg; usually addressed as Mayor Rogers.",
+    "category": "Characters"
+  },
+  {
+    "id": "francis-kendrick",
+    "priority": "P0",
+    "term": "Francis Kendrick",
+    "meaning": "Male; he/him. Jack's deputy at the opening.",
+    "category": "Characters"
+  },
+  {
+    "id": "christopher-sand",
+    "priority": "P0",
+    "term": "Christopher G. Sand",
+    "meaning": "Male; he/him. Head of the established Sand crime family; formal, ceremonious speech.",
+    "category": "Characters"
+  },
+  {
+    "id": "vicus-varga",
+    "priority": "P0",
+    "term": "Vicus Varga",
+    "meaning": "Male; he/him. Leader of the rival Varga crime family.",
+    "category": "Characters"
+  },
+  {
+    "id": "laura-boyd",
+    "priority": "P0",
+    "term": "Laura Boyd",
+    "meaning": "Female; she/her. Jack's estranged wife.",
+    "category": "Characters"
+  },
+  {
+    "id": "sally-markham",
+    "priority": "P0",
+    "term": "Sally Markham",
+    "meaning": "Female; she/her. Laura's mother; addressed as Mrs. Markham.",
+    "category": "Characters"
+  },
+  {
+    "id": "lana-berman",
+    "priority": "P0",
+    "term": "Lana Berman",
+    "meaning": "Female; she/her. Deputy prosecutor seeking the chief prosecutor post; initially an unidentified caller. Distinct from Laura Boyd.",
+    "category": "Characters"
+  },
+  {
+    "id": "troy-starr",
+    "priority": "P0",
+    "term": "Troy Starr",
+    "meaning": "Male; he/him. Mayor Rogers's assistant.",
+    "category": "Characters"
+  },
+  {
+    "id": "kevin-paulsen",
+    "priority": "P0",
+    "term": "Kevin Paulsen",
+    "meaning": "Male; he/him. Proposed replacement for Jack as police chief.",
+    "category": "Characters"
+  },
+  {
+    "id": "eugene-chaffee",
+    "priority": "P0",
+    "term": "Eugene Chaffee / Robespierre",
+    "meaning": "Male; he/him. Political challenger to Rogers; initially known as Robespierre. Preserve the later identity reveal.",
+    "category": "Characters"
+  },
+  {
+    "id": "mr-fry",
+    "priority": "P0",
+    "term": "Mr. Fry",
+    "meaning": "Male; he/him. Preserve the title when used; his dealings with Jack are clandestine.",
+    "category": "Characters"
+  },
+  {
+    "id": "freeburg",
+    "priority": "P0",
+    "term": "Freeburg",
+    "meaning": "City where the game takes place.",
+    "category": "Places"
+  },
+  {
+    "id": "city-hall",
+    "priority": "P0",
+    "term": "City Hall",
+    "meaning": "Municipal government and its building; distinguish the institution from the assault target where context requires.",
+    "category": "Institutions"
+  },
+  {
+    "id": "sands",
+    "priority": "P0",
+    "term": "The Sands",
+    "meaning": "Christopher G. Sand's crime family.",
+    "category": "Organizations"
+  },
+  {
+    "id": "vargas",
+    "priority": "P0",
+    "term": "The Vargas",
+    "meaning": "Vicus Varga's crime family.",
+    "category": "Organizations"
+  },
+  {
+    "id": "prosecutors-office",
+    "priority": "P1",
+    "term": "Prosecutor's Office",
+    "meaning": "Public prosecution authority.",
+    "category": "Institutions"
+  },
+  {
+    "id": "professionalism",
+    "priority": "P0",
+    "term": "Professionalism",
+    "meaning": "Employee competence statistic, not conduct or courtesy.",
+    "category": "Mechanics"
+  },
+  {
+    "id": "stripes",
+    "priority": "P0",
+    "term": "Stripes",
+    "meaning": "Employee promotion marks; the internal key is Badges.",
+    "category": "Mechanics"
+  },
+  {
+    "id": "officer",
+    "priority": "P0",
+    "term": "Officer",
+    "meaning": "Police employee dispatched to calls; distinct from a detective.",
+    "category": "Roles"
+  },
+  {
+    "id": "detective",
+    "priority": "P0",
+    "term": "Detective",
+    "meaning": "Police employee assigned to investigations.",
+    "category": "Roles"
+  },
+  {
+    "id": "swat",
+    "priority": "P0",
+    "term": "SWAT",
+    "meaning": "Specialized police unit dispatched as support.",
+    "category": "Roles"
+  },
+  {
+    "id": "paddy-wagon",
+    "priority": "P0",
+    "term": "Paddy Wagon",
+    "meaning": "Police prisoner transport vehicle.",
+    "category": "Equipment"
+  },
+  {
+    "id": "job-slot",
+    "priority": "P1",
+    "term": "Job Slot",
+    "meaning": "Authorized staffing capacity for an officer or detective.",
+    "category": "Mechanics"
+  },
+  {
+    "id": "investigation",
+    "priority": "P0",
+    "term": "Investigation",
+    "meaning": "Detective case involving evidence frames and suspect identification.",
+    "category": "Mechanics"
+  },
+  {
+    "id": "frame",
+    "priority": "P0",
+    "term": "Frame",
+    "meaning": "Illustrated version of events in an investigation; select the correct frames and arrange them chronologically.",
+    "category": "Mechanics"
+  },
+  {
+    "id": "snitch",
+    "priority": "P0",
+    "term": "Snitch",
+    "meaning": "Paid informant within the police staff.",
+    "category": "Roles"
+  },
+  {
+    "id": "informant",
+    "priority": "P1",
+    "term": "Informant",
+    "meaning": "Source of intelligence for an investigation or the final assault.",
+    "category": "Roles"
+  },
+  {
+    "id": "municipal-assignment",
+    "priority": "P1",
+    "term": "Municipal Assignment",
+    "meaning": "Assignment from City Hall.",
+    "category": "Mechanics"
+  },
+  {
+    "id": "mafia-assignment",
+    "priority": "P1",
+    "term": "Mafia Assignment",
+    "meaning": "Assignment performed for organized crime.",
+    "category": "Mechanics"
+  },
+  {
+    "id": "crime-trap",
+    "priority": "P1",
+    "term": "Crime Trap",
+    "meaning": "Mafia service using a staged call to set a trap.",
+    "category": "Mechanics"
+  },
+  {
+    "id": "investigation-trap",
+    "priority": "P1",
+    "term": "Investigation Trap",
+    "meaning": "Mafia service using an investigation to set a trap.",
+    "category": "Mechanics"
+  },
+  {
+    "id": "hearing",
+    "priority": "P0",
+    "term": "Hearing",
+    "meaning": "Formal questioning by prosecutors about a police operation.",
+    "category": "Mechanics"
+  },
+  {
+    "id": "political-views",
+    "priority": "P0",
+    "term": "Political views",
+    "meaning": "Employee allegiance in the Rogers–Robespierre struggle.",
+    "category": "Mechanics"
+  },
+  {
+    "id": "assault-operation",
+    "priority": "P0",
+    "term": "Assault",
+    "meaning": "Planned tactical attack in the finale; distinct from the crime category Assault.",
+    "category": "Mechanics"
+  },
+  {
+    "id": "assaulter",
+    "priority": "P1",
+    "term": "Assaulter",
+    "meaning": "Member of the finale's assault team.",
+    "category": "Roles"
+  },
+  {
+    "id": "breacher",
+    "priority": "P1",
+    "term": "Breacher",
+    "meaning": "Assault specialist who forces entry.",
+    "category": "Roles"
+  },
+  {
+    "id": "water-assaulter",
+    "priority": "P1",
+    "term": "Water Assaulter",
+    "meaning": "Assault specialist deployed by water.",
+    "category": "Roles"
+  },
+  {
+    "id": "mercutio-pond",
+    "priority": "P1",
+    "term": "Mercutio Pond",
+    "meaning": "Landmark on the finale's tactical map.",
+    "category": "Places"
+  },
+  {
+    "id": "iago-stadium",
+    "priority": "P1",
+    "term": "Iago Stadium",
+    "meaning": "Landmark on the finale's tactical map.",
+    "category": "Places"
+  },
+  {
+    "id": "chaffee-house",
+    "priority": "P0",
+    "term": "Chaffee House Restaurant",
+    "meaning": "Chaffee's restaurant and a finale assault target.",
+    "category": "Places"
+  },
+  {
+    "id": "st-johns-cathedral",
+    "priority": "P1",
+    "term": "St. John's Cathedral",
+    "meaning": "Freeburg cathedral.",
+    "category": "Places"
+  },
+  {
+    "id": "university-of-freeburg",
+    "priority": "P1",
+    "term": "University of Freeburg",
+    "meaning": "Freeburg university.",
+    "category": "Places"
+  },
+  {
+    "id": "museum-of-feelings",
+    "priority": "P1",
+    "term": "Museum of Feelings and Fine Art",
+    "meaning": "Freeburg museum.",
+    "category": "Places"
+  },
+  {
+    "id": "corn-monument",
+    "priority": "P1",
+    "term": "Corn Monument",
+    "meaning": "Freeburg landmark.",
+    "category": "Places"
+  },
+  {
+    "id": "atticus-tower",
+    "priority": "P1",
+    "term": "Atticus Tower",
+    "meaning": "Named building in Freeburg.",
+    "category": "Places"
+  },
+  {
+    "id": "bank-of-freeburg",
+    "priority": "P1",
+    "term": "Bank of Freeburg",
+    "meaning": "Named bank in Freeburg.",
+    "category": "Places"
+  },
+  {
+    "id": "rubinovich-casino",
+    "priority": "P1",
+    "term": "Rubinovich Casino",
+    "meaning": "Named casino in Freeburg.",
+    "category": "Places"
+  },
+  {
+    "id": "brodvell-asylum",
+    "priority": "P1",
+    "term": "Brodvell Asylum",
+    "meaning": "Named asylum in Freeburg.",
+    "category": "Places"
+  },
+  {
+    "id": "desire-park",
+    "priority": "P1",
+    "term": "Desire Park",
+    "meaning": "Named park in Freeburg.",
+    "category": "Places"
+  },
+  {
+    "id": "diamond-dogs",
+    "priority": "P1",
+    "term": "Diamond Dogs State Penitentiary",
+    "meaning": "Named prison.",
+    "category": "Places"
+  },
+  {
+    "id": "freeburg-tribune",
+    "priority": "P1",
+    "term": "Freeburg Tribune",
+    "meaning": "Local newspaper.",
+    "category": "Media"
+  },
+  {
+    "id": "red-masks",
+    "priority": "P1",
+    "term": "The Red Masks",
+    "meaning": "Criminal gang.",
+    "category": "Organizations"
+  },
+  {
+    "id": "atala-funeral-home",
+    "priority": "P1",
+    "term": "Atala Funeral Home",
+    "meaning": "Funeral business and the name of a criminal gang.",
+    "category": "Organizations"
+  },
+  {
+    "id": "keylesses",
+    "priority": "P1",
+    "term": "Keylesses",
+    "meaning": "Criminal gang.",
+    "category": "Organizations"
+  },
+  {
+    "id": "the-church-gang",
+    "priority": "P1",
+    "term": "The Church",
+    "meaning": "Criminal gang; distinguish this gang name from the religious institution in context.",
+    "category": "Organizations"
+  },
+  {
+    "id": "snow-warriors",
+    "priority": "P1",
+    "term": "Snow Warriors",
+    "meaning": "Criminal gang.",
+    "category": "Organizations"
+  },
+  {
+    "id": "pagangsters",
+    "priority": "P1",
+    "term": "The Pagangsters",
+    "meaning": "Criminal gang; the name blends pagan and gangsters.",
+    "category": "Organizations"
+  },
+  {
+    "id": "wheels-of-empire",
+    "priority": "P1",
+    "term": "Wheels of Empire",
+    "meaning": "Criminal gang.",
+    "category": "Organizations"
+  },
+  {
+    "id": "uterus-magna",
+    "priority": "P1",
+    "term": "Uterus Magna",
+    "meaning": "Criminal gang.",
+    "category": "Organizations"
+  },
+  {
+    "id": "traveling-circus",
+    "priority": "P1",
+    "term": "Traveling Circus",
+    "meaning": "Criminal gang.",
+    "category": "Organizations"
+  },
+  {
+    "id": "guardian-angels",
+    "priority": "P1",
+    "term": "Guardian Angels",
+    "meaning": "Criminal gang.",
+    "category": "Organizations"
+  },
+  {
+    "id": "flesh-and-bone",
+    "priority": "P1",
+    "term": "Flesh and Bone",
+    "meaning": "Criminal gang.",
+    "category": "Organizations"
+  },
+  {
+    "id": "emma",
+    "priority": "P0",
+    "term": "Emma",
+    "meaning": "Female; she/her. Jack's secretary.",
+    "category": "Characters"
+  },
+  {
+    "id": "martin-stett",
+    "priority": "P0",
+    "term": "Martin Stett",
+    "meaning": "Male; he/him. Jack's replacement deputy after Kendrick.",
+    "category": "Characters"
+  },
+  {
+    "id": "ethan-palmer",
+    "priority": "P0",
+    "term": "Ethan Palmer",
+    "meaning": "Male; he/him. Federal agent investigating the Dentist murders.",
+    "category": "Characters"
+  },
+  {
+    "id": "kruchinsky",
+    "priority": "P1",
+    "term": "Dr. Kruchinsky",
+    "meaning": "Gender/pronouns unknown; neutral wording. Jack's doctor.",
+    "category": "Characters"
+  },
+  {
+    "id": "steve",
+    "priority": "P1",
+    "term": "Steve",
+    "meaning": "Male; he/him. Jehovah's Witness visiting Jack.",
+    "category": "Characters"
+  },
+  {
+    "id": "agent-avrahami",
+    "priority": "P1",
+    "term": "Agent Avrahami",
+    "meaning": "Male; pronouns unestablished; neutral reference. Speaker labelled FEDERAL 1.",
+    "category": "Characters"
+  },
+  {
+    "id": "agent-roberts",
+    "priority": "P1",
+    "term": "Agent Roberts",
+    "meaning": "Male; pronouns unestablished; neutral reference. Speaker labelled FEDERAL 2.",
+    "category": "Characters"
+  },
+  {
+    "id": "original-dentist",
+    "priority": "P0",
+    "term": "The Dentist",
+    "meaning": "Male; he/him. Original serial killer, distinct from the Freeburg copycat; his death is disclosed only later.",
+    "category": "Characters"
+  },
+  {
+    "id": "jordan-dawson",
+    "priority": "P0",
+    "term": "Jordan Dawson",
+    "meaning": "Female; she/her. Copycat behind the new Dentist murders. Preserve the concealed identity and early investigators' mistaken male profile.",
+    "category": "Characters"
+  },
+  {
+    "id": "ron-atticus",
+    "priority": "P1",
+    "term": "Ron Atticus",
+    "meaning": "Gender/pronouns unknown; neutral wording. Head of Atticus Corp.",
+    "category": "Characters"
+  },
+  {
+    "id": "bishop-of-freeburg",
+    "priority": "P1",
+    "term": "The Bishop of Freeburg",
+    "meaning": "Male; pronouns unestablished; neutral wording. Church contact offering religious services.",
+    "category": "Characters"
+  },
+  {
+    "id": "atticus-corp",
+    "priority": "P1",
+    "term": "Atticus Corp.",
+    "meaning": "Corporation offering assignments, staffing support and other services.",
+    "category": "Organizations"
+  },
+  {
+    "id": "labor-union",
+    "priority": "P1",
+    "term": "The Labor Union",
+    "meaning": "Organization offering police employment and political services.",
+    "category": "Organizations"
+  },
+  {
+    "id": "church-institution",
+    "priority": "P1",
+    "term": "The Church",
+    "meaning": "Religious institution offering services through the Bishop of Freeburg; distinct from the gang of the same name.",
+    "category": "Organizations"
+  },
+  {
+    "id": "copcake",
+    "priority": "P0",
+    "term": "copcake",
+    "meaning": "Chaffee's pet name for Jack; a cop/cupcake pun, explicitly acknowledged as wordplay.",
+    "category": "Expressions"
+  },
+  {
+    "id": "jackass-comic",
+    "priority": "P1",
+    "term": "The Jackass",
+    "meaning": "In-game comic title; retain its title function and insulting donkey/fool sense.",
+    "category": "Media"
+  },
+  {
+    "id": "eleonora-waterbury",
+    "priority": "P1",
+    "term": "Dr. Eleonora Waterbury",
+    "meaning": "Gender unestablished; she/her. Psychologist conducting Jack's test; retain Dr.",
+    "category": "Characters"
+  }
+]

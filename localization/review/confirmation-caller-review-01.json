@@ -1,0 +1,479 @@
+{
+  "kind": "bounded-confirmation-caller-and-wording-author-review-not-full-semantic-acceptance",
+  "parserEvidence": {
+    "path": "localization/review/confirmation-callers-01.json",
+    "sha256": "46861f0d56d1170e0ac0c6a13d66892a4b63f86138e8df3530caf0a49c6768d0"
+  },
+  "sourceUniverse": 1217,
+  "sourceSnapshots": [
+    {
+      "path": "localization/review/evidence/confirmation-callers-01/ArrestDispatchWindow.cs",
+      "sha256": "ef90d2191b49dd98be6b39589c994fab879a7c71dee1f4aeab48d6f33417c65c"
+    },
+    {
+      "path": "localization/review/evidence/confirmation-callers-01/AssaultScreenInputManager.cs",
+      "sha256": "7f15550b7edf82cf218b7afaf1ae4d91eed36f617b6ca8180870bd246953207a"
+    },
+    {
+      "path": "localization/review/evidence/confirmation-callers-01/CatalogItem.cs",
+      "sha256": "b15b746a7cfe38a8be95408971f57e84396a9534b9239f432e5279f753765378"
+    },
+    {
+      "path": "localization/review/evidence/confirmation-callers-01/ConfirmationMessage.cs",
+      "sha256": "07abeccac8cb1cac9376e6cc0f6ffaac155be600e3f6e13b47c08e322dbf69c5"
+    },
+    {
+      "path": "localization/review/evidence/confirmation-callers-01/ConfirmationWindow.cs",
+      "sha256": "1ad5d4ddace535d716c1ca56d0a38c82d11bc398527c8b6836d49a9ad1e1c5ec"
+    },
+    {
+      "path": "localization/review/evidence/confirmation-callers-01/ConfirmationWindowNonSingleton.cs",
+      "sha256": "e2fd2ed97205eb4978733b10e16dc53937c1e58d040d8bc5f927b14610d4c982"
+    },
+    {
+      "path": "localization/review/evidence/confirmation-callers-01/ConfirmationWithImageWindow.cs",
+      "sha256": "589df0fdf0438ad23afeb5e5570e6c67e457938587b3d9e7e2b6a0b5100e1511"
+    },
+    {
+      "path": "localization/review/evidence/confirmation-callers-01/GangInterrogationScreen.cs",
+      "sha256": "d05417e5ad5659c11e4d98ace133f7c8ebb4996e3b422e995bf54ec56ea7456b"
+    },
+    {
+      "path": "localization/review/evidence/confirmation-callers-01/GangTortureScreen.cs",
+      "sha256": "07f67f7ac3a8191cdc9213e8f27d673ffa989a0c915482aad3d303cbeca5af88"
+    },
+    {
+      "path": "localization/review/evidence/confirmation-callers-01/InYourFaceMission.cs",
+      "sha256": "4a70c40c010474dcd709a689253ba0711238cca97efec37053b4d5a8ab9f5715"
+    },
+    {
+      "path": "localization/review/evidence/confirmation-callers-01/LabourUnion.cs",
+      "sha256": "b4024c3520f6f43a1d6545bf64e0359cbc6e6ca7a2d3d3ac5bbc58cdc53ef4ce"
+    },
+    {
+      "path": "localization/review/evidence/confirmation-callers-01/LoadGameWindow.cs",
+      "sha256": "ae4aad7e5d761ba8a5d0fb1319ff84b68a4f871ee228e7ab2621e24a541108c3"
+    },
+    {
+      "path": "localization/review/evidence/confirmation-callers-01/MainMenu.cs",
+      "sha256": "4929fdd6cd41f17339c77272c063fcdc104bda2e0da966bd95a6d3bbf2a69c85"
+    },
+    {
+      "path": "localization/review/evidence/confirmation-callers-01/PauseMenu.cs",
+      "sha256": "6c2ebe44e77678690a692cf019c1c18bf0734375a48fac4350d90e6bf883fa5f"
+    },
+    {
+      "path": "localization/review/evidence/confirmation-callers-01/PokerGameManager.cs",
+      "sha256": "848f043ebdad4c4571c39b4b5d82b30eb290917207c6e12bfeda97e6d54d7bae"
+    },
+    {
+      "path": "localization/review/evidence/confirmation-callers-01/PokerPlayerControls.cs",
+      "sha256": "16cfde1273d6e8511abf22e296b23e2aa6ec8df2bdb02b647ec43d035d3c40a3"
+    },
+    {
+      "path": "localization/review/evidence/confirmation-callers-01/ReanimateMessageWindow.cs",
+      "sha256": "1ab2992ce8be3fbf79d91a9d0c35fc1ac7066e7f9826584ed57009c6bf99a962"
+    },
+    {
+      "path": "localization/review/evidence/confirmation-callers-01/RiotDispatchWindow.cs",
+      "sha256": "e956095bf1205d75420a8b71f9009251db73879e79015c5d6b5d97a3f6a485ad"
+    },
+    {
+      "path": "localization/review/evidence/confirmation-callers-01/SandboxStartWindow.cs",
+      "sha256": "ec4d055e93c646843876a472232a6873c4b0dde67e1b60b75344fad537befbdf"
+    },
+    {
+      "path": "localization/review/evidence/confirmation-callers-01/SerialKillerMessageWindow.cs",
+      "sha256": "2694d62e4de7ed703c982f06b1fdb5106634b222fb9e9cf8da9475cd96969328"
+    },
+    {
+      "path": "localization/review/evidence/confirmation-callers-01/ShootingRange.cs",
+      "sha256": "07ce32766d1a844c185384426c8c3532c80162543264b62e801bdb6809b838c8"
+    },
+    {
+      "path": "localization/review/evidence/confirmation-callers-01/Vinyl.cs",
+      "sha256": "eb24d7e3d5ad8ee4670d7e386e3adff5dc22af8fc1726a72788558065819300f"
+    }
+  ],
+  "directCalls": 16,
+  "directMethods": [
+    {
+      "uid": "ArrestDispatchWindow.cs:1571",
+      "sourceSha256": "7c67d23d9831e137bffc36aac8937d6d10695152486fce6921d12a31b0fc6b01",
+      "calls": 1
+    },
+    {
+      "uid": "AssaultScreenInputManager.cs:1075",
+      "sourceSha256": "39d930c1c51a1206339481d52348a0b07852314c4b3e49851ec1b8031cf8acbc",
+      "calls": 1
+    },
+    {
+      "uid": "GangInterrogationScreen.cs:4487",
+      "sourceSha256": "e8ad572aef0b333b56eceaeddaf35b7a519e5f46327aa233035f2ad5054b4029",
+      "calls": 1
+    },
+    {
+      "uid": "GangTortureScreen.cs:981",
+      "sourceSha256": "0365a3063f354a9218b9c35216e3950f3751202bc4c9f4daed24653259f3977c",
+      "calls": 1
+    },
+    {
+      "uid": "InYourFaceMission.cs:1587",
+      "sourceSha256": "38c90e154ec8807042455c0f77a7eaa83f430530d0f274ff266034d107a711fc",
+      "calls": 1
+    },
+    {
+      "uid": "InYourFaceMission.cs:4047",
+      "sourceSha256": "147fb209102ede077a6c00b61c1cf7060091591ddf31d8c868d6d230fda40805",
+      "calls": 1
+    },
+    {
+      "uid": "LabourUnion.cs:1557",
+      "sourceSha256": "feb05fe0f869349287eb212ac60f06f2a72462cf3a40c66e365dcc702b4ece3d",
+      "calls": 1
+    },
+    {
+      "uid": "LoadGameWindow.cs:1223",
+      "sourceSha256": "9ab1055c6e75367d2a50ad4faeb10bd835580db844c246bb679d4d46966d7f4b",
+      "calls": 1
+    },
+    {
+      "uid": "MainMenu.cs:1247",
+      "sourceSha256": "fd5706009d009fe87b52ccf9a138a831703a6c149a899b102b7444c67bb7d7e7",
+      "calls": 1
+    },
+    {
+      "uid": "MainMenu.cs:2075",
+      "sourceSha256": "ffc56922208093a63bc40a2dcc5460f97db61fab92a42912653968f142d2dbb2",
+      "calls": 1
+    },
+    {
+      "uid": "PokerGameManager.cs:6038",
+      "sourceSha256": "6ff41dfd75892e05786a15b1e0c2923f52bf60edf4bdc2eb534e83c56c775954",
+      "calls": 1
+    },
+    {
+      "uid": "PokerPlayerControls.cs:1518",
+      "sourceSha256": "fa981397a9ac560797c853cae0c21d4d644c99b6ade5c0c9388b6a132cec0b21",
+      "calls": 1
+    },
+    {
+      "uid": "ReanimateMessageWindow.cs:435",
+      "sourceSha256": "ef0a6bd1646248ef798dbe5dfd722e50353952f54946cf11daf5c8423233791d",
+      "calls": 1
+    },
+    {
+      "uid": "RiotDispatchWindow.cs:397",
+      "sourceSha256": "6ef3c5114f597dd49d8d7dd70e97faa1b69efa71f6ca9b86e4bb6c69093d84c3",
+      "calls": 1
+    },
+    {
+      "uid": "SerialKillerMessageWindow.cs:974",
+      "sourceSha256": "e6ab566702291b47016205b3fcd2e3ff586032c660784b8868481b9334e3726d",
+      "calls": 2
+    }
+  ],
+  "typedFieldCalls": [
+    {
+      "file": "CatalogItem.cs",
+      "field": "MessagePanel",
+      "type": "ConfirmationMessage",
+      "calls": [
+        98
+      ],
+      "sourceRangeRead": [
+        1,
+        160
+      ],
+      "effect": "Acceptance buys or preorders vinyl; optional result text gives availability date."
+    },
+    {
+      "file": "PauseMenu.cs",
+      "field": "ConfirmationWindow",
+      "type": "ConfirmationWindowNonSingleton",
+      "calls": [
+        49,
+        73
+      ],
+      "effect": "Acceptance exits current session or application."
+    },
+    {
+      "file": "SandboxStartWindow.cs",
+      "field": "ConfirmationWindow",
+      "type": "ConfirmationWindow",
+      "calls": [
+        44,
+        48
+      ],
+      "effect": "Accept start,then choose poker versus map."
+    },
+    {
+      "file": "ShootingRange.cs",
+      "field": "ConfirmationWindow",
+      "type": "ConfirmationWindow",
+      "calls": [
+        163
+      ],
+      "sourceRangeRead": [
+        115,
+        183
+      ],
+      "effect": "After draw,accept repeats shooting range;decline loads DayStart."
+    }
+  ],
+  "totalCallsReviewed": 22,
+  "otherMentions": "Two inheritance declarations and one MainMenu Close call,not display sources. Typed fields were separately reviewed because singleton syntax discovery does not cover them.",
+  "staticKeys": [
+    {
+      "id": "ArrestNoLeadDetectiveWarning",
+      "sourceSha256": "7a65737b69ec0456012dd7941a246955c42cc8f2eb319b55d832bb2205dfcd1e",
+      "targetSha256": "0c62ac7715599bc0c7b5322242f23da85cd0292510888d73c86955e002f37565"
+    },
+    {
+      "id": "AssaultConfirmation",
+      "sourceSha256": "e7f147d438c6481fa5d5e043c36e193ce593c8e0235516d3ff307db15128da69",
+      "targetSha256": "a936f53526485df24635dd8013d3ebeece6c38beac1a0dc5f7da43a4876d1706"
+    },
+    {
+      "id": "BlockComplaintMessage",
+      "sourceSha256": "5f3945f04735408ab53a238cc4fdf044580a2fe26a53446d946ec1acb4c12694",
+      "targetSha256": "293a53cfdebd9cf2833c27ebbef96289bea09e5cfd43c39ac257229e6498a6ec"
+    },
+    {
+      "id": "BuyConfirmationMessage",
+      "sourceSha256": "429a61c3dd8b8188af4864889996ea2d24e346b34bb43912f8a60f1e74685063",
+      "targetSha256": "2ea078ec8689028746555ed342e051cfa5a58d14ea9d871e5458f94effca39af"
+    },
+    {
+      "id": "DentistShareClueConfirmation1",
+      "sourceSha256": "e914654b58b28d21b7da5fd321989c96b5d8d8a074449cd0f45633d27f7b854a",
+      "targetSha256": "3a187037ec21dfb67cb33f8d328d55986bd65168168d94a9729f7dc6ceb5713f"
+    },
+    {
+      "id": "DentistShareClueConfirmation2",
+      "sourceSha256": "c9fdbce440e6859b1cbf9ca8103789b5ea1dbb467a4e0fead975d10632ae8312",
+      "targetSha256": "98051f6b1379838a775331661bbbc1d02add42bc2ad1d7de23a9a747638108dd"
+    },
+    {
+      "id": "DeputyName",
+      "sourceSha256": "28854e9170b9737d4d423dd8f241a275f9e00cc68409bab3d4baff06017968ef",
+      "targetSha256": "3560c0a3e2f3985988b76db2478d9e820f32d81aea02214b7bfd8929c280859d"
+    },
+    {
+      "id": "ExitGameWarning",
+      "sourceSha256": "4b6fb5101cdfb89bbc7989ecb3641386bcdb42dfd1517bbe69b6735f0138a130",
+      "targetSha256": "09337a5a1b0a878fb8dcc3ba22b3a91fedcd5b67019a9bef1885dc9c48c6e2df"
+    },
+    {
+      "id": "ExitToMainMenuWarning",
+      "sourceSha256": "c1a79b309048901de123c0a7fb0a0f6aa6bf2959f484805015f661f7b0545e03",
+      "targetSha256": "114b8fb6e3c6d4060d4d53b25e92a40c8db3cdbadac8cb914a36ad483448411c"
+    },
+    {
+      "id": "INFACE008_CopSelect",
+      "sourceSha256": "9301066351e3223d2c5b9b166ba7b3c84aaba15f1ee72631257e007c42b15cb4",
+      "targetSha256": "1c873b0eaaeeedef74aa6f1e16cc48a478a516aad222397efeabb3989f253c72"
+    },
+    {
+      "id": "INFACE008_CopSelect_No",
+      "sourceSha256": "1d73fa51b61cf7ab1d9fa88731e70a9a1b8cb98a8368cbbfbc7c3708f900a3f3",
+      "targetSha256": "fe76ce34951fb5cbb086ef12c366006ce708960058b5b207e8057239af97ea1f"
+    },
+    {
+      "id": "INFACE008_CopSelect_Yes",
+      "sourceSha256": "584017e0e1640e0d86d6579fed9330ec6cfc722eddeb121db206c871bbea0d40",
+      "targetSha256": "b9e57b909db980a5c2d2faaf0b4793a82bc0af2e74edcbfbbc0da7ec02baeb5a"
+    },
+    {
+      "id": "INFACE008_Failure",
+      "sourceSha256": "b905f39a330ac823b48678b0f91bd69e6a5ff1b86c2229392ab035a2bac75d3d",
+      "targetSha256": "04b2c5537b5dfd2eff459cd59cb92c13827a753de111aca2487988c151828241"
+    },
+    {
+      "id": "LabourUnionChiefName",
+      "sourceSha256": "6dd7b1034eaff6e1dc45aa4eca5ca2a479fe55894bc88b713879ea347a76040d",
+      "targetSha256": "76e5a76a5ea48a73ff7e039d322821fc79eb1bdd0dc8dbbb396b18c67a2be921"
+    },
+    {
+      "id": "LoadGameConfirmation",
+      "sourceSha256": "100043d375c0f436fb357e57b1e91d8ef425139c70b26204b7094ab4986ba2ec",
+      "targetSha256": "3dd4160d285252d302cccad7e4150979ae3ef62a848eb751940d7f115bad4991"
+    },
+    {
+      "id": "NewGameConfirmation",
+      "sourceSha256": "cd39e15dd9f4e70c305853860b113fe84dc2fd5623560886eb412e6ee49d55c2",
+      "targetSha256": "b4e109455ea75c2c0c2b91f25cf82317740caa8c568b6c915f7f576ec605da9e"
+    },
+    {
+      "id": "NewGameOverCorruptSaveFile",
+      "sourceSha256": "e1c4b25817985c2f5f45b228b4cd8022e3b00b378c6b0ceb1448a9fd19547c16",
+      "targetSha256": "375015996f16cd6bd8048d606179c513140151537f760a0414916da9059811ae"
+    },
+    {
+      "id": "NewSandboxConfirmation",
+      "sourceSha256": "6708f4baebfd6187d4c6e6ff4f3d0d437531de6440094d13e95d8698860ee003",
+      "targetSha256": "a41ea6c42b38f1fe4fea953ae58e45131ee5fb0ebb4831314a2cac3a3cce87f1"
+    },
+    {
+      "id": "No",
+      "sourceSha256": "1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d",
+      "targetSha256": "43e5ab70f691a6a6391be1da21bc18c31c04892ceb19fde88e44ad50c5ec9052"
+    },
+    {
+      "id": "PokerLostMessage",
+      "sourceSha256": "b20dd5738b0c7469602d9d060d0e357056adf6799ceb626800e8ea9185db2523",
+      "targetSha256": "80a2d8ea4194fbcc0d985fc9b79ebe6d68c8c9caa39320fe93944625a8d97133"
+    },
+    {
+      "id": "PokerQuitMessage",
+      "sourceSha256": "8a3b55e42f2fe3d3e90966acba63acff01faa80d0b1f856e5b9968c2532cd5b9",
+      "targetSha256": "886fccd928d6c4a072fd0a05b23f1ba7daa600fb42b79ef780323ac6b1b4fc5f"
+    },
+    {
+      "id": "PreorderBuyMessage",
+      "sourceSha256": "0f062dfd7138e25ecaa549aa83185d4edf13dd8025c85f1808054587bde634fe",
+      "targetSha256": "ab4932115fa76ce63c520b62e91dfa48486c17d6a750e91554738663adc56cfd"
+    },
+    {
+      "id": "SandboxPokerLostMessage1",
+      "sourceSha256": "8232ade99be68b48e6128a4e39bb9b898b388230b40bc69cc0a3c7ea27943720",
+      "targetSha256": "125ebdad0e71df59ba34c0160492d9246434625065f58c6db2d1b131ac2aec50"
+    },
+    {
+      "id": "SandboxPokerMessage",
+      "sourceSha256": "8172c5582067f195bf795efc860ae593e670bb343940fac201a494e765f49a2d",
+      "targetSha256": "62892f9cd77cd4ba5e2df939a188bbf8b0ffb26c206611d96c92ddd584a69613"
+    },
+    {
+      "id": "SandboxPokerQuitMessage",
+      "sourceSha256": "a750ba8bcc21430fcb6d668f06844e215affda19c440eca330ba09a77e79507e",
+      "targetSha256": "18ca54494994a94428ffc1ee07fa20f3629d049a253dba1bfef1eea7dbc269c0"
+    },
+    {
+      "id": "SandboxShootingDrawMessage",
+      "sourceSha256": "f2782296d6590f15029d6ed2b983a6fa61b277383768dbb63b802245a047c713",
+      "targetSha256": "962ac1b540215a68a423a9972efb3221fb48cb887c53b90425437ef67c26593e"
+    },
+    {
+      "id": "SandboxStartConfirmationMessage",
+      "sourceSha256": "5ae6415cfd59c130f0c004aaaf1db88e7264c4d75024fc2c1dea1d804771a8f3",
+      "targetSha256": "a34294e8fb1c64913c68e3d126a1065e29970619fb83ed5632bcf879142fa83b"
+    },
+    {
+      "id": "SpecialEventNotSendCopsMessage",
+      "sourceSha256": "b1257902aa6db328028b207a96c11878de64b53fa3776d12e589c764c19940e2",
+      "targetSha256": "2599f9af419356dcba18cc62360ba8ef3b34f0ab52be955d3eac3e852188b362"
+    },
+    {
+      "id": "StopTortureConfirmationMessage",
+      "sourceSha256": "137fa4f3ea723bd6a0e6171ed87157614d4d22b0d27b7d79a870ff3ff803ba04",
+      "targetSha256": "4db9ab7659f839838f8b6c1da2f0c259003c9022ed16776ec1c01432a9fcc41b"
+    },
+    {
+      "id": "UnionComplaintTitle",
+      "sourceSha256": "756cb05202d6bb3e0134801f5a02839b236e35ef9ba1244889f00d342a7a4282",
+      "targetSha256": "94cae93c0338bc5e1d2cf47a0c26a2d6d49308d923de27599d7f0b3fcf6177b3"
+    },
+    {
+      "id": "Yes",
+      "sourceSha256": "85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e",
+      "targetSha256": "93e6073f9005224b87428f26194784deb52ed7c12da309105f100db2b2a06299"
+    }
+  ],
+  "optionalCustomCaptions": [
+    {
+      "id": "INFACE001_Yes",
+      "existsInSource": false,
+      "source": null,
+      "target": null,
+      "fallbackWhenAbsentOrEmpty": "Yes"
+    },
+    {
+      "id": "INFACE001_No",
+      "existsInSource": false,
+      "source": null,
+      "target": null,
+      "fallbackWhenAbsentOrEmpty": "No"
+    },
+    {
+      "id": "INFACE002_Yes",
+      "existsInSource": false,
+      "source": null,
+      "target": null,
+      "fallbackWhenAbsentOrEmpty": "Yes"
+    },
+    {
+      "id": "INFACE002_No",
+      "existsInSource": false,
+      "source": null,
+      "target": null,
+      "fallbackWhenAbsentOrEmpty": "No"
+    },
+    {
+      "id": "INFACE004_Yes",
+      "existsInSource": false,
+      "source": null,
+      "target": null,
+      "fallbackWhenAbsentOrEmpty": "Yes"
+    },
+    {
+      "id": "INFACE004_No",
+      "existsInSource": false,
+      "source": null,
+      "target": null,
+      "fallbackWhenAbsentOrEmpty": "No"
+    },
+    {
+      "id": "INFACE005_Yes",
+      "existsInSource": false,
+      "source": null,
+      "target": null,
+      "fallbackWhenAbsentOrEmpty": "Yes"
+    },
+    {
+      "id": "INFACE005_No",
+      "existsInSource": false,
+      "source": null,
+      "target": null,
+      "fallbackWhenAbsentOrEmpty": "No"
+    },
+    {
+      "id": "INFACE006_Yes",
+      "existsInSource": true,
+      "source": "Okay, send them over. I can use all the help I can get.",
+      "target": "Ладно, присылай. Любая помощь пригодится.",
+      "fallbackWhenAbsentOrEmpty": "Yes"
+    },
+    {
+      "id": "INFACE006_No",
+      "existsInSource": true,
+      "source": "No, I don't need to babysit some dumb kids.",
+      "target": "Нет, мне ещё каких-то тупых детишек нянчить не хватало.",
+      "fallbackWhenAbsentOrEmpty": "No"
+    },
+    {
+      "id": "INFACE007_Yes",
+      "existsInSource": false,
+      "source": null,
+      "target": null,
+      "fallbackWhenAbsentOrEmpty": "Yes"
+    },
+    {
+      "id": "INFACE007_No",
+      "existsInSource": false,
+      "source": null,
+      "target": null,
+      "fallbackWhenAbsentOrEmpty": "No"
+    }
+  ],
+  "optionalCaptionConclusion": "Ten missing optional custom-caption IDs are deliberate empty returns from TextDatabase and then default to localized Yes/No. They are not missing mandatory source text.",
+  "buttonContracts": [
+    "ConfirmationWindow and non-singleton Show reset accepted=false; OnYes sets true; OnClose invokes callback.",
+    "ConfirmationMessage OnYes invokes purchase callback,then optional result and close callback. OnNo only closes.",
+    "ConfirmationWithImageWindow OnYes=true,OnNo=false; price suffix uses TextFormatter.Money. External/keyboard close and reuse state still need actual runtime evidence.",
+    "Preserve two successive Dentist clue questions and inverted wording of do-not-send confirmation; callbacks remain original."
+  ],
+  "corrections": "localization/review/corrections-01",
+  "runtime": "not exercised; serialized button wiring unchanged,final language runtime pending",
+  "fullSourceGate": "Other source/UI/controller/literal groups remain pending."
+}

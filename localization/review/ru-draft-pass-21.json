@@ -1,0 +1,87 @@
+{
+  "kind": "targeted-author-draft-check-not-complete-semantic-audit",
+  "batches": [
+    {
+      "authoredFile": "localization/ru/batches/111-story-0322-0341.targets.json",
+      "authoredSha256": "ea8b6485af903bdda115c1fc27991174426c10d1e763a70c9e9494c15c3c5017",
+      "boundFile": "localization/ru/batches/111-story-0322-0341.jsonl",
+      "boundSha256": "4dfb14bfc8c18620f305cbe009fd781735d18b44d17d50766504d1abba160426",
+      "occurrences": 16,
+      "keys": 16
+    },
+    {
+      "authoredFile": "localization/ru/batches/112-story-0343-0426.targets.json",
+      "authoredSha256": "6d0a098a88b40820738dcd78720aefc6e7e3f7050ac66e5034fa47a1b6094939",
+      "boundFile": "localization/ru/batches/112-story-0343-0426.jsonl",
+      "boundSha256": "ddaadd1ada03db5294bd4d384093d706f1d2880a7bf16b5d98afea04f8bfac71",
+      "occurrences": 71,
+      "keys": 71
+    },
+    {
+      "authoredFile": "localization/ru/batches/113-story-0428-0450.targets.json",
+      "authoredSha256": "af036116c1d574d201067a55068a007cddd5f7391d4bf8e742552c85a34b2eb2",
+      "boundFile": "localization/ru/batches/113-story-0428-0450.jsonl",
+      "boundSha256": "2b308c3e35ee5b450c2c69817acc6181a19ec45061838006d5518804c2a8a0f0",
+      "occurrences": 21,
+      "keys": 21
+    },
+    {
+      "authoredFile": "localization/ru/batches/114-story-0452-0489.targets.json",
+      "authoredSha256": "92e628a8eac89c6180640e3eaecbf0d84586cd5f013b6c7316e3c93148114f5a",
+      "boundFile": "localization/ru/batches/114-story-0452-0489.jsonl",
+      "boundSha256": "7c53b58be5170bfd6f408b33652ee1d52485ff16d7dd021b7ee8fcb9c5a6107c",
+      "occurrences": 29,
+      "keys": 29
+    },
+    {
+      "authoredFile": "localization/ru/batches/115-story-0491-0526.targets.json",
+      "authoredSha256": "4fa2c636bc91a66311e9932fc1f0e091548a4aaa263d8f93012e000c5a86f90b",
+      "boundFile": "localization/ru/batches/115-story-0491-0526.jsonl",
+      "boundSha256": "eeb9b43100455aba886347f88a0d611975a6402b1028606f05bf33c79962d1d0",
+      "occurrences": 27,
+      "keys": 27
+    },
+    {
+      "authoredFile": "localization/ru/batches/116-story-0532-0543.targets.json",
+      "authoredSha256": "141b8253343058d515b31f51e76ec2a9f21d1cada96060abf0cc2f8db3107324",
+      "boundFile": "localization/ru/batches/116-story-0532-0543.jsonl",
+      "boundSha256": "1234f0a00b71a9a7413d49570bc0207e8d322e9f50f3d7b140c3802875f51c41",
+      "occurrences": 12,
+      "keys": 12
+    }
+  ],
+  "findingsApplied": [
+    {
+      "id": "SCENE0337_TEXT",
+      "repair": "Completed deaths retained, rather than merely placing orders."
+    },
+    {
+      "id": "SCENE0343_TEXT",
+      "repair": "Passive phrasing fixes reversed smell/ritual agency ambiguity."
+    },
+    {
+      "id": "SCENE0402_TEXT",
+      "repair": "Specific rifle retained."
+    },
+    {
+      "id": "SCENE0408_TEXT",
+      "repair": "Natural age/energy wording; at-age timing retained."
+    },
+    {
+      "id": "SCENE0413_TEXT",
+      "repair": "Natural reply/basket syntax without added delivery method."
+    },
+    {
+      "id": "SCENE0511_TEXT",
+      "repair": "Correct surname dative."
+    },
+    {
+      "id": "SCENE0519_TEXT",
+      "repair": "No unsupported near-death assertion."
+    }
+  ],
+  "storyDecisions": "localization/review/ru-story-decisions.draft.json",
+  "structuralEvidence": "localization/checks/ru-draft-story-0321-0545.json",
+  "fullSemanticAudit": "pending",
+  "independentReview": "not run; no independent reviewer dispatched"
+}

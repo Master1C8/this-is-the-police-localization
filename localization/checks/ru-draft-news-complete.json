@@ -1,0 +1,66 @@
+{
+  "kind": "structural-and-coverage-verification-not-semantic-acceptance",
+  "sourceInputs": [
+    {
+      "path": "text/source.en.jsonl",
+      "kind": "game-text",
+      "sourceLocale": "en",
+      "occurrences": 10235,
+      "sha256": "06345d938d61582b97c96e7a076156afbfe40092d2e9208eb6b792dc316efe85"
+    },
+    {
+      "path": "text/extensions/ui-source.en.jsonl",
+      "kind": "serialized-logical-text",
+      "occurrences": 47,
+      "sha256": "e3ec511c28dc76d2169fd9d005088d5f68ea9cf9d2327ce149ee43b4479c39ce",
+      "sourceLocale": "en"
+    },
+    {
+      "path": "text/extensions/code-source.en.jsonl",
+      "kind": "code-visible-text",
+      "occurrences": 15,
+      "sha256": "b9413508fdb5fe7be593bc709b39a93af0fcf47898fe946cb4f5c1de1c05a152",
+      "sourceLocale": "en"
+    }
+  ],
+  "glossarySha256": "43624bb87654f84143e6e7db4516a96e11e200a6fb08895f1dd6a441aef01e15",
+  "draftSha256": "dd22af587536a746863ead2d5ba3f289ae286d7520a75b8e3e93d4f36f4b818a",
+  "translatedOnlySha256": "b68aecb6f139ea03fc1bf10b2fd25e70d12fae118e07646b21a98b96b3e6c4ef",
+  "newsSourceOccurrences": 419,
+  "newsNonemptyTranslated": 419,
+  "untranslatedNews": 0,
+  "identicalEnglishGroupsWithConsistentTargets": 5,
+  "percentTokensMatched": [
+    "NEWS0005_TEXT",
+    "NEWS0029_TEXT",
+    "NEWS0040_TEXT",
+    "NEWS0048_TEXT",
+    "NEWS0049_TEXT",
+    "NEWS0111_TEXT",
+    "NEWS0121_TEXT",
+    "NEWS0147_TEXT",
+    "NEWS0156_TEXT",
+    "NEWS0186_TEXT",
+    "NEWS0201_TEXT",
+    "NEWS0234_TEXT",
+    "NEWS0243_TEXT",
+    "NEWS0249_TEXT",
+    "NEWS0259_TEXT",
+    "NEWS0271_TEXT",
+    "NEWS0285_TEXT",
+    "NEWS0291_TEXT",
+    "NEWS0395_TEXT",
+    "NEWS0402_TEXT",
+    "NEWS0408_TEXT"
+  ],
+  "currencySpotChecks": [
+    "NEWS0022_TEXT",
+    "NEWS0103_TEXT",
+    "NEWS0187_TEXT",
+    "NEWS0397_TEXT"
+  ],
+  "allSourceBatchGlossaryAndOutputHashesVerified": true,
+  "protectedContracts": "Assembler passed source fields, placeholders, tags, duplicate IDs and story-colon checks on authored rows.",
+  "fullSemanticAudit": "pending",
+  "runtimeFinalWording": "not tested"
+}

@@ -1,0 +1,93 @@
+{
+  "assetPathId": 39285,
+  "data": {
+    "Items": [
+      {
+        "Id": "MURDER1",
+        "LocationId": "LOCATION0096",
+        "Day": 1,
+        "Time": 7.0,
+        "RightFrameIndex": 1,
+        "FrameOrder": 1,
+        "EvidenceLocationIds": [
+          "LOCATION3010",
+          "LOCATION3021",
+          "LOCATION3019",
+          "LOCATION3002"
+        ],
+        "RightLocationIndex": 1
+      },
+      {
+        "Id": "MURDER2",
+        "LocationId": "LOCATION0023",
+        "Day": 3,
+        "Time": 7.0,
+        "RightFrameIndex": 2,
+        "FrameOrder": 2,
+        "EvidenceLocationIds": [
+          "LOCATION3004",
+          "LOCATION3026",
+          "LOCATION3009",
+          "LOCATION3001",
+          "LOCATION3015"
+        ],
+        "RightLocationIndex": 1
+      },
+      {
+        "Id": "MURDER3",
+        "LocationId": "LOCATION0081",
+        "Day": 6,
+        "Time": 7.0,
+        "RightFrameIndex": 3,
+        "FrameOrder": 3,
+        "EvidenceLocationIds": [
+          "LOCATION3006",
+          "LOCATION3012",
+          "LOCATION3016",
+          "LOCATION3017",
+          "LOCATION3013",
+          "LOCATION0039"
+        ],
+        "RightLocationIndex": 1
+      },
+      {
+        "Id": "MURDER4",
+        "LocationId": "LOCATION0080",
+        "Day": 9,
+        "Time": 7.0,
+        "RightFrameIndex": 3,
+        "FrameOrder": 4,
+        "EvidenceLocationIds": [
+          "LOCATION3028",
+          "LOCATION3014",
+          "LOCATION0070",
+          "LOCATION3005",
+          "LOCATION3022",
+          "LOCATION0043",
+          "LOCATION3020"
+        ],
+        "RightLocationIndex": 1
+      },
+      {
+        "Id": "MURDER5",
+        "LocationId": "LOCATION0055",
+        "Day": 12,
+        "Time": 7.0,
+        "RightFrameIndex": 2,
+        "FrameOrder": 5,
+        "EvidenceLocationIds": [
+          "LOCATION3008",
+          "LOCATION3018",
+          "LOCATION0101",
+          "LOCATION0032",
+          "LOCATION3024",
+          "LOCATION3007",
+          "LOCATION0106"
+        ],
+        "RightLocationIndex": 1
+      }
+    ]
+  },
+  "reader": "Verified SerialKillerData field-order parser",
+  "generatedTreeFailure": "read_str out of bounds"
+}

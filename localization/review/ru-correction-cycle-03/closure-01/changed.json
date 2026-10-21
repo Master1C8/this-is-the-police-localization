@@ -1,0 +1,23 @@
+[
+  {
+    "uid": "TextDatabase/09930",
+    "id": "CHURCH0002_TEXT",
+    "reasons": [
+      "current author-adjudicated correction"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09932",
+    "id": "CHURCH0004_TEXT",
+    "reasons": [
+      "current author-adjudicated correction"
+    ]
+  },
+  {
+    "uid": "TextDatabase/09933",
+    "id": "CHURCH0005_TEXT",
+    "reasons": [
+      "current author-adjudicated correction"
+    ]
+  }
+]

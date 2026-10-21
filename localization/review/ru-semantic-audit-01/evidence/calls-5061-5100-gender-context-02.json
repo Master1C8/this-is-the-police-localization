@@ -1,0 +1,22 @@
+{
+  "referencePath": "source/reference-list.json",
+  "referenceSha256": "3c1ccbb533d3e3f092513c8e6aa27d72b8e0aeea8a97fec31eb183b7852ba4ff",
+  "entries": [
+    {
+      "id": "invest0002-witness5",
+      "priority": "P1",
+      "term": "Rolando Boone",
+      "meaning": "Gender/pronouns unknown; neutral wording.",
+      "category": "Investigation witnesses"
+    },
+    {
+      "id": "tony-bingham",
+      "priority": "P2",
+      "term": "Tony Bingham",
+      "meaning": "Gender/pronouns unestablished; neutral wording.",
+      "category": "Characters"
+    }
+  ],
+  "previousCoverageSha256": "5267c14f661a65357ac6526e4cf020d670e812a3c7def0a9011a501d7911e6be",
+  "decision": "Close additional named-reporter dependencies in the same batch. No occurrence coverage added."
+}

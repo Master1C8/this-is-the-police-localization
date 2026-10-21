@@ -1,0 +1,55 @@
+{
+  "kind": "verified-local-russian-localization-installer-delivery",
+  "status": "local-package-verified-canonical-git-integration-pending",
+  "candidateSha256": "1b31ca900e66a14fcb8bed6070f1863e869293e189692b649eb9788c8e3c6259",
+  "app": "/Users/antonkrutov/Desktop/This is police/dist/This Is the Police RU Installer.app",
+  "archive": "/Users/antonkrutov/Desktop/This is police/dist/This Is the Police RU Installer.zip",
+  "archiveSha256": "71f942e788d5eecc8d0575eca80588bc0072b4c7a1bb0fe507525df5f457deea",
+  "archiveBytes": 5481851,
+  "allInstallerFilesByteIdenticalToCandidate04": true,
+  "zipAllFilesExact": true,
+  "zipExecutableModeRetained": true,
+  "strictAdHocSignatureVerified": true,
+  "notarized": false,
+  "supportedGame": "GOG macOS This Is the Police1.1.3.0 / Unity5.4.5f1",
+  "minimumMacOS": "14.0",
+  "architectures": [
+    "arm64",
+    "x86_64"
+  ],
+  "originalSlotsPreserved": 8,
+  "customLocale": {
+    "name": "RussianVNRevival",
+    "enum": 1000,
+    "label": "Русский (VN Revival)"
+  },
+  "excluded": [
+    "credits",
+    "raster artwork",
+    "SVG artwork"
+  ],
+  "sourceBuildReceiptSha256": "01f2b4b53f4de127273a3a47e283bfa15ef3f7eea8ccd7e1eccead2f6dc325fe",
+  "currentPackageCheckSha256": "13d2bcfd0b9fc6aba48d4e0de960d479e176ea7a4b44de996409355c401f4111",
+  "installerFileInventory": {
+    "Contents/Info.plist": "3cb5d8972dd6bfa0fa9ab217c4be8e1e6b650af4983a5ddead7a7416dd60d042",
+    "Contents/_CodeSignature/CodeResources": "8e8cd51b1523fb8a523daae17d027f330636bacae27043e16236cedc32b2a0b3",
+    "Contents/MacOS/Police Translation Installer": "2e08f99790ffde7a7aa2c66b3030037d2b0f5f4c5064bc6bdf36e8c4d100d8dd",
+    "Contents/Resources/App.icns": "57148a4ade9434d99a3a4702353362ec518d43af56951158ff2950aaa58ff667",
+    "Contents/Resources/ModPayload/manifest.json": "d4feb6e14dd68048e5201888eb11e2a7ff90b6f5febb429cbd5c203aa53e70af",
+    "Contents/Resources/ModPayload/LICENSES/PressStart2P-FONTLOG.txt": "0dadb567c03f885bf44fbd2d71102021afce9490dc4a921c42c6d3b3734c858d",
+    "Contents/Resources/ModPayload/LICENSES/PressStart2P-provenance.json": "b84debd2c840e74210bca0d20970d86ea3269abd580dc7937d8f50e7bd8d5bfb",
+    "Contents/Resources/ModPayload/LICENSES/manifest.json": "43d439e22b6ae35e02ae6b1bb21c5a14e8be4e74045726507c12d66e2393e167",
+    "Contents/Resources/ModPayload/LICENSES/PressStart2P-OFL.txt": "705960c3281a5765ecc0b59bd4ed7ca59eed165748076bc2fc3e8fdbfeb944b0",
+    "Contents/Resources/ModPayload/patches/06.bsdiff": "433c2ed604d2260a5d037c24ecf7d22403b6b77b7bb23e7a7ba62b4b5192a666",
+    "Contents/Resources/ModPayload/patches/04.bsdiff": "c2d78b2109ecee1be6a9d24a48f139f48fe3dbd4626db07d284012b924ebf529",
+    "Contents/Resources/ModPayload/patches/00.bsdiff": "cef4431e4d06ac977f691dcd61e3e0da7d2cc1226bab0a30fe94abf9f7c729de",
+    "Contents/Resources/ModPayload/patches/02.bsdiff": "f826bdc2735b0a814a36344658d4b5e87b05fb4d2a6fed8ce85ccc331afb1b03",
+    "Contents/Resources/ModPayload/patches/07.bsdiff": "253ef439fb08c1408873a694496ce5b1ca89b79336583c969d3f06e1355a5eb7",
+    "Contents/Resources/ModPayload/patches/05.bsdiff": "40e91936fd69f4f8b6bfba70a80ed836e4d5a5089c005c2486dd5429ea42cace",
+    "Contents/Resources/ModPayload/patches/01.bsdiff": "0573a3c2d9c8a7408b4f10dd2841577cfee565d5887b05e556f6e58ec96831b8",
+    "Contents/Resources/ModPayload/patches/03.bsdiff": "7ecc70faa1a1658770e54b0c34dd345e74014a8ee5227d4aa50c0ce8a9d109b7",
+    "Contents/Resources/ModPayload/files/VnrFontRuntime.dll": "bf565c3aff32d91652456228ed289d8969795e9674ace6a53b2e3f22655045bf"
+  },
+  "recipeSha256": "2b5fcd0dbf32c972e3747a2bbb38f168b8b58f45431b2a426aa42122ab0d10ec",
+  "canonicalIntegration": "No repository or configured Git author in canonical project. Owner identity/exception question pending; no identity invented and no repository publication."
+}

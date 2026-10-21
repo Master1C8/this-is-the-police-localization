@@ -1,0 +1,125 @@
+{
+  "status": "startup-guard-and-answer2-callback-passed-speaker-screenshot-not-accepted",
+  "sourceSha256": "79e8b1fb2158655ed4f221629e3c41c87d1a821ed842d98d470cada0449e7c9c",
+  "patchedSha256": "73ad8f5c2dbecfab2649e4622c7df7f9b9c326a2576d8174aa174440967f1589",
+  "objectsCompared": 55732,
+  "changedObjectIds": [
+    39290
+  ],
+  "noopContainerAllObjectsExact": true,
+  "allEightOriginalLanguageSlotsExact": true,
+  "appendedSlot": 8,
+  "runtimeLocale": "RussianVNRevival",
+  "syntheticProbeRows": 10235,
+  "adapter": {
+    "status": "static-adapter-passed-runtime-pending",
+    "runtimeLocale": "RussianVNRevival",
+    "runtimeValue": 1000,
+    "publishingLocale": "ru",
+    "displayName": "Русский (VN Revival)",
+    "originalLanguagesPreserved": true,
+    "enumXmlRoundtrip": true,
+    "methodsCompared": 12986,
+    "disposableQABridge": true,
+    "qaBridgeSha256": "89cc3cf36ac5ee826f7e6043fc216c3bfcce924f6fa7ecef9db3f8a39e97b7ff",
+    "changedMethods": [
+      "System.Boolean InvestigationDatabase::CheckForLanguageExclusivity(InvestigationData)",
+      "System.Void InputManager::Update()",
+      "System.Void TextDatabase::ChangeCulture(UnityEngine.SystemLanguage)"
+    ],
+    "files": [
+      {
+        "path": "UnityEngine.dll",
+        "sourceSha256": "5f3c9fdb48d95220acb924bc129eb56b4cff16757d1dcd68fdb8503af7eca51e",
+        "outputSha256": "4073c9dc0953fc16af914b975040f7343f33f6a2ff1835beabce886466b10364"
+      },
+      {
+        "path": "Assembly-CSharp.dll",
+        "sourceSha256": "cea2625276f2503b77c0b2d620f284288c3dce6d54726f8b38c184c3a81171b6",
+        "outputSha256": "c0deca60ea09fc552963c03b462cb94c9b573be681f289a667d078c6deb6bd2f"
+      }
+    ]
+  },
+  "officialRussianWordingConsulted": false,
+  "samples": {
+    "LocalizedLanguageName": "Русский (VN Revival)",
+    "NewGame": "ЁЖИК — «ЩУКА»",
+    "Continue": "ЙЦУКЕН 0123456789",
+    "Options": "ёЁ йЙ ъЪ ыЫ ьЬ",
+    "Exit": "ЖЩЦЧШ ЭЮЯ",
+    "SCENE1666_TEXT": "Проверка кириллицы: Ёжик, йод, подъезд, съёмка. «Щука» — 0123456789. Перенос длинной строки и пробелы.",
+    "SCENE1667_TEXT": "Следующая реплика: ЖЩЦЧШ, ёЁ, йЙ, ъЪ, ыЫ, ьЬ. Проверка смены субтитров.",
+    "Scene05Choice1": "Ёжик — согласиться помочь",
+    "Scene05Choice2": "Щука — отказаться от помощи",
+    "SCENE0174_TEXT": "Проверка кириллицы: Ёжик, йод, подъезд, съёмка. «Щука» — 0123456789. Длинная реплика должна переноситься и оставаться читаемой в настоящей сюжетной сцене.",
+    "SCENE0175_TEXT": "Следующая реплика: ЖЩЦЧШ, ёЁ, йЙ, ъЪ, ыЫ, ьЬ. Проверяем смену текста перед выбором.",
+    "SCENE0223_TEXT": "Джек: Проверка реплики с именем говорящего: Ёжик, йод, подъезд, съёмка. «Щука» — 0123456789."
+  },
+  "nativeMusicTitleSampleKeys": [],
+  "app": "/Users/antonkrutov/Desktop/This is police/localization/probes/ru-20261021-09/Police RU Probe.app",
+  "profile": "/Users/antonkrutov/Library/Application Support/VNRevivalQA/PoliceRUProbe20261021V9",
+  "profilePrepared": true,
+  "originalInstallationModified": false,
+  "screenshots": [
+    {
+      "path": "raw/story-speaker-01.png",
+      "sha256": "050042450d1929ba0a7932ad57c9b8143fc6fecba8e0f8b60db4272763925951",
+      "accepted": false
+    }
+  ],
+  "builderSha256": "ea02440fe6d20ead2561980640473a1e69159986e7b3996b7b68954a0351d629",
+  "localeConfigSha256": "56075db1041e2d3c23f47fa714d30bec3bc8889f355c173011aab7c496da0d5b",
+  "frozenSourceFiles": {
+    "scripts/build-pixel-font-probe.py": "37f880d8110ae9081535290d24b8e87df2151c796fdd372d5e4c93e782cdb56f",
+    "scripts/build-font-probe.py": "137d17a93399f91a5f18bb04cbb40bdbb19cde4f1f989d444d2bb5081d9c6fa9",
+    "scripts/build-renderer-probe.py": "ea02440fe6d20ead2561980640473a1e69159986e7b3996b7b68954a0351d629",
+    "scripts/prepare-localization-assets.py": "b6a1f41a7cf2d0049cc73a19c9a7f95963d136f11c3de78e0bba14054f26d775",
+    "scripts/send-probe-command.py": "43a2dab4e3a5594e274cad5db8999ae5a282d2f2f1535016f2153a3a7a1374dd",
+    "scripts/visual-qa/FontProbe.cs": "f18a1420e6df124fbaf4a9fd4954301054786ab50810f386d31184d5964f6a5d",
+    "scripts/visual-qa/PoliceProbeBridge.cs": "1c5d248a052ff1a8e3a682bc1e47cd286c67a274b9a5a921052701dcc9ba3546",
+    "localization/runtime-locales.json": "56075db1041e2d3c23f47fa714d30bec3bc8889f355c173011aab7c496da0d5b"
+  },
+  "fontProbeFiles": {
+    "font-probe/index.json": "148e35975367352a9fe1d1ef107cfdd5e2b3def2b10154237432e9bb048ceeb8",
+    "font-probe/resources.assets-38772.json": "6017db6198c95958ceeefd34e0943f8641ff190c7ac6121b54f67e83b1a47015",
+    "font-probe/resources.assets-38772.png": "ea243f7da2f1315b09c7fdbca1d593c11b9f9da4a2932e2216fef3d775e7e52e",
+    "font-probe/resources.assets-38773.json": "d5323051b5699830e760471d7552a3cd104e51f2a54378a6c3b3958dcdab1adc",
+    "font-probe/resources.assets-38773.png": "6168e55fdbdbf5eff4ed1b3b7ab7b1bd53ad238934d27dbfc23ec2ffd257d861",
+    "font-probe/resources.assets-38775.json": "4bafec0cf45bf14ad32238998521d67293e182fe744d4b27c5bfe7879adee195",
+    "font-probe/resources.assets-38775.png": "3afd6247d9e765dd149bf6b86f148955bcf2ce6846f8897b25b9ad278c6d6674",
+    "font-probe/resources.assets-38776.json": "93740b29d28fe44c4eb4b490f20b7992cf0f00b6a6338536bf293ca7eda96f8b",
+    "font-probe/resources.assets-38776.png": "a4c31dfbea4db11a2563e38792829598c29d622ad7958b51c850d5579eb3eba3",
+    "font-probe/resources.assets-38777.json": "ab630fe5b6558344c110f09a414d33064438ec70552decde8f0558581d41df20",
+    "font-probe/resources.assets-38777.png": "e84ddfc303159df123490bd01f47d356bacb8d34419bed95f8b05b07b677d4ad",
+    "font-probe/resources.assets-38778.json": "e4d3ee06c828007da0d499d422cb3884b1abd2e52e1edb3605c55a3ec57270d1",
+    "font-probe/resources.assets-38778.png": "45d2f2d21450ec8ee57ec2f99a60f85a2a168788a76f3c000f57279d169aa7cc",
+    "font-probe/sharedassets0.assets-137.json": "0699743d83e10ba077164e17b3c7c58295a2f9bb50f6d99b96e7f25d6af020e3",
+    "font-probe/sharedassets0.assets-137.png": "603d893937b0e615d8a1a468568da50724cffe78ca1da79d614f5f1a4828a82a",
+    "font-probe/sharedassets0.assets-138.json": "4c91d53210facfc48e7e1ce79feb6fa9f4eaddec6b62f0acffeac1d6b1539fc9",
+    "font-probe/sharedassets0.assets-138.png": "1d41a804ce5ccdcda3d1afeb98716c803bfa2792c06589cbf21bd9b2bbb181ce",
+    "font-probe/sharedassets0.assets-139.json": "f831cb44ced19143434d61b0ec4b3f51a9c52cabd705e2d85d7bca857cae9edb",
+    "font-probe/sharedassets0.assets-139.png": "cea07004b8b3f8cbe68aa58b9fb17dc07ebb573dad2cfb94ac93bf0cf7c570b3",
+    "font-probe/sharedassets0.assets-149.json": "70751f054f9f78de295a4d48c5749a500dddc7260bb9168bd13277cd8406c784",
+    "font-probe/sharedassets0.assets-149.png": "f17b0c0196091cc44f81f2afa3ec722cba6cceb5ae5e2140da13afdc46e12b7e",
+    "font-probe/sharedassets2.assets-1351.json": "cfc08ccc30e2497db8f364f7ba391db26b3a6f6e4e14c67773eab1edd3504107",
+    "font-probe/sharedassets2.assets-1351.png": "686ad30cd3c7f477481267583461894b41daa2b0f601f678f471fb35a4d8a00a",
+    "font-probe/sharedassets2.assets-1352.json": "b840442e587425b0f906e2a8b0821ab06d75f95b249ff3b99f25a8b1a0bee942",
+    "font-probe/sharedassets2.assets-1352.png": "dbadf06099bebcb11533c840252330e47f5291857d0702691e487b12039ffe00",
+    "font-probe/vn-revival-digital-38774.json": "c0f94f7971e171890978d67c6fa6f0f3e4b39d1d11513bc309297066df2af707",
+    "font-probe/vn-revival-digital-38774.png": "e6a5fe9486c48d03e8c53d59820617cd5e37ba9c422855366ab3984a4e62ac52",
+    "font-probe/vn-revival-pixel-117.json": "724b248628476757297521aa7e304cc01a7fb0f42de9a697a4a1450d4d2add4e",
+    "font-probe/vn-revival-pixel-117.png": "54934a438e854b5cc7d3e027895f6ed5cabcbf58d122c2c9e435fae72c8c4138",
+    "font-probe/vn-revival-pixel-248.json": "1115e9c9bf08849be6fd11b12a8e29e02f11f1a0ddffc0c27266417cbae76506",
+    "font-probe/vn-revival-pixel-248.png": "85cf47c51fd5f040f065b33399123ea816bac493f55c7aa7afc8dcf2a0f5c428"
+  },
+  "fixture": "Startup guard regression; actual native S05 answer2 and S05-2 speaker-prefixed Cyrillic.",
+  "pid": 71273,
+  "qaBridgeEnvironmentPath": "/Users/antonkrutov/Desktop/This is police/localization/probes/ru-20261021-09",
+  "processStoppedVerified": true,
+  "runtimeClaims": {
+    "startup": "Startup snapshot proves intro active; same story command rejected by readiness guard, then succeeded after native intro skip and MainMenu-ready snapshot.",
+    "answer2": "Actual Button.onClick returned result=2 branch=S05-2; observed native player later idle with current/request empty and IsPlaying=false.",
+    "speaker": "First screenshot black, not accepted. Repeat used native Escape but no subsequent screenshot/state captured before owner redirected task. No speaker Cyrillic claim."
+  },
+  "currentLogSha256": "1e43696399d117598c5a0a933b79c9ad66b9f7b493582c7d6cdcf644adc23e72"
+}

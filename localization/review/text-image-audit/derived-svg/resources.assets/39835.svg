@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns1="http://www.w3.org/1999/xlink" version="1.1" x="0px" y="0px" width="3840px" height="2160px" viewBox="0 0 3840 2160" enable-background="new 0 0 3840 2160" xml:space="preserve">
+<ns0:g id="Background" display="none">
+	<ns0:rect y="-10.134" display="inline" fill="#6A7071" width="3888.003" height="2179.134" />
+	<ns0:polygon display="inline" fill="#CCC2B2" points="4952.97,624.615 3906.969,154.903 3645,253.238 3451.276,393.384    3090.018,535.187 2244,929 3321,1425  " />
+	<ns0:polygon display="inline" fill="#7A6F69" points="0,1650 3047,249 1773.391,-128.397 -0.475,525  " />
+	<ns0:polygon display="inline" fill="#675E59" points="3045,249 3045,409.667 3018,425 3019,2160 0,2160 0,1650  " />
+	<ns0:polygon display="inline" opacity="0.31" fill="#010101" points="2921,477 2921,1533 1523.444,2277 1523.525,1149  " />
+	<ns0:polygon display="inline" opacity="0.11" fill="#010101" points="1229,1292 1229,2169 0,2160 0,1859  " />
+	<ns0:polygon display="inline" opacity="0.11" fill="#010101" points="914.622,1960.385 987.185,1920.94 1044,1971.899 1044,2071    1002.117,2144.59 929.079,2190.683 869,2151.917 869,2044  " />
+	<ns0:polygon display="inline" opacity="0.22" fill="#010101" points="930,2191 981,2191 929,2156.515 871,2151.718  " />
+	<ns0:polygon display="inline" opacity="0.11" fill="#010101" points="2921,1673 2921,2169 1989,2169  " />
+	<ns0:polygon display="inline" opacity="0.23" fill="#010101" points="2921,1533.116 1875,1063.288 1873.858,980.104 2921,477  " />
+	<ns0:polygon display="inline" opacity="0.31" fill="#010101" points="1875,1063.288 1522.5,1235.022 1521.177,1147.918    1873.858,980.104  " />
+	<ns0:polygon display="inline" opacity="0.22" fill="#010101" points="0.574,1860.932 1522,1153.039 1522,1214.107 1229.194,1352.667    1197.283,1346.667 -0.475,1908.539  " />
+	<ns0:polygon display="inline" opacity="0.22" fill="#010101" points="2921,477 3018,425 3018,454 2921,507  " />
+	<ns0:polygon display="inline" opacity="0.23" fill="#010101" points="1197,1307 1197,2169 1229,2169 1229,1292  " />
+	<ns0:polygon display="inline" opacity="0.22" fill="#010101" points="2921,1673 2921,2169 2881,2169 2881,1695  " />
+	<ns0:polygon display="inline" fill="#B1B1B2" points="944.99,1981.385 1016.799,1941.94 1073,1992.899 1073,2092 1031.485,2165.59    959.319,2211.683 900,2172.917 900,2065  " />
+	<ns0:polygon display="inline" fill="#868889" points="997.783,2008.702 1061.271,1973.935 1111,2018.85 1111,2106.196    1074.279,2171.057 1010.478,2211.683 958,2177.515 958,2082.399  " />
+	<ns0:polygon display="inline" fill="#AEAFAF" points="1016.799,1941.94 1061.271,1973.935 997.783,2008.702 944.99,1981.385  " />
+	<ns0:polygon display="inline" fill="#A7A8A8" points="958,2082.399 997.783,2008.702 944.99,1981.385 900,2065  " />
+	<ns0:polygon display="inline" fill="#939494" points="900,2172.718 958,2177.515 958,2082 900,2065  " />
+	<ns0:polygon display="inline" fill="#AEAFAF" points="959,2212 1010,2212 958,2177.515 900,2172.718  " />
+	<ns0:polygon display="inline" fill="#AEAFAF" points="1016.799,1941.94 1069,1968.667 1111,2018.85 1061.271,1973.935  " />
+	<ns0:polygon display="inline" fill="#A29C90" points="3321,1425 3349,1921 3321,2169 3019,2169 3019,1286  " />
+	<ns0:polygon display="inline" fill="#B6AEA0" points="3888,2169 3888,1147 3321,1425 3321,2169  " />
+	<ns0:polygon display="inline" fill="#514E48" points="3321,1425 3253,1323 3019,1153.039 3019,1286  " />
+	<ns0:polygon display="inline" fill="#C1B8A9" points="3019,884.769 3525,686.143 3840,466 3840,1170 3321,1425 3253,1323    3019,1153.039  " />
+	<ns0:polygon display="inline" fill="#BBB2A4" points="3525,686.143 3840,1080.5 3653.846,596.097  " />
+</ns0:g>
+<ns0:g id="проигрыватель">
+	<ns0:polygon display="none" opacity="0.07" fill="#010101" points="1592.039,-30.791 2600.475,341.276 721.63,1222.985    -387.566,704.906  " />
+	<ns0:polygon id="Size_of_the_cassette" display="none" fill="#838586" points="2921,1533 2921,1307.638 2650,1184.83 2650,1411.481     " />
+	<ns0:g display="none">
+		<ns0:polygon display="inline" opacity="0.22" fill="#010101" points="116.522,1053.95 258.355,1101.95 0.525,1495 -92,1287.5   " />
+		<ns0:polygon display="inline" fill="#67574C" points="0.525,1393 246,1045 246,0 1,0   " />
+		<ns0:polygon display="inline" fill="#3E4041" points="235,1059 235,1108.589 1,1451 1,1393   " />
+		<ns0:polygon display="inline" fill="#47484A" points="222,1086.553 222,0 1,0 1,1393   " />
+	</ns0:g>
+	<ns0:polygon id="PlayerShadow" opacity="0.22" fill="#010101" points="1174.032,819.752 1286.56,867.308 1784.013,644.61    1470.703,551.447 1034.414,757.409  " />
+	<ns0:g id="Player" display="none">
+		<ns0:polygon display="inline" fill="#626465" points="786.429,592.086 1399.938,864.656 1871.781,641.799 1255.806,414.575   " />
+		<ns0:polygon display="inline" fill="#393939" points="704.879,433.263 1308.219,710.158 1775.573,496.037 1174.256,248.198   " />
+		<ns0:polygon display="inline" fill="#424344" points="705,542.627 705,433.118 1308.144,710.158 1400,800.155 1400,864.409     1304.032,861.752 779.41,612.18   " />
+		<ns0:polygon display="inline" fill="#303130" points="1400,864.409 1400,800.155 1872,577.546 1872,641.799   " />
+		<ns0:polygon display="inline" fill="#393939" points="1308.219,710.158 1400.269,800.155 1871.781,577.546 1775.573,496.037   " />
+		<ns0:polygon display="inline" fill="#626465" points="1308.219,710.158 1771.173,497.654 1714.939,472.123 1245.562,681.224   " />
+		<ns0:polygon display="inline" fill="#838586" points="1179,802.061 1179,651.154 882,514.832 882,661.386   " />
+		<ns0:polygon display="inline" fill="#424344" points="1168,806.912 1168,656.005 872,519.683 872,666.237   " />
+		<ns0:polygon display="inline" fill="#838586" points="871.699,519.683 882.209,514.832 1178.919,651.154 1168.409,656.005   " />
+		<ns0:polygon display="inline" fill="#555758" points="1168,806.912 1179,802.061 1179,651.154 1168,656.005   " />
+		<ns0:polygon display="inline" fill="#646566" points="1329.087,700.589 1419,791.295 1419,855.42 1400.423,864.409 1400.26,800.155     1307.694,710.295   " />
+		<ns0:polygon display="inline" fill="#555758" points="1400.251,800.155 1419,791.295 1419,855.42 1400.414,864.409   " />
+		<ns0:polygon display="inline" fill="#646566" points="1872,641.983 1872,577.583 1775.797,496.026 1760.373,502.982 1857.531,585.88     1857.092,648.831   " />
+		<ns0:polygon display="inline" fill="#555758" points="1856.579,648.871 1872,641.983 1872,577.583 1856.518,586.105   " />
+		<ns0:polygon display="inline" fill="#626465" points="1521,710.753 1521,781.757 1843,627.76 1843,560   " />
+		<ns0:polygon display="inline" fill="#838586" points="1442,667.08 1769.105,515.322 1843,560 1521,710.753   " />
+		<ns0:polygon display="inline" fill="#5E6061" points="1442,667.08 1442,671.939 1515,746.162 1515,777.849 1521,781.757 1521,710.753       " />
+		<ns0:polygon display="inline" fill="#838586" points="1245,681.06 705,433.118 750.408,415.312 744.804,432.597 1294.174,686.258       " />
+		<ns0:polygon display="inline" fill="#838586" points="1308.219,692.644 1776.34,478.466 1720.106,452.935 1245.562,663.71   " />
+		<ns0:polygon display="inline" fill="#646566" points="1245,681.06 1245,663.546 1308,692.644 1308,710.25   " />
+		<ns0:polygon display="inline" fill="#747677" points="1307.786,710.295 1776,496.037 1776,478.615 1307.951,692.644   " />
+		<ns0:polygon display="inline" fill="#838586" points="1696.469,463.434 1174.256,248.198 1158.274,253.145 1682.504,468.791   " />
+		<ns0:polygon display="inline" fill="#838586" points="738.371,413.623 953.121,509.988 1389.091,329.605 1173.916,239.692   " />
+		<ns0:polygon display="inline" fill="#838586" points="758.42,444.925 973.169,541.29 1414.091,357.605 1198.916,267.692   " />
+		<ns0:polygon display="inline" fill="#646566" points="739,413.641 739,431.304 953,527.651 953,509.988   " />
+		<ns0:polygon display="inline" fill="#6A6B6C" points="1389,347.268 1389,329.605 953,509.988 953,527.651   " />
+		<ns0:polygon display="inline" fill="#A9ACAD" points="1191,521.832 1395.655,433.492 1481.655,467.864 1280,557.785   " />
+		<ns0:polygon display="inline" fill="#788288" points="1199.551,525.286 1395,441 1472.103,472.123 1481.655,467.864 1395.655,433.492     1191,521.832   " />
+		<ns0:polygon display="inline" fill="#646E73" points="1395.655,433.492 1395,441 1472.103,472.123 1481.655,467.864   " />
+		<ns0:g display="inline">
+			<ns0:polygon fill="#353535" points="781.833,409.831 786.258,412.261 1174.442,254.996 1167.984,253.238    " />
+			<ns0:polygon fill="#353535" points="796.097,415.92 800.557,418.3 1188.741,261.034 1182.248,259.327    " />
+			<ns0:polygon fill="#353535" points="810.36,422.008 814.855,424.338 1203.039,267.073 1196.511,265.415    " />
+			<ns0:polygon fill="#353535" points="824.623,428.097 829.154,430.376 1217.338,273.111 1210.774,271.504    " />
+			<ns0:polygon fill="#353535" points="838.887,434.185 843.452,436.415 1231.636,279.15 1225.038,277.592    " />
+			<ns0:polygon fill="#353535" points="853.15,440.274 857.751,442.453 1245.935,285.188 1239.301,283.681    " />
+			<ns0:polygon fill="#353535" points="867.414,446.362 872.049,448.492 1260.233,291.226 1253.565,289.769    " />
+			<ns0:polygon fill="#353535" points="881.677,452.451 886.348,454.53 1274.531,297.265 1267.828,295.858    " />
+			<ns0:polygon fill="#353535" points="895.94,458.539 900.646,460.568 1288.83,303.303 1282.091,301.946    " />
+			<ns0:polygon fill="#353535" points="910.204,464.628 914.945,466.607 1303.129,309.342 1296.355,308.035    " />
+			<ns0:polygon fill="#353535" points="924.467,470.716 929.243,472.645 1317.427,315.38 1310.618,314.123    " />
+		</ns0:g>
+	</ns0:g>
+</ns0:g>
+<ns0:g id="гайды" display="none">
+	<ns0:g>
+		<ns0:defs>
+			<ns0:rect id="SVGID_1_" x="172" width="3668" height="2160" />
+		</ns0:defs>
+		<ns0:clipPath id="SVGID_2_" display="inline">
+			<ns0:use ns1:href="#SVGID_1_" overflow="visible" />
+		</ns0:clipPath>
+		<ns0:g display="inline" clip-path="url(#SVGID_2_)">
+			
+				</ns0:g>
+	</ns0:g>
+</ns0:g>
+</ns0:svg>

@@ -1,0 +1,40 @@
+{
+  "name": "RobotoSlab-Regular SDF",
+  "atlas": "resources.assets-38778.png",
+  "glyphs": [
+    {
+      "id": 8212,
+      "x": 11.0,
+      "y": 11.0,
+      "width": 53.9375,
+      "height": 4.875,
+      "xOffset": 5.0,
+      "yOffset": 25.125,
+      "xAdvance": 63.75,
+      "scale": 1.0
+    },
+    {
+      "id": 8222,
+      "x": 87.0,
+      "y": 11.0,
+      "width": 19.125,
+      "height": 17.6875,
+      "xOffset": 1.8125,
+      "yOffset": 6.9375,
+      "xAdvance": 23.5,
+      "scale": 1.0
+    },
+    {
+      "id": 8470,
+      "x": 129.0,
+      "y": 11.0,
+      "width": 64.0,
+      "height": 46.0,
+      "xOffset": 2.0,
+      "yOffset": 46.0,
+      "xAdvance": 68.275,
+      "scale": 1.0
+    }
+  ],
+  "spread": 8.0
+}

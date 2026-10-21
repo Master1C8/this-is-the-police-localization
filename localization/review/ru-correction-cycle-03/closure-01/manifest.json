@@ -1,0 +1,99 @@
+{
+  "kind": "bounded-delta-closure-with-prior-dependencies-retained",
+  "candidateSha256": "1b31ca900e66a14fcb8bed6070f1863e869293e189692b649eb9788c8e3c6259",
+  "previousDirectory": "localization/review/ru-correction-cycle-02/closure-01",
+  "previousManifestSha256": "cc9f1332dba027ba18924b8b7dba1df0ff33b302235910e9ac5e8c25fbee1449",
+  "changedOccurrences": 3,
+  "closureOccurrences": 1736,
+  "nonemptyClosureOccurrences": 1455,
+  "componentCounts": {
+    "changed": 3,
+    "owning-context": 1149,
+    "repetitions": 214,
+    "concepts-referents": 527,
+    "runtime-bindings": 215,
+    "mandatory-regressions": 11,
+    "prior-corrections": 208
+  },
+  "addedOccurrences": 44,
+  "removedOccurrences": 0,
+  "artifacts": {
+    "changed.json": {
+      "sha256": "1174dab77b070af9505c7d6fddbe54a9cba3d14f3767ce5c99d442a646c57f85",
+      "bytes": 423
+    },
+    "owning-context.json": {
+      "sha256": "86404386ecab980958b30ce2eaceb9039bf233351f00fd1fd0c67486955434f5",
+      "bytes": 171632
+    },
+    "repetitions.json": {
+      "sha256": "07caeca138ef6cf4a7ee375d831f461dc2966e819522794b6ac56be7d72a2273",
+      "bytes": 37175
+    },
+    "concepts-referents.json": {
+      "sha256": "a509b2d4063238a759000dbb6c6a4be63d18dd81c1feb28cbfcac742a2ccf92a",
+      "bytes": 74597
+    },
+    "runtime-bindings.json": {
+      "sha256": "ed8ca5fb01baef273c9c2b53ee2ab4d86ffd36909ee2c88eaa4deaa9fd78c8c0",
+      "bytes": 38191
+    },
+    "mandatory-regressions.json": {
+      "sha256": "47374f316ee63f1575f0611bd028d6d798dbaf152defd5b1a0e352a498af9f16",
+      "bytes": 1524
+    },
+    "prior-corrections.json": {
+      "sha256": "a07312bb0ff4dfe8f7c4f33f5746d5578c6919a80bcde00edb003a7ac46d2182",
+      "bytes": 28150
+    },
+    "closure-ids.txt": {
+      "sha256": "92c332bc11c75b0cd71a67c48854457c0a75826f434507a69f9d3a5834bea330",
+      "bytes": 33027
+    },
+    "changed-ids.txt": {
+      "sha256": "e08f8c5e7a5a746464671f44569f1904a010f1eaa1083bf58f17afc577402e1b",
+      "bytes": 57
+    },
+    "added-ids.txt": {
+      "sha256": "8a2f5271964ec1d8b0af5ebdc1cdf1700193b9799cf1f625b3a12b52d2fe7dc7",
+      "bytes": 836
+    },
+    "removed-ids.txt": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "review-rows.jsonl": {
+      "sha256": "72836cc98134382448a317ded97cfd0be92fc9ad77fd132ccc7b24b428d921b0",
+      "bytes": 771143
+    }
+  },
+  "newline": "UTF-8 LF; nonempty lists end in LF",
+  "independentReview": "Initial1692row independent audit complete with one policy finding; unchanged unrelated coverage reusable after delta reconciliation. New Bishop closure and corrected targets pending independent review.",
+  "authorDeltaReview": "localization/review/ru-correction-cycle-03/author-delta-review.json",
+  "contextComponents": {
+    "localization/review/ru-independent-diff-01/review.json": "71a23c606bbd4b67420981c12f61839f24966baa68b7df10f706e577160cc7a6",
+    "localization/review/ru-independent-diff-01/findings.json": "9c61b2b04d6537802a520f16035906a8b6219cdc713ea0c2e14300400df1ce02",
+    "localization/review/ru-independent-diff-01/coverage.jsonl": "02ac684291ea5d8713c6e369cb87251e185b42b82fa94958a19479d004c141e4",
+    "source/reference-list.json": "3c1ccbb533d3e3f092513c8e6aa27d72b8e0aeea8a97fec31eb183b7852ba4ff",
+    "source/glossary-sources.md": "c013bcaf4ca0fdae68cd002c7a0daa84e9a6bdca86c99c27531c8e027393f219",
+    "source/evidence/ChurchMission.cs": "08961a454873e4d9f3b9292c9c157348003fac1beabe6a22e0e87eb844714961",
+    "source/evidence/ChurchMissionDispatchWindow.cs": "b39eff0949b72be8d0fffb684e40098d1fdeac11728a378ad65f5d2f0cc92eb5",
+    "source/evidence/ChurchDatabase.json": "1bdd617cf3ce0ea5285e86635983fc4f7180c7c02342a749fcdb5dca71b73a11",
+    "localization/review/ru-correction-cycle-03/author-context-screening.json": "cb79fa8e68253aa33aaf0b3b55bf0087cfc8e46e6db0bf1d3e46ff736313bba9",
+    "localization/review/ru-correction-cycle-03/recipe-before/apply-ru-delta.py": "a5dba0b7ffdffd896e5e46ccffeff949b548df29d12ce57a15a033b228a3aab4",
+    "localization/review/ru-correction-cycle-03/recipe-before/build-ru-delta-closure.py": "71469679f53ae82bedbd8b001584a427db948eb655bb84a9e3edee481be7cfa3",
+    "localization/review/ru-correction-cycle-02/application-receipt.json": "cb9806506be2c59a84ecc3957e98388c0d518a2460400180c08a50e5eb1217db",
+    "localization/review/ru-correction-cycle-02/closure-01/manifest.json": "cc9f1332dba027ba18924b8b7dba1df0ff33b302235910e9ac5e8c25fbee1449",
+    "localization/review/ru-correction-cycle-02/closure-01/closure-ids.txt": "046fdbfd13aae1be8dbbd529d7674d1a352df306a38ca5e51617bcd04fab715a",
+    "source/glossary-ru.json": "43624bb87654f84143e6e7db4516a96e11e200a6fb08895f1dd6a441aef01e15",
+    "source/glossary.draft.json": "f763ac1a3cc869a123464834b35687c1d3e1d23b37758eb98b7579b8043e28cd",
+    "localization/review/mandatory-regressions.json": "f97b6e3eee7e268a0a2795f640d71f54abffc472e8cbd6e8f9e8ee820aa16427",
+    "scripts/apply-ru-delta.py": "2d35b321cce69c8124bfe19d72470f61cdecb086382225574b56b6e09a0b3afb",
+    "localization/assets/text/source.en.jsonl": "06345d938d61582b97c96e7a076156afbfe40092d2e9208eb6b792dc316efe85",
+    "localization/assets/text/extensions/ui-source.en.jsonl": "e3ec511c28dc76d2169fd9d005088d5f68ea9cf9d2327ce149ee43b4479c39ce",
+    "localization/assets/text/extensions/code-source.en.jsonl": "b9413508fdb5fe7be593bc709b39a93af0fcf47898fe946cb4f5c1de1c05a152"
+  },
+  "recipeSha256": "62c48fd451e99360151283aa33c05b21e0c0e551847d1b4c9bacbb9a4f7e8abe",
+  "semantics": "Generation adds no semantic-read credit. All carried component families retained, including prior corrections.",
+  "nextReview": "Corrected3 + current-minus-previous closure + explicitly invalidated Bishop rows; retain unrelated initial independent coverage. Never rerun full1692 solely for these bounded edits."
+}

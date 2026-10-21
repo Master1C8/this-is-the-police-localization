@@ -1,0 +1,6 @@
+{
+  "status": "compile-failed",
+  "sourceSha256": "afec17bd118684f22fee16c24fa720df6f53e9bd86232ea946dc5171a38a1d5f",
+  "boundary": "Original Unity Mono reference profile lacks Stream.CopyTo and InvalidDataException. No DLL produced or game launched.",
+  "repair": "Use bounded Stream.Read/Write and IOException; successful separate immutable build font-runtime-ru-48c635e69d22-02."
+}

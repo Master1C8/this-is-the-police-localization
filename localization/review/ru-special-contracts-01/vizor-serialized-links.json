@@ -1,0 +1,252 @@
+{
+  "asset": "sharedassets2.assets",
+  "sourceSha256": "9ac402d3a480b810b3753ebd2faaf54a0b322c193a29ec622d59e76e821f9b34",
+  "components": {
+    "1708": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 500
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 16777216,
+        "m_PathID": 14109638656
+      },
+      "m_Name": "",
+      "CityHal": {
+        "m_FileID": 0,
+        "m_PathID": 1814
+      },
+      "Mafia": {
+        "m_FileID": 0,
+        "m_PathID": 1787
+      },
+      "PoliceStation": {
+        "m_FileID": 0,
+        "m_PathID": 1854
+      },
+      "Message": {
+        "m_FileID": 0,
+        "m_PathID": 1784
+      },
+      "MafiaRoot": {
+        "m_FileID": 0,
+        "m_PathID": 376
+      }
+    },
+    "1737": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 308
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 16777216,
+        "m_PathID": 1761607680
+      },
+      "m_Name": "",
+      "VizorPaperPrefab": {
+        "m_FileID": 0,
+        "m_PathID": 1861
+      },
+      "VizorShadowAnimator": {
+        "m_FileID": 0,
+        "m_PathID": 594
+      },
+      "HintAnimator": {
+        "m_FileID": 0,
+        "m_PathID": 595
+      },
+      "GoToWorkButton": {
+        "m_FileID": 0,
+        "m_PathID": 1843
+      },
+      "VizorCanvasPrefab": {
+        "m_FileID": 0,
+        "m_PathID": 1708
+      },
+      "AudioSource": {
+        "m_FileID": 0,
+        "m_PathID": 578
+      },
+      "OpenSound": {
+        "m_FileID": 0,
+        "m_PathID": 111
+      },
+      "CloseSound": {
+        "m_FileID": 0,
+        "m_PathID": 104
+      },
+      "HoverSound": {
+        "m_FileID": 0,
+        "m_PathID": 117
+      },
+      "HoverOffSound": {
+        "m_FileID": 0,
+        "m_PathID": 106
+      }
+    },
+    "1787": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 407
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 16777216,
+        "m_PathID": 2030043136
+      },
+      "m_Name": "",
+      "Type": 1,
+      "ThumbsUp": [
+        {
+          "m_FileID": 0,
+          "m_PathID": 345
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 328
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 506
+        }
+      ],
+      "ThumbsDown": [
+        {
+          "m_FileID": 0,
+          "m_PathID": 393
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 379
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 440
+        }
+      ],
+      "QuestionMark": {
+        "m_FileID": 0,
+        "m_PathID": 405
+      }
+    },
+    "1814": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 414
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 16777216,
+        "m_PathID": 2030043136
+      },
+      "m_Name": "",
+      "Type": 0,
+      "ThumbsUp": [
+        {
+          "m_FileID": 0,
+          "m_PathID": 459
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 358
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 387
+        }
+      ],
+      "ThumbsDown": [
+        {
+          "m_FileID": 0,
+          "m_PathID": 467
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 517
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 390
+        }
+      ],
+      "QuestionMark": {
+        "m_FileID": 0,
+        "m_PathID": 341
+      }
+    },
+    "1854": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 443
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 16777216,
+        "m_PathID": 2030043136
+      },
+      "m_Name": "",
+      "Type": 2,
+      "ThumbsUp": [
+        {
+          "m_FileID": 0,
+          "m_PathID": 385
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 469
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 377
+        }
+      ],
+      "ThumbsDown": [
+        {
+          "m_FileID": 0,
+          "m_PathID": 521
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 362
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 486
+        }
+      ],
+      "QuestionMark": {
+        "m_FileID": 0,
+        "m_PathID": 364
+      }
+    },
+    "1861": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 431
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 16777216,
+        "m_PathID": 14914945024
+      },
+      "m_Name": "",
+      "Animator": {
+        "m_FileID": 0,
+        "m_PathID": 608
+      }
+    }
+  },
+  "messageField": {
+    "pathId": 1784,
+    "fontAsset": {
+      "m_FileID": 4,
+      "m_PathID": 38776
+    },
+    "fontSize": 23.649999618530273,
+    "fontStyle": 0,
+    "wordWrapping": 1
+  },
+  "linkChecks": "Button references exact VizorInfo canvas and VizorPaper prefab. Info references3rating components and TMP message field."
+}

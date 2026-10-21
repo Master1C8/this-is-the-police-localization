@@ -1,0 +1,43 @@
+{
+  "kind": "bounded-structural-story-coverage-not-semantic-or-runtime-acceptance",
+  "sourceInputs": [
+    {
+      "path": "text/source.en.jsonl",
+      "kind": "game-text",
+      "sourceLocale": "en",
+      "occurrences": 10235,
+      "sha256": "06345d938d61582b97c96e7a076156afbfe40092d2e9208eb6b792dc316efe85"
+    },
+    {
+      "path": "text/extensions/ui-source.en.jsonl",
+      "kind": "serialized-logical-text",
+      "occurrences": 47,
+      "sha256": "e3ec511c28dc76d2169fd9d005088d5f68ea9cf9d2327ce149ee43b4479c39ce",
+      "sourceLocale": "en"
+    },
+    {
+      "path": "text/extensions/code-source.en.jsonl",
+      "kind": "code-visible-text",
+      "occurrences": 15,
+      "sha256": "b9413508fdb5fe7be593bc709b39a93af0fcf47898fe946cb4f5c1de1c05a152",
+      "sourceLocale": "en"
+    }
+  ],
+  "glossarySha256": "43624bb87654f84143e6e7db4516a96e11e200a6fb08895f1dd6a441aef01e15",
+  "draftSha256": "b22c616ab6ccfae8d561092fd2d0078866de03f8b771342db00cfa88125f2823",
+  "translatedOnlySha256": "d3da98e6d67035857c7de68361eea7d66bf07875f131963cdd8ac26e68d314bc",
+  "storyRange": [
+    1,
+    1620
+  ],
+  "nonemptyAuthored": 1138,
+  "exactEmptyPreserved": 482,
+  "missingNonemptyTargets": 0,
+  "reviewedContextualRepeatGroups": 1,
+  "allSourceBatchGlossaryAndOutputHashesVerified": true,
+  "ownReusePairsVerified": 30,
+  "ownReuseEvidenceSha256": "c778c61bf165b1952be6d947ed780e7cccd0c314f86f20a0b7b8a265fae663e3",
+  "protectedContracts": "Assembler passed exact source fields, placeholders, tags, duplicate IDs and source story-colon checks on authored rows.",
+  "fullSemanticAudit": "pending",
+  "runtimeFinalWording": "not tested"
+}
