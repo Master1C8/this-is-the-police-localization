@@ -1,5 +1,45 @@
 # This Is the Police localization
 
+## Current multilingual finalization — October 22, 2026
+
+Owner-authorized text finalization uses `scripts/finalize-localizations.py`.
+It applies the same universal semantic/correction/independent-diff procedure as
+Russian, using the exact shared English inventory and accepted locale glossaries.
+The compact source/consumer lessons are in
+`localization/review/multilingual-finalization-lessons.md`. Credits and all textures
+remain excluded. The Russian source-role closure is reused after exact inventory
+hash comparison; the historical draft description below is not current readiness.
+
+`prepare` freezes the runner and all later-loaded helpers; `run` starts its sole
+locked coordinator; `status` shows draft and semantic-read percentages separately.
+The actual frozen entry point is recorded in
+`localization/multilingual/finalization/manifest.json`. Continuing requests resume
+their exact own locale/phase session. A distinct session performs independent diff
+review. Neither the coordinator nor validators author translated wording.
+
+The global maximum is six CLI requests, shared with surviving draft workers.
+The finalization runner reserves slots for every unfinished locale that the existing
+draft coordinator can redispatch, even between requests. Surviving children prevent
+blind restart. New locale starts stop on an actual blocker or supervision alert.
+Read monitoring reuses the verified content-coverage detector; cost windows use
+committed semantic packet boundaries and separate workload cohorts. Unknown usage
+is not zero; cached input and reasoning remain subsets, never extra totals.
+
+All 10,297 occurrences retain structural/protected-value coverage. Semantic-read
+progress counts the actual reviewed 8,229 nonempty noncredit distinct keys; exact
+empties and excluded credits are preservation checks. Workers retain one full compact
+glossary, write immutable packet-bound coverage and gather findings before consolidated
+corrections. Corrected candidates and reproducible closures remain beside the review,
+without rewriting draft generations or accepted screenshot bundles. Independent
+findings hold further dispatch for adjudication and exact delta review. Editorial
+acceptance, final fonts, package, runtime, screenshots and delivery remain separate.
+
+Offline tests in `scripts/test-finalize-localizations.py` verify legacy slot
+reservations, six overlapping fake CLI children, no inherited-session bootstrap,
+receipt rejection with a matching positive control, workload classes and usage deltas.
+They replace inference at the runner boundary; real read behavior, language quality
+and actual token rates require the live receipts.
+
 The owner-authorized multilingual draft queue is in `localization/multilingual/`.
 It reuses the Russian process's exact shared English asset inventory and the 23
 accepted non-Russian glossary layers. The coordinator never authors translation.

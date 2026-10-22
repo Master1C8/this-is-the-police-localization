@@ -1,0 +1,652 @@
+#!/usr/bin/env python3
+"""Bounded multilingual editorial work, sharing six slots with the live draft queue.
+
+This tool never generates translated wording or credits machine checks as a read.
+It freezes itself before dispatch; workers only write their assigned review directory.
+"""
+import argparse
+import datetime
+import fcntl
+import hashlib
+import importlib.util
+import json
+import os
+from pathlib import Path
+import re
+import shutil
+import subprocess
+import sys
+import time
+
+ROOT = Path('/Users/antonkrutov/Desktop/This is police')
+RUN = ROOT / 'localization/multilingual'
+BASE = RUN / 'finalization'
+PYTHON = ROOT / '.venv-localization/bin/python'
+CODEX = '/Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex'
+VERSION = 'editorial-v1'
+TOOL = BASE / VERSION / 'finalize-localizations.py'
+MODEL = 'gpt-6.1-sol'
+
+
+def now():
+    return datetime.datetime.now(datetime.timezone.utc).isoformat()
+
+
+def read(path):
+    def unique(pairs):
+        result = {}
+        for key, value in pairs:
+            if key in result:
+                raise ValueError('Duplicate JSON key: ' + key)
+            result[key] = value
+        return result
+    return json.loads(Path(path).read_text(), object_pairs_hook=unique)
+
+
+def sha(path):
+    return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+
+
+def write(path, value):
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temporary = path.with_name(path.name + '.tmp-' + str(os.getpid()))
+    temporary.write_text(json.dumps(value, ensure_ascii=False, indent=2) + '\n')
+    temporary.replace(path)
+
+
+def module(name, path):
+    spec = importlib.util.spec_from_file_location(name, path)
+    result = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(result)
+    return result
+
+
+def frozen_module(name, filename):
+    return module(name, BASE / VERSION / filename)
+
+
+def verified_manifest():
+    manifest = read(BASE / 'manifest.json')
+    for path, fingerprint in manifest['files'].items():
+        if sha(path) != fingerprint:
+            raise ValueError('Frozen finalization dependency changed: ' + path)
+    return manifest
+
+
+def process_inventory():
+    result = subprocess.run(['ps', '-axo', 'pid=,ppid=,command='], capture_output=True, text=True, check=True)
+    return {int(parts[0]): (int(parts[1]), parts[2])
+            for line in result.stdout.splitlines() if len(parts := line.strip().split(None, 2)) == 3}
+
+
+def draft_reservations(state, processes):
+    """Reserve even between requests: a surviving coordinator can immediately redispatch."""
+    terminal = {'draft-finished-awaiting-editorial'}
+    coordinator = processes.get(state.get('pid'))
+    live = bool(coordinator and str(RUN) in coordinator[1] and 'localization-cli.py resume' in coordinator[1])
+    reservations = sum(task.get('status') not in terminal for task in state['tasks'].values()) if live else 0
+    active = []
+    for locale, task in state['tasks'].items():
+        proc = processes.get(task.get('workerPid'))
+        expected = str(Path(task['activeAttempt']) / 'result.txt') if task.get('activeAttempt') else None
+        if proc and expected and expected in proc[1] and 'codex exec ' in proc[1]:
+            active.append(locale)
+    return max(reservations, len(active)), active
+
+
+def usage(session):
+    if not session:
+        return {k: 0 for k in ('input_tokens', 'cached_input_tokens', 'output_tokens', 'reasoning_output_tokens')}
+    return frozen_module('final_monitor_usage', 'monitor-localization.py').latest_usage(session, {})
+
+
+def usage_delta(before, after):
+    keys = ('input_tokens', 'cached_input_tokens', 'output_tokens', 'reasoning_output_tokens')
+    if before is None or after is None or any(k not in before or k not in after or after[k] < before[k] for k in keys):
+        return None
+    out = {k: after[k] - before[k] for k in keys}
+    out['total_tokens'] = out['input_tokens'] + out['output_tokens']
+    return out
+
+
+def session_from_events(path):
+    ids = set()
+    if path.exists():
+        for line in path.read_text().splitlines():
+            try:
+                event = json.loads(line)
+            except ValueError:
+                continue
+            if event.get('type') == 'thread.started':
+                ids.add(event['thread_id'])
+    if len(ids) > 1:
+        raise ValueError('Several sessions in one attempt')
+    return next(iter(ids), None)
+
+
+def prepare():
+    if BASE.exists():
+        raise ValueError('Existing finalization must be inspected and resumed, never overwritten')
+    config = read(RUN / 'manifest.json')
+    gate_path = ROOT / 'localization/review/ru-source-gate-consolidation-02.json'
+    gate = read(gate_path)
+    for path, fingerprint in gate['sourceInventory'].items():
+        if sha(ROOT / path) != fingerprint:
+            raise ValueError('Shared source differs from closed Russian source gate')
+    for item in config['sourceInputs']:
+        if gate['sourceInventory']['localization/assets/' + item['path']] != item['sha256']:
+            raise ValueError('Draft inventory differs from source-role closure')
+    master = Path('/Users/antonkrutov/Desktop/SiteForMods/data/games/this-is-the-police')
+    if sha(master / 'glossary.json') != sha(RUN / 'glossary.en.json'):
+        raise ValueError('Canonical glossary changed; reconcile affected locales before reviewing')
+    canonical = read(master / 'glossary-translations.json')
+    for locale in config['locales']:
+        if read(RUN / 'locales' / locale / 'glossary.json')[locale] != canonical[locale]:
+            raise ValueError('Canonical target glossary differs: ' + locale)
+    BASE.mkdir()
+    frozen = BASE / VERSION
+    frozen.mkdir()
+    for name in ('finalize-localizations.py', 'monitor-localization.py', 'validate-localization-assets.py', 'localization_inventory.py'):
+        shutil.copy2(ROOT / 'scripts' / name, frozen / name)
+    paths = list(frozen.glob('*.py')) + [gate_path, ROOT / 'localization/review/mandatory-regressions.json',
+        ROOT / 'localization/scope.json', RUN / 'source.en.jsonl', RUN / 'preserve.json', RUN / 'technical-context.json',
+        RUN / 'special-scenes.json', master / 'glossary.json']
+    paths += [ROOT / 'localization/assets' / x['path'] for x in config['sourceInputs']]
+    paths += [Path('/Users/antonkrutov/.codex/instructions') / n for n in
+              ('sitefor-mods.md', 'game-localization-prompt.md', 'game-localization-audit-workflow.md')]
+    paths += [ROOT / 'localization/review/multilingual-finalization-lessons.md']
+    paths += [RUN / 'revisions/context-reuse-v22/glossaries' / (l + '.json') for l in config['locales']]
+    write(BASE / 'manifest.json', {'version': VERSION, 'createdAt': now(), 'model': MODEL,
+        'reasoning': 'medium', 'globalConcurrency': 6, 'locales': config['locales'],
+        'files': {str(p): sha(p) for p in paths}, 'sourceRoleGate': str(gate_path),
+        'sourceOccurrences': 10297, 'editorialDistinctKeys': 8229,
+        'scope': 'Text only; credits and all raster/vector artwork preserved. No site upload or deployment.',
+        'algorithm': 'Full semantic read, consolidated corrections, reproducible closure, independent diff/deltas; resources/package/runtime separate.',
+        'usageLimits': 'Measured per-session deltas; coordinator mixed/unknown; reporting tail and platform overhead unmeasured.'})
+    write(BASE / 'state.json', {'status': 'prepared', 'pid': None, 'tasks': {}, 'attempts': [], 'alerts': [],
+                              'updatedAt': now(), 'editorialAcceptance': 'not-run'})
+    print('Prepared immutable finalization runner; no inference dispatched.')
+
+
+def load_locale(locale):
+    manifest = verified_manifest()
+    if locale not in manifest['locales']:
+        raise ValueError('Unknown configured locale')
+    directory = BASE / 'locales' / locale
+    inputs = read(directory / 'inputs.json')
+    for path, fingerprint in inputs['files'].items():
+        if sha(path) != fingerprint:
+            raise ValueError('Locale review input changed: ' + path)
+    rows = [read_line for line in Path(inputs['candidate']).read_text().splitlines()
+            if (read_line := json.loads(line))]
+    return directory, inputs, rows
+
+
+def initialize_locale(locale):
+    directory = BASE / 'locales' / locale
+    if (directory / 'inputs.json').exists():
+        return
+    progress_path = RUN / 'locales' / locale / 'progress.json'
+    progress = read(progress_path)
+    if progress['translatedDistinctKeys'] != progress['totalTranslatableDistinctKeys'] or progress['untranslatedOccurrences']:
+        raise ValueError('Incomplete draft: ' + locale)
+    for path, fingerprint in progress['artifactHashes'].items():
+        if sha(path) != fingerprint:
+            raise ValueError('Draft artifact changed')
+    candidate = Path(progress['draftFile'])
+    rows = list(map(json.loads, candidate.read_text().splitlines()))
+    sources = list(map(json.loads, (RUN / 'source.en.jsonl').read_text().splitlines()))
+    validator = frozen_module('final_validator', 'validate-localization-assets.py')
+    validator.validate_candidate(sources, rows, read(RUN / 'preserve.json'))
+    directory.mkdir(parents=True, exist_ok=True)
+    shutil.copy2(progress_path, directory / 'draft-progress.snapshot.json')
+    paths = [candidate, directory / 'draft-progress.snapshot.json', RUN / 'locales' / locale / 'glossary.json',
+             RUN / 'locales' / locale / 'special-scene-decisions.json', RUN / 'locales' / locale / 'special-scene-gate.json']
+    inputs = {'locale': locale, 'candidate': str(candidate), 'candidateSha256': sha(candidate),
+        'files': {str(p): sha(p) for p in paths}, 'preflight': 'complete occurrence/field/protected-token equality passed',
+        'reviewable': '8229 nonempty noncredit distinct IDs; all 10297 occurrences structurally covered',
+        'editorial': 'not-run', 'independent': 'not-run', 'package': 'not-run', 'runtime': 'not-run'}
+    write(directory / 'inputs.json', inputs)
+
+
+def selected_rows(locale):
+    directory, inputs, rows = load_locale(locale)
+    preserve = read(RUN / 'preserve.json')
+    unique = {}
+    for row in rows:
+        if row['source'] and row['uid'] not in preserve:
+            unique.setdefault(row['id'], row)
+    assert len(unique) == 8229
+    return directory, inputs, list(unique.values())
+
+
+def packet(locale):
+    directory, inputs, rows = selected_rows(locale)
+    done = set()
+    for receipt in sorted((directory / 'coverage').glob('*.json')):
+        value = read(receipt)
+        if value['candidateSha256'] != inputs['candidateSha256']:
+            raise ValueError('Stale coverage receipt')
+        if done.intersection(value['reviewedIds']):
+            raise ValueError('Duplicate semantic credit')
+        done.update(value['reviewedIds'])
+    selected, chars, words = [], 0, 0
+    for row in rows:
+        if row['id'] in done:
+            continue
+        cost = len(row['source']) + len(row['target']) + len(row['id']) + 80
+        if selected and (chars + cost > 16000 or words + len(row['source'].split()) > 2200 or len(selected) >= 180):
+            break
+        selected.append({k: row[k] for k in ('uid', 'id', 'source', 'target')})
+        chars += cost
+        words += len(row['source'].split())
+    return {'locale': locale, 'candidateSha256': inputs['candidateSha256'], 'reviewed': len(done),
+            'total': len(rows), 'percent': round(100 * len(done) / len(rows), 2), 'rows': selected}
+
+
+def next_packet(locale):
+    state = read(BASE / 'state.json')
+    if state.get('alerts'):
+        print(json.dumps({'status': 'dispatch-held', 'reason': state['alerts'],
+            'nextAction': 'Checkpoint turn-result.json status=blocked with this concrete guard reason. Do not start another language or reread manuals.'}))
+        return
+    value = packet(locale)
+    directory = BASE / 'locales' / locale / 'packets'
+    fingerprint = hashlib.sha256(json.dumps(value, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
+    path = directory / (fingerprint + '.json')
+    if not path.exists():
+        write(path, value)
+    print(json.dumps({'packet': str(path), 'packetSha256': sha(path), **{k:v for k,v in value.items() if k != 'rows'}}))
+    for row in value['rows']:
+        print(json.dumps(row, ensure_ascii=False, separators=(',', ':')))
+
+
+def cohort(rows):
+    def category(key):
+        for prefix, name in (('INVEST', 'investigation'), ('SCENE', 'story'), ('NEWS', 'news'),
+                             ('VINYL', 'music'), ('QUEST', 'text-quest'), ('RGI', 'interrogation')):
+            if key.startswith(prefix):
+                return name
+        return 'ordinary'
+    groups = {category(row['id']) for row in rows}
+    return next(iter(groups)) if len(groups) == 1 else 'mixed'
+
+
+def record(locale, packet_file, review_file):
+    directory, inputs, rows = selected_rows(locale)
+    packet_file = packet_file.resolve()
+    packet_file.relative_to((directory / 'packets').resolve())
+    value, review = read(packet_file), read(review_file)
+    expected = packet(locale)
+    if value != expected:
+        raise ValueError('Packet is stale or out of order')
+    ids = [row['id'] for row in value['rows']]
+    if not ids or review.get('reviewedIds') != ids or review.get('packetSha256') != sha(packet_file):
+        raise ValueError('Receipt must bind every actually read complete packet row in order')
+    if review.get('status') != 'semantically-read' or not review.get('contextChecks'):
+        raise ValueError('Actual semantic read and context checks required, never validator-only credit')
+    for finding in review.get('findings', []):
+        if finding.get('id') not in ids or not all(isinstance(finding.get(k), str) and finding[k].strip() for k in ('before', 'after', 'reason')):
+            raise ValueError('Finding needs exact full before/after, ID and objective source reason')
+        original = next(row for row in value['rows'] if row['id'] == finding['id'])
+        if finding['before'] != original['target']:
+            raise ValueError('Finding before value differs from reviewed unit')
+    attempt = read(directory / 'active-attempt.json')
+    session = session_from_events(Path(attempt['events']))
+    if not session:
+        raise ValueError('Actual CLI session identity unavailable')
+    target = directory / 'coverage' / (f'{value["reviewed"]:05d}' + '.json')
+    if target.exists():
+        raise ValueError('Immutable coverage exists')
+    write(target, {**review, 'candidateSha256': inputs['candidateSha256'], 'reviewerSession': session,
+        'at': now(), 'sourceWords': sum(len(row['source'].split()) for row in value['rows']),
+        'cohort': cohort(value['rows']),
+        'sourceTargetPacket': str(packet_file), 'measuredUsageAtBoundary': usage(session),
+        'acceptance': 'Review author attestation; final semantic, independent, runtime gates remain separate'})
+    print(json.dumps({'reviewed': value['reviewed'] + len(ids), 'total': len(rows),
+                      'percent': round(100 * (value['reviewed'] + len(ids)) / len(rows), 2)}))
+
+
+def bootstrap(locale, phase):
+    directory = BASE / 'locales' / locale
+    return f'''This Is the Police / {locale}: {phase} finalization. Fresh CLI session with NO inherited chat.
+Model gpt-6.1-sol, medium. The owner authorized six TOTAL concurrent CLI workers and text finalization.
+Only {directory} is writable. All drafts, Russian, shared code, glossaries, SiteForMods and Git are read-only.
+Do not launch games, installers, subprocess agents/models, translations services, upload or deploy.
+Read unchanged mandatory instructions ONCE per continuing session, separately with adequate OUTER output budgets:
+/Users/antonkrutov/.codex/instructions/sitefor-mods.md;
+/Users/antonkrutov/.codex/instructions/game-localization-prompt.md;
+/Users/antonkrutov/.codex/instructions/game-localization-audit-workflow.md;
+/Users/antonkrutov/.codex/skills/vn-game-localize/SKILL.md and its required common/workflow/checkpoint/special-scene references.
+Load the full compact 80-entry source/target glossary ONCE:
+{RUN / 'revisions/context-reuse-v22/glossaries' / (locale + '.json')}.
+Retain rules/glossary through compaction. No full rereads or historical chat dumps.
+Read the compact shared game lessons ONCE: {ROOT / 'localization/review/multilingual-finalization-lessons.md'}.
+Read {directory / 'inputs.json'} once. Source-role closure matches the exact shared inventory;
+this is not permission to change source, scope, approved terminology or copy Russian target wording.
+Use actual original scene/consumer/image context selectively; all original artwork remains UNTRANSLATED.
+Use frozen helper {TOOL}. Do not edit it or its frozen dependencies.
+''' + continuation(locale, phase)
+
+
+def continuation(locale, phase):
+    directory = BASE / 'locales' / locale
+    common = f'''Continue this exact {locale}/{phase} assignment in its OWN session. Reuse retained instructions/glossary.
+Never reload unchanged manuals between packets. Do real source-to-target and native-language reading;
+machine validation is not semantic evidence. Continue many packets in one turn; do not stop after one packet.
+On genuine missing context/technical blockage, write {directory / 'turn-result.json'} with status=blocked,
+exact reason and nextAction. Do not start another language. On context-limit return status=continue,
+reason and reviewedCount; continuation must include actual new review coverage, not metadata-only work.
+'''
+    if phase == 'semantic':
+        return common + f'''Perform ONE COMPLETE semantic read of all8229 nonempty noncredit distinct IDs.
+The helper accounts for10297 occurrence coverage separately; exact empty/credit rows are deterministic exemptions.
+Run: {PYTHON} '{TOOL}' next --locale {locale}
+It shows ONE complete bounded source/target packet and its immutable path/hash. Do not dump the corpus again.
+Read every row with actual scene, agency, character and runtime context. Expand bounded context when necessary.
+For investigations consult the exact original image map; never guess a vehicle/frame from its filename.
+Collect exhaustive objective errors across the whole read before applying any wording changes.
+Write a new receipt JSON under your directory, with status='semantically-read', packetSha256,
+reviewedIds in exact packet order, contextChecks describing real checks, findings=[{{id,before,after,reason}}].
+Do not add stylistic rewrites, invent gender, repair intentional bad answers or early-reveal identities.
+after is the COMPLETE proposed target unit, preserving unchanged sentences and protected syntax.
+Then: {PYTHON} '{TOOL}' record --locale {locale} --packet <packet.json> --review <receipt.json>
+Repeat next/read/record until8229/8229. No script may fabricate your findings or semantic reads.
+After the FULL read, adjudicate and preflight all findings together; author corrections only in your directory,
+keeping the original draft immutable. Create candidate.final.jsonl with ALL10297 source-identical records,
+only approved target values changed; preserve credits, exact empties, placeholders, tags, story separators,
+square-bracket employee serialization, seven-cell LCD strings and complete replacement units.
+Create immutable cycle-01/: changed-ids.txt and closure-ids.txt (occurrence UIDs, canonical order, UTF-8 LF),
+review-rows.jsonl (corrected full rows, including previousTarget), closure-spec.json (reproducible selectors,
+context/repetitions/concepts/referents/runtime/regressions components, exact input hashes and code).
+Build the dependency closure using real consumer topology, all affected repetitions and bounded concept uses;
+reconcile against inventory. Do not mechanically use all corpus or every line naming a character.
+Keep context/runtime fragments separately hashed, never invent text IDs. Check ALL15 mandatory regressions.
+Use {BASE / VERSION / 'validate-localization-assets.py'} validate_candidate() for the full corrected corpus.
+Prepare independent-input.json with candidate=<absolutepath>, changedIds=<path>, closureIds=<path>,
+reviewRows=<path>, closureSpec=<path>, files={{absolutePath:sha256 for every input/output/selector/context}},
+status='ready-for-independent-diff', regressionReport=<path>, fullSemanticCoverage=8229.
+This is a proposal for a distinct reviewer, NOT editorial acceptance. Source/glossary cannot change incidentally.
+Then turn-result.json status='semantic-ready'. Package/runtime remain pending; do not mark them ready.
+'''
+    return common + f'''You are a DISTINCT independent dependency-aware diff reviewer, not the semantic author.
+Read independent-input.json and verify its hashes and complete reproducible closure against real source topology.
+Do not perform another whole-corpus read: read the COMPLETE first corrected closure and all mandatory regressions.
+All source/target fields must be actually read in bounded packets with sufficient context, not counted by iteration.
+Check every correction and actual assembled joins/branches, unknown-gender strategies and all game lessons.
+Write independent-review.json with status='clean' or 'findings', candidateSha256, closureIdsSha256,
+reviewedUids (every actually read closure UID in canonical order), regressionChecks (all15 rule IDs with results),
+findings=[{{id,before,after,reason}}], contextEvidence, and honest runtime='not-run'.
+Do not apply edits or overwrite earlier cycles. If a selector is incomplete, return an objective finding and
+the missing exact dependency; do not claim clean. Coordinator will arrange correction and exact delta review.
+Finally turn-result.json status='independent-ready'. Clean static review does not prove packaging/runtime readiness.
+'''
+
+
+def validate_independent_input(locale):
+    directory, inputs, rows = load_locale(locale)
+    if packet(locale)['reviewed'] != 8229:
+        raise ValueError('Full semantic coverage incomplete')
+    value = read(directory / 'independent-input.json')
+    if value.get('status') != 'ready-for-independent-diff' or value.get('fullSemanticCoverage') != 8229:
+        raise ValueError('Independent handoff not ready')
+    for field in ('candidate', 'changedIds', 'closureIds', 'reviewRows', 'closureSpec', 'regressionReport'):
+        path = Path(value[field]).resolve()
+        path.relative_to(directory)
+        if str(path) not in value['files']:
+            raise ValueError('Handoff artifact not hash bound: ' + field)
+    for path, fingerprint in value['files'].items():
+        if sha(path) != fingerprint:
+            raise ValueError('Independent handoff hash mismatch')
+    candidate = list(map(json.loads, Path(value['candidate']).read_text().splitlines()))
+    sources = list(map(json.loads, (RUN / 'source.en.jsonl').read_text().splitlines()))
+    frozen_module('final_input_validator', 'validate-localization-assets.py').validate_candidate(sources, candidate, read(RUN / 'preserve.json'))
+    changed = [a['uid'] for a, b in zip(rows, candidate) if a['target'] != b['target']]
+    closure = Path(value['closureIds']).read_text().splitlines()
+    if Path(value['changedIds']).read_text().splitlines() != changed or not set(changed) <= set(closure):
+        raise ValueError('Changed list/closure differs from actual candidate delta')
+    if closure != [row['uid'] for row in candidate if row['uid'] in set(closure)]:
+        raise ValueError('Closure unknown/duplicate/out of canonical order')
+    review_rows = list(map(json.loads, Path(value['reviewRows']).read_text().splitlines()))
+    if [r['uid'] for r in review_rows] != closure:
+        raise ValueError('Review rows do not cover closure')
+    by_uid = {r['uid']: r for r in candidate}
+    for row in review_rows:
+        if any(row.get(k) != v for k, v in by_uid[row['uid']].items()):
+            raise ValueError('Independent review row changed source/target')
+    return value
+
+
+def audit_events(attempt, task):
+    monitor = frozen_module('final_read_monitor', 'monitor-localization.py')
+    path = attempt / 'events.jsonl'
+    if not path.exists():
+        return []
+    seen, violations = set(), []
+    launch = read(attempt / 'launch.json')
+    for line in path.read_text().splitlines():
+        try:
+            event = json.loads(line)
+        except ValueError:
+            continue
+        item = event.get('item', {})
+        if event.get('type') != 'item.completed' or item.get('type') != 'command_execution':
+            continue
+        command, output = item.get('command', ''), item.get('aggregated_output', '')
+        names = monitor.DOCS.findall(command) + monitor.GLOSSARIES.findall(command)
+        references = monitor.reference_paths(RUN, RUN / 'locales' / task['locale'], names)
+        violations.extend(monitor.rereads(command, 'resume' if launch['sessionId'] else 'fresh', seen,
+            len(output), output, references, RUN / 'special-scenes.json'))
+    if not launch['sessionId']:
+        session = session_from_events(path)
+        if session and violations:
+            violations, _ = monitor.classify_recoveries(violations, 'fresh',
+                monitor.truncated_startup_documents(session), set())
+    return sorted(set(violations))
+
+
+def audit_efficiency(locale, task):
+    """Compare committed semantic packets only; live unfinished work is never a denominator."""
+    monitor = frozen_module('final_cost_monitor', 'monitor-localization.py')
+    item = task.setdefault('efficiency', {'previous': None, 'reference': None, 'consecutiveHighWindows': 0,
+        'windows': [], 'referencesByCohort': {}, 'cohortTransitions': []})
+    words, batches = 0, 0
+    for path in sorted((BASE / 'locales' / locale / 'coverage').glob('*.json')):
+        row = read(path)
+        words += row['sourceWords']
+        batches += 1
+        if batches <= task.get('efficiencyReceipts', 0):
+            continue
+        sample = row.get('measuredUsageAtBoundary')
+        if sample:
+            point = {'at': row['at'], 'sessionId': row['reviewerSession'], 'words': words, 'batches': batches,
+                     'usage': sample, 'cohort': 'semantic-' + str(row.get('cohort', 'mixed'))}
+            alert = monitor.consume_boundary(item, point)
+            if alert:
+                return alert
+        task['efficiencyReceipts'] = batches
+    return None
+
+
+def launch(locale, task, state):
+    directory = BASE / 'locales' / locale
+    phase = task['phase']
+    attempts = directory / 'attempts' / phase
+    attempt = attempts / f'{len(list(attempts.glob("[0-9]*"))) + 1:04d}'
+    attempt.mkdir(parents=True)
+    session = task.get('sessions', {}).get(phase)
+    command = [CODEX, 'exec', '--cd', str(ROOT), '--approve-for-me', '--skip-git-repo-check',
+               '-c', 'model_reasoning_effort="medium"', '-c', 'model_auto_compact_token_limit=60000']
+    if session:
+        command += ['resume', session]
+    command += ['--model', MODEL, '--json', '-o', str(attempt / 'result.txt'), '-']
+    prompt = continuation(locale, phase) if session else bootstrap(locale, phase)
+    (attempt / 'prompt.txt').write_text(prompt)
+    write(attempt / 'launch.json', {'command': command, 'sessionId': session, 'usageBefore': usage(session),
+          'reviewedBefore': packet(locale)['reviewed'], 'at': now(), 'model': MODEL, 'reasoning': 'medium'})
+    write(directory / 'active-attempt.json', {'events': str(attempt / 'events.jsonl'), 'phase': phase})
+    with (attempt / 'events.jsonl').open('xb') as out, (attempt / 'stderr.log').open('xb') as err:
+        child = subprocess.Popen(command, stdin=subprocess.PIPE, stdout=out, stderr=err, cwd=ROOT, start_new_session=True)
+        task.update(status='running', workerPid=child.pid, activeAttempt=str(attempt), startedAt=now())
+        state['tasks'][locale] = task
+        write(BASE / 'state.json', state)
+        child.stdin.write(prompt.encode())
+        child.stdin.close()
+    return child
+
+
+def finish(locale, task, child, state):
+    directory = BASE / 'locales' / locale
+    attempt = Path(task['activeAttempt'])
+    launch_info = read(attempt / 'launch.json')
+    session = session_from_events(attempt / 'events.jsonl')
+    record = {'locale': locale, 'phase': task['phase'], 'sessionId': session, 'attempt': str(attempt),
+        'finishedAt': now(), 'exitCode': child.returncode, 'model': MODEL, 'reasoning': 'medium',
+        'usage': usage_delta(launch_info['usageBefore'], usage(session)) if session else None,
+        'outcome': 'CLI exited; checkpoint validation pending'}
+    state['attempts'].append(record)
+    task['workerPid'] = None
+    if child.returncode or not session or (launch_info['sessionId'] and session != launch_info['sessionId']):
+        raise ValueError('Failed/unknown CLI result or wrong session; no automatic replacement')
+    task.setdefault('sessions', {})[task['phase']] = session
+    result = read(directory / 'turn-result.json')
+    if result['status'] == 'blocked':
+        raise ValueError('Worker blocker: ' + result.get('reason', 'unspecified'))
+    if result['status'] == 'continue':
+        if task['phase'] != 'semantic' or packet(locale)['reviewed'] <= launch_info['reviewedBefore'] or not result.get('reason'):
+            raise ValueError('No verified progress; do not blindly redispatch')
+        task['status'] = 'queued'
+    elif task['phase'] == 'semantic' and result['status'] == 'semantic-ready':
+        validate_independent_input(locale)
+        task.update(phase='independent', status='queued')
+    elif task['phase'] == 'independent' and result['status'] == 'independent-ready':
+        value = validate_independent_input(locale)
+        review = read(directory / 'independent-review.json')
+        if session == task['sessions']['semantic']:
+            raise ValueError('Independent reviewer is the semantic author')
+        closure = Path(value['closureIds']).read_text().splitlines()
+        if review.get('reviewedUids') != closure or review.get('candidateSha256') != sha(value['candidate']) or review.get('closureIdsSha256') != sha(value['closureIds']):
+            raise ValueError('Independent read does not match candidate and complete closure')
+        rules = {r['id'] for r in read(ROOT / 'localization/review/mandatory-regressions.json')['rules']}
+        if set(review.get('regressionChecks', {})) != rules:
+            raise ValueError('Independent mandatory regression coverage incomplete')
+        if review.get('status') != 'clean' or review.get('findings'):
+            raise ValueError('Independent findings require a consolidated correction/exact delta; preserve this cycle')
+        task.update(status='editorial-reviewed-package-runtime-pending', finishedAt=now(),
+                    finalCandidate=value['candidate'], editorialReview=str(directory / 'independent-review.json'))
+    else:
+        raise ValueError('Unexpected worker checkpoint')
+    record['outcome'] = task['status']
+
+
+def supervise():
+    verified_manifest()
+    with (BASE / 'coordinator.lock').open('a+') as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        state = read(BASE / 'state.json')
+        processes = process_inventory()
+        if any(str(BASE / 'locales') in command and 'codex exec ' in command for _, command in processes.values()):
+            raise ValueError('A surviving finalization request exists; reconcile its exact identity before restarting')
+        if state.get('pid') in processes or any(t.get('workerPid') in processes for t in state['tasks'].values()):
+            raise ValueError('Surviving finalization coordinator/children must be reconciled before resume')
+        if any(t.get('status') == 'running' for t in state['tasks'].values()):
+            raise ValueError('Unreconciled prior attempts; no automatic repeat')
+        state.update(status='running', pid=os.getpid())
+        children, event_checks = {}, {}
+        while True:
+            verified_manifest()
+            draft = read(RUN / 'execution.json')
+            processes = process_inventory()
+            reservations, active_drafts = draft_reservations(draft, processes)
+            for locale, child in list(children.items()):
+                task = state['tasks'][locale]
+                attempt = Path(task['activeAttempt'])
+                session = session_from_events(attempt / 'events.jsonl')
+                if session:
+                    task.setdefault('sessions', {})[task['phase']] = session
+                if time.monotonic() - event_checks.get(locale, 0) > 30:
+                    violations = audit_events(attempt, task)
+                    event_checks[locale] = time.monotonic()
+                    if violations:
+                        for reason in violations:
+                            alert = {'locale': locale, 'reason': reason}
+                            if alert not in state['alerts']:
+                                state['alerts'].append(alert)
+                    cost_alert = audit_efficiency(locale, task)
+                    if cost_alert:
+                        state['alerts'].append(dict(locale=locale, **cost_alert))
+                if child.poll() is not None:
+                    try:
+                        finish(locale, task, child, state)
+                    except Exception as error:
+                        task.update(status='needs-attention', error=str(error), workerPid=None)
+                        state['alerts'].append({'locale': locale, 'reason': str(error)})
+                    del children[locale]
+            draft_blocked = any(t.get('status') == 'needs-attention' or t.get('repairPending') for t in draft['tasks'].values())
+            blocked = bool(state['alerts']) or draft_blocked
+            capacity = max(0, 6 - reservations - len(children))
+            if not blocked:
+                for locale in verified_manifest()['locales']:
+                    if capacity <= 0:
+                        break
+                    task = state['tasks'].get(locale)
+                    if task and task['status'] != 'queued':
+                        continue
+                    if not task:
+                        if draft['tasks'][locale]['status'] != 'draft-finished-awaiting-editorial':
+                            continue
+                        initialize_locale(locale)
+                        task = {'locale': locale, 'phase': 'semantic', 'status': 'queued', 'sessions': {}}
+                    children[locale] = launch(locale, task, state)
+                    capacity -= 1
+            for locale, task in state['tasks'].items():
+                task.update(semanticPercent=packet(locale)['percent'])
+            state.update(updatedAt=now(), activeDraftWorkers=active_drafts, draftReservations=reservations,
+                         activeEditorialWorkers=list(children), globalActive=len(active_drafts)+len(children),
+                         dispatchHeld=blocked, status='guard-held' if blocked else 'running')
+            write(BASE / 'state.json', state)
+            pending = any(l not in state['tasks'] or state['tasks'][l]['status'] == 'queued' for l in verified_manifest()['locales'])
+            if not children and (blocked or not pending):
+                state.update(pid=None, status='needs-attention' if blocked else 'editorial-queue-finished-package-runtime-pending')
+                write(BASE / 'state.json', state)
+                return
+            time.sleep(5)
+
+
+def status():
+    state = read(BASE / 'state.json')
+    print('locale | draft % | semantic read % | phase | status')
+    for locale in verified_manifest()['locales']:
+        draft = read(RUN / 'locales' / locale / 'progress.json')
+        task = state['tasks'].get(locale, {})
+        print(f'{locale:7} | {draft["translationPercent"]:6.2f} | {task.get("semanticPercent", 0):6.2f} | {task.get("phase", "queued")} | {task.get("status", "waiting")}')
+    print(json.dumps({k: v for k,v in state.items() if k not in ('tasks','attempts')}, ensure_ascii=False))
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    sub = parser.add_subparsers(dest='command', required=True)
+    for name in ('prepare', 'run', 'status'):
+        sub.add_parser(name)
+    for name in ('next', 'record'):
+        p = sub.add_parser(name)
+        p.add_argument('--locale', required=True)
+        if name == 'record':
+            p.add_argument('--packet', type=Path, required=True)
+            p.add_argument('--review', type=Path, required=True)
+    args = parser.parse_args()
+    if args.command == 'prepare':
+        prepare()
+    elif args.command == 'run':
+        supervise()
+    elif args.command == 'status':
+        status()
+    elif args.command == 'next':
+        next_packet(args.locale)
+    elif args.command == 'record':
+        record(args.locale, args.packet, args.review)
+
+
+if __name__ == '__main__':
+    main()

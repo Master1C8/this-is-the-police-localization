@@ -1534,5 +1534,18 @@
     "configuredAuthorEmail": "antonkrutov89@gmail.com",
     "identityBasis": "Owner supplied canonical GitHub profile and explicit email reply.",
     "scope": "Local Russian delivery only; no remote or publication."
+  },
+  "multilingualFinalization": {
+    "status": "prepared-not-dispatched",
+    "manifest": "localization/multilingual/finalization/manifest.json",
+    "manifestSha256": "ff2fd0ee8c1899de8ca209c9068e6c938918fc133bf9d8e6bfe6c72c87b3ce58",
+    "command": ".venv-localization/bin/python localization/multilingual/finalization/editorial-v1/finalize-localizations.py run",
+    "globalConcurrency": 6,
+    "scope": "All 23 additional text locales; credits/raster/vector artwork excluded",
+    "editorial": "Full semantic audit then consolidated corrections and independent dependency-aware diff/deltas",
+    "sourceRoleGate": "localization/review/ru-source-gate-consolidation-02.json",
+    "lessons": "localization/review/multilingual-finalization-lessons.md",
+    "coordinatorUsage": "Mixed/unmeasured; reporting tail/platform overhead unmeasured",
+    "publication": "not-authorized"
   }
 }
