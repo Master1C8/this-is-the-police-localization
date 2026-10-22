@@ -1,0 +1,426 @@
+{
+  "protocol": "this-is-the-police-seven-screens-v1",
+  "startedAt": "2026-10-22T14:52:34.444021+00:00",
+  "runtimeLocale": "HindiVNRevival",
+  "runtimeValue": 1017,
+  "publishingLocale": "hi",
+  "mappingSource": "/Users/antonkrutov/Desktop/This is police/localization/probes/seven-screen-controller-20261022T145229020134/runtime-locales.json",
+  "mappingSha256": "197e5418af91678d556c1ccddf46a2ed5f01eef4ca74077c3c4eb3caa1cf9bb4",
+  "controllerSnapshot": "/Users/antonkrutov/Desktop/This is police/localization/probes/seven-screen-controller-20261022T145229020134",
+  "candidateSha256": "8bf5aba06ea01697d68e6f4b4c3b0837e80c5b4bd76058f3c5faadf4c93d13c4",
+  "preparedRun": "/Users/antonkrutov/Desktop/This is police/localization/candidates/seven-screen-hi-20261022T145229020134",
+  "sourceRecipeSha256": "81eda85519ca3967de9864856e3de72d6457f92e6b3552880e7eeebb99bff897",
+  "captureMethod": "Native Unity framebuffer via nonce-bound project-owned bridge; deterministic game-thread state/locale checks, no OS input, crop, annotation or resize.",
+  "adapterReason": "Existing project-owned Unity bridge exposes exact source/state IDs and native capture; more deterministic than image-coordinate input for this game.",
+  "automatedResult": "pass",
+  "visualReview": {
+    "status": "pass",
+    "reviewedAt": "2026-10-22T14:55:14.767405+00:00",
+    "findings": [
+      "All seven native full-resolution frames inspected. Hindi conjuncts, reordered vowel signs and dotted characters visible. Complete opening and necklace clue visible, catalog and controls fit, Gregorian story date retained. No unprepared spans or silent substitutions; original artwork retained. Visual acceptance only."
+    ]
+  },
+  "screens": [
+    {
+      "order": 1,
+      "slug": "opening-good-manners",
+      "file": "hi-01-opening-good-manners.png",
+      "sha256": "c904ef95883ae81a1808219b9d0b58780639b1e993363b1fc5661f7bcad0f43e",
+      "width": 1440,
+      "height": 900,
+      "pixelCheck": {
+        "rgbExtrema": [
+          [
+            0,
+            247
+          ],
+          [
+            0,
+            244
+          ],
+          [
+            0,
+            231
+          ]
+        ],
+        "size": [
+          1440,
+          900
+        ]
+      },
+      "state": {
+        "protocol": "seven-screens-v1",
+        "locale": "HindiVNRevival",
+        "runtimeValue": "1017",
+        "publishingLocale": "hi",
+        "stage": "opening",
+        "ready": "True",
+        "scene": "Startup",
+        "width": "1440",
+        "height": "900",
+        "timeScale": "0",
+        "day": "-1",
+        "employeeCards": "0",
+        "resourceCards": "0",
+        "storyPlaying": "False",
+        "introSeekReady": "True",
+        "introVideoTime": "81.35037",
+        "introSubtitle": "SCENE1677"
+      },
+      "seconds": 3.408,
+      "sourceIds": [
+        "SCENE1677_TEXT"
+      ],
+      "automatedResult": "pass",
+      "visualReview": "pass"
+    },
+    {
+      "order": 2,
+      "slug": "main-menu",
+      "file": "hi-02-main-menu.png",
+      "sha256": "12fdbcd384f6a595a122fe42fbad539ee00f9c1aae95eed369ebdce84a635e54",
+      "width": 1440,
+      "height": 900,
+      "pixelCheck": {
+        "rgbExtrema": [
+          [
+            0,
+            255
+          ],
+          [
+            0,
+            255
+          ],
+          [
+            0,
+            255
+          ]
+        ],
+        "size": [
+          1440,
+          900
+        ]
+      },
+      "state": {
+        "protocol": "seven-screens-v1",
+        "locale": "HindiVNRevival",
+        "runtimeValue": "1017",
+        "publishingLocale": "hi",
+        "stage": "menu",
+        "ready": "True",
+        "scene": "MainMenu",
+        "width": "1440",
+        "height": "900",
+        "timeScale": "0",
+        "day": "-1",
+        "employeeCards": "0",
+        "resourceCards": "0",
+        "storyPlaying": "False",
+        "introSeekReady": "False"
+      },
+      "seconds": 3.578,
+      "sourceIds": [
+        "NewGame",
+        "Continue",
+        "Options",
+        "Exit"
+      ],
+      "automatedResult": "pass",
+      "visualReview": "pass"
+    },
+    {
+      "order": 3,
+      "slug": "three-newspapers",
+      "file": "hi-03-three-newspapers.png",
+      "sha256": "f41b16feb2aab46f1863a0f74018fde37572b2934184caf068ba934a755adcaf",
+      "width": 1440,
+      "height": 900,
+      "pixelCheck": {
+        "rgbExtrema": [
+          [
+            0,
+            242
+          ],
+          [
+            0,
+            242
+          ],
+          [
+            0,
+            241
+          ]
+        ],
+        "size": [
+          1440,
+          900
+        ]
+      },
+      "state": {
+        "protocol": "seven-screens-v1",
+        "locale": "HindiVNRevival",
+        "runtimeValue": "1017",
+        "publishingLocale": "hi",
+        "stage": "newspapers",
+        "ready": "True",
+        "scene": "DayStart",
+        "width": "1440",
+        "height": "900",
+        "timeScale": "0",
+        "day": "16",
+        "employeeCards": "0",
+        "resourceCards": "0",
+        "storyPlaying": "False",
+        "introSeekReady": "False"
+      },
+      "seconds": 7.567,
+      "sourceIds": [],
+      "automatedResult": "pass",
+      "visualReview": "pass"
+    },
+    {
+      "order": 4,
+      "slug": "shift-roster",
+      "file": "hi-04-shift-roster.png",
+      "sha256": "915c5be0ed19feedf7efe6dd92103a594e525120d97f6027eaabf5d8c5565f43",
+      "width": 1440,
+      "height": 900,
+      "pixelCheck": {
+        "rgbExtrema": [
+          [
+            0,
+            255
+          ],
+          [
+            0,
+            255
+          ],
+          [
+            1,
+            255
+          ]
+        ],
+        "size": [
+          1440,
+          900
+        ]
+      },
+      "state": {
+        "protocol": "seven-screens-v1",
+        "locale": "HindiVNRevival",
+        "runtimeValue": "1017",
+        "publishingLocale": "hi",
+        "stage": "shift",
+        "ready": "True",
+        "scene": "ShiftStart",
+        "width": "1440",
+        "height": "900",
+        "timeScale": "0",
+        "day": "16",
+        "employeeCards": "9",
+        "resourceCards": "0",
+        "storyPlaying": "False",
+        "introSeekReady": "False"
+      },
+      "seconds": 4.674,
+      "sourceIds": [],
+      "automatedResult": "pass",
+      "visualReview": "pass"
+    },
+    {
+      "order": 5,
+      "slug": "expanded-music-catalog",
+      "file": "hi-05-expanded-music-catalog.png",
+      "sha256": "aa7497f234c2f5d7a7fb5a0f576723f6e208e0f503be1a6af4ec78ded8dd4120",
+      "width": 1440,
+      "height": 900,
+      "pixelCheck": {
+        "rgbExtrema": [
+          [
+            0,
+            222
+          ],
+          [
+            0,
+            222
+          ],
+          [
+            0,
+            222
+          ]
+        ],
+        "size": [
+          1440,
+          900
+        ]
+      },
+      "state": {
+        "protocol": "seven-screens-v1",
+        "locale": "HindiVNRevival",
+        "runtimeValue": "1017",
+        "publishingLocale": "hi",
+        "stage": "catalog",
+        "ready": "True",
+        "scene": "MusicRoom",
+        "width": "1440",
+        "height": "900",
+        "timeScale": "0",
+        "day": "16",
+        "employeeCards": "0",
+        "resourceCards": "0",
+        "storyPlaying": "False",
+        "introSeekReady": "False",
+        "catalogPage": "1 turning=False"
+      },
+      "seconds": 7.114,
+      "sourceIds": [
+        "WhatsNew",
+        "WhatsNewSubtitle"
+      ],
+      "automatedResult": "pass",
+      "visualReview": "pass"
+    },
+    {
+      "order": 6,
+      "slug": "city-and-officers",
+      "file": "hi-06-city-and-officers.png",
+      "sha256": "86ad07649250ef25c61427de41041076d5649f2807f29ea9bf9c29286a5f4eee",
+      "width": 1440,
+      "height": 900,
+      "pixelCheck": {
+        "rgbExtrema": [
+          [
+            0,
+            234
+          ],
+          [
+            0,
+            234
+          ],
+          [
+            0,
+            234
+          ]
+        ],
+        "size": [
+          1440,
+          900
+        ]
+      },
+      "state": {
+        "protocol": "seven-screens-v1",
+        "locale": "HindiVNRevival",
+        "runtimeValue": "1017",
+        "publishingLocale": "hi",
+        "stage": "map",
+        "ready": "True",
+        "scene": "Map",
+        "width": "1440",
+        "height": "900",
+        "timeScale": "0",
+        "day": "16",
+        "employeeCards": "6",
+        "resourceCards": "7",
+        "storyPlaying": "False",
+        "introSeekReady": "False"
+      },
+      "seconds": 6.792,
+      "sourceIds": [],
+      "automatedResult": "pass",
+      "visualReview": "pass"
+    },
+    {
+      "order": 7,
+      "slug": "necklace-investigation",
+      "file": "hi-07-necklace-investigation.png",
+      "sha256": "d49ddfaeb740ba24d3dfdf331aff1a43c1ca5f3782d07770cad66a295e117737",
+      "width": 1440,
+      "height": 900,
+      "pixelCheck": {
+        "rgbExtrema": [
+          [
+            0,
+            254
+          ],
+          [
+            0,
+            254
+          ],
+          [
+            0,
+            254
+          ]
+        ],
+        "size": [
+          1440,
+          900
+        ]
+      },
+      "state": {
+        "protocol": "seven-screens-v1",
+        "locale": "HindiVNRevival",
+        "runtimeValue": "1017",
+        "publishingLocale": "hi",
+        "stage": "necklace",
+        "ready": "True",
+        "scene": "Map",
+        "width": "1440",
+        "height": "900",
+        "timeScale": "0",
+        "day": "16",
+        "employeeCards": "6",
+        "resourceCards": "7",
+        "storyPlaying": "False",
+        "introSeekReady": "False"
+      },
+      "seconds": 4.657,
+      "sourceIds": [
+        "INVEST0006_TITLE",
+        "INVEST0006_WITNESS2",
+        "INVEST0006_CLUE2"
+      ],
+      "automatedResult": "pass",
+      "visualReview": "pass"
+    }
+  ],
+  "offlineStorefront": {
+    "movedFiles": [
+      {
+        "appRelativePath": "Contents/Frameworks/MonoEmbedRuntime/osx/libGalaxyCSharpGlue.dylib",
+        "heldPath": "/Users/antonkrutov/Desktop/This is police/localization/candidates/seven-screen-hi-20261022T145229020134/offline-storefront/0-libGalaxyCSharpGlue.dylib",
+        "sha256": "180f7523686d64be11392fbb136c7cebf07b849e1b9872e198deda9b9550baa7"
+      },
+      {
+        "appRelativePath": "Contents/Plugins/Galaxy.bundle/Contents/MacOS/libGalaxyCSharpGlue.dylib",
+        "heldPath": "/Users/antonkrutov/Desktop/This is police/localization/candidates/seven-screen-hi-20261022T145229020134/offline-storefront/1-libGalaxyCSharpGlue.dylib",
+        "sha256": "180f7523686d64be11392fbb136c7cebf07b849e1b9872e198deda9b9550baa7"
+      }
+    ],
+    "scope": "Stopped disposable QA clone only; original missing-SDK catch/fallback. No account, network, achievement or storefront integration tested. Restore after exact process shutdown.",
+    "originalInstallationChanged": false
+  },
+  "processActivity": {
+    "pid": "49313",
+    "activityActive": "True",
+    "policy": "user-initiated-allowing-idle-system-sleep"
+  },
+  "bootstrap": {
+    "locale": "HindiVNRevival",
+    "runtimeValue": "1017",
+    "culture": "hi-IN",
+    "scene": "Startup",
+    "source": "Fresh game-thread marker; independent of buffered Unity log",
+    "logLocaleAlreadyFlushed": true
+  },
+  "startupLocaleLoadSeconds": 4.858,
+  "result": "pass",
+  "cleanupPassed": true,
+  "cleanup": {
+    "allExactPathProcessesStopped": true,
+    "allOwnerProfilesExact": true,
+    "campaignSaveCreated": false
+  },
+  "temporaryHookRemoval": "Removed from stopped disposable app; release payload and owner installation unchanged.",
+  "offlineStorefrontRestored": true,
+  "finishedAt": "2026-10-22T14:54:05.831759+00:00",
+  "elapsedSeconds": 91.388
+}

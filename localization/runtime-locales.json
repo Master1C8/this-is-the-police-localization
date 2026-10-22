@@ -122,7 +122,7 @@
       "preserveBuiltInRussian": true,
       "preserveAllOriginalSlots": true,
       "candidatePath": "localization/multilingual/locales/ar/generations/72ab927fe4d4d45bc8719668375d9e0dc1652e41c1c043d181309ff6c1a1931a/text.ar.draft.jsonl",
-      "qaSourceRun": "localization/candidates/locale-qa-ar-20261022-05",
+      "qaSourceRun": "localization/candidates/locale-qa-ar-20261023-01",
       "qaOnly": true,
       "fontCoverage": "unverified",
       "editorial": "draft",
@@ -236,7 +236,7 @@
       "qaOnly": true,
       "runtimePreparation": "static-readback-passed-runtime-pending",
       "candidatePath": "localization/multilingual/locales/fa/generations/07eb16b4a5513fd81fdda16dd44b1e37d7863f74acd83baa33e7dfb3834cc1ee/text.fa.draft.jsonl",
-      "qaSourceRun": "localization/candidates/locale-qa-fa-20261022-03",
+      "qaSourceRun": "localization/candidates/locale-qa-fa-20261023-01",
       "fontCoverage": "unverified",
       "editorial": "draft"
     },
@@ -278,7 +278,11 @@
       "preserveBuiltInRussian": true,
       "preserveAllOriginalSlots": true,
       "qaOnly": true,
-      "runtimePreparation": "not-prepared"
+      "runtimePreparation": "static-readback-passed-runtime-pending",
+      "candidatePath": "localization/multilingual/locales/el/generations/756dfc306ea57d3d66328558f76b52f6189659f311503bfb3ddfcea565b487ad/text.el.draft.jsonl",
+      "qaSourceRun": "localization/candidates/locale-qa-el-20261023-01",
+      "fontCoverage": "unverified",
+      "editorial": "draft"
     },
     "bg": {
       "runtimeLocale": "BulgarianVNRevival",
@@ -288,17 +292,27 @@
       "preserveBuiltInRussian": true,
       "preserveAllOriginalSlots": true,
       "qaOnly": true,
-      "runtimePreparation": "not-prepared"
+      "runtimePreparation": "static-readback-passed-runtime-pending",
+      "candidatePath": "localization/multilingual/locales/bg/generations/5f9517f87a5b586fa765949e0b962827e5f4cd4b1a19b9755b3f4da6d19bbdb4/text.bg.draft.jsonl",
+      "qaSourceRun": "localization/candidates/locale-qa-bg-20261023-01",
+      "fontCoverage": "unverified",
+      "editorial": "draft"
     },
     "sr": {
       "runtimeLocale": "SerbianVNRevival",
       "runtimeValue": 1021,
       "slotIndex": 8,
-      "culture": "sr-Cyrl-RS",
+      "culture": "hr-HR",
       "preserveBuiltInRussian": true,
       "preserveAllOriginalSlots": true,
       "qaOnly": true,
-      "runtimePreparation": "not-prepared"
+      "runtimePreparation": "static-readback-passed-runtime-pending",
+      "cultureDataLocale": "sr-Cyrl-RS",
+      "cultureCompatibility": "Legacy Mono lacks all sr cultures. Native hr-HR N2/negative-N0/P1 output matches modern sr-Cyrl-RS; standard Serbian date data is injected only into custom locale.",
+      "candidatePath": "localization/multilingual/locales/sr/generations/c78e9490086081c18eee42bcc59554b8f0b840320b7245ec87fe85561d1cc0b7/text.sr.draft.jsonl",
+      "qaSourceRun": "localization/candidates/locale-qa-sr-20261023-01",
+      "fontCoverage": "unverified",
+      "editorial": "draft"
     },
     "sw": {
       "runtimeLocale": "SwahiliVNRevival",
@@ -308,7 +322,11 @@
       "preserveBuiltInRussian": true,
       "preserveAllOriginalSlots": true,
       "qaOnly": true,
-      "runtimePreparation": "not-prepared"
+      "runtimePreparation": "static-readback-passed-runtime-pending",
+      "candidatePath": "localization/multilingual/locales/sw/generations/39d100c51ff22abc6d10dccda3db512c3f10a03799e0c97914a47962f985e79f/text.sw.draft.jsonl",
+      "qaSourceRun": "localization/candidates/locale-qa-sw-20261023-02",
+      "fontCoverage": "unverified",
+      "editorial": "draft"
     },
     "he": {
       "runtimeLocale": "HebrewVNRevival",
@@ -318,7 +336,11 @@
       "preserveBuiltInRussian": true,
       "preserveAllOriginalSlots": true,
       "qaOnly": true,
-      "runtimePreparation": "not-prepared"
+      "runtimePreparation": "static-readback-passed-runtime-pending",
+      "candidatePath": "localization/multilingual/locales/he/generations/05f5e386f3b7c6ea017c64d9e43e3f497d94b9592d254f02201feae87baecfc3/text.he.draft.jsonl",
+      "qaSourceRun": "localization/candidates/locale-qa-he-20261023-02",
+      "fontCoverage": "unverified",
+      "editorial": "draft"
     }
   }
 }

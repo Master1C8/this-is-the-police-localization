@@ -24,6 +24,9 @@ public static class VnrFontRuntime {
     private static readonly Dictionary<TMP_Text,float[]> catalogSizes=new Dictionary<TMP_Text,float[]>();
     private static readonly Dictionary<TMP_Text,bool> catalogWrapping=new Dictionary<TMP_Text,bool>();
     private static readonly Dictionary<TMP_Text,float[]> cardTitleSizes=new Dictionary<TMP_Text,float[]>();
+    private static readonly Dictionary<TMP_Text,UnityEngine.UI.LayoutElement> badgeLayouts=new Dictionary<TMP_Text,UnityEngine.UI.LayoutElement>();
+    private static readonly HashSet<TMP_Text> addedBadgeLayouts=new HashSet<TMP_Text>();
+    private static readonly Dictionary<TMP_Text,float[]> badgeLayoutSizes=new Dictionary<TMP_Text,float[]>();
     private static bool loaded;
     private static bool active;
     public static bool Active { get { return active; } }
@@ -116,7 +119,31 @@ public static class VnrFontRuntime {
         float[] header;
         bool resourceTitle=text.name=="Title" && text.GetComponentInParent<ResourceCard>()!=null;
         bool buttonLabel=text.name=="Text" && text.GetComponentInParent<UnityEngine.UI.Button>()!=null;
-        if(active && (resourceTitle || buttonLabel)) {
+        var localizer=text.GetComponent<UITextLocalizer>();
+        bool badgeTitle=localizer!=null && (string)typeof(UITextLocalizer).GetField("TextId",BindingFlags.NonPublic|BindingFlags.Instance).GetValue(localizer)=="Badges";
+        // Native title uses preferred-width layout, so auto-size alone never
+        // sees a finite budget. Bound its child to the existing window width
+        // minus the native title padding; preserve wording, anchors and panel.
+        if(active && badgeTitle && text.transform.parent!=null && text.transform.parent.parent!=null) {
+            var group=text.transform.parent.GetComponent<UnityEngine.UI.HorizontalLayoutGroup>();
+            var window=text.transform.parent.parent as RectTransform;
+            if(group!=null && window!=null && window.rect.width>0) {
+                UnityEngine.UI.LayoutElement layout;
+                if(!badgeLayouts.TryGetValue(text,out layout)) {
+                    layout=text.GetComponent<UnityEngine.UI.LayoutElement>();
+                    if(layout==null){layout=text.gameObject.AddComponent<UnityEngine.UI.LayoutElement>();addedBadgeLayouts.Add(text);}
+                    badgeLayouts.Add(text,layout);
+                    badgeLayoutSizes.Add(text,new float[]{layout.minWidth,layout.preferredWidth,layout.flexibleWidth});
+                }
+                layout.minWidth=0;layout.preferredWidth=Mathf.Max(1,window.rect.width-group.padding.horizontal);layout.flexibleWidth=0;
+            }
+        } else if(badgeLayouts.ContainsKey(text)) {
+            var layout=badgeLayouts[text];var size=badgeLayoutSizes[text];
+            layout.minWidth=size[0];layout.preferredWidth=size[1];layout.flexibleWidth=size[2];
+            if(addedBadgeLayouts.Remove(text))UnityEngine.Object.Destroy(layout);
+            badgeLayouts.Remove(text);badgeLayoutSizes.Remove(text);
+        }
+        if(active && (resourceTitle || buttonLabel || badgeTitle)) {
             if(!cardTitleSizes.TryGetValue(text,out header)) {
                 header=new float[]{text.fontSize,text.fontSizeMin,text.fontSizeMax,text.enableAutoSizing?1:0};cardTitleSizes.Add(text,header);
             }
@@ -135,15 +162,15 @@ public static class VnrFontRuntime {
         if(card && scale!=1) {
             if(!catalogSizes.TryGetValue(text,out original)) {original=new float[]{text.fontSize,text.fontSizeMin,text.fontSizeMax};catalogSizes.Add(text,original);}
             text.fontSizeMin=original[1]*scale;text.fontSizeMax=original[2]*scale;text.fontSize=original[0]*scale;
-            // Native title/by horizontal layout allocates a tight preferred
-            // width. Keep the short record title on its intended single line;
-            // contextual Arabic glyph widths must not create a second row.
-            if(text==CatalogField(item,"Title")) {
-                if(!catalogWrapping.ContainsKey(text))catalogWrapping.Add(text,text.enableWordWrapping);
-                text.enableWordWrapping=false;
-            }
         } else if(catalogSizes.TryGetValue(text,out original)) {
             text.fontSizeMin=original[1];text.fontSizeMax=original[2];text.fontSize=original[0];
+        }
+        // Title/by is a horizontal native row even when no metric scale is
+        // requested. Wrapping its title can put the third heading above its card.
+        if(card && active && text==CatalogField(item,"Title")) {
+            if(!catalogWrapping.ContainsKey(text))catalogWrapping.Add(text,text.enableWordWrapping);
+            text.enableWordWrapping=false;
+        } else {
             bool wrapping;if(catalogWrapping.TryGetValue(text,out wrapping))text.enableWordWrapping=wrapping;
         }
     }

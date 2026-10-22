@@ -18,6 +18,9 @@ if(header[2]=="1"){
  var span=spans.First(x=>x.Key.Length>=3 && !x.Key.Any(char.IsWhiteSpace));
  Check("known native span uses complete contextual glyph mapping",span.Key,span.Value);
  Check("mixed Latin name and numeric runs compensated once",span.Key+" Sonic 123/45",span.Value+" 54/321 cinoS");
+ Check("RTL label separator stays before numeric version",span.Key+": 1.1.3.0",span.Value+": 0.3.1.1");
+ Check("RTL label separator and Latin name stay separated",span.Key+", Sonic",span.Value+", cinoS");
+ Check("numeric percent stays in its LTR run",span.Key+" 86%",span.Value+" %68");
  Check("mixed Persian digits compensated once",span.Key+" ۱۲۳/۴۵",span.Value+" ۵۴/۳۲۱");
  Check("supported rich-text tags remain byte exact","<b>"+span.Key+" Sonic</b>","<b>"+span.Value+" cinoS</b>");
  Check("prepared PUA input is not shaped or compensated twice",span.Value+" cinoS",span.Value+" cinoS");

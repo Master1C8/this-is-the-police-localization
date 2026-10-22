@@ -1,0 +1,4 @@
+locale=ArabicVNRevival
+runtimeValue=1011
+culture=ar-SA
+scene=Startup

@@ -99,6 +99,11 @@ catalog at1440×900. Prices are identified by the actual CatalogItem fields,
 not child object names (the price child is named `2`). Keep the native short
 title on one line so its tight horizontal layout does not introduce another
 row. Sizes and wrapping are restored on leaving the locale.
+All custom-locale catalog titles retain a single line in the native title/by
+horizontal row, including locales with scale1. Hebrew's third title wrapped
+above its row when the no-wrap rule was incorrectly inside the scaled-font
+branch. Preserve and restore the original wrapping flag independently of scale.
+
 ResourceCard `Title` uses native auto-size up to its original font size and
 down to8px; preserve its fixed rectangle and restore original settings on locale
 exit. Regression: Spanish `Unidad táctica especial` at12px overflowed the120px
@@ -107,6 +112,24 @@ Fixed Button/Text captions use native auto-size down to16px, retaining their
 original maximum, without changing wording or anchors. Inspect actual ink as
 well as preferred width; Filipino's complete newspaper caption remains very
 tight against the native button edges (no cropped letters or adjacent collision).
+
+Badge title labels use a preferred-width HorizontalLayoutGroup. Auto-sizing alone
+cannot contain a long label because its rectangle grows with the text. For the
+exact `Badges` localizer, cap the child's preferred width at its existing window
+width minus native title padding, then use the same native auto-sizing. Preserve
+and restore any original LayoutElement settings; remove only the component added
+by the adapter on locale exit. Regression: unchanged Swahili `Badges` text ran
+off the screen in the shift roster; require the complete title within its panel
+in the replacement native capture. Earlier accepted evidence remains immutable.
+
+Mixed RTL fallback runs keep a leading label separator (`:`, comma or semicolon)
+with its RTL label instead of reversing it with the following Latin/numeric
+value. Preserve its whitespace, reverse the value once, and keep numeric suffixes
+such as percent inside that run. Build-time maps and runtime fallback use the
+same rule. Regression: Hebrew version `גרסה: 1.1.3.0` collapsed its space and
+moved the colon when the whole `: 1.1.3.0` tail was reversed. Compiled-runtime
+controls cover version/name separators, percentages and existing rich-text/PUA
+cases; actual native RTL menus and catalogs must also be reviewed.
 
 Culture acceptance in .NET8 does not prove legacy Unity Mono support. Compile
 `LegacyCultureProbe.cs` against the installed game's mscorlib and run it through
@@ -122,9 +145,14 @@ standard Filipino date names and patterns from modern fil-PH, configured by
 `cultureDataLocale`. The locale adapter clones the culture and injects those
 standard arrays into only the custom language branch; it preserves all original
 eight paths and authored translation rows. Native newspapers/map must show
-Hulyo/Martes and retain FilipinoVNRevival1018. The remaining partial Serbian
-draft also needs a supported numeric culture plus sr-Cyrl-RS date data before
-native capture; do not treat modern CultureInfo validation as runtime evidence.
+Hulyo/Martes and retain FilipinoVNRevival1018. Serbian likewise uses supported
+hr-HR numeric formatting plus sr-Cyrl-RS
+standard date data. The native Mono probe and modern Serbian control agree for
+N2, negative N0 and P1, separators and negative pattern; this is a bounded game
+format compatibility check, not exhaustive CultureInfo equivalence. See
+`localization/review/serbian-culture-compatibility-20261023.json`. Require actual
+Cyrillic dates in the newspaper and map frames; do not treat modern CultureInfo
+validation as runtime evidence.
 
 Run languages sequentially, stop at the first automated or visual failure, and
 skip accepted evidence by default. Translation worker concurrency is independent.
@@ -193,6 +221,17 @@ launch, command and cleanup logs remain in `review/`. Automatic capture success
 leaves visual review pending. Inspect every final image for requested content,
 wrapping, missing glyphs, clipping and unintended overlays before recording a
 visual pass. Contact sheets belong in `review/`, never `upload/`.
+
+The scene fixture resumes a native pause menu through its real Close method,
+logs that action in the isolated run, and requires the overlay GameObject to be
+inactive before readiness. A populated shift alone does not prove an unobscured
+frame. Regression: a pause menu and blur appeared over a fully populated shift;
+the old readiness markers incorrectly accepted it. The overlay trigger was not
+established, so do not attribute it to owner input or focus without evidence.
+The controller exercises a matching native negative/positive control on the
+shift: open the real pause menu, require readiness rejection, close through the
+native path and await the same unobscured shift. Keep `pause-guard-test.json`
+with its evidence hash; no cropped or blurred test frame enters `upload/`.
 
 Stop on the first failed or unresolved command. Preserve the failed run and its
 process identity; reconcile status and perform exact-path cleanup before creating

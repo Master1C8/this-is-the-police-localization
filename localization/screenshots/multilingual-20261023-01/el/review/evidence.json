@@ -1,0 +1,429 @@
+{
+  "protocol": "this-is-the-police-seven-screens-v1",
+  "startedAt": "2026-10-22T19:10:13.581784+00:00",
+  "runtimeLocale": "GreekVNRevival",
+  "runtimeValue": 1019,
+  "publishingLocale": "el",
+  "mappingSource": "/Users/antonkrutov/Desktop/This is police/localization/probes/seven-screen-controller-20261022T191006276065/runtime-locales.json",
+  "mappingSha256": "1ccab02a761d4ace51b4c9ba24dec9d4e2fa69ef7edf88c13aa45f8d10c8afd9",
+  "controllerSnapshot": "/Users/antonkrutov/Desktop/This is police/localization/probes/seven-screen-controller-20261022T191006276065",
+  "candidateSha256": "756dfc306ea57d3d66328558f76b52f6189659f311503bfb3ddfcea565b487ad",
+  "preparedRun": "/Users/antonkrutov/Desktop/This is police/localization/candidates/seven-screen-el-20261022T191006276065",
+  "sourceRecipeSha256": "81eda85519ca3967de9864856e3de72d6457f92e6b3552880e7eeebb99bff897",
+  "captureMethod": "Native Unity framebuffer via nonce-bound project-owned bridge; deterministic game-thread state/locale checks, no OS input, crop, annotation or resize.",
+  "adapterReason": "Existing project-owned Unity bridge exposes exact source/state IDs and native capture; more deterministic than image-coordinate input for this game.",
+  "automatedResult": "pass",
+  "visualReview": {
+    "status": "pass",
+    "reviewedAt": "2026-10-22T19:12:39.358318+00:00",
+    "method": "Direct individual inspection of all seven unchanged native1440x900 PNGs. Automated source-key/glyph checks retained.",
+    "findings": [],
+    "notes": [
+      "Greek letters, tonos and punctuation visible; caption and necklace text wrap within their panels. Catalog text and prices do not overlap. Long SWAT card uses existing native auto-size minimum and remains contained. Original artwork remains unchanged.",
+      "This accepts screenshot rendering only; no independent editorial or full campaign acceptance."
+    ]
+  },
+  "screens": [
+    {
+      "order": 1,
+      "slug": "opening-good-manners",
+      "file": "el-01-opening-good-manners.png",
+      "sha256": "29e4a1ec72c885cf4d2cbb8fc544568ef6f5c5e9b8b67cdd0bbf6a2962d66e4d",
+      "width": 1440,
+      "height": 900,
+      "pixelCheck": {
+        "rgbExtrema": [
+          [
+            0,
+            247
+          ],
+          [
+            0,
+            244
+          ],
+          [
+            0,
+            231
+          ]
+        ],
+        "size": [
+          1440,
+          900
+        ]
+      },
+      "state": {
+        "protocol": "seven-screens-v1",
+        "locale": "GreekVNRevival",
+        "runtimeValue": "1019",
+        "publishingLocale": "el",
+        "stage": "opening",
+        "ready": "True",
+        "scene": "Startup",
+        "width": "1440",
+        "height": "900",
+        "timeScale": "0",
+        "day": "-1",
+        "employeeCards": "0",
+        "resourceCards": "0",
+        "storyPlaying": "False",
+        "introSeekReady": "True",
+        "introVideoTime": "81,36662",
+        "introSubtitle": "SCENE1677"
+      },
+      "seconds": 2.963,
+      "sourceIds": [
+        "SCENE1677_TEXT"
+      ],
+      "automatedResult": "pass",
+      "visualReview": "pass"
+    },
+    {
+      "order": 2,
+      "slug": "main-menu",
+      "file": "el-02-main-menu.png",
+      "sha256": "ed24ee050a71dce7a521c07eb2be8482196ceba1f4c6cd2eb1e1178f964bc095",
+      "width": 1440,
+      "height": 900,
+      "pixelCheck": {
+        "rgbExtrema": [
+          [
+            0,
+            255
+          ],
+          [
+            0,
+            255
+          ],
+          [
+            0,
+            255
+          ]
+        ],
+        "size": [
+          1440,
+          900
+        ]
+      },
+      "state": {
+        "protocol": "seven-screens-v1",
+        "locale": "GreekVNRevival",
+        "runtimeValue": "1019",
+        "publishingLocale": "el",
+        "stage": "menu",
+        "ready": "True",
+        "scene": "MainMenu",
+        "width": "1440",
+        "height": "900",
+        "timeScale": "0",
+        "day": "-1",
+        "employeeCards": "0",
+        "resourceCards": "0",
+        "storyPlaying": "False",
+        "introSeekReady": "False"
+      },
+      "seconds": 3.51,
+      "sourceIds": [
+        "NewGame",
+        "Continue",
+        "Options",
+        "Exit"
+      ],
+      "automatedResult": "pass",
+      "visualReview": "pass"
+    },
+    {
+      "order": 3,
+      "slug": "three-newspapers",
+      "file": "el-03-three-newspapers.png",
+      "sha256": "922439ec4c191b13af36f1e365ccd5a9d0ea61683e18e79f4e24dc2e3b178a94",
+      "width": 1440,
+      "height": 900,
+      "pixelCheck": {
+        "rgbExtrema": [
+          [
+            0,
+            242
+          ],
+          [
+            0,
+            242
+          ],
+          [
+            0,
+            241
+          ]
+        ],
+        "size": [
+          1440,
+          900
+        ]
+      },
+      "state": {
+        "protocol": "seven-screens-v1",
+        "locale": "GreekVNRevival",
+        "runtimeValue": "1019",
+        "publishingLocale": "el",
+        "stage": "newspapers",
+        "ready": "True",
+        "scene": "DayStart",
+        "width": "1440",
+        "height": "900",
+        "timeScale": "0",
+        "day": "16",
+        "employeeCards": "0",
+        "resourceCards": "0",
+        "storyPlaying": "False",
+        "introSeekReady": "False"
+      },
+      "seconds": 8.073,
+      "sourceIds": [],
+      "automatedResult": "pass",
+      "visualReview": "pass"
+    },
+    {
+      "order": 4,
+      "slug": "shift-roster",
+      "file": "el-04-shift-roster.png",
+      "sha256": "3f0fcf3663fb9413b7d12aaf778018ffef2db151ac8bc73338249cd8d72fcd65",
+      "width": 1440,
+      "height": 900,
+      "pixelCheck": {
+        "rgbExtrema": [
+          [
+            0,
+            255
+          ],
+          [
+            0,
+            255
+          ],
+          [
+            1,
+            255
+          ]
+        ],
+        "size": [
+          1440,
+          900
+        ]
+      },
+      "state": {
+        "protocol": "seven-screens-v1",
+        "locale": "GreekVNRevival",
+        "runtimeValue": "1019",
+        "publishingLocale": "el",
+        "stage": "shift",
+        "ready": "True",
+        "scene": "ShiftStart",
+        "width": "1440",
+        "height": "900",
+        "timeScale": "0",
+        "day": "16",
+        "employeeCards": "9",
+        "resourceCards": "0",
+        "storyPlaying": "False",
+        "introSeekReady": "False"
+      },
+      "seconds": 4.508,
+      "sourceIds": [],
+      "automatedResult": "pass",
+      "visualReview": "pass"
+    },
+    {
+      "order": 5,
+      "slug": "expanded-music-catalog",
+      "file": "el-05-expanded-music-catalog.png",
+      "sha256": "c9e22ac4637180a5f7c831985a5a0d778c213b772eb414cb1df1ea7f11064ddc",
+      "width": 1440,
+      "height": 900,
+      "pixelCheck": {
+        "rgbExtrema": [
+          [
+            0,
+            238
+          ],
+          [
+            0,
+            233
+          ],
+          [
+            0,
+            228
+          ]
+        ],
+        "size": [
+          1440,
+          900
+        ]
+      },
+      "state": {
+        "protocol": "seven-screens-v1",
+        "locale": "GreekVNRevival",
+        "runtimeValue": "1019",
+        "publishingLocale": "el",
+        "stage": "catalog",
+        "ready": "True",
+        "scene": "MusicRoom",
+        "width": "1440",
+        "height": "900",
+        "timeScale": "0",
+        "day": "16",
+        "employeeCards": "0",
+        "resourceCards": "0",
+        "storyPlaying": "False",
+        "introSeekReady": "False",
+        "catalogPage": "1 turning=False"
+      },
+      "seconds": 7.201,
+      "sourceIds": [
+        "WhatsNew",
+        "WhatsNewSubtitle"
+      ],
+      "automatedResult": "pass",
+      "visualReview": "pass"
+    },
+    {
+      "order": 6,
+      "slug": "city-and-officers",
+      "file": "el-06-city-and-officers.png",
+      "sha256": "336a810e1cf30aeef10953589db431b859bee815e700616b7c70f23a93c2ec6c",
+      "width": 1440,
+      "height": 900,
+      "pixelCheck": {
+        "rgbExtrema": [
+          [
+            0,
+            234
+          ],
+          [
+            0,
+            234
+          ],
+          [
+            0,
+            234
+          ]
+        ],
+        "size": [
+          1440,
+          900
+        ]
+      },
+      "state": {
+        "protocol": "seven-screens-v1",
+        "locale": "GreekVNRevival",
+        "runtimeValue": "1019",
+        "publishingLocale": "el",
+        "stage": "map",
+        "ready": "True",
+        "scene": "Map",
+        "width": "1440",
+        "height": "900",
+        "timeScale": "0",
+        "day": "16",
+        "employeeCards": "6",
+        "resourceCards": "7",
+        "storyPlaying": "False",
+        "introSeekReady": "False"
+      },
+      "seconds": 7.067,
+      "sourceIds": [],
+      "automatedResult": "pass",
+      "visualReview": "pass"
+    },
+    {
+      "order": 7,
+      "slug": "necklace-investigation",
+      "file": "el-07-necklace-investigation.png",
+      "sha256": "b5f131b38b05781e5588486b9732643bee1651b630d5e6a3b18d5c3cea002615",
+      "width": 1440,
+      "height": 900,
+      "pixelCheck": {
+        "rgbExtrema": [
+          [
+            0,
+            254
+          ],
+          [
+            0,
+            254
+          ],
+          [
+            0,
+            254
+          ]
+        ],
+        "size": [
+          1440,
+          900
+        ]
+      },
+      "state": {
+        "protocol": "seven-screens-v1",
+        "locale": "GreekVNRevival",
+        "runtimeValue": "1019",
+        "publishingLocale": "el",
+        "stage": "necklace",
+        "ready": "True",
+        "scene": "Map",
+        "width": "1440",
+        "height": "900",
+        "timeScale": "0",
+        "day": "16",
+        "employeeCards": "6",
+        "resourceCards": "7",
+        "storyPlaying": "False",
+        "introSeekReady": "False"
+      },
+      "seconds": 4.981,
+      "sourceIds": [
+        "INVEST0006_TITLE",
+        "INVEST0006_WITNESS2",
+        "INVEST0006_CLUE2"
+      ],
+      "automatedResult": "pass",
+      "visualReview": "pass"
+    }
+  ],
+  "offlineStorefront": {
+    "movedFiles": [
+      {
+        "appRelativePath": "Contents/Frameworks/MonoEmbedRuntime/osx/libGalaxyCSharpGlue.dylib",
+        "heldPath": "/Users/antonkrutov/Desktop/This is police/localization/candidates/seven-screen-el-20261022T191006276065/offline-storefront/0-libGalaxyCSharpGlue.dylib",
+        "sha256": "180f7523686d64be11392fbb136c7cebf07b849e1b9872e198deda9b9550baa7"
+      },
+      {
+        "appRelativePath": "Contents/Plugins/Galaxy.bundle/Contents/MacOS/libGalaxyCSharpGlue.dylib",
+        "heldPath": "/Users/antonkrutov/Desktop/This is police/localization/candidates/seven-screen-el-20261022T191006276065/offline-storefront/1-libGalaxyCSharpGlue.dylib",
+        "sha256": "180f7523686d64be11392fbb136c7cebf07b849e1b9872e198deda9b9550baa7"
+      }
+    ],
+    "scope": "Stopped disposable QA clone only; original missing-SDK catch/fallback. No account, network, achievement or storefront integration tested. Restore after exact process shutdown.",
+    "originalInstallationChanged": false
+  },
+  "processActivity": {
+    "pid": "22130",
+    "activityActive": "True",
+    "policy": "user-initiated-allowing-idle-system-sleep"
+  },
+  "bootstrap": {
+    "locale": "GreekVNRevival",
+    "runtimeValue": "1019",
+    "culture": "el-GR",
+    "scene": "Startup",
+    "source": "Fresh game-thread marker; independent of buffered Unity log",
+    "logLocaleAlreadyFlushed": true
+  },
+  "startupLocaleLoadSeconds": 5.661,
+  "result": "pass",
+  "cleanupPassed": true,
+  "cleanup": {
+    "allExactPathProcessesStopped": true,
+    "allOwnerProfilesExact": true,
+    "campaignSaveCreated": false
+  },
+  "temporaryHookRemoval": "Removed from stopped disposable app; release payload and owner installation unchanged.",
+  "offlineStorefrontRestored": true,
+  "finishedAt": "2026-10-22T19:11:48.259567+00:00",
+  "elapsedSeconds": 94.678
+}

@@ -1,0 +1,5 @@
+{
+  "negativeControl": "native pause overlay rejected",
+  "resume": "native Close called; controller must await unobscured positive control",
+  "positiveControl": "same populated shift ready after native menu fully disappeared"
+}

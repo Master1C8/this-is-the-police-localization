@@ -1,0 +1,4 @@
+locale=VietnameseVNRevival
+runtimeValue=1008
+culture=vi-VN
+scene=Startup

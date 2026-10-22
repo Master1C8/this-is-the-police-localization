@@ -1,0 +1,4 @@
+locale=SerbianVNRevival
+runtimeValue=1021
+culture=hr-HR
+scene=Startup

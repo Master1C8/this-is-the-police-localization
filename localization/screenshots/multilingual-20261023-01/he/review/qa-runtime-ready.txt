@@ -1,0 +1,4 @@
+locale=HebrewVNRevival
+runtimeValue=1023
+culture=he-IL
+scene=Startup

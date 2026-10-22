@@ -128,6 +128,13 @@ def main():
             started=time.monotonic()
             actions=screen.get('commands',[[screen.get('command'),screen['stage']]])
             for action,stage in actions:command(action);wait(stage)
+            if screen['stage']=='shift':
+                command('protocol:test-pause-guard')
+                wait('shift')
+                check=read(run/'qa-pause-guard-test.json')
+                check['positiveControl']='same populated shift ready after native menu fully disappeared'
+                write(review/'pause-guard-test.json',check)
+                report['pauseGuardTestSha256']=sha(review/'pause-guard-test.json')
             filename=f"{args.locale}-{screen['order']:02}-{screen['slug']}.png"
             before,raw=state();(review/(filename+'.before.txt')).write_text(raw)
             capture=command('protocol:capture:'+filename)

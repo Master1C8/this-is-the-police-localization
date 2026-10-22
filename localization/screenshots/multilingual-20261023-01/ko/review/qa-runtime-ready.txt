@@ -1,0 +1,4 @@
+locale=KoreanVNRevival
+runtimeValue=1002
+culture=ko-KR
+scene=Startup

@@ -1,0 +1,4 @@
+locale=UkrainianVNRevival
+runtimeValue=1010
+culture=uk-UA
+scene=Startup

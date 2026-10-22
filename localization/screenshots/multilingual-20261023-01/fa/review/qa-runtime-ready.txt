@@ -1,0 +1,4 @@
+locale=PersianVNRevival
+runtimeValue=1015
+culture=fa-IR
+scene=Startup

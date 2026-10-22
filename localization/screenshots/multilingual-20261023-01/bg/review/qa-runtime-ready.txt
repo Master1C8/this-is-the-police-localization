@@ -1,0 +1,4 @@
+locale=BulgarianVNRevival
+runtimeValue=1020
+culture=bg-BG
+scene=Startup

@@ -1,0 +1,427 @@
+{
+  "protocol": "this-is-the-police-seven-screens-v1",
+  "startedAt": "2026-10-22T19:29:59.286267+00:00",
+  "runtimeLocale": "HebrewVNRevival",
+  "runtimeValue": 1023,
+  "publishingLocale": "he",
+  "mappingSource": "/Users/antonkrutov/Desktop/This is police/localization/probes/seven-screen-controller-20261022T192953161648/runtime-locales.json",
+  "mappingSha256": "d3aa5b04d52c33bdf0eb28a2667bf923e03f969a2d7e1b4b02502fd8c7e3502a",
+  "controllerSnapshot": "/Users/antonkrutov/Desktop/This is police/localization/probes/seven-screen-controller-20261022T192953161648",
+  "candidateSha256": "05f5e386f3b7c6ea017c64d9e43e3f497d94b9592d254f02201feae87baecfc3",
+  "preparedRun": "/Users/antonkrutov/Desktop/This is police/localization/candidates/seven-screen-he-20261022T192953161648",
+  "sourceRecipeSha256": "81eda85519ca3967de9864856e3de72d6457f92e6b3552880e7eeebb99bff897",
+  "captureMethod": "Native Unity framebuffer via nonce-bound project-owned bridge; deterministic game-thread state/locale checks, no OS input, crop, annotation or resize.",
+  "adapterReason": "Existing project-owned Unity bridge exposes exact source/state IDs and native capture; more deterministic than image-coordinate input for this game.",
+  "automatedResult": "pass",
+  "visualReview": {
+    "status": "pass",
+    "findings": [],
+    "reviewedAt": "2026-10-22T19:32:07.680047+00:00",
+    "method": "All seven unchanged native PNGs opened individually.",
+    "notes": "Hebrew RTL glyphs, word spaces and line ordering checked. Version label colon/space and LTR 1.1.3.0 remain separated. 86%, dates, shift B, prices and counters retain numeric order. Third catalog title now fits its native row without wrapping above border. No pause blur, clipping, missing glyphs, literal tags or notifications. Logical game strings remain unshaped; PUA appears only in derived geometry buffers."
+  },
+  "screens": [
+    {
+      "order": 1,
+      "slug": "opening-good-manners",
+      "file": "he-01-opening-good-manners.png",
+      "sha256": "10014ba38f9f45310cfff2f285f39675538aa3f15fd845e3681e6ccd51c3ce17",
+      "width": 1440,
+      "height": 900,
+      "pixelCheck": {
+        "rgbExtrema": [
+          [
+            0,
+            247
+          ],
+          [
+            0,
+            244
+          ],
+          [
+            0,
+            231
+          ]
+        ],
+        "size": [
+          1440,
+          900
+        ]
+      },
+      "state": {
+        "protocol": "seven-screens-v1",
+        "locale": "HebrewVNRevival",
+        "runtimeValue": "1023",
+        "publishingLocale": "he",
+        "stage": "opening",
+        "ready": "True",
+        "scene": "Startup",
+        "width": "1440",
+        "height": "900",
+        "timeScale": "0",
+        "day": "-1",
+        "employeeCards": "0",
+        "resourceCards": "0",
+        "storyPlaying": "False",
+        "introSeekReady": "True",
+        "introVideoTime": "81.33324",
+        "introSubtitle": "SCENE1677"
+      },
+      "seconds": 3.257,
+      "sourceIds": [
+        "SCENE1677_TEXT"
+      ],
+      "automatedResult": "pass",
+      "visualReview": "pass"
+    },
+    {
+      "order": 2,
+      "slug": "main-menu",
+      "file": "he-02-main-menu.png",
+      "sha256": "b7e7cec5f1a38e5023c42dcc71ffbf918e15027b6f519c04a7bc8a0928731a34",
+      "width": 1440,
+      "height": 900,
+      "pixelCheck": {
+        "rgbExtrema": [
+          [
+            0,
+            255
+          ],
+          [
+            0,
+            255
+          ],
+          [
+            0,
+            255
+          ]
+        ],
+        "size": [
+          1440,
+          900
+        ]
+      },
+      "state": {
+        "protocol": "seven-screens-v1",
+        "locale": "HebrewVNRevival",
+        "runtimeValue": "1023",
+        "publishingLocale": "he",
+        "stage": "menu",
+        "ready": "True",
+        "scene": "MainMenu",
+        "width": "1440",
+        "height": "900",
+        "timeScale": "0",
+        "day": "-1",
+        "employeeCards": "0",
+        "resourceCards": "0",
+        "storyPlaying": "False",
+        "introSeekReady": "False"
+      },
+      "seconds": 3.93,
+      "sourceIds": [
+        "NewGame",
+        "Continue",
+        "Options",
+        "Exit"
+      ],
+      "automatedResult": "pass",
+      "visualReview": "pass"
+    },
+    {
+      "order": 3,
+      "slug": "three-newspapers",
+      "file": "he-03-three-newspapers.png",
+      "sha256": "03071b84b8159a58c33103033e316cf33be47e5fc38f3ef3b447037cf2ceca69",
+      "width": 1440,
+      "height": 900,
+      "pixelCheck": {
+        "rgbExtrema": [
+          [
+            0,
+            242
+          ],
+          [
+            0,
+            242
+          ],
+          [
+            0,
+            241
+          ]
+        ],
+        "size": [
+          1440,
+          900
+        ]
+      },
+      "state": {
+        "protocol": "seven-screens-v1",
+        "locale": "HebrewVNRevival",
+        "runtimeValue": "1023",
+        "publishingLocale": "he",
+        "stage": "newspapers",
+        "ready": "True",
+        "scene": "DayStart",
+        "width": "1440",
+        "height": "900",
+        "timeScale": "0",
+        "day": "16",
+        "employeeCards": "0",
+        "resourceCards": "0",
+        "storyPlaying": "False",
+        "introSeekReady": "False"
+      },
+      "seconds": 7.376,
+      "sourceIds": [],
+      "automatedResult": "pass",
+      "visualReview": "pass"
+    },
+    {
+      "order": 4,
+      "slug": "shift-roster",
+      "file": "he-04-shift-roster.png",
+      "sha256": "2e7f607f22f9fc749f0b018b05f8d376f037fc37b2d4ec7ed74bbdb2006e3dca",
+      "width": 1440,
+      "height": 900,
+      "pixelCheck": {
+        "rgbExtrema": [
+          [
+            0,
+            255
+          ],
+          [
+            0,
+            255
+          ],
+          [
+            1,
+            255
+          ]
+        ],
+        "size": [
+          1440,
+          900
+        ]
+      },
+      "state": {
+        "protocol": "seven-screens-v1",
+        "locale": "HebrewVNRevival",
+        "runtimeValue": "1023",
+        "publishingLocale": "he",
+        "stage": "shift",
+        "ready": "True",
+        "scene": "ShiftStart",
+        "width": "1440",
+        "height": "900",
+        "timeScale": "0",
+        "day": "16",
+        "employeeCards": "9",
+        "resourceCards": "0",
+        "storyPlaying": "False",
+        "introSeekReady": "False"
+      },
+      "seconds": 5.314,
+      "sourceIds": [],
+      "automatedResult": "pass",
+      "visualReview": "pass"
+    },
+    {
+      "order": 5,
+      "slug": "expanded-music-catalog",
+      "file": "he-05-expanded-music-catalog.png",
+      "sha256": "b674f07eb6e146de0114f2d08552575b76445ba3213d83d5ab595e88e5d548fa",
+      "width": 1440,
+      "height": 900,
+      "pixelCheck": {
+        "rgbExtrema": [
+          [
+            0,
+            238
+          ],
+          [
+            0,
+            233
+          ],
+          [
+            0,
+            228
+          ]
+        ],
+        "size": [
+          1440,
+          900
+        ]
+      },
+      "state": {
+        "protocol": "seven-screens-v1",
+        "locale": "HebrewVNRevival",
+        "runtimeValue": "1023",
+        "publishingLocale": "he",
+        "stage": "catalog",
+        "ready": "True",
+        "scene": "MusicRoom",
+        "width": "1440",
+        "height": "900",
+        "timeScale": "0",
+        "day": "16",
+        "employeeCards": "0",
+        "resourceCards": "0",
+        "storyPlaying": "False",
+        "introSeekReady": "False",
+        "catalogPage": "1 turning=False"
+      },
+      "seconds": 6.833,
+      "sourceIds": [
+        "WhatsNew",
+        "WhatsNewSubtitle"
+      ],
+      "automatedResult": "pass",
+      "visualReview": "pass"
+    },
+    {
+      "order": 6,
+      "slug": "city-and-officers",
+      "file": "he-06-city-and-officers.png",
+      "sha256": "ae0696461cbcd0b858796d5eeb59a1dd5e9f24438d5fcfd483e3f914e7efa330",
+      "width": 1440,
+      "height": 900,
+      "pixelCheck": {
+        "rgbExtrema": [
+          [
+            0,
+            234
+          ],
+          [
+            0,
+            234
+          ],
+          [
+            0,
+            234
+          ]
+        ],
+        "size": [
+          1440,
+          900
+        ]
+      },
+      "state": {
+        "protocol": "seven-screens-v1",
+        "locale": "HebrewVNRevival",
+        "runtimeValue": "1023",
+        "publishingLocale": "he",
+        "stage": "map",
+        "ready": "True",
+        "scene": "Map",
+        "width": "1440",
+        "height": "900",
+        "timeScale": "0",
+        "day": "16",
+        "employeeCards": "6",
+        "resourceCards": "7",
+        "storyPlaying": "False",
+        "introSeekReady": "False"
+      },
+      "seconds": 6.258,
+      "sourceIds": [],
+      "automatedResult": "pass",
+      "visualReview": "pass"
+    },
+    {
+      "order": 7,
+      "slug": "necklace-investigation",
+      "file": "he-07-necklace-investigation.png",
+      "sha256": "d97fc1dc23d7dbc41ae038e5ec55c8551ac1a36c90263304fcd4e82e163c780e",
+      "width": 1440,
+      "height": 900,
+      "pixelCheck": {
+        "rgbExtrema": [
+          [
+            0,
+            254
+          ],
+          [
+            0,
+            254
+          ],
+          [
+            0,
+            254
+          ]
+        ],
+        "size": [
+          1440,
+          900
+        ]
+      },
+      "state": {
+        "protocol": "seven-screens-v1",
+        "locale": "HebrewVNRevival",
+        "runtimeValue": "1023",
+        "publishingLocale": "he",
+        "stage": "necklace",
+        "ready": "True",
+        "scene": "Map",
+        "width": "1440",
+        "height": "900",
+        "timeScale": "0",
+        "day": "16",
+        "employeeCards": "6",
+        "resourceCards": "7",
+        "storyPlaying": "False",
+        "introSeekReady": "False"
+      },
+      "seconds": 4.455,
+      "sourceIds": [
+        "INVEST0006_TITLE",
+        "INVEST0006_WITNESS2",
+        "INVEST0006_CLUE2"
+      ],
+      "automatedResult": "pass",
+      "visualReview": "pass"
+    }
+  ],
+  "offlineStorefront": {
+    "movedFiles": [
+      {
+        "appRelativePath": "Contents/Frameworks/MonoEmbedRuntime/osx/libGalaxyCSharpGlue.dylib",
+        "heldPath": "/Users/antonkrutov/Desktop/This is police/localization/candidates/seven-screen-he-20261022T192953161648/offline-storefront/0-libGalaxyCSharpGlue.dylib",
+        "sha256": "180f7523686d64be11392fbb136c7cebf07b849e1b9872e198deda9b9550baa7"
+      },
+      {
+        "appRelativePath": "Contents/Plugins/Galaxy.bundle/Contents/MacOS/libGalaxyCSharpGlue.dylib",
+        "heldPath": "/Users/antonkrutov/Desktop/This is police/localization/candidates/seven-screen-he-20261022T192953161648/offline-storefront/1-libGalaxyCSharpGlue.dylib",
+        "sha256": "180f7523686d64be11392fbb136c7cebf07b849e1b9872e198deda9b9550baa7"
+      }
+    ],
+    "scope": "Stopped disposable QA clone only; original missing-SDK catch/fallback. No account, network, achievement or storefront integration tested. Restore after exact process shutdown.",
+    "originalInstallationChanged": false
+  },
+  "processActivity": {
+    "pid": "26205",
+    "activityActive": "True",
+    "policy": "user-initiated-allowing-idle-system-sleep"
+  },
+  "bootstrap": {
+    "locale": "HebrewVNRevival",
+    "runtimeValue": "1023",
+    "culture": "he-IL",
+    "scene": "Startup",
+    "source": "Fresh game-thread marker; independent of buffered Unity log",
+    "logLocaleAlreadyFlushed": true
+  },
+  "startupLocaleLoadSeconds": 4.862,
+  "pauseGuardTestSha256": "c22f66a76cfd32e71743bb5b888883a72447e742afdfe6b98c7ffcf94b605aaf",
+  "result": "pass",
+  "cleanupPassed": true,
+  "cleanup": {
+    "allExactPathProcessesStopped": true,
+    "allOwnerProfilesExact": true,
+    "campaignSaveCreated": false
+  },
+  "temporaryHookRemoval": "Removed from stopped disposable app; release payload and owner installation unchanged.",
+  "offlineStorefrontRestored": true,
+  "finishedAt": "2026-10-22T19:31:29.031675+00:00",
+  "elapsedSeconds": 89.745
+}

@@ -49,7 +49,7 @@ def main():
    def compensate_ltr_run(self,value):
     if self.spec['baseDirection']!='R' or not any(unicodedata.bidirectional(c) in {'L','EN','AN'} for c in value):return value
     start=0;end=len(value)
-    while start<end and value[start].isspace():start+=1
+    while start<end and (value[start].isspace() or value[start] in ":;,،؛"):start+=1
     while end>start and value[end-1].isspace():end-=1
     return value[:start]+value[start:end][::-1]+value[end:]
   augmenter=GameFontAugmenter(font,module.LOCALE_SPECS[a.locale]);right=augmenter.spec['baseDirection']=='R';mode={'ar':1,'fa':1,'he':2,'hi':3,'th':4}[a.locale]

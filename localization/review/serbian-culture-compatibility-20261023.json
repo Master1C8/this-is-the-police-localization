@@ -1,0 +1,24 @@
+{
+  "kind": "serbian-legacy-culture-compatibility",
+  "at": "2026-10-22T19:13:31.654582+00:00",
+  "legacyUnsupported": "sr-Cyrl-RS",
+  "supportedNumericBase": "hr-HR",
+  "standardDateDataLocale": "sr-Cyrl-RS",
+  "nativeObserved": "hr-HR|N2=1.234.567,89|negative=-12.345|decimal=,|group=.|negativePattern=1|percent=12,5%",
+  "modernSerbianObserved": "sr-Cyrl-RS|N2=1.234.567,89|negative=-12.345|decimal=,|group=.|negativePattern=1|percent=12,5%",
+  "probeBoundary": "Actual original embedded Mono/corelib only; no Unity/game/profile initialization. Native N2, negative N0, number separators/pattern and P1 compared with modern ICU Serbian. These measured values match; not an exhaustive currency/culture API equivalence claim. Existing source UI templates retain dollar markers.",
+  "scope": "Only isolated custom Serbian locale uses the supported base plus ordered standard Serbian date arrays/patterns through the proven cultureDataLocale adapter. All original language paths and authored text remain unchanged.",
+  "inputs": {
+    "/Users/antonkrutov/Desktop/This is police/scripts/visual-qa/CultureNumberProbe.cs": "fe09380a15ce6224be63bbe8fa482439e6d255177b9b34ddb003dc407406f680",
+    "/Users/antonkrutov/Desktop/This is police/localization/probes/serbian-culture-20261023-01/numbers.exe": "0ca12befff5afc14655ff89e88a9b35c14a26a616d0047b0e5aab5a5b8bd81f9",
+    "/Users/antonkrutov/Desktop/This is police/localization/probes/legacy-culture-20261022-02/host": "a9e05c26db17deac8c6811926a7271ce44609eaeeb709be75cf5c89b428376eb",
+    "/Applications/This Is the Police.app/Contents/Frameworks/MonoEmbedRuntime/osx/libmono.0.dylib": "954881bea7281b414171bea8c1e6291f09aeb12dd776cd7d31497dc6d19d3e0d",
+    "/Applications/This Is the Police.app/Contents/Resources/Data/Managed/mscorlib.dll": "88a750ea83d7ecc1d02feb9654d6b8d324e7f017d16db4f27352c6f055b4597c"
+  },
+  "nativeScreenshots": {
+    "evidence": "localization/screenshots/seven-screen-sr-20261023-01/review/evidence.json",
+    "sha256": "955cb0645319772b3c2e4ad27e6f98bb6d9bb90596842aec3a4f2e014b73c6b0",
+    "result": "pass",
+    "observed": "Native exact Serbian locale, newspapers 30. јул/уторак and map 30. јул, all seven frames reviewed; owner profiles exact and no campaign saves."
+  }
+}

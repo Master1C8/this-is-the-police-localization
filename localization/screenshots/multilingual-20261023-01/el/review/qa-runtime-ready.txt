@@ -1,0 +1,4 @@
+locale=GreekVNRevival
+runtimeValue=1019
+culture=el-GR
+scene=Startup

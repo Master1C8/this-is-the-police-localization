@@ -1,0 +1,4 @@
+locale=SwahiliVNRevival
+runtimeValue=1022
+culture=sw-KE
+scene=Startup

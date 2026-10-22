@@ -1,0 +1,20 @@
+{
+  "status": "pass",
+  "fontRuntimeSha256": "05612c29cbd2dc0565338af4485d86bf22589a928bd4b9a52d3e075d2a8ff570",
+  "tests": [
+    "pure Latin name remains LTR",
+    "pure numeric date/version remains LTR",
+    "pure Persian digits remain LTR",
+    "known native span uses complete contextual glyph mapping",
+    "mixed Latin name and numeric runs compensated once",
+    "RTL label separator stays before numeric version",
+    "RTL label separator and Latin name stay separated",
+    "numeric percent stays in its LTR run",
+    "mixed Persian digits compensated once",
+    "supported rich-text tags remain byte exact",
+    "prepared PUA input is not shaped or compensated twice",
+    "unknown span is preserved instead of guessed",
+    "unknown span reaches capture-rejection evidence"
+  ],
+  "scope": "Actual compiled legacy shaping assembly and embedded map on.NET8. Does not replace or prove Unity Mono, atlas loading, native wrapping, clipping or image review."
+}

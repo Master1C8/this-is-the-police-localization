@@ -125,7 +125,10 @@ namespace VNRevival
             if (!RightToLeft || !ContainsLtrContent(value))
                 return value;
             int start = 0;
-            while (start < value.Length && Char.IsWhiteSpace(value[start]))
+            // A separator before an LTR value belongs to the preceding RTL
+            // label. Reversing it with the number glues both words together.
+            while (start < value.Length && (Char.IsWhiteSpace(value[start])
+                || ":;,،؛".IndexOf(value[start]) >= 0))
                 start++;
             int end = value.Length;
             while (end > start && Char.IsWhiteSpace(value[end - 1]))

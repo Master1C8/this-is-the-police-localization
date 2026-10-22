@@ -51,6 +51,15 @@ public static class ScreenshotProtocol
     }
     public static void Observe()
     {
+        // The disposable fixture owns these seven scene states. A native pause
+        // menu can obscure a ready shift without changing its roster markers.
+        // Resume it through its real Close path, then wait for full disappearance.
+        var pause=BaseWindowSingleton<PauseMenu>.Instance;
+        if(pause!=null && pause.IsOpen) {
+            string root=Environment.GetEnvironmentVariable("POLICE_PROBE_DIR");
+            if(!String.IsNullOrEmpty(root))File.AppendAllText(Path.Combine(root,"qa-pause-overlay.log"),Time.realtimeSinceStartup+" native pause closed before guarded capture\n");
+            pause.Close();
+        }
         if(!awaitingOpening)return;
         var intro=UnityEngine.Object.FindObjectOfType<IntroVideoMovie>();
         if(intro==null || !IntroVideoMovie.IsPlaying)return;
@@ -87,6 +96,16 @@ public static class ScreenshotProtocol
     {
         LocaleGuard();
         if(command=="protocol:state") { WriteState(root);return; }
+        if(command=="protocol:test-pause-guard") {
+            if(stage!="shift" || !Ready())throw new Exception("Pause guard control requires a ready unobscured shift");
+            var pause=BaseWindowSingleton<PauseMenu>.Instance;
+            if(pause==null)throw new Exception("Native pause menu unavailable for guard regression");
+            pause.Open();
+            if(Ready())throw new Exception("Pause overlay incorrectly accepted as capture-ready");
+            Observe();
+            File.WriteAllText(Path.Combine(root,"qa-pause-guard-test.json"),"{\"negativeControl\":\"native pause overlay rejected\",\"resume\":\"native Close called; controller must await unobscured positive control\"}");
+            return;
+        }
         if(command.StartsWith("protocol:capture:")) {
             if(!Ready())throw new Exception("Unknown/unready capture state; no screenshot");
             var shaper=Type.GetType("VNRevival.TextShaper, VnrFontRuntime",false);
@@ -203,6 +222,8 @@ public static class ScreenshotProtocol
     }
     private static bool Ready()
     {
+        var pause=BaseWindowSingleton<PauseMenu>.Instance;
+        if(pause!=null && pause.gameObject.activeInHierarchy)return false;
         string scene=SceneManager.GetActiveScene().name;
         if(stage=="opening")return frozenOpening && IntroVideoMovie.IsPlaying;
         if(stage=="menu")return scene=="MainMenu" && MainMenu.Initialized && !IntroVideoMovie.IsPlaying && !StoryScenePlayer.IsPlaying && UnityEngine.Object.FindObjectOfType<StartupScreen>()==null;
