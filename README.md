@@ -71,7 +71,7 @@ boundary; they do not prove real Codex context retention or measured token savin
 tokens, review binding and interrupted multi-output generation recovery. No publication,
 deployment, server lifecycle action or new repository is part of these commands.
 
-Ongoing execution uses immutable `context-reuse-v13` with the same model, medium
+Ongoing execution uses immutable `context-reuse-v17` with the same model, medium
 reasoning, own locale sessions and shared source inventory. Automatic compaction
 is now 60,000 tokens. Real journal receipts show that the previous 90,000 threshold
 worked, but allowed 80–90k request inputs between compactions. Compaction does not
@@ -107,7 +107,7 @@ locale session; it neither supplies target wording nor grants review acceptance.
 Use the pinned packet context for translation. Ordinary/semantic/source blockers need
 actual evidence first; no unchanged blind retry or direct concurrent execution-state edit.
 
-The frozen local supervisor is `monitor-tooling-v9/monitor.py`; its current report is
+The frozen local supervisor is `monitor-tooling-v11/monitor.py`; its current report is
 `localization/multilingual/monitor.json`. It makes no model/API requests. Every30 seconds
 it checks verified slots, session identities, incremental instruction-read events and
 nonoverlapping rate windows (at least3,000 source words and3 accepted batches).
@@ -425,3 +425,66 @@ clears it. Supervisor expected capacity applies the same predicate, so a blocked
 language is never demanded to fill an empty slot. Regression: one running repair and
 one fresh queued language yield expected capacity1; fresh remains unselectable until
 repair acceptance. The bounded clarification file is version-pinned in frozen v13.
+
+RGI/cost-cohort repair: `scripts/map-rgi-resources.py` resolves exact typed Sprite ->
+Texture pointers for all5 actual RGIDatabase records. The original RGInvestigation
+consumer fixes the frame universe at16; all85 main/frame PNGs are mapped without
+inventing randomized order. RGI0004_FRAME10 is the original sport motorcycle at
+resources.assets/305.png. The same Traditional Chinese session completed its last
+caption after actual image inspection. The immutable all-locale source index adds
+these bindings and carries routes for every configured locale, without modifying old
+live snapshots, artwork, source rows or glossary layers.
+
+Arabic's old guard compared3 long investigation batches (7241 source words) with6
+short name/UI batches (3802 words). Raw per-word growth was real but workloads differed;
+see exact hashes in `cost-guard-cohort-reconciliation.json`. New guard references are
+calibrated independently by actual committed source category and ordinary/mixed
+cohorts. Transitions reset the comparison window, retaining each cohort baseline.
+Numeric1.5x/1.35x thresholds and three-window rule remain unchanged. Short cohorts may
+not supply a cost window; telemetry totals still include all work. Old holds/usage
+remain historical evidence. This change does not claim overall token savings.
+
+Queued fresh work temporarily barred by a pending repair must wait without discarding
+an executor lane. Regression: a first selection returning no eligible locale followed
+by eligibility must still run and finish the same queued fake-worker assignment.
+After the final existing blocker clears, available lanes may start the next locales
+from the fixed authorized queue and again fill the six-request capacity.
+
+
+Token-efficiency repair (October 22): retain raw authoring packets unchanged, but use
+`context --locale <locale> --output <absolute-locale-packet.json>` to write them and
+print a compact JSONL view once. `view --locale <locale> --packet <path>` displays an
+already saved packet. Every source string, protected token, existing target and case
+membership is retained; repeated exact case contracts are interned once. Do not dump
+the raw packet and then repeat its source rows, generated helper code or completed
+batches. Actual author fidelity/native review and all original assembler gates remain.
+Same-input display comparisons reduced UTF-8 output bytes by 29–39%; these are byte
+measurements, not billed token savings or a controlled end-to-end model benchmark.
+
+Investigation selection has a soft 24-image budget from the exact original map,
+keeping each whole investigation indivisible. A single larger investigation remains
+whole. The held mixed packet previously selected nine investigations/99 images; the
+new first packet selects two/20 images plus the three outstanding text quests. The
+remaining cases stay pending. The `bindings` command verifies the original map and
+all selected PNG hashes locally, writes every selected image path/hash and complete
+database record, and prints only counts. Authors still inspect every actual image;
+Sprite/Texture/rect graphs are opened only for a concrete unresolved binding.
+
+Cost guards now consume `usage-boundaries-<execution-version>.jsonl`, sampled when a
+worker requests the next packet after assembly or completes its turn. Live cumulative
+usage remains visible diagnostically but cannot be divided by lagging committed words
+to stop dispatch. Source cohorts keep separate baselines; unchanged 1.5x total/1.35x
+uncached-input thresholds still require three nonoverlapping high windows. The old
+hold and attempt usage remain preserved. Compaction can reduce prefix cache reuse
+(official reference: https://developers.openai.com/api/docs/guides/prompt-caching),
+so cache-hit percentage alone is not a measure of monetary cost or useful work.
+
+During this repair's live verification `control.json` sets `allowNewLocales:false`.
+The coordinator and supervisor both honor it even when six-process capacity is not
+available. Resume the exact existing sessions; never start a fresh language merely
+to fill a slot while this explicit hold or a real blocker remains. Existing native
+requests retain their original frozen dependencies through an exact identity handoff.
+Regressions cover source/contract preservation, changed PNG rejection, whole-case
+image budgeting, fresh-locale exclusion, aligned cost windows and six actual fake
+CLI children. Fake inference proves orchestration only; verify real packets and
+usage separately before claiming an end-to-end saving.
