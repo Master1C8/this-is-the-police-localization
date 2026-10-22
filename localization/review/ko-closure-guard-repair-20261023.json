@@ -11,11 +11,11 @@
   "reproducedClosureIds": 736,
   "selectorSha256": "50d5fca4ab6f2ab3d63e9eb2cde7f9f96693677f4389c2ce94f0b9c30649318e",
   "scope": "Actual full handoff hashes,10297-row structural gate, prior immutable repair identity and exact three-row delta verified. Actual source-topology selector reproduced full canonical closure. This is controller validation, not independent semantic acceptance.",
-  "at": "2026-10-22T19:57:57.538053+00:00",
-  "executionVersion": "editorial-v4",
+  "at": "2026-10-22T20:27:44.549454+00:00",
+  "executionVersion": "editorial-v8",
   "handoffReceipt": {
-    "path": "/Users/antonkrutov/Desktop/This is police/localization/multilingual/finalization/closure-handoff-20261022T195438115304/receipt.json",
-    "sha256": "99fec872cef9cfe0d2a895422f4c26a286e2b6feaba17094c9d0904bd30fd83e"
+    "path": "/Users/antonkrutov/Desktop/This is police/localization/multilingual/finalization/cost-epoch-handoff-20261022T202301868910/receipt.json",
+    "sha256": "7c2b30614c4bc9196dabb51459c9b9faaa646176c652e9629b83b6e5d3f37217"
   },
   "survivingPriorPids": [
     16071,
@@ -24,70 +24,68 @@
   ],
   "activeAtCutoff": [
     {
-      "locale": "es-419",
-      "phase": "correction",
-      "pid": 31799,
-      "semanticPercent": 100.0,
-      "sessionId": "01a16462-4564-7a22-987b-dabe9cd4e5d2",
-      "resumedSessionId": "01a16462-4564-7a22-987b-dabe9cd4e5d2",
-      "instructionRereadAlerts": []
-    },
-    {
-      "locale": "ko",
-      "phase": "independent-delta",
-      "pid": 31800,
-      "semanticPercent": 100.0,
-      "sessionId": "01a164f2-0e16-73c2-8260-d94ce6ac23a2",
-      "resumedSessionId": "01a164f2-0e16-73c2-8260-d94ce6ac23a2",
-      "instructionRereadAlerts": []
-    },
-    {
       "locale": "pl",
-      "phase": "independent",
-      "pid": 31801,
-      "semanticPercent": 100.0,
-      "sessionId": "01a1652e-7bbe-71f2-a33d-4058b4fca5bf",
-      "resumedSessionId": null,
-      "instructionRereadAlerts": []
+      "phase": "correction",
+      "pid": 37123,
+      "live": true,
+      "rereadAlerts": []
     },
     {
       "locale": "zh-TW",
       "phase": "semantic",
-      "pid": 16071,
-      "semanticPercent": 83.83,
-      "sessionId": "01a164f3-2f52-7aa2-95d3-b2521332479e",
-      "resumedSessionId": null,
-      "instructionRereadAlerts": []
+      "pid": 35139,
+      "live": true,
+      "rereadAlerts": []
     },
     {
       "locale": "it",
-      "phase": "semantic",
-      "pid": 16182,
-      "semanticPercent": 98.53,
-      "sessionId": "01a164f3-317a-74e1-80a3-fd40938b616c",
-      "resumedSessionId": null,
-      "instructionRereadAlerts": []
+      "phase": "independent",
+      "pid": 35175,
+      "live": true,
+      "rereadAlerts": []
     },
     {
       "locale": "th",
-      "phase": "semantic",
-      "pid": 16751,
-      "semanticPercent": 100.0,
-      "sessionId": "01a164f3-e735-76f1-b841-68ebba7e53b4",
-      "resumedSessionId": null,
-      "instructionRereadAlerts": []
+      "phase": "correction",
+      "pid": 37124,
+      "live": true,
+      "rereadAlerts": []
     }
   ],
   "alertsAtCutoff": [],
   "tests": {
     "command": "python3 scripts/test-finalize-localizations.py",
     "result": "pass",
-    "testCases": 9,
-    "negativeControls": "Unbound/rejected/substituted adjudication, unknown/missing delta dependency and unbound selector rejected."
+    "testCases": 14,
+    "negativeControls": "Unbound/rejected/substituted adjudication, unknown/missing delta dependency and unbound selector rejected.",
+    "legacyAdjudication": "Explicit classification in hash-bound author adjudication accepted for immutable non-text finding IDs; unchanged canonical text findings still rejected."
   },
   "accounting": {
     "coordinator": "Mixed local diagnosis/orchestration; exact input/cached/output/total attribution unavailable. No extra subagents launched.",
-    "workerCompletionsReportedThrough": "2026-10-22T19:21:45UTC; newer completions must be reported separately.",
+    "workerCompletionsReportedThrough": "2026-10-22T20:25:26UTC. All completion deltas through cutoff reported; cached input/output reasoning are subsets. Coordinator mixed/unmeasured; reporting tail/platform overhead unmeasured.",
     "tail": "Reporting tail and platform overhead unmeasured."
+  },
+  "runtimeEnvironmentRegression": {
+    "negativeSystemInterpreter": {
+      "exitCode": 1,
+      "reason": "No module named 'UnityPy'",
+      "stateByteExact": true
+    },
+    "positiveLaunchPid": 34093,
+    "executable": "/Users/antonkrutov/Desktop/This is police/.venv-localization/bin/python",
+    "cause": "Coordinator launcher resolved the virtualenv Python symlink to its base interpreter, losing virtualenv site-packages. Preserve the venv path; import real validator dependencies before inference.",
+    "completedRequests": "KO delta1 and es-419 correction1 checkpoint results consumed once; existing usage records updated, no new model request or duplicate usage for validation.",
+    "positivePreflight": "Actual project interpreter imported the frozen real validator and UnityPy before supervision"
+  },
+  "completedCheckpointRecovery": {
+    "ko": "editorial-reviewed-package-runtime-pending",
+    "es-419": "editorial-reviewed-package-runtime-pending",
+    "sameUsageRecords": "Original request identities retained; no validation retry is counted as another inference request."
+  },
+  "polishLegacyCheckpoint": {
+    "checkpointSha256": "5a78b2ff0ca5aab4e58bcb76ec65d6b95b9d14465a9a1a09f861520fa2b880f9",
+    "explicitMissingDependencies": 12,
+    "priorReviewSha256": "49ce24edc7b01e018e730a87835fc133c88c7c5d8bcc9d50207b46f862efcfff",
+    "scope": "Author resumes the same correction session to finish selector/cumulative/delta handoff. No target changes or independent acceptance inferred."
   }
 }

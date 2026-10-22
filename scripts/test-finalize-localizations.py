@@ -171,6 +171,18 @@ assert (base/'six-overlapped').exists()
                 value['files'].update({str(p):M.sha(p) for p in [review,adjudication,spec,selector]})
             bind_resolution()
             self.assertEqual(M.validate_delta(value,request),['a','c'])
+            legacy=dict(finding,id='PL-IND-01',missingDependencies=[{'uid':'c','id':'C'}]);legacy.pop('kind')
+            M.write(review,{'reviewedUids':['a','b'],'findings':[{'id':'A'},legacy]})
+            entry=dict(legacy,kind='closure',decision='accept',resolution='Accepted exact dependency',closureUids=['c'])
+            bind_resolution();self.assertEqual(M.validate_delta(value,request),['a','c'])
+            entry.pop('kind');bind_resolution()
+            with self.assertRaisesRegex(ValueError,'explicit closure classification'):M.validate_delta(value,request)
+            legacy['id']='B';entry=dict(legacy,kind='closure',decision='accept',resolution='Cannot waive a text finding',closureUids=['c'])
+            M.write(review,{'reviewedUids':['a','b'],'findings':[{'id':'A'},legacy]});bind_resolution()
+            with self.assertRaisesRegex(ValueError,'text finding cannot be relabeled'):M.validate_delta(value,request)
+            M.write(review,{'reviewedUids':['a','b'],'findings':[{'id':'A'},finding]})
+            entry=dict(finding,decision='accept',resolution='Retain unchanged c as a new dependency',closureUids=['c'])
+            bind_resolution()
             del value['files'][str(adjudication)]
             with self.assertRaisesRegex(ValueError,'hash-bound accepted adjudication'):M.validate_delta(value,request)
             bind_resolution();entry['decision']='reject';bind_resolution()
@@ -213,6 +225,83 @@ assert (base/'six-overlapped').exists()
                 self.assertEqual(request.poll(),0)
             self.assertTrue(request.succeeded)
             self.assertIsNone(request.returncode)
+
+
+
+    def test_cost_cycles_keep_genuine_growth_guard_and_reject_one_cache_miss(self):
+        monitor=M.module('cycle_monitor_test',Path(__file__).with_name('monitor-localization.py'))
+        receipts=[]
+        for minute in range(1,6):
+            for second in [10,20,30]:receipts.append({'at':f'2026-10-22T00:{minute-1:02d}:{second:02d}+00:00','cohort':'story','sourceWords':1200})
+        def run(high,epoch=None):
+            item={'epochAt':epoch};u={'input_tokens':0,'cached_input_tokens':0,'output_tokens':0};alerts=[]
+            M.consume_compaction_cycle(item,{'at':'2026-10-22T00:00:00Z','usage':dict(u)},receipts,monitor)
+            for n in range(1,6):
+                u['input_tokens']+=24000 if n in high else 12000
+                u['cached_input_tokens']+=10000;u['output_tokens']+=1000
+                alert=M.consume_compaction_cycle(item,{'at':f'2026-10-22T00:{n:02d}:00Z','usage':dict(u)},receipts,monitor)
+                if alert:alerts.append(alert)
+            return item,alerts
+        item,alerts=run({2});self.assertEqual(alerts,[]);self.assertEqual(len(item['windows']),5)
+        item,alerts=run({2,3,4});self.assertEqual(len(alerts),1)
+        self.assertIn('three complete comparable',alerts[0]['reason'])
+        self.assertEqual(alerts[0]['window']['sourceWords'],3600)
+        item,alerts=run({2,3,4},'2026-10-22T00:02:30Z')
+        self.assertEqual(alerts,[]);self.assertEqual(len(item['excludedCycles']),1)
+        self.assertEqual(item['excludedCycles'][0]['usage']['input_tokens'],24000)
+        self.assertEqual(len(item['windows']),4)
+
+    def test_compaction_cursor_preserves_partial_records_without_recount(self):
+        with tempfile.TemporaryDirectory() as temp:
+            p=Path(temp)/'journal.jsonl';cursor={}
+            p.write_text(json.dumps({'type':'compacted','timestamp':'2026-10-22T00:00:00Z'})+'\n')
+            self.assertEqual(M.read_compaction_points(p,cursor),[])
+            value={'type':'event_msg','payload':{'type':'token_count','info':{'total_token_usage':{'input_tokens':100,'cached_input_tokens':80,'output_tokens':3}}}}
+            raw=json.dumps(value)
+            with p.open('a') as f:f.write(raw[:20])
+            self.assertEqual(M.read_compaction_points(p,cursor),[])
+            with p.open('a') as f:f.write(raw[20:]+'\n')
+            points=M.read_compaction_points(p,cursor);self.assertEqual(len(points),1)
+            self.assertEqual(points[0]['usage']['input_tokens'],100)
+            self.assertEqual(M.read_compaction_points(p,cursor),[])
+            cursor['inode']+=1
+            with self.assertRaisesRegex(ValueError,'identity/length changed'):M.read_compaction_points(p,cursor)
+
+    def test_coordinator_exit_uses_process_state_instead_of_zombie_command(self):
+        with patch.object(M.subprocess,'run',return_value=SimpleNamespace(returncode=0,stdout='Z+\n')):
+            self.assertTrue(M.process_exited(12))
+        with patch.object(M.subprocess,'run',return_value=SimpleNamespace(returncode=1,stdout='')):
+            self.assertTrue(M.process_exited(12))
+        with patch.object(M.subprocess,'run',return_value=SimpleNamespace(returncode=0,stdout='S\n')):
+            self.assertFalse(M.process_exited(12))
+
+    def test_runtime_preflight_fails_before_state_or_inference(self):
+        with patch.object(M,'verified_manifest',return_value={}), \
+             patch.object(M,'frozen_module',side_effect=ModuleNotFoundError("No module named 'UnityPy'")), \
+             patch.object(M,'read') as read, patch.object(M.subprocess,'Popen') as spawn:
+            with self.assertRaisesRegex(ModuleNotFoundError,'UnityPy'):M.supervise()
+            read.assert_not_called();spawn.assert_not_called()
+        with patch.object(M,'frozen_module',return_value=object()) as load:
+            M.preflight_runtime();self.assertEqual(load.call_args.args[1],'validate-localization-assets.py')
+
+    def test_terminal_checkpoint_reconciliation_does_not_repeat_usage(self):
+        with tempfile.TemporaryDirectory() as temp:
+            b=Path(temp);directory=b/'locales/x';a=directory/'attempts/semantic/0001';a.mkdir(parents=True)
+            M.write(a/'launch.json',{'sessionId':'same-session','reviewedBefore':1})
+            (a/'events.jsonl').write_text(json.dumps({'type':'turn.completed'})+'\n')
+            (a/'result.txt').write_text('completed')
+            M.write(directory/'turn-result.json',{'status':'continue','reason':'actual new read coverage'})
+            record={'locale':'x','phase':'semantic','attempt':str(a),'exitCode':0,'sessionId':'same-session',
+                    'outcome':'CLI exited; checkpoint validation pending','usage':{'input_tokens':123,'cached_input_tokens':100,'output_tokens':7,'total_tokens':130}}
+            task={'phase':'semantic','activeAttempt':str(a),'status':'needs-attention'}
+            state={'attempts':[record]}
+            with patch.object(M,'BASE',b),patch.object(M,'session_from_events',return_value='same-session'), \
+                 patch.object(M,'packet',return_value={'reviewed':2}):
+                M.accept_recorded_checkpoint('x',task,state)
+                self.assertEqual(task['status'],'queued');self.assertEqual(len(state['attempts']),1)
+                self.assertEqual(record['usage']['total_tokens'],130)
+                with self.assertRaisesRegex(ValueError,'unique successfully exited pending checkpoint'):
+                    M.accept_recorded_checkpoint('x',task,state)
 
     def test_unrelated_active_locale_can_read_during_local_guard(self):
         with tempfile.TemporaryDirectory() as temp:

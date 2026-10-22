@@ -3,91 +3,75 @@
 ## Current multilingual finalization — October 23, 2026
 
 Owner-authorized text finalization uses `scripts/finalize-localizations.py`.
-It applies the same universal semantic/correction/independent-diff procedure as
-Russian, using the exact shared English inventory and accepted locale glossaries.
-The compact source/consumer lessons are in
-`localization/review/multilingual-finalization-lessons.md`. Credits and all textures
-remain excluded. The Russian source-role closure is reused after exact inventory
-hash comparison; the historical draft description below is not current readiness.
+The current immutable coordinator is `editorial-v8`, selected by `executionVersion`
+in `localization/multilingual/finalization/state.json` and its version-specific
+manifest. The historical root manifest and earlier execution snapshots remain
+unchanged because prior handoffs bind them. `status` separates draft and semantic
+coverage. Run the frozen entry through the literal `.venv-localization/bin/python`
+path; resolving that symlink loses the virtualenv package search path.
 
-`prepare` freezes the runner and all later-loaded helpers; `run` starts its sole
-locked coordinator; `status` shows draft and semantic-read percentages separately.
-The active frozen entry point is selected by `executionVersion` in
-`localization/multilingual/finalization/state.json`, with its version-specific
-manifest. The historical root manifest remains immutable. Continuing requests resume
-their exact own locale/phase session. A distinct session performs independent diff
-review. Neither the coordinator nor validators author translated wording.
+All locales share Russian's exact source inventory, approved glossary layers and
+universal semantic/correction/independent-diff procedure. Compact game lessons are
+in `localization/review/multilingual-finalization-lessons.md`. Credits and all
+raster/vector artwork remain excluded. The coordinator never authors translation.
+Source, glossary, worker dependencies and every audit-cycle artifact stay hash-bound.
 
-The global maximum is six CLI requests, shared with surviving draft workers.
-The finalization runner reserves slots for every unfinished locale that the existing
-draft coordinator can redispatch, even between requests. Surviving children prevent
-blind restart. New locale starts stop on an actual blocker or supervision alert.
-Read monitoring reuses the verified content-coverage detector; cost windows use
-committed semantic packet boundaries and separate workload cohorts. Unknown usage
-is not zero; cached input and reasoning remain subsets, never extra totals.
+The limit is six total CLI requests, including surviving draft workers. One locked
+observer owns dispatch. Continuing work resumes its exact locale/phase session,
+retaining instructions and the full compact glossary. A distinct session performs
+independent review. Existing unrelated reads continue under a local guard; fresh
+locales wait while an actual alert or pending repair remains. Do not fill a spare
+slot by starting another language while that condition holds.
 
-All 10,297 occurrences retain structural/protected-value coverage. Semantic-read
-progress counts the actual reviewed 8,229 nonempty noncredit distinct keys; exact
-empties and excluded credits are preservation checks. Workers retain one full compact
-glossary, write immutable packet-bound coverage and gather findings before consolidated
-corrections. Corrected candidates and reproducible closures remain beside the review,
-without rewriting draft generations or accepted screenshot bundles. Independent
-findings return to the same author session for consolidated correction, then the
-same independent reviewer checks the exact repair delta. Existing unrelated reads
-continue; fresh locales wait until the repair is clean. Editorial
-acceptance, final fonts, package, runtime, screenshots and delivery remain separate.
+Structural checks cover all10297 occurrences. Semantic progress counts the actually
+read8229 nonempty noncredit distinct keys. One full read collects findings before
+consolidated corrections. The independent reviewer reads the first reproducible
+closure, then exactly corrected IDs + new closure IDs + explicitly invalidated
+prior IDs. Reuse verified unchanged evidence; never repeat a full read for a local
+repair. Editorial acceptance, resources/package, runtime and screenshots are separate.
 
-The current frozen coordinator is `editorial-v4`; its version-specific manifest
-preserves the original root manifest byte-for-byte because earlier independent
-handoffs bind that file. Version1 incorrectly treated normal independent findings
-as infrastructure exceptions and propagated a global hold into unrelated reads.
-`resume-findings` reconciles that exact terminal incident, archives its state,
-prepares immutable helpers and queues the same sessions. It refuses unrelated
-guards and surviving requests. It neither clears a semantic finding nor edits wording.
-Corrections use new cycle candidates and preserve every previous review/closure.
-Delta validation enforces actual changed IDs + new closure IDs + explicitly
-invalidated prior IDs against exact candidate comparisons and previous read coverage.
-The final structural handoff also enforces the seven-cell LCD labels.
-Version3 accepts a byte-identical immutable handoff copy at another path only
-after exact expected SHA-256 comparison; changed contents still fail. Version2
-incorrectly rejected that valid archive copy by filename. `resume-identical-handoff`
-verifies this exact incident, transfers only the local observer and adopts every
-surviving exact CLI request without resubmitting it. Original execution helpers
-and all later-loaded dependencies stay immutable. Adopted requests retain an
-unknown native exit code; terminal events and a completed result establish their
-observer outcome without fabricating an OS return code.
+Finding IDs need not be translation IDs. Text findings require actual corrections.
+Closure-only findings require an exact accepted hash-bound adjudication, unique
+canonical occurrence UIDs in both closure and delta, and a reproducible hash-bound
+selector/specification. Accept classification from the original finding or its
+bound adjudication; preserve legacy reviews unchanged. Structured missingDependencies
+must map UID and text ID to the canonical inventory. Reject unresolved/rejected/
+substituted findings, missing dependencies and attempts to relabel an unchanged text
+finding as structural. Regression: KO's two correct buttons and PL's twelve missing
+consumer/regression dependencies require closure additions, not invented wording edits.
 
-Version4 separates text corrections from explicit closure-only findings. A
-`closure:` finding (or `kind=closure`) requires an exact accepted adjudication
-bound to the previous independent review, unique known occurrence UIDs in both
-the current closure and exact delta, and hash-bound selector code/specification.
-Legacy findings may name literal `TextDatabase/NNNNN` occurrences instead of an
-explicit `closureUids` list. Unknown findings, rejected/substituted adjudications,
-missing delta dependencies and unbound selectors still stop the queue. The
-independent reviewer must reproduce the selector and review the complete delta;
-mechanical closure repair does not establish semantic acceptance.
-Regression: Korean R10 correctly requested unchanged Close/Proceed dependencies,
-but version3 required the synthetic finding ID to appear among changed target IDs.
-The verified repair reproduces736 closure occurrences and selects exactly three
-delta rows (two new dependencies plus the actual name correction). Never change
-correct button wording just to satisfy a structural finding. The narrow
-`resume-closure-findings` operation verifies that exact terminal incident, freezes
-a new execution version and transfers only the verified local observer while
-adopting surviving requests. Continuing authors/reviewers retain their own sessions
-and instructions; no fresh language starts while a repair remains pending.
+Read monitoring rejects repeated unchanged manuals/glossaries. Token normalization
+compares complete nonoverlapping context-compaction cycles using actual cumulative
+usage and committed same-session/same-cohort source receipts. Short packet windows
+at different context/cache positions are not comparable. Mixed/insufficient cycles,
+post-full-read correction work and cycles crossing a verified guard-recovery epoch
+are excluded only from the ordinary-reading denominator; all measured request usage
+and original cycle counters remain. Historical comparison values receive explicit
+applicability annotations. Total1.5x, uncached1.35x and three sustained-cycle thresholds
+are unchanged. One cache miss is an expense, not three sustained comparable cycles.
+The incremental journal cursor reads at most8MiB, preserves partial records and
+rejects journal identity changes; transcript text is never sent to workers.
 
-Offline tests in `scripts/test-finalize-localizations.py` verify legacy slot
-reservations, six overlapping fake CLI children, no inherited-session bootstrap,
-receipt rejection with a matching positive control, workload classes and usage deltas.
-Additional regressions exercise findings → same-author correction with fresh-language
-dispatch barred, exact delta selection with an overread negative control, and continued
-unrelated reads under a locale-specific guard. Hash-identical moved snapshots have
-a changed-content negative control. A native-adoption test covers a surviving
-request, reused unrelated PID and unknown exit accounting. There are nine tests.
-The closure regression also pairs its unchanged-dependency positive control with
-unbound/rejected/substituted adjudication, unknown/missing UID and selector failures.
-They replace inference at the runner boundary; real read behavior, language quality
-and actual token rates require the live receipts.
+Before dispatch, import the real frozen validator and its dependencies. A native
+negative control proves that system Python without UnityPy stops before any state
+mutation or inference; the project interpreter passes. Completed terminal results
+are revalidated against their unique original attempt/session/usage record without
+rerunning inference or counting usage twice. Observer handoffs verify exact process
+commands and preserve all surviving children and their later-loaded helpers. Use OS
+process state for a macOS zombie; its transient command/parent change is not PID reuse.
+A partial handoff intent requires exact reconciliation before a replacement observer.
+
+`localization/review/ko-closure-guard-repair-20261023.json` and
+`localization/review/zh-cost-window-repair-20261023.json` retain concrete proofs,
+request identities, recovery receipts and measurement limits. Historical incident
+commands are narrowly version-bound; do not rerun them against another state.
+Fourteen offline runner tests cover six overlapping fake children, exact coverage,
+changed/closure deltas, legacy adjudication, preserved live requests, environment
+preflight, exact-once terminal reconciliation, genuine versus single-cycle cost
+growth, recovery epochs, incremental telemetry and macOS exit-state handling.
+Mocks establish only their stated runner boundary; real language quality, native
+runtime and live token behavior require their own receipts. Cached input and
+reasoning are subsets; unknown coordinator usage is not zero or an invented estimate.
 
 After a workstation restart, use `scripts/recover-localization-restart.py` first
 without `--apply`. It locks both coordinators and the draft monitor, proves that

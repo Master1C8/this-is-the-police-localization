@@ -1,0 +1,261 @@
+{
+  "status": "pass",
+  "at": "2026-10-22T20:27:44.551292+00:00",
+  "cause": "Packet-count windows compared different positions within context growth/compaction. Same story cohort included compaction cold-prefix requests and one partial cache miss, making three short uncached windows appear sustained. No repeated manual/glossary reads detected.",
+  "boundedJournalScan": "Last8MiB once; subsequent cursor reads only appended complete records. No journal text passed to translation workers.",
+  "oldGuard": [
+    {
+      "locale": "zh-TW",
+      "at": "2026-10-22T20:04:15.816280+00:00",
+      "reason": "Sustained normalized token growth over three nonoverlapping windows",
+      "window": {
+        "sourceWords": 3663,
+        "batches": 3,
+        "usage": {
+          "input_tokens": 156756,
+          "cached_input_tokens": 106112,
+          "output_tokens": 1852
+        },
+        "tokensPer1000SourceWords": 43300.0273000273,
+        "uncachedInputPer1000SourceWords": 13825.825825825825,
+        "aboveReference": true,
+        "at": "2026-10-22T20:04:15.816280+00:00",
+        "cohort": "semantic-story"
+      },
+      "reference": {
+        "sourceWords": 4061,
+        "batches": 3,
+        "usage": {
+          "input_tokens": 111660,
+          "cached_input_tokens": 98816,
+          "output_tokens": 1499
+        },
+        "tokensPer1000SourceWords": 27864.811622753015,
+        "uncachedInputPer1000SourceWords": 3162.767791184437,
+        "aboveReference": false,
+        "at": "2026-10-22T19:57:14.675494+00:00",
+        "cohort": "semantic-story"
+      }
+    },
+    {
+      "locale": "zh-TW",
+      "reason": "Worker blocker: Frozen helper next returned dispatch-held: Sustained normalized token growth over three nonoverlapping windows (guard timestamp 2026-10-22T20:04:15.816280+00:00). Current semantic-story window: 3663 source words, 3 batches, 156756 input tokens including 106112 cached, 1852 output tokens, 43300.0273000273 tokens per 1000 source words, 13825.825825825825 uncached input per 1000 source words. Reference: 4061 source words, 3 batches, 111660 input including 98816 cached, 1499 output, 27864.811622753015 tokens per 1000 source words, 3162.767791184437 uncached input per 1000 source words."
+    }
+  ],
+  "completeCycleWindows": [
+    {
+      "sourceWords": 6296,
+      "batches": 4,
+      "usage": {
+        "input_tokens": 251739,
+        "cached_input_tokens": 208128,
+        "output_tokens": 2923
+      },
+      "tokensPer1000SourceWords": 40448.22109275731,
+      "uncachedInputPer1000SourceWords": 6926.778907242694,
+      "aboveReference": false,
+      "at": "2026-10-22T19:14:40.289Z",
+      "fromAt": "2026-10-22T19:11:34.068Z",
+      "cohort": "semantic-ordinary",
+      "measurement": "complete-compaction-cycle"
+    },
+    {
+      "sourceWords": 4920,
+      "batches": 5,
+      "usage": {
+        "input_tokens": 548562,
+        "cached_input_tokens": 489856,
+        "output_tokens": 3320
+      },
+      "tokensPer1000SourceWords": 112171.13821138212,
+      "uncachedInputPer1000SourceWords": 11932.113821138211,
+      "aboveReference": false,
+      "at": "2026-10-22T19:21:30.047Z",
+      "fromAt": "2026-10-22T19:18:00.758Z",
+      "cohort": "semantic-text-quest",
+      "measurement": "complete-compaction-cycle"
+    },
+    {
+      "sourceWords": 5173,
+      "batches": 5,
+      "usage": {
+        "input_tokens": 411540,
+        "cached_input_tokens": 373760,
+        "output_tokens": 3453
+      },
+      "tokensPer1000SourceWords": 80222.88807268509,
+      "uncachedInputPer1000SourceWords": 7303.305625362459,
+      "aboveReference": false,
+      "at": "2026-10-22T19:25:05.027Z",
+      "fromAt": "2026-10-22T19:21:30.047Z",
+      "cohort": "semantic-text-quest",
+      "measurement": "complete-compaction-cycle"
+    },
+    {
+      "sourceWords": 5175,
+      "batches": 4,
+      "usage": {
+        "input_tokens": 354436,
+        "cached_input_tokens": 318720,
+        "output_tokens": 2998
+      },
+      "tokensPer1000SourceWords": 69069.37198067633,
+      "uncachedInputPer1000SourceWords": 6901.642512077295,
+      "aboveReference": false,
+      "at": "2026-10-22T19:32:29.407Z",
+      "fromAt": "2026-10-22T19:28:53.841Z",
+      "cohort": "semantic-investigation",
+      "measurement": "complete-compaction-cycle"
+    },
+    {
+      "sourceWords": 4312,
+      "batches": 4,
+      "usage": {
+        "input_tokens": 433774,
+        "cached_input_tokens": 400768,
+        "output_tokens": 3191
+      },
+      "tokensPer1000SourceWords": 101336.96660482374,
+      "uncachedInputPer1000SourceWords": 7654.452690166976,
+      "aboveReference": false,
+      "at": "2026-10-22T19:36:14.885Z",
+      "fromAt": "2026-10-22T19:32:29.407Z",
+      "cohort": "semantic-investigation",
+      "measurement": "complete-compaction-cycle"
+    },
+    {
+      "sourceWords": 5413,
+      "batches": 4,
+      "usage": {
+        "input_tokens": 502129,
+        "cached_input_tokens": 453504,
+        "output_tokens": 2651
+      },
+      "tokensPer1000SourceWords": 93253.27914280436,
+      "uncachedInputPer1000SourceWords": 8983.003879549233,
+      "aboveReference": false,
+      "at": "2026-10-22T19:40:15.303Z",
+      "fromAt": "2026-10-22T19:36:14.885Z",
+      "cohort": "semantic-investigation",
+      "measurement": "complete-compaction-cycle"
+    },
+    {
+      "sourceWords": 7557,
+      "batches": 5,
+      "usage": {
+        "input_tokens": 247768,
+        "cached_input_tokens": 215680,
+        "output_tokens": 3164
+      },
+      "tokensPer1000SourceWords": 33205.240174672486,
+      "uncachedInputPer1000SourceWords": 4246.129416435093,
+      "aboveReference": false,
+      "at": "2026-10-22T19:48:17.852Z",
+      "fromAt": "2026-10-22T19:44:39.115Z",
+      "cohort": "semantic-ordinary",
+      "measurement": "complete-compaction-cycle"
+    },
+    {
+      "sourceWords": 6684,
+      "batches": 5,
+      "usage": {
+        "input_tokens": 249313,
+        "cached_input_tokens": 215552,
+        "output_tokens": 2585
+      },
+      "tokensPer1000SourceWords": 37686.714542190304,
+      "uncachedInputPer1000SourceWords": 5051.017354877319,
+      "aboveReference": false,
+      "at": "2026-10-22T19:59:44.866Z",
+      "fromAt": "2026-10-22T19:56:25.536Z",
+      "cohort": "semantic-story",
+      "measurement": "complete-compaction-cycle"
+    },
+    {
+      "sourceWords": 6502,
+      "batches": 5,
+      "usage": {
+        "input_tokens": 220622,
+        "cached_input_tokens": 157696,
+        "output_tokens": 3328
+      },
+      "tokensPer1000SourceWords": 34443.24823131344,
+      "uncachedInputPer1000SourceWords": 9677.945247616119,
+      "aboveReference": true,
+      "at": "2026-10-22T20:03:33.468Z",
+      "fromAt": "2026-10-22T19:59:44.866Z",
+      "cohort": "semantic-story",
+      "measurement": "complete-compaction-cycle"
+    }
+  ],
+  "newAlert": null,
+  "newMeasurement": "Nonoverlapping full context-compaction cycles with actual cumulative token counters, committed source receipts and same cohort. Same1.5total/1.35uncached factors and three sustained windows; mixed/insufficient cycles do not compare. Incomplete tail remains measured in request usage but is not normalized.",
+  "limitations": "A journal/cache observation proves accounting behavior, not language quality. One cache miss remains an actual measured expense; it is not a repeated-instruction read or three comparable high cycles.",
+  "executionVersion": "editorial-v8",
+  "handoffReceipt": {
+    "path": "/Users/antonkrutov/Desktop/This is police/localization/multilingual/finalization/cost-epoch-handoff-20261022T202301868910/receipt.json",
+    "sha256": "7c2b30614c4bc9196dabb51459c9b9faaa646176c652e9629b83b6e5d3f37217"
+  },
+  "resumedSemanticPercent": 100.0,
+  "activeAtCutoff": [
+    {
+      "locale": "pl",
+      "phase": "correction",
+      "pid": 37123,
+      "live": true,
+      "rereadAlerts": []
+    },
+    {
+      "locale": "zh-TW",
+      "phase": "semantic",
+      "pid": 35139,
+      "live": true,
+      "rereadAlerts": []
+    },
+    {
+      "locale": "it",
+      "phase": "independent",
+      "pid": 35175,
+      "live": true,
+      "rereadAlerts": []
+    },
+    {
+      "locale": "th",
+      "phase": "correction",
+      "pid": 37124,
+      "live": true,
+      "rereadAlerts": []
+    }
+  ],
+  "alertsAtCutoff": [],
+  "tests": {
+    "cases": 14,
+    "result": "pass",
+    "costControls": "One cache-miss cycle does not trigger sustained growth; three actual high complete cycles do. Incremental parser handles partial records, exact-once boundaries and changed journal identity.",
+    "legacyAndEpochControls": "Legacy typed adjudication and recovery-crossing cycle controls pass without weakening real sustained-growth rejection."
+  },
+  "recoveryEpoch": {
+    "at": "2026-10-22T20:13:54.593770+00:00",
+    "retainedAnnotatedWindows": [
+      {
+        "sourceWords": 6164,
+        "batches": 5,
+        "usage": {
+          "input_tokens": 408882,
+          "cached_input_tokens": 373632,
+          "output_tokens": 3400
+        },
+        "tokensPer1000SourceWords": 66885.4639844257,
+        "uncachedInputPer1000SourceWords": 5718.6891628812455,
+        "aboveReference": true,
+        "at": "2026-10-22T20:17:08.695Z",
+        "fromAt": "2026-10-22T20:03:33.468Z",
+        "cohort": "semantic-story",
+        "measurement": "complete-compaction-cycle",
+        "comparisonStatus": "excluded-verified-recovery-crossing",
+        "comparisonEpochAt": "2026-10-22T20:13:54.593770+00:00"
+      }
+    ],
+    "reason": "Known guard-recovery operations belong to a different workload; full usage remains measured, crossing cycle retained with applicability annotation."
+  }
+}

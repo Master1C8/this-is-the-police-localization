@@ -24,7 +24,7 @@ RUN = ROOT / 'localization/multilingual'
 BASE = RUN / 'finalization'
 PYTHON = ROOT / '.venv-localization/bin/python'
 CODEX = '/Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex'
-VERSION = 'editorial-v4'
+VERSION = 'editorial-v8'
 TOOL = BASE / VERSION / 'finalize-localizations.py'
 MODEL = 'gpt-6.1-sol'
 
@@ -82,6 +82,12 @@ def process_inventory():
     result = subprocess.run(['ps', '-axo', 'pid=,ppid=,command='], capture_output=True, text=True, check=True)
     return {int(parts[0]): (int(parts[1]), parts[2])
             for line in result.stdout.splitlines() if len(parts := line.strip().split(None, 2)) == 3}
+
+
+def process_exited(pid):
+    result=subprocess.run(['ps','-p',str(pid),'-o','stat='],capture_output=True,text=True)
+    if result.returncode not in (0,1):raise ValueError('Unable to verify coordinator process state')
+    return result.returncode==1 or not result.stdout.strip() or result.stdout.lstrip().startswith('Z')
 
 
 def draft_reservations(state, processes):
@@ -469,6 +475,40 @@ def validate_independent_input(locale):
     return value
 
 
+def closure_resolution(finding, value, previous_review_path, by_uid):
+    if finding['id'] in {r['id'] for r in by_uid.values()}:
+        raise ValueError('Prior finding left uncorrected; a text finding cannot be relabeled as closure')
+    adjudication_path = value.get('adjudication')
+    if not adjudication_path or value['files'].get(adjudication_path) != sha(adjudication_path):
+        raise ValueError('Closure finding requires hash-bound accepted adjudication')
+    adjudication = read(adjudication_path)
+    if sha(adjudication['previousReview']) != sha(previous_review_path):
+        raise ValueError('Closure adjudication refers to another independent review')
+    entries = [f for f in adjudication.get('findings', []) if f.get('id') == finding['id']]
+    if len(entries) != 1 or any(entries[0].get(k) != v for k,v in finding.items()):
+        raise ValueError('Closure adjudication substituted the exact independent finding')
+    entry = entries[0]
+    if finding.get('kind')!='closure' and not finding['id'].startswith('closure:') and entry.get('kind')!='closure':
+        raise ValueError('Prior finding left uncorrected; explicit closure classification required')
+    if entry.get('decision') != 'accept' or not entry.get('resolution', '').strip():
+        raise ValueError('Closure finding has no accepted resolution')
+    # Old reviewer records name literal occurrence UIDs in their complete
+    # finding fields. Reuse those exact references, never infer text edits
+    # from the structural finding ID or fabricate a translation ID.
+    literals = set(re.findall(r'(?<![\w/])TextDatabase/[0-9]+(?![\w/])',
+        '\n'.join(str(finding.get(k,'')) for k in ('before','after','reason'))))
+    for dependency in finding.get('missingDependencies',[]):
+        uid=dependency.get('uid')
+        if uid not in by_uid or (dependency.get('id') is not None and dependency['id']!=by_uid[uid]['id']):
+            raise ValueError('Closure missing-dependency UID/text-ID mapping differs from canonical inventory')
+        literals.add(uid)
+    required = entry.get('closureUids', sorted(literals))
+    if (not isinstance(required,list) or not required or len(required)!=len(set(required))
+            or not literals <= set(required) or not set(required) <= set(by_uid)):
+        raise ValueError('Closure resolution needs unique exact known occurrence UIDs')
+    return required
+
+
 def validate_delta(value, request):
     """Verify the exact repair selection against immutable previous candidate/closure."""
     delta = value['delta']
@@ -515,29 +555,7 @@ def validate_delta(value, request):
     corrected_text_ids = {r['id'] for r in current if r['uid'] in set(corrected)}
     unresolved = [f for f in previous_review.get('findings', []) if f['id'] not in corrected_text_ids]
     for finding in unresolved:
-        if finding.get('kind') != 'closure' and not finding['id'].startswith('closure:'):
-            raise ValueError('Prior finding left uncorrected; explicit adjudication required')
-        adjudication_path = value.get('adjudication')
-        if not adjudication_path or value['files'].get(adjudication_path) != sha(adjudication_path):
-            raise ValueError('Closure finding requires hash-bound accepted adjudication')
-        adjudication = read(adjudication_path)
-        if sha(adjudication['previousReview']) != sha(delta['previousReview']):
-            raise ValueError('Closure adjudication refers to another independent review')
-        entries = [f for f in adjudication.get('findings', []) if f.get('id') == finding['id']]
-        if len(entries) != 1 or any(entries[0].get(k) != v for k,v in finding.items()):
-            raise ValueError('Closure adjudication substituted the exact independent finding')
-        entry = entries[0]
-        if entry.get('decision') != 'accept' or not entry.get('resolution', '').strip():
-            raise ValueError('Closure finding has no accepted resolution')
-        # Old reviewer records name literal occurrence UIDs in their complete
-        # finding fields. Reuse those exact references, never infer text edits
-        # from the structural finding ID or fabricate a translation ID.
-        literals = set(re.findall(r'(?<![\w/])TextDatabase/[0-9]+(?![\w/])',
-            '\n'.join(str(finding.get(k,'')) for k in ('before','after','reason'))))
-        required = entry.get('closureUids', sorted(literals))
-        if (not isinstance(required,list) or not required or len(required)!=len(set(required))
-                or not literals <= set(required) or not set(required) <= set(by_uid)):
-            raise ValueError('Closure resolution needs unique exact known occurrence UIDs')
+        required=closure_resolution(finding,value,delta['previousReview'],by_uid)
         if not set(required) <= closure or not set(required) <= wanted:
             raise ValueError('Closure resolution omitted a required dependency from exact delta')
         spec_path = value.get('closureSpec')
@@ -677,12 +695,17 @@ def resume_findings():
         print(json.dumps(receipt))
 
 
-def resume_validated_repair(reason, previous_version, receipt_prefix):
+def resume_validated_repair(reason, previous_version, receipt_prefix, completed=False, semantic_resume=False, measurement_upgrade=False):
     """Validate the exact local repair and adopt every surviving request unchanged."""
     state = read(BASE / 'state.json')
     roots = [l for l,t in state['tasks'].items() if t.get('status') == 'needs-attention'
-             and t.get('phase') == 'correction' and t.get('error') == reason]
-    if not roots or any(a['reason'] != reason or a['locale'] not in roots for a in state['alerts']):
+             and (completed or semantic_resume or t.get('phase') == 'correction') and t.get('error') == reason]
+    if measurement_upgrade:
+        roots=[l for l,t in state['tasks'].items() if t.get('status')=='running' and t.get('phase')=='semantic'
+               and any(r.get('locale')==l and r.get('outcome')=='continued-after-verified-cost-window-repair' for r in state['attempts'])]
+        roots += [l for l,t in state['tasks'].items() if t.get('status')=='needs-attention' and t.get('error')==reason]
+    allowed_reasons={reason} | ({'Sustained normalized token growth over three nonoverlapping windows'} if semantic_resume else set())
+    if not roots or any(a['reason'] not in allowed_reasons or a['locale'] not in roots for a in state['alerts']):
         raise ValueError('Exact repair rejection not present; unrelated guards preserved')
     destination = BASE / VERSION
     if destination.exists():
@@ -701,11 +724,17 @@ def resume_validated_repair(reason, previous_version, receipt_prefix):
     write(destination / 'manifest.json', manifest)
     proofs = {}
     for locale in roots:
+        if measurement_upgrade:
+            proofs[locale]=(validate_legacy_closure_checkpoint(locale,state['tasks'][locale]) if state['tasks'][locale]['status']=='needs-attention' else annotate_cost_epoch(locale,state['tasks'][locale],state));continue
+        if semantic_resume:
+            proofs[locale]=validate_cost_recovery(locale,state['tasks'][locale]);continue
         value = validate_independent_input(locale)
-        ids = validate_delta(value, state['tasks'][locale]['repairRequest'])
+        task = state['tasks'][locale]
+        ids = (validate_delta(value, task['repairRequest']) if 'delta' in value and task.get('repairRequest')
+               else Path(value['closureIds']).read_text().splitlines())
         proofs[locale] = {'deltaIds':ids, 'candidateSha256':sha(value['candidate']),
-                         'previousInputSha256':sha(value['delta']['previousInput']),
-                         'previousReviewSha256':sha(value['delta']['previousReview'])}
+                         'previousInputSha256':sha(value['delta']['previousInput']) if value.get('delta') else None,
+                         'previousReviewSha256':sha(value['delta']['previousReview']) if value.get('delta') else None}
     stamp = datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%S%f')
     receipt_dir = BASE / (receipt_prefix + '-' + stamp)
     receipt_dir.mkdir()
@@ -725,9 +754,9 @@ def resume_validated_repair(reason, previous_version, receipt_prefix):
         os.kill(old_pid, signal.SIGTERM)
         for _ in range(50):
             current = process_inventory().get(old_pid)
-            if current is None or '<defunct>' in current[1]:
+            if current is None or process_exited(old_pid):
                 break
-            if current != old_process:
+            if current[1] != old_process[1]:
                 raise ValueError('Coordinator PID reused during handoff')
             time.sleep(.1)
         else:
@@ -753,12 +782,29 @@ def resume_validated_repair(reason, previous_version, receipt_prefix):
                 command = ' '.join(launch_info['command'])
             task['adoptFrom'] = {'pid':task['workerPid'], 'command':command, 'attempt':str(attempt)}
             survivors.append(locale)
+        if completed:
+            roots = [l for l,t in state['tasks'].items() if t.get('status')=='needs-attention' and t.get('error')==reason]
         for locale in roots:
-            validate_delta(validate_independent_input(locale),state['tasks'][locale]['repairRequest'])
             task=state['tasks'][locale]
-            task.update(status='queued', phase='independent-delta', workerPid=None)
+            if measurement_upgrade:
+                if task['status']=='needs-attention':
+                    validate_legacy_closure_checkpoint(locale,task)
+                    task.update(status='queued',workerPid=None)
+                    record=next(r for r in state['attempts'] if r.get('attempt')==task['activeAttempt'])
+                    record.update(outcome='continued-after-legacy-closure-guard-repair',checkpointValidatedAt=now())
+                else:annotate_cost_epoch(locale,task,state)
+            elif semantic_resume:
+                validate_cost_recovery(locale,task)
+                task.update(status='queued',workerPid=None,costNormalizationEpochAt=now())
+                record=next(r for r in state['attempts'] if r.get('attempt')==task['activeAttempt'])
+                record.update(outcome='continued-after-verified-cost-window-repair',checkpointValidatedAt=now())
+            elif completed:
+                accept_recorded_checkpoint(locale,task,state)
+            else:
+                validate_delta(validate_independent_input(locale),task['repairRequest'])
+                task.update(status='queued', phase='independent-delta', workerPid=None)
             task.pop('error',None)
-        state['alerts'] = [a for a in state['alerts'] if not(a['locale'] in roots and a['reason']==reason)]
+        state['alerts'] = [a for a in state['alerts'] if not(a['locale'] in roots and a['reason'] in allowed_reasons)]
         state.update(status='handoff-ready', pid=None, executionVersion=VERSION,
                      identityHandoff=str(receipt_dir), updatedAt=now())
         write(BASE/'state.json',state)
@@ -780,6 +826,122 @@ def resume_closure_findings():
     if 'frozen editorial-v3 validate_delta rejects the synthetic closure finding' not in reason:
         raise ValueError('Known typed closure rejection is absent; preserve unrelated blockers')
     resume_validated_repair(reason, 'editorial-v3', 'closure-handoff')
+
+
+def preflight_runtime():
+    # Import the real validator/dependencies before any inference or state change.
+    # Resolving a venv Python symlink before launch can lose its site-packages.
+    frozen_module('final_runtime_preflight', 'validate-localization-assets.py')
+
+
+def accept_recorded_checkpoint(locale, task, state):
+    attempt=Path(task['activeAttempt'])
+    records=[r for r in state['attempts'] if r.get('attempt')==str(attempt) and r.get('locale')==locale and r.get('phase')==task['phase']]
+    if len(records)!=1 or records[0].get('exitCode')!=0 or records[0].get('outcome')!='CLI exited; checkpoint validation pending':
+        raise ValueError('No unique successfully exited pending checkpoint; never repeat or double-count a request')
+    record=records[0];launch_info=read(attempt/'launch.json');session=session_from_events(attempt/'events.jsonl')
+    if not session or session!=record['sessionId'] or (launch_info.get('sessionId') and session!=launch_info['sessionId']):
+        raise ValueError('Recorded checkpoint session mismatch')
+    terminal=False
+    for line in (attempt/'events.jsonl').read_text().splitlines():
+        try:event=json.loads(line)
+        except json.JSONDecodeError:continue
+        if event.get('type')=='turn.failed':raise ValueError('Recorded request has a failed terminal event')
+        if event.get('type')=='turn.completed':terminal=True
+    if not terminal or not (attempt/'result.txt').is_file():
+        raise ValueError('Recorded request has no complete terminal result')
+    accept_checkpoint(locale,task,session,launch_info,record,state)
+    record['checkpointValidatedAt']=now()
+
+
+def resume_runtime_checkpoints():
+    module('prior_runtime_preflight', BASE / 'editorial-v4/validate-localization-assets.py')
+    resume_validated_repair("No module named 'UnityPy'", 'editorial-v4', 'runtime-handoff', completed=True)
+
+
+def validate_cost_recovery(locale, task):
+    if task['phase']!='semantic' or 'Sustained normalized token growth over three nonoverlapping windows' not in task.get('error',''):
+        raise ValueError('Known packet-window guard not present')
+    attempt=Path(task['activeAttempt'])
+    if audit_events(attempt,task):raise ValueError('Actual instruction/glossary reread remains unresolved')
+    before=packet(locale)
+    if before['reviewed']<=0 or before['reviewed']>=before['total']:
+        raise ValueError('Expected verified partial semantic coverage absent')
+    alert=audit_efficiency(locale,task)
+    if alert:raise ValueError('Comparable complete-cycle growth remains unresolved: '+json.dumps(alert))
+    windows=task['cycleEfficiency']['windows']
+    if len([w for w in windows if w['cohort']=='semantic-story'])<2:
+        raise ValueError('Insufficient comparable cycle evidence to resolve the old story guard')
+    records=read(BASE/'state.json')['attempts']
+    matches=[r for r in records if r.get('attempt')==str(attempt)]
+    if len(matches)!=1 or matches[0].get('outcome')!='CLI exited; checkpoint validation pending':
+        raise ValueError('Cost-stopped request already reconciled or ambiguous')
+    result=read(BASE/'locales'/locale/'turn-result.json')
+    if result.get('status')!='blocked' or 'Sustained normalized token growth' not in result.get('reason',''):
+        raise ValueError('Cost-stopped checkpoint no longer matches the exact incident')
+    terminal=[]
+    with (attempt/'events.jsonl').open('rb') as stream:
+        stream.seek(max(0,(attempt/'events.jsonl').stat().st_size-65536))
+        for line in stream:
+            try:event=json.loads(line)
+            except ValueError:continue
+            if event.get('type') in ('turn.completed','turn.failed'):terminal.append(event['type'])
+    if not terminal or terminal[-1]!='turn.completed' or not (attempt/'result.txt').is_file():
+        raise ValueError('Cost-stopped request lacks a completed native result')
+    return {'verifiedSemanticIds':before['reviewed'],'newCycleAlert':None,'comparableStoryCycles':[w for w in windows if w['cohort']=='semantic-story'],
+            'scope':'Preserve full read coverage and usage; continue the same session from its next unread packet.'}
+
+
+def validate_legacy_closure_checkpoint(locale, task):
+    directory=BASE/'locales'/locale;result=read(directory/'turn-result.json')
+    if task['phase']!='correction' or result.get('status')!='blocked' or 'lack kind=closure' not in result.get('reason',''):
+        raise ValueError('Exact legacy closure correction checkpoint absent')
+    checkpoint=Path(result['checkpoint']).resolve();checkpoint.relative_to(directory.resolve())
+    if sha(checkpoint)!=result['checkpointSha256']:raise ValueError('Legacy closure checkpoint changed')
+    data=read(checkpoint)
+    for path,fingerprint in data['files'].items():
+        if sha(path)!=fingerprint:raise ValueError('Legacy checkpoint input changed: '+path)
+    request=read(directory/'repair-request.json');review=read(request['previousReview'])
+    if sha(request['previousReview'])!=request['previousReviewSha256']:raise ValueError('Legacy independent review changed')
+    _,_,rows=load_locale(locale);by_uid={r['uid']:r for r in rows}
+    value={'adjudication':str(checkpoint.parent/'adjudication.json'),'files':data['files']}
+    required=set()
+    for finding in review['findings']:required.update(closure_resolution(finding,value,request['previousReview'],by_uid))
+    return {'checkpointSha256':sha(checkpoint),'explicitMissingDependencies':len(required),'priorReviewSha256':sha(request['previousReview']),
+            'scope':'Author resumes the same correction session to finish selector/cumulative/delta handoff. No target changes or independent acceptance inferred.'}
+
+
+def annotate_cost_epoch(locale, task, state):
+    records=[r for r in state['attempts'] if r.get('locale')==locale and r.get('outcome')=='continued-after-verified-cost-window-repair']
+    if len(records)!=1:raise ValueError('Recovery epoch lacks a unique recorded terminal request')
+    epoch=records[0]['checkpointValidatedAt'];item=task['cycleEfficiency']
+    task['costNormalizationEpochAt']=epoch;item['epochAt']=epoch
+    stamp=lambda v:datetime.datetime.fromisoformat(v.replace('Z','+00:00'))
+    excluded=[]
+    for window in item['windows']:
+        if stamp(window['fromAt'])<stamp(epoch)<=stamp(window['at']):
+            window['comparisonStatus']='excluded-verified-recovery-crossing'
+            window['comparisonEpochAt']=epoch;excluded.append(window['at'])
+    consecutive=0
+    for window in reversed(item['windows']):
+        if window.get('comparisonStatus') or not window['aboveReference'] or window['cohort']!=item.get('lastCohort'):break
+        consecutive+=1
+    item['consecutiveHighWindows']=consecutive
+    return {'epochAt':epoch,'annotatedCycles':excluded,'usage':'Original request/cycle counters retained exactly; only comparison applicability corrected.'}
+
+
+def upgrade_recovery_measurement():
+    state=read(BASE/'state.json');reason=state['tasks'].get('pl',{}).get('error','')
+    if 'lack kind=closure and their IDs do not start closure:' not in reason:
+        raise ValueError('Exact legacy closure classification blocker absent')
+    resume_validated_repair(reason,'editorial-v6','cost-epoch-handoff',measurement_upgrade=True)
+
+
+def resume_cost_guard():
+    state=read(BASE/'state.json');reason=state['tasks'].get('zh-TW',{}).get('error','')
+    if 'Sustained normalized token growth over three nonoverlapping windows' not in reason:
+        raise ValueError('Known Chinese packet-window guard absent')
+    resume_validated_repair(reason,'editorial-v5','cost-handoff',semantic_resume=True)
 
 
 def audit_events(attempt, task):
@@ -810,26 +972,95 @@ def audit_events(attempt, task):
     return sorted(set(violations))
 
 
+def read_compaction_points(path, cursor):
+    """Incremental bounded telemetry only; never copy journal/context into model input."""
+    path=Path(path);stat=path.stat()
+    if cursor.get('inode') not in (None,stat.st_ino) or cursor.get('offset',0)>stat.st_size:
+        raise ValueError('Cost journal identity/length changed')
+    points=[]
+    with path.open('rb') as stream:
+        if not cursor:
+            stream.seek(max(0,stat.st_size-8*1024*1024))
+            if stream.tell():stream.readline()
+            cursor.update(inode=stat.st_ino,offset=stream.tell())
+        stream.seek(cursor['offset']);limit=stream.tell()+8*1024*1024
+        while stream.tell()<limit:
+            start=stream.tell();line=stream.readline(limit-start)
+            if line and not line.endswith(b'\n') and len(line)==limit-start:
+                raise ValueError('Cost telemetry record exceeds bounded read limit')
+            if not line or not line.endswith(b'\n'):
+                stream.seek(start);break
+            try:event=json.loads(line)
+            except ValueError:continue
+            if event.get('type')=='compacted':cursor['pendingCompaction']=event['timestamp']
+            payload=event.get('payload',{})
+            if (cursor.get('pendingCompaction') and event.get('type')=='event_msg'
+                    and payload.get('type')=='token_count'):
+                usage=(payload.get('info') or {}).get('total_token_usage')
+                if usage:
+                    points.append({'at':cursor.pop('pendingCompaction'),'usage':usage})
+        cursor['offset']=stream.tell()
+    return points
+
+
+def consume_compaction_cycle(item, point, receipts, monitor):
+    previous=item.get('previous');item['previous']=point
+    if previous is None:return None
+    stamp=lambda v:datetime.datetime.fromisoformat(v.replace('Z','+00:00'))
+    rows=[r for r in receipts if stamp(previous['at'])<stamp(r['at'])<=stamp(point['at'])]
+    epoch=item.get('epochAt')
+    if epoch and stamp(previous['at'])<stamp(epoch)<=stamp(point['at']):
+        item.setdefault('excludedCycles',[]).append({'fromAt':previous['at'],'at':point['at'],'epochAt':epoch,
+            'usage':{k:point['usage'][k]-previous['usage'][k] for k in ['input_tokens','cached_input_tokens','output_tokens']},
+            'sourceWords':sum(r['sourceWords'] for r in rows),'reason':'Cycle crosses verified guard recovery; full usage retained, ordinary reading denominator is not comparable.'})
+        item['consecutiveHighWindows']=0;item['lastCohort']=None;return None
+    cohorts={r['cohort'] for r in rows}
+    if len(cohorts)!=1 or 'mixed' in cohorts:
+        item['consecutiveHighWindows']=0;return None
+    cohort='semantic-'+next(iter(cohorts))
+    words=sum(r['sourceWords'] for r in rows)
+    reference=item.setdefault('referencesByCohort',{}).get(cohort)
+    window=monitor.cost_window(dict(previous,cohort=cohort,words=0,batches=0),
+        dict(point,cohort=cohort,words=words,batches=len(rows)),reference)
+    if window is None:
+        item['consecutiveHighWindows']=0;return None
+    window.update(at=point['at'],fromAt=previous['at'],cohort=cohort,measurement='complete-compaction-cycle')
+    item.setdefault('windows',[]).append(window)
+    if reference is None:item['referencesByCohort'][cohort]=window
+    same=item.get('lastCohort')==cohort
+    item['consecutiveHighWindows']=(item.get('consecutiveHighWindows',0)+1 if same else 1) if window['aboveReference'] else 0
+    item['lastCohort']=cohort
+    if item['consecutiveHighWindows']==monitor.POLICY['sustainedWindows']:
+        return {'at':point['at'],'reason':'Sustained token growth over three complete comparable compaction cycles',
+                'window':window,'reference':reference}
+    return None
+
+
 def audit_efficiency(locale, task):
-    """Compare committed semantic packets only; live unfinished work is never a denominator."""
-    monitor = frozen_module('final_cost_monitor', 'monitor-localization.py')
-    item = task.setdefault('efficiency', {'previous': None, 'reference': None, 'consecutiveHighWindows': 0,
-        'windows': [], 'referencesByCohort': {}, 'cohortTransitions': []})
-    words, batches = 0, 0
-    for path in sorted((BASE / 'locales' / locale / 'coverage').glob('*.json')):
-        row = read(path)
-        words += row['sourceWords']
-        batches += 1
-        if batches <= task.get('efficiencyReceipts', 0):
-            continue
-        sample = row.get('measuredUsageAtBoundary')
-        if sample:
-            point = {'at': row['at'], 'sessionId': row['reviewerSession'], 'words': words, 'batches': batches,
-                     'usage': sample, 'cohort': 'semantic-' + str(row.get('cohort', 'mixed'))}
-            alert = monitor.consume_boundary(item, point)
-            if alert:
-                return alert
-        task['efficiencyReceipts'] = batches
+    if task['phase']!='semantic':return None
+    attempt=Path(task['activeAttempt']);session=session_from_events(attempt/'events.jsonl')
+    if not session:return None
+    item=task.setdefault('cycleEfficiency',{'version':'compaction-aligned-v1','sessionId':session,'cursor':{},'previous':None,'windows':[],'referencesByCohort':{}})
+    item['epochAt']=task.get('costNormalizationEpochAt')
+    if item['sessionId']!=session:
+        return {'reason':'Cost session identity changed; no cross-session normalization'}
+    files=list((Path.home()/'.codex/sessions').glob('*/*/*/*'+session+'.jsonl'))
+    if len(files)!=1:
+        item['telemetry']='unavailable';return None
+    monitor=frozen_module('final_cycle_monitor','monitor-localization.py')
+    receipts=[read(p) for p in sorted((BASE/'locales'/locale/'coverage').glob('*.json'))]
+    receipts=[r for r in receipts if r['reviewerSession']==session]
+    try:points=read_compaction_points(files[0],item['cursor'])
+    except ValueError as error:return {'reason':str(error)}
+    complete=sum(len(r['reviewedIds']) for r in receipts)==8229
+    cutoff=max((r['at'] for r in receipts),default='')
+    for point in points:
+        if complete and datetime.datetime.fromisoformat(point['at'].replace('Z','+00:00'))>datetime.datetime.fromisoformat(cutoff):
+            item['postReadTailExcluded']=True;continue
+        try:alert=consume_compaction_cycle(item,point,receipts,monitor)
+        except ValueError as error:return {'reason':str(error)}
+        if alert:return alert
+    item['telemetry']='complete-cycle boundaries; incomplete tail not normalized'
     return None
 
 
@@ -874,6 +1105,11 @@ def finish(locale, task, child, state):
     task['workerPid'] = None
     if child.returncode or (getattr(child, 'adopted', False) and not child.succeeded) or not session or (launch_info['sessionId'] and session != launch_info['sessionId']):
         raise ValueError('Failed/unknown CLI result or wrong session; no automatic replacement')
+    accept_checkpoint(locale,task,session,launch_info,record,state)
+
+
+def accept_checkpoint(locale, task, session, launch_info, record, state):
+    directory = BASE / 'locales' / locale
     task.setdefault('sessions', {})[task['phase']] = session
     result = read(directory / 'turn-result.json')
     if result['status'] == 'blocked':
@@ -917,6 +1153,7 @@ def finish(locale, task, child, state):
 
 def supervise():
     verified_manifest()
+    preflight_runtime()
     with (BASE / 'coordinator.lock').open('a+') as lock:
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         state = read(BASE / 'state.json')
@@ -1011,7 +1248,7 @@ def status():
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest='command', required=True)
-    for name in ('prepare', 'run', 'status', 'resume-findings', 'resume-identical-handoff', 'resume-closure-findings'):
+    for name in ('prepare', 'run', 'status', 'resume-findings', 'resume-identical-handoff', 'resume-closure-findings', 'resume-runtime-checkpoints', 'resume-cost-guard', 'upgrade-recovery-measurement'):
         sub.add_parser(name)
     for name in ('next', 'record'):
         p = sub.add_parser(name)
@@ -1032,6 +1269,12 @@ def main():
         resume_identical_handoff()
     elif args.command == 'resume-closure-findings':
         resume_closure_findings()
+    elif args.command == 'resume-runtime-checkpoints':
+        resume_runtime_checkpoints()
+    elif args.command == 'resume-cost-guard':
+        resume_cost_guard()
+    elif args.command == 'upgrade-recovery-measurement':
+        upgrade_recovery_measurement()
     elif args.command == 'next':
         next_packet(args.locale)
     elif args.command == 'record':
