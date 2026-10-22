@@ -1558,6 +1558,8 @@
       "sr",
       "sw",
       "he"
-    ]
+    ],
+    "restartRecovery": "localization/multilingual/restart-recovery-20261022T163809591514/receipt.json",
+    "restartVerification": "localization/review/restart-continuation-20261022.json"
   }
 }

@@ -40,6 +40,20 @@ receipt rejection with a matching positive control, workload classes and usage d
 They replace inference at the runner boundary; real read behavior, language quality
 and actual token rates require the live receipts.
 
+After a workstation restart, use `scripts/recover-localization-restart.py` first
+without `--apply`. It locks both coordinators and the draft monitor, proves that
+no exact task-owned request survives (including orphaned children), validates
+the frozen inputs and committed checkpoints, and distinguishes interrupted from
+terminal requests. `--apply` preserves preimages and records each interrupted
+attempt's own-session usage delta once before queuing the same session. It never
+starts inference or kills a process. Start the existing frozen draft coordinator
+first, verify its reservations, then the monitor and editorial coordinator. Do
+not rerun an old historical handoff script tied to another revision. Recovery
+writes are individually atomic, not a multi-file transaction; an incomplete
+intent requires reconciliation, never blind replay. The focused recovery tests
+cover surviving orphan requests, reused unrelated PIDs, wrong sessions and a
+terminal-outcome rejection with an interrupted positive control.
+
 The owner-authorized multilingual draft queue is in `localization/multilingual/`.
 It reuses the Russian process's exact shared English asset inventory and the 23
 accepted non-Russian glossary layers. The coordinator never authors translation.
