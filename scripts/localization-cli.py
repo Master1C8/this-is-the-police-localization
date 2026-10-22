@@ -136,8 +136,8 @@ def status():
         print(f"{locale:7} {progress.get('translationPercent', 0):6.2f}%  {done:5}/{count or '?'}  {task.get('status', progress['phase'])}")
     print(f'Translation: {total}/{denominator or "?"} ({100*total/denominator if denominator else 0:.2f}%). Editorial/runtime acceptance: pending.')
 
-REVISION = RUN / 'revisions/context-reuse-v19'
-VERSION = 'context-reuse-v19'
+REVISION = RUN / 'revisions/context-reuse-v22'
+VERSION = 'context-reuse-v22'
 
 def prepare_resume():
     """Prepare a replacement execution version without dispatching any inference."""
@@ -363,6 +363,39 @@ def apply_repair_requests(state, locales):
             raise ValueError('Repair receipt already exists')
         file.replace(destination)
 
+def resolve_checkpoint_repairs(state):
+    """Only the coordinator releases a repair hold after new verified authored work."""
+    from localization_context import committed_targets
+    changed = []
+    for locale, task in state['tasks'].items():
+        checkpoint = task.get('repairCheckpoint')
+        if not checkpoint or not task.get('repairPending') or task['status'] != 'running':
+            continue
+        if checkpoint['sessionId'] != task.get('sessionId'):
+            raise ValueError('Repair checkpoint session changed: ' + locale)
+        directory = RUN / 'locales' / locale
+        progress_file = directory / 'progress.json'
+        try:
+            before = sha(progress_file)
+            progress = read(progress_file)
+            if progress.get('translatedDistinctKeys', 0) <= checkpoint['baselineKeys']:
+                continue
+            launch = read(Path(task['activeAttempt']) / 'launch.json')
+            if launch.get('sessionId') != checkpoint['sessionId'] or launch.get('mode') != 'resume':
+                raise RuntimeError('Repair launch/session mismatch')
+            verified, _ = committed_targets(RUN, locale)
+            if sha(progress_file) != before:
+                continue  # Author is committing another generation; wait for its manifest.
+        except (ValueError, FileNotFoundError):
+            continue  # Never release against an incomplete/unverified generation.
+        task.update(repairPending=False, repairCheckpointResolved={
+            'verifiedAt': now(), 'sessionId': checkpoint['sessionId'],
+            'baselineKeys': checkpoint['baselineKeys'],
+            'translatedKeys': verified['translatedDistinctKeys'], 'progressSha256': before,
+            'scope': 'New hash-verified draft commit; not independent editorial/runtime acceptance'})
+        changed.append(locale)
+    return changed
+
 def select_locale(locales, tasks, claimed, allow_fresh=True):
     available = [code for code in locales if code not in claimed and tasks[code]['status'] in ['queued', 'dispatch-held']]
     # Adopt live requests before dispatch decisions, including during a hold.
@@ -415,6 +448,25 @@ def process_command(pid):
         raise ValueError('Cannot reconcile task-owned process identity')
     return result.stdout.strip()
 
+def reconcile_owned_processes(pids):
+    """Restricted process inventory may prove absence, never assume a live identity."""
+    try:
+        result = subprocess.run(['ps', '-axo', 'pid=,ppid=,command='], capture_output=True, text=True)
+    except PermissionError:
+        result = None
+    if result is not None and result.returncode == 0:
+        return {int(parts[0]): parts[2] for line in result.stdout.splitlines()
+                if len(parts := line.strip().split(None, 2)) == 3}
+    for pid in pids:
+        try:
+            os.kill(pid, 0)
+        except ProcessLookupError:
+            continue
+        except PermissionError as error:
+            raise ValueError('Cannot establish absence of task-owned PID: ' + str(pid)) from error
+        raise ValueError('Task-owned PID still exists; full identity reconciliation required: ' + str(pid))
+    return {}
+
 def _resume_queue_locked(config):
     from localization_context import packet
     state = read(RUN / 'execution.json')
@@ -424,8 +476,11 @@ def _resume_queue_locked(config):
     if not handoff and read(RUN / 'stop-process-snapshot.json')['status'] != 'stopped':
         raise ValueError('Missing verified stop receipt')
     # OS-process reconciliation is required even if the observer/JSON says stopped.
-    processes = subprocess.check_output(['ps', '-axo', 'pid=,ppid=,command='], text=True)
-    live = {int(parts[0]): parts[2] for line in processes.splitlines() if len(parts := line.strip().split(None, 2)) == 3}
+    owned_pids = set(map(int, read(RUN / 'stop-process-snapshot.json')['processes']))
+    if handoff:
+        owned_pids.add(handoff['oldCoordinatorPid'])
+        owned_pids.update(worker['pid'] for worker in handoff['workers'].values())
+    live = reconcile_owned_processes(owned_pids)
     for pid, old in read(RUN / 'stop-process-snapshot.json')['processes'].items():
         if live.get(int(pid)) == old['command']:
             raise ValueError('Previously stopped process identity still live: ' + pid)
@@ -564,6 +619,8 @@ def _resume_queue_locked(config):
                 continue
             with mutex:
                 apply_repair_requests(state, config['locales'])
+                if resolve_checkpoint_repairs(state):
+                    write(RUN / 'execution.json', state)
                 locale = select_locale(config['locales'], state['tasks'], claimed) if read(RUN / 'control.json').get('allowNewLocales', True) else select_locale(config['locales'], state['tasks'], claimed, allow_fresh=False)
                 if locale is None:
                     waiting = any(t['status'] in ['queued', 'dispatch-held'] for t in state['tasks'].values())

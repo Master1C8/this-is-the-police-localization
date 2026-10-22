@@ -52,6 +52,27 @@ slot.unlink()
 '''
 
 class RunnerTests(unittest.TestCase):
+    def test_restricted_inventory_accepts_only_proven_absence(self):
+        import subprocess
+        result = subprocess.CompletedProcess([], 1, '', 'Operation not permitted')
+        with patch.object(runner.subprocess, 'run', return_value=result):
+            with patch.object(runner.os, 'kill', side_effect=ProcessLookupError):
+                self.assertEqual(runner.reconcile_owned_processes([123,456]), {})
+            with patch.object(runner.os, 'kill', return_value=None):
+                with self.assertRaisesRegex(ValueError, 'still exists'):
+                    runner.reconcile_owned_processes([123])
+            with patch.object(runner.os, 'kill', side_effect=PermissionError):
+                with self.assertRaisesRegex(ValueError, 'Cannot establish absence'):
+                    runner.reconcile_owned_processes([123])
+
+    def test_inventory_spawn_denial_still_requires_proven_absence(self):
+        with patch.object(runner.subprocess, 'run', side_effect=PermissionError):
+            with patch.object(runner.os, 'kill', side_effect=ProcessLookupError):
+                self.assertEqual(runner.reconcile_owned_processes([123]), {})
+            with patch.object(runner.os, 'kill', return_value=None):
+                with self.assertRaisesRegex(ValueError, 'still exists'):
+                    runner.reconcile_owned_processes([123])
+
     def test_image_budget_preserves_whole_case_without_loading_99_images(self):
         self.assertTrue(localization_context.fits_image_budget(0,30))
         self.assertTrue(localization_context.fits_image_budget(9,12))
@@ -125,6 +146,38 @@ class RunnerTests(unittest.TestCase):
         self.assertEqual(runner.select_locale(list(tasks),tasks,set()),'repair')
         tasks['repair'].update(status='draft-finished-awaiting-editorial',repairPending=False)
         self.assertEqual(runner.select_locale(list(tasks),tasks,set()),'fresh')
+
+    def test_repair_release_requires_new_verified_commit_in_same_session(self):
+        with tempfile.TemporaryDirectory() as temp:
+            run=Path(temp);directory=run/'locales/x';directory.mkdir(parents=True)
+            attempt=directory/'attempts/1';attempt.mkdir(parents=True)
+            target=directory/'batch.targets.json';review=directory/'batch.review.json'
+            target.write_text('{"A":"one","B":"two"}');review.write_text('{}')
+            artifact=directory/'derived.json';artifact.write_text('{}')
+            progress={'translatedDistinctKeys':1,'batches':[{'path':str(target),'sha256':runner.sha(target),'reviewSha256':runner.sha(review)}],
+                      'artifactHashes':{str(artifact):runner.sha(artifact)}}
+            runner.write(directory/'progress.json',progress)
+            runner.write(attempt/'launch.json',{'sessionId':'own','mode':'resume'})
+            task={'status':'running','sessionId':'own','activeAttempt':str(attempt),'repairPending':True,
+                  'repairCheckpoint':{'sessionId':'own','baselineKeys':1}}
+            state={'tasks':{'x':task,'fresh':{'status':'queued'}}}
+            with patch.object(runner,'RUN',run):
+                self.assertEqual(runner.resolve_checkpoint_repairs(state),[])
+                self.assertTrue(task['repairPending'])
+                progress['translatedDistinctKeys']=2;runner.write(directory/'progress.json',progress)
+                artifact.write_text('damaged')
+                self.assertEqual(runner.resolve_checkpoint_repairs(state),[])
+                self.assertTrue(task['repairPending'])
+                artifact.write_text('{}')
+                runner.write(attempt/'launch.json',{'sessionId':'wrong','mode':'resume'})
+                with self.assertRaisesRegex(RuntimeError,'launch/session mismatch'):
+                    runner.resolve_checkpoint_repairs(state)
+                self.assertTrue(task['repairPending'])
+                runner.write(attempt/'launch.json',{'sessionId':'own','mode':'resume'})
+                self.assertEqual(runner.resolve_checkpoint_repairs(state),['x'])
+                self.assertFalse(task['repairPending'])
+                self.assertEqual(task['repairCheckpointResolved']['translatedKeys'],2)
+                self.assertEqual(runner.select_locale(list(state['tasks']),state['tasks'],{'x'}),'fresh')
 
     def test_packet_is_bounded_and_declared_but_unsaved_case_stays_pending(self):
         with tempfile.TemporaryDirectory() as temp:
@@ -305,7 +358,7 @@ class RunnerTests(unittest.TestCase):
             return original_select(*args)
         with patch.multiple(runner,RUN=run,ROOT=run,REVISION=revision,CLI=str(fake),PYTHON=sys.executable), \
              patch.object(runner,'verify_revision',return_value={'locales':locales}), \
-             patch.object(runner.subprocess,'check_output',return_value=''), \
+             patch.object(runner,'reconcile_owned_processes',return_value={}), \
              patch.object(runner.subprocess,'run',return_value=type('Check',(),{'stdout':'fixture assembler boundary replaced','stderr':'','returncode':0})()), \
              patch.object(localization_context,'packet',side_effect=lambda root,locale:{'locale':locale,'phase':'fixture'}), \
              patch.object(runner,'session_usage',side_effect=usage), \
