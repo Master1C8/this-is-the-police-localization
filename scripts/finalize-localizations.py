@@ -24,7 +24,7 @@ RUN = ROOT / 'localization/multilingual'
 BASE = RUN / 'finalization'
 PYTHON = ROOT / '.venv-localization/bin/python'
 CODEX = '/Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex'
-VERSION = 'editorial-v3'
+VERSION = 'editorial-v4'
 TOOL = BASE / VERSION / 'finalize-localizations.py'
 MODEL = 'gpt-6.1-sol'
 
@@ -338,6 +338,7 @@ Use frozen helper {TOOL}. Do not edit it or its frozen dependencies.
 def continuation(locale, phase):
     directory = BASE / 'locales' / locale
     common = f'''Continue this exact {locale}/{phase} assignment in its OWN session. Reuse retained instructions/glossary.
+Current controller/helper: {TOOL}. Older frozen helpers are historical evidence; do not rerun their repaired guards.
 Never reload unchanged manuals between packets. Do real source-to-target and native-language reading;
 machine validation is not semantic evidence. Continue many packets in one turn; do not stop after one packet.
 On genuine missing context/technical blockage, write {directory / 'turn-result.json'} with status=blocked,
@@ -359,6 +360,10 @@ changedIds/closureIds/reviewRows contract. Add reviewOutput=<new cycle independe
 Add delta={{previousInput:<immutable previous handoff>,previousReview:<previous independent review>,
 correctedIds:<UID list differing from previous candidate>,invalidatedIds:<explicitly invalidated UID list>,
 reviewIds:<exact ordered delta UID list>,reviewRows:<complete delta source/target rows>}}.
+Closure-only findings use kind='closure' (or an existing closure: finding ID), an explicit accepted
+adjudication and exact closureUids in its adjudication entry; keep those correct targets unchanged.
+Bind adjudication and selector code in files. Legacy findings with literal TextDatabase/NNNNN references
+may use those exact UIDs instead. Unknown or unresolved obligations remain blocked.
 All paths, selector code, components and contexts must be bound in the handoff files map. UID lists are
 canonical source order, UTF-8 LF. reviewIds MUST equal corrected IDs union (new closure minus previous
 closure) union explicitly invalidated prior IDs. Do not reread unchanged old closure just to count rows.
@@ -507,9 +512,41 @@ def validate_delta(value, request):
     required_prior = Path(previous.get('delta', {}).get('reviewIds', previous['closureIds'])).read_text().splitlines()
     if prior_review_ids != required_prior:
         raise ValueError('Prior actual independent coverage cannot be reused')
-    findings = {f['id'] for f in previous_review.get('findings', [])}
-    if not findings <= {r['id'] for r in current if r['uid'] in set(corrected)}:
-        raise ValueError('Prior finding left uncorrected; explicit adjudication required')
+    corrected_text_ids = {r['id'] for r in current if r['uid'] in set(corrected)}
+    unresolved = [f for f in previous_review.get('findings', []) if f['id'] not in corrected_text_ids]
+    for finding in unresolved:
+        if finding.get('kind') != 'closure' and not finding['id'].startswith('closure:'):
+            raise ValueError('Prior finding left uncorrected; explicit adjudication required')
+        adjudication_path = value.get('adjudication')
+        if not adjudication_path or value['files'].get(adjudication_path) != sha(adjudication_path):
+            raise ValueError('Closure finding requires hash-bound accepted adjudication')
+        adjudication = read(adjudication_path)
+        if sha(adjudication['previousReview']) != sha(delta['previousReview']):
+            raise ValueError('Closure adjudication refers to another independent review')
+        entries = [f for f in adjudication.get('findings', []) if f.get('id') == finding['id']]
+        if len(entries) != 1 or any(entries[0].get(k) != v for k,v in finding.items()):
+            raise ValueError('Closure adjudication substituted the exact independent finding')
+        entry = entries[0]
+        if entry.get('decision') != 'accept' or not entry.get('resolution', '').strip():
+            raise ValueError('Closure finding has no accepted resolution')
+        # Old reviewer records name literal occurrence UIDs in their complete
+        # finding fields. Reuse those exact references, never infer text edits
+        # from the structural finding ID or fabricate a translation ID.
+        literals = set(re.findall(r'(?<![\w/])TextDatabase/[0-9]+(?![\w/])',
+            '\n'.join(str(finding.get(k,'')) for k in ('before','after','reason'))))
+        required = entry.get('closureUids', sorted(literals))
+        if (not isinstance(required,list) or not required or len(required)!=len(set(required))
+                or not literals <= set(required) or not set(required) <= set(by_uid)):
+            raise ValueError('Closure resolution needs unique exact known occurrence UIDs')
+        if not set(required) <= closure or not set(required) <= wanted:
+            raise ValueError('Closure resolution omitted a required dependency from exact delta')
+        spec_path = value.get('closureSpec')
+        if not spec_path or value['files'].get(spec_path) != sha(spec_path):
+            raise ValueError('Closure resolution needs a bound reproducible selector specification')
+        spec = read(spec_path)
+        selector = spec.get('selectorCode')
+        if not selector or value['files'].get(selector) != sha(selector) or spec.get('selectorSha256') != sha(selector):
+            raise ValueError('Closure resolution needs bound selector code, not appended generated IDs')
     return ordered
 
 
@@ -640,18 +677,17 @@ def resume_findings():
         print(json.dumps(receipt))
 
 
-def resume_identical_handoff():
-    """Repair path-only identity rejection, adopting surviving v2 requests unchanged."""
+def resume_validated_repair(reason, previous_version, receipt_prefix):
+    """Validate the exact local repair and adopt every surviving request unchanged."""
     state = read(BASE / 'state.json')
-    reason = 'Repair substituted its previous handoff/reviewer'
     roots = [l for l,t in state['tasks'].items() if t.get('status') == 'needs-attention'
              and t.get('phase') == 'correction' and t.get('error') == reason]
     if not roots or any(a['reason'] != reason or a['locale'] not in roots for a in state['alerts']):
-        raise ValueError('Exact path-only rejection not present; unrelated guards preserved')
+        raise ValueError('Exact repair rejection not present; unrelated guards preserved')
     destination = BASE / VERSION
     if destination.exists():
         raise ValueError('Execution version exists; reconcile its receipt rather than repeating')
-    prior_manifest = BASE / 'editorial-v2/manifest.json'
+    prior_manifest = BASE / previous_version / 'manifest.json'
     old = read(prior_manifest)
     for path, fingerprint in old['files'].items():
         if sha(path) != fingerprint:
@@ -671,18 +707,18 @@ def resume_identical_handoff():
                          'previousInputSha256':sha(value['delta']['previousInput']),
                          'previousReviewSha256':sha(value['delta']['previousReview'])}
     stamp = datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%S%f')
-    receipt_dir = BASE / ('identity-handoff-' + stamp)
+    receipt_dir = BASE / (receipt_prefix + '-' + stamp)
     receipt_dir.mkdir()
     (receipt_dir / 'state.before.json').write_bytes((BASE/'state.json').read_bytes())
     old_pid = state.get('pid')
     old_process = process_inventory().get(old_pid)
     if old_process:
-        expected_script = str(BASE / 'editorial-v2/finalize-localizations.py')
+        expected_script = str(BASE / previous_version / 'finalize-localizations.py')
         if expected_script + ' run' not in old_process[1]:
             raise ValueError('Coordinator PID belongs to another command')
     write(receipt_dir / 'intent.json', {'status':'verified-local-coordinator-handoff', 'proofs':proofs,
           'oldCoordinatorPid':old_pid, 'oldCoordinatorCommand':old_process[1] if old_process else None,
-          'policy':'Only the exact local observer may stop; preserve all independent native requests and their immutable v2 helpers.'})
+          'policy':'Only the exact local observer may stop; preserve all independent native requests and their immutable prior helpers.'})
     if old_process:
         if process_inventory().get(old_pid) != old_process:
             raise ValueError('Coordinator identity changed before handoff')
@@ -728,9 +764,22 @@ def resume_identical_handoff():
         write(BASE/'state.json',state)
         result={'status':'same-reviewer-delta-ready-survivors-preserved', 'proofs':proofs,
                 'adoptedAssignments':survivors, 'frozenRunner':str(destination/'finalize-localizations.py'),
-                'scope':'No target wording changed and no worker request repeated; snapshot identity uses verified SHA-256, not file location.'}
+                'scope':'No target wording changed or worker request repeated. Exact repaired delta verified; distinct independent reviewer acceptance remains required.'}
         write(receipt_dir/'receipt.json',result)
         print(json.dumps(result))
+
+
+def resume_identical_handoff():
+    resume_validated_repair('Repair substituted its previous handoff/reviewer', 'editorial-v2', 'identity-handoff')
+
+
+def resume_closure_findings():
+    state = read(BASE / 'state.json')
+    task = state['tasks'].get('ko', {})
+    reason = task.get('error', '')
+    if 'frozen editorial-v3 validate_delta rejects the synthetic closure finding' not in reason:
+        raise ValueError('Known typed closure rejection is absent; preserve unrelated blockers')
+    resume_validated_repair(reason, 'editorial-v3', 'closure-handoff')
 
 
 def audit_events(attempt, task):
@@ -962,7 +1011,7 @@ def status():
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest='command', required=True)
-    for name in ('prepare', 'run', 'status', 'resume-findings', 'resume-identical-handoff'):
+    for name in ('prepare', 'run', 'status', 'resume-findings', 'resume-identical-handoff', 'resume-closure-findings'):
         sub.add_parser(name)
     for name in ('next', 'record'):
         p = sub.add_parser(name)
@@ -981,6 +1030,8 @@ def main():
         resume_findings()
     elif args.command == 'resume-identical-handoff':
         resume_identical_handoff()
+    elif args.command == 'resume-closure-findings':
+        resume_closure_findings()
     elif args.command == 'next':
         next_packet(args.locale)
     elif args.command == 'record':

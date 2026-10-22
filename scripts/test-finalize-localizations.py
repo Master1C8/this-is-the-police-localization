@@ -157,6 +157,33 @@ assert (base/'six-overlapped').exists()
                    'files':{p:M.sha(p) for p in delta.values()}}
             request={'previousInput':str(previous),'previousReview':str(review)}
             self.assertEqual(M.validate_delta(value,request),['a','c'])
+            # An unchanged new dependency is a closure repair, not a wording edit.
+            finding={'id':'closure:R10:Actions','kind':'closure','before':'Missing occurrence c',
+                     'after':'Include complete c with consumer context','reason':'Bounded dependency omission'}
+            original_review=review.read_bytes()
+            M.write(review,{'reviewedUids':['a','b'],'findings':[{'id':'A'},finding]})
+            adjudication=b/'adjudication.json';selector=b/'selector.py';selector.write_text('# fixture selector; real topology tested separately\n')
+            spec=b/'spec.json';M.write(spec,{'selectorCode':str(selector),'selectorSha256':M.sha(selector)})
+            entry=dict(finding,decision='accept',resolution='Retain unchanged c as a new dependency',closureUids=['c'])
+            def bind_resolution():
+                M.write(adjudication,{'previousReview':str(review),'findings':[entry]})
+                value.update(adjudication=str(adjudication),closureSpec=str(spec))
+                value['files'].update({str(p):M.sha(p) for p in [review,adjudication,spec,selector]})
+            bind_resolution()
+            self.assertEqual(M.validate_delta(value,request),['a','c'])
+            del value['files'][str(adjudication)]
+            with self.assertRaisesRegex(ValueError,'hash-bound accepted adjudication'):M.validate_delta(value,request)
+            bind_resolution();entry['decision']='reject';bind_resolution()
+            with self.assertRaisesRegex(ValueError,'no accepted resolution'):M.validate_delta(value,request)
+            entry['decision']='accept';entry['closureUids']=['b'];bind_resolution()
+            with self.assertRaisesRegex(ValueError,'required dependency from exact delta'):M.validate_delta(value,request)
+            entry['closureUids']=['unknown'];bind_resolution()
+            with self.assertRaisesRegex(ValueError,'exact known occurrence UIDs'):M.validate_delta(value,request)
+            entry['closureUids']=['c'];bind_resolution();value['files'].pop(str(selector))
+            with self.assertRaisesRegex(ValueError,'bound selector code'):M.validate_delta(value,request)
+            bind_resolution();entry['after']='Substituted finding';bind_resolution()
+            with self.assertRaisesRegex(ValueError,'substituted the exact independent finding'):M.validate_delta(value,request)
+            review.write_bytes(original_review);value['files'][str(review)]=M.sha(review)
             equivalent=b/'byte-exact-previous-copy.json'
             equivalent.write_bytes(previous.read_bytes())
             delta['previousInput']=str(equivalent)

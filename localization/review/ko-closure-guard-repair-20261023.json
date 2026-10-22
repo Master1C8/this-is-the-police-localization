@@ -1,0 +1,93 @@
+{
+  "status": "pass",
+  "candidateSha256": "c6ba1aa4d4f7856cbc3d3968a34924fa93d6603a3ffee278ec9f49c754fb6788",
+  "handoffSha256": "d43e04b4d0b167afa1771f4f2a0294b0b416e581e58d6ab936e68bd1338cc726",
+  "adjudicationSha256": "1a68ebb678766debd9664eba21fd2b1cc022d44f3ef511fa3deb4b1ce5ed491b",
+  "deltaIds": [
+    "TextDatabase/00685",
+    "TextDatabase/00937",
+    "TextDatabase/06336"
+  ],
+  "reproducedClosureIds": 736,
+  "selectorSha256": "50d5fca4ab6f2ab3d63e9eb2cde7f9f96693677f4389c2ce94f0b9c30649318e",
+  "scope": "Actual full handoff hashes,10297-row structural gate, prior immutable repair identity and exact three-row delta verified. Actual source-topology selector reproduced full canonical closure. This is controller validation, not independent semantic acceptance.",
+  "at": "2026-10-22T19:57:57.538053+00:00",
+  "executionVersion": "editorial-v4",
+  "handoffReceipt": {
+    "path": "/Users/antonkrutov/Desktop/This is police/localization/multilingual/finalization/closure-handoff-20261022T195438115304/receipt.json",
+    "sha256": "99fec872cef9cfe0d2a895422f4c26a286e2b6feaba17094c9d0904bd30fd83e"
+  },
+  "survivingPriorPids": [
+    16071,
+    16182,
+    16751
+  ],
+  "activeAtCutoff": [
+    {
+      "locale": "es-419",
+      "phase": "correction",
+      "pid": 31799,
+      "semanticPercent": 100.0,
+      "sessionId": "01a16462-4564-7a22-987b-dabe9cd4e5d2",
+      "resumedSessionId": "01a16462-4564-7a22-987b-dabe9cd4e5d2",
+      "instructionRereadAlerts": []
+    },
+    {
+      "locale": "ko",
+      "phase": "independent-delta",
+      "pid": 31800,
+      "semanticPercent": 100.0,
+      "sessionId": "01a164f2-0e16-73c2-8260-d94ce6ac23a2",
+      "resumedSessionId": "01a164f2-0e16-73c2-8260-d94ce6ac23a2",
+      "instructionRereadAlerts": []
+    },
+    {
+      "locale": "pl",
+      "phase": "independent",
+      "pid": 31801,
+      "semanticPercent": 100.0,
+      "sessionId": "01a1652e-7bbe-71f2-a33d-4058b4fca5bf",
+      "resumedSessionId": null,
+      "instructionRereadAlerts": []
+    },
+    {
+      "locale": "zh-TW",
+      "phase": "semantic",
+      "pid": 16071,
+      "semanticPercent": 83.83,
+      "sessionId": "01a164f3-2f52-7aa2-95d3-b2521332479e",
+      "resumedSessionId": null,
+      "instructionRereadAlerts": []
+    },
+    {
+      "locale": "it",
+      "phase": "semantic",
+      "pid": 16182,
+      "semanticPercent": 98.53,
+      "sessionId": "01a164f3-317a-74e1-80a3-fd40938b616c",
+      "resumedSessionId": null,
+      "instructionRereadAlerts": []
+    },
+    {
+      "locale": "th",
+      "phase": "semantic",
+      "pid": 16751,
+      "semanticPercent": 100.0,
+      "sessionId": "01a164f3-e735-76f1-b841-68ebba7e53b4",
+      "resumedSessionId": null,
+      "instructionRereadAlerts": []
+    }
+  ],
+  "alertsAtCutoff": [],
+  "tests": {
+    "command": "python3 scripts/test-finalize-localizations.py",
+    "result": "pass",
+    "testCases": 9,
+    "negativeControls": "Unbound/rejected/substituted adjudication, unknown/missing delta dependency and unbound selector rejected."
+  },
+  "accounting": {
+    "coordinator": "Mixed local diagnosis/orchestration; exact input/cached/output/total attribution unavailable. No extra subagents launched.",
+    "workerCompletionsReportedThrough": "2026-10-22T19:21:45UTC; newer completions must be reported separately.",
+    "tail": "Reporting tail and platform overhead unmeasured."
+  }
+}

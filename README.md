@@ -1,6 +1,6 @@
 # This Is the Police localization
 
-## Current multilingual finalization — October 22, 2026
+## Current multilingual finalization — October 23, 2026
 
 Owner-authorized text finalization uses `scripts/finalize-localizations.py`.
 It applies the same universal semantic/correction/independent-diff procedure as
@@ -12,8 +12,9 @@ hash comparison; the historical draft description below is not current readiness
 
 `prepare` freezes the runner and all later-loaded helpers; `run` starts its sole
 locked coordinator; `status` shows draft and semantic-read percentages separately.
-The actual frozen entry point is recorded in
-`localization/multilingual/finalization/manifest.json`. Continuing requests resume
+The active frozen entry point is selected by `executionVersion` in
+`localization/multilingual/finalization/state.json`, with its version-specific
+manifest. The historical root manifest remains immutable. Continuing requests resume
 their exact own locale/phase session. A distinct session performs independent diff
 review. Neither the coordinator nor validators author translated wording.
 
@@ -36,7 +37,7 @@ same independent reviewer checks the exact repair delta. Existing unrelated read
 continue; fresh locales wait until the repair is clean. Editorial
 acceptance, final fonts, package, runtime, screenshots and delivery remain separate.
 
-The current frozen coordinator is `editorial-v3`; its version-specific manifest
+The current frozen coordinator is `editorial-v4`; its version-specific manifest
 preserves the original root manifest byte-for-byte because earlier independent
 handoffs bind that file. Version1 incorrectly treated normal independent findings
 as infrastructure exceptions and propagated a global hold into unrelated reads.
@@ -56,6 +57,25 @@ and all later-loaded dependencies stay immutable. Adopted requests retain an
 unknown native exit code; terminal events and a completed result establish their
 observer outcome without fabricating an OS return code.
 
+Version4 separates text corrections from explicit closure-only findings. A
+`closure:` finding (or `kind=closure`) requires an exact accepted adjudication
+bound to the previous independent review, unique known occurrence UIDs in both
+the current closure and exact delta, and hash-bound selector code/specification.
+Legacy findings may name literal `TextDatabase/NNNNN` occurrences instead of an
+explicit `closureUids` list. Unknown findings, rejected/substituted adjudications,
+missing delta dependencies and unbound selectors still stop the queue. The
+independent reviewer must reproduce the selector and review the complete delta;
+mechanical closure repair does not establish semantic acceptance.
+Regression: Korean R10 correctly requested unchanged Close/Proceed dependencies,
+but version3 required the synthetic finding ID to appear among changed target IDs.
+The verified repair reproduces736 closure occurrences and selects exactly three
+delta rows (two new dependencies plus the actual name correction). Never change
+correct button wording just to satisfy a structural finding. The narrow
+`resume-closure-findings` operation verifies that exact terminal incident, freezes
+a new execution version and transfers only the verified local observer while
+adopting surviving requests. Continuing authors/reviewers retain their own sessions
+and instructions; no fresh language starts while a repair remains pending.
+
 Offline tests in `scripts/test-finalize-localizations.py` verify legacy slot
 reservations, six overlapping fake CLI children, no inherited-session bootstrap,
 receipt rejection with a matching positive control, workload classes and usage deltas.
@@ -64,6 +84,8 @@ dispatch barred, exact delta selection with an overread negative control, and co
 unrelated reads under a locale-specific guard. Hash-identical moved snapshots have
 a changed-content negative control. A native-adoption test covers a surviving
 request, reused unrelated PID and unknown exit accounting. There are nine tests.
+The closure regression also pairs its unchanged-dependency positive control with
+unbound/rejected/substituted adjudication, unknown/missing UID and selector failures.
 They replace inference at the runner boundary; real read behavior, language quality
 and actual token rates require the live receipts.
 
