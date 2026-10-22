@@ -1536,7 +1536,7 @@
     "scope": "Local Russian delivery only; no remote or publication."
   },
   "multilingualFinalization": {
-    "status": "prepared-not-dispatched",
+    "status": "running",
     "manifest": "localization/multilingual/finalization/manifest.json",
     "manifestSha256": "ff2fd0ee8c1899de8ca209c9068e6c938918fc133bf9d8e6bfe6c72c87b3ce58",
     "command": ".venv-localization/bin/python localization/multilingual/finalization/editorial-v1/finalize-localizations.py run",
@@ -1546,6 +1546,18 @@
     "sourceRoleGate": "localization/review/ru-source-gate-consolidation-02.json",
     "lessons": "localization/review/multilingual-finalization-lessons.md",
     "coordinatorUsage": "Mixed/unmeasured; reporting tail/platform overhead unmeasured",
-    "publication": "not-authorized"
+    "publication": "not-authorized",
+    "launchVerification": "localization/review/finalization-start-20261022.json",
+    "globalActiveAtVerification": 6,
+    "initialEditorialLocales": [
+      "es-419",
+      "ko",
+      "tr"
+    ],
+    "remainingDraftLocales": [
+      "sr",
+      "sw",
+      "he"
+    ]
   }
 }
