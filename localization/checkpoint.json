@@ -1564,6 +1564,8 @@
     "executionVersion": "editorial-v3",
     "executionManifest": "localization/multilingual/finalization/editorial-v3/manifest.json",
     "transitionRepair": "localization/review/editorial-transition-repair-20261023.json",
-    "repairPendingLocales": []
+    "repairPendingLocales": [],
+    "all23DraftsComplete": true,
+    "turkishEditorial": "full semantic and clean independent repair delta verified; resources/package/runtime pending"
   }
 }
