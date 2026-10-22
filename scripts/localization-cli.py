@@ -136,8 +136,8 @@ def status():
         print(f"{locale:7} {progress.get('translationPercent', 0):6.2f}%  {done:5}/{count or '?'}  {task.get('status', progress['phase'])}")
     print(f'Translation: {total}/{denominator or "?"} ({100*total/denominator if denominator else 0:.2f}%). Editorial/runtime acceptance: pending.')
 
-REVISION = RUN / 'revisions/context-reuse-v18'
-VERSION = 'context-reuse-v18'
+REVISION = RUN / 'revisions/context-reuse-v19'
+VERSION = 'context-reuse-v19'
 
 def prepare_resume():
     """Prepare a replacement execution version without dispatching any inference."""
@@ -210,10 +210,19 @@ def preflight_runtime():
         raise ValueError('Project validation runtime imports failed: ' + check.stderr[-1500:])
     return {'interpreter': PYTHON, 'imports': check.stdout.strip()}
 
-def command_for(attempt, session_id=None):
+def validate_launch_overrides(value):
+    if not isinstance(value, dict) or set(value) - {'autoCompactTokenLimit'}:
+        raise ValueError('Unsupported launch override; model/reasoning/session changes are forbidden')
+    limit = value.get('autoCompactTokenLimit', 60000)
+    if type(limit) is not int or not 60000 <= limit <= 100000:
+        raise ValueError('Compaction override must stay within 60000..100000 tokens')
+    return limit
+
+def command_for(attempt, session_id=None, launch_overrides=None):
+    limit = validate_launch_overrides(launch_overrides or {})
     command = [CLI, 'exec', '--cd', str(ROOT), '--approve-for-me', '--skip-git-repo-check',
                '-c', 'model_reasoning_effort="medium"',
-               '-c', 'model_auto_compact_token_limit=60000']
+               '-c', 'model_auto_compact_token_limit='+str(limit)]
     # An exact session ID is mandatory for continuations. Never resume --last in a parallel queue.
     if session_id:
         command += ['resume', session_id]
@@ -343,6 +352,9 @@ def apply_repair_requests(state, locales):
         for path, fingerprint in request['evidence'].items():
             if sha(path) != fingerprint:
                 raise ValueError('Repair evidence changed')
+        if 'launchOverrides' in request:
+            validate_launch_overrides(request['launchOverrides'])
+            task['launchOverrides'] = request['launchOverrides']
         task.update(status='queued', repairReason=request['reason'], repairPending=True)
         consumed = RUN / 'consumed-repairs'
         consumed.mkdir(exist_ok=True)
@@ -478,8 +490,9 @@ def _resume_queue_locked(config):
                         if len(task['repairReason']) > 3000:raise ValueError('Oversized repair delta')
                         text += '\nNew verified repair delta for this exact locale session: '+task['repairReason']+'\n'
                     (attempt / 'prompt.txt').write_text(text)
-                    command = command_for(attempt, session_id)
-                    write(attempt / 'launch.json', {'command': command, 'sessionId': session_id, 'mode': 'initialize' if session_id and initializing else ('resume' if session_id else 'fresh'), 'model': MODEL, 'reasoning': 'medium', 'sessionUsageBefore': baseline, 'runtimePreflight': runtime_health, 'technicalContextSha256': sha(RUN / 'technical-context.json') if (RUN / 'technical-context.json').exists() else None})
+                    overrides = task.get('launchOverrides', {})
+                    command = command_for(attempt, session_id, overrides)
+                    write(attempt / 'launch.json', {'command': command, 'sessionId': session_id, 'mode': 'initialize' if session_id and initializing else ('resume' if session_id else 'fresh'), 'model': MODEL, 'reasoning': 'medium', 'launchOverrides': overrides, 'sessionUsageBefore': baseline, 'runtimePreflight': runtime_health, 'technicalContextSha256': sha(RUN / 'technical-context.json') if (RUN / 'technical-context.json').exists() else None})
                     update(locale, status='starting', attempt=number, activeAttempt=str(attempt), executionVersion=VERSION, adoptedWorker=False, requiresInitialization=False)
                     with (attempt / 'events.jsonl').open('xb') as out, (attempt / 'stderr.log').open('xb') as err:
                         process = subprocess.Popen(command, stdin=subprocess.PIPE, stdout=out, stderr=err, cwd=ROOT)

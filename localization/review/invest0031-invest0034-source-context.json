@@ -1,0 +1,347 @@
+{
+  "schemaVersion": 1,
+  "recordedAt": "2026-10-22T07:28:27.799411+00:00",
+  "scope": "Shared original-source adjudication for all target locales; no translation wording, glossary, source asset, solution or control edits. Owner authorized source-faithful drafts with rendering later.",
+  "sourceSha256": "4ebdc24b8e5fdb28cf14d60837b634a731c66ad8fdb77b8b9b0fab7d1688cfd7",
+  "mapPath": "/Users/antonkrutov/Desktop/This is police/localization/review/investigation-resource-map.json",
+  "mapSha256": "e16ae1c46ce5dc47c182afb68181fa4f447eb4a2d006cfb7d4472edffd5e0b99",
+  "cases": {
+    "INVEST0031": {
+      "sourceRows": [
+        {
+          "uid": "TextDatabase/05537",
+          "id": "INVEST0031_TITLE",
+          "source": "Drug Possession"
+        },
+        {
+          "uid": "TextDatabase/05538",
+          "id": "INVEST0031_DESC",
+          "source": "Joseph Costello has been running drugs through the church."
+        },
+        {
+          "uid": "TextDatabase/05539",
+          "id": "INVEST0031_WITNESS1",
+          "source": "The pusher"
+        },
+        {
+          "uid": "TextDatabase/05540",
+          "id": "INVEST0031_CLUE1",
+          "source": "Joseph Costello stays late at the church, brings in the goods and stashes them."
+        },
+        {
+          "uid": "TextDatabase/05541",
+          "id": "INVEST0031_WITNESS2",
+          "source": "Drugs"
+        },
+        {
+          "uid": "TextDatabase/05542",
+          "id": "INVEST0031_CLUE2",
+          "source": "The drugs are packed in small colored bags and hidden at the bottom of wine boxes, fresh from the Bishop's vineyards."
+        },
+        {
+          "uid": "TextDatabase/05543",
+          "id": "INVEST0031_WITNESS3",
+          "source": "Vehicles"
+        },
+        {
+          "uid": "TextDatabase/05544",
+          "id": "INVEST0031_CLUE3",
+          "source": "The cargo is delivered in white jeeps. You can spot them by the church cross painted on the hood."
+        },
+        {
+          "uid": "TextDatabase/05545",
+          "id": "INVEST0031_WITNESS4",
+          "source": "Unloading"
+        },
+        {
+          "uid": "TextDatabase/05546",
+          "id": "INVEST0031_CLUE4",
+          "source": "The boxes are carried into the church by the drivers."
+        },
+        {
+          "uid": "TextDatabase/05547",
+          "id": "INVEST0031_WITNESS5",
+          "source": "Security"
+        },
+        {
+          "uid": "TextDatabase/05548",
+          "id": "INVEST0031_CLUE5",
+          "source": "Joseph Costello hides the drugs in a stash, which is located in the library behind one of the bookshelves. There are only blue books on this shelf."
+        },
+        {
+          "uid": "TextDatabase/05549",
+          "id": "INVEST0031_SUSPECTNAME1",
+          "source": "Joseph Costello"
+        },
+        {
+          "uid": "TextDatabase/05550",
+          "id": "INVEST0031_SUSPECTDESC1",
+          "source": "priest."
+        },
+        {
+          "uid": "TextDatabase/05555",
+          "id": "INVEST0031_LOCATIONDESC1",
+          "source": "Joseph Costello is a vegetarian, and he's constantly hungry"
+        },
+        {
+          "uid": "TextDatabase/05556",
+          "id": "INVEST0031_LOCATIONDESC2",
+          "source": "Joseph Costello keeps busy around the clock, in the service of the Lord"
+        }
+      ],
+      "originalDatabaseRecord": {
+        "Id": "INVEST0031",
+        "LocationId": "LOCATION0069",
+        "Day": 0,
+        "Time": 0.0,
+        "Scores": [
+          800,
+          700,
+          600,
+          500,
+          400
+        ],
+        "PoliticalView": 0,
+        "NumFrames": 12,
+        "CorrectOrder": [
+          2,
+          3,
+          4,
+          8,
+          10,
+          12
+        ],
+        "DetectiveCanDie": 1,
+        "NumSuspects": 1,
+        "Arrests": [
+          {
+            "LocationId": "LOCATION0045",
+            "Score": 500,
+            "PossibleOffenders": [],
+            "ActualOffenders": [
+              1
+            ]
+          },
+          {
+            "LocationId": "LOCATION0069",
+            "Score": 0,
+            "PossibleOffenders": [
+              1
+            ],
+            "ActualOffenders": []
+          }
+        ],
+        "GangId": "GANG0004"
+      },
+      "inspectedImages": [
+        {
+          "label": "frame02",
+          "path": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/1750.png",
+          "sha256": "7d585d697bd1dd5d983d9405db05ac867a2649c5b537e33856a3c26869959453"
+        },
+        {
+          "label": "frame07",
+          "path": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/854.png",
+          "sha256": "e2e201ad427d8c3997b23baa880e225c6997e8d73322dc128a1880930125d5f7"
+        },
+        {
+          "label": "frame03",
+          "path": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/1866.png",
+          "sha256": "27d2aef735f87b67385b8653d46ab4106d7493705f0176253152fc007485d1e6"
+        },
+        {
+          "label": "frame04",
+          "path": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/2345.png",
+          "sha256": "cd0ac8b8beddb5f0175f4ebce39e3c4e1b750e4c42b5a1cd71ad55d819a2059d"
+        },
+        {
+          "label": "frame08",
+          "path": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/94.png",
+          "sha256": "b0cf3813b33182f2a34794823665d6a21511a3a106eb47f718038c13037b74ab"
+        },
+        {
+          "label": "frame10",
+          "path": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/962.png",
+          "sha256": "0fa8c544adbc1a74cac60f221f23a7743c93ccdddfda383bab811989b500edca"
+        },
+        {
+          "label": "frame12",
+          "path": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/270.png",
+          "sha256": "3ff7b3e585019ec7ab840fe48269fc739f0008ab536d5f482edb8a6bd92fd923"
+        }
+      ],
+      "finding": "The source explicitly says white jeeps and separately identifies the church cross on the hood. Original frame02 has that cross, frame07 does not; both hoods are dark gray/blue in the original art. Original solution selects frame02. Do not invent a lighting explanation or change the source color. This is a bounded original source/art color discrepancy, not a missing image or undecided localized solution.",
+      "draftDecision": "Preserve the white color and cross information in the authored target, original art and exact CorrectOrder [2,3,4,8,10,12]. The cross remains an explicit distinguishing clue. Keep this original discrepancy recorded for final source/runtime QA, without claiming it repaired. No target adaptation or solution selection remains undecided for the authorized source-faithful draft."
+    },
+    "INVEST0034": {
+      "sourceRows": [
+        {
+          "uid": "TextDatabase/05600",
+          "id": "INVEST0034_TITLE",
+          "source": "Extortion and Assault"
+        },
+        {
+          "uid": "TextDatabase/05601",
+          "id": "INVEST0034_DESC",
+          "source": "Martin Sand extorted some money from Jake Pritchett, a bigtime loser at the races."
+        },
+        {
+          "uid": "TextDatabase/05602",
+          "id": "INVEST0034_WITNESS1",
+          "source": "King of the bookies"
+        },
+        {
+          "uid": "TextDatabase/05603",
+          "id": "INVEST0034_CLUE1",
+          "source": "Martin Sand is a lieutenant in the Sand mafia family. He manages a network of bookies and enjoys personally collecting the especially large debts, even though he has repeatedly been instructed by the family boss not to meddle in such affairs."
+        },
+        {
+          "uid": "TextDatabase/05604",
+          "id": "INVEST0034_WITNESS2",
+          "source": "Vehicles"
+        },
+        {
+          "uid": "TextDatabase/05605",
+          "id": "INVEST0034_CLUE2",
+          "source": "Martin Sand hates automobiles, and travels everywhere on his favorite horse, Snowhite."
+        },
+        {
+          "uid": "TextDatabase/05606",
+          "id": "INVEST0034_WITNESS3",
+          "source": "Weapons"
+        },
+        {
+          "uid": "TextDatabase/05607",
+          "id": "INVEST0034_CLUE3",
+          "source": "Martin Sand never leaves the house without a gun, but he rarely ever uses it. He prefers to beat debtors with a large whip, and finishes his victims with a shank. Martin Sand wears cowboy boots and spurs."
+        },
+        {
+          "uid": "TextDatabase/05608",
+          "id": "INVEST0034_WITNESS4",
+          "source": "Debtor"
+        },
+        {
+          "uid": "TextDatabase/05609",
+          "id": "INVEST0034_CLUE4",
+          "source": "Jake Pritchett, a widower, lost a large sum of money at the races, and hasn't been able to pay. He lives alone in the suburbs."
+        },
+        {
+          "uid": "TextDatabase/05610",
+          "id": "INVEST0034_WITNESS5",
+          "source": "Neighbors"
+        },
+        {
+          "uid": "TextDatabase/05611",
+          "id": "INVEST0034_CLUE5",
+          "source": "The neighbors heard the sounds of breaking glass, and men yelling: \"Pay up or die!\""
+        },
+        {
+          "uid": "TextDatabase/05612",
+          "id": "INVEST0034_SUSPECTNAME1",
+          "source": "Martin Sand"
+        },
+        {
+          "uid": "TextDatabase/05613",
+          "id": "INVEST0034_SUSPECTDESC1",
+          "source": "lieutenant in the Sand mafia family."
+        },
+        {
+          "uid": "TextDatabase/05618",
+          "id": "INVEST0034_LOCATIONDESC1",
+          "source": "Martin Sand enjoys riding alone"
+        }
+      ],
+      "originalDatabaseRecord": {
+        "Id": "INVEST0034",
+        "LocationId": "LOCATION0040",
+        "Day": 0,
+        "Time": 0.0,
+        "Scores": [
+          1000,
+          900,
+          800,
+          700,
+          600
+        ],
+        "PoliticalView": 0,
+        "NumFrames": 12,
+        "CorrectOrder": [
+          8,
+          10,
+          7,
+          6,
+          3,
+          5
+        ],
+        "DetectiveCanDie": 1,
+        "NumSuspects": 1,
+        "Arrests": [
+          {
+            "LocationId": "LOCATION2005",
+            "Score": 450,
+            "PossibleOffenders": [],
+            "ActualOffenders": [
+              1
+            ]
+          }
+        ],
+        "GangId": "GANG0006"
+      },
+      "inspectedImages": [
+        {
+          "label": "frame01",
+          "path": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/1994.png",
+          "sha256": "1dd2538b4550f9366c4d80a14ce8d29a396ff9d20b7dbba821a35c6879e2df70"
+        },
+        {
+          "label": "frame02",
+          "path": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/1517.png",
+          "sha256": "e976972e60a3d742c53f1c79898aabdfc58b3658704508a8562438992ccd10d9"
+        },
+        {
+          "label": "frame03",
+          "path": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/2377.png",
+          "sha256": "1252bb8c1d3db619bd0d9eb62ddc73e5b9b9f315e41d35eee7e23661931b1656"
+        },
+        {
+          "label": "frame04",
+          "path": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/1654.png",
+          "sha256": "bc994fc3fc15405890276ef3a791c0a41b246a448b8b097c4a13356cfec415a3"
+        },
+        {
+          "label": "frame05",
+          "path": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/2178.png",
+          "sha256": "432d59426f80fa82e66619cf5f2340b5846712f529c1692c8848999822cbbeee"
+        },
+        {
+          "label": "frame06",
+          "path": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/949.png",
+          "sha256": "403202d1c40ca19b7432fdde719489a54d53381d88cca5fbd19bd8f0b25b3206"
+        },
+        {
+          "label": "frame07",
+          "path": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/1740.png",
+          "sha256": "03adc4b70f8a595854b62ac94db0a277a49e7d5c83e457442e199d4e3a285355"
+        },
+        {
+          "label": "frame08",
+          "path": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/766.png",
+          "sha256": "d3ff5550a41c3a40fa97189508417fedd16834ad5176123e122a48e408a3b1c5"
+        },
+        {
+          "label": "frame10",
+          "path": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/2323.png",
+          "sha256": "20630e11b2d14f788ed1fb9a437c392d9ca8b706a8035fb743537348b313907b"
+        },
+        {
+          "label": "end",
+          "path": "/Users/antonkrutov/Desktop/This is police/localization/assets/images/resources.assets/553.png",
+          "sha256": "950a330b2192797c9362d53161caa84ae5ac8469af7c9e0a6a835dacd7856f47"
+        }
+      ],
+      "finding": "The weapons clue describes Martin Sand's general habits (gun rarely used, whip preferred, shank, cowboy boots/spurs). Original correct frame03 shows a tan boot with a spur; distractor frame04 shows a red boot without a spur. Frame06 shows whipping with the revolver holstered; frame01 instead shows a semiautomatic pistol. No inspected image establishes a hand-held shank attack. One pictured assault does not prove the general weapon statement false or that every action is pictured. Do not reinterpret shank as spur or infer a hidden blade from the image.",
+      "draftDecision": "Preserve the source shank/knife statement, whip, rarely-used gun and boots/spurs in the author's target; preserve all original art and exact CorrectOrder [8,10,7,6,3,5]. The visible weapon/boot and solitary-debtor distinctions retain their original frame identities. Classify the unpictured shank statement as an original narrative/art limitation, with final runtime/source consistency not tested. Do not remove the knife or substitute a kick in the target. No localized solution remapping is required."
+    }
+  },
+  "authorAction": "Reconcile only the two affected case contracts against these source facts. Reuse valid target wording if faithful; any objective wording amendment must be authored and genuinely reviewed by the locale CLI worker. Preserve unrelated reviewed cases. Update the gate only after all existing binding checks pass. Final independent editorial/runtime acceptance stays pending."
+}
