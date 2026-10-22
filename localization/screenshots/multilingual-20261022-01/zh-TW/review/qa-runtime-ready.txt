@@ -1,0 +1,4 @@
+locale=ChineseTraditionalVNRevival
+runtimeValue=1005
+culture=zh-TW
+scene=Startup

@@ -11,6 +11,7 @@ using TMPro;
 public static class PoliceProbeBridge
 {
     private static int frames;
+    private static string bootMarker="";
     private static PoliceProbePump pump;
     private static int storyChoiceResult = -1;
     private static string storyBranch = "";
@@ -56,10 +57,20 @@ public static class PoliceProbeBridge
         if (++frames % 15 != 0) return;
         string root = Environment.GetEnvironmentVariable("POLICE_PROBE_DIR");
         if (String.IsNullOrEmpty(root)) return;
+        if(GameSettings.Current!=null) {
+            // Unity's disk log can remain buffered until shutdown. Publish a
+            // fresh game-thread marker instead of using log flushing as a
+            // readiness dependency. No command or owner setting is changed.
+            string marker="locale="+GameSettings.Current.Language+"\nruntimeValue="+(int)GameSettings.Current.Language+"\nculture="+System.Threading.Thread.CurrentThread.CurrentCulture.Name+"\nscene="+SceneManager.GetActiveScene().name+"\n";
+            if(marker!=bootMarker) {File.WriteAllText(Path.Combine(root,"qa-runtime-ready.txt"),marker);bootMarker=marker;}
+        }
         string request = Path.Combine(root, "qa-command.txt");
         if (!File.Exists(request)) return;
         string payload = File.ReadAllText(request).Trim();
         int separator=payload.IndexOf('|');
+        // Legacy writers exposed a zero-length file before flushing payload.
+        // Never consume or acknowledge an incomplete/non-correlatable request.
+        if(separator!=32 || !System.Text.RegularExpressions.Regex.IsMatch(payload.Substring(0,separator),"^[0-9a-f]{32}$") || payload.Length==separator+1)return;
         string command=separator<0 ? payload : payload.Substring(separator+1);
         File.Delete(request);
         try
@@ -488,9 +499,11 @@ public static class PoliceProbeBridge
             }
             else if(command.StartsWith("capture:native:"))
             {
-                if((int)GameSettings.Current.Language!=1000)throw new Exception("Native Russian capture requires current custom locale");
+                int expected=Int32.Parse(Environment.GetEnvironmentVariable("POLICE_CAPTURE_RUNTIME_VALUE")??"1000");
+                string locale=Environment.GetEnvironmentVariable("POLICE_CAPTURE_PUBLISHING_LOCALE")??"ru";
+                if((int)GameSettings.Current.Language!=expected)throw new Exception("Native capture runtime locale mismatch");
                 string name=command.Substring("capture:native:".Length);
-                if(!System.Text.RegularExpressions.Regex.IsMatch(name,@"^ru-[0-9]{2}-[a-z0-9-]+\.png$"))throw new Exception("Invalid capture name");
+                if(!System.Text.RegularExpressions.Regex.IsMatch(name,"^"+System.Text.RegularExpressions.Regex.Escape(locale)+@"-[0-9]{2}-[a-z0-9-]+\.png$"))throw new Exception("Invalid capture name");
                 string path=Path.Combine(Path.Combine(root,"raw"),name);
                 if(File.Exists(path))throw new Exception("Capture already exists");
                 // Native rendered game buffer; no crop or OS-overlay removal.

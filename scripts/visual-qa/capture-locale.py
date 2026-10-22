@@ -25,6 +25,7 @@ def main():
     catalog=json.loads((ROOT/'localization/runtime-locales.json').read_text())['locales']
     if args.locale not in catalog:p.error('No installed/verified runtime adapter for '+args.locale+'; text draft alone is insufficient')
     config=catalog[args.locale]
+    if not config.get('qaSourceRun') or not config.get('candidatePath'):p.error('Locale identity is registered but its game package is not prepared: '+args.locale)
     source=(args.source_run or ROOT/config['qaSourceRun']).resolve();source.relative_to(ROOT/'localization/candidates')
     output=args.output.resolve();output.relative_to(ROOT)
     if output.exists():p.error('Output exists; preserve the evidence and use a new directory')
@@ -48,13 +49,16 @@ def main():
     env=dict(os.environ,DOTNET_ROOT=str(DOTNET.parent))
     subprocess.run([str(DOTNET),'build',str(ROOT/'scripts/qa-hook-adapter/QaHookAdapter.csproj'),'--no-restore','--nologo','-v:q'],env=env,check=True)
     subprocess.run([str(ROOT/'.venv-localization/bin/python'),str(ROOT/'scripts/build-extension-contract-bridge.py'),'--fixtures',str(ROOT/'localization/probes/qa-bridge-vizor-errors-20261022-04/fixtures.json'),'--output',str(bridge)],env=env,check=True)
+    shutil.copyfile(Path(__file__).with_name('ProcessActivity.m'),bridge/'ProcessActivity.m')
+    activity=bridge/'ProcessActivity.dylib'
+    subprocess.run(['/usr/bin/clang','-arch','x86_64','-dynamiclib','-fobjc-arc','-framework','Foundation',str(bridge/'ProcessActivity.m'),'-o',str(activity)],check=True)
     assembly=Path(evidence['app'])/'Contents/Resources/Data/Managed/Assembly-CSharp.dll'
     assembly_record=next(x for x in evidence['adapter']['files'] if x['path']=='Assembly-CSharp.dll')
     expected=assembly_record['outputSha256']
     if hashlib.sha256(assembly.read_bytes()).hexdigest()!=expected:raise ValueError('Prepared release assembly differs from its verified manifest')
     subprocess.run([str(DOTNET),str(ROOT/'scripts/qa-hook-adapter/bin/Debug/net8.0/QaHookAdapter.dll'),str(assembly),str(bridge/'PoliceProbeBridge.dll'),str(hook),'--expected-assembly-sha256',expected],env=env,check=True)
-    subprocess.run([str(ROOT/'.venv-localization/bin/python'),str(ROOT/'scripts/stage-current-qa-hook.py'),'--source-run',str(source),'--hook',str(hook),'--output',str(run),'--locale',args.locale,'--profile-name','PoliceRUProbeSevenScreens'+stamp],env=env,check=True)
-    capture_env=dict(env,POLICE_PROJECT_ROOT=str(ROOT),POLICE_CAPTURE_HELPERS=str(controller),POLICE_CAPTURE_RUNTIME_MANIFEST=str(controller/'runtime-locales.json'))
+    subprocess.run([str(ROOT/'.venv-localization/bin/python'),str(ROOT/'scripts/stage-current-qa-hook.py'),'--source-run',str(source),'--hook',str(hook),'--output',str(run),'--locale',args.locale,'--offline-storefront','--profile-name','PoliceRUProbeSevenScreens'+stamp],env=env,check=True)
+    capture_env=dict(env,POLICE_PROJECT_ROOT=str(ROOT),POLICE_CAPTURE_HELPERS=str(controller),POLICE_CAPTURE_RUNTIME_MANIFEST=str(controller/'runtime-locales.json'),POLICE_QA_ACTIVITY_DYLIB=str(activity),POLICE_QA_ACTIVITY_SHA256=hashlib.sha256(activity.read_bytes()).hexdigest())
     subprocess.run(['/usr/bin/python3',str(controller/'run-capture-protocol.py'),'--locale',args.locale,'--run',str(run),'--output',str(output)],env=capture_env,check=True)
 
 if __name__=='__main__':main()

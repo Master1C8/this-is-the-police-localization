@@ -18,6 +18,7 @@ p.add_argument('--hook', type=Path, required=True)
 p.add_argument('--output', type=Path, required=True)
 p.add_argument('--profile-name', required=True)
 p.add_argument('--locale',default='ru')
+p.add_argument('--offline-storefront',action='store_true',help='Disposable screenshot QA only: preserve SDK glue outside the app and use its original missing-SDK fallback')
 p.add_argument('--resume-profile-from-run', type=Path)
 p.add_argument('--english-control', action='store_true')
 p.add_argument('--installed-fixture', type=Path, help='Verify and clone an actual installer output before adding disposable QA isolation')
@@ -96,6 +97,15 @@ if installed:
     # installed fixture. Runtime payload entries retain installed bytes.
     (app/'Contents/Info.plist').write_bytes((original/'Contents/Info.plist').read_bytes())
 target = app/'Contents/Resources/Data'
+if a.offline_storefront:
+    paths=['Contents/Frameworks/MonoEmbedRuntime/osx/libGalaxyCSharpGlue.dylib','Contents/Plugins/Galaxy.bundle/Contents/MacOS/libGalaxyCSharpGlue.dylib']
+    held=out/'offline-storefront';held.mkdir();records=[]
+    for index,relative in enumerate(paths):
+        file=app/relative;canonical=Path('/Applications/This Is the Police.app')/relative
+        assert file.is_file() and not file.is_symlink() and sha(file)==sha(canonical),'Unexpected storefront SDK version'
+        saved=held/(str(index)+'-'+file.name);digest=sha(file);file.rename(saved)
+        records.append({'appRelativePath':relative,'heldPath':str(saved),'sha256':digest})
+    e['offlineStorefront']={'movedFiles':records,'scope':'Stopped disposable QA clone only; original missing-SDK catch/fallback. No account, network, achievement or storefront integration tested. Restore after exact process shutdown.','originalInstallationChanged':False}
 for name in ['Assembly-CSharp.dll','PoliceProbeBridge.dll']:
     (target/'Managed'/name).write_bytes((hook/name).read_bytes())
 settings = target/'globalgamemanagers'

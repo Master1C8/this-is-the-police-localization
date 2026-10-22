@@ -15,6 +15,7 @@ public static class ScreenshotProtocol
     private static bool awaitingOpening;
     private static float openingTextAt = -1;
     private static bool frozenOpening;
+    private static string openingObservation="";
     private static bool IntroSeekReady()
     {
         var intro=UnityEngine.Object.FindObjectOfType<IntroVideoMovie>();
@@ -55,14 +56,24 @@ public static class ScreenshotProtocol
         if(intro==null || !IntroVideoMovie.IsPlaying)return;
         var subtitles=(SubtitlePlayer)Field(intro,"Subtitles");
         var current=(StorySceneData)Field(subtitles,"currentItem");
+        string currentId=current==null ? "<none>" : current.Id;
+        string expected=TextDatabase.GetLocalizedText("SCENE1677_TEXT");
+        bool textReady=false;var visible=new List<string>();
+        foreach(var text in UnityEngine.Object.FindObjectsOfType<TextMeshProUGUI>())
+            if(text.gameObject.activeInHierarchy && !String.IsNullOrEmpty(text.text)) {
+                visible.Add(text.text);if(text.text==expected)textReady=true;
+            }
+        string observation=currentId+"\t"+textReady;
+        if(observation!=openingObservation) {
+            string root=Environment.GetEnvironmentVariable("POLICE_PROBE_DIR");
+            if(!String.IsNullOrEmpty(root))File.AppendAllText(Path.Combine(root,"opening-observation.tsv"),Time.realtimeSinceStartup+"\t"+((MoviePlayer)Field(intro,"currentPlayer")).videoTime+"\t"+observation+"\t"+Convert.ToBase64String(Encoding.UTF8.GetBytes(expected))+"\t"+Convert.ToBase64String(Encoding.UTF8.GetBytes(String.Join("\n",visible.ToArray())))+"\n");
+            openingObservation=observation;
+        }
         if(current==null || current.Id!="SCENE1677")return;
         // Native timeline, frames, animations and localizer render the target.
         // Slow down on arrival, then pause only after the real caption has settled.
         Time.timeScale=1f;
         if(openingTextAt<0)openingTextAt=Time.realtimeSinceStartup;
-        bool textReady=false;
-        foreach(var text in UnityEngine.Object.FindObjectsOfType<TextMeshProUGUI>())
-            if(text.gameObject.activeInHierarchy && text.text==TextDatabase.GetLocalizedText("SCENE1677_TEXT"))textReady=true;
         if(textReady && Time.realtimeSinceStartup-openingTextAt>=1.0f) {
             // MoviePlayer.OnGUI draws the decoded framebuffer. Disabling the
             // component removes that drawing and can leave a black capture.
@@ -78,6 +89,14 @@ public static class ScreenshotProtocol
         if(command=="protocol:state") { WriteState(root);return; }
         if(command.StartsWith("protocol:capture:")) {
             if(!Ready())throw new Exception("Unknown/unready capture state; no screenshot");
+            var shaper=Type.GetType("VNRevival.TextShaper, VnrFontRuntime",false);
+            if(shaper!=null) {
+                var method=shaper.GetMethod("GetUnmappedSpans");
+                if(method!=null) {
+                    var unknown=(string[])method.Invoke(null,null);
+                    if(unknown.Length>0) {File.WriteAllLines(Path.Combine(root,"qa-unmapped-script-spans.txt"),unknown);throw new Exception("Unprepared native script spans; preserve evidence before extending the font map");}
+                }
+            }
             string name=command.Substring("protocol:capture:".Length);
             string pattern="^"+System.Text.RegularExpressions.Regex.Escape(PublishingLocale)+@"-[0-9]{2}-[a-z0-9-]+\.png$";
             if(!System.Text.RegularExpressions.Regex.IsMatch(name,pattern))throw new Exception("Invalid capture filename");
@@ -85,6 +104,7 @@ public static class ScreenshotProtocol
             if(File.Exists(path))throw new Exception("Refusing screenshot overwrite");
             if(stage!="opening")Time.timeScale=0f;
             WriteState(root);
+            WriteGlyphEvidence(root,name);
             Application.CaptureScreenshot(path);return;
         }
         if(command=="protocol:opening") {
@@ -92,8 +112,25 @@ public static class ScreenshotProtocol
             stage="opening";openingTextAt=-1;frozenOpening=false;awaitingOpening=true;
             Time.timeScale=1f;
             var intro=UnityEngine.Object.FindObjectOfType<IntroVideoMovie>();
+            var subtitles=(SubtitlePlayer)Field(intro,"Subtitles");
+            // Native UpdateSubtitles advances only one item per frame and
+            // cannot rewind its cursor when MoviePlayer seeks. Select the
+            // exact original timed item before the native ShowNewItem path;
+            // do not queue a dozen overlapping hide/show tweens after a seek.
+            subtitles.Initialize("SINTRO");
+            var data=(List<StorySceneData>)Field(subtitles,"data");
+            int targetIndex=data.FindIndex(delegate(StorySceneData item){return item.Id=="SCENE1677";});
+            if(targetIndex<0 || data.FindAll(delegate(StorySceneData item){return item.Id=="SCENE1677";}).Count!=1)throw new Exception("Original opening source identity changed");
+            // EndTime=0 is the native until-next-item sentinel, not time zero.
+            float sourceEnd=data[targetIndex].EndTime>0 ? data[targetIndex].EndTime : (targetIndex+1<data.Count ? data[targetIndex+1].StartTime : ((MoviePlayer)Field(intro,"currentPlayer")).lengthSeconds);
+            if(data[targetIndex].StartTime>80.25f || sourceEnd<=80.25f)throw new Exception("Original opening source interval changed");
+            typeof(SubtitlePlayer).GetField("currentIndex",BindingFlags.NonPublic|BindingFlags.Instance).SetValue(subtitles,targetIndex-1);
+            typeof(SubtitlePlayer).GetField("currentItem",BindingFlags.NonPublic|BindingFlags.Instance).SetValue(subtitles,null);
             ((MoviePlayer)Field(intro,"currentPlayer")).videoTime=80.25f;
-            ((AudioSource)Field(intro,"Audio")).time=80.25f;return;
+            ((AudioSource)Field(intro,"Audio")).time=80.25f;
+            subtitles.UpdateSubtitles(80.25f);
+            File.WriteAllText(Path.Combine(root,"qa-opening-fixture.txt"),"source=SINTRO\nitem=SCENE1677\nseek=80.25\nnativeIndex="+targetIndex+"\nstart="+data[targetIndex].StartTime+"\nrawEnd="+data[targetIndex].EndTime+"\neffectiveEnd="+sourceEnd+"\npath=Native Initialize and UpdateSubtitles; original source interval, wording and movie unchanged\n");
+            return;
         }
         if(command=="protocol:menu") {
             if(stage!="opening" || !frozenOpening)throw new Exception("Expected captured native opening");
@@ -205,6 +242,43 @@ public static class ScreenshotProtocol
         }
         return false;
     }
+    private static void WriteGlyphEvidence(string root,string filename)
+    {
+        var lines=new StringBuilder();
+        var missing=new List<string>();
+        var shapeType=Type.GetType("VNRevival.TextShaper, VnrFontRuntime");
+        var shape=shapeType==null?null:shapeType.GetMethod("Shape");
+        lines.AppendLine("object\trtl\tlogicalBase64\tbufferCodepoints\tfontNamesBase64\tfontSize\trectWidth\trectHeight");
+        foreach(var text in UnityEngine.Object.FindObjectsOfType<TMP_Text>()) {
+            if(!text.gameObject.activeInHierarchy || String.IsNullOrEmpty(text.text))continue;
+            var buffer=(int[])Field(text,"m_char_buffer");var codes=new List<string>();
+            if(buffer!=null)foreach(int cp in buffer){if(cp==0)break;codes.Add(cp.ToString("X4"));}
+            // Legacy TMP silently mutates unreachable glyphs into spaces.
+            // Compare the unchanged logical text's prepared buffer with its
+            // native result, beyond mere source-font union coverage.
+            string expected=shape==null?text.text:(string)shape.Invoke(null,new object[]{text.text});
+            if(buffer!=null && expected.Length==codes.Count) {
+                bool tag=false;
+                for(int i=0;i<expected.Length;i++) {
+                    char c=expected[i];if(c=='<')tag=true;
+                    if(!tag && c>127 && !Char.IsWhiteSpace(c) && buffer[i]==32)
+                        missing.Add(text.name+": U+"+((int)c).ToString("X4")+" replaced by space at "+i);
+                    if(c=='>')tag=false;
+                }
+            }
+            var fonts=new HashSet<string>();
+            if(text.textInfo!=null && text.textInfo.characterInfo!=null)
+                foreach(var info in text.textInfo.characterInfo)if(info.fontAsset!=null)fonts.Add(info.fontAsset.name);
+            var rect=text.GetComponent<RectTransform>();
+            lines.AppendLine(text.name.Replace("\t"," ")+"\t"+text.isRightToLeftText+"\t"+Convert.ToBase64String(Encoding.UTF8.GetBytes(text.text))+"\t"+String.Join(",",codes.ToArray())+"\t"+Convert.ToBase64String(Encoding.UTF8.GetBytes(String.Join("|",new List<string>(fonts).ToArray())))+"\t"+text.fontSize+"\t"+(rect==null?0:rect.rect.width)+"\t"+(rect==null?0:rect.rect.height));
+        }
+        File.WriteAllText(Path.Combine(root,filename+".glyphs.tsv"),lines.ToString());
+        if(missing.Count>0) {
+            File.WriteAllLines(Path.Combine(root,filename+".missing-glyphs.txt"),missing.ToArray());
+            throw new Exception("Native renderer replaced locale glyphs with spaces; frame rejected");
+        }
+    }
+
     private static void WriteState(string root)
     {
         var s=new StringBuilder();s.AppendLine("protocol=seven-screens-v1");

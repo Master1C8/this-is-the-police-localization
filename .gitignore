@@ -13,9 +13,11 @@ localization/candidates/
 localization/probes/
 localization/attempts/
 localization/assets/
+localization/fonts/candidates/qa-*/
 localization/screenshots/*
 !localization/screenshots/seven-screen-ru-20261022-06/
 !localization/screenshots/seven-screen-ru-20261022-08/
+!localization/screenshots/multilingual-20261022-01/
 
 # Concurrent work outside the Russian delivery scope.
 localization/multilingual/

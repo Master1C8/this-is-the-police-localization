@@ -1,0 +1,4 @@
+locale=FilipinoVNRevival
+runtimeValue=1018
+culture=en-PH
+scene=Startup

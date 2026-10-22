@@ -102,6 +102,13 @@ if not resume:
         stream.write((run/'Settings.xml').read_bytes())
 (run/'raw').mkdir()
 env=dict(os.environ,POLICE_PROBE_DIR=str(run))
+if os.environ.get('POLICE_QA_ACTIVITY_DYLIB'):
+    activity=Path(os.environ['POLICE_QA_ACTIVITY_DYLIB']).resolve();activity.relative_to(ROOT/'localization/probes')
+    assert sha(activity)==os.environ['POLICE_QA_ACTIVITY_SHA256'] and activity.name=='ProcessActivity.dylib'
+    assert not env.get('DYLD_INSERT_LIBRARIES'), 'Do not combine an unknown injected runtime'
+    env['DYLD_INSERT_LIBRARIES']=str(activity)
+    intent['processActivity']={'path':str(activity),'sha256':sha(activity),'sourceSha256':sha(activity.with_suffix('.m')),'scope':'Only this disposable process; no UI focus or persistent/system sleep preference'}
+    (run/'launch-intent.json').write_text(json.dumps(intent,indent=2)+'\n')
 command=[str(app/'Contents/MacOS/Police'),'-logFile',str(run/'Player.log'),'-screen-fullscreen','0','-screen-width','1440','-screen-height','900']
 with (run/'native-console.log').open('xb') as log:
     process=subprocess.Popen(command,cwd=run,env=env,stdin=subprocess.DEVNULL,stdout=log,stderr=log,start_new_session=True)

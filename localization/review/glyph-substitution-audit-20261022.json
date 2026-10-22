@@ -1,0 +1,81 @@
+[
+  {
+    "locale": "it",
+    "evidence": "localization/screenshots/seven-screen-it-20261022-01/review/evidence.json",
+    "replacedGlyphCount": 0,
+    "examples": []
+  },
+  {
+    "locale": "id",
+    "evidence": "localization/screenshots/seven-screen-id-20261022-01/review/evidence.json",
+    "replacedGlyphCount": 0,
+    "examples": []
+  },
+  {
+    "locale": "nl",
+    "evidence": "localization/screenshots/seven-screen-nl-20261022-01/review/evidence.json",
+    "replacedGlyphCount": 0,
+    "examples": []
+  },
+  {
+    "locale": "tr",
+    "evidence": "localization/screenshots/seven-screen-tr-20261022-05/review/evidence.json",
+    "replacedGlyphCount": 0,
+    "examples": []
+  },
+  {
+    "locale": "cs",
+    "evidence": "localization/screenshots/seven-screen-cs-20261022-01/review/evidence.json",
+    "replacedGlyphCount": 0,
+    "examples": []
+  },
+  {
+    "locale": "hu",
+    "evidence": "localization/screenshots/seven-screen-hu-20261022-02/review/evidence.json",
+    "replacedGlyphCount": 0,
+    "examples": []
+  },
+  {
+    "locale": "ro",
+    "evidence": "localization/screenshots/seven-screen-ro-20261022-03/review/evidence.json",
+    "replacedGlyphCount": 0,
+    "examples": []
+  },
+  {
+    "locale": "ko",
+    "evidence": "localization/screenshots/seven-screen-ko-20261022-01/review/evidence.json",
+    "replacedGlyphCount": 85,
+    "examples": [
+      {
+        "frame": "ko-07-necklace-investigation.png.glyphs.tsv",
+        "object": "Text",
+        "codepoint": "U+B2DD",
+        "index": 0
+      },
+      {
+        "frame": "ko-07-necklace-investigation.png.glyphs.tsv",
+        "object": "Text",
+        "codepoint": "U+D5C8",
+        "index": 1
+      },
+      {
+        "frame": "ko-07-necklace-investigation.png.glyphs.tsv",
+        "object": "Text",
+        "codepoint": "U+B294",
+        "index": 2
+      },
+      {
+        "frame": "ko-07-necklace-investigation.png.glyphs.tsv",
+        "object": "Text",
+        "codepoint": "U+BE44",
+        "index": 5
+      },
+      {
+        "frame": "ko-07-necklace-investigation.png.glyphs.tsv",
+        "object": "Text",
+        "codepoint": "U+C2FC",
+        "index": 6
+      }
+    ]
+  }
+]

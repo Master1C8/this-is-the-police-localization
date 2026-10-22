@@ -1,0 +1,649 @@
+snapshot
+{
+  "payload": "a57eb9bb5b614ae9ad0cd5167c94d02e|snapshot",
+  "pid": 49594,
+  "result": "PASS a57eb9bb5b614ae9ad0cd5167c94d02e|snapshot",
+  "status": "pass"
+}
+
+protocol:state
+{
+  "payload": "22fe366ef8b14e199b8eb4247c2cd092|protocol:state",
+  "pid": 49594,
+  "result": "PASS 22fe366ef8b14e199b8eb4247c2cd092|protocol:state",
+  "status": "pass"
+}
+
+protocol:opening
+{
+  "payload": "d31cdac3985e4c6c830f73a2670344d0|protocol:opening",
+  "pid": 49594,
+  "result": "PASS d31cdac3985e4c6c830f73a2670344d0|protocol:opening",
+  "status": "pass"
+}
+
+protocol:state
+{
+  "payload": "035f1f2f83fe40f1a8720ceb280ac945|protocol:state",
+  "pid": 49594,
+  "result": "PASS 035f1f2f83fe40f1a8720ceb280ac945|protocol:state",
+  "status": "pass"
+}
+
+protocol:state
+{
+  "payload": "416684fc7d6a4d988b94f4e5c7813bab|protocol:state",
+  "pid": 49594,
+  "result": "PASS 416684fc7d6a4d988b94f4e5c7813bab|protocol:state",
+  "status": "pass"
+}
+
+protocol:state
+{
+  "payload": "43bd6b63ba0445ee9d6a2255aa687ae5|protocol:state",
+  "pid": 49594,
+  "result": "PASS 43bd6b63ba0445ee9d6a2255aa687ae5|protocol:state",
+  "status": "pass"
+}
+
+protocol:state
+{
+  "payload": "11cea0f62d264c548c05961255ec16fc|protocol:state",
+  "pid": 49594,
+  "result": "PASS 11cea0f62d264c548c05961255ec16fc|protocol:state",
+  "status": "pass"
+}
+
+protocol:capture:fa-01-opening-good-manners.png
+{
+  "payload": "f27b187eca954e96be31f30f37a56632|protocol:capture:fa-01-opening-good-manners.png",
+  "pid": 49594,
+  "result": "PASS f27b187eca954e96be31f30f37a56632|protocol:capture:fa-01-opening-good-manners.png",
+  "status": "pass",
+  "capture": {
+    "path": "/Users/antonkrutov/Desktop/This is police/localization/candidates/seven-screen-fa-20261022T145514999480/raw/fa-01-opening-good-manners.png",
+    "sha256": "2de042e73f659eed3cd63f245d9439b8dbc76f35ba5cf2aedc11c16c6bfe6269",
+    "width": 1440,
+    "height": 900,
+    "completePngBeforeNextCommand": true
+  }
+}
+
+protocol:state
+{
+  "payload": "a16b00db392e4f01a67ceab589e868bf|protocol:state",
+  "pid": 49594,
+  "result": "PASS a16b00db392e4f01a67ceab589e868bf|protocol:state",
+  "status": "pass"
+}
+
+protocol:menu
+{
+  "payload": "cab39367a7264cd289f0a930cc379cc0|protocol:menu",
+  "pid": 49594,
+  "result": "PASS cab39367a7264cd289f0a930cc379cc0|protocol:menu",
+  "status": "pass"
+}
+
+protocol:state
+{
+  "payload": "2b76797962af4b5bb31dc1e7b9dd30fa|protocol:state",
+  "pid": 49594,
+  "result": "PASS 2b76797962af4b5bb31dc1e7b9dd30fa|protocol:state",
+  "status": "pass"
+}
+
+protocol:state
+{
+  "payload": "29bb974c9c31448799651150b0afbbdf|protocol:state",
+  "pid": 49594,
+  "result": "PASS 29bb974c9c31448799651150b0afbbdf|protocol:state",
+  "status": "pass"
+}
+
+protocol:state
+{
+  "payload": "539908ddff9e463ab918c98731963a22|protocol:state",
+  "pid": 49594,
+  "result": "PASS 539908ddff9e463ab918c98731963a22|protocol:state",
+  "status": "pass"
+}
+
+protocol:state
+{
+  "payload": "a6eebbb513fc4f5e89eb3548efdaa57f|protocol:state",
+  "pid": 49594,
+  "result": "PASS a6eebbb513fc4f5e89eb3548efdaa57f|protocol:state",
+  "status": "pass"
+}
+
+protocol:capture:fa-02-main-menu.png
+{
+  "payload": "59993bf534f0489ea7d37402b7c18af2|protocol:capture:fa-02-main-menu.png",
+  "pid": 49594,
+  "result": "PASS 59993bf534f0489ea7d37402b7c18af2|protocol:capture:fa-02-main-menu.png",
+  "status": "pass",
+  "capture": {
+    "path": "/Users/antonkrutov/Desktop/This is police/localization/candidates/seven-screen-fa-20261022T145514999480/raw/fa-02-main-menu.png",
+    "sha256": "fa8c86ebfe6000abefcb828afd00824e64b8df4cfda43414d4a719a96b479d01",
+    "width": 1440,
+    "height": 900,
+    "completePngBeforeNextCommand": true
+  }
+}
+
+protocol:state
+{
+  "payload": "fc7e7864a58a4841b7ccabfee04dd943|protocol:state",
+  "pid": 49594,
+  "result": "PASS fc7e7864a58a4841b7ccabfee04dd943|protocol:state",
+  "status": "pass"
+}
+
+protocol:newspapers
+{
+  "payload": "03e5d553d3e047d281b3d833427ef350|protocol:newspapers",
+  "pid": 49594,
+  "result": "PASS 03e5d553d3e047d281b3d833427ef350|protocol:newspapers",
+  "status": "pass"
+}
+
+protocol:state
+{
+  "payload": "7a1885d575f04ffda02f7ef5118f1651|protocol:state",
+  "pid": 49594,
+  "result": "PASS 7a1885d575f04ffda02f7ef5118f1651|protocol:state",
+  "status": "pass"
+}
+
+protocol:state
+{
+  "payload": "4ec0e6bcf99145639b1baa8d0b375438|protocol:state",
+  "pid": 49594,
+  "result": "PASS 4ec0e6bcf99145639b1baa8d0b375438|protocol:state",
+  "status": "pass"
+}
+
+protocol:state
+{
+  "payload": "b533dc831cc3416984bd7ba820d03681|protocol:state",
+  "pid": 49594,
+  "result": "PASS b533dc831cc3416984bd7ba820d03681|protocol:state",
+  "status": "pass"
+}
+
+protocol:state
+{
+  "payload": "fe6139c8c378407b9b605461461e5c63|protocol:state",
+  "pid": 49594,
+  "result": "PASS fe6139c8c378407b9b605461461e5c63|protocol:state",
+  "status": "pass"
+}
+
+protocol:state
+{
+  "payload": "55db864abefb49c6b49c684a3e6ac67a|protocol:state",
+  "pid": 49594,
+  "result": "PASS 55db864abefb49c6b49c684a3e6ac67a|protocol:state",
+  "status": "pass"
+}
+
+protocol:state
+{
+  "payload": "7c819d4e38904e7ebf7da7ae02631b21|protocol:state",
+  "pid": 49594,
+  "result": "PASS 7c819d4e38904e7ebf7da7ae02631b21|protocol:state",
+  "status": "pass"
+}
+
+protocol:state
+{
+  "payload": "69956b5623354c8caef21117f245ef88|protocol:state",
+  "pid": 49594,
+  "result": "PASS 69956b5623354c8caef21117f245ef88|protocol:state",
+  "status": "pass"
+}
+
+protocol:state
+{
+  "payload": "c76fb3089bb84254b11baa51eb6e7b2a|protocol:state",
+  "pid": 49594,
+  "result": "PASS c76fb3089bb84254b11baa51eb6e7b2a|protocol:state",
+  "status": "pass"
+}
+
+protocol:state
+{
+  "payload": "8d675babcf1c4b85b653da508e30d9d5|protocol:state",
+  "pid": 49594,
+  "result": "PASS 8d675babcf1c4b85b653da508e30d9d5|protocol:state",
+  "status": "pass"
+}
+
+protocol:state
+{
+  "payload": "3b21dfca872340bcbd6ad74e4e9c2a5b|protocol:state",
+  "pid": 49594,
+  "result": "PASS 3b21dfca872340bcbd6ad74e4e9c2a5b|protocol:state",
+  "status": "pass"
+}
+
+protocol:capture:fa-03-three-newspapers.png
+{
+  "payload": "6b7cd357050a4f21b4997a6c2f7bd5cf|protocol:capture:fa-03-three-newspapers.png",
+  "pid": 49594,
+  "result": "PASS 6b7cd357050a4f21b4997a6c2f7bd5cf|protocol:capture:fa-03-three-newspapers.png",
+  "status": "pass",
+  "capture": {
+    "path": "/Users/antonkrutov/Desktop/This is police/localization/candidates/seven-screen-fa-20261022T145514999480/raw/fa-03-three-newspapers.png",
+    "sha256": "fe3498ac696bb55b9b67cb000893aa7fc89d0b8095cb933f0e41c2a189783b6d",
+    "width": 1440,
+    "height": 900,
+    "completePngBeforeNextCommand": true
+  }
+}
+
+protocol:state
+{
+  "payload": "fd1e8e29929546a7a8269b8bf4e83667|protocol:state",
+  "pid": 49594,
+  "result": "PASS fd1e8e29929546a7a8269b8bf4e83667|protocol:state",
+  "status": "pass"
+}
+
+protocol:shift
+{
+  "payload": "eaa69dfa57a94c95b72bc50edfac405a|protocol:shift",
+  "pid": 49594,
+  "result": "PASS eaa69dfa57a94c95b72bc50edfac405a|protocol:shift",
+  "status": "pass"
+}
+
+protocol:state
+{
+  "payload": "204d0c34cec641c3a1d12e5f2b007dda|protocol:state",
+  "pid": 49594,
+  "result": "PASS 204d0c34cec641c3a1d12e5f2b007dda|protocol:state",
+  "status": "pass"
+}
+
+protocol:state
+{
+  "payload": "c1366ca10f044248a82fc069d7c89ad1|protocol:state",
+  "pid": 49594,
+  "result": "PASS c1366ca10f044248a82fc069d7c89ad1|protocol:state",
+  "status": "pass"
+}
+
+protocol:state
+{
+  "payload": "f0b85ebe45c74f509cc5db808f556bcb|protocol:state",
+  "pid": 49594,
+  "result": "PASS f0b85ebe45c74f509cc5db808f556bcb|protocol:state",
+  "status": "pass"
+}
+
+protocol:state
+{
+  "payload": "2377703318ea402a9c22791e1761a790|protocol:state",
+  "pid": 49594,
+  "result": "PASS 2377703318ea402a9c22791e1761a790|protocol:state",
+  "status": "pass"
+}
+
+protocol:state
+{
+  "payload": "01fba8ff7bdc4160b73567eee3b2440c|protocol:state",
+  "pid": 49594,
+  "result": "PASS 01fba8ff7bdc4160b73567eee3b2440c|protocol:state",
+  "status": "pass"
+}
+
+protocol:state
+{
+  "payload": "6615538837dc443cb29e1ef35056e01c|protocol:state",
+  "pid": 49594,
+  "result": "PASS 6615538837dc443cb29e1ef35056e01c|protocol:state",
+  "status": "pass"
+}
+
+protocol:capture:fa-04-shift-roster.png
+{
+  "payload": "970a93b0652b40ce97645193d3c000da|protocol:capture:fa-04-shift-roster.png",
+  "pid": 49594,
+  "result": "PASS 970a93b0652b40ce97645193d3c000da|protocol:capture:fa-04-shift-roster.png",
+  "status": "pass",
+  "capture": {
+    "path": "/Users/antonkrutov/Desktop/This is police/localization/candidates/seven-screen-fa-20261022T145514999480/raw/fa-04-shift-roster.png",
+    "sha256": "55d46f79265384e53eeb0f0b210b677b7479fcb71df332903180a8bf36e592bd",
+    "width": 1440,
+    "height": 900,
+    "completePngBeforeNextCommand": true
+  }
+}
+
+protocol:state
+{
+  "payload": "02b067c3d2f246029620ec6dd7b43b53|protocol:state",
+  "pid": 49594,
+  "result": "PASS 02b067c3d2f246029620ec6dd7b43b53|protocol:state",
+  "status": "pass"
+}
+
+protocol:music
+{
+  "payload": "e18695c564994c5c85c9097088f2429f|protocol:music",
+  "pid": 49594,
+  "result": "PASS e18695c564994c5c85c9097088f2429f|protocol:music",
+  "status": "pass"
+}
+
+protocol:state
+{
+  "payload": "f30bbdacc5e640f7a6f2189adfde5c18|protocol:state",
+  "pid": 49594,
+  "result": "PASS f30bbdacc5e640f7a6f2189adfde5c18|protocol:state",
+  "status": "pass"
+}
+
+protocol:state
+{
+  "payload": "cddcd9dffae3412e9736211adf3c6d60|protocol:state",
+  "pid": 49594,
+  "result": "PASS cddcd9dffae3412e9736211adf3c6d60|protocol:state",
+  "status": "pass"
+}
+
+protocol:state
+{
+  "payload": "8f2ab0f7502a476a817f2c5c53673401|protocol:state",
+  "pid": 49594,
+  "result": "PASS 8f2ab0f7502a476a817f2c5c53673401|protocol:state",
+  "status": "pass"
+}
+
+protocol:catalog-open
+{
+  "payload": "e900b197c7254cf797a23aebeaad4d51|protocol:catalog-open",
+  "pid": 49594,
+  "result": "PASS e900b197c7254cf797a23aebeaad4d51|protocol:catalog-open",
+  "status": "pass"
+}
+
+protocol:state
+{
+  "payload": "ef0736cb5a294bc6807fcd29271e9c53|protocol:state",
+  "pid": 49594,
+  "result": "PASS ef0736cb5a294bc6807fcd29271e9c53|protocol:state",
+  "status": "pass"
+}
+
+protocol:state
+{
+  "payload": "392de03d016446a99559a29895ef7787|protocol:state",
+  "pid": 49594,
+  "result": "PASS 392de03d016446a99559a29895ef7787|protocol:state",
+  "status": "pass"
+}
+
+protocol:state
+{
+  "payload": "8737cc978de640f1a984e8d5926dc98e|protocol:state",
+  "pid": 49594,
+  "result": "PASS 8737cc978de640f1a984e8d5926dc98e|protocol:state",
+  "status": "pass"
+}
+
+protocol:catalog-expand
+{
+  "payload": "80e3232801d24bd48fc873b78778eb3b|protocol:catalog-expand",
+  "pid": 49594,
+  "result": "PASS 80e3232801d24bd48fc873b78778eb3b|protocol:catalog-expand",
+  "status": "pass"
+}
+
+protocol:state
+{
+  "payload": "ef45f0c215034807b460ec699c95c97c|protocol:state",
+  "pid": 49594,
+  "result": "PASS ef45f0c215034807b460ec699c95c97c|protocol:state",
+  "status": "pass"
+}
+
+protocol:state
+{
+  "payload": "80437f305b9144359e150de6257f0c87|protocol:state",
+  "pid": 49594,
+  "result": "PASS 80437f305b9144359e150de6257f0c87|protocol:state",
+  "status": "pass"
+}
+
+protocol:state
+{
+  "payload": "0aa9e18162354c108d87784c41656d41|protocol:state",
+  "pid": 49594,
+  "result": "PASS 0aa9e18162354c108d87784c41656d41|protocol:state",
+  "status": "pass"
+}
+
+protocol:state
+{
+  "payload": "0e695a6b026d44d1a0f8a4031425aa64|protocol:state",
+  "pid": 49594,
+  "result": "PASS 0e695a6b026d44d1a0f8a4031425aa64|protocol:state",
+  "status": "pass"
+}
+
+protocol:capture:fa-05-expanded-music-catalog.png
+{
+  "payload": "e87d3484888b47ebbd043231abf1f2a3|protocol:capture:fa-05-expanded-music-catalog.png",
+  "pid": 49594,
+  "result": "PASS e87d3484888b47ebbd043231abf1f2a3|protocol:capture:fa-05-expanded-music-catalog.png",
+  "status": "pass",
+  "capture": {
+    "path": "/Users/antonkrutov/Desktop/This is police/localization/candidates/seven-screen-fa-20261022T145514999480/raw/fa-05-expanded-music-catalog.png",
+    "sha256": "6d4471a667ac17e11f78f3a1cd6f2598f07c368dddd16e2ac3800b24ae8b8004",
+    "width": 1440,
+    "height": 900,
+    "completePngBeforeNextCommand": true
+  }
+}
+
+protocol:state
+{
+  "payload": "f34b0cecec4c4442b57502b3d80db9f8|protocol:state",
+  "pid": 49594,
+  "result": "PASS f34b0cecec4c4442b57502b3d80db9f8|protocol:state",
+  "status": "pass"
+}
+
+protocol:map
+{
+  "payload": "5dad7868c62444fa9e4ff66cc1ffcf6e|protocol:map",
+  "pid": 49594,
+  "result": "PASS 5dad7868c62444fa9e4ff66cc1ffcf6e|protocol:map",
+  "status": "pass"
+}
+
+protocol:state
+{
+  "payload": "8264f8f74a3141a49e79cd766f00fa57|protocol:state",
+  "pid": 49594,
+  "result": "PASS 8264f8f74a3141a49e79cd766f00fa57|protocol:state",
+  "status": "pass"
+}
+
+protocol:state
+{
+  "payload": "c1dd027bb04d4e3380bafaeb3813c6fd|protocol:state",
+  "pid": 49594,
+  "result": "PASS c1dd027bb04d4e3380bafaeb3813c6fd|protocol:state",
+  "status": "pass"
+}
+
+protocol:state
+{
+  "payload": "9e95c0c50ee6479b87097ec01f06a330|protocol:state",
+  "pid": 49594,
+  "result": "PASS 9e95c0c50ee6479b87097ec01f06a330|protocol:state",
+  "status": "pass"
+}
+
+protocol:state
+{
+  "payload": "d9c6ab4b211447cb8e6a83afc6e8a603|protocol:state",
+  "pid": 49594,
+  "result": "PASS d9c6ab4b211447cb8e6a83afc6e8a603|protocol:state",
+  "status": "pass"
+}
+
+protocol:state
+{
+  "payload": "957aaff03d2f40bf95ca75bd0f52e126|protocol:state",
+  "pid": 49594,
+  "result": "PASS 957aaff03d2f40bf95ca75bd0f52e126|protocol:state",
+  "status": "pass"
+}
+
+protocol:state
+{
+  "payload": "2e020a1a5c734ba8a0659ec3c6a3e3b7|protocol:state",
+  "pid": 49594,
+  "result": "PASS 2e020a1a5c734ba8a0659ec3c6a3e3b7|protocol:state",
+  "status": "pass"
+}
+
+protocol:state
+{
+  "payload": "18f8798e6b344513b99cb69dc97e0f61|protocol:state",
+  "pid": 49594,
+  "result": "PASS 18f8798e6b344513b99cb69dc97e0f61|protocol:state",
+  "status": "pass"
+}
+
+protocol:state
+{
+  "payload": "72e1d8e40bc7472487cebf87023eb2ac|protocol:state",
+  "pid": 49594,
+  "result": "PASS 72e1d8e40bc7472487cebf87023eb2ac|protocol:state",
+  "status": "pass"
+}
+
+protocol:state
+{
+  "payload": "6687ca97f2684e57b1c8f0c920206de6|protocol:state",
+  "pid": 49594,
+  "result": "PASS 6687ca97f2684e57b1c8f0c920206de6|protocol:state",
+  "status": "pass"
+}
+
+protocol:capture:fa-06-city-and-officers.png
+{
+  "payload": "bf42c88b27b64ff4abb21c7ef38c7bb8|protocol:capture:fa-06-city-and-officers.png",
+  "pid": 49594,
+  "result": "PASS bf42c88b27b64ff4abb21c7ef38c7bb8|protocol:capture:fa-06-city-and-officers.png",
+  "status": "pass",
+  "capture": {
+    "path": "/Users/antonkrutov/Desktop/This is police/localization/candidates/seven-screen-fa-20261022T145514999480/raw/fa-06-city-and-officers.png",
+    "sha256": "120c0534441e3e787430d7673ca5dbc18ab31b096d5b2b5737ddecbaeba8f405",
+    "width": 1440,
+    "height": 900,
+    "completePngBeforeNextCommand": true
+  }
+}
+
+protocol:state
+{
+  "payload": "458e98caa1c34f64989c56519623fe04|protocol:state",
+  "pid": 49594,
+  "result": "PASS 458e98caa1c34f64989c56519623fe04|protocol:state",
+  "status": "pass"
+}
+
+protocol:necklace
+{
+  "payload": "d6c0cda877ea4b9196b1b1dfc7e602ea|protocol:necklace",
+  "pid": 49594,
+  "result": "PASS d6c0cda877ea4b9196b1b1dfc7e602ea|protocol:necklace",
+  "status": "pass"
+}
+
+protocol:state
+{
+  "payload": "bf2f8941b79f4b89b9bc0e146b4496f1|protocol:state",
+  "pid": 49594,
+  "result": "PASS bf2f8941b79f4b89b9bc0e146b4496f1|protocol:state",
+  "status": "pass"
+}
+
+protocol:state
+{
+  "payload": "9cc31f9d7d074f9ea8c47d9a4313f3ed|protocol:state",
+  "pid": 49594,
+  "result": "PASS 9cc31f9d7d074f9ea8c47d9a4313f3ed|protocol:state",
+  "status": "pass"
+}
+
+protocol:state
+{
+  "payload": "0feba156204f472cab9788612f20e386|protocol:state",
+  "pid": 49594,
+  "result": "PASS 0feba156204f472cab9788612f20e386|protocol:state",
+  "status": "pass"
+}
+
+protocol:necklace-select
+{
+  "payload": "15ff3911564c411eaf0155930360f339|protocol:necklace-select",
+  "pid": 49594,
+  "result": "PASS 15ff3911564c411eaf0155930360f339|protocol:necklace-select",
+  "status": "pass"
+}
+
+protocol:state
+{
+  "payload": "01467181746f48f4b2c556d388aca7e7|protocol:state",
+  "pid": 49594,
+  "result": "PASS 01467181746f48f4b2c556d388aca7e7|protocol:state",
+  "status": "pass"
+}
+
+protocol:state
+{
+  "payload": "6b700b7188ba426fa59875c457245d2c|protocol:state",
+  "pid": 49594,
+  "result": "PASS 6b700b7188ba426fa59875c457245d2c|protocol:state",
+  "status": "pass"
+}
+
+protocol:state
+{
+  "payload": "dad34e8f90564648a204afaa3b54a174|protocol:state",
+  "pid": 49594,
+  "result": "PASS dad34e8f90564648a204afaa3b54a174|protocol:state",
+  "status": "pass"
+}
+
+protocol:capture:fa-07-necklace-investigation.png
+{
+  "payload": "aea76f272dbe4e6abab1812c617e031f|protocol:capture:fa-07-necklace-investigation.png",
+  "pid": 49594,
+  "result": "PASS aea76f272dbe4e6abab1812c617e031f|protocol:capture:fa-07-necklace-investigation.png",
+  "status": "pass",
+  "capture": {
+    "path": "/Users/antonkrutov/Desktop/This is police/localization/candidates/seven-screen-fa-20261022T145514999480/raw/fa-07-necklace-investigation.png",
+    "sha256": "33500e3ce5fec2e51d55242f0c15abd631fb8fdf9796eb6264c610d0f477456e",
+    "width": 1440,
+    "height": 900,
+    "completePngBeforeNextCommand": true
+  }
+}
+
+protocol:state
+{
+  "payload": "db86fe385ba045eea4dcff4b72f4a87f|protocol:state",
+  "pid": 49594,
+  "result": "PASS db86fe385ba045eea4dcff4b72f4a87f|protocol:state",
+  "status": "pass"
+}
+

@@ -1,0 +1,158 @@
+{
+  "at": "2026-10-22T14:44:03.317934+00:00",
+  "scope": "Actual embedded game Mono and corelib only. No Unity, game scene, player profile or model call. Culture support does not prove rendering.",
+  "inputs": {
+    "/Applications/This Is the Police.app/Contents/Frameworks/MonoEmbedRuntime/osx/libmono.0.dylib": "954881bea7281b414171bea8c1e6291f09aeb12dd776cd7d31497dc6d19d3e0d",
+    "/Applications/This Is the Police.app/Contents/Resources/Data/Managed/mscorlib.dll": "88a750ea83d7ecc1d02feb9654d6b8d324e7f017d16db4f27352c6f055b4597c",
+    "/Users/antonkrutov/Desktop/This is police/localization/probes/legacy-culture-20261022-02/host": "a9e05c26db17deac8c6811926a7271ce44609eaeeb709be75cf5c89b428376eb",
+    "/Users/antonkrutov/Desktop/This is police/localization/probes/legacy-culture-20261022-02/probe.exe": "fc7df3722a579b88fc608bd6dca94fbbfaf2ea81c51e733f6eb57da67b569820",
+    "/Users/antonkrutov/Desktop/This is police/localization/runtime-locales.json": "197e5418af91678d556c1ccddf46a2ed5f01eef4ca74077c3c4eb3caa1cf9bb4"
+  },
+  "cultures": [
+    {
+      "requested": "ar-SA",
+      "supported": true,
+      "nativeName": "ar-SA",
+      "detail": "يناير,فبراير,مارس,أبريل,مايو,يونيو,يوليو,أغسطس,سبتمبر,أكتوبر,نوفمبر,ديسمبر,"
+    },
+    {
+      "requested": "bg-BG",
+      "supported": true,
+      "nativeName": "bg-BG",
+      "detail": "януари,февруари,март,април,май,юни,юли,август,септември,октомври,ноември,декември,"
+    },
+    {
+      "requested": "cs-CZ",
+      "supported": true,
+      "nativeName": "cs-CZ",
+      "detail": "leden,únor,březen,duben,květen,červen,červenec,srpen,září,říjen,listopad,prosinec,"
+    },
+    {
+      "requested": "el-GR",
+      "supported": true,
+      "nativeName": "el-GR",
+      "detail": "Ιανουάριος,Φεβρουάριος,Μάρτιος,Απρίλιος,Μάιος,Ιούνιος,Ιούλιος,Αύγουστος,Σεπτέμβριος,Οκτώβριος,Νοέμβριος,Δεκέμβριος,"
+    },
+    {
+      "requested": "en-PH",
+      "supported": true,
+      "nativeName": "en-PH",
+      "detail": "January,February,March,April,May,June,July,August,September,October,November,December,"
+    },
+    {
+      "requested": "es-MX",
+      "supported": true,
+      "nativeName": "es-MX",
+      "detail": "enero,febrero,marzo,abril,mayo,junio,julio,agosto,septiembre,octubre,noviembre,diciembre,"
+    },
+    {
+      "requested": "fa-IR",
+      "supported": true,
+      "nativeName": "fa-IR",
+      "detail": "ژانویه,فوریه,مارس,آوریل,مه,ژوئن,ژوئیه,اوت,سپتامبر,اکتبر,نوامبر,دسامبر,"
+    },
+    {
+      "requested": "he-IL",
+      "supported": true,
+      "nativeName": "he-IL",
+      "detail": "ינואר,פברואר,מרץ,אפריל,מאי,יוני,יולי,אוגוסט,ספטמבר,אוקטובר,נובמבר,דצמבר,"
+    },
+    {
+      "requested": "hi-IN",
+      "supported": true,
+      "nativeName": "hi-IN",
+      "detail": "जनवरी,फरवरी,मार्च,अप्रैल,मई,जून,जुलाई,अगस्त,सितम्बर,अक्तूबर,नवम्बर,दिसम्बर,"
+    },
+    {
+      "requested": "hu-HU",
+      "supported": true,
+      "nativeName": "hu-HU",
+      "detail": "január,február,március,április,május,június,július,augusztus,szeptember,október,november,december,"
+    },
+    {
+      "requested": "id-ID",
+      "supported": true,
+      "nativeName": "id-ID",
+      "detail": "Januari,Februari,Maret,April,Mei,Juni,Juli,Agustus,September,Oktober,November,Desember,"
+    },
+    {
+      "requested": "it-IT",
+      "supported": true,
+      "nativeName": "it-IT",
+      "detail": "gennaio,febbraio,marzo,aprile,maggio,giugno,luglio,agosto,settembre,ottobre,novembre,dicembre,"
+    },
+    {
+      "requested": "ko-KR",
+      "supported": true,
+      "nativeName": "ko-KR",
+      "detail": "1월,2월,3월,4월,5월,6월,7월,8월,9월,10월,11월,12월,"
+    },
+    {
+      "requested": "nl-NL",
+      "supported": true,
+      "nativeName": "nl-NL",
+      "detail": "januari,februari,maart,april,mei,juni,juli,augustus,september,oktober,november,december,"
+    },
+    {
+      "requested": "pl-PL",
+      "supported": true,
+      "nativeName": "pl-PL",
+      "detail": "styczeń,luty,marzec,kwiecień,maj,czerwiec,lipiec,sierpień,wrzesień,październik,listopad,grudzień,"
+    },
+    {
+      "requested": "ro-RO",
+      "supported": true,
+      "nativeName": "ro-RO",
+      "detail": "ianuarie,februarie,martie,aprilie,mai,iunie,iulie,august,septembrie,octombrie,noiembrie,decembrie,"
+    },
+    {
+      "requested": "ru-RU",
+      "supported": true,
+      "nativeName": "ru-RU",
+      "detail": "Январь,Февраль,Март,Апрель,Май,Июнь,Июль,Август,Сентябрь,Октябрь,Ноябрь,Декабрь,"
+    },
+    {
+      "requested": "sr-Cyrl-RS",
+      "supported": false,
+      "nativeName": null,
+      "detail": "Culture name sr-Cyrl-RS is not supported. Parameter name: name"
+    },
+    {
+      "requested": "sw-KE",
+      "supported": true,
+      "nativeName": "sw-KE",
+      "detail": "Januari,Februari,Machi,Aprili,Mei,Juni,Julai,Agosti,Septemba,Oktoba,Novemba,Desemba,"
+    },
+    {
+      "requested": "th-TH",
+      "supported": true,
+      "nativeName": "th-TH",
+      "detail": "มกราคม,กุมภาพันธ์,มีนาคม,เมษายน,พฤษภาคม,มิถุนายน,กรกฎาคม,สิงหาคม,กันยายน,ตุลาคม,พฤศจิกายน,ธันวาคม,"
+    },
+    {
+      "requested": "tr-TR",
+      "supported": true,
+      "nativeName": "tr-TR",
+      "detail": "Ocak,Şubat,Mart,Nisan,Mayıs,Haziran,Temmuz,Ağustos,Eylül,Ekim,Kasım,Aralık,"
+    },
+    {
+      "requested": "uk-UA",
+      "supported": true,
+      "nativeName": "uk-UA",
+      "detail": "січня,лютого,березня,квітня,травня,червня,липня,серпня,вересня,жовтня,листопада,грудня,"
+    },
+    {
+      "requested": "vi-VN",
+      "supported": true,
+      "nativeName": "vi-VN",
+      "detail": "Tháng một,Tháng hai,Tháng ba,Tháng tư,Tháng năm,Tháng sáu,Tháng bảy,Tháng tám,Tháng chín,Tháng mười,Tháng mười một,Tháng mười hai,"
+    },
+    {
+      "requested": "zh-TW",
+      "supported": true,
+      "nativeName": "zh-TW",
+      "detail": "一月,二月,三月,四月,五月,六月,七月,八月,九月,十月,十一月,十二月,"
+    }
+  ],
+  "knownCompatibility": "FIL uses supported en-PH plus modern Filipino date data; source05 actual native capture in progress. Serbian incomplete draft still requires compatibility mapping before preparing it."
+}

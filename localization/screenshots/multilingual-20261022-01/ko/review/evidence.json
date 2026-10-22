@@ -1,0 +1,426 @@
+{
+  "protocol": "this-is-the-police-seven-screens-v1",
+  "startedAt": "2026-10-22T13:59:40.703103+00:00",
+  "runtimeLocale": "KoreanVNRevival",
+  "runtimeValue": 1002,
+  "publishingLocale": "ko",
+  "mappingSource": "/Users/antonkrutov/Desktop/This is police/localization/probes/seven-screen-controller-20261022T135934952082/runtime-locales.json",
+  "mappingSha256": "0e755eec4c74d3d8a0ae21e2fb2e825a347937dcb6e48cd7aa99d968e3c8f767",
+  "controllerSnapshot": "/Users/antonkrutov/Desktop/This is police/localization/probes/seven-screen-controller-20261022T135934952082",
+  "candidateSha256": "d277e282e5c22ade2286035f80c0bb36964100a33813ddcfaa4953dba66e5077",
+  "preparedRun": "/Users/antonkrutov/Desktop/This is police/localization/candidates/seven-screen-ko-20261022T135934952082",
+  "sourceRecipeSha256": "81eda85519ca3967de9864856e3de72d6457f92e6b3552880e7eeebb99bff897",
+  "captureMethod": "Native Unity framebuffer via nonce-bound project-owned bridge; deterministic game-thread state/locale checks, no OS input, crop, annotation or resize.",
+  "adapterReason": "Existing project-owned Unity bridge exposes exact source/state IDs and native capture; more deterministic than image-coordinate input for this game.",
+  "automatedResult": "pass",
+  "visualReview": {
+    "status": "pass",
+    "reviewedAt": "2026-10-22T14:02:15.327262+00:00",
+    "findings": [
+      "All seven native full-resolution frames inspected. Complete Korean necklace text now visible with full corpus fallback; no missing glyph replacements, clipping or catalog overlaps. Source art unchanged. Rendering review only; independent editorial and full gameplay remain separate."
+    ]
+  },
+  "screens": [
+    {
+      "order": 1,
+      "slug": "opening-good-manners",
+      "file": "ko-01-opening-good-manners.png",
+      "sha256": "9ababa8d40b417d89a0cc5593f68f5bd96b4877dad0f0b39a8a4f445b3fd7e80",
+      "width": 1440,
+      "height": 900,
+      "pixelCheck": {
+        "rgbExtrema": [
+          [
+            0,
+            247
+          ],
+          [
+            0,
+            244
+          ],
+          [
+            0,
+            231
+          ]
+        ],
+        "size": [
+          1440,
+          900
+        ]
+      },
+      "state": {
+        "protocol": "seven-screens-v1",
+        "locale": "KoreanVNRevival",
+        "runtimeValue": "1002",
+        "publishingLocale": "ko",
+        "stage": "opening",
+        "ready": "True",
+        "scene": "Startup",
+        "width": "1440",
+        "height": "900",
+        "timeScale": "0",
+        "day": "-1",
+        "employeeCards": "0",
+        "resourceCards": "0",
+        "storyPlaying": "False",
+        "introSeekReady": "True",
+        "introVideoTime": "81.34984",
+        "introSubtitle": "SCENE1677"
+      },
+      "seconds": 3.41,
+      "sourceIds": [
+        "SCENE1677_TEXT"
+      ],
+      "automatedResult": "pass",
+      "visualReview": "pass"
+    },
+    {
+      "order": 2,
+      "slug": "main-menu",
+      "file": "ko-02-main-menu.png",
+      "sha256": "d02e239520dab8f5234769777eef57786335d4a6b9c803c4006c665036616397",
+      "width": 1440,
+      "height": 900,
+      "pixelCheck": {
+        "rgbExtrema": [
+          [
+            0,
+            255
+          ],
+          [
+            0,
+            255
+          ],
+          [
+            0,
+            255
+          ]
+        ],
+        "size": [
+          1440,
+          900
+        ]
+      },
+      "state": {
+        "protocol": "seven-screens-v1",
+        "locale": "KoreanVNRevival",
+        "runtimeValue": "1002",
+        "publishingLocale": "ko",
+        "stage": "menu",
+        "ready": "True",
+        "scene": "MainMenu",
+        "width": "1440",
+        "height": "900",
+        "timeScale": "0",
+        "day": "-1",
+        "employeeCards": "0",
+        "resourceCards": "0",
+        "storyPlaying": "False",
+        "introSeekReady": "False"
+      },
+      "seconds": 4.407,
+      "sourceIds": [
+        "NewGame",
+        "Continue",
+        "Options",
+        "Exit"
+      ],
+      "automatedResult": "pass",
+      "visualReview": "pass"
+    },
+    {
+      "order": 3,
+      "slug": "three-newspapers",
+      "file": "ko-03-three-newspapers.png",
+      "sha256": "c16b105f07c305cb1713f3dfa834b551b11b585c953483161ffb6c9cd1657d1f",
+      "width": 1440,
+      "height": 900,
+      "pixelCheck": {
+        "rgbExtrema": [
+          [
+            0,
+            242
+          ],
+          [
+            0,
+            242
+          ],
+          [
+            0,
+            241
+          ]
+        ],
+        "size": [
+          1440,
+          900
+        ]
+      },
+      "state": {
+        "protocol": "seven-screens-v1",
+        "locale": "KoreanVNRevival",
+        "runtimeValue": "1002",
+        "publishingLocale": "ko",
+        "stage": "newspapers",
+        "ready": "True",
+        "scene": "DayStart",
+        "width": "1440",
+        "height": "900",
+        "timeScale": "0",
+        "day": "16",
+        "employeeCards": "0",
+        "resourceCards": "0",
+        "storyPlaying": "False",
+        "introSeekReady": "False"
+      },
+      "seconds": 7.078,
+      "sourceIds": [],
+      "automatedResult": "pass",
+      "visualReview": "pass"
+    },
+    {
+      "order": 4,
+      "slug": "shift-roster",
+      "file": "ko-04-shift-roster.png",
+      "sha256": "e1a07c365a5cc33d1a8f0ed419784214c51b4c5876ed7eb9f099867e2c482c6d",
+      "width": 1440,
+      "height": 900,
+      "pixelCheck": {
+        "rgbExtrema": [
+          [
+            0,
+            255
+          ],
+          [
+            0,
+            255
+          ],
+          [
+            1,
+            255
+          ]
+        ],
+        "size": [
+          1440,
+          900
+        ]
+      },
+      "state": {
+        "protocol": "seven-screens-v1",
+        "locale": "KoreanVNRevival",
+        "runtimeValue": "1002",
+        "publishingLocale": "ko",
+        "stage": "shift",
+        "ready": "True",
+        "scene": "ShiftStart",
+        "width": "1440",
+        "height": "900",
+        "timeScale": "0",
+        "day": "16",
+        "employeeCards": "9",
+        "resourceCards": "0",
+        "storyPlaying": "False",
+        "introSeekReady": "False"
+      },
+      "seconds": 4.4,
+      "sourceIds": [],
+      "automatedResult": "pass",
+      "visualReview": "pass"
+    },
+    {
+      "order": 5,
+      "slug": "expanded-music-catalog",
+      "file": "ko-05-expanded-music-catalog.png",
+      "sha256": "a065875b3332b2114ab41ce2c395abea81a40cc71bcd88871df52c89c380d3e7",
+      "width": 1440,
+      "height": 900,
+      "pixelCheck": {
+        "rgbExtrema": [
+          [
+            0,
+            238
+          ],
+          [
+            0,
+            233
+          ],
+          [
+            0,
+            228
+          ]
+        ],
+        "size": [
+          1440,
+          900
+        ]
+      },
+      "state": {
+        "protocol": "seven-screens-v1",
+        "locale": "KoreanVNRevival",
+        "runtimeValue": "1002",
+        "publishingLocale": "ko",
+        "stage": "catalog",
+        "ready": "True",
+        "scene": "MusicRoom",
+        "width": "1440",
+        "height": "900",
+        "timeScale": "0",
+        "day": "16",
+        "employeeCards": "0",
+        "resourceCards": "0",
+        "storyPlaying": "False",
+        "introSeekReady": "False",
+        "catalogPage": "1 turning=False"
+      },
+      "seconds": 7.287,
+      "sourceIds": [
+        "WhatsNew",
+        "WhatsNewSubtitle"
+      ],
+      "automatedResult": "pass",
+      "visualReview": "pass"
+    },
+    {
+      "order": 6,
+      "slug": "city-and-officers",
+      "file": "ko-06-city-and-officers.png",
+      "sha256": "f2a3bc8f0a1d9f1ff9b7e98411a7ea9de2baf70aae0fba012acf032d0f737443",
+      "width": 1440,
+      "height": 900,
+      "pixelCheck": {
+        "rgbExtrema": [
+          [
+            0,
+            235
+          ],
+          [
+            0,
+            235
+          ],
+          [
+            0,
+            235
+          ]
+        ],
+        "size": [
+          1440,
+          900
+        ]
+      },
+      "state": {
+        "protocol": "seven-screens-v1",
+        "locale": "KoreanVNRevival",
+        "runtimeValue": "1002",
+        "publishingLocale": "ko",
+        "stage": "map",
+        "ready": "True",
+        "scene": "Map",
+        "width": "1440",
+        "height": "900",
+        "timeScale": "0",
+        "day": "16",
+        "employeeCards": "6",
+        "resourceCards": "7",
+        "storyPlaying": "False",
+        "introSeekReady": "False"
+      },
+      "seconds": 6.736,
+      "sourceIds": [],
+      "automatedResult": "pass",
+      "visualReview": "pass"
+    },
+    {
+      "order": 7,
+      "slug": "necklace-investigation",
+      "file": "ko-07-necklace-investigation.png",
+      "sha256": "57073641cc48fcfd9c1772faa6cbac6ec98bde8a5694ea95cc33465688875979",
+      "width": 1440,
+      "height": 900,
+      "pixelCheck": {
+        "rgbExtrema": [
+          [
+            0,
+            254
+          ],
+          [
+            0,
+            254
+          ],
+          [
+            0,
+            254
+          ]
+        ],
+        "size": [
+          1440,
+          900
+        ]
+      },
+      "state": {
+        "protocol": "seven-screens-v1",
+        "locale": "KoreanVNRevival",
+        "runtimeValue": "1002",
+        "publishingLocale": "ko",
+        "stage": "necklace",
+        "ready": "True",
+        "scene": "Map",
+        "width": "1440",
+        "height": "900",
+        "timeScale": "0",
+        "day": "16",
+        "employeeCards": "6",
+        "resourceCards": "7",
+        "storyPlaying": "False",
+        "introSeekReady": "False"
+      },
+      "seconds": 4.085,
+      "sourceIds": [
+        "INVEST0006_TITLE",
+        "INVEST0006_WITNESS2",
+        "INVEST0006_CLUE2"
+      ],
+      "automatedResult": "pass",
+      "visualReview": "pass"
+    }
+  ],
+  "offlineStorefront": {
+    "movedFiles": [
+      {
+        "appRelativePath": "Contents/Frameworks/MonoEmbedRuntime/osx/libGalaxyCSharpGlue.dylib",
+        "heldPath": "/Users/antonkrutov/Desktop/This is police/localization/candidates/seven-screen-ko-20261022T135934952082/offline-storefront/0-libGalaxyCSharpGlue.dylib",
+        "sha256": "180f7523686d64be11392fbb136c7cebf07b849e1b9872e198deda9b9550baa7"
+      },
+      {
+        "appRelativePath": "Contents/Plugins/Galaxy.bundle/Contents/MacOS/libGalaxyCSharpGlue.dylib",
+        "heldPath": "/Users/antonkrutov/Desktop/This is police/localization/candidates/seven-screen-ko-20261022T135934952082/offline-storefront/1-libGalaxyCSharpGlue.dylib",
+        "sha256": "180f7523686d64be11392fbb136c7cebf07b849e1b9872e198deda9b9550baa7"
+      }
+    ],
+    "scope": "Stopped disposable QA clone only; original missing-SDK catch/fallback. No account, network, achievement or storefront integration tested. Restore after exact process shutdown.",
+    "originalInstallationChanged": false
+  },
+  "processActivity": {
+    "pid": "45162",
+    "activityActive": "True",
+    "policy": "user-initiated-allowing-idle-system-sleep"
+  },
+  "bootstrap": {
+    "locale": "KoreanVNRevival",
+    "runtimeValue": "1002",
+    "culture": "ko-KR",
+    "scene": "Startup",
+    "source": "Fresh game-thread marker; independent of buffered Unity log",
+    "logLocaleAlreadyFlushed": true
+  },
+  "startupLocaleLoadSeconds": 6.875,
+  "result": "pass",
+  "cleanupPassed": true,
+  "cleanup": {
+    "allExactPathProcessesStopped": true,
+    "allOwnerProfilesExact": true,
+    "campaignSaveCreated": false
+  },
+  "temporaryHookRemoval": "Removed from stopped disposable app; release payload and owner installation unchanged.",
+  "offlineStorefrontRestored": true,
+  "finishedAt": "2026-10-22T14:01:13.412650+00:00",
+  "elapsedSeconds": 92.71
+}

@@ -1,0 +1,4 @@
+locale=RomanianVNRevival
+runtimeValue=1016
+culture=ro-RO
+scene=Startup

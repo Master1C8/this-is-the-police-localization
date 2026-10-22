@@ -43,14 +43,138 @@ save writes are disabled, and no checkpoint is claimed.
 
 Routes and filenames are shared across locales. The publishing code is resolved
 through `localization/runtime-locales.json`; the controller verifies the active
-runtime language before and after each capture. Only Russian currently has a
-verified runtime adapter. A text draft does not qualify another language for capture.
+runtime language before and after each capture. The same manifest contains the
+explicit identities for Russian and23 additional locales. A registered identity
+without `candidatePath` and `qaSourceRun` is deliberately not launchable.
 
-Before adding a locale, prepare and verify its actual game package, runtime enum
-and value, font coverage and script rendering. Register its `candidatePath` and
-unhooked `qaSourceRun` in the existing locale record. Do not infer enum values from
-locale order or copy the Russian value. Run languages sequentially: there is one
-native desktop game session. Translation worker concurrency is independent.
+Inspect readiness and approximate captured-frame percentages:
+
+```sh
+python3 scripts/visual-qa/readiness.py --output localization/review/multilingual-screenshot-readiness-20261022.json
+```
+
+For a completed immutable draft with source-font coverage, prepare its isolated
+QA package using `.venv-localization/bin/python scripts/visual-qa/prepare-locale.py
+--locale <locale> --output localization/candidates/<new-run>`. Preparation validates
+all10297 target occurrences, XML enum persistence, original eight slots, exact
+resource-object boundaries and the locale-specific culture/literal/font gates.
+Each isolated app has its own ninth locale slot; this is not a unified installer.
+
+For missing characters or complex scripts, use the approved additive font path:
+
+```sh
+.venv-localization/bin/python scripts/visual-qa/prepare-fonts.py --locale <locale> --output localization/fonts/candidates/qa-<new-run>
+python3 scripts/visual-qa/build-locale-font-runtime.py --fonts localization/fonts/candidates/qa-<new-run> --output localization/candidates/font-runtime-qa-<new-run>
+.venv-localization/bin/python scripts/visual-qa/prepare-locale.py --locale <locale> --font-runtime localization/candidates/font-runtime-qa-<new-run> --output localization/candidates/<new-run>
+python3 scripts/visual-qa/capture-locale.py --locale <locale> --output localization/screenshots/<new-run>
+```
+
+The runtime value is read from the canonical manifest. To replace a prepared
+source, supply its exact `--replace-source-run` value, prepare a new immutable
+directory, and require no running game. Never overwrite an earlier candidate.
+The owner explicitly authorized missing glyph and script-rendering repairs on
+2026-10-22. This does not authorize translation editing, publication or deployment.
+
+Pinned OFL inputs and provenance live in `localization/fonts/vendor/noto-qa`.
+The vendored Sonic HarfBuzz recipe is a hash-bound module, not an independent
+entry point. Shape only derived geometry buffers: logical text properties,
+source IDs and authored drafts remain unchanged. Include native culture strings
+for dates, preserve Gregorian story dates, retain positive spaces, keep numeric
+runs LTR, preserve supported rich-text tags, and reject unprepared script spans.
+This legacy TMP searches direct fallback assets only; a glyph hidden in a
+second-level fallback is unreachable. Cache the shared atlas, retain source
+glyphs, and return the actual additive glyph asset directly.
+
+An unrelated source face containing a character does not establish reachable
+fallback coverage. Simple-script font preparation includes the complete corpus
+alphabet, while native glyphs take precedence. Regression: Korean menus and
+newspapers render, but RobotoSlab necklace text becomes spaces. Compare logical
+geometry input with the post-render native buffer and reject non-ASCII letters
+replaced by spaces; keep glyph evidence even on rejection.
+
+Arabic catalog font metrics exceed the fixed native row budget. An explicit
+`--catalog-scale` may reduce only catalog text sizes, preserving prices, artwork,
+anchors and all wording. Accept a scale only after viewing the actual native
+catalog at1440×900. Prices are identified by the actual CatalogItem fields,
+not child object names (the price child is named `2`). Keep the native short
+title on one line so its tight horizontal layout does not introduce another
+row. Sizes and wrapping are restored on leaving the locale.
+ResourceCard `Title` uses native auto-size up to its original font size and
+down to8px; preserve its fixed rectangle and restore original settings on locale
+exit. Regression: Spanish `Unidad táctica especial` at12px overflowed the120px
+header; the same native map frame now fits the complete text inside that card.
+Fixed Button/Text captions use native auto-size down to16px, retaining their
+original maximum, without changing wording or anchors. Inspect actual ink as
+well as preferred width; Filipino's complete newspaper caption remains very
+tight against the native button edges (no cropped letters or adjacent collision).
+
+Culture acceptance in .NET8 does not prove legacy Unity Mono support. Compile
+`LegacyCultureProbe.cs` against the installed game's mscorlib and run it through
+the x86_64 `LegacyCultureHost.c` with that game's libmono. The host initializes
+only Mono/corelib, never Unity, game assemblies, profiles or scenes. `list:sr`
+enumerates matching native culture names; an empty list proves none exist.
+Before preparing a new identity, require a native PASS for its runtime culture.
+The native screenshot bootstrap also rejects a wrong-language MainMenu at once.
+
+Regression: fil-PH exists in modern ICU but not this game's Mono (neither do
+fil, tl or tl-PH). Filipino uses supported en-PH numeric culture plus ordered
+standard Filipino date names and patterns from modern fil-PH, configured by
+`cultureDataLocale`. The locale adapter clones the culture and injects those
+standard arrays into only the custom language branch; it preserves all original
+eight paths and authored translation rows. Native newspapers/map must show
+Hulyo/Martes and retain FilipinoVNRevival1018. The remaining partial Serbian
+draft also needs a supported numeric culture plus sr-Cyrl-RS date data before
+native capture; do not treat modern CultureInfo validation as runtime evidence.
+
+Run languages sequentially, stop at the first automated or visual failure, and
+skip accepted evidence by default. Translation worker concurrency is independent.
+
+Create a local delivery bundle only from accepted evidence:
+
+```sh
+python3 scripts/visual-qa/bundle-reviewed.py --evidence localization/screenshots/<accepted-run>/review/evidence.json --output localization/screenshots/<new-bundle>
+```
+
+Repeat `--evidence` for additional locales. The bundler validates all seven frame
+hashes, native dimensions, visual acceptance and cleanup before copying. Each
+locale gets exactly seven PNGs in `upload/`, plus evidence outside that directory.
+The complete review receipts and glyph traces are copied into each `review/`.
+Supply `--readiness <snapshot.json>` to include unfinished draft percentages in
+the local `index.html` gallery. All thumbnail links open the unchanged PNG files.
+It publishes the complete directory by rename and refuses overwrite. A copy
+failure between frame writes removes staging and exposes no partial bundle.
+The local bundle does not transfer files to the website.
+
+## Startup, timing and request regressions
+
+Use the fresh game-thread bootstrap marker, not a potentially buffered Unity
+log, to verify the exact enum value/name and culture. Keep startup and scene
+timeouts separate. An exact owned-process sample identified GOG SDK startup
+waiting in `gethostbyname`; the screenshot clone uses the game's original
+missing-SDK fallback by holding its two pinned glue libraries outside that app.
+Restore them after verified shutdown. This tests native offline rendering,
+not storefront authentication, achievements, networking or SDK compatibility.
+The owner installation and unhooked source remain byte-exact.
+
+The frozen native process-activity helper applies only to the disposable app,
+without activating windows or changing persistent/system sleep preferences.
+Its PID-bound activity receipt is required before capture proceeds.
+
+Movie seeking does not rewind the native subtitle cursor, which advances only
+one item per frame. Initialize `SINTRO`, select `SCENE1677` through the native
+`UpdateSubtitles` path, then seek80.25s. Its original interval is80–89s;
+`EndTime=0` means until the next item, not time zero. Do not queue overlapping
+hide/show tweens for every skipped caption. Keep `MoviePlayer` enabled for its
+native `OnGUI` framebuffer and freeze only after the real caption has settled.
+
+Publish a complete nonce request through an atomic no-overwrite hard link.
+Creating the visible request before closing a buffered writer let the bridge
+consume an empty payload and lose its nonce. The bridge must never consume an
+incomplete request. One sender holds its lock through acknowledgement and PNG
+verification. An unresolved outcome stops the controller without submitting a
+different diagnostic command. `test-command-publication.py` exercises the real
+filesystem boundary, reproduces the legacy empty-file window, and proves that
+an existing unresolved request is preserved.
 
 ## Evidence and review
 
@@ -72,8 +196,9 @@ visual pass. Contact sheets belong in `review/`, never `upload/`.
 
 Stop on the first failed or unresolved command. Preserve the failed run and its
 process identity; reconcile status and perform exact-path cleanup before creating
-a replacement. The legacy failure-frame fallback is Russian-only and best effort;
-its failure never permits continuing the scene sequence. Existing evidence and
+a replacement. Failure-frame capture is best effort and requires a resolved command state;
+its failure never permits continuing the scene sequence. Failure frames use the
+explicit publishing/runtime mapping and remain outside `upload/`. Existing evidence and
 screenshots are never overwritten. No upload, publication or deployment occurs.
 
 ## Verified pilot and regressions

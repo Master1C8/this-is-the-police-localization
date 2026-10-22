@@ -11,10 +11,23 @@ also showed both complete captions. Keep the original files and this boundary
 evidence; do not replace spelling or rerun unchanged game builds to satisfy a
 misread preview. See ru-error-png-pixel-reconciliation-04.json.
 """
-import argparse, hashlib, json, os, struct, subprocess, time, uuid, zlib
+import argparse, fcntl, hashlib, json, os, struct, subprocess, time, uuid, zlib
 from pathlib import Path
 
 ROOT=Path(os.environ.get('POLICE_PROJECT_ROOT',str(Path(__file__).resolve().parents[1])))
+def publish_command(run,payload):
+    """Publish a complete nonce-bound request atomically, never replacing one."""
+    temporary=run/('.qa-command-'+payload.split('|',1)[0]+'.tmp')
+    request=run/'qa-command.txt'
+    try:
+        with temporary.open('x') as stream:
+            stream.write(payload+'\n');stream.flush();os.fsync(stream.fileno())
+        # An atomic hard link creates the destination only if absent. A rename
+        # could silently overwrite another producer's unresolved request.
+        os.link(temporary,request)
+    finally:
+        if temporary.exists():temporary.unlink()
+
 def main():
     ap=argparse.ArgumentParser();ap.add_argument('--run',type=Path,required=True);ap.add_argument('--command',required=True);a=ap.parse_args()
     run=a.run.resolve()
@@ -26,11 +39,14 @@ def main():
     expected=str(Path(evidence['app'])/'Contents/MacOS/Police')
     actual=subprocess.check_output(['ps','-p',str(pid),'-o','command='],text=True).strip()
     assert actual.startswith(expected+' '),'Unexpected live process identity'
-    assert '\n' not in a.command and '|' not in a.command
+    assert a.command and '\n' not in a.command and '|' not in a.command
+    lock=(run/'qa-command.lock').open('a')
+    try:fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
+    except BlockingIOError:raise SystemExit('Another command owns publish→ack→PNG verification; no request sent')
     request=run/'qa-command.txt';response=run/'qa-result.txt'
     if request.exists():raise SystemExit('An earlier command is unresolved; reconcile it rather than submitting another')
     payload=uuid.uuid4().hex+'|'+a.command
-    with request.open('x') as f:f.write(payload+'\n')
+    publish_command(run,payload)
     result=None
     for _ in range(50):
         if response.exists():

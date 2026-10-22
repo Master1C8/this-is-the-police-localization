@@ -1,0 +1,943 @@
+{
+  "at": "2026-10-22T15:00:30.945208+00:00",
+  "status": "pass",
+  "bundle": "localization/screenshots/multilingual-20261022-01",
+  "locales": 19,
+  "frameCount": 133,
+  "unchangedPixelChecksReused": 70,
+  "newPixelDecodes": 63,
+  "htmlImageLinksVerified": 133,
+  "frames": [
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/ru/upload/ru-03-three-newspapers.png",
+      "sha256": "1ab2836a4180b88e9d262243bbe2fce870b678d119c24df4b9fbd8892349b647",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/ru/upload/ru-04-shift-roster.png",
+      "sha256": "ba307fc1ca91800edf4dbe29421f628569f2b81070cd0ca866d38a7c147f2475",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/ru/upload/ru-02-main-menu.png",
+      "sha256": "cea0733829d4e1cad8e791b51bfeff10156312b9b08f56fe1570bb7f661b048a",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/ru/upload/ru-07-necklace-investigation.png",
+      "sha256": "0716386db76cd08926b9fa0321c3dc2c0d7124e2e6cd409ded5e06ffd81a8bcd",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/ru/upload/ru-06-city-and-officers.png",
+      "sha256": "a0ed5a2114481f9286f69256f868f62d5d7a2798312c17ce8de67be18ff76623",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/ru/upload/ru-05-expanded-music-catalog.png",
+      "sha256": "24d721929993e60b8dacf3260b400135b292afd0a88d7852c5ffdd2d3701affc",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/ru/upload/ru-01-opening-good-manners.png",
+      "sha256": "ddbd7b2af327b915cf464a97e77c018e9547ac8640baa77396eda21402ea7d01",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/it/upload/it-04-shift-roster.png",
+      "sha256": "68d06f944ffe3b29b2fd2a6835fbcc6c6ed7f00de8251201a76909625763a1e2",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/it/upload/it-01-opening-good-manners.png",
+      "sha256": "02dc095b0a9101fb9078e38971f9203f46568343d0a28bfba030bf2c43e264f5",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/it/upload/it-03-three-newspapers.png",
+      "sha256": "0127b7f019ae62e9497a9584b551816c1bd0420f55abc31cf0f278381bf36288",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/it/upload/it-02-main-menu.png",
+      "sha256": "fe1db8e00b27b25b591282be656016ab72d64097bcd252d4f9a6bcc6793c6cfd",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/it/upload/it-07-necklace-investigation.png",
+      "sha256": "e08a503a21595c0c27b553d80267faa66cdd67323e5f0a2e6a09b944a00e34f8",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/it/upload/it-06-city-and-officers.png",
+      "sha256": "a9219df0fd18ad25796f229ff5eb80bad0ef8d2f6737c12780a5b590d8c16e61",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/it/upload/it-05-expanded-music-catalog.png",
+      "sha256": "bd9311d4e3fd432f74a75736a14980aa80defaf1d1810572f0aaff221acf00b2",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/id/upload/id-02-main-menu.png",
+      "sha256": "6507baac725e64702e47d6df30cdb944243e6f4a3b064f78c9b45dd2842f6629",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/id/upload/id-04-shift-roster.png",
+      "sha256": "d364d1080cd8ffb64b31d3d846ed71b7ac1f042dfc4e68833e42be24d2b24120",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/id/upload/id-05-expanded-music-catalog.png",
+      "sha256": "b9df25e8dfb1e5a25209b33af14f3812cc767d65ed4083ffcd43d90427e035d5",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/id/upload/id-01-opening-good-manners.png",
+      "sha256": "a9f0496e8d48cbd02c91a333e3b3bd07470aca62d30670cfdfa4de749c4797e1",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/id/upload/id-03-three-newspapers.png",
+      "sha256": "db42e51d76e238fc5bdb048f4289ac4a9dc849b45c45a354b73ce95fae95c44e",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/id/upload/id-07-necklace-investigation.png",
+      "sha256": "8d99d2ea3afec483a823c5569ddf3f1a01fcb8e1dc2f2ff496948a3332c3e3f3",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/id/upload/id-06-city-and-officers.png",
+      "sha256": "4dfc7bf845f5bdb0df88a50a102231c47d776dbf4b5865ea680cda6338f4f7c7",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/nl/upload/nl-05-expanded-music-catalog.png",
+      "sha256": "196541f1cb19821e912050f20fbdf18e4d866221a10bee62b187c8681dc3ff1a",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/nl/upload/nl-03-three-newspapers.png",
+      "sha256": "111c0c52c922b50f2971d0a80a578326da38f27e50d114838ae0227885658d77",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/nl/upload/nl-01-opening-good-manners.png",
+      "sha256": "cd5404eb1214f5975619e8337b456efb461de056dd6b16813b5e3ee3a280a3a2",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/nl/upload/nl-02-main-menu.png",
+      "sha256": "75a642fab0ba06ff8583d17422d621bd6835371be3752ac1ebcc49ea7c3201b3",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/nl/upload/nl-07-necklace-investigation.png",
+      "sha256": "6211acfb0a470e77d74ec336f41c0ce7cd74968bd00dd2941c2c8c7c740086e8",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/nl/upload/nl-04-shift-roster.png",
+      "sha256": "4eb388f7358f95151a1fd2a0d46ac1ccda19ef1760b034cd770782550570e0af",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/nl/upload/nl-06-city-and-officers.png",
+      "sha256": "a260113f5145bd13aef927ad04559fe2b3bf2f8eb6da64442d652516914c0cb8",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/tr/upload/tr-01-opening-good-manners.png",
+      "sha256": "69533eb65e549b46452906e9f02aa33982cd59b85484c5155a13524c55ac98dc",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/tr/upload/tr-07-necklace-investigation.png",
+      "sha256": "ce6da252fb30ea915408007300931776837132a3452e3219621a91b17ebd598c",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/tr/upload/tr-03-three-newspapers.png",
+      "sha256": "dc14f261cbf2890e6f2e1f4df2386f775677ec6d09c33b68fd87e6d6cab8a8e1",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/tr/upload/tr-04-shift-roster.png",
+      "sha256": "ea12264b83d1b77df30b13b31606fc334df871425d509c9b78f1d491eab44bd0",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/tr/upload/tr-06-city-and-officers.png",
+      "sha256": "061e870221aedbdcbacf030935fc6b82f30ab63b2e97fff061b39dc38561638a",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/tr/upload/tr-05-expanded-music-catalog.png",
+      "sha256": "ebe5919f7559dfc052e3a8252a9048fd096040ba181a39cd3743b6841f2daafc",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/tr/upload/tr-02-main-menu.png",
+      "sha256": "14cb3df8029d648aaa3c9eaa0da02ca44149159fb875ce166f622618906d3174",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/cs/upload/cs-04-shift-roster.png",
+      "sha256": "db17d81d0264aae2bade113b4d3721ed9a3241cb6e36a10ed9618102a5b16b0e",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/cs/upload/cs-06-city-and-officers.png",
+      "sha256": "4b75c75eaa185dfad9eb77954ce347275cf27f6168288e061bd48750d41c0757",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/cs/upload/cs-01-opening-good-manners.png",
+      "sha256": "9943824e25cb0513a618f9f690dac22e74da246a79ef32a03aaee1a1c0e3b798",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/cs/upload/cs-02-main-menu.png",
+      "sha256": "33fda781fabae7099ef3dc80db23b8ff3cc98e045ff97565bdfeea359c59938b",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/cs/upload/cs-07-necklace-investigation.png",
+      "sha256": "efda60e8b7983422a0c2063174a5d3c1bee824b3a5b795629a1bad2ec69c9acb",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/cs/upload/cs-03-three-newspapers.png",
+      "sha256": "71b8775b6758b746acee08040b80dc5664af923388a4b82234957177eebf0abd",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/cs/upload/cs-05-expanded-music-catalog.png",
+      "sha256": "bce9ef5a6e59fb74ff00515f2a7196453e8c205df98fc02b82f55c3b63408556",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/hu/upload/hu-06-city-and-officers.png",
+      "sha256": "9a683db4674867966bb63f0e8555cbd8ec853cad1b42f95ca901bdad472e4dff",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/hu/upload/hu-02-main-menu.png",
+      "sha256": "957e135f7639bc9c22df342956be637220b0fc89e5f85360baa0063e546b0a65",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/hu/upload/hu-04-shift-roster.png",
+      "sha256": "5d3281ed88697ac1945cc8690c98a01359b757a637dcccc3087fefeaff19cb0d",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/hu/upload/hu-07-necklace-investigation.png",
+      "sha256": "35654156a0a3b498b514ba277ecef68b29d13225ad161047b7e4858e06914c30",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/hu/upload/hu-01-opening-good-manners.png",
+      "sha256": "ed016565e90669bcc395d3a76a2f30a8fa7fc108a2fe6af6e84ca1da2e16190f",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/hu/upload/hu-03-three-newspapers.png",
+      "sha256": "b71f24faab8cfe2849bbfca015e332367f0d9f49c9cc0d1b72583e4fa5b163d4",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/hu/upload/hu-05-expanded-music-catalog.png",
+      "sha256": "712068dddd78ed38f1646f2b734e2ae42a4f7246edf88f7584355496be200496",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/ro/upload/ro-02-main-menu.png",
+      "sha256": "a6bd481323c81fc27e96a472afb46652ad06c5b0e4a55a6a276cfed0a8e9c944",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/ro/upload/ro-07-necklace-investigation.png",
+      "sha256": "1a55c36fdbb2949ee88bdc16af9ea02d82ed3da9f4dc71dde63ec5a9572f9619",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/ro/upload/ro-03-three-newspapers.png",
+      "sha256": "af5b5b076ce74ffd7e43f43fc053730affc8533bdad9f5518b4ad039af40bfe2",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/ro/upload/ro-06-city-and-officers.png",
+      "sha256": "654aabe8bee25008d68a5ce94c9b24e60f9b9488d3001141d555f805b10adacb",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/ro/upload/ro-04-shift-roster.png",
+      "sha256": "ad7382b80c159fa61159adb0b6563d434fbc27dad41bc1bf4a2152d577426d57",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/ro/upload/ro-01-opening-good-manners.png",
+      "sha256": "189f4d4edc83fccf7817f765ed3d0be3d810b53d7f284745b14b8bda1a906bb7",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/ro/upload/ro-05-expanded-music-catalog.png",
+      "sha256": "ef8b5f460e2a8a69bcfc3aee34fb82758c1ae5e930b5312c4fa8ce1c4b14d48b",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/ar/upload/ar-06-city-and-officers.png",
+      "sha256": "d4c2df1620b315cd972442a1ff885c1bcb7b3c7621bb1078e7c27e565a1d7b2a",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/ar/upload/ar-05-expanded-music-catalog.png",
+      "sha256": "4eb4c431b6e0dbf7165c53bf24d59874fe94a2e860809cf6b6f37a33d064d3b9",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/ar/upload/ar-02-main-menu.png",
+      "sha256": "b30e204ed2b070efdb43141155e42fa439f093d5485112d1d6c0ecb2ae32c766",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/ar/upload/ar-07-necklace-investigation.png",
+      "sha256": "b679157486c3c38e670dcdfe2e25f7d7419c886ec76e875912f7c7d02d01dfd3",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/ar/upload/ar-01-opening-good-manners.png",
+      "sha256": "bcf9f1ef93297086a2e42623c60370713fea9cfdce9274d0f9d22c1b08d0faa1",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/ar/upload/ar-04-shift-roster.png",
+      "sha256": "ea0984f016abeb8c6edb2e4ab8b51cbd10873c025c7dcd1446fa5221ada348d8",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/ar/upload/ar-03-three-newspapers.png",
+      "sha256": "a402bdc050738189d8cd5fdbddd7298b02a636b1e009af023b81c34519432906",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/ko/upload/ko-06-city-and-officers.png",
+      "sha256": "f2a3bc8f0a1d9f1ff9b7e98411a7ea9de2baf70aae0fba012acf032d0f737443",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/ko/upload/ko-01-opening-good-manners.png",
+      "sha256": "9ababa8d40b417d89a0cc5593f68f5bd96b4877dad0f0b39a8a4f445b3fd7e80",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/ko/upload/ko-02-main-menu.png",
+      "sha256": "d02e239520dab8f5234769777eef57786335d4a6b9c803c4006c665036616397",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/ko/upload/ko-03-three-newspapers.png",
+      "sha256": "c16b105f07c305cb1713f3dfa834b551b11b585c953483161ffb6c9cd1657d1f",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/ko/upload/ko-05-expanded-music-catalog.png",
+      "sha256": "a065875b3332b2114ab41ce2c395abea81a40cc71bcd88871df52c89c380d3e7",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/ko/upload/ko-04-shift-roster.png",
+      "sha256": "e1a07c365a5cc33d1a8f0ed419784214c51b4c5876ed7eb9f099867e2c482c6d",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/ko/upload/ko-07-necklace-investigation.png",
+      "sha256": "57073641cc48fcfd9c1772faa6cbac6ec98bde8a5694ea95cc33465688875979",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/es-419/upload/es-419-04-shift-roster.png",
+      "sha256": "bb12fef4ed809147d26425743e82f5c13e00e54e55bb79e4653e8df0f1c1deeb",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/es-419/upload/es-419-01-opening-good-manners.png",
+      "sha256": "b258270372aed1b9f934659c08b8632708a8566f7e4edf4654a25771fbde5629",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/es-419/upload/es-419-07-necklace-investigation.png",
+      "sha256": "321f430a53d93a384c2b35c3665a157256c31039f6a9b927efc777e171851bf0",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/es-419/upload/es-419-06-city-and-officers.png",
+      "sha256": "b826cba3117b6bf5a71cc96f21a45b970309cb261c513ea573efd67c9ed0548e",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/es-419/upload/es-419-02-main-menu.png",
+      "sha256": "c9ab97f33192e1ae15dd4eade5470bdf6237fabaf29948267926d5667e41b447",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/es-419/upload/es-419-05-expanded-music-catalog.png",
+      "sha256": "43fec17fd3f4091e79b57fbfcf6f85f6515dbce47a02848760fc354ed856f3d8",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/es-419/upload/es-419-03-three-newspapers.png",
+      "sha256": "b8a071fda37aff59dd7289c09983c68d9cee2b8c53110f0428edd13afb2ca822",
+      "width": 1440,
+      "height": 900,
+      "decode": "reused-unchanged-sha256"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/pl/upload/pl-07-necklace-investigation.png",
+      "sha256": "381df755cdc161ecc5bd3d60344d605b31f0c307914ca09ca9df158d6e50eea9",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/pl/upload/pl-01-opening-good-manners.png",
+      "sha256": "fa706e75083a320c59cfeb4c9dba163db8d6d500979aec75d11aee4c36c7538a",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/pl/upload/pl-02-main-menu.png",
+      "sha256": "9f621c97cfdc2ecaccfac655a38e4c4e91125facc77a300338574724e3f52b08",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/pl/upload/pl-03-three-newspapers.png",
+      "sha256": "1665be7be365a16ca4f321943fb98858782c493249fc7e0377b3da7510026434",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/pl/upload/pl-06-city-and-officers.png",
+      "sha256": "865a0fff5ac93b9ff6be46f5f60039d4aa56d6b6419dda7c07cbc8556d097af9",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/pl/upload/pl-05-expanded-music-catalog.png",
+      "sha256": "298cb40f1ac9d2abc56fbb7704f2848add5af353aed6d47b13e15a8f6148a50a",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/pl/upload/pl-04-shift-roster.png",
+      "sha256": "4273f1e3b218e28f402ca5e609c667bd2085936d39462eeed2434e8444594089",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/uk/upload/uk-05-expanded-music-catalog.png",
+      "sha256": "c5301325d2e4c86cdb33cc96634f4c97555574ea6a8f886c749d4aeb7362c1d4",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/uk/upload/uk-02-main-menu.png",
+      "sha256": "0b52b3142400f9538e706be0c3d4c2de7da66d35c8f38b99ee72110209bc6118",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/uk/upload/uk-06-city-and-officers.png",
+      "sha256": "e25d9fe9e4f77e2b29b852427f99ecb831f12f239733d98d083a2ea0efe68a73",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/uk/upload/uk-03-three-newspapers.png",
+      "sha256": "a121f7b1089d8437d21fbce91cdaf84033cdf3fc4682215bd9aa1debe414d33f",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/uk/upload/uk-07-necklace-investigation.png",
+      "sha256": "348edcfba91be7563515bd6d9ff6431817bd97a0ba3a9da5e8266fd18149ff5f",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/uk/upload/uk-01-opening-good-manners.png",
+      "sha256": "b7edda6b6b9c50707c6cf193fcb1faba43896f49f2ab5be1bec5e9a9b4d9df05",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/uk/upload/uk-04-shift-roster.png",
+      "sha256": "68c35f28e0ab025022800eb460d215779076590ea015ff2d5b8a77fed1672a8a",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/vi/upload/vi-06-city-and-officers.png",
+      "sha256": "53d82e36c221b8f7f15931ae5aa6b5932da33d86c5116bafbc5313fb136e8078",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/vi/upload/vi-01-opening-good-manners.png",
+      "sha256": "eed304d1e73749011fa47edb917a083247d2a4fb44dc8ea088c2b088c55b38a3",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/vi/upload/vi-04-shift-roster.png",
+      "sha256": "f4968ce0b7b2caa321c105e8828c21ce62e30a7566e02c8e460aee2114e1ed25",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/vi/upload/vi-05-expanded-music-catalog.png",
+      "sha256": "c58bbb14ee4d9c7be14a93f2db07347ec0eb74ac145b798ecba0c3ed7b4914b5",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/vi/upload/vi-02-main-menu.png",
+      "sha256": "2f17d1daeeafc6282c38e99ead87fb305414578e9a98c3a4082eaaa45b5e5a40",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/vi/upload/vi-07-necklace-investigation.png",
+      "sha256": "ef2a0e6e0c92b4813e0459c1f4d245a82d4e6cad6bc986a569f3d08ddf78d51a",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/vi/upload/vi-03-three-newspapers.png",
+      "sha256": "56e55eb90440443f5d84ee101dd27b9675ed6c6eb0e66b8c441b263383589a99",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/fil/upload/fil-01-opening-good-manners.png",
+      "sha256": "b7f27ffe52c5392776cb82104df999cde2c5b064ad20d3eab8a48640a95ae6b1",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/fil/upload/fil-02-main-menu.png",
+      "sha256": "0039a3118771eced683bb5aa51cb55382854f62afa3ba1149df90dae1af94825",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/fil/upload/fil-06-city-and-officers.png",
+      "sha256": "b962d892ce4cdc10afc489c3b4054d37177ae571e957e2b76c314491921a329a",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/fil/upload/fil-04-shift-roster.png",
+      "sha256": "fb39e3486860666823a1bdcee3aef14a09fc11c2c03f0be7573a3ce943735644",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/fil/upload/fil-05-expanded-music-catalog.png",
+      "sha256": "ba7ff36c4d2efaf1f5058732524b12e5c1650347b491dd43b77852af9c3fee18",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/fil/upload/fil-03-three-newspapers.png",
+      "sha256": "16b60f17e50e77f68c7c1d9f3d292545bbea4eebf85f7fe2ff1bf22fa23e7f02",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/fil/upload/fil-07-necklace-investigation.png",
+      "sha256": "3332da7239d660cfed2223e01758a23dd4f1bbf9eaed19e04d5e29619ac3dd21",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/zh-TW/upload/zh-TW-07-necklace-investigation.png",
+      "sha256": "8aa4885c7265e17e9d8409b5dc3abc7208a8076521f8471928c5cabe1d85b113",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/zh-TW/upload/zh-TW-01-opening-good-manners.png",
+      "sha256": "41e2d2e9b2f32123a1dffe576519af85b4f7d6fc83e073cb6d4f6f0d348e3aa0",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/zh-TW/upload/zh-TW-04-shift-roster.png",
+      "sha256": "ef77ac6a4d2b2949a34551856f659059e0616b906c4e8ecee05cb1e4bd3b8fac",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/zh-TW/upload/zh-TW-06-city-and-officers.png",
+      "sha256": "206b1f2e757cc543180fd50d198aafc297fd75dc9300ef43a7c99e4f1251360f",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/zh-TW/upload/zh-TW-05-expanded-music-catalog.png",
+      "sha256": "fd2b47eb37e0ef3f0816cb9324a91c89a62fa2a35bd1cb91b3e93ce02ce235e4",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/zh-TW/upload/zh-TW-02-main-menu.png",
+      "sha256": "9e5673e0171dd99edca7c0a9316d4e75b9934d016cf1246b136ec2f3e8cf4f64",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/zh-TW/upload/zh-TW-03-three-newspapers.png",
+      "sha256": "6dacc670817eff5527afba3a83fcd360dd2c0e0abae2b839a2ba69ce526c9da2",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/th/upload/th-07-necklace-investigation.png",
+      "sha256": "92310357ee6ace99a8834eddb440adb1e1a88e2da79087fa84b2139f267e261d",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/th/upload/th-06-city-and-officers.png",
+      "sha256": "c189e459bdc5b9d80b48e989b2eeddc25fa4c95df9a34bd2635ebed173575ae3",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/th/upload/th-05-expanded-music-catalog.png",
+      "sha256": "57e5cd1de181c27f9bfcdde04707cd88b8933c78b3ab7a6c62e6598bbca9222d",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/th/upload/th-02-main-menu.png",
+      "sha256": "3a1d0b9ad91793b8318993d5e325653510ca2ec8ee700d8ba49e9cd9b486d29a",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/th/upload/th-04-shift-roster.png",
+      "sha256": "9049db797988665c38fcea27181299abca204ce65307502ac4ecee5e2799a7e9",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/th/upload/th-01-opening-good-manners.png",
+      "sha256": "f430fd5f040f848f555501a887edf896d048d7c3d2131e7a68ff6b8e4a0366ac",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/th/upload/th-03-three-newspapers.png",
+      "sha256": "6d195272fca6aec7bdb54a09aa1fe84d5a2a8fe63e66faf37f52fc1fb53133a5",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/hi/upload/hi-04-shift-roster.png",
+      "sha256": "915c5be0ed19feedf7efe6dd92103a594e525120d97f6027eaabf5d8c5565f43",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/hi/upload/hi-03-three-newspapers.png",
+      "sha256": "f41b16feb2aab46f1863a0f74018fde37572b2934184caf068ba934a755adcaf",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/hi/upload/hi-07-necklace-investigation.png",
+      "sha256": "d49ddfaeb740ba24d3dfdf331aff1a43c1ca5f3782d07770cad66a295e117737",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/hi/upload/hi-06-city-and-officers.png",
+      "sha256": "86ad07649250ef25c61427de41041076d5649f2807f29ea9bf9c29286a5f4eee",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/hi/upload/hi-02-main-menu.png",
+      "sha256": "12fdbcd384f6a595a122fe42fbad539ee00f9c1aae95eed369ebdce84a635e54",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/hi/upload/hi-05-expanded-music-catalog.png",
+      "sha256": "aa7497f234c2f5d7a7fb5a0f576723f6e208e0f503be1a6af4ec78ded8dd4120",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/hi/upload/hi-01-opening-good-manners.png",
+      "sha256": "c904ef95883ae81a1808219b9d0b58780639b1e993363b1fc5661f7bcad0f43e",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/fa/upload/fa-04-shift-roster.png",
+      "sha256": "55d46f79265384e53eeb0f0b210b677b7479fcb71df332903180a8bf36e592bd",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/fa/upload/fa-05-expanded-music-catalog.png",
+      "sha256": "6d4471a667ac17e11f78f3a1cd6f2598f07c368dddd16e2ac3800b24ae8b8004",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/fa/upload/fa-01-opening-good-manners.png",
+      "sha256": "2de042e73f659eed3cd63f245d9439b8dbc76f35ba5cf2aedc11c16c6bfe6269",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/fa/upload/fa-06-city-and-officers.png",
+      "sha256": "120c0534441e3e787430d7673ca5dbc18ab31b096d5b2b5737ddecbaeba8f405",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/fa/upload/fa-03-three-newspapers.png",
+      "sha256": "fe3498ac696bb55b9b67cb000893aa7fc89d0b8095cb933f0e41c2a189783b6d",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/fa/upload/fa-07-necklace-investigation.png",
+      "sha256": "33500e3ce5fec2e51d55242f0c15abd631fb8fdf9796eb6264c610d0f477456e",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    },
+    {
+      "file": "localization/screenshots/multilingual-20261022-01/fa/upload/fa-02-main-menu.png",
+      "sha256": "fa8c86ebfe6000abefcb828afd00824e64b8df4cfda43414d4a719a96b479d01",
+      "width": 1440,
+      "height": 900,
+      "decode": "pass"
+    }
+  ]
+}

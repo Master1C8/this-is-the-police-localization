@@ -52,6 +52,7 @@ def main():
         raise ValueError('Prepared app/runtime locale does not match the explicit catalog mapping')
     output.mkdir(parents=True);review=output/'review';review.mkdir();upload=output/'upload';upload.mkdir()
     report=dict(protocol=recipe['protocol'],startedAt=now(),runtimeLocale=locale['runtimeLocale'],runtimeValue=locale['runtimeValue'],publishingLocale=args.locale,mappingSource=str(runtime_path),mappingSha256=sha(runtime_path),controllerSnapshot=str(SCRIPTS),candidateSha256=evidence['candidateSha256'],preparedRun=str(run),sourceRecipeSha256=sha(Path(__file__).with_name('seven-screens.json')),captureMethod='Native Unity framebuffer via nonce-bound project-owned bridge; deterministic game-thread state/locale checks, no OS input, crop, annotation or resize.',adapterReason='Existing project-owned Unity bridge exposes exact source/state IDs and native capture; more deterministic than image-coordinate input for this game.',automatedResult='running',visualReview={'status':'pending','findings':[]},screens=[])
+    if evidence.get('offlineStorefront'):report['offlineStorefront']=evidence['offlineStorefront']
     write(review/'evidence.json',report)
     env=dict(os.environ,POLICE_CAPTURE_RUNTIME_VALUE=str(locale['runtimeValue']),POLICE_CAPTURE_PUBLISHING_LOCALE=args.locale)
     launched=False
@@ -84,12 +85,39 @@ def main():
         (review/'launch.log').write_text(result.stdout+result.stderr)
         launched=bool(read(run/'evidence.json').get('pid'))
         if result.returncode:raise RuntimeError('Isolated launch rejected; inspect launch.log')
-        deadline=time.monotonic()+75
+        if os.environ.get('POLICE_QA_ACTIVITY_DYLIB'):
+            activity_marker=run/'qa-process-activity.txt';activity_deadline=time.monotonic()+180
+            while time.monotonic()<activity_deadline and not activity_marker.exists():
+                try:os.kill(read(run/'evidence.json')['pid'],0)
+                except ProcessLookupError:raise RuntimeError('Owned game exited during native helper initialization')
+                time.sleep(.2)
+            if not activity_marker.exists():raise RuntimeError('Native process activity helper did not initialize; constructorEntered='+str((run/'qa-process-activity-entered.txt').exists()))
+            activity=dict(line.split('=',1) for line in activity_marker.read_text().splitlines() if '=' in line)
+            if activity.get('activityActive')!='True' or activity.get('pid')!=str(read(run/'evidence.json')['pid']):raise RuntimeError('Process activity token identity mismatch')
+            report['processActivity']=activity;(review/'qa-process-activity.txt').write_bytes(activity_marker.read_bytes())
+        # Cold Unity/Rosetta startup can exceed75s while translation/font work
+        # continues. Bound startup separately from scene navigation and stop
+        # immediately if the exact owned process exits.
+        startup=time.monotonic();deadline=startup+180
         expected='Loaded Settings from file. Language: '+locale['runtimeLocale']
         while time.monotonic()<deadline:
-            if (run/'Player.log').exists() and expected in (run/'Player.log').read_text(errors='replace'):break
+            marker=run/'qa-runtime-ready.txt'
+            if marker.exists():
+                boot=dict(line.split('=',1) for line in marker.read_text().splitlines() if '=' in line)
+                if boot.get('scene')=='MainMenu' and (boot.get('locale')!=locale['runtimeLocale'] or boot.get('runtimeValue')!=str(locale['runtimeValue'])):
+                    report['rejectedBootstrap']=boot
+                    (review/'qa-runtime-ready.txt').write_bytes(marker.read_bytes())
+                    raise RuntimeError('Native settings rejected the locale and reached MainMenu in another language; inspect Player.log, do not wait or capture')
+                if boot.get('locale')==locale['runtimeLocale'] and boot.get('runtimeValue')==str(locale['runtimeValue']):
+                    if boot.get('culture')!=locale['culture']:raise RuntimeError('Native culture differs from configured locale')
+                    report['bootstrap']=dict(boot,source='Fresh game-thread marker; independent of buffered Unity log',logLocaleAlreadyFlushed=(run/'Player.log').exists() and expected in (run/'Player.log').read_text(errors='replace'))
+                    (review/'qa-runtime-ready.txt').write_bytes(marker.read_bytes());break
+            try:os.kill(read(run/'evidence.json')['pid'],0)
+            except ProcessLookupError:raise RuntimeError('Owned game exited before loading its exact locale')
             time.sleep(.4)
-        else:raise TimeoutError('Exact locale load not observed')
+        else:raise TimeoutError('Exact locale load not observed within180s; inspect the native startup boundary')
+        report['startupLocaleLoadSeconds']=round(time.monotonic()-startup,3)
+        deadline=time.monotonic()+75
         while time.monotonic()<deadline:
             command('snapshot');snapshot=(run/'qa-state.txt').read_text()
             values,text=state()
@@ -104,6 +132,8 @@ def main():
             before,raw=state();(review/(filename+'.before.txt')).write_text(raw)
             capture=command('protocol:capture:'+filename)
             after,raw=state();(review/(filename+'.after.txt')).write_text(raw)
+            glyphs=run/(filename+'.glyphs.tsv')
+            if glyphs.exists():shutil.copyfile(glyphs,review/glyphs.name)
             if before['stage']!=after['stage'] or after['ready']!='True':raise RuntimeError('Screen changed during capture')
             artifact=capture['capture'];path=Path(artifact['path'])
             if sha(path)!=artifact['sha256']:raise RuntimeError('Captured PNG changed')
@@ -116,11 +146,15 @@ def main():
         report['automatedResult']='pass';report['result']='capture-pass-review-pending'
     except BaseException as error:
         report.update(automatedResult='fail',result='automated-fail',failure=type(error).__name__+': '+str(error))
-        if launched:
-            try:command('capture:native:ru-99-protocol-failure.png')
+        if launched and 'unresolved outcome' not in str(error):
+            try:
+                failure_capture=command('capture:native:'+args.locale+'-99-protocol-failure.png')['capture']
+                shutil.copyfile(failure_capture['path'],review/(args.locale+'-99-protocol-failure.png'));report['failureFrame']=failure_capture
             except Exception as capture_error:report['failureCaptureError']=str(capture_error)
         raise
     finally:
+        for name in ['opening-observation.tsv','qa-opening-fixture.txt','qa-unmapped-script-spans.txt']:
+            if (run/name).exists():shutil.copyfile(run/name,review/name)
         if launched:
             cleanup=subprocess.run(['/usr/bin/python3',str(SCRIPTS/'finish-ru-candidate-qa.py'),'--run',str(run)],capture_output=True,text=True)
             (review/'cleanup.log').write_text(cleanup.stdout+cleanup.stderr)
@@ -136,6 +170,13 @@ def main():
                     report['cleanupPassed']=False;report['temporaryHookRemoval']='identity mismatch; preserved'
                 else:
                     shutil.copyfile(release,managed/'Assembly-CSharp.dll');(managed/'PoliceProbeBridge.dll').unlink();report['temporaryHookRemoval']='Removed from stopped disposable app; release payload and owner installation unchanged.'
+                offline=read(run/'evidence.json').get('offlineStorefront')
+                if offline:
+                    for record in offline['movedFiles']:
+                        held=Path(record['heldPath']);held.relative_to(run/'offline-storefront');target=app/record['appRelativePath'];target.relative_to(app)
+                        if target.exists() or sha(held)!=record['sha256']:raise RuntimeError('Offline SDK restoration identity mismatch; preserved')
+                        held.rename(target)
+                    report['offlineStorefrontRestored']=True
         report['finishedAt']=now();report['elapsedSeconds']=round((datetime.datetime.fromisoformat(report['finishedAt'])-datetime.datetime.fromisoformat(report['startedAt'])).total_seconds(),3)
         write(review/'evidence.json',report)
     if not report.get('cleanupPassed'):raise RuntimeError('Capture cleanup verification failed')
