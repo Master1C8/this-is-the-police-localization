@@ -14,6 +14,7 @@ import os
 from pathlib import Path
 import re
 import shutil
+import signal
 import subprocess
 import sys
 import time
@@ -23,7 +24,7 @@ RUN = ROOT / 'localization/multilingual'
 BASE = RUN / 'finalization'
 PYTHON = ROOT / '.venv-localization/bin/python'
 CODEX = '/Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex'
-VERSION = 'editorial-v1'
+VERSION = 'editorial-v3'
 TOOL = BASE / VERSION / 'finalize-localizations.py'
 MODEL = 'gpt-6.1-sol'
 
@@ -67,7 +68,10 @@ def frozen_module(name, filename):
 
 
 def verified_manifest():
-    manifest = read(BASE / 'manifest.json')
+    # The original manifest is an input of accepted historical review handoffs.
+    # A later execution revision must never overwrite it.
+    path = BASE / VERSION / 'manifest.json'
+    manifest = read(path if path.exists() else BASE / 'manifest.json')
     for path, fingerprint in manifest['files'].items():
         if sha(path) != fingerprint:
             raise ValueError('Frozen finalization dependency changed: ' + path)
@@ -247,8 +251,9 @@ def packet(locale):
 
 def next_packet(locale):
     state = read(BASE / 'state.json')
-    if state.get('alerts'):
-        print(json.dumps({'status': 'dispatch-held', 'reason': state['alerts'],
+    alerts = [a for a in state.get('alerts', []) if a.get('locale') in (locale, 'queue', 'global')]
+    if alerts:
+        print(json.dumps({'status': 'dispatch-held', 'reason': alerts,
             'nextAction': 'Checkpoint turn-result.json status=blocked with this concrete guard reason. Do not start another language or reread manuals.'}))
         return
     value = packet(locale)
@@ -339,6 +344,43 @@ On genuine missing context/technical blockage, write {directory / 'turn-result.j
 exact reason and nextAction. Do not start another language. On context-limit return status=continue,
 reason and reviewedCount; continuation must include actual new review coverage, not metadata-only work.
 '''
+    if phase == 'correction':
+        return common + f'''This is the normal consolidated correction phase, not another full semantic read.
+Reuse your completed full-read coverage. Read {directory / 'repair-request.json'} and the exact independent
+findings/context it binds. Adjudicate every proposal against actual source/topology. Do not invent wording
+for the coordinator or edit glossaries/source. Apply all accepted objective corrections together.
+Preserve EVERY prior candidate, handoff, independent review, closure and cycle file byte-for-byte.
+Create a NEW cycle directory and candidate there; root candidate.final.jsonl and independent-review.json
+are historical and must remain unchanged. Archive the prior independent-input.json before replacing
+that current pointer with a new handoff. Reuse the existing closure recipe; repair its selectors where
+necessary, retain all still-applicable dependencies and record justified removed dependencies.
+The handoff must satisfy the same original 10297-row full structural gate and original-draft cumulative
+changedIds/closureIds/reviewRows contract. Add reviewOutput=<new cycle independent-review.json>.
+Add delta={{previousInput:<immutable previous handoff>,previousReview:<previous independent review>,
+correctedIds:<UID list differing from previous candidate>,invalidatedIds:<explicitly invalidated UID list>,
+reviewIds:<exact ordered delta UID list>,reviewRows:<complete delta source/target rows>}}.
+All paths, selector code, components and contexts must be bound in the handoff files map. UID lists are
+canonical source order, UTF-8 LF. reviewIds MUST equal corrected IDs union (new closure minus previous
+closure) union explicitly invalidated prior IDs. Do not reread unchanged old closure just to count rows.
+Do not silently retain a known finding or apply a proposed excerpt as an entire replacement unit.
+If proposing rejection or a glossary/source change, checkpoint blocked with precise evidence rather
+than fabricating clean acceptance. Check the complete LCD labels are seven UTF-16 cells and all15 regressions.
+Write turn-result.json status='correction-ready' after all corrections, exact delta and immutable hashes
+are prepared. The distinct independent reviewer then resumes their own previous session.
+'''
+    if phase == 'independent-delta':
+        return common + f'''Continue your OWN independent review. The semantic author has prepared a new immutable cycle.
+Read independent-input.json once and verify its delta.previousInput/previousReview and hashes. Reuse your
+prior actually-read unchanged closure evidence; do NOT repeat the full closure or full corpus.
+Actually read every complete delta.reviewRows record and its actual minimum scene/consumer dependencies.
+Confirm corrected IDs + new closure IDs + explicitly invalidated prior IDs is the exact delta selection;
+reconcile changed selectors, removed dependencies and all15 mandatory regressions. Preserve every old review.
+Write the handoff's reviewOutput file with status='clean' or 'findings', candidateSha256, closureIdsSha256,
+reviewedUids=<every actual delta UID in canonical order>, regressionChecks=<all15 IDs>, findings and contextEvidence.
+Keep runtime='not-run'. Do not edit candidate wording or certify resources/package/runtime from this read.
+If additional unrelated older defects reveal a systemic issue, collect them together and explain the bounded
+remedial scope; do not enter one-style-change cycles. Write turn-result.json status='independent-ready'.
+'''
     if phase == 'semantic':
         return common + f'''Perform ONE COMPLETE semantic read of all8229 nonempty noncredit distinct IDs.
 The helper accounts for10297 occurrence coverage separately; exact empty/credit rows are deterministic exemptions.
@@ -402,6 +444,10 @@ def validate_independent_input(locale):
     candidate = list(map(json.loads, Path(value['candidate']).read_text().splitlines()))
     sources = list(map(json.loads, (RUN / 'source.en.jsonl').read_text().splitlines()))
     frozen_module('final_input_validator', 'validate-localization-assets.py').validate_candidate(sources, candidate, read(RUN / 'preserve.json'))
+    for row in candidate:
+        if row['id'] in ('VNR_CODE_CDPlayer_UpdateLCD_open', 'VNR_CODE_CDPlayer_UpdateLCD_playing_start'):
+            if len(row['target'].encode('utf-16-le')) != 14:
+                raise ValueError('LCD label must occupy exactly seven UTF-16 cells: ' + row['id'])
     changed = [a['uid'] for a, b in zip(rows, candidate) if a['target'] != b['target']]
     closure = Path(value['closureIds']).read_text().splitlines()
     if Path(value['changedIds']).read_text().splitlines() != changed or not set(changed) <= set(closure):
@@ -416,6 +462,275 @@ def validate_independent_input(locale):
         if any(row.get(k) != v for k, v in by_uid[row['uid']].items()):
             raise ValueError('Independent review row changed source/target')
     return value
+
+
+def validate_delta(value, request):
+    """Verify the exact repair selection against immutable previous candidate/closure."""
+    delta = value['delta']
+    for key in ('previousInput', 'previousReview'):
+        expected = request.get(key + 'Sha256') or sha(request[key])
+        if sha(delta[key]) != expected:
+            raise ValueError('Repair substituted its previous handoff/reviewer content')
+    for key in ('previousInput', 'previousReview', 'correctedIds', 'invalidatedIds', 'reviewIds', 'reviewRows'):
+        path = delta[key]
+        if path not in value['files'] or sha(path) != value['files'][path]:
+            raise ValueError('Unbound delta component: ' + key)
+    previous = read(delta['previousInput'])
+    for path, fingerprint in previous['files'].items():
+        if sha(path) != fingerprint:
+            raise ValueError('Prior immutable handoff was changed: ' + path)
+    old = list(map(json.loads, Path(previous['candidate']).read_text().splitlines()))
+    current = list(map(json.loads, Path(value['candidate']).read_text().splitlines()))
+    if len(old) != len(current) or any(a['uid'] != b['uid'] for a,b in zip(old,current)):
+        raise ValueError('Repair candidate alignment changed')
+    corrected = [b['uid'] for a,b in zip(old,current) if a['target'] != b['target']]
+    if Path(delta['correctedIds']).read_text().splitlines() != corrected:
+        raise ValueError('Corrected IDs differ from actual previous/current delta')
+    prior_closure = set(Path(previous['closureIds']).read_text().splitlines())
+    closure = set(Path(value['closureIds']).read_text().splitlines())
+    invalidated = Path(delta['invalidatedIds']).read_text().splitlines()
+    if not set(invalidated) <= prior_closure or len(invalidated) != len(set(invalidated)):
+        raise ValueError('Invalidated IDs are not unique prior dependencies')
+    wanted = set(corrected) | (closure - prior_closure) | set(invalidated)
+    ordered = [r['uid'] for r in current if r['uid'] in wanted]
+    if not wanted <= closure or Path(delta['reviewIds']).read_text().splitlines() != ordered:
+        raise ValueError('Independent delta does not match corrected/new/invalidated formula')
+    review_rows = list(map(json.loads, Path(delta['reviewRows']).read_text().splitlines()))
+    if [r['uid'] for r in review_rows] != ordered:
+        raise ValueError('Delta review rows do not cover exact selection')
+    by_uid = {r['uid']:r for r in current}
+    for row in review_rows:
+        if any(row.get(k) != v for k,v in by_uid[row['uid']].items()):
+            raise ValueError('Delta source/target row differs from actual candidate')
+    previous_review = read(delta['previousReview'])
+    prior_review_ids = previous_review['reviewedUids']
+    required_prior = Path(previous.get('delta', {}).get('reviewIds', previous['closureIds'])).read_text().splitlines()
+    if prior_review_ids != required_prior:
+        raise ValueError('Prior actual independent coverage cannot be reused')
+    findings = {f['id'] for f in previous_review.get('findings', [])}
+    if not findings <= {r['id'] for r in current if r['uid'] in set(corrected)}:
+        raise ValueError('Prior finding left uncorrected; explicit adjudication required')
+    return ordered
+
+
+def queue_correction(locale, task, value, review_path):
+    """Expected independent findings enter repair; they are not an infrastructure failure."""
+    directory = BASE / 'locales' / locale
+    review = read(review_path)
+    if not review.get('findings'):
+        raise ValueError('Non-clean reviewer outcome without actionable findings')
+    identity = hashlib.sha256(json.dumps(review['findings'], ensure_ascii=False, sort_keys=True).encode()).hexdigest()
+    if identity in task.get('priorFindingFingerprints', []):
+        raise ValueError('Same independent findings repeated without verified repair; inspect the boundary')
+    task.setdefault('priorFindingFingerprints', []).append(identity)
+    snapshots = directory / 'repair-requests'
+    snapshots.mkdir(exist_ok=True)
+    number = len(list(snapshots.glob('*.json'))) + 1
+    prior_input = snapshots / f'{number:02d}-previous-input.json'
+    write(prior_input, value)
+    request = {'locale': locale, 'at': now(), 'previousInput': str(prior_input),
+        'previousInputSha256': sha(prior_input), 'previousReview': str(review_path),
+        'previousReviewSha256': sha(review_path), 'findingCount': len(review['findings']),
+        'policy': 'Consolidated correction and exact independent delta; do not repeat full semantic read.'}
+    write(directory / 'repair-request.json', request)
+    task['sessions']['correction'] = task['sessions']['semantic']
+    task['sessions']['independent-delta'] = task['sessions']['independent']
+    task.update(phase='correction', status='queued', repairPending=True, repairRequest=request,
+                repairFindingCount=len(review['findings']))
+
+
+def fresh_locale_allowed(state):
+    return not state.get('alerts') and not any(t.get('repairPending') for t in state['tasks'].values())
+
+
+class AdoptedRequest:
+    """Observe an exact surviving request; its native OS exit code is unknown."""
+    def __init__(self, record):
+        self.record = record
+        self.returncode = None
+        self.adopted = True
+        self.succeeded = False
+
+    def poll(self):
+        current = process_inventory().get(self.record['pid'])
+        if current and '<defunct>' not in current[1]:
+            if current[1] != self.record['command']:
+                raise ValueError('Adopted request PID was reused; never signal or resubmit it')
+            return None
+        attempt = Path(self.record['attempt'])
+        terminal = []
+        for line in (attempt / 'events.jsonl').read_text().splitlines():
+            try:
+                event = json.loads(line)
+            except ValueError:
+                continue
+            if event.get('type') in ('turn.completed', 'turn.failed'):
+                terminal.append(event)
+        self.succeeded = bool(terminal and terminal[-1]['type'] == 'turn.completed' and (attempt/'result.txt').is_file())
+        return 0 if self.succeeded else 1  # Observer state, not a fabricated native exit code.
+
+
+def resume_findings():
+    """Reconcile the v1 expected-review-finding hold; preserve all frozen history."""
+    with (BASE / 'coordinator.lock').open('a+') as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        state = read(BASE / 'state.json')
+        processes = process_inventory()
+        for _, command in processes.values():
+            if command.startswith(CODEX + ' exec ') and str(BASE / 'locales') in command:
+                raise ValueError('Editorial request still survives; do not duplicate it')
+        if state.get('pid') in processes or any(t.get('workerPid') in processes for t in state['tasks'].values()):
+            raise ValueError('Reconcile surviving coordinator/worker identity first')
+        if state['status'] != 'needs-attention':
+            raise ValueError('Expected the exact terminal v1 hold')
+        reason = 'Independent findings require a consolidated correction/exact delta; preserve this cycle'
+        if not state['alerts'] or any(reason not in a.get('reason', '') for a in state['alerts']):
+            raise ValueError('Unrelated guards cannot be cleared by this review-transition repair')
+        old_manifest = BASE / 'manifest.json'
+        original = read(old_manifest)
+        for path, fingerprint in original['files'].items():
+            if sha(path) != fingerprint:
+                raise ValueError('Historical dependency changed: ' + path)
+        root_locales = []
+        for locale, task in state['tasks'].items():
+            if task['phase'] == 'independent' and task['status'] == 'needs-attention':
+                review = read(BASE / 'locales' / locale / 'independent-review.json')
+                if review.get('status') == 'findings' and review.get('findings'):
+                    root_locales.append(locale)
+        if not root_locales:
+            raise ValueError('No bound independent findings to repair')
+        destination = BASE / VERSION
+        if destination.exists():
+            raise ValueError('Repair version exists; inspect its receipt instead of repeating')
+        stamp = datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%S%f')
+        receipt_dir = BASE / ('finding-recovery-' + stamp)
+        receipt_dir.mkdir()
+        (receipt_dir / 'state.before.json').write_bytes((BASE / 'state.json').read_bytes())
+        write(receipt_dir / 'intent.json', {'status':'preparing-immutable-repair', 'roots':root_locales,
+            'originalManifestSha256':sha(old_manifest), 'policy':'No live editorial process; existing draft processes untouched.'})
+        destination.mkdir()
+        for name in ('finalize-localizations.py','monitor-localization.py','validate-localization-assets.py','localization_inventory.py'):
+            shutil.copy2(ROOT / 'scripts' / name, destination / name)
+        manifest = dict(original, version=VERSION, preparedAt=now(), previousManifest=str(old_manifest),
+                        previousManifestSha256=sha(old_manifest))
+        manifest['files'] = {**original['files'], str(old_manifest):sha(old_manifest),
+                            **{str(p):sha(p) for p in destination.glob('*.py')}}
+        write(destination / 'manifest.json', manifest)
+        for locale in root_locales:
+            value = validate_independent_input(locale)
+            queue_correction(locale, state['tasks'][locale], value, BASE / 'locales' / locale / 'independent-review.json')
+        for locale, task in state['tasks'].items():
+            if locale in root_locales:
+                task.pop('error', None)
+                continue
+            if task['status'] != 'needs-attention' or reason not in task.get('error','') or task['phase'] != 'semantic':
+                raise ValueError('Unrelated stopped assignment requires separate reconciliation')
+            task.update(status='queued', workerPid=None)
+            task.pop('error', None)
+        state.update(status='finding-repair-ready', pid=None, alerts=[], dispatchHeld=False,
+                     executionVersion=VERSION, findingRecovery=str(receipt_dir), updatedAt=now())
+        write(BASE / 'state.json', state)
+        receipt = {'status':'same-session-correction-and-independent-delta-ready', 'at':now(),
+            'rootLocales':root_locales, 'existingLocales':list(state['tasks']),
+            'frozenRunner':str(destination / 'finalize-localizations.py'), 'newLocaleStarts':'barred until repairs clean',
+            'originalManifestUnchanged':sha(old_manifest)==manifest['previousManifestSha256'],
+            'oldEvidence':'Preserved byte-exact; snapshots and all current progress retained',
+            'coordinatorUsage':'Mixed/unmeasured; reporting tail/platform overhead unmeasured.'}
+        write(receipt_dir / 'receipt.json', receipt)
+        print(json.dumps(receipt))
+
+
+def resume_identical_handoff():
+    """Repair path-only identity rejection, adopting surviving v2 requests unchanged."""
+    state = read(BASE / 'state.json')
+    reason = 'Repair substituted its previous handoff/reviewer'
+    roots = [l for l,t in state['tasks'].items() if t.get('status') == 'needs-attention'
+             and t.get('phase') == 'correction' and t.get('error') == reason]
+    if not roots or any(a['reason'] != reason or a['locale'] not in roots for a in state['alerts']):
+        raise ValueError('Exact path-only rejection not present; unrelated guards preserved')
+    destination = BASE / VERSION
+    if destination.exists():
+        raise ValueError('Execution version exists; reconcile its receipt rather than repeating')
+    prior_manifest = BASE / 'editorial-v2/manifest.json'
+    old = read(prior_manifest)
+    for path, fingerprint in old['files'].items():
+        if sha(path) != fingerprint:
+            raise ValueError('Prior immutable dependency changed')
+    destination.mkdir()
+    for name in ('finalize-localizations.py','monitor-localization.py','validate-localization-assets.py','localization_inventory.py'):
+        shutil.copy2(ROOT / 'scripts' / name, destination / name)
+    manifest = dict(old, version=VERSION, preparedAt=now(), previousManifest=str(prior_manifest))
+    manifest['files'] = {**old['files'], str(prior_manifest):sha(prior_manifest),
+                        **{str(p):sha(p) for p in destination.glob('*.py')}}
+    write(destination / 'manifest.json', manifest)
+    proofs = {}
+    for locale in roots:
+        value = validate_independent_input(locale)
+        ids = validate_delta(value, state['tasks'][locale]['repairRequest'])
+        proofs[locale] = {'deltaIds':ids, 'candidateSha256':sha(value['candidate']),
+                         'previousInputSha256':sha(value['delta']['previousInput']),
+                         'previousReviewSha256':sha(value['delta']['previousReview'])}
+    stamp = datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%S%f')
+    receipt_dir = BASE / ('identity-handoff-' + stamp)
+    receipt_dir.mkdir()
+    (receipt_dir / 'state.before.json').write_bytes((BASE/'state.json').read_bytes())
+    old_pid = state.get('pid')
+    old_process = process_inventory().get(old_pid)
+    if old_process:
+        expected_script = str(BASE / 'editorial-v2/finalize-localizations.py')
+        if expected_script + ' run' not in old_process[1]:
+            raise ValueError('Coordinator PID belongs to another command')
+    write(receipt_dir / 'intent.json', {'status':'verified-local-coordinator-handoff', 'proofs':proofs,
+          'oldCoordinatorPid':old_pid, 'oldCoordinatorCommand':old_process[1] if old_process else None,
+          'policy':'Only the exact local observer may stop; preserve all independent native requests and their immutable v2 helpers.'})
+    if old_process:
+        if process_inventory().get(old_pid) != old_process:
+            raise ValueError('Coordinator identity changed before handoff')
+        os.kill(old_pid, signal.SIGTERM)
+        for _ in range(50):
+            current = process_inventory().get(old_pid)
+            if current is None or '<defunct>' in current[1]:
+                break
+            if current != old_process:
+                raise ValueError('Coordinator PID reused during handoff')
+            time.sleep(.1)
+        else:
+            raise ValueError('Verified observer has not exited; never start a duplicate')
+    with (BASE/'coordinator.lock').open('a+') as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        state = read(BASE/'state.json')
+        live = process_inventory()
+        survivors = []
+        for locale, task in state['tasks'].items():
+            if task['status'] != 'running':
+                continue
+            attempt = Path(task['activeAttempt'])
+            launch_info = read(attempt/'launch.json')
+            process = live.get(task['workerPid'])
+            if process:
+                command = process[1]
+                if str(attempt/'result.txt') not in command or not command.startswith(CODEX+' exec '):
+                    raise ValueError('Surviving request identity mismatch')
+                if launch_info.get('sessionId') and launch_info['sessionId'] not in command:
+                    raise ValueError('Surviving request session mismatch')
+            else:
+                command = ' '.join(launch_info['command'])
+            task['adoptFrom'] = {'pid':task['workerPid'], 'command':command, 'attempt':str(attempt)}
+            survivors.append(locale)
+        for locale in roots:
+            validate_delta(validate_independent_input(locale),state['tasks'][locale]['repairRequest'])
+            task=state['tasks'][locale]
+            task.update(status='queued', phase='independent-delta', workerPid=None)
+            task.pop('error',None)
+        state['alerts'] = [a for a in state['alerts'] if not(a['locale'] in roots and a['reason']==reason)]
+        state.update(status='handoff-ready', pid=None, executionVersion=VERSION,
+                     identityHandoff=str(receipt_dir), updatedAt=now())
+        write(BASE/'state.json',state)
+        result={'status':'same-reviewer-delta-ready-survivors-preserved', 'proofs':proofs,
+                'adoptedAssignments':survivors, 'frozenRunner':str(destination/'finalize-localizations.py'),
+                'scope':'No target wording changed and no worker request repeated; snapshot identity uses verified SHA-256, not file location.'}
+        write(receipt_dir/'receipt.json',result)
+        print(json.dumps(result))
 
 
 def audit_events(attempt, task):
@@ -504,10 +819,11 @@ def finish(locale, task, child, state):
     record = {'locale': locale, 'phase': task['phase'], 'sessionId': session, 'attempt': str(attempt),
         'finishedAt': now(), 'exitCode': child.returncode, 'model': MODEL, 'reasoning': 'medium',
         'usage': usage_delta(launch_info['usageBefore'], usage(session)) if session else None,
+        'adoptedWorker': bool(getattr(child, 'adopted', False)),
         'outcome': 'CLI exited; checkpoint validation pending'}
     state['attempts'].append(record)
     task['workerPid'] = None
-    if child.returncode or not session or (launch_info['sessionId'] and session != launch_info['sessionId']):
+    if child.returncode or (getattr(child, 'adopted', False) and not child.succeeded) or not session or (launch_info['sessionId'] and session != launch_info['sessionId']):
         raise ValueError('Failed/unknown CLI result or wrong session; no automatic replacement')
     task.setdefault('sessions', {})[task['phase']] = session
     result = read(directory / 'turn-result.json')
@@ -520,21 +836,31 @@ def finish(locale, task, child, state):
     elif task['phase'] == 'semantic' and result['status'] == 'semantic-ready':
         validate_independent_input(locale)
         task.update(phase='independent', status='queued')
-    elif task['phase'] == 'independent' and result['status'] == 'independent-ready':
+    elif task['phase'] == 'correction' and result['status'] == 'correction-ready':
         value = validate_independent_input(locale)
-        review = read(directory / 'independent-review.json')
+        validate_delta(value, task['repairRequest'])
+        task.update(phase='independent-delta', status='queued')
+    elif task['phase'] in ('independent', 'independent-delta') and result['status'] == 'independent-ready':
+        value = validate_independent_input(locale)
+        review_path = Path(value.get('reviewOutput', directory / 'independent-review.json')).resolve()
+        review_path.relative_to(directory.resolve())
+        review = read(review_path)
         if session == task['sessions']['semantic']:
             raise ValueError('Independent reviewer is the semantic author')
         closure = Path(value['closureIds']).read_text().splitlines()
-        if review.get('reviewedUids') != closure or review.get('candidateSha256') != sha(value['candidate']) or review.get('closureIdsSha256') != sha(value['closureIds']):
+        expected = validate_delta(value, task['repairRequest']) if task['phase'] == 'independent-delta' else closure
+        if review.get('reviewedUids') != expected or review.get('candidateSha256') != sha(value['candidate']) or review.get('closureIdsSha256') != sha(value['closureIds']):
             raise ValueError('Independent read does not match candidate and complete closure')
         rules = {r['id'] for r in read(ROOT / 'localization/review/mandatory-regressions.json')['rules']}
         if set(review.get('regressionChecks', {})) != rules:
             raise ValueError('Independent mandatory regression coverage incomplete')
-        if review.get('status') != 'clean' or review.get('findings'):
-            raise ValueError('Independent findings require a consolidated correction/exact delta; preserve this cycle')
-        task.update(status='editorial-reviewed-package-runtime-pending', finishedAt=now(),
-                    finalCandidate=value['candidate'], editorialReview=str(directory / 'independent-review.json'))
+        if review.get('status') == 'findings' and review.get('findings'):
+            queue_correction(locale, task, value, review_path)
+        elif review.get('status') != 'clean' or review.get('findings'):
+            raise ValueError('Unexpected independent outcome; no clean acceptance inferred')
+        else:
+            task.update(status='editorial-reviewed-package-runtime-pending', repairPending=False, finishedAt=now(),
+                        finalCandidate=value['candidate'], editorialReview=str(review_path))
     else:
         raise ValueError('Unexpected worker checkpoint')
     record['outcome'] = task['status']
@@ -546,14 +872,21 @@ def supervise():
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         state = read(BASE / 'state.json')
         processes = process_inventory()
-        if any(str(BASE / 'locales') in command and 'codex exec ' in command for _, command in processes.values()):
-            raise ValueError('A surviving finalization request exists; reconcile its exact identity before restarting')
-        if state.get('pid') in processes or any(t.get('workerPid') in processes for t in state['tasks'].values()):
+        adopted = {t['adoptFrom']['pid']:t['adoptFrom'] for t in state['tasks'].values() if t.get('adoptFrom')}
+        for pid, (_, command) in processes.items():
+            if str(BASE / 'locales') in command and command.startswith(CODEX + ' exec '):
+                if pid not in adopted or command != adopted[pid]['command']:
+                    raise ValueError('Unknown surviving finalization request; no duplicate dispatch')
+        if state.get('pid') in processes or any(t.get('workerPid') in processes and not t.get('adoptFrom') for t in state['tasks'].values()):
             raise ValueError('Surviving finalization coordinator/children must be reconciled before resume')
-        if any(t.get('status') == 'running' for t in state['tasks'].values()):
+        if any(t.get('status') == 'running' and not t.get('adoptFrom') for t in state['tasks'].values()):
             raise ValueError('Unreconciled prior attempts; no automatic repeat')
         state.update(status='running', pid=os.getpid())
         children, event_checks = {}, {}
+        for locale, task in state['tasks'].items():
+            if task.get('adoptFrom'):
+                children[locale] = AdoptedRequest(task.pop('adoptFrom'))
+                task['adoptedWorker'] = True
         while True:
             verified_manifest()
             draft = read(RUN / 'execution.json')
@@ -594,6 +927,8 @@ def supervise():
                     if task and task['status'] != 'queued':
                         continue
                     if not task:
+                        if not fresh_locale_allowed(state):
+                            continue
                         if draft['tasks'][locale]['status'] != 'draft-finished-awaiting-editorial':
                             continue
                         initialize_locale(locale)
@@ -627,7 +962,7 @@ def status():
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest='command', required=True)
-    for name in ('prepare', 'run', 'status'):
+    for name in ('prepare', 'run', 'status', 'resume-findings', 'resume-identical-handoff'):
         sub.add_parser(name)
     for name in ('next', 'record'):
         p = sub.add_parser(name)
@@ -642,6 +977,10 @@ def main():
         supervise()
     elif args.command == 'status':
         status()
+    elif args.command == 'resume-findings':
+        resume_findings()
+    elif args.command == 'resume-identical-handoff':
+        resume_identical_handoff()
     elif args.command == 'next':
         next_packet(args.locale)
     elif args.command == 'record':

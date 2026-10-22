@@ -31,12 +31,39 @@ empties and excluded credits are preservation checks. Workers retain one full co
 glossary, write immutable packet-bound coverage and gather findings before consolidated
 corrections. Corrected candidates and reproducible closures remain beside the review,
 without rewriting draft generations or accepted screenshot bundles. Independent
-findings hold further dispatch for adjudication and exact delta review. Editorial
+findings return to the same author session for consolidated correction, then the
+same independent reviewer checks the exact repair delta. Existing unrelated reads
+continue; fresh locales wait until the repair is clean. Editorial
 acceptance, final fonts, package, runtime, screenshots and delivery remain separate.
+
+The current frozen coordinator is `editorial-v3`; its version-specific manifest
+preserves the original root manifest byte-for-byte because earlier independent
+handoffs bind that file. Version1 incorrectly treated normal independent findings
+as infrastructure exceptions and propagated a global hold into unrelated reads.
+`resume-findings` reconciles that exact terminal incident, archives its state,
+prepares immutable helpers and queues the same sessions. It refuses unrelated
+guards and surviving requests. It neither clears a semantic finding nor edits wording.
+Corrections use new cycle candidates and preserve every previous review/closure.
+Delta validation enforces actual changed IDs + new closure IDs + explicitly
+invalidated prior IDs against exact candidate comparisons and previous read coverage.
+The final structural handoff also enforces the seven-cell LCD labels.
+Version3 accepts a byte-identical immutable handoff copy at another path only
+after exact expected SHA-256 comparison; changed contents still fail. Version2
+incorrectly rejected that valid archive copy by filename. `resume-identical-handoff`
+verifies this exact incident, transfers only the local observer and adopts every
+surviving exact CLI request without resubmitting it. Original execution helpers
+and all later-loaded dependencies stay immutable. Adopted requests retain an
+unknown native exit code; terminal events and a completed result establish their
+observer outcome without fabricating an OS return code.
 
 Offline tests in `scripts/test-finalize-localizations.py` verify legacy slot
 reservations, six overlapping fake CLI children, no inherited-session bootstrap,
 receipt rejection with a matching positive control, workload classes and usage deltas.
+Additional regressions exercise findings → same-author correction with fresh-language
+dispatch barred, exact delta selection with an overread negative control, and continued
+unrelated reads under a locale-specific guard. Hash-identical moved snapshots have
+a changed-content negative control. A native-adoption test covers a surviving
+request, reused unrelated PID and unknown exit accounting. There are nine tests.
 They replace inference at the runner boundary; real read behavior, language quality
 and actual token rates require the live receipts.
 

@@ -5,6 +5,9 @@ import json
 from pathlib import Path
 import tempfile
 import unittest
+import contextlib
+import io
+from types import SimpleNamespace
 from unittest.mock import patch
 
 SPEC = importlib.util.spec_from_file_location('finalizer', Path(__file__).with_name('finalize-localizations.py'))
@@ -97,6 +100,104 @@ assert (base/'six-overlapped').exists()
         self.assertEqual(M.cohort([{'id': 'SCENE0010'}, {'id': 'SCENE0011'}]), 'story')
         self.assertEqual(M.cohort([{'id': 'INVEST0010_CLUE1'}]), 'investigation')
         self.assertEqual(M.cohort([{'id': 'SCENE0010'}, {'id': 'From'}]), 'mixed')
+
+    def test_independent_finding_queues_own_author_and_blocks_only_fresh_locales(self):
+        with tempfile.TemporaryDirectory() as temp:
+            base = Path(temp).resolve()
+            directory = base / 'locales/x'
+            attempt = directory / 'attempts/independent/0001'
+            attempt.mkdir(parents=True)
+            M.write(attempt / 'launch.json', {'sessionId': 'reviewer', 'usageBefore': None})
+            candidate = directory / 'candidate.jsonl'
+            candidate.write_text('{}\n')
+            closure = directory / 'closure.txt'
+            closure.write_text('a\n')
+            M.write(directory / 'turn-result.json', {'status': 'independent-ready'})
+            M.write(directory / 'independent-review.json', {'status': 'findings',
+                'candidateSha256': M.sha(candidate), 'closureIdsSha256': M.sha(closure),
+                'reviewedUids': ['a'], 'regressionChecks': {'R01': {'result': 'finding'}},
+                'findings': [{'id': 'A', 'before': 'old', 'after': 'new', 'reason': 'fixture objective defect'}]})
+            catalog = base / 'localization/review/mandatory-regressions.json'
+            M.write(catalog, {'rules': [{'id': 'R01'}]})
+            task = {'phase': 'independent', 'activeAttempt': str(attempt),
+                    'sessions': {'semantic': 'author', 'independent': 'reviewer'}}
+            state = {'tasks': {'x': task}, 'attempts': [], 'alerts': []}
+            value = {'candidate': str(candidate), 'closureIds': str(closure)}
+            with patch.object(M, 'BASE', base), patch.object(M, 'ROOT', base), \
+                 patch.object(M, 'validate_independent_input', return_value=value), \
+                 patch.object(M, 'session_from_events', return_value='reviewer'), patch.object(M, 'usage', return_value=None):
+                M.finish('x', task, SimpleNamespace(returncode=0), state)
+            self.assertEqual(task['phase'], 'correction')
+            self.assertEqual(task['status'], 'queued')
+            self.assertEqual(task['sessions']['correction'], 'author')
+            self.assertEqual(task['sessions']['independent-delta'], 'reviewer')
+            self.assertTrue(task['repairPending'])
+            self.assertFalse(M.fresh_locale_allowed(state))
+            self.assertEqual(state['alerts'], [])
+            self.assertEqual(state['attempts'][0]['outcome'], 'queued')
+
+    def test_exact_delta_positive_control_and_overread_rejection(self):
+        with tempfile.TemporaryDirectory() as temp:
+            b = Path(temp).resolve()
+            old = [{'uid': c, 'id': c.upper(), 'target': 'old'} for c in 'abc']
+            current = [dict(r, target='new' if r['uid']=='a' else 'old') for r in old]
+            def putlines(name, values):
+                p=b/name;p.write_text(''.join(json.dumps(v)+'\n' for v in values));return str(p)
+            def putids(name, values):
+                p=b/name;p.write_text(''.join(v+'\n' for v in values));return str(p)
+            oldp=putlines('old.jsonl',old); newp=putlines('new.jsonl',current)
+            oldclosure=putids('old-closure.txt',['a','b']); closure=putids('closure.txt',['a','b','c'])
+            previous=b/'previous.json'; M.write(previous, {'candidate':oldp,'closureIds':oldclosure,
+                'files':{oldp:M.sha(oldp),oldclosure:M.sha(oldclosure)}})
+            review=b/'review.json';M.write(review, {'reviewedUids':['a','b'],'findings':[{'id':'A'}]})
+            delta={'previousInput':str(previous),'previousReview':str(review),
+                'correctedIds':putids('corrected.txt',['a']),'invalidatedIds':putids('invalidated.txt',[]),
+                'reviewIds':putids('delta.txt',['a','c']),'reviewRows':putlines('delta.jsonl',[current[0],current[2]])}
+            value={'candidate':newp,'closureIds':closure,'delta':delta,
+                   'files':{p:M.sha(p) for p in delta.values()}}
+            request={'previousInput':str(previous),'previousReview':str(review)}
+            self.assertEqual(M.validate_delta(value,request),['a','c'])
+            equivalent=b/'byte-exact-previous-copy.json'
+            equivalent.write_bytes(previous.read_bytes())
+            delta['previousInput']=str(equivalent)
+            value['files'][str(equivalent)]=M.sha(equivalent)
+            self.assertEqual(M.validate_delta(value,request),['a','c'])
+            original=equivalent.read_bytes()
+            M.write(equivalent,{'different':'content'})
+            with self.assertRaisesRegex(ValueError,'previous handoff/reviewer content'):
+                M.validate_delta(value,request)
+            equivalent.write_bytes(original)
+            Path(delta['reviewIds']).write_text('a\nb\nc\n')
+            value['files'][delta['reviewIds']]=M.sha(delta['reviewIds'])
+            with self.assertRaisesRegex(ValueError,'corrected/new/invalidated formula'):
+                M.validate_delta(value,request)
+
+    def test_adoption_preserves_live_request_and_unknown_native_exit_code(self):
+        with tempfile.TemporaryDirectory() as temp:
+            attempt=Path(temp)
+            (attempt/'events.jsonl').write_text(json.dumps({'type':'turn.completed','usage':{}})+'\n')
+            (attempt/'result.txt').write_text('complete')
+            request=M.AdoptedRequest({'pid':12,'command':'exact request','attempt':str(attempt)})
+            with patch.object(M,'process_inventory',return_value={12:(1,'exact request')}):
+                self.assertIsNone(request.poll())
+            with patch.object(M,'process_inventory',return_value={12:(1,'unrelated reused PID')}):
+                with self.assertRaisesRegex(ValueError,'PID was reused'):request.poll()
+            with patch.object(M,'process_inventory',return_value={}):
+                self.assertEqual(request.poll(),0)
+            self.assertTrue(request.succeeded)
+            self.assertIsNone(request.returncode)
+
+    def test_unrelated_active_locale_can_read_during_local_guard(self):
+        with tempfile.TemporaryDirectory() as temp:
+            base=Path(temp)
+            M.write(base/'state.json',{'alerts':[{'locale':'tr','reason':'local actual failure'}]})
+            with patch.object(M,'BASE',base),patch.object(M,'packet',return_value={'locale':'ko','rows':[]}):
+                out=io.StringIO()
+                with contextlib.redirect_stdout(out):M.next_packet('ko')
+                self.assertNotIn('dispatch-held',out.getvalue())
+                out=io.StringIO()
+                with contextlib.redirect_stdout(out):M.next_packet('tr')
+                self.assertIn('dispatch-held',out.getvalue())
 
 
 if __name__ == '__main__':
