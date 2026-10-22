@@ -71,7 +71,7 @@ boundary; they do not prove real Codex context retention or measured token savin
 tokens, review binding and interrupted multi-output generation recovery. No publication,
 deployment, server lifecycle action or new repository is part of these commands.
 
-Ongoing execution uses immutable `context-reuse-v17` with the same model, medium
+Ongoing execution uses immutable `context-reuse-v18` with the same model, medium
 reasoning, own locale sessions and shared source inventory. Automatic compaction
 is now 60,000 tokens. Real journal receipts show that the previous 90,000 threshold
 worked, but allowed 80–90k request inputs between compactions. Compaction does not
@@ -488,3 +488,25 @@ Regressions cover source/contract preservation, changed PNG rejection, whole-cas
 image budgeting, fresh-locale exclusion, aligned cost windows and six actual fake
 CLI children. Fake inference proves orchestration only; verify real packets and
 usage separately before claiming an end-to-end saving.
+
+
+Shared From source binding (October22): `scripts/trace-from-ui-context.py` reads the
+original checksummed level8/resources assets, all10 exact UITextLocalizer bindings,
+GameObject/Transform ancestry and adjacent original text, then exports six original
+consumer method bodies through the existing metadata-only inspector. It never runs
+or patches the game. Outputs are immutable: `localization/review/from-ui-context.json`,
+`from-consumer-bodies.json` and the bounded `from-label-context.json`. Existing evidence
+causes a pre-write rejection; preserve all three files after a partial failure rather
+than overwriting them. Verified all10 native paths against the previous UI-consumer
+index and checked the immutable-output rejection without changing any saved hashes.
+
+Every From label adjoins a person/organization sender field (original examples:
+Sender's Name, Chief, Dentist and City Hall). Native consumers set the associated
+value from a message sender, assignment sender, payment sender or leading detective
+surname. This source finding resolves the sender/origin versus starting-value ambiguity;
+it supplies no translated phrase. All future v18 packets include the same bounded
+source supplement, rather than making each language rediscover this input. Existing
+workers retain their immutable helpers and own sessions; context is a source dependency,
+not permission to reread unchanged manuals/glossaries or to claim editorial/runtime
+acceptance. Turkish uses its exact existing session for the one missing reviewed row.
+No fresh language is eligible while that repair remains pending.

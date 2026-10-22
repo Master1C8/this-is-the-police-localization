@@ -1,0 +1,2507 @@
+[
+  {
+    "target": "body:SendCopDispatchWindow::OnInitialize",
+    "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+    "matches": [
+      {
+        "type": "SendCopDispatchWindow",
+        "method": "System.Void SendCopDispatchWindow::OnInitialize(Assignment)",
+        "hits": [],
+        "instructions": [
+          {
+            "offset": 0,
+            "op": "ldarg.1",
+            "operand": null
+          },
+          {
+            "offset": 1,
+            "op": "isinst",
+            "operand": "SendCopAssignment"
+          },
+          {
+            "offset": 6,
+            "op": "stloc.0",
+            "operand": null
+          },
+          {
+            "offset": 7,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 8,
+            "op": "ldfld",
+            "operand": "TMPro.TextMeshProUGUI SendCopDispatchWindow::From"
+          },
+          {
+            "offset": 13,
+            "op": "ldloc.0",
+            "operand": null
+          },
+          {
+            "offset": 14,
+            "op": "callvirt",
+            "operand": "System.String SendCopAssignment::get_From()"
+          },
+          {
+            "offset": 19,
+            "op": "callvirt",
+            "operand": "System.Void TMPro.TMP_Text::set_text(System.String)"
+          },
+          {
+            "offset": 24,
+            "op": "ldc.i4.0",
+            "operand": null
+          },
+          {
+            "offset": 25,
+            "op": "stloc.1",
+            "operand": null
+          },
+          {
+            "offset": 26,
+            "op": "br",
+            "operand": "IL_003e: ldloc.1"
+          },
+          {
+            "offset": 31,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 32,
+            "op": "ldfld",
+            "operand": "ResourceSlot[] DispatchWindow::Slots"
+          },
+          {
+            "offset": 37,
+            "op": "ldloc.1",
+            "operand": null
+          },
+          {
+            "offset": 38,
+            "op": "ldelem.ref",
+            "operand": null
+          },
+          {
+            "offset": 39,
+            "op": "callvirt",
+            "operand": "UnityEngine.GameObject UnityEngine.Component::get_gameObject()"
+          },
+          {
+            "offset": 44,
+            "op": "ldloc.1",
+            "operand": null
+          },
+          {
+            "offset": 45,
+            "op": "ldloc.0",
+            "operand": null
+          },
+          {
+            "offset": 46,
+            "op": "callvirt",
+            "operand": "System.Int32 SendCopAssignment::get_NumNeededCops()"
+          },
+          {
+            "offset": 51,
+            "op": "clt",
+            "operand": null
+          },
+          {
+            "offset": 53,
+            "op": "callvirt",
+            "operand": "System.Void UnityEngine.GameObject::SetActive(System.Boolean)"
+          },
+          {
+            "offset": 58,
+            "op": "ldloc.1",
+            "operand": null
+          },
+          {
+            "offset": 59,
+            "op": "ldc.i4.1",
+            "operand": null
+          },
+          {
+            "offset": 60,
+            "op": "add",
+            "operand": null
+          },
+          {
+            "offset": 61,
+            "op": "stloc.1",
+            "operand": null
+          },
+          {
+            "offset": 62,
+            "op": "ldloc.1",
+            "operand": null
+          },
+          {
+            "offset": 63,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 64,
+            "op": "ldfld",
+            "operand": "ResourceSlot[] DispatchWindow::Slots"
+          },
+          {
+            "offset": 69,
+            "op": "ldlen",
+            "operand": null
+          },
+          {
+            "offset": 70,
+            "op": "conv.i4",
+            "operand": null
+          },
+          {
+            "offset": 71,
+            "op": "blt",
+            "operand": "IL_001f: ldarg.0"
+          },
+          {
+            "offset": 76,
+            "op": "ret",
+            "operand": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "target": "body:MafiaWarsDispatchWindow::OnInitialize",
+    "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+    "matches": [
+      {
+        "type": "MafiaWarsDispatchWindow",
+        "method": "System.Void MafiaWarsDispatchWindow::OnInitialize(Assignment)",
+        "hits": [],
+        "instructions": [
+          {
+            "offset": 0,
+            "op": "ldarg.1",
+            "operand": null
+          },
+          {
+            "offset": 1,
+            "op": "isinst",
+            "operand": "MafiaWarsAssignment"
+          },
+          {
+            "offset": 6,
+            "op": "stloc.0",
+            "operand": null
+          },
+          {
+            "offset": 7,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 8,
+            "op": "ldfld",
+            "operand": "TMPro.TextMeshProUGUI MafiaWarsDispatchWindow::Sender"
+          },
+          {
+            "offset": 13,
+            "op": "ldloc.0",
+            "operand": null
+          },
+          {
+            "offset": 14,
+            "op": "callvirt",
+            "operand": "System.String MafiaWarsAssignment::get_Sender()"
+          },
+          {
+            "offset": 19,
+            "op": "callvirt",
+            "operand": "System.Void TMPro.TMP_Text::set_text(System.String)"
+          },
+          {
+            "offset": 24,
+            "op": "ldc.i4.0",
+            "operand": null
+          },
+          {
+            "offset": 25,
+            "op": "stloc.1",
+            "operand": null
+          },
+          {
+            "offset": 26,
+            "op": "br",
+            "operand": "IL_003e: ldloc.1"
+          },
+          {
+            "offset": 31,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 32,
+            "op": "ldfld",
+            "operand": "ResourceSlot[] DispatchWindow::Slots"
+          },
+          {
+            "offset": 37,
+            "op": "ldloc.1",
+            "operand": null
+          },
+          {
+            "offset": 38,
+            "op": "ldelem.ref",
+            "operand": null
+          },
+          {
+            "offset": 39,
+            "op": "callvirt",
+            "operand": "UnityEngine.GameObject UnityEngine.Component::get_gameObject()"
+          },
+          {
+            "offset": 44,
+            "op": "ldloc.1",
+            "operand": null
+          },
+          {
+            "offset": 45,
+            "op": "ldloc.0",
+            "operand": null
+          },
+          {
+            "offset": 46,
+            "op": "callvirt",
+            "operand": "System.Int32 MafiaWarsAssignment::get_NumNeededCops()"
+          },
+          {
+            "offset": 51,
+            "op": "clt",
+            "operand": null
+          },
+          {
+            "offset": 53,
+            "op": "callvirt",
+            "operand": "System.Void UnityEngine.GameObject::SetActive(System.Boolean)"
+          },
+          {
+            "offset": 58,
+            "op": "ldloc.1",
+            "operand": null
+          },
+          {
+            "offset": 59,
+            "op": "ldc.i4.1",
+            "operand": null
+          },
+          {
+            "offset": 60,
+            "op": "add",
+            "operand": null
+          },
+          {
+            "offset": 61,
+            "op": "stloc.1",
+            "operand": null
+          },
+          {
+            "offset": 62,
+            "op": "ldloc.1",
+            "operand": null
+          },
+          {
+            "offset": 63,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 64,
+            "op": "ldfld",
+            "operand": "ResourceSlot[] DispatchWindow::Slots"
+          },
+          {
+            "offset": 69,
+            "op": "ldlen",
+            "operand": null
+          },
+          {
+            "offset": 70,
+            "op": "conv.i4",
+            "operand": null
+          },
+          {
+            "offset": 71,
+            "op": "blt",
+            "operand": "IL_001f: ldarg.0"
+          },
+          {
+            "offset": 76,
+            "op": "ret",
+            "operand": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "target": "body:MoneyRecievedWindow::Show",
+    "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+    "matches": [
+      {
+        "type": "MoneyRecievedWindow",
+        "method": "System.Void MoneyRecievedWindow::Show(System.String,System.String,System.String,System.String,System.Int32,System.String,System.Action)",
+        "hits": [],
+        "instructions": [
+          {
+            "offset": 0,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 1,
+            "op": "ldarg.s",
+            "operand": "callback"
+          },
+          {
+            "offset": 3,
+            "op": "stfld",
+            "operand": "System.Action MoneyRecievedWindow::callback"
+          },
+          {
+            "offset": 8,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 9,
+            "op": "callvirt",
+            "operand": "System.Void BaseWindow::Open()"
+          },
+          {
+            "offset": 14,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 15,
+            "op": "ldfld",
+            "operand": "TMPro.TextMeshProUGUI MoneyRecievedWindow::Title"
+          },
+          {
+            "offset": 20,
+            "op": "ldarg.1",
+            "operand": null
+          },
+          {
+            "offset": 21,
+            "op": "callvirt",
+            "operand": "System.Void TMPro.TMP_Text::set_text(System.String)"
+          },
+          {
+            "offset": 26,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 27,
+            "op": "ldfld",
+            "operand": "TMPro.TextMeshProUGUI MoneyRecievedWindow::Sender"
+          },
+          {
+            "offset": 32,
+            "op": "ldarg.2",
+            "operand": null
+          },
+          {
+            "offset": 33,
+            "op": "callvirt",
+            "operand": "System.Void TMPro.TMP_Text::set_text(System.String)"
+          },
+          {
+            "offset": 38,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 39,
+            "op": "ldfld",
+            "operand": "TMPro.TextMeshProUGUI MoneyRecievedWindow::Message"
+          },
+          {
+            "offset": 44,
+            "op": "ldarg.3",
+            "operand": null
+          },
+          {
+            "offset": 45,
+            "op": "callvirt",
+            "operand": "System.Void TMPro.TMP_Text::set_text(System.String)"
+          },
+          {
+            "offset": 50,
+            "op": "ldarg.s",
+            "operand": "imagePath"
+          },
+          {
+            "offset": 52,
+            "op": "call",
+            "operand": "!!0 UnityEngine.Resources::Load<SVGImporter.SVGAsset>(System.String)"
+          },
+          {
+            "offset": 57,
+            "op": "stloc.0",
+            "operand": null
+          },
+          {
+            "offset": 58,
+            "op": "ldloc.0",
+            "operand": null
+          },
+          {
+            "offset": 59,
+            "op": "ldnull",
+            "operand": null
+          },
+          {
+            "offset": 60,
+            "op": "call",
+            "operand": "System.Boolean UnityEngine.Object::op_Inequality(UnityEngine.Object,UnityEngine.Object)"
+          },
+          {
+            "offset": 65,
+            "op": "brfalse",
+            "operand": "IL_0079: ldarg.0"
+          },
+          {
+            "offset": 70,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 71,
+            "op": "ldfld",
+            "operand": "SVGImporter.SVGImage MoneyRecievedWindow::VectorImage"
+          },
+          {
+            "offset": 76,
+            "op": "callvirt",
+            "operand": "UnityEngine.GameObject UnityEngine.Component::get_gameObject()"
+          },
+          {
+            "offset": 81,
+            "op": "ldc.i4.1",
+            "operand": null
+          },
+          {
+            "offset": 82,
+            "op": "callvirt",
+            "operand": "System.Void UnityEngine.GameObject::SetActive(System.Boolean)"
+          },
+          {
+            "offset": 87,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 88,
+            "op": "ldfld",
+            "operand": "UnityEngine.UI.Image MoneyRecievedWindow::Image"
+          },
+          {
+            "offset": 93,
+            "op": "callvirt",
+            "operand": "UnityEngine.GameObject UnityEngine.Component::get_gameObject()"
+          },
+          {
+            "offset": 98,
+            "op": "ldc.i4.0",
+            "operand": null
+          },
+          {
+            "offset": 99,
+            "op": "callvirt",
+            "operand": "System.Void UnityEngine.GameObject::SetActive(System.Boolean)"
+          },
+          {
+            "offset": 104,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 105,
+            "op": "ldfld",
+            "operand": "SVGImporter.SVGImage MoneyRecievedWindow::VectorImage"
+          },
+          {
+            "offset": 110,
+            "op": "ldloc.0",
+            "operand": null
+          },
+          {
+            "offset": 111,
+            "op": "callvirt",
+            "operand": "System.Void SVGImporter.SVGImage::set_vectorGraphics(SVGImporter.SVGAsset)"
+          },
+          {
+            "offset": 116,
+            "op": "br",
+            "operand": "IL_00ad: ldarg.0"
+          },
+          {
+            "offset": 121,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 122,
+            "op": "ldfld",
+            "operand": "SVGImporter.SVGImage MoneyRecievedWindow::VectorImage"
+          },
+          {
+            "offset": 127,
+            "op": "callvirt",
+            "operand": "UnityEngine.GameObject UnityEngine.Component::get_gameObject()"
+          },
+          {
+            "offset": 132,
+            "op": "ldc.i4.0",
+            "operand": null
+          },
+          {
+            "offset": 133,
+            "op": "callvirt",
+            "operand": "System.Void UnityEngine.GameObject::SetActive(System.Boolean)"
+          },
+          {
+            "offset": 138,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 139,
+            "op": "ldfld",
+            "operand": "UnityEngine.UI.Image MoneyRecievedWindow::Image"
+          },
+          {
+            "offset": 144,
+            "op": "callvirt",
+            "operand": "UnityEngine.GameObject UnityEngine.Component::get_gameObject()"
+          },
+          {
+            "offset": 149,
+            "op": "ldc.i4.1",
+            "operand": null
+          },
+          {
+            "offset": 150,
+            "op": "callvirt",
+            "operand": "System.Void UnityEngine.GameObject::SetActive(System.Boolean)"
+          },
+          {
+            "offset": 155,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 156,
+            "op": "ldfld",
+            "operand": "UnityEngine.UI.Image MoneyRecievedWindow::Image"
+          },
+          {
+            "offset": 161,
+            "op": "ldarg.s",
+            "operand": "imagePath"
+          },
+          {
+            "offset": 163,
+            "op": "call",
+            "operand": "!!0 UnityEngine.Resources::Load<UnityEngine.Sprite>(System.String)"
+          },
+          {
+            "offset": 168,
+            "op": "callvirt",
+            "operand": "System.Void UnityEngine.UI.Image::set_sprite(UnityEngine.Sprite)"
+          },
+          {
+            "offset": 173,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 174,
+            "op": "ldfld",
+            "operand": "TMPro.TextMeshProUGUI MoneyRecievedWindow::Money"
+          },
+          {
+            "offset": 179,
+            "op": "ldarg.s",
+            "operand": "money"
+          },
+          {
+            "offset": 181,
+            "op": "call",
+            "operand": "System.String TextFormatter::Money(System.Int32)"
+          },
+          {
+            "offset": 186,
+            "op": "callvirt",
+            "operand": "System.Void TMPro.TMP_Text::set_text(System.String)"
+          },
+          {
+            "offset": 191,
+            "op": "ldarg.s",
+            "operand": "audio"
+          },
+          {
+            "offset": 193,
+            "op": "call",
+            "operand": "System.Boolean System.String::IsNullOrEmpty(System.String)"
+          },
+          {
+            "offset": 198,
+            "op": "brtrue",
+            "operand": "IL_00dd: ret"
+          },
+          {
+            "offset": 203,
+            "op": "ldarg.s",
+            "operand": "audio"
+          },
+          {
+            "offset": 205,
+            "op": "call",
+            "operand": "!!0 UnityEngine.Resources::Load<UnityEngine.AudioClip>(System.String)"
+          },
+          {
+            "offset": 210,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 211,
+            "op": "ldfld",
+            "operand": "UnityEngine.AudioSource MoneyRecievedWindow::EffectAudioSource"
+          },
+          {
+            "offset": 216,
+            "op": "call",
+            "operand": "System.Void SoundUtility::Play(UnityEngine.AudioClip,UnityEngine.AudioSource)"
+          },
+          {
+            "offset": 221,
+            "op": "ret",
+            "operand": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "target": "body:InvestigationReportWindow::Initialize",
+    "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+    "matches": [
+      {
+        "type": "InvestigationReportWindow",
+        "method": "System.Void InvestigationReportWindow::Initialize()",
+        "hits": [],
+        "instructions": [
+          {
+            "offset": 0,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 1,
+            "op": "ldfld",
+            "operand": "TMPro.TextMeshProUGUI InvestigationReportWindow::Title"
+          },
+          {
+            "offset": 6,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 7,
+            "op": "ldfld",
+            "operand": "Investigation InvestigationReportWindow::investigation"
+          },
+          {
+            "offset": 12,
+            "op": "callvirt",
+            "operand": "System.String Assignment::get_Title()"
+          },
+          {
+            "offset": 17,
+            "op": "callvirt",
+            "operand": "System.Void TMPro.TMP_Text::set_text(System.String)"
+          },
+          {
+            "offset": 22,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 23,
+            "op": "ldfld",
+            "operand": "UnityEngine.UI.Image InvestigationReportWindow::Image"
+          },
+          {
+            "offset": 28,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 29,
+            "op": "ldfld",
+            "operand": "Investigation InvestigationReportWindow::investigation"
+          },
+          {
+            "offset": 34,
+            "op": "callvirt",
+            "operand": "UnityEngine.Sprite Assignment::get_Image()"
+          },
+          {
+            "offset": 39,
+            "op": "callvirt",
+            "operand": "System.Void UnityEngine.UI.Image::set_sprite(UnityEngine.Sprite)"
+          },
+          {
+            "offset": 44,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 45,
+            "op": "ldfld",
+            "operand": "Investigation InvestigationReportWindow::investigation"
+          },
+          {
+            "offset": 50,
+            "op": "callvirt",
+            "operand": "InvestigationResults Investigation::get_Result()"
+          },
+          {
+            "offset": 55,
+            "op": "ldc.i4.4",
+            "operand": null
+          },
+          {
+            "offset": 56,
+            "op": "bne.un",
+            "operand": "IL_011d: ldarg.0"
+          },
+          {
+            "offset": 61,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 62,
+            "op": "ldfld",
+            "operand": "UnityEngine.GameObject InvestigationReportWindow::FromFieldRoot"
+          },
+          {
+            "offset": 67,
+            "op": "ldc.i4.0",
+            "operand": null
+          },
+          {
+            "offset": 68,
+            "op": "callvirt",
+            "operand": "System.Void UnityEngine.GameObject::SetActive(System.Boolean)"
+          },
+          {
+            "offset": 73,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 74,
+            "op": "ldfld",
+            "operand": "Investigation InvestigationReportWindow::investigation"
+          },
+          {
+            "offset": 79,
+            "op": "callvirt",
+            "operand": "System.Collections.Generic.List`1<Employee> Investigation::get_DeadDetectives()"
+          },
+          {
+            "offset": 84,
+            "op": "callvirt",
+            "operand": "System.Int32 System.Collections.Generic.List`1<Employee>::get_Count()"
+          },
+          {
+            "offset": 89,
+            "op": "ldc.i4.1",
+            "operand": null
+          },
+          {
+            "offset": 90,
+            "op": "bne.un",
+            "operand": "IL_0079: ldarg.0"
+          },
+          {
+            "offset": 95,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 96,
+            "op": "ldfld",
+            "operand": "TMPro.TextMeshProUGUI InvestigationReportWindow::Message"
+          },
+          {
+            "offset": 101,
+            "op": "ldstr",
+            "operand": "InvestigationReportDeath"
+          },
+          {
+            "offset": 106,
+            "op": "call",
+            "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+          },
+          {
+            "offset": 111,
+            "op": "callvirt",
+            "operand": "System.Void TMPro.TMP_Text::set_text(System.String)"
+          },
+          {
+            "offset": 116,
+            "op": "br",
+            "operand": "IL_008e: ldarg.0"
+          },
+          {
+            "offset": 121,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 122,
+            "op": "ldfld",
+            "operand": "TMPro.TextMeshProUGUI InvestigationReportWindow::Message"
+          },
+          {
+            "offset": 127,
+            "op": "ldstr",
+            "operand": "InvestigationReportDeaths"
+          },
+          {
+            "offset": 132,
+            "op": "call",
+            "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+          },
+          {
+            "offset": 137,
+            "op": "callvirt",
+            "operand": "System.Void TMPro.TMP_Text::set_text(System.String)"
+          },
+          {
+            "offset": 142,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 143,
+            "op": "ldfld",
+            "operand": "Investigation InvestigationReportWindow::investigation"
+          },
+          {
+            "offset": 148,
+            "op": "callvirt",
+            "operand": "System.Collections.Generic.List`1<Employee> Investigation::get_DeadDetectives()"
+          },
+          {
+            "offset": 153,
+            "op": "callvirt",
+            "operand": "System.Collections.Generic.List`1/Enumerator<!0> System.Collections.Generic.List`1<Employee>::GetEnumerator()"
+          },
+          {
+            "offset": 158,
+            "op": "stloc.1",
+            "operand": null
+          },
+          {
+            "offset": 159,
+            "op": "br",
+            "operand": "IL_00fb: ldloca.s V_1"
+          },
+          {
+            "offset": 164,
+            "op": "ldloca.s",
+            "operand": "V_1"
+          },
+          {
+            "offset": 166,
+            "op": "call",
+            "operand": "!0 System.Collections.Generic.List`1/Enumerator<Employee>::get_Current()"
+          },
+          {
+            "offset": 171,
+            "op": "stloc.0",
+            "operand": null
+          },
+          {
+            "offset": 172,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 173,
+            "op": "ldfld",
+            "operand": "EmployeeCard InvestigationReportWindow::CardTemplate"
+          },
+          {
+            "offset": 178,
+            "op": "callvirt",
+            "operand": "UnityEngine.GameObject UnityEngine.Component::get_gameObject()"
+          },
+          {
+            "offset": 183,
+            "op": "call",
+            "operand": "!!0 UnityEngine.Object::Instantiate<UnityEngine.GameObject>(!!0)"
+          },
+          {
+            "offset": 188,
+            "op": "callvirt",
+            "operand": "!!0 UnityEngine.GameObject::GetComponent<EmployeeCard>()"
+          },
+          {
+            "offset": 193,
+            "op": "stloc.2",
+            "operand": null
+          },
+          {
+            "offset": 194,
+            "op": "ldloc.2",
+            "operand": null
+          },
+          {
+            "offset": 195,
+            "op": "ldloc.0",
+            "operand": null
+          },
+          {
+            "offset": 196,
+            "op": "callvirt",
+            "operand": "System.Void EmployeeCard::Initialize(Employee)"
+          },
+          {
+            "offset": 201,
+            "op": "ldloc.2",
+            "operand": null
+          },
+          {
+            "offset": 202,
+            "op": "callvirt",
+            "operand": "UnityEngine.Transform UnityEngine.Component::get_transform()"
+          },
+          {
+            "offset": 207,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 208,
+            "op": "ldfld",
+            "operand": "UnityEngine.Transform InvestigationReportWindow::List"
+          },
+          {
+            "offset": 213,
+            "op": "callvirt",
+            "operand": "System.Void UnityEngine.Transform::SetParent(UnityEngine.Transform)"
+          },
+          {
+            "offset": 218,
+            "op": "ldloc.2",
+            "operand": null
+          },
+          {
+            "offset": 219,
+            "op": "callvirt",
+            "operand": "UnityEngine.Transform UnityEngine.Component::get_transform()"
+          },
+          {
+            "offset": 224,
+            "op": "call",
+            "operand": "UnityEngine.Vector3 UnityEngine.Vector3::get_one()"
+          },
+          {
+            "offset": 229,
+            "op": "callvirt",
+            "operand": "System.Void UnityEngine.Transform::set_localScale(UnityEngine.Vector3)"
+          },
+          {
+            "offset": 234,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 235,
+            "op": "ldfld",
+            "operand": "System.Collections.Generic.List`1<UnityEngine.GameObject> InvestigationReportWindow::items"
+          },
+          {
+            "offset": 240,
+            "op": "ldloc.2",
+            "operand": null
+          },
+          {
+            "offset": 241,
+            "op": "callvirt",
+            "operand": "UnityEngine.GameObject UnityEngine.Component::get_gameObject()"
+          },
+          {
+            "offset": 246,
+            "op": "callvirt",
+            "operand": "System.Void System.Collections.Generic.List`1<UnityEngine.GameObject>::Add(!0)"
+          },
+          {
+            "offset": 251,
+            "op": "ldloca.s",
+            "operand": "V_1"
+          },
+          {
+            "offset": 253,
+            "op": "call",
+            "operand": "System.Boolean System.Collections.Generic.List`1/Enumerator<Employee>::MoveNext()"
+          },
+          {
+            "offset": 258,
+            "op": "brtrue",
+            "operand": "IL_00a4: ldloca.s V_1"
+          },
+          {
+            "offset": 263,
+            "op": "leave",
+            "operand": "IL_0118: br IL_024a"
+          },
+          {
+            "offset": 268,
+            "op": "ldloc.1",
+            "operand": null
+          },
+          {
+            "offset": 269,
+            "op": "box",
+            "operand": "System.Collections.Generic.List`1/Enumerator<Employee>"
+          },
+          {
+            "offset": 274,
+            "op": "callvirt",
+            "operand": "System.Void System.IDisposable::Dispose()"
+          },
+          {
+            "offset": 279,
+            "op": "endfinally",
+            "operand": null
+          },
+          {
+            "offset": 280,
+            "op": "br",
+            "operand": "IL_024a: ret"
+          },
+          {
+            "offset": 285,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 286,
+            "op": "ldfld",
+            "operand": "UnityEngine.GameObject InvestigationReportWindow::FromFieldRoot"
+          },
+          {
+            "offset": 291,
+            "op": "ldc.i4.1",
+            "operand": null
+          },
+          {
+            "offset": 292,
+            "op": "callvirt",
+            "operand": "System.Void UnityEngine.GameObject::SetActive(System.Boolean)"
+          },
+          {
+            "offset": 297,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 298,
+            "op": "ldfld",
+            "operand": "TMPro.TextMeshProUGUI InvestigationReportWindow::From"
+          },
+          {
+            "offset": 303,
+            "op": "ldstr",
+            "operand": "InvestigationReportFromField"
+          },
+          {
+            "offset": 308,
+            "op": "call",
+            "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+          },
+          {
+            "offset": 313,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 314,
+            "op": "ldfld",
+            "operand": "Investigation InvestigationReportWindow::investigation"
+          },
+          {
+            "offset": 319,
+            "op": "callvirt",
+            "operand": "Employee Investigation::get_LeadDetective()"
+          },
+          {
+            "offset": 324,
+            "op": "callvirt",
+            "operand": "System.String Employee::get_Surname()"
+          },
+          {
+            "offset": 329,
+            "op": "call",
+            "operand": "System.String System.String::Format(System.String,System.Object)"
+          },
+          {
+            "offset": 334,
+            "op": "callvirt",
+            "operand": "System.Void TMPro.TMP_Text::set_text(System.String)"
+          },
+          {
+            "offset": 339,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 340,
+            "op": "ldfld",
+            "operand": "Investigation InvestigationReportWindow::investigation"
+          },
+          {
+            "offset": 345,
+            "op": "callvirt",
+            "operand": "System.Collections.Generic.List`1<System.Int32> Investigation::get_NewFramesThisDay()"
+          },
+          {
+            "offset": 350,
+            "op": "callvirt",
+            "operand": "System.Int32 System.Collections.Generic.List`1<System.Int32>::get_Count()"
+          },
+          {
+            "offset": 355,
+            "op": "brtrue",
+            "operand": "IL_0182: ldarg.0"
+          },
+          {
+            "offset": 360,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 361,
+            "op": "ldfld",
+            "operand": "TMPro.TextMeshProUGUI InvestigationReportWindow::Message"
+          },
+          {
+            "offset": 366,
+            "op": "ldstr",
+            "operand": "InvestigationReportNoNewFrames"
+          },
+          {
+            "offset": 371,
+            "op": "call",
+            "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+          },
+          {
+            "offset": 376,
+            "op": "callvirt",
+            "operand": "System.Void TMPro.TMP_Text::set_text(System.String)"
+          },
+          {
+            "offset": 381,
+            "op": "br",
+            "operand": "IL_024a: ret"
+          },
+          {
+            "offset": 386,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 387,
+            "op": "ldfld",
+            "operand": "TMPro.TextMeshProUGUI InvestigationReportWindow::Message"
+          },
+          {
+            "offset": 392,
+            "op": "ldstr",
+            "operand": "InvestigationReportNewFrames"
+          },
+          {
+            "offset": 397,
+            "op": "call",
+            "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+          },
+          {
+            "offset": 402,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 403,
+            "op": "ldfld",
+            "operand": "Investigation InvestigationReportWindow::investigation"
+          },
+          {
+            "offset": 408,
+            "op": "callvirt",
+            "operand": "System.Collections.Generic.List`1<System.Int32> Investigation::get_NewFramesThisDay()"
+          },
+          {
+            "offset": 413,
+            "op": "callvirt",
+            "operand": "System.Int32 System.Collections.Generic.List`1<System.Int32>::get_Count()"
+          },
+          {
+            "offset": 418,
+            "op": "box",
+            "operand": "System.Int32"
+          },
+          {
+            "offset": 423,
+            "op": "call",
+            "operand": "System.String System.String::Format(System.String,System.Object)"
+          },
+          {
+            "offset": 428,
+            "op": "callvirt",
+            "operand": "System.Void TMPro.TMP_Text::set_text(System.String)"
+          },
+          {
+            "offset": 433,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 434,
+            "op": "ldfld",
+            "operand": "Investigation InvestigationReportWindow::investigation"
+          },
+          {
+            "offset": 439,
+            "op": "callvirt",
+            "operand": "System.Collections.Generic.List`1<System.Int32> Investigation::get_NewFramesThisDay()"
+          },
+          {
+            "offset": 444,
+            "op": "callvirt",
+            "operand": "System.Collections.Generic.List`1/Enumerator<!0> System.Collections.Generic.List`1<System.Int32>::GetEnumerator()"
+          },
+          {
+            "offset": 449,
+            "op": "stloc.s",
+            "operand": "V_4"
+          },
+          {
+            "offset": 451,
+            "op": "br",
+            "operand": "IL_022c: ldloca.s V_4"
+          },
+          {
+            "offset": 456,
+            "op": "ldloca.s",
+            "operand": "V_4"
+          },
+          {
+            "offset": 458,
+            "op": "call",
+            "operand": "!0 System.Collections.Generic.List`1/Enumerator<System.Int32>::get_Current()"
+          },
+          {
+            "offset": 463,
+            "op": "stloc.3",
+            "operand": null
+          },
+          {
+            "offset": 464,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 465,
+            "op": "ldfld",
+            "operand": "InvestigationFrame InvestigationReportWindow::FrameTemplate"
+          },
+          {
+            "offset": 470,
+            "op": "callvirt",
+            "operand": "UnityEngine.GameObject UnityEngine.Component::get_gameObject()"
+          },
+          {
+            "offset": 475,
+            "op": "call",
+            "operand": "!!0 UnityEngine.Object::Instantiate<UnityEngine.GameObject>(!!0)"
+          },
+          {
+            "offset": 480,
+            "op": "callvirt",
+            "operand": "!!0 UnityEngine.GameObject::GetComponent<InvestigationFrame>()"
+          },
+          {
+            "offset": 485,
+            "op": "stloc.s",
+            "operand": "V_5"
+          },
+          {
+            "offset": 487,
+            "op": "ldloc.s",
+            "operand": "V_5"
+          },
+          {
+            "offset": 489,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 490,
+            "op": "ldfld",
+            "operand": "Investigation InvestigationReportWindow::investigation"
+          },
+          {
+            "offset": 495,
+            "op": "ldloc.3",
+            "operand": null
+          },
+          {
+            "offset": 496,
+            "op": "ldc.i4.0",
+            "operand": null
+          },
+          {
+            "offset": 497,
+            "op": "ldc.i4.0",
+            "operand": null
+          },
+          {
+            "offset": 498,
+            "op": "callvirt",
+            "operand": "System.Void InvestigationFrame::InitializeFrame(Investigation,System.Int32,System.Boolean,System.Boolean)"
+          },
+          {
+            "offset": 503,
+            "op": "ldloc.s",
+            "operand": "V_5"
+          },
+          {
+            "offset": 505,
+            "op": "callvirt",
+            "operand": "UnityEngine.Transform UnityEngine.Component::get_transform()"
+          },
+          {
+            "offset": 510,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 511,
+            "op": "ldfld",
+            "operand": "UnityEngine.Transform InvestigationReportWindow::List"
+          },
+          {
+            "offset": 516,
+            "op": "callvirt",
+            "operand": "System.Void UnityEngine.Transform::SetParent(UnityEngine.Transform)"
+          },
+          {
+            "offset": 521,
+            "op": "ldloc.s",
+            "operand": "V_5"
+          },
+          {
+            "offset": 523,
+            "op": "callvirt",
+            "operand": "UnityEngine.Transform UnityEngine.Component::get_transform()"
+          },
+          {
+            "offset": 528,
+            "op": "call",
+            "operand": "UnityEngine.Vector3 UnityEngine.Vector3::get_one()"
+          },
+          {
+            "offset": 533,
+            "op": "callvirt",
+            "operand": "System.Void UnityEngine.Transform::set_localScale(UnityEngine.Vector3)"
+          },
+          {
+            "offset": 538,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 539,
+            "op": "ldfld",
+            "operand": "System.Collections.Generic.List`1<UnityEngine.GameObject> InvestigationReportWindow::items"
+          },
+          {
+            "offset": 544,
+            "op": "ldloc.s",
+            "operand": "V_5"
+          },
+          {
+            "offset": 546,
+            "op": "callvirt",
+            "operand": "UnityEngine.GameObject UnityEngine.Component::get_gameObject()"
+          },
+          {
+            "offset": 551,
+            "op": "callvirt",
+            "operand": "System.Void System.Collections.Generic.List`1<UnityEngine.GameObject>::Add(!0)"
+          },
+          {
+            "offset": 556,
+            "op": "ldloca.s",
+            "operand": "V_4"
+          },
+          {
+            "offset": 558,
+            "op": "call",
+            "operand": "System.Boolean System.Collections.Generic.List`1/Enumerator<System.Int32>::MoveNext()"
+          },
+          {
+            "offset": 563,
+            "op": "brtrue",
+            "operand": "IL_01c8: ldloca.s V_4"
+          },
+          {
+            "offset": 568,
+            "op": "leave",
+            "operand": "IL_024a: ret"
+          },
+          {
+            "offset": 573,
+            "op": "ldloc.s",
+            "operand": "V_4"
+          },
+          {
+            "offset": 575,
+            "op": "box",
+            "operand": "System.Collections.Generic.List`1/Enumerator<System.Int32>"
+          },
+          {
+            "offset": 580,
+            "op": "callvirt",
+            "operand": "System.Void System.IDisposable::Dispose()"
+          },
+          {
+            "offset": 585,
+            "op": "endfinally",
+            "operand": null
+          },
+          {
+            "offset": 586,
+            "op": "ret",
+            "operand": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "target": "body:GenericMessageWindow::Show",
+    "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+    "matches": [
+      {
+        "type": "GenericMessageWindow",
+        "method": "System.Int32 GenericMessageWindow::Show(System.String,System.String,System.String,System.Collections.Generic.IEnumerable`1<System.String>,System.String,System.String,System.Boolean,System.Action,System.String)",
+        "hits": [],
+        "instructions": [
+          {
+            "offset": 0,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 1,
+            "op": "ldarg.1",
+            "operand": null
+          },
+          {
+            "offset": 2,
+            "op": "ldarg.2",
+            "operand": null
+          },
+          {
+            "offset": 3,
+            "op": "ldarg.3",
+            "operand": null
+          },
+          {
+            "offset": 4,
+            "op": "ldarg.s",
+            "operand": "ids"
+          },
+          {
+            "offset": 6,
+            "op": "call",
+            "operand": "System.String GenericMessageWindow::GetSerializedIds(System.Collections.Generic.IEnumerable`1<System.String>)"
+          },
+          {
+            "offset": 11,
+            "op": "call",
+            "operand": "System.String System.String::Concat(System.String,System.String)"
+          },
+          {
+            "offset": 16,
+            "op": "ldarg.s",
+            "operand": "imagePath"
+          },
+          {
+            "offset": 18,
+            "op": "ldarg.s",
+            "operand": "audioPath"
+          },
+          {
+            "offset": 20,
+            "op": "ldarg.s",
+            "operand": "saveTobacklog"
+          },
+          {
+            "offset": 22,
+            "op": "ldarg.s",
+            "operand": "callback"
+          },
+          {
+            "offset": 24,
+            "op": "ldarg.s",
+            "operand": "closeText"
+          },
+          {
+            "offset": 26,
+            "op": "call",
+            "operand": "System.Int32 GenericMessageWindow::Show(System.String,System.String,System.String,System.String,System.String,System.Boolean,System.Action,System.String)"
+          },
+          {
+            "offset": 31,
+            "op": "ret",
+            "operand": null
+          }
+        ]
+      },
+      {
+        "type": "GenericMessageWindow",
+        "method": "System.Int32 GenericMessageWindow::Show(System.String,System.String,System.String,System.String,System.String,System.Boolean,System.Action,System.String)",
+        "hits": [],
+        "instructions": [
+          {
+            "offset": 0,
+            "op": "newobj",
+            "operand": "System.Void GenericMessageWindow/<Show>c__AnonStorey110::.ctor()"
+          },
+          {
+            "offset": 5,
+            "op": "stloc.0",
+            "operand": null
+          },
+          {
+            "offset": 6,
+            "op": "ldloc.0",
+            "operand": null
+          },
+          {
+            "offset": 7,
+            "op": "ldarg.1",
+            "operand": null
+          },
+          {
+            "offset": 8,
+            "op": "stfld",
+            "operand": "System.String GenericMessageWindow/<Show>c__AnonStorey110::title"
+          },
+          {
+            "offset": 13,
+            "op": "ldloc.0",
+            "operand": null
+          },
+          {
+            "offset": 14,
+            "op": "ldarg.2",
+            "operand": null
+          },
+          {
+            "offset": 15,
+            "op": "stfld",
+            "operand": "System.String GenericMessageWindow/<Show>c__AnonStorey110::from"
+          },
+          {
+            "offset": 20,
+            "op": "ldloc.0",
+            "operand": null
+          },
+          {
+            "offset": 21,
+            "op": "ldarg.3",
+            "operand": null
+          },
+          {
+            "offset": 22,
+            "op": "stfld",
+            "operand": "System.String GenericMessageWindow/<Show>c__AnonStorey110::message"
+          },
+          {
+            "offset": 27,
+            "op": "ldloc.0",
+            "operand": null
+          },
+          {
+            "offset": 28,
+            "op": "ldarg.s",
+            "operand": "imagePath"
+          },
+          {
+            "offset": 30,
+            "op": "stfld",
+            "operand": "System.String GenericMessageWindow/<Show>c__AnonStorey110::imagePath"
+          },
+          {
+            "offset": 35,
+            "op": "ldloc.0",
+            "operand": null
+          },
+          {
+            "offset": 36,
+            "op": "ldarg.s",
+            "operand": "audioPath"
+          },
+          {
+            "offset": 38,
+            "op": "stfld",
+            "operand": "System.String GenericMessageWindow/<Show>c__AnonStorey110::audioPath"
+          },
+          {
+            "offset": 43,
+            "op": "ldloc.0",
+            "operand": null
+          },
+          {
+            "offset": 44,
+            "op": "ldarg.s",
+            "operand": "saveTobacklog"
+          },
+          {
+            "offset": 46,
+            "op": "stfld",
+            "operand": "System.Boolean GenericMessageWindow/<Show>c__AnonStorey110::saveTobacklog"
+          },
+          {
+            "offset": 51,
+            "op": "ldloc.0",
+            "operand": null
+          },
+          {
+            "offset": 52,
+            "op": "ldarg.s",
+            "operand": "callback"
+          },
+          {
+            "offset": 54,
+            "op": "stfld",
+            "operand": "System.Action GenericMessageWindow/<Show>c__AnonStorey110::callback"
+          },
+          {
+            "offset": 59,
+            "op": "ldloc.0",
+            "operand": null
+          },
+          {
+            "offset": 60,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 61,
+            "op": "stfld",
+            "operand": "GenericMessageWindow GenericMessageWindow/<Show>c__AnonStorey110::<>f__this"
+          },
+          {
+            "offset": 66,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 67,
+            "op": "ldfld",
+            "operand": "System.Action GenericMessageWindow::callback"
+          },
+          {
+            "offset": 72,
+            "op": "brfalse",
+            "operand": "IL_0081: ldarg.0"
+          },
+          {
+            "offset": 77,
+            "op": "newobj",
+            "operand": "System.Void GenericMessageWindow/<Show>c__AnonStorey10F::.ctor()"
+          },
+          {
+            "offset": 82,
+            "op": "stloc.1",
+            "operand": null
+          },
+          {
+            "offset": 83,
+            "op": "ldloc.1",
+            "operand": null
+          },
+          {
+            "offset": 84,
+            "op": "ldloc.0",
+            "operand": null
+          },
+          {
+            "offset": 85,
+            "op": "stfld",
+            "operand": "GenericMessageWindow/<Show>c__AnonStorey110 GenericMessageWindow/<Show>c__AnonStorey10F::<>f__ref$272"
+          },
+          {
+            "offset": 90,
+            "op": "ldloc.1",
+            "operand": null
+          },
+          {
+            "offset": 91,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 92,
+            "op": "stfld",
+            "operand": "GenericMessageWindow GenericMessageWindow/<Show>c__AnonStorey10F::<>f__this"
+          },
+          {
+            "offset": 97,
+            "op": "ldloc.1",
+            "operand": null
+          },
+          {
+            "offset": 98,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 99,
+            "op": "ldfld",
+            "operand": "System.Action GenericMessageWindow::callback"
+          },
+          {
+            "offset": 104,
+            "op": "stfld",
+            "operand": "System.Action GenericMessageWindow/<Show>c__AnonStorey10F::call"
+          },
+          {
+            "offset": 109,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 110,
+            "op": "ldloc.1",
+            "operand": null
+          },
+          {
+            "offset": 111,
+            "op": "ldftn",
+            "operand": "System.Void GenericMessageWindow/<Show>c__AnonStorey10F::<>m__1C4()"
+          },
+          {
+            "offset": 117,
+            "op": "newobj",
+            "operand": "System.Void System.Action::.ctor(System.Object,System.IntPtr)"
+          },
+          {
+            "offset": 122,
+            "op": "stfld",
+            "operand": "System.Action GenericMessageWindow::callback"
+          },
+          {
+            "offset": 127,
+            "op": "ldc.i4.0",
+            "operand": null
+          },
+          {
+            "offset": 128,
+            "op": "ret",
+            "operand": null
+          },
+          {
+            "offset": 129,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 130,
+            "op": "ldloc.0",
+            "operand": null
+          },
+          {
+            "offset": 131,
+            "op": "ldfld",
+            "operand": "System.Action GenericMessageWindow/<Show>c__AnonStorey110::callback"
+          },
+          {
+            "offset": 136,
+            "op": "stfld",
+            "operand": "System.Action GenericMessageWindow::callback"
+          },
+          {
+            "offset": 141,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 142,
+            "op": "ldloc.0",
+            "operand": null
+          },
+          {
+            "offset": 143,
+            "op": "ldfld",
+            "operand": "System.String GenericMessageWindow/<Show>c__AnonStorey110::title"
+          },
+          {
+            "offset": 148,
+            "op": "stfld",
+            "operand": "System.String GenericMessageWindow::title"
+          },
+          {
+            "offset": 153,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 154,
+            "op": "ldloc.0",
+            "operand": null
+          },
+          {
+            "offset": 155,
+            "op": "ldfld",
+            "operand": "System.String GenericMessageWindow/<Show>c__AnonStorey110::from"
+          },
+          {
+            "offset": 160,
+            "op": "stfld",
+            "operand": "System.String GenericMessageWindow::from"
+          },
+          {
+            "offset": 165,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 166,
+            "op": "ldloc.0",
+            "operand": null
+          },
+          {
+            "offset": 167,
+            "op": "ldfld",
+            "operand": "System.String GenericMessageWindow/<Show>c__AnonStorey110::imagePath"
+          },
+          {
+            "offset": 172,
+            "op": "stfld",
+            "operand": "System.String GenericMessageWindow::imagePath"
+          },
+          {
+            "offset": 177,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 178,
+            "op": "ldloc.0",
+            "operand": null
+          },
+          {
+            "offset": 179,
+            "op": "ldfld",
+            "operand": "System.String GenericMessageWindow/<Show>c__AnonStorey110::audioPath"
+          },
+          {
+            "offset": 184,
+            "op": "stfld",
+            "operand": "System.String GenericMessageWindow::audioPath"
+          },
+          {
+            "offset": 189,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 190,
+            "op": "ldloc.0",
+            "operand": null
+          },
+          {
+            "offset": 191,
+            "op": "ldfld",
+            "operand": "System.String GenericMessageWindow/<Show>c__AnonStorey110::message"
+          },
+          {
+            "offset": 196,
+            "op": "call",
+            "operand": "System.Void GenericMessageWindow::ProcessMessage(System.String)"
+          },
+          {
+            "offset": 201,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 202,
+            "op": "callvirt",
+            "operand": "System.Void BaseWindow::Open()"
+          },
+          {
+            "offset": 207,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 208,
+            "op": "ldfld",
+            "operand": "TMPro.TextMeshProUGUI GenericMessageWindow::Title"
+          },
+          {
+            "offset": 213,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 214,
+            "op": "ldfld",
+            "operand": "System.String GenericMessageWindow::title"
+          },
+          {
+            "offset": 219,
+            "op": "callvirt",
+            "operand": "System.Void TMPro.TMP_Text::set_text(System.String)"
+          },
+          {
+            "offset": 224,
+            "op": "ldloc.0",
+            "operand": null
+          },
+          {
+            "offset": 225,
+            "op": "ldfld",
+            "operand": "System.String GenericMessageWindow/<Show>c__AnonStorey110::from"
+          },
+          {
+            "offset": 230,
+            "op": "call",
+            "operand": "System.Boolean System.String::IsNullOrEmpty(System.String)"
+          },
+          {
+            "offset": 235,
+            "op": "brtrue",
+            "operand": "IL_0112: ldarg.0"
+          },
+          {
+            "offset": 240,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 241,
+            "op": "ldfld",
+            "operand": "UnityEngine.GameObject GenericMessageWindow::FromOverlayObject"
+          },
+          {
+            "offset": 246,
+            "op": "ldc.i4.1",
+            "operand": null
+          },
+          {
+            "offset": 247,
+            "op": "callvirt",
+            "operand": "System.Void UnityEngine.GameObject::SetActive(System.Boolean)"
+          },
+          {
+            "offset": 252,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 253,
+            "op": "ldfld",
+            "operand": "TMPro.TextMeshProUGUI GenericMessageWindow::From"
+          },
+          {
+            "offset": 258,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 259,
+            "op": "ldfld",
+            "operand": "System.String GenericMessageWindow::from"
+          },
+          {
+            "offset": 264,
+            "op": "callvirt",
+            "operand": "System.Void TMPro.TMP_Text::set_text(System.String)"
+          },
+          {
+            "offset": 269,
+            "op": "br",
+            "operand": "IL_011e: ldarg.0"
+          },
+          {
+            "offset": 274,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 275,
+            "op": "ldfld",
+            "operand": "UnityEngine.GameObject GenericMessageWindow::FromOverlayObject"
+          },
+          {
+            "offset": 280,
+            "op": "ldc.i4.0",
+            "operand": null
+          },
+          {
+            "offset": 281,
+            "op": "callvirt",
+            "operand": "System.Void UnityEngine.GameObject::SetActive(System.Boolean)"
+          },
+          {
+            "offset": 286,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 287,
+            "op": "ldfld",
+            "operand": "TMPro.TextMeshProUGUI GenericMessageWindow::Message"
+          },
+          {
+            "offset": 292,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 293,
+            "op": "ldfld",
+            "operand": "System.String GenericMessageWindow::message"
+          },
+          {
+            "offset": 298,
+            "op": "callvirt",
+            "operand": "System.Void TMPro.TMP_Text::set_text(System.String)"
+          },
+          {
+            "offset": 303,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 304,
+            "op": "ldfld",
+            "operand": "TMPro.TextMeshProUGUI GenericMessageWindow::CloseButtonText"
+          },
+          {
+            "offset": 309,
+            "op": "ldarg.s",
+            "operand": "closeText"
+          },
+          {
+            "offset": 311,
+            "op": "call",
+            "operand": "System.Boolean System.String::IsNullOrEmpty(System.String)"
+          },
+          {
+            "offset": 316,
+            "op": "brfalse",
+            "operand": "IL_0150: ldarg.s closeText"
+          },
+          {
+            "offset": 321,
+            "op": "ldstr",
+            "operand": "Close"
+          },
+          {
+            "offset": 326,
+            "op": "call",
+            "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+          },
+          {
+            "offset": 331,
+            "op": "br",
+            "operand": "IL_0152: callvirt System.Void TMPro.TMP_Text::set_text(System.String)"
+          },
+          {
+            "offset": 336,
+            "op": "ldarg.s",
+            "operand": "closeText"
+          },
+          {
+            "offset": 338,
+            "op": "callvirt",
+            "operand": "System.Void TMPro.TMP_Text::set_text(System.String)"
+          },
+          {
+            "offset": 343,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 344,
+            "op": "ldloc.0",
+            "operand": null
+          },
+          {
+            "offset": 345,
+            "op": "ldfld",
+            "operand": "System.String GenericMessageWindow/<Show>c__AnonStorey110::message"
+          },
+          {
+            "offset": 350,
+            "op": "stfld",
+            "operand": "System.String GenericMessageWindow::message"
+          },
+          {
+            "offset": 355,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 356,
+            "op": "ldloc.0",
+            "operand": null
+          },
+          {
+            "offset": 357,
+            "op": "ldfld",
+            "operand": "System.String GenericMessageWindow/<Show>c__AnonStorey110::imagePath"
+          },
+          {
+            "offset": 362,
+            "op": "call",
+            "operand": "System.Void GenericMessageWindow::SetImage(System.String)"
+          },
+          {
+            "offset": 367,
+            "op": "ldloc.0",
+            "operand": null
+          },
+          {
+            "offset": 368,
+            "op": "ldfld",
+            "operand": "System.String GenericMessageWindow/<Show>c__AnonStorey110::audioPath"
+          },
+          {
+            "offset": 373,
+            "op": "call",
+            "operand": "System.Boolean System.String::IsNullOrEmpty(System.String)"
+          },
+          {
+            "offset": 378,
+            "op": "brtrue",
+            "operand": "IL_0195: ldarg.0"
+          },
+          {
+            "offset": 383,
+            "op": "ldloc.0",
+            "operand": null
+          },
+          {
+            "offset": 384,
+            "op": "ldfld",
+            "operand": "System.String GenericMessageWindow/<Show>c__AnonStorey110::audioPath"
+          },
+          {
+            "offset": 389,
+            "op": "call",
+            "operand": "!!0 UnityEngine.Resources::Load<UnityEngine.AudioClip>(System.String)"
+          },
+          {
+            "offset": 394,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 395,
+            "op": "ldfld",
+            "operand": "UnityEngine.AudioSource GenericMessageWindow::EffectAudioSource"
+          },
+          {
+            "offset": 400,
+            "op": "call",
+            "operand": "System.Void SoundUtility::Play(UnityEngine.AudioClip,UnityEngine.AudioSource)"
+          },
+          {
+            "offset": 405,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 406,
+            "op": "call",
+            "operand": "System.Void GenericMessageWindow::AddCards()"
+          },
+          {
+            "offset": 411,
+            "op": "ldloc.0",
+            "operand": null
+          },
+          {
+            "offset": 412,
+            "op": "ldfld",
+            "operand": "System.Boolean GenericMessageWindow/<Show>c__AnonStorey110::saveTobacklog"
+          },
+          {
+            "offset": 417,
+            "op": "brfalse",
+            "operand": "IL_01ad: ldc.i4.0"
+          },
+          {
+            "offset": 422,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 423,
+            "op": "call",
+            "operand": "System.Int32 GenericMessageWindow::SaveTobacklogIfNeeded()"
+          },
+          {
+            "offset": 428,
+            "op": "ret",
+            "operand": null
+          },
+          {
+            "offset": 429,
+            "op": "ldc.i4.0",
+            "operand": null
+          },
+          {
+            "offset": 430,
+            "op": "ret",
+            "operand": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "target": "body:GangMemberArrestRewardWindow::Initialize",
+    "assembly": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+    "matches": [
+      {
+        "type": "GangMemberArrestRewardWindow",
+        "method": "System.Void GangMemberArrestRewardWindow::Initialize()",
+        "hits": [],
+        "instructions": [
+          {
+            "offset": 0,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 1,
+            "op": "ldfld",
+            "operand": "UnityEngine.UI.Image GangMemberArrestRewardWindow::GangLogo"
+          },
+          {
+            "offset": 6,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 7,
+            "op": "ldfld",
+            "operand": "GangMember GangMemberArrestRewardWindow::member"
+          },
+          {
+            "offset": 12,
+            "op": "callvirt",
+            "operand": "Gang GangMember::get_Gang()"
+          },
+          {
+            "offset": 17,
+            "op": "callvirt",
+            "operand": "UnityEngine.Sprite Gang::get_Logo()"
+          },
+          {
+            "offset": 22,
+            "op": "callvirt",
+            "operand": "System.Void UnityEngine.UI.Image::set_sprite(UnityEngine.Sprite)"
+          },
+          {
+            "offset": 27,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 28,
+            "op": "ldfld",
+            "operand": "UnityEngine.UI.Image GangMemberArrestRewardWindow::MemberPortrait"
+          },
+          {
+            "offset": 33,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 34,
+            "op": "ldfld",
+            "operand": "GangMember GangMemberArrestRewardWindow::member"
+          },
+          {
+            "offset": 39,
+            "op": "callvirt",
+            "operand": "UnityEngine.Sprite GangMember::get_Portrait()"
+          },
+          {
+            "offset": 44,
+            "op": "callvirt",
+            "operand": "System.Void UnityEngine.UI.Image::set_sprite(UnityEngine.Sprite)"
+          },
+          {
+            "offset": 49,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 50,
+            "op": "ldfld",
+            "operand": "TMPro.TextMeshProUGUI GangMemberArrestRewardWindow::Message"
+          },
+          {
+            "offset": 55,
+            "op": "ldstr",
+            "operand": "GangMemberArrestRewardMessage"
+          },
+          {
+            "offset": 60,
+            "op": "call",
+            "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+          },
+          {
+            "offset": 65,
+            "op": "ldstr",
+            "operand": "<b>"
+          },
+          {
+            "offset": 70,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 71,
+            "op": "ldfld",
+            "operand": "GangMember GangMemberArrestRewardWindow::member"
+          },
+          {
+            "offset": 76,
+            "op": "callvirt",
+            "operand": "System.String GangMember::get_Name()"
+          },
+          {
+            "offset": 81,
+            "op": "ldstr",
+            "operand": "</b>"
+          },
+          {
+            "offset": 86,
+            "op": "call",
+            "operand": "System.String System.String::Concat(System.String,System.String,System.String)"
+          },
+          {
+            "offset": 91,
+            "op": "call",
+            "operand": "System.String System.String::Format(System.String,System.Object)"
+          },
+          {
+            "offset": 96,
+            "op": "callvirt",
+            "operand": "System.Void TMPro.TMP_Text::set_text(System.String)"
+          },
+          {
+            "offset": 101,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 102,
+            "op": "ldfld",
+            "operand": "TMPro.TextMeshProUGUI GangMemberArrestRewardWindow::Sender"
+          },
+          {
+            "offset": 107,
+            "op": "ldstr",
+            "operand": "SalarySender"
+          },
+          {
+            "offset": 112,
+            "op": "call",
+            "operand": "System.String TextDatabase::GetLocalizedText(System.String)"
+          },
+          {
+            "offset": 117,
+            "op": "callvirt",
+            "operand": "System.Void TMPro.TMP_Text::set_text(System.String)"
+          },
+          {
+            "offset": 122,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 123,
+            "op": "ldfld",
+            "operand": "TMPro.TextMeshProUGUI GangMemberArrestRewardWindow::Money"
+          },
+          {
+            "offset": 128,
+            "op": "ldarg.0",
+            "operand": null
+          },
+          {
+            "offset": 129,
+            "op": "ldfld",
+            "operand": "GangMember GangMemberArrestRewardWindow::member"
+          },
+          {
+            "offset": 134,
+            "op": "callvirt",
+            "operand": "System.Int32 GangMember::get_ArrestReward()"
+          },
+          {
+            "offset": 139,
+            "op": "call",
+            "operand": "System.String TextFormatter::Money(System.Int32)"
+          },
+          {
+            "offset": 144,
+            "op": "callvirt",
+            "operand": "System.Void TMPro.TMP_Text::set_text(System.String)"
+          },
+          {
+            "offset": 149,
+            "op": "ret",
+            "operand": null
+          }
+        ]
+      }
+    ]
+  }
+]

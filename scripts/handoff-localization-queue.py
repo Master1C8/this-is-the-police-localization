@@ -21,12 +21,12 @@ def stop_exact(pid,command):
   time.sleep(.1)
  raise ValueError('Exact observer/coordinator did not exit; no duplicate launched')
 def main():
- revision=RUN/'revisions/context-reuse-v17';assert (revision/'revision.json').is_file()
+ revision=RUN/'revisions/context-reuse-v18';assert (revision/'revision.json').is_file()
  e=read(RUN/'execution.json');assert e['status']=='running'
  old=e['pid'];live=processes();old_command=live[old][1] if old in live else 'absent in verified current process inventory'
- if old in live:assert str(RUN/'revisions/context-reuse-v15/localization-cli.py')+' resume' in old_command
+ if old in live:assert str(RUN/'revisions/context-reuse-v17/localization-cli.py')+' resume' in old_command
  m=read(RUN/'monitor.json');mpid=m['pid'];mcommand=live.get(mpid,(None,''))[1]
- if mcommand:assert str(RUN/'monitor-tooling-v10/monitor.py') in mcommand
+ if mcommand:assert str(RUN/'monitor-tooling-v11/monitor.py') in mcommand
  # Prevent new dispatch before transferring ownership; current requests remain untouched.
  write(RUN/'control.json',{'dispatchEnabled':False,'reason':'Owner-authorized efficiency repair handoff','updatedAt':datetime.datetime.now(datetime.timezone.utc).isoformat()})
  if mcommand:stop_exact(mpid,mcommand)
@@ -45,15 +45,15 @@ def main():
     # interval as failed/unknown-exit; never retry it or credit an absent result.
     command=' '.join(launch['command'])
    workers[locale]={'pid':pid,'command':command,'attempt':str(attempt),'sessionId':t.get('sessionId')}
- stamp='before-v17'
+ stamp='before-v18'
  for name in ['execution.json','coordinator-handoff.json','monitor.json','monitor-hold.json']:
   p=RUN/name
   if p.exists() and not p.with_name(p.stem+'.'+stamp+p.suffix).exists():shutil.copy2(p,p.with_name(p.stem+'.'+stamp+p.suffix))
- write(RUN/'coordinator-handoff.json',{'recordedAt':datetime.datetime.now(datetime.timezone.utc).isoformat(),'oldCoordinatorPid':old,'oldCoordinatorCommand':old_command,'workers':workers,'scope':'Preserve every verified current native request. Resume existing exact locale sessions with v17 compact views, image budget and committed usage boundaries. Fresh locale dispatch stays disabled during efficiency verification.'})
+ write(RUN/'coordinator-handoff.json',{'recordedAt':datetime.datetime.now(datetime.timezone.utc).isoformat(),'oldCoordinatorPid':old,'oldCoordinatorCommand':old_command,'workers':workers,'scope':'Preserve every verified current native request. Resume existing exact locale sessions with v18 shared From source binding plus unchanged compact views, image budget and committed usage boundaries. Fresh locale dispatch stays disabled until the original From blocker is verified closed.'})
  repaired=[]
  e['status']='handoff-ready';write(RUN/'execution.json',e)
- write(RUN/'control.json',{'dispatchEnabled':True,'allowNewLocales':False,'reason':'Owner-authorized six-process continuation of already-started locales after compact packet/image-budget and boundary-telemetry repair; new locales barred until verified.','updatedAt':datetime.datetime.now(datetime.timezone.utc).isoformat()})
- logfile=(RUN/'coordinator-v17.log').open('ab')
+ write(RUN/'control.json',{'dispatchEnabled':True,'allowNewLocales':False,'reason':'Owner-authorized six-process continuation of already-started locales after exact original From context repair; new locales barred until the Turkish draft is verified complete.','updatedAt':datetime.datetime.now(datetime.timezone.utc).isoformat()})
+ logfile=(RUN/'coordinator-v18.log').open('ab')
  child=subprocess.Popen(['/usr/bin/python3',str(revision/'localization-cli.py'),'resume'],stdin=subprocess.DEVNULL,stdout=logfile,stderr=subprocess.STDOUT,start_new_session=True,cwd=ROOT)
  print(json.dumps({'coordinatorPid':child.pid,'preservedRequests':list(workers),'repairedLocales':repaired}))
 if __name__=='__main__':main()

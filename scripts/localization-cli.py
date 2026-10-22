@@ -136,8 +136,8 @@ def status():
         print(f"{locale:7} {progress.get('translationPercent', 0):6.2f}%  {done:5}/{count or '?'}  {task.get('status', progress['phase'])}")
     print(f'Translation: {total}/{denominator or "?"} ({100*total/denominator if denominator else 0:.2f}%). Editorial/runtime acceptance: pending.')
 
-REVISION = RUN / 'revisions/context-reuse-v17'
-VERSION = 'context-reuse-v17'
+REVISION = RUN / 'revisions/context-reuse-v18'
+VERSION = 'context-reuse-v18'
 
 def prepare_resume():
     """Prepare a replacement execution version without dispatching any inference."""
