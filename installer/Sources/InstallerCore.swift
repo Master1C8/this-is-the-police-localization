@@ -9,6 +9,9 @@ struct PayloadEntry: Codable, Sendable {
     let sourceSha256: String?
     let outputSha256: String
     let patchSha256: String?
+    let basePatch: String?
+    let basePatchSha256: String?
+    let baseOutputSha256: String?
 }
 
 struct PayloadManifest: Codable, Sendable {
@@ -26,13 +29,13 @@ struct PayloadManifest: Codable, Sendable {
     let licenseFiles: [String: String]
     let sourceAppIdentity: Identity
 
-    static func load(_ root: URL) throws -> Self {
-        let value = try JSONDecoder().decode(Self.self, from: Data(contentsOf: root.appendingPathComponent("manifest.json")))
+    static func load(_ root: URL, manifest: String = "manifest.json", locale: String = "ru", runtime: String = "RussianVNRevival") throws -> Self {
+        let value = try JSONDecoder().decode(Self.self, from: Data(contentsOf: InstallerCore.safeFile(root, manifest)))
         let paths = ["resources.assets", "level5", "level12", "level13", "level18", "level20",
                      "Managed/UnityEngine.dll", "Managed/Assembly-CSharp.dll", "Managed/VnrFontRuntime.dll"]
             .map { "Contents/Resources/Data/" + $0 }
-        guard value.schemaVersion == 1, value.game == "This Is the Police", value.siteLocale == "ru",
-              value.runtimeLocale == "RussianVNRevival", value.entries.count == paths.count,
+        guard [1, 2].contains(value.schemaVersion), value.game == "This Is the Police", value.siteLocale == locale,
+              value.runtimeLocale == runtime, value.entries.count == paths.count,
               Set(value.entries.map(\.path)) == Set(paths) else { throw InstallError.invalidPayload }
         for entry in value.entries {
             guard entry.operation == (entry.sourceSha256 == nil ? "new-file" : "bspatch"),
@@ -40,8 +43,14 @@ struct PayloadManifest: Codable, Sendable {
                   !entry.payload.hasPrefix("/"), entry.outputSha256.count == 64 else { throw InstallError.invalidPayload }
             let file = try InstallerCore.safeFile(root, entry.payload)
             guard try InstallerCore.hash(file) == (entry.patchSha256 ?? entry.outputSha256) else { throw InstallError.invalidPayload }
+            if let base = entry.basePatch {
+                guard entry.operation == "bspatch", entry.baseOutputSha256?.count == 64,
+                      try InstallerCore.hash(InstallerCore.safeFile(root, base)) == entry.basePatchSha256 else { throw InstallError.invalidPayload }
+            } else if entry.basePatchSha256 != nil || entry.baseOutputSha256 != nil { throw InstallError.invalidPayload }
         }
-        guard Set(value.licenseFiles.keys) == Set(["PressStart2P-OFL.txt", "PressStart2P-FONTLOG.txt", "PressStart2P-provenance.json", "manifest.json"]) else { throw InstallError.invalidPayload }
+        if value.schemaVersion == 1 {
+            guard Set(value.licenseFiles.keys) == Set(["PressStart2P-OFL.txt", "PressStart2P-FONTLOG.txt", "PressStart2P-provenance.json", "manifest.json"]) else { throw InstallError.invalidPayload }
+        } else if value.licenseFiles.isEmpty { throw InstallError.invalidPayload }
         for (name, digest) in value.licenseFiles {
             guard try InstallerCore.hash(InstallerCore.safeFile(root, "LICENSES/"+name)) == digest else { throw InstallError.invalidPayload }
         }
@@ -98,10 +107,23 @@ struct InstallerCore {
     }
 
     static func hash(_ file: URL) throws -> String {
-        let handle = try FileHandle(forReadingFrom: file)
-        defer { try? handle.close() }
+        // Foundation FileHandle reads accumulate autoreleased NSData on a long
+        // background installation. Multi-GB game inventories must stay bounded.
+        let descriptor = open(file.path, O_RDONLY | O_NOFOLLOW)
+        guard descriptor >= 0 else { throw POSIXError(POSIXErrorCode(rawValue: errno) ?? .EIO) }
+        defer { close(descriptor) }
+        let buffer = UnsafeMutableRawPointer.allocate(byteCount: 1_048_576, alignment: 16)
+        defer { buffer.deallocate() }
         var digest = SHA256()
-        while let part = try handle.read(upToCount: 1_048_576), !part.isEmpty { digest.update(data: part) }
+        while true {
+            let count = Darwin.read(descriptor, buffer, 1_048_576)
+            if count < 0 {
+                if errno == EINTR { continue }
+                throw POSIXError(POSIXErrorCode(rawValue: errno) ?? .EIO)
+            }
+            if count == 0 { break }
+            digest.update(bufferPointer: UnsafeRawBufferPointer(start: buffer, count: count))
+        }
         return digest.finalize().map { String(format: "%02x", $0) }.joined()
     }
 
@@ -149,6 +171,9 @@ struct InstallerCore {
         let uniqueID: String
         let candidateSha256: String
         let files: [String: String]
+        var librarySha256: String? = nil
+        var siteLocale: String? = nil
+        var runtimeLocale: String? = nil
     }
     private struct Journal: Codable {
         let token: String
@@ -210,7 +235,8 @@ struct InstallerCore {
         try fm.removeItem(at: journalURL)
     }
 
-    func install(source: URL, payload: URL, package: PayloadManifest) throws -> URL {
+    func install(source: URL, payload: URL, package: PayloadManifest, library: LanguageCatalog? = nil) throws -> URL {
+        if let library { try library.validate(at: payload) }
         try assertNotRunning()
         let parent = destination.deletingLastPathComponent()
         guard parent.resolvingSymlinksInPath() == parent else { throw InstallError.unsafePath }
@@ -228,7 +254,8 @@ struct InstallerCore {
         try validateSource(source, package: package)
         if fm.fileExists(atPath: destination.path) {
             guard let owned = try? ownership(destination) else { throw InstallError.foreignDestination }
-            if owned.candidateSha256 == package.candidateSha256 { return destination }
+            if owned.candidateSha256 == package.candidateSha256 && owned.librarySha256 == library?.fingerprint
+                && (library == nil || owned.siteLocale == package.siteLocale) { return destination }
         }
         let token = UUID().uuidString
         let stage = parent.appendingPathComponent(".vn-revival-staging-"+token)
@@ -247,9 +274,21 @@ struct InstallerCore {
                 guard try Self.hash(input) == (entry.patchSha256 ?? entry.outputSha256) else { throw InstallError.invalidPayload }
                 let generated = stage.appendingPathComponent("patched-"+String(index))
                 if entry.operation == "bspatch" {
+                    var patchSource = target
+                    if let base = entry.basePatch {
+                        let baseFile = try Self.safeFile(payload, base)
+                        guard try Self.hash(baseFile) == entry.basePatchSha256 else { throw InstallError.invalidPayload }
+                        let intermediate = stage.appendingPathComponent("base-"+String(index))
+                        let prepare = Process()
+                        prepare.executableURL = URL(fileURLWithPath:"/usr/bin/bspatch")
+                        prepare.arguments = [target.path, intermediate.path, baseFile.path]
+                        try prepare.run(); prepare.waitUntilExit()
+                        guard prepare.terminationStatus == 0, try Self.hash(intermediate) == entry.baseOutputSha256 else { throw InstallError.invalidPayload }
+                        patchSource = intermediate
+                    }
                     let process = Process()
                     process.executableURL = URL(fileURLWithPath:"/usr/bin/bspatch")
-                    process.arguments = [target.path, generated.path, input.path]
+                    process.arguments = [patchSource.path, generated.path, input.path]
                     try process.run(); process.waitUntilExit()
                     guard process.terminationStatus == 0 else { throw InstallError.invalidPayload }
                 } else { try fm.copyItem(at:input, to:generated) }
@@ -263,9 +302,24 @@ struct InstallerCore {
             for (name, digest) in package.licenseFiles {
                 let file = try Self.safeFile(payload,"LICENSES/"+name)
                 guard try Self.hash(file) == digest else { throw InstallError.invalidPayload }
-                try fm.copyItem(at:file,to:licenses.appendingPathComponent(name))
+                let target = try Self.safeFile(licenses, name)
+                try fm.createDirectory(at: target.deletingLastPathComponent(), withIntermediateDirectories: true)
+                try fm.copyItem(at:file,to:target)
             }
-            let receipt = Ownership(uniqueID:Self.uniqueID, candidateSha256:package.candidateSha256, files:try tree(stagedApp))
+            if let library {
+                let target = stagedApp.appendingPathComponent("Contents/Resources/VNRevivalLanguages")
+                guard !fm.fileExists(atPath: target.path) else { throw InstallError.foreignDestination }
+                try fm.createDirectory(at: target, withIntermediateDirectories: false)
+                for name in ["catalog.json"] + library.files.keys.sorted() {
+                    let input = try Self.safeFile(payload, name), output = try Self.safeFile(target, name)
+                    try fm.createDirectory(at: output.deletingLastPathComponent(), withIntermediateDirectories: true)
+                    try fm.copyItem(at: input, to: output)
+                }
+                try library.validate(at: target)
+                try fault?("after-library")
+            }
+            let receipt = Ownership(uniqueID:Self.uniqueID, candidateSha256:package.candidateSha256, files:try tree(stagedApp),
+                librarySha256:library?.fingerprint, siteLocale:package.siteLocale, runtimeLocale:package.runtimeLocale)
             try write(receipt, stagedApp.appendingPathComponent("manifest.json"))
             journal.ready = true; try write(journal, journalURL)
             try assertNotRunning()

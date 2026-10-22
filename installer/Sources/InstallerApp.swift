@@ -7,7 +7,7 @@ struct PoliceTranslationInstallerApp: App {
     var body: some Scene {
         WindowGroup(state.copy.windowTitle) {
             ContentView(state: state)
-                .frame(width: 460, height: 350)
+                .frame(width: 460, height: 420)
         }
         .windowResizability(.contentSize)
     }
@@ -64,7 +64,16 @@ struct ContentView: View {
     private var controls: some View {
         switch state.phase {
         case .ready:
+            Picker("Game language", selection: $state.selectedLocale) {
+                ForEach(state.languages) { language in
+                    Text(language.displayName).tag(language.siteLocale)
+                }
+            }
+            .pickerStyle(.menu)
+            .frame(width: 330)
+            .disabled(state.isLaunching)
             Button(state.copy.launchButton, action: state.launchGame)
+                .disabled(state.isLaunching)
                 .buttonStyle(.borderedProminent)
                 .controlSize(.large)
                 .keyboardShortcut(.defaultAction)

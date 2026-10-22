@@ -9,12 +9,12 @@
     "Sources/StardewTranslationInstaller/InstallerApp.swift": "7177b82bc99043eb5a1188f199ca785f1c28246bba4e9413b40f662ca22a2ccf"
   },
   "adaptation": {
-    "InstallerApp.swift": "Reuse native SwiftUI flow and controls unchanged except app type name.",
-    "AppState.swift": "Retain automatic discovery/install, folder choice, retry and launch states; adapt game integration and local resource locations.",
-    "InstallerCore.swift": "Reuse owned-folder staging/backup/publish model. Unity adapter copies original app read-only, applies exact-hash BSDIFF payload in staging, publishes separate owned app. Explicit journal replaces unsafe name/mtime-based cleanup for unknown artifacts.",
-    "Dependencies": "No SMAPI/ContentPatcher required. Native locale selector1000, embedded font runtime and eight binary patches.",
+    "InstallerApp.swift": "Retain native SwiftUI flow; add the explicit owner-requested startup-language menu above Launch game.",
+    "AppState.swift": "Retain automatic discovery/install, folder choice, retry and launch; select and remember startup locale and original-game path.",
+    "InstallerCore.swift": "Retain separate owned app, staging/hash/backup/journal protection. Install the complete deduplicated library and atomically publish the selected locale; shared verified base patch avoids repeating original resources.",
+    "Dependencies": "No player dependencies. Embedded locale/font runtimes and system bspatch; no QA hooks or profile modifications.",
     "launch": "Launch separate patched GOG app through NSWorkspace; source game and Settings/saves untouched by installer."
   },
-  "scope": "macOS GOG1.1.3.0 only, Russian only; no source/base changes or deployment",
-  "releaseStatus": "candidate; independent editorial and remaining runtime gates pending"
+  "scope": "macOS GOG1.1.3.0 only; all24 current localizations; source game/base project read-only; no deployment",
+  "releaseStatus": "Installer development delivery; each pinned locale retains its own editorial/runtime acceptance status."
 }

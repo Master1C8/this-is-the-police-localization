@@ -26,10 +26,12 @@ def read(p):return json.loads(p.read_text())
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def write(p,d):p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
 def main():
- p=argparse.ArgumentParser(description=__doc__);p.add_argument('--locale',required=True);p.add_argument('--output',type=Path,required=True);p.add_argument('--catalog-scale',type=float,default=1);a=p.parse_args();out=a.output.absolute();out.relative_to(ROOT/'localization');assert not out.exists();assert .7<=a.catalog_scale<=1
+ p=argparse.ArgumentParser(description=__doc__);p.add_argument('--locale',required=True);p.add_argument('--output',type=Path,required=True);p.add_argument('--catalog-scale',type=float,default=1);p.add_argument('--candidate',type=Path,help='Explicit immutable installer/editorial candidate; never read a changing worker file');a=p.parse_args();out=a.output.absolute();out.relative_to(ROOT/'localization');assert not out.exists();assert .7<=a.catalog_scale<=1
  assert fontTools.__version__=='4.60.2' and uharfbuzz.__version__=='0.51.7','Pinned shaping tools required'
  progress=read(ROOT/'localization/multilingual/locales'/a.locale/'progress.json');assert progress['translatedDistinctKeys']==progress['totalTranslatableDistinctKeys']==8229
- candidate=Path(progress['draftFile']);assert sha(candidate)==progress['artifactHashes'][str(candidate)];rows=[json.loads(x) for x in candidate.read_text().splitlines()]
+ candidate=a.candidate.resolve() if a.candidate else Path(progress['draftFile']).resolve();candidate.relative_to(ROOT)
+ if not a.candidate:assert sha(candidate)==progress['artifactHashes'][progress['draftFile']]
+ rows=[json.loads(x) for x in candidate.read_text().splitlines()]
  corpus=sorted({r['target'] for r in rows});assert all(isinstance(x,str) for x in corpus)
  assert not any(0xE000<=ord(c)<=0xF8FF for value in corpus for c in value),'Authored text must not already contain prepared PUA glyphs'
  provenance=read(VENDOR/'provenance.json');complex_mode=a.locale in ['ar','fa','he','hi','th'];font_name={'ko':'NotoSansCJKkr-Regular.otf','zh-TW':'NotoSansCJKtc-Regular.otf','ar':'NotoSansArabicLatin-Regular.ttf','fa':'NotoSansArabicLatin-Regular.ttf','he':'NotoSansHebrewLatin-Regular.ttf','hi':'NotoSansDevanagariLatin-Regular.ttf','th':'NotoSansThaiLatin-Regular.ttf'}.get(a.locale,'NotoSans-Regular.ttf');font=VENDOR/font_name;assert sha(font)==provenance['outputs'][font_name]['sha256']

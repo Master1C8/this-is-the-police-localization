@@ -13,11 +13,16 @@ final class AppState: ObservableObject {
     @Published private(set) var phase: InstallerPhase = .preparing
     @Published private(set) var message: String
     @Published private(set) var copy: InstallerCopy
+    @Published var selectedLocale = "ru"
+    @Published private(set) var languages = [LanguageCatalog.Language]()
+    @Published private(set) var isLaunching = false
 
     private var installation: URL?
     private var installedApp: URL?
     private var hasStarted = false
     private var package: PayloadManifest?
+    private var catalog: LanguageCatalog?
+    private var installedLocale: String?
     private var packageLoadError: Error?
     private let core = InstallerCore()
 
@@ -27,8 +32,16 @@ final class AppState: ObservableObject {
         message = fallback.preparingMessage
         do {
             let urls = try Self.resourceURLs()
-            let loaded = try PayloadManifest.load(urls.payload)
+            let loadedCatalog = try LanguageCatalog.load(urls.payload)
+            catalog = loadedCatalog
+            languages = loadedCatalog.languages
+            let saved = UserDefaults.standard.string(forKey: "launchLocale") ?? "ru"
+            selectedLocale = languages.contains(where: { $0.siteLocale == saved }) ? saved : languages[0].siteLocale
+            let loaded = try loadedCatalog.package(for: selectedLocale, at: urls.payload)
             package = loaded
+            if let path = UserDefaults.standard.string(forKey: "sourceGamePath") {
+                installation = core.resolveInstallation(URL(fileURLWithPath: path), package: loaded)
+            }
         } catch {
             packageLoadError = error
         }
@@ -49,17 +62,17 @@ final class AppState: ObservableObject {
         phase = .preparing
         message = copy.findingGameMessage
 
-        guard let package else {
+        guard let catalog, let resources = try? Self.resourceURLs() else {
             return fail(packageLoadError?.localizedDescription ?? copy.installationErrorMessage)
         }
+        let locale = selectedLocale
+        let package: PayloadManifest
+        do { package = try catalog.package(for: locale, at: resources.payload); self.package = package }
+        catch { return fail(error.localizedDescription) }
         if installation == nil {
             installation = core.detectInstallation(package: package)
         }
         guard let installation else { return fail(copy.gameNotFoundMessage) }
-        guard let resources = try? Self.resourceURLs() else {
-            return fail(copy.installationErrorMessage)
-        }
-
         phase = .installing
         do {
             message = copy.installingTranslationMessage
@@ -67,12 +80,15 @@ final class AppState: ObservableObject {
             installedApp = try await withCheckedThrowingContinuation { continuation in
                 DispatchQueue.global(qos: .userInitiated).async {
                     do {
-                        let app = try InstallerCore(destination: destination).install(source: installation, payload: resources.payload, package: package)
+                        let app = try InstallerCore(destination: destination).install(source: installation, payload: resources.payload, package: package, library: catalog)
                         continuation.resume(returning: app)
                     } catch { continuation.resume(throwing: error) }
                 }
             }
             phase = .ready
+            installedLocale = locale
+            UserDefaults.standard.set(locale, forKey: "launchLocale")
+            UserDefaults.standard.set(installation.path, forKey: "sourceGamePath")
             message = copy.installedMessage
         } catch {
             let details = error.localizedDescription.trimmingCharacters(in: .whitespacesAndNewlines)
@@ -102,7 +118,17 @@ final class AppState: ObservableObject {
     }
 
     func launchGame() {
-        guard phase == .ready, let installation = installedApp else { return }
+        guard phase == .ready, !isLaunching else { return }
+        isLaunching = true
+        Task {
+            if installedLocale != selectedLocale { await retry() }
+            guard phase == .ready, installedLocale == selectedLocale else { isLaunching = false; return }
+            openInstalledGame()
+        }
+    }
+
+    private func openInstalledGame() {
+        guard let installation = installedApp else { return }
         let running = NSWorkspace.shared.runningApplications.filter { $0.bundleIdentifier == "unity.Weappy.This Is The Police" }
         guard running.isEmpty else { return fail("Close the running game before launching the localized copy.") }
         let configuration = NSWorkspace.OpenConfiguration()
@@ -122,10 +148,11 @@ final class AppState: ObservableObject {
     private static func resourceURLs() throws -> (payload: URL, config: URL) {
         guard let resources = Bundle.main.resourceURL else { throw InstallError.invalidPayload }
         let payload = resources.appendingPathComponent("ModPayload", isDirectory: true)
-        return (payload, payload.appendingPathComponent("manifest.json"))
+        return (payload, payload.appendingPathComponent("catalog.json"))
     }
 
     private func fail(_ text: String) {
+        isLaunching = false
         phase = .failed
         message = text
     }

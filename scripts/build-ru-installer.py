@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Package the adapted native installer without opening its auto-install UI."""
+"""Package the adapted all-language native installer without opening its auto-install UI."""
 import argparse
 import hashlib
 import json
@@ -24,9 +24,11 @@ def main():
     build.relative_to(ROOT/'.tooling')
     app.relative_to(ROOT/'dist')
     assert not build.exists() and not app.exists()
-    manifest=json.loads((payload/'manifest.json').read_text())
-    assert manifest['candidateSha256']==sha(ROOT/'localization/ru/text.ru.draft.jsonl')
-    assert manifest['runtimeLocale']=='RussianVNRevival'
+    manifest=json.loads((payload/'catalog.json').read_text())
+    assert manifest['schemaVersion']==1 and len(manifest['languages'])==24
+    for name,digest in manifest['files'].items():
+        path=(payload/name).resolve();path.relative_to(payload)
+        assert sha(path)==digest
     inputs={str(p.relative_to(ROOT)):sha(p) for p in sorted((ROOT/'installer/Sources').glob('*.swift'))}
     sdk=subprocess.check_output(['/usr/bin/xcrun','--sdk','macosx','--show-sdk-path'],text=True).strip()
     build.mkdir(parents=True)
@@ -46,7 +48,7 @@ def main():
                'binarySha256BeforeResigning':sha(old_binary),'boundary':'Only identical source+SDK binary reused; changed payload packaged and signature verified again.'}
     else:
         for arch in ['arm64','x86_64']:
-            command=['/usr/bin/swiftc','-O','-sdk',sdk,'-target',arch+'-apple-macosx14.0',
+            command=['/usr/bin/swiftc','-O','-whole-module-optimization','-j1','-sdk',sdk,'-target',arch+'-apple-macosx14.0',
                      '-module-cache-path','/private/tmp/police-installer-swift-cache']
             command += [str(ROOT/p) for p in inputs]
             command += ['-o',str(build/arch)]
@@ -60,13 +62,13 @@ def main():
     else: subprocess.run(['/usr/bin/lipo','-create',str(build/'arm64'),str(build/'x86_64'),'-output',str(binary)],check=True)
     packaged=app/'Contents/Resources/ModPayload'
     packaged.mkdir()
-    shutil.copyfile(payload/'manifest.json',packaged/'manifest.json')
-    for name in ['patches','files','LICENSES']:
+    shutil.copyfile(payload/'catalog.json',packaged/'catalog.json')
+    for name in ['blobs','manifests','LICENSES']:
         shutil.copytree(payload/name,packaged/name)
     shutil.copyfile('/Applications/This Is the Police.app/Contents/Resources/PlayerIcon.icns',app/'Contents/Resources/App.icns')
     info={'CFBundleIdentifier':'fun.vnrevival.police.installer','CFBundleName':'This Is the Police Translation Installer',
           'CFBundleExecutable':binary.name,'CFBundleIconFile':'App.icns','CFBundlePackageType':'APPL',
-          'CFBundleShortVersionString':'0.1.0','CFBundleVersion':'1','LSMinimumSystemVersion':'14.0',
+          'CFBundleShortVersionString':'0.2.0','CFBundleVersion':'2','LSMinimumSystemVersion':'14.0',
           'NSHighResolutionCapable':True}
     with (app/'Contents/Info.plist').open('wb') as stream: plistlib.dump(info,stream)
     subprocess.run(['/usr/bin/codesign','--force','--deep','--sign','-',str(app)],check=True)
@@ -79,7 +81,7 @@ def main():
     assert not archive.exists()
     subprocess.run(['/usr/bin/ditto','-c','-k','--sequesterRsrc','--keepParent',str(app),str(archive)],check=True)
     receipt={'status':'candidate-built-not-release','app':str(app),'archive':str(archive),
-        'candidateSha256':manifest['candidateSha256'],'payloadManifestSha256':sha(payload/'manifest.json'),
+        'locales':[row['siteLocale'] for row in manifest['languages']],'payloadManifestSha256':sha(payload/'catalog.json'),
         'sourceHashes':inputs,'baseProvenanceSha256':sha(ROOT/'installer/base-provenance.json'),
         'builderSha256':sha(Path(__file__)),'verifiedBinaryReuse':reuse,'executableSha256':sha(binary),
         'architectures':architectures,'minimumMacOS':'14.0','sdk':sdk,'commands':commands,
@@ -87,7 +89,7 @@ def main():
         'codeSignature':'ad-hoc; strict verification passed; not notarized',
         'runtime':'Auto-installer not opened. Core tests and actual installed-copy launch are separate checks.',
         'originalInstallationModified':False,'ownerSavesModified':False,
-        'pending':['Remaining source/UI and native special-scene acceptance gates','Full original-app fixture copy and delivered installer integration','Canonical Git integration']}
+        'pending':['Per-locale editorial/runtime release acceptance is separate from installer verification','Full game playthrough and notarization not performed']}
     (build/'build-receipt.json').write_text(json.dumps(receipt,indent=2)+'\n')
     print(json.dumps({k:receipt[k] for k in ['app','appBytes','archiveBytes','archiveSha256']}))
 

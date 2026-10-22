@@ -1,5 +1,53 @@
 # This Is the Police localization
 
+## Multilingual installer — October 23, 2026
+
+The native macOS installer adapts the existing Russian app and its pinned Stardew
+base. It targets the original GOG macOS 1.1.3.0 game on macOS 14 or later. Opening
+it installs all 24 current language packs into a separate owned game copy. The
+language menu above **Launch game** selects the startup language; changing it
+atomically stages and publishes that locale before launch. The last successful
+language and manually selected original-game path are retained for the next run.
+No developer tools, model service or download is required by players.
+
+The original game is read-only. A lock, complete ownership inventory, patch/output
+hashes and a recovery journal protect installation and updates. Unknown changes
+in the localized copy stop replacement. Every installed copy contains the complete
+hash-bound language library, regardless of the selected language. Native settings
+publication applies that locale to both loaded and newly created settings before
+startup consumers; the original eight language branches remain intact. The
+installer does not edit settings or save files.
+
+Hash inventories use a fixed 1 MiB POSIX buffer. Do not replace this with repeated
+Foundation `FileHandle.read` calls on an installer background thread: autoreleased
+data accumulated across multi-GB copies, exhausted swap/disk space and interrupted
+installation. `installer/Tests/HashMemoryChecks.swift` compares the historical reader
+with the actual core on six complete reads of the same pinned 101,156,844-byte asset;
+digests must agree and the fixed implementation must retain bounded memory. Measure
+with `/usr/bin/time -l`; filesystem cache is not controlled, so this is a memory
+regression, not a timing benchmark. Full-game fixtures must support continuation of
+an existing owned copy and still verify source preservation and selected outputs.
+
+Build `scripts/installer-language-adapter/InstallerLanguageAdapter.csproj`, then
+use `.venv-localization/bin/python scripts/build-multilingual-payload.py --output
+localization/candidates/<new-run>`. This intermediate bundle is not distributable.
+Run `.venv-localization/bin/python scripts/finalize-installer-payload.py --run
+<run> --output localization/candidates/<final-run>` before packaging. That recipe
+compacts shared resources, copies the unchanged official columns inside TextDatabase
+rather than repeating the whole object, and refreshes changed complex-script maps
+against the exact frozen candidate. Every two-step patch is independently restored
+with system bspatch. `scripts/build-ru-installer.py` now packages the all-language
+catalog through the existing universal macOS build/sign/archive path. Test the
+transaction with `scripts/test-multilingual-installer.py --output
+.tooling/<new-run>` and packaged startup code with
+`scripts/test-installer-language-runtime.py`. Binary-span regressions cover overlapping
+old/new values in both directions and reject changes to official language columns.
+
+Package hashes, native-Mono checks and fixture installation evidence live in
+`localization/checks/`. Installer functionality is separate from each locale's
+ongoing editorial/runtime release acceptance. No website upload, application
+deployment or notarization is implied by a local installer build.
+
 ## Current multilingual finalization — October 23, 2026
 
 Owner-authorized text finalization uses `scripts/finalize-localizations.py`.

@@ -10,6 +10,7 @@ import hashlib
 import json
 import shutil
 import subprocess
+import struct
 from pathlib import Path
 import UnityPy
 import unity_legacy_metadata as legacy
@@ -32,7 +33,41 @@ def offtout(value):
         raw[7] |= 128
     return bytes(raw)
 
-def serialized_spans(source, target, old, new):
+def text_database_spans(old, new, old_offset, new_offset):
+    """Copy exact original columns, not the whole changed nine-language object."""
+    def layout(raw):
+        pos = 28
+        def integer():
+            nonlocal pos
+            value = struct.unpack_from('<i', raw, pos)[0]; pos += 4; return value
+        def string():
+            nonlocal pos
+            length = integer(); assert 0 <= length <= len(raw)-pos
+            value = raw[pos:pos+length]; pos = (pos+length+3)&~3; return value
+        assert string() == b'TextDatabase'
+        count = integer(); rows = []; header_end = pos
+        for _ in range(count):
+            start = pos; key = string(); assert integer() == 9
+            for _ in range(8): string()
+            target_start = pos; string(); rows.append((key,start,target_start,pos))
+        footer = pos; assert integer() == 9
+        langs = [integer() for _ in range(9)]; default = integer(); assert pos == len(raw)
+        return header_end, rows, footer, langs, default
+    ah, ar, af, al, ad = layout(old); bh, br, bf, bl, bd = layout(new)
+    assert len(ar)==len(br) and al[:8]==bl[:8] and ad==bd
+    spans=[]
+    def segment(a_start,a_end,b_start,b_end):
+        if old[a_start:a_end] == new[b_start:b_end]: spans.append(('copy',old_offset+a_start,a_end-a_start))
+        else: spans.append(('literal',new_offset+b_start,b_end-b_start))
+    segment(0,ah,0,bh)
+    for a,b in zip(ar,br):
+        assert a[0]==b[0] and old[a[1]:a[2]]==new[b[1]:b[2]],'Original language columns changed'
+        segment(a[1],a[2],b[1],b[2]);segment(a[2],a[3],b[2],b[3])
+    segment(af,len(old),bf,len(new))
+    assert sum(x[2] for x in spans)==len(new)
+    return spans
+
+def serialized_spans(source, target, old, new, split_text_database=False):
     before = UnityPy.load(str(source))
     after = UnityPy.load(str(target))
     original = {o.path_id: o for o in before.objects}
@@ -50,7 +85,10 @@ def serialized_spans(source, target, old, new):
         assert new[start:start+size] == obj.get_raw_data()
         if prior is not None:
             assert old[prior.byte_start:prior.byte_start+prior.byte_size] == prior.get_raw_data()
-        if prior is not None and prior.byte_size == size and old[prior.byte_start:prior.byte_start+size] == new[start:start+size]:
+        if split_text_database and obj.path_id == 39290:
+            assert prior is not None
+            spans.extend(text_database_spans(prior.get_raw_data(),obj.get_raw_data(),prior.byte_start,start))
+        elif prior is not None and prior.byte_size == size and old[prior.byte_start:prior.byte_start+size] == new[start:start+size]:
             spans.append(('copy', prior.byte_start, size))
             copied += 1
         else:
@@ -61,9 +99,9 @@ def serialized_spans(source, target, old, new):
     assert sum(s[2] for s in spans) == len(new)
     return spans, {'objects': len(objects), 'exactOriginalObjectsCopied': copied}
 
-def make_patch(source, target, patch, serialized):
+def make_patch(source, target, patch, serialized, split_text_database=False):
     old, new = source.read_bytes(), target.read_bytes()
-    spans, stats = serialized_spans(source, target, old, new) if serialized else ([('literal', 0, len(new))], {})
+    spans, stats = serialized_spans(source, target, old, new, split_text_database) if serialized else ([('literal', 0, len(new))], {})
     controls, extra = bytearray(), bz2.BZ2Compressor(9)
     diff = bz2.BZ2Compressor(9)
     extra_parts, diff_parts = [], []
