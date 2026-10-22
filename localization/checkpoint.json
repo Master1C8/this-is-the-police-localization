@@ -709,7 +709,7 @@
     "repairVersion": "localization/multilingual/revisions/context-reuse-v17",
     "repairPrepared": true,
     "dispatchEnabled": true,
-    "verification": "21 runner/context/image-budget tests,12 monitor boundary/guard tests and4 unchanged real assembler regressions passed. Six exact native CLI requests resumed/adopted; no fresh locale dispatch during verification. Raw source authoring schema and acceptance gates unchanged. Same-input display bytes reduced29-39%; request-level savings verification in progress.",
+    "verification": "21 runner/context/image-budget tests,12 monitor boundary/guard tests and4 real assembler regressions passed. All4 held own sessions produced a first genuine reviewed44-key batch (1409 to1453) through the v17 source display, selected20-image bindings and unchanged assembler.6 native requests verified;0 reread alerts. Same-input display bytes reduced29-39%; no comparable end-to-end token saving percentage claimed.",
     "stopEvidence": "localization/multilingual/stop-process-snapshot.json",
     "usageEvidence": "localization/multilingual/usage-after-draft-milestones.json",
     "firstPacketVerification": "localization/multilingual/first-packets-verification.json",
@@ -724,12 +724,12 @@
     "requestSizeEvidence": "localization/multilingual/request-input-size-repair.json",
     "repairLimitations": "The v7 shared-supplement update caused safe frozen-hash blockers for v6 helper users. Preserved all authored files and attempts. New helpers use immutable per-revision snapshots; Korean/Vietnamese/Indonesian retain own sessions and are queued. Existing requests were adopted, not resubmitted. First-packet v2 saving figures below remain historical and do not describe the current v9 workload.",
     "updatedAt": "2026-10-21T06:16:38.652777+00:00",
-    "queuePolicy": "allowNewLocales:false during live efficiency verification; retain existing locale sessions and exact native requests. Real blockers or repairPending always bar fresh languages.",
+    "queuePolicy": "No fresh languages were started during repair verification. Its explicit allowNewLocales:false barrier was released only after all4 actual packets were verified. Real needs-attention/repairPending blockers always bar fresh work; exact live adoption first; six authorized CLI slots.",
     "interruptionEvidence": "localization/multilingual/v10-blocker-repair-verification.json",
     "runtimeEvidence": "localization/multilingual/durable-runtime-repair-verification.json",
     "blockerRepairEvidence": "localization/multilingual/puzzle-blocker-repair-verification.json",
     "costGuardEvidence": "localization/multilingual/packet-display-size-comparison.json",
-    "latestRepairEvidence": "localization/multilingual/token-growth-diagnosis-20261022.json"
+    "latestRepairEvidence": "localization/multilingual/compact-boundary-repair-live-verification.json"
   },
   "mandatoryRegressions": {
     "path": "localization/review/mandatory-regressions.json",
