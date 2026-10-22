@@ -1,0 +1,395 @@
+{
+  "protocol": "this-is-the-police-seven-screens-v1",
+  "startedAt": "2026-10-22T03:23:27.231823+00:00",
+  "runtimeLocale": "RussianVNRevival",
+  "runtimeValue": 1000,
+  "publishingLocale": "ru",
+  "mappingSource": "/Users/antonkrutov/Desktop/This is police/localization/probes/seven-screen-controller-20261022T032323393133/runtime-locales.json",
+  "mappingSha256": "0222b7c175a29e1b1b2227f78da803b077a8d965c6be3db4d8777508dff871c7",
+  "controllerSnapshot": "/Users/antonkrutov/Desktop/This is police/localization/probes/seven-screen-controller-20261022T032323393133",
+  "candidateSha256": "1b31ca900e66a14fcb8bed6070f1863e869293e189692b649eb9788c8e3c6259",
+  "preparedRun": "/Users/antonkrutov/Desktop/This is police/localization/candidates/seven-screen-ru-20261022T032323393133",
+  "sourceRecipeSha256": "81eda85519ca3967de9864856e3de72d6457f92e6b3552880e7eeebb99bff897",
+  "captureMethod": "Native Unity framebuffer via nonce-bound project-owned bridge; deterministic game-thread state/locale checks, no OS input, crop, annotation or resize.",
+  "adapterReason": "Existing project-owned Unity bridge exposes exact source/state IDs and native capture; more deterministic than image-coordinate input for this game.",
+  "automatedResult": "pass",
+  "visualReview": {
+    "status": "pass",
+    "method": "Direct visual inspection of all seven native final PNGs, plus decoded opening caption region checked against accepted pilot",
+    "findings": [
+      "All seven requested states contain readable Russian UI and source-key matched text. No clipping, missing glyphs or unintended overlays observed. Original logos, mastheads and album art remain source artwork."
+    ]
+  },
+  "screens": [
+    {
+      "order": 1,
+      "slug": "opening-good-manners",
+      "file": "ru-01-opening-good-manners.png",
+      "sha256": "ddbd7b2af327b915cf464a97e77c018e9547ac8640baa77396eda21402ea7d01",
+      "width": 1440,
+      "height": 900,
+      "pixelCheck": {
+        "rgbExtrema": [
+          [
+            0,
+            247
+          ],
+          [
+            0,
+            244
+          ],
+          [
+            0,
+            231
+          ]
+        ],
+        "size": [
+          1440,
+          900
+        ]
+      },
+      "state": {
+        "protocol": "seven-screens-v1",
+        "locale": "RussianVNRevival",
+        "runtimeValue": "1000",
+        "publishingLocale": "ru",
+        "stage": "opening",
+        "ready": "True",
+        "scene": "Startup",
+        "width": "1440",
+        "height": "900",
+        "timeScale": "0",
+        "day": "-1",
+        "employeeCards": "0",
+        "resourceCards": "0",
+        "storyPlaying": "False",
+        "introSeekReady": "True",
+        "introVideoTime": "81,58349",
+        "introSubtitle": "SCENE1677"
+      },
+      "seconds": 3.449,
+      "sourceIds": [
+        "SCENE1677_TEXT"
+      ],
+      "automatedResult": "pass",
+      "visualReview": "pass"
+    },
+    {
+      "order": 2,
+      "slug": "main-menu",
+      "file": "ru-02-main-menu.png",
+      "sha256": "cea0733829d4e1cad8e791b51bfeff10156312b9b08f56fe1570bb7f661b048a",
+      "width": 1440,
+      "height": 900,
+      "pixelCheck": {
+        "rgbExtrema": [
+          [
+            0,
+            255
+          ],
+          [
+            0,
+            255
+          ],
+          [
+            0,
+            255
+          ]
+        ],
+        "size": [
+          1440,
+          900
+        ]
+      },
+      "state": {
+        "protocol": "seven-screens-v1",
+        "locale": "RussianVNRevival",
+        "runtimeValue": "1000",
+        "publishingLocale": "ru",
+        "stage": "menu",
+        "ready": "True",
+        "scene": "MainMenu",
+        "width": "1440",
+        "height": "900",
+        "timeScale": "0",
+        "day": "-1",
+        "employeeCards": "0",
+        "resourceCards": "0",
+        "storyPlaying": "False",
+        "introSeekReady": "False"
+      },
+      "seconds": 3.486,
+      "sourceIds": [
+        "NewGame",
+        "Continue",
+        "Options",
+        "Exit"
+      ],
+      "automatedResult": "pass",
+      "visualReview": "pass"
+    },
+    {
+      "order": 3,
+      "slug": "three-newspapers",
+      "file": "ru-03-three-newspapers.png",
+      "sha256": "1ab2836a4180b88e9d262243bbe2fce870b678d119c24df4b9fbd8892349b647",
+      "width": 1440,
+      "height": 900,
+      "pixelCheck": {
+        "rgbExtrema": [
+          [
+            0,
+            242
+          ],
+          [
+            0,
+            242
+          ],
+          [
+            0,
+            241
+          ]
+        ],
+        "size": [
+          1440,
+          900
+        ]
+      },
+      "state": {
+        "protocol": "seven-screens-v1",
+        "locale": "RussianVNRevival",
+        "runtimeValue": "1000",
+        "publishingLocale": "ru",
+        "stage": "newspapers",
+        "ready": "True",
+        "scene": "DayStart",
+        "width": "1440",
+        "height": "900",
+        "timeScale": "0",
+        "day": "16",
+        "employeeCards": "0",
+        "resourceCards": "0",
+        "storyPlaying": "False",
+        "introSeekReady": "False"
+      },
+      "seconds": 7.86,
+      "sourceIds": [],
+      "automatedResult": "pass",
+      "visualReview": "pass"
+    },
+    {
+      "order": 4,
+      "slug": "shift-roster",
+      "file": "ru-04-shift-roster.png",
+      "sha256": "ba307fc1ca91800edf4dbe29421f628569f2b81070cd0ca866d38a7c147f2475",
+      "width": 1440,
+      "height": 900,
+      "pixelCheck": {
+        "rgbExtrema": [
+          [
+            0,
+            255
+          ],
+          [
+            0,
+            255
+          ],
+          [
+            1,
+            255
+          ]
+        ],
+        "size": [
+          1440,
+          900
+        ]
+      },
+      "state": {
+        "protocol": "seven-screens-v1",
+        "locale": "RussianVNRevival",
+        "runtimeValue": "1000",
+        "publishingLocale": "ru",
+        "stage": "shift",
+        "ready": "True",
+        "scene": "ShiftStart",
+        "width": "1440",
+        "height": "900",
+        "timeScale": "0",
+        "day": "16",
+        "employeeCards": "9",
+        "resourceCards": "0",
+        "storyPlaying": "False",
+        "introSeekReady": "False"
+      },
+      "seconds": 4.637,
+      "sourceIds": [],
+      "automatedResult": "pass",
+      "visualReview": "pass"
+    },
+    {
+      "order": 5,
+      "slug": "expanded-music-catalog",
+      "file": "ru-05-expanded-music-catalog.png",
+      "sha256": "24d721929993e60b8dacf3260b400135b292afd0a88d7852c5ffdd2d3701affc",
+      "width": 1440,
+      "height": 900,
+      "pixelCheck": {
+        "rgbExtrema": [
+          [
+            0,
+            235
+          ],
+          [
+            0,
+            230
+          ],
+          [
+            0,
+            225
+          ]
+        ],
+        "size": [
+          1440,
+          900
+        ]
+      },
+      "state": {
+        "protocol": "seven-screens-v1",
+        "locale": "RussianVNRevival",
+        "runtimeValue": "1000",
+        "publishingLocale": "ru",
+        "stage": "catalog",
+        "ready": "True",
+        "scene": "MusicRoom",
+        "width": "1440",
+        "height": "900",
+        "timeScale": "0",
+        "day": "16",
+        "employeeCards": "0",
+        "resourceCards": "0",
+        "storyPlaying": "False",
+        "introSeekReady": "False",
+        "catalogPage": "1 turning=False"
+      },
+      "seconds": 6.948,
+      "sourceIds": [
+        "WhatsNew",
+        "WhatsNewSubtitle"
+      ],
+      "automatedResult": "pass",
+      "visualReview": "pass"
+    },
+    {
+      "order": 6,
+      "slug": "city-and-officers",
+      "file": "ru-06-city-and-officers.png",
+      "sha256": "a0ed5a2114481f9286f69256f868f62d5d7a2798312c17ce8de67be18ff76623",
+      "width": 1440,
+      "height": 900,
+      "pixelCheck": {
+        "rgbExtrema": [
+          [
+            0,
+            235
+          ],
+          [
+            0,
+            235
+          ],
+          [
+            0,
+            235
+          ]
+        ],
+        "size": [
+          1440,
+          900
+        ]
+      },
+      "state": {
+        "protocol": "seven-screens-v1",
+        "locale": "RussianVNRevival",
+        "runtimeValue": "1000",
+        "publishingLocale": "ru",
+        "stage": "map",
+        "ready": "True",
+        "scene": "Map",
+        "width": "1440",
+        "height": "900",
+        "timeScale": "0",
+        "day": "16",
+        "employeeCards": "6",
+        "resourceCards": "7",
+        "storyPlaying": "False",
+        "introSeekReady": "False"
+      },
+      "seconds": 6.415,
+      "sourceIds": [],
+      "automatedResult": "pass",
+      "visualReview": "pass"
+    },
+    {
+      "order": 7,
+      "slug": "necklace-investigation",
+      "file": "ru-07-necklace-investigation.png",
+      "sha256": "0716386db76cd08926b9fa0321c3dc2c0d7124e2e6cd409ded5e06ffd81a8bcd",
+      "width": 1440,
+      "height": 900,
+      "pixelCheck": {
+        "rgbExtrema": [
+          [
+            0,
+            254
+          ],
+          [
+            0,
+            254
+          ],
+          [
+            0,
+            254
+          ]
+        ],
+        "size": [
+          1440,
+          900
+        ]
+      },
+      "state": {
+        "protocol": "seven-screens-v1",
+        "locale": "RussianVNRevival",
+        "runtimeValue": "1000",
+        "publishingLocale": "ru",
+        "stage": "necklace",
+        "ready": "True",
+        "scene": "Map",
+        "width": "1440",
+        "height": "900",
+        "timeScale": "0",
+        "day": "16",
+        "employeeCards": "6",
+        "resourceCards": "7",
+        "storyPlaying": "False",
+        "introSeekReady": "False"
+      },
+      "seconds": 4.393,
+      "sourceIds": [
+        "INVEST0006_TITLE",
+        "INVEST0006_WITNESS2",
+        "INVEST0006_CLUE2"
+      ],
+      "automatedResult": "pass",
+      "visualReview": "pass"
+    }
+  ],
+  "result": "pass",
+  "cleanupPassed": true,
+  "cleanup": {
+    "allExactPathProcessesStopped": true,
+    "allOwnerProfilesExact": true,
+    "campaignSaveCreated": false
+  },
+  "temporaryHookRemoval": "Removed from stopped disposable app; release payload and owner installation unchanged.",
+  "finishedAt": "2026-10-22T03:25:05.472676+00:00",
+  "elapsedSeconds": 98.241
+}

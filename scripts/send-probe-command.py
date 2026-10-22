@@ -11,10 +11,10 @@ also showed both complete captions. Keep the original files and this boundary
 evidence; do not replace spelling or rerun unchanged game builds to satisfy a
 misread preview. See ru-error-png-pixel-reconciliation-04.json.
 """
-import argparse, hashlib, json, struct, subprocess, time, uuid, zlib
+import argparse, hashlib, json, os, struct, subprocess, time, uuid, zlib
 from pathlib import Path
 
-ROOT=Path(__file__).resolve().parents[1]
+ROOT=Path(os.environ.get('POLICE_PROJECT_ROOT',str(Path(__file__).resolve().parents[1])))
 def main():
     ap=argparse.ArgumentParser();ap.add_argument('--run',type=Path,required=True);ap.add_argument('--command',required=True);a=ap.parse_args()
     run=a.run.resolve()
@@ -38,10 +38,10 @@ def main():
             if candidate.startswith(('PASS '+payload,'FAIL '+payload)):result=candidate;break
         time.sleep(.1)
     record={'payload':payload,'pid':pid,'result':result,'status':'pending' if result is None else 'pass' if result.startswith('PASS ') else 'fail'}
-    if record['status']=='pass' and a.command.startswith('capture:native:'):
+    if record['status']=='pass' and a.command.startswith(('capture:native:', 'protocol:capture:')):
         # Unity acknowledges the request before the asynchronous PNG is written.
         # Do not let a following close/choice race the captured frame.
-        capture=run/'raw'/a.command[len('capture:native:'):]
+        capture=run/'raw'/a.command.split(':',2)[2]
         assert capture.parent==run/'raw' and capture.suffix=='.png'
         verified=None
         for _ in range(100):

@@ -3,10 +3,15 @@ using System.Text.Json;
 using Mono.Cecil;
 using Mono.Cecil.Cil;
 
-if(args.Length!=3 && !(args.Length==4 && args[3]=="--source-baseline"))throw new ArgumentException("verified-assembly bridge-dll new-output-folder [--source-baseline]");
+bool explicitHash=args.Length==5 && args[3]=="--expected-assembly-sha256";
+if(args.Length!=3 && !(args.Length==4 && args[3]=="--source-baseline") && !explicitHash)throw new ArgumentException("verified-assembly bridge-dll new-output-folder [--source-baseline | --expected-assembly-sha256 exact-hash]");
 string Hash(string p)=>Convert.ToHexString(SHA256.HashData(File.ReadAllBytes(p))).ToLowerInvariant();
 bool baseline=args.Length==4;
 string expected=baseline ? "cea2625276f2503b77c0b2d620f284288c3dce6d54726f8b38c184c3a81171b6" : "7ae61f7a74d33f57b4da2a80dcfecd3d237a8a58efd3396daeee8b9d399fbf36";
+if(explicitHash) {
+    if(!System.Text.RegularExpressions.Regex.IsMatch(args[4],"^[0-9a-f]{64}$"))throw new ArgumentException("Exact lower-case source SHA256 required");
+    expected=args[4];
+}
 if(Hash(args[0])!=expected)throw new InvalidDataException("Unexpected pinned assembly");
 if(Directory.Exists(args[2]))throw new IOException("Output exists");
 using var game=ModuleDefinition.ReadModule(args[0]);using var bridge=ModuleDefinition.ReadModule(args[1]);

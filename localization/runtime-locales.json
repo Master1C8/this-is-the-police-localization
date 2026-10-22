@@ -1,6 +1,15 @@
 {
   "schemaVersion": 1,
-  "originalLanguageIds": [10, 15, 30, 14, 28, 34, 6, 22],
+  "originalLanguageIds": [
+    10,
+    15,
+    30,
+    14,
+    28,
+    34,
+    6,
+    22
+  ],
   "locales": {
     "ru": {
       "runtimeLocale": "RussianVNRevival",
@@ -9,7 +18,9 @@
       "displayName": "Русский (VN Revival)",
       "culture": "ru-RU",
       "preserveBuiltInRussian": true,
-      "preserveAllOriginalSlots": true
+      "preserveAllOriginalSlots": true,
+      "candidatePath": "localization/ru/text.ru.draft.jsonl",
+      "qaSourceRun": "localization/candidates/ru-metadata-fixed-1b31ca900e66-01"
     }
   }
 }

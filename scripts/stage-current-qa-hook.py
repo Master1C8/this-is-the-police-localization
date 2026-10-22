@@ -17,6 +17,7 @@ p.add_argument('--source-run', type=Path, required=True)
 p.add_argument('--hook', type=Path, required=True)
 p.add_argument('--output', type=Path, required=True)
 p.add_argument('--profile-name', required=True)
+p.add_argument('--locale',default='ru')
 p.add_argument('--resume-profile-from-run', type=Path)
 p.add_argument('--english-control', action='store_true')
 p.add_argument('--installed-fixture', type=Path, help='Verify and clone an actual installer output before adding disposable QA isolation')
@@ -45,7 +46,14 @@ else:
 e = json.loads((source/'evidence.json').read_text())
 assert (e['processStoppedVerified'] or (not (source/'launch-intent.json').exists() and not e.get('pid')))
 assert not e['adapter']['disposableQABridge']
-assert e['candidateSha256'] == sha(ROOT/'localization/ru/text.ru.draft.jsonl')
+catalog=json.loads((ROOT/'localization/runtime-locales.json').read_text())['locales']
+assert a.locale in catalog, 'Locale runtime adapter is not prepared'
+locale=catalog[a.locale]
+candidate=locale.get('candidatePath','localization/ru/text.ru.draft.jsonl' if a.locale=='ru' else None)
+assert candidate, 'Canonical candidatePath required for a runtime locale'
+candidate_path=(ROOT/candidate).resolve();candidate_path.relative_to(ROOT)
+assert e['candidateSha256'] == sha(candidate_path)
+assert e['runtimeLocale']==locale['runtimeLocale']
 original = Path(e['app']); data = original/'Contents/Resources/Data'
 assert sha(data/'resources.assets') == e['patchedSha256']
 assert not (data/'Managed/PoliceProbeBridge.dll').exists()
@@ -131,6 +139,7 @@ result['qaHook'] = dict(evidence=str(hook/'qa-hook-evidence.json'),sha256=sha(ho
 if resume: result['resumeProfile'] = resume
 (out/'evidence.json').write_text(json.dumps(result,indent=2)+'\n')
 receipt = {'kind':'current-release-disposable-hook-staging','candidateSha256':e['candidateSha256'],
+           'sourceRun':str(source),
            'sourceRunEvidenceSha256':sha(source/'evidence.json'),'hook':h,
            'resourcesExact':sha(target/'resources.assets') == e['patchedSha256'],
            'profile':str(profile),'profileCreated':False,'runtime':'not-run',

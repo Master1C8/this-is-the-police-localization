@@ -30,7 +30,7 @@ for row in rows:
     lines.append('new VnrExtensionFixture { '+', '.join(fields)+' },')
 lines.append('}; }')
 (out/'ExtensionFixtureData.cs').write_text('\n'.join(lines)+'\n')
-sources=['FontProbe.cs','PoliceProbeBridge.cs','ExtensionContracts.cs','PersistentFontContracts.cs']
+sources=['FontProbe.cs','PoliceProbeBridge.cs','ExtensionContracts.cs','PersistentFontContracts.cs','ScreenshotProtocol.cs']
 for name in sources: shutil.copyfile(ROOT/'scripts/visual-qa'/name,out/name)
 managed=Path('/Applications/This Is the Police.app/Contents/Resources/Data/Managed')
 references=[managed/name for name in ['mscorlib.dll','System.dll','System.Core.dll','UnityEngine.dll','UnityEngine.UI.dll','Assembly-CSharp.dll']]

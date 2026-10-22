@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "protocol": "this-is-the-police-seven-screens-v1",
+  "fixture": {"day": 16, "randomSeed": 1541, "saveWrites": false, "tutorials": false, "resolution": [1440, 900]},
+  "screens": [
+    {"order": 1, "slug": "opening-good-manners", "command": "protocol:opening", "stage": "opening", "sourceIds": ["SCENE1677_TEXT"], "sourceScene": "SINTRO", "sourceTime": 80},
+    {"order": 2, "slug": "main-menu", "command": "protocol:menu", "stage": "menu", "sourceIds": ["NewGame", "Continue", "Options", "Exit"]},
+    {"order": 3, "slug": "three-newspapers", "command": "protocol:newspapers", "stage": "newspapers", "referenceSeconds": 10, "expectedPaperCount": 3},
+    {"order": 4, "slug": "shift-roster", "command": "protocol:shift", "stage": "shift", "referenceSeconds": 25, "sourceScene": "ShiftStart"},
+    {"order": 5, "slug": "expanded-music-catalog", "commands": [["protocol:music", "music"], ["protocol:catalog-open", "catalog-cover"], ["protocol:catalog-expand", "catalog"]], "stage": "catalog", "referenceSeconds": 35, "catalogPage": 1, "sourceIds": ["WhatsNew", "WhatsNewSubtitle"]},
+    {"order": 6, "slug": "city-and-officers", "command": "protocol:map", "stage": "map", "referenceSeconds": 55, "sourceScene": "Map"},
+    {"order": 7, "slug": "necklace-investigation", "commands": [["protocol:necklace", "necklace-initializing"], ["protocol:necklace-select", "necklace"]], "stage": "necklace", "referenceSeconds": 70, "investigationId": "INVEST0006", "clueIndex": 1, "sourceIds": ["INVEST0006_TITLE", "INVEST0006_WITNESS2", "INVEST0006_CLUE2"]}
+  ]
+}

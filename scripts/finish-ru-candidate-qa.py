@@ -9,7 +9,7 @@ import subprocess
 import time
 from pathlib import Path
 
-ROOT=Path(__file__).resolve().parents[1]
+ROOT=Path(os.environ.get('POLICE_PROJECT_ROOT',str(Path(__file__).resolve().parents[1])))
 def sha(path): return hashlib.sha256(path.read_bytes()).hexdigest()
 def snapshot(folder):
     return {str(p.relative_to(folder)):('symlink:'+os.readlink(p) if p.is_symlink() else sha(p))

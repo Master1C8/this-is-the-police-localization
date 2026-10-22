@@ -9,7 +9,7 @@ import subprocess
 import uuid
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(os.environ.get('POLICE_PROJECT_ROOT',str(Path(__file__).resolve().parents[1])))
 
 def sha(path):
     digest = hashlib.sha256()
@@ -24,6 +24,7 @@ def snapshot(folder):
 
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('--run',type=Path,required=True)
+parser.add_argument('--locale',default='ru')
 parser.add_argument('--source-baseline', action='store_true')
 parser.add_argument('--extended-english-control', action='store_true')
 args = parser.parse_args()
@@ -35,7 +36,13 @@ if (run/'extensions-intent.json').exists():
     assert (run/'extensions-evidence.json').is_file(), 'Incomplete extension staging cannot be launched'
 if (run/'font-runtime-intent.json').exists():
     assert (run/'font-runtime-staging.json').is_file(), 'Incomplete font runtime staging cannot be launched'
-assert evidence['candidateSha256']==sha(ROOT/'localization/ru/text.ru.draft.jsonl')
+catalog=json.loads(Path(os.environ.get('POLICE_CAPTURE_RUNTIME_MANIFEST',str(ROOT/'localization/runtime-locales.json'))).read_text())['locales']
+assert args.locale in catalog, 'Locale runtime adapter is not prepared'
+locale=catalog[args.locale]
+candidate=locale.get('candidatePath','localization/ru/text.ru.draft.jsonl' if args.locale=='ru' else None)
+assert candidate, 'Runtime locale must declare its canonical candidatePath'
+candidate_path=(ROOT/candidate).resolve();candidate_path.relative_to(ROOT)
+assert evidence['candidateSha256']==sha(candidate_path)
 assert not (args.source_baseline and args.extended_english_control)
 if args.source_baseline:
     assert evidence['runtimeLocale']=='English'
@@ -45,7 +52,7 @@ elif args.extended_english_control:
     assert evidence['runtimeLocale']=='English'
     assert evidence['controlKind']=='localized-assets-english-with-single-disposable-hook'
 else:
-    assert evidence['runtimeLocale']=='RussianVNRevival'
+    assert evidence['runtimeLocale']==locale['runtimeLocale']
 assert evidence['allEightOriginalLanguageSlotsExact']
 app = Path(evidence['app'])
 app.relative_to(run)

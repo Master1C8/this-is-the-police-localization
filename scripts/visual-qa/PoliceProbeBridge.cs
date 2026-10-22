@@ -52,6 +52,7 @@ public static class PoliceProbeBridge
     }
     public static void ProcessFrame()
     {
+        ScreenshotProtocol.Observe();
         if (++frames % 15 != 0) return;
         string root = Environment.GetEnvironmentVariable("POLICE_PROBE_DIR");
         if (String.IsNullOrEmpty(root)) return;
@@ -63,7 +64,8 @@ public static class PoliceProbeBridge
         File.Delete(request);
         try
         {
-            if (command == "snapshot")
+            if (command.StartsWith("protocol:")) ScreenshotProtocol.Process(root,command);
+            else if (command == "snapshot")
             {
                 var s = new StringBuilder();
                 s.AppendLine("locale=" + GameSettings.Current.Language);
