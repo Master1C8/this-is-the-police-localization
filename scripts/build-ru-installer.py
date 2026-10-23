@@ -7,6 +7,7 @@ import plistlib
 import shutil
 import subprocess
 import zipfile
+from site_archive_manifest import add_manifest
 from pathlib import Path
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -82,7 +83,8 @@ def main():
     archive=app.with_suffix('.zip')
     assert not archive.exists()
     subprocess.run(['/usr/bin/ditto','-c','-k','--sequesterRsrc','--keepParent',str(app),str(archive)],check=True)
-    receipt={'status':'candidate-built-not-release','app':str(app),'archive':str(archive),
+    site_metadata=add_manifest(archive,'macos')
+    receipt={'siteLocaleManifest':site_metadata,'status':'candidate-built-not-release','app':str(app),'archive':str(archive),
         'locales':[row['siteLocale'] for row in manifest['languages']],'payloadManifestSha256':sha(payload/'catalog.json'),
         'sourceHashes':inputs,'baseProvenanceSha256':sha(ROOT/'installer/base-provenance.json'),
         'builderSha256':sha(Path(__file__)),'verifiedBinaryReuse':reuse,'executableSha256':sha(binary),

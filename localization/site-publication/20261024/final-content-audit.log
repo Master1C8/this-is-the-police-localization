@@ -1,0 +1,16 @@
+time="2026-10-23T22:57:19+01:00" level=warning msg="volume \"vnrevival_database_data\" already exists but was not created by Docker Compose. Use `external: true` to use an existing volume"
+time="2026-10-23T22:57:19+01:00" level=warning msg="volume \"vnrevival_media_data\" already exists but was not created by Docker Compose. Use `external: true` to use an existing volume"
+[21:57:25] [33mWARN[39m: [36mNo email adapter provided. Email will be written to console. More info at https://payloadcms.com/docs/email/overview.[39m
+VN Revival content audit (read-only)
+Scope: 1 latest game draft(s) and site localization files
+
+Game: this-is-the-police (4)
+  release metadata (2)
+    - localization.macosFile#integrity-guide — macos download has no matching verified release evidence; capture with content audit --releases and review the exact archive
+    - localization.windowsFile#integrity-guide — windows download has no matching verified release evidence; capture with content audit --releases and review the exact archive
+  Telegram publications (1)
+    - social-posts.telegram — no confirmed Telegram publication (sent status and message ID)
+  Discord publications (1)
+    - social-posts.discord — no confirmed Discord publication (sent status and message ID)
+
+FAIL: 4 missing content item(s).

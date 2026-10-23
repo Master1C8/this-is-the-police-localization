@@ -1,0 +1,12 @@
+Resumable SFTP transfer: 75980682 bytes, up to 6 consecutive no-progress connections.
+Transferring artifact (SFTP connection 1, no-progress failures 0/6)...
+sftp> put "/Users/antonkrutov/Desktop/This is police/dist/1.0.2/windows/This Is the Police Languages.zip" "/tmp/vnrevival-mod-file-this-is-the-police-windows-38b1a346f82f09a401b623e90f383b2b3953a34b756690faeb237e03589a6320.zip.uploading"
+Verified complete artifact on the VPS: /tmp/vnrevival-mod-file-this-is-the-police-windows-38b1a346f82f09a401b623e90f383b2b3953a34b756690faeb237e03589a6320.zip
+time="2026-10-23T22:49:19+01:00" level=warning msg="volume \"vnrevival_media_data\" already exists but was not created by Docker Compose. Use `external: true` to use an existing volume"
+time="2026-10-23T22:49:19+01:00" level=warning msg="volume \"vnrevival_database_data\" already exists but was not created by Docker Compose. Use `external: true` to use an existing volume"
+[21:49:22] [33mWARN[39m: [36mNo email adapter provided. Email will be written to console. More info at https://payloadcms.com/docs/email/overview.[39m
+Mod file sync plan for “this-is-the-police” (windows)
+  Source: this-is-the-police-windows-38b1a346f82f.zip (72.5 MiB, 38b1a346f82f09a401b623e90f383b2b3953a34b756690faeb237e03589a6320)
+  Current: none
+  Action: ADD localization.windowsFile
+Mod file sync failed: A public downloadable game needs an explicit release version, or exactly one unambiguous existing changelog version, and a deterministic release date.

@@ -1,5 +1,5 @@
 {
-  "status": "upload pending: Model usage CLI exact-revision guard rejected write",
+  "status": "passed: both final platform archives uploaded and public bytes verified",
   "game": "this-is-the-police",
   "repositoryVisibility": "PRIVATE",
   "repositoryMainCommit": "30500d2",
@@ -8,17 +8,31 @@
       "platform": "windows",
       "version": "1.0.2",
       "path": "dist/1.0.2/windows/This Is the Police Languages.zip",
-      "bytes": 75980682,
-      "sha256": "38b1a346f82f09a401b623e90f383b2b3953a34b756690faeb237e03589a6320",
-      "archiveDryRun": "ADD; no existing attachment"
+      "bytes": 75985508,
+      "sha256": "875245c11aafb84e08c3765e67fa86701af3a6a0a8b9c8222a1be84ed816dd1f",
+      "archiveDryRun": "ADD; no existing attachment",
+      "previousArchiveSha256": "38b1a346f82f09a401b623e90f383b2b3953a34b756690faeb237e03589a6320",
+      "storedFilename": "this-is-the-police-windows-875245c11aaf.zip",
+      "fileId": "57",
+      "publicUrl": "https://vnrevival.fun/api/mod-files/file/this-is-the-police-windows-875245c11aaf.zip",
+      "serverSha256Verified": true,
+      "publicDownloadVerified": true,
+      "repeatArchiveDryRun": "SKIP"
     },
     {
       "platform": "macos",
       "version": "1.0.1",
       "path": "dist/1.0.1/macos-single-language/This Is the Police Languages.zip",
-      "bytes": 69089005,
-      "sha256": "647c82aecb3c0872f1d44e8f76435426b16442beff878d7322d8beca55637946",
-      "archiveDryRun": "ADD; no existing attachment"
+      "bytes": 69093871,
+      "sha256": "6fc82793d3046aa1f0591be55b2037184f2fc9a61a578c351e5546abbba6f13f",
+      "archiveDryRun": "ADD; no existing attachment",
+      "previousArchiveSha256": "647c82aecb3c0872f1d44e8f76435426b16442beff878d7322d8beca55637946",
+      "storedFilename": "this-is-the-police-macos-6fc82793d304.zip",
+      "fileId": "58",
+      "publicUrl": "https://vnrevival.fun/api/mod-files/file/this-is-the-police-macos-6fc82793d304.zip",
+      "serverSha256Verified": true,
+      "publicDownloadVerified": true,
+      "repeatArchiveDryRun": "SKIP"
     }
   ],
   "modelUsage": {
@@ -30,8 +44,58 @@
     "reasoningTokens": 1039012,
     "totalTokens": 983230724,
     "coverage": "Measured subtotal; excluded scopes listed in usage-evidence.json. No actual cost claimed.",
-    "productionWrite": "rejected before content write: running site 036fde4a56f3, local 16332ca04a23"
+    "productionWrite": "46 records applied with exact read-back",
+    "postUploadVerification": "Final production rows retained exactly after both platform replacements"
   },
-  "projectLink": "Private localizationProjectUrl written through guarded game edit; publication and visibility preserved",
-  "blocker": "Owner authorization requested for narrow CLI compatibility fix; no deployment requested or performed"
+  "projectLink": "Stored and read back unchanged through guarded game edit",
+  "siteRelease": {
+    "version": "1.0.2",
+    "releaseDate": "2026-10-24"
+  },
+  "cliCompatibilityFix": {
+    "repository": "SiteForMods",
+    "commit": "9b74e0a508629db546da284a4cabf44916d0574b",
+    "tests": "25 focused tests passed; actual source closure verified against runtime 036fde4a56f3",
+    "deployment": "not performed"
+  },
+  "attemptAccounting": [
+    {
+      "attempt": "Model usage legacy guard",
+      "result": "rejected before content write; manifest temporarily transferred then removed"
+    },
+    {
+      "attempt": "First Windows attachment",
+      "result": "rejected for absent release metadata; no attachment; transaction/file rollback"
+    },
+    {
+      "attempt": "Windows attachment after release metadata",
+      "result": "applied; repeat dry-run SKIP; ModFiles 55"
+    },
+    {
+      "attempt": "Final metadata archive replacements",
+      "result": "Windows ModFiles 57 and macOS ModFiles 58 attached, cache invalidated, SHA readback and downloads verified. Original archives retained as private recovery orphans by CLI."
+    }
+  ],
+  "archiveMetadataNormalization": {
+    "reason": "Site archive audit requires vnrevival-locales.json; installer payload catalogs were complete but not detected by legacy directory heuristics",
+    "originalEntriesUnchanged": 437,
+    "consumerValidation": "Actual SiteForMods auditModArchive accepts both archives for all 24 locales",
+    "runtimeVerificationReuse": "Executable, scripts, payloads, signed app contents, resource forks and entry attributes all unchanged. Runtime QA remains bound to the original entry hashes through package metadata receipts."
+  },
+  "completedAt": "2026-10-23T21:59:04.248551+00:00",
+  "publicVerification": {
+    "downloads": "Both downloaded through guarded CLI: exact bytes and SHA-256",
+    "repeatArchiveDryRuns": "Both SKIP",
+    "locales": "All 24 locale manifests and required payload paths accepted for both public archives",
+    "publicPages": "31 checked, 0 failed, shared release label 1.0.2",
+    "siteContentAudit": "4 separate gaps remain: Windows/macOS website installation guide, Telegram and Discord announcements. Archive locale and integrity checks pass.",
+    "deployment": "Not performed; registry and CLI changes committed to site main for next separately authorized deployment."
+  },
+  "projectFolderSize": {
+    "duTotal": "623 GiB",
+    "localization": "618 GiB",
+    "tooling": "1.9 GiB",
+    "dist": "1.7 GiB",
+    "measurement": "du -sh; includes hidden files; no cleanup performed"
+  }
 }

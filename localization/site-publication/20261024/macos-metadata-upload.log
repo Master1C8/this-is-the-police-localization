@@ -1,0 +1,15 @@
+Resumable SFTP transfer: 69093871 bytes, up to 6 consecutive no-progress connections.
+Transferring artifact (SFTP connection 1, no-progress failures 0/6)...
+sftp> put "/Users/antonkrutov/Desktop/This is police/dist/1.0.1/macos-single-language/This Is the Police Languages.zip" "/tmp/vnrevival-mod-file-this-is-the-police-macos-6fc82793d3046aa1f0591be55b2037184f2fc9a61a578c351e5546abbba6f13f.zip.uploading"
+Verified complete artifact on the VPS: /tmp/vnrevival-mod-file-this-is-the-police-macos-6fc82793d3046aa1f0591be55b2037184f2fc9a61a578c351e5546abbba6f13f.zip
+time="2026-10-23T22:56:56+01:00" level=warning msg="volume \"vnrevival_media_data\" already exists but was not created by Docker Compose. Use `external: true` to use an existing volume"
+time="2026-10-23T22:56:56+01:00" level=warning msg="volume \"vnrevival_database_data\" already exists but was not created by Docker Compose. Use `external: true` to use an existing volume"
+[21:56:58] [33mWARN[39m: [36mNo email adapter provided. Email will be written to console. More info at https://payloadcms.com/docs/email/overview.[39m
+Mod file sync plan for “this-is-the-police” (macos)
+  Source: this-is-the-police-macos-6fc82793d304.zip (65.9 MiB, 6fc82793d3046aa1f0591be55b2037184f2fc9a61a578c351e5546abbba6f13f)
+  Current: this-is-the-police-macos-647c82aecb3c.zip (65.9 MiB, ModFiles 56)
+  Action: REPLACE localization.macosFile
+  The previous ModFiles record and stored archive are retained as a private orphan for recovery.
+(node:1) DeprecationWarning: Calling client.query() when the client is already executing a query is deprecated and will be removed in pg@9.0. Use async/await or an external async flow control mechanism instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+Apply complete; macos archive was attached to “this-is-the-police” and the page cache was invalidated.

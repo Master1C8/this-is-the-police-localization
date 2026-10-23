@@ -1,0 +1,25 @@
+Verified card editor source: {"runtimeCommit":"036fde4a56f3d9f60c01d88d4a5714935398059d","headCommit":"9b74e0a508629db546da284a4cabf44916d0574b","dependencyCount":42,"reviewedOperationInputs":[],"lockfileCompatibility":{"mode":"exact"},"sourceClosureSha256":"879cb59ade68e4e44b2290fef705fd3c1588951b6c62611930e1afe11fdb9c5a"}
+Resumable SFTP transfer: 37060 bytes, up to 6 consecutive no-progress connections.
+Transferring artifact (SFTP connection 1, no-progress failures 0/6)...
+sftp> put "/Users/antonkrutov/Desktop/This is police/localization/site-publication/20261024/model-usage.json" "/tmp/vnrevival-model-usage-this-is-the-police-ebde857a19aa561fcc7e7b07b96d03028c5dd7eaae2e834948cf0cc61ed020a7-19457.json.uploading"
+Verified complete artifact on the VPS: /tmp/vnrevival-model-usage-this-is-the-police-ebde857a19aa561fcc7e7b07b96d03028c5dd7eaae2e834948cf0cc61ed020a7-19457.json
+time="2026-10-23T22:48:26+01:00" level=warning msg="volume \"vnrevival_database_data\" already exists but was not created by Docker Compose. Use `external: true` to use an existing volume"
+time="2026-10-23T22:48:26+01:00" level=warning msg="volume \"vnrevival_media_data\" already exists but was not created by Docker Compose. Use `external: true` to use an existing volume"
+[21:48:28] [33mWARN[39m: [36mNo email adapter provided. Email will be written to console. More info at https://payloadcms.com/docs/email/overview.[39m
+Model usage replacement plan: this-is-the-police
+  Latest state: published; visible: true; updated: 2026-10-23T21:43:55.508Z
+  Current records: 0; requested final records: 46
+  Current total tokens: 0; requested total tokens: 983230724
+  Current estimated standard API cost: No Model usage records; models without public API pricing: 0
+  Requested input/output: 969029334/14201390
+  Requested cached/reasoning breakdown: 885789312/1039012
+  Estimated standard API cost: $397.07; models without public API pricing: 0
+  Model gpt-6.1-sol: 46 record(s), 983230724 total tokens
+  Task Game text translation: 23 record(s), 618534287 total tokens
+  Task Editorial review and audit: 23 record(s), 364696437 total tokens
+  Action: REPLACE the complete private Model usage array
+  Plan fingerprint: f72f4d5f5bea5e1102211ff4b6ab70b7602995cc2addb6073539ae06ab6d5112
+  Publication, visibility, source language, slug, GitHub URL, uploads, glossary, and public content are preserved.
+(node:1) DeprecationWarning: Calling client.query() when the client is already executing a query is deprecated and will be removed in pg@9.0. Use async/await or an external async flow control mechanism instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+Replaced Model usage for “this-is-the-police” with 46 verified final record(s).

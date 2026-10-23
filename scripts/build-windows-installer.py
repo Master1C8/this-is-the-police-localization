@@ -2,6 +2,7 @@
 """Package the native Windows installer adapted from the pinned Stardew base."""
 import argparse,hashlib,json,shutil,subprocess,zipfile
 from pathlib import Path
+from site_archive_manifest import add_manifest
 ROOT=Path(__file__).resolve().parents[1]
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def main():
@@ -26,7 +27,8 @@ def main():
  with zipfile.ZipFile(archive,'x',zipfile.ZIP_DEFLATED,compresslevel=9) as z:
   for f in out.rglob('*'):
    if f.is_file():z.write(f,str(Path(out.name)/f.relative_to(out)))
+ site_metadata=add_manifest(archive,"windows")
  with zipfile.ZipFile(archive) as z:assert z.testzip() is None
- receipt=dict(version=a.version,executableSha256=sha(exe),archiveSha256=sha(archive),archiveBytes=archive.stat().st_size,packageBytes=size,catalogSha256=sha(payload/'catalog.json'),sourceHashes={str(f.relative_to(ROOT)):sha(f) for f in (ROOT/'installer/Windows').glob('*') if f.is_file()},status='built-runtime-pending')
+ receipt=dict(siteLocaleManifest=site_metadata,version=a.version,executableSha256=sha(exe),archiveSha256=sha(archive),archiveBytes=archive.stat().st_size,packageBytes=size,catalogSha256=sha(payload/'catalog.json'),sourceHashes={str(f.relative_to(ROOT)):sha(f) for f in (ROOT/'installer/Windows').glob('*') if f.is_file()},status='built-runtime-pending')
  (build/'build-receipt.json').write_text(json.dumps(receipt,indent=2)+'\n');print(json.dumps(receipt))
 if __name__=='__main__':main()

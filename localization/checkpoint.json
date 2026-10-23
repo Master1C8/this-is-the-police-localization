@@ -1567,5 +1567,27 @@
     "repairPendingLocales": [],
     "all23DraftsComplete": true,
     "turkishEditorial": "full semantic and clean independent repair delta verified; resources/package/runtime pending"
+  },
+  "sitePublication": {
+    "status": "passed: Windows and macOS archives uploaded; public downloads verified",
+    "siteReleaseVersion": "1.0.2",
+    "releaseDate": "2026-10-24",
+    "evidence": "localization/site-publication/20261024/receipt.json",
+    "platforms": {
+      "windows": {
+        "packageVersion": "1.0.2",
+        "sha256": "875245c11aafb84e08c3765e67fa86701af3a6a0a8b9c8222a1be84ed816dd1f",
+        "bytes": 75985508,
+        "publicUrl": "https://vnrevival.fun/api/mod-files/file/this-is-the-police-windows-875245c11aaf.zip"
+      },
+      "macos": {
+        "packageVersion": "1.0.1",
+        "sha256": "6fc82793d3046aa1f0591be55b2037184f2fc9a61a578c351e5546abbba6f13f",
+        "bytes": 69093871,
+        "publicUrl": "https://vnrevival.fun/api/mod-files/file/this-is-the-police-macos-6fc82793d304.zip"
+      }
+    },
+    "scope": "24 available languages; installer applies only the chosen language. Root site metadata added; all 437 original ZIP entries unchanged.",
+    "remainingSeparateWork": "Website installation guide integration and social announcements. No deployment or announcement performed."
   }
 }

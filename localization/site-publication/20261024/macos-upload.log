@@ -1,0 +1,14 @@
+Resumable SFTP transfer: 69089005 bytes, up to 6 consecutive no-progress connections.
+Transferring artifact (SFTP connection 1, no-progress failures 0/6)...
+sftp> put "/Users/antonkrutov/Desktop/This is police/dist/1.0.1/macos-single-language/This Is the Police Languages.zip" "/tmp/vnrevival-mod-file-this-is-the-police-macos-647c82aecb3c0872f1d44e8f76435426b16442beff878d7322d8beca55637946.zip.uploading"
+Verified complete artifact on the VPS: /tmp/vnrevival-mod-file-this-is-the-police-macos-647c82aecb3c0872f1d44e8f76435426b16442beff878d7322d8beca55637946.zip
+time="2026-10-23T22:51:59+01:00" level=warning msg="volume \"vnrevival_database_data\" already exists but was not created by Docker Compose. Use `external: true` to use an existing volume"
+time="2026-10-23T22:51:59+01:00" level=warning msg="volume \"vnrevival_media_data\" already exists but was not created by Docker Compose. Use `external: true` to use an existing volume"
+[21:52:02] [33mWARN[39m: [36mNo email adapter provided. Email will be written to console. More info at https://payloadcms.com/docs/email/overview.[39m
+Mod file sync plan for “this-is-the-police” (macos)
+  Source: this-is-the-police-macos-647c82aecb3c.zip (65.9 MiB, 647c82aecb3c0872f1d44e8f76435426b16442beff878d7322d8beca55637946)
+  Current: none
+  Action: ADD localization.macosFile
+(node:1) DeprecationWarning: Calling client.query() when the client is already executing a query is deprecated and will be removed in pg@9.0. Use async/await or an external async flow control mechanism instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+Apply complete; macos archive was attached to “this-is-the-police” and the page cache was invalidated.

@@ -1,0 +1,44 @@
+time="2026-10-23T22:57:19+01:00" level=warning msg="volume \"vnrevival_database_data\" already exists but was not created by Docker Compose. Use `external: true` to use an existing volume"
+time="2026-10-23T22:57:19+01:00" level=warning msg="volume \"vnrevival_media_data\" already exists but was not created by Docker Compose. Use `external: true` to use an existing volume"
+[21:57:25] [33mWARN[39m: [36mNo email adapter provided. Email will be written to console. More info at https://payloadcms.com/docs/email/overview.[39m
+{
+  "schemaVersion": 1,
+  "capturedAt": "2026-10-23T21:57:27.381Z",
+  "releases": [
+    {
+      "game": "this-is-the-police",
+      "platform": "windows",
+      "version": "1.0.2",
+      "fileId": "57",
+      "filename": "this-is-the-police-windows-875245c11aaf.zip",
+      "sizeBytes": 75985508,
+      "fileUpdatedAt": "2026-10-23T21:55:52.286Z",
+      "sha256": "875245c11aafb84e08c3765e67fa86701af3a6a0a8b9c8222a1be84ed816dd1f",
+      "sourceCommit": null
+    },
+    {
+      "game": "this-is-the-police",
+      "platform": "macos",
+      "version": "1.0.2",
+      "fileId": "58",
+      "filename": "this-is-the-police-macos-6fc82793d304.zip",
+      "sizeBytes": 69093871,
+      "fileUpdatedAt": "2026-10-23T21:57:01.470Z",
+      "sha256": "6fc82793d3046aa1f0591be55b2037184f2fc9a61a578c351e5546abbba6f13f",
+      "sourceCommit": null
+    }
+  ],
+  "missingEvidence": [
+    {
+      "game": "this-is-the-police",
+      "platform": "windows",
+      "filename": "this-is-the-police-windows-875245c11aaf.zip"
+    },
+    {
+      "game": "this-is-the-police",
+      "platform": "macos",
+      "filename": "this-is-the-police-macos-6fc82793d304.zip"
+    }
+  ]
+}
+Release capture succeeded. Registry metadata is missing for 2 current artifact(s); see missingEvidence in the JSON. This is not an archive or runtime failure and does not require a rebuild or game QA.

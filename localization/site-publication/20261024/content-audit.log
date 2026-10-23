@@ -1,0 +1,68 @@
+time="2026-10-23T22:52:20+01:00" level=warning msg="volume \"vnrevival_database_data\" already exists but was not created by Docker Compose. Use `external: true` to use an existing volume"
+time="2026-10-23T22:52:20+01:00" level=warning msg="volume \"vnrevival_media_data\" already exists but was not created by Docker Compose. Use `external: true` to use an existing volume"
+[21:52:27] [33mWARN[39m: [36mNo email adapter provided. Email will be written to console. More info at https://payloadcms.com/docs/email/overview.[39m
+VN Revival content audit (read-only)
+Scope: 1 latest game draft(s) and site localization files
+
+Game: this-is-the-police (54)
+  mod archive locales (48)
+    - [ar] localization.macosFile#locale.ar — mod archive has no payload directory for required locale ar
+    - [ar] localization.windowsFile#locale.ar — mod archive has no payload directory for required locale ar
+    - [bg] localization.macosFile#locale.bg — mod archive has no payload directory for required locale bg
+    - [bg] localization.windowsFile#locale.bg — mod archive has no payload directory for required locale bg
+    - [cs] localization.macosFile#locale.cs — mod archive has no payload directory for required locale cs
+    - [cs] localization.windowsFile#locale.cs — mod archive has no payload directory for required locale cs
+    - [el] localization.macosFile#locale.el — mod archive has no payload directory for required locale el
+    - [el] localization.windowsFile#locale.el — mod archive has no payload directory for required locale el
+    - [es-419] localization.macosFile#locale.es-419 — mod archive has no payload directory for required locale es-419
+    - [es-419] localization.windowsFile#locale.es-419 — mod archive has no payload directory for required locale es-419
+    - [fa] localization.macosFile#locale.fa — mod archive has no payload directory for required locale fa
+    - [fa] localization.windowsFile#locale.fa — mod archive has no payload directory for required locale fa
+    - [fil] localization.macosFile#locale.fil — mod archive has no payload directory for required locale fil
+    - [fil] localization.windowsFile#locale.fil — mod archive has no payload directory for required locale fil
+    - [he] localization.macosFile#locale.he — mod archive has no payload directory for required locale he
+    - [he] localization.windowsFile#locale.he — mod archive has no payload directory for required locale he
+    - [hi] localization.macosFile#locale.hi — mod archive has no payload directory for required locale hi
+    - [hi] localization.windowsFile#locale.hi — mod archive has no payload directory for required locale hi
+    - [hu] localization.macosFile#locale.hu — mod archive has no payload directory for required locale hu
+    - [hu] localization.windowsFile#locale.hu — mod archive has no payload directory for required locale hu
+    - [id] localization.macosFile#locale.id — mod archive has no payload directory for required locale id
+    - [id] localization.windowsFile#locale.id — mod archive has no payload directory for required locale id
+    - [it] localization.macosFile#locale.it — mod archive has no payload directory for required locale it
+    - [it] localization.windowsFile#locale.it — mod archive has no payload directory for required locale it
+    - [ko] localization.macosFile#locale.ko — mod archive has no payload directory for required locale ko
+    - [ko] localization.windowsFile#locale.ko — mod archive has no payload directory for required locale ko
+    - [nl] localization.macosFile#locale.nl — mod archive has no payload directory for required locale nl
+    - [nl] localization.windowsFile#locale.nl — mod archive has no payload directory for required locale nl
+    - [pl] localization.macosFile#locale.pl — mod archive has no payload directory for required locale pl
+    - [pl] localization.windowsFile#locale.pl — mod archive has no payload directory for required locale pl
+    - [ro] localization.macosFile#locale.ro — mod archive has no payload directory for required locale ro
+    - [ro] localization.windowsFile#locale.ro — mod archive has no payload directory for required locale ro
+    - [ru] localization.macosFile#locale.ru — mod archive has no payload directory for required locale ru
+    - [ru] localization.windowsFile#locale.ru — mod archive has no payload directory for required locale ru
+    - [sr] localization.macosFile#locale.sr — mod archive has no payload directory for required locale sr
+    - [sr] localization.windowsFile#locale.sr — mod archive has no payload directory for required locale sr
+    - [sw] localization.macosFile#locale.sw — mod archive has no payload directory for required locale sw
+    - [sw] localization.windowsFile#locale.sw — mod archive has no payload directory for required locale sw
+    - [th] localization.macosFile#locale.th — mod archive has no payload directory for required locale th
+    - [th] localization.windowsFile#locale.th — mod archive has no payload directory for required locale th
+    - [tr] localization.macosFile#locale.tr — mod archive has no payload directory for required locale tr
+    - [tr] localization.windowsFile#locale.tr — mod archive has no payload directory for required locale tr
+    - [uk] localization.macosFile#locale.uk — mod archive has no payload directory for required locale uk
+    - [uk] localization.windowsFile#locale.uk — mod archive has no payload directory for required locale uk
+    - [vi] localization.macosFile#locale.vi — mod archive has no payload directory for required locale vi
+    - [vi] localization.windowsFile#locale.vi — mod archive has no payload directory for required locale vi
+    - [zh-TW] localization.macosFile#locale.zh-TW — mod archive has no payload directory for required locale zh-TW
+    - [zh-TW] localization.windowsFile#locale.zh-TW — mod archive has no payload directory for required locale zh-TW
+  mod archive manifests (2)
+    - localization.macosFile#vnrevival-locales.json — vnrevival-locales.json is missing; locale detection is using legacy directory-name evidence
+    - localization.windowsFile#vnrevival-locales.json — vnrevival-locales.json is missing; locale detection is using legacy directory-name evidence
+  release metadata (2)
+    - localization.macosFile#integrity-guide — macos download has no matching verified release evidence; capture with content audit --releases and review the exact archive
+    - localization.windowsFile#integrity-guide — windows download has no matching verified release evidence; capture with content audit --releases and review the exact archive
+  Telegram publications (1)
+    - social-posts.telegram — no confirmed Telegram publication (sent status and message ID)
+  Discord publications (1)
+    - social-posts.discord — no confirmed Discord publication (sent status and message ID)
+
+FAIL: 54 missing content item(s).

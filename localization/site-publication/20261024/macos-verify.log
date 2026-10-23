@@ -1,0 +1,8 @@
+time="2026-10-23T22:52:25+01:00" level=warning msg="volume \"vnrevival_media_data\" already exists but was not created by Docker Compose. Use `external: true` to use an existing volume"
+time="2026-10-23T22:52:25+01:00" level=warning msg="volume \"vnrevival_database_data\" already exists but was not created by Docker Compose. Use `external: true` to use an existing volume"
+[21:52:31] [33mWARN[39m: [36mNo email adapter provided. Email will be written to console. More info at https://payloadcms.com/docs/email/overview.[39m
+Mod file sync plan for “this-is-the-police” (macos)
+  Source: this-is-the-police-macos-647c82aecb3c.zip (65.9 MiB, 647c82aecb3c0872f1d44e8f76435426b16442beff878d7322d8beca55637946)
+  Current: this-is-the-police-macos-647c82aecb3c.zip (65.9 MiB, ModFiles 56)
+  Action: SKIP localization.macosFile
+Dry run complete; no archive, ModFiles record, or game record was changed.

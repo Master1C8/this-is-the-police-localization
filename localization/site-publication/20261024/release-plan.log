@@ -1,0 +1,18 @@
+Verified card editor source: {"runtimeCommit":"036fde4a56f3d9f60c01d88d4a5714935398059d","headCommit":"9b74e0a508629db546da284a4cabf44916d0574b","dependencyCount":47,"reviewedOperationInputs":[],"lockfileCompatibility":{"mode":"exact"},"sourceClosureSha256":"c733b67c2be76a0c88fe29d03e46b0f8459831f34466a4b96819a024f909fbea"}
+Resumable SFTP transfer: 154 bytes, up to 6 consecutive no-progress connections.
+Transferring artifact (SFTP connection 1, no-progress failures 0/6)...
+sftp> put "/Users/antonkrutov/Desktop/This is police/localization/site-publication/20261024/release-metadata.json" "/tmp/vnrevival-game-edit-this-is-the-police-d152f251f015fbb70503ec9d57f0e221d82b812c54d109d3d1a9d29fae2cf2fe-20366.json.uploading"
+Verified complete artifact on the VPS: /tmp/vnrevival-game-edit-this-is-the-police-d152f251f015fbb70503ec9d57f0e221d82b812c54d109d3d1a9d29fae2cf2fe-20366.json
+time="2026-10-23T22:48:53+01:00" level=warning msg="volume \"vnrevival_database_data\" already exists but was not created by Docker Compose. Use `external: true` to use an existing volume"
+time="2026-10-23T22:48:53+01:00" level=warning msg="volume \"vnrevival_media_data\" already exists but was not created by Docker Compose. Use `external: true` to use an existing volume"
+[21:48:56] [33mWARN[39m: [36mNo email adapter provided. Email will be written to console. More info at https://payloadcms.com/docs/email/overview.[39m
+Game-card edit plan: this-is-the-police
+  Latest state: published; visible: true; updated: 2026-10-23T21:48:29.498Z
+  Payload locale: en
+  localization.releaseVersion: null -> "1.0.2"
+  localization.releaseDate: null -> "2026-10-24"
+  initialChangelogPending: true -> false
+  localization.changelog: [] -> [{"kind":"initial-testing","version":"1.0.2","date":"2026-10-24"}]
+  Plan fingerprint: 048e9337eca9b0458a559701d6e3beed6af7977131dece9757bb8ce4737fba93
+  Publication, visibility, source language, and slug are protected.
+Dry run complete; no game content was changed.
