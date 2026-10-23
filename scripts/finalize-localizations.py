@@ -24,7 +24,7 @@ RUN = ROOT / 'localization/multilingual'
 BASE = RUN / 'finalization'
 PYTHON = ROOT / '.venv-localization/bin/python'
 CODEX = '/Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex'
-VERSION = 'editorial-v10'
+VERSION = 'editorial-v11'
 TOOL = BASE / VERSION / 'finalize-localizations.py'
 MODEL = 'gpt-6.1-sol'
 
@@ -672,7 +672,155 @@ def queue_correction(locale, task, value, review_path):
 
 
 def fresh_locale_allowed(state):
-    return not state.get('alerts') and not any(t.get('repairPending') for t in state['tasks'].values())
+    return not state.get('alerts') and not any(t.get('repairPending') or t.get('capacityRecovery', {}).get('pending')
+                                              for t in state['tasks'].values())
+
+
+def validate_capacity_checkpoint(locale, task, state, api):
+    """Only an explicit native capacity failure may resume its verified own session."""
+    reason = 'Failed/unknown CLI result or wrong session; no automatic replacement'
+    if task.get('status') != 'needs-attention' or task.get('phase') != 'semantic' or task.get('error') != reason:
+        raise ValueError('Exact failed semantic request absent')
+    attempt = Path(task['activeAttempt'])
+    launch_info = read(attempt / 'launch.json')
+    events = []
+    for line in (attempt / 'events.jsonl').read_text().splitlines():
+        try:
+            event = json.loads(line)
+        except ValueError:
+            continue
+        if event.get('type') in ('turn.completed', 'turn.failed'):
+            events.append(event)
+    if not events or events[-1] != {'type': 'turn.failed', 'error': {'message': 'Selected model is at capacity. Please try a different model.'}}:
+        raise ValueError('Not an explicit terminal model-capacity failure')
+    session = session_from_events(attempt / 'events.jsonl')
+    if not session or session != task['sessions'].get('semantic') or (launch_info['sessionId'] and launch_info['sessionId'] != session):
+        raise ValueError('Failed request session identity differs')
+    records = [r for r in state['attempts'] if r.get('attempt') == str(attempt)]
+    if len(records) != 1 or records[0].get('sessionId') != session or records[0].get('exitCode') != 1 or records[0].get('outcome') != 'CLI exited; checkpoint validation pending':
+        raise ValueError('Failed request ledger absent, ambiguous or already reconciled')
+    if task.get('workerPid') or api.audit_events(attempt, task):
+        raise ValueError('Live request or unresolved instruction reread')
+    directory, inputs, rows = api.selected_rows(locale)
+    reviewed, files = [], {}
+    for path in sorted((directory / 'coverage').glob('*.json')):
+        receipt = read(path)
+        packet_path = Path(receipt['sourceTargetPacket'])
+        packet_path.resolve().relative_to((directory / 'packets').resolve())
+        packet_value = read(packet_path)
+        if (receipt['candidateSha256'] != inputs['candidateSha256'] or receipt['reviewerSession'] != session
+                or receipt['packetSha256'] != sha(packet_path) or packet_value['candidateSha256'] != inputs['candidateSha256']
+                or receipt.get('status') != 'semantically-read' or not receipt.get('contextChecks')
+                or receipt['reviewedIds'] != [r['id'] for r in packet_value['rows']]):
+            raise ValueError('Coverage does not bind actually reviewed packets/session')
+        start = len(reviewed)
+        wanted = [{k: r[k] for k in ('uid', 'id', 'source', 'target')} for r in rows[start:start + len(receipt['reviewedIds'])]]
+        if not wanted or packet_value['rows'] != wanted:
+            raise ValueError('Coverage is not the exact canonical source/target prefix')
+        reviewed.extend(receipt['reviewedIds'])
+        files.update({str(path): sha(path), str(packet_path): sha(packet_path)})
+    if not reviewed or len(reviewed) > len(rows):
+        raise ValueError('Verified saved semantic progress absent')
+    return {'sessionId': session, 'reviewedBefore': len(reviewed), 'total': len(rows),
+            'inputsSha256': sha(directory / 'inputs.json'), 'candidateSha256': inputs['candidateSha256'],
+            'savedEvidence': files, 'failedAttempt': str(attempt), 'failedEventsSha256': sha(attempt / 'events.jsonl')}
+
+
+def confirm_capacity_progress(locale, task):
+    recovery = task.get('capacityRecovery')
+    if not recovery or not recovery['pending']:
+        return
+    # A valid semantic handoff is stronger than another packet at 100% coverage.
+    if task['phase'] != 'semantic':
+        recovery.update(pending=False, confirmedAt=now(), confirmation='validated semantic handoff')
+        return
+    session = task['sessions'].get('semantic')
+    if session != recovery['sessionId']:
+        raise ValueError('Capacity recovery changed semantic session')
+    current = packet(locale)
+    if current['reviewed'] > recovery['reviewedBefore']:
+        receipts = [read(p) for p in sorted((BASE / 'locales' / locale / 'coverage').glob('*.json'))]
+        if any(r['reviewerSession'] != session for r in receipts):
+            raise ValueError('Recovered progress belongs to another session')
+        recovery.update(pending=False, confirmedAt=now(), confirmation='new same-session semantic receipt',
+                        reviewedAfter=current['reviewed'])
+
+
+def resume_capacity_failures():
+    """Explicit operator recovery; never auto-repeat failed native requests."""
+    state = read(BASE / 'state.json')
+    previous_version = state['executionVersion']
+    old_path = BASE / previous_version / 'manifest.json'
+    old = read(old_path)
+    for path, fingerprint in old['files'].items():
+        if sha(path) != fingerprint:
+            raise ValueError('Prior frozen dependency changed')
+    api = module('capacity_previous_reader', BASE / previous_version / 'finalize-localizations.py')
+    roots = [l for l,t in state['tasks'].items() if t.get('status') == 'needs-attention']
+    reason = 'Failed/unknown CLI result or wrong session; no automatic replacement'
+    if not roots or set(a['locale'] for a in state['alerts']) != set(roots) or any(a['reason'] != reason for a in state['alerts']):
+        raise ValueError('Unrelated guards cannot be cleared by capacity recovery')
+    proofs = {l: validate_capacity_checkpoint(l, state['tasks'][l], state, api) for l in roots}
+    destination = BASE / VERSION
+    if destination.exists() or VERSION == previous_version:
+        raise ValueError('Recovery version already exists; reconcile its receipt')
+    preflight = api.preflight_runtime()
+    evidence = BASE / ('capacity-recovery-' + datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%S%f'))
+    evidence.mkdir()
+    write(evidence / 'intent.json', {'status': 'prepared', 'roots': roots, 'proofs': proofs,
+          'policy': 'Resume original sessions; preserve live children; fresh locales barred until verified recovery progress.'})
+    destination.mkdir()
+    for name in ('finalize-localizations.py', 'monitor-localization.py', 'validate-localization-assets.py', 'localization_inventory.py'):
+        shutil.copy2(ROOT / 'scripts' / name, destination / name)
+    manifest = dict(old, version=VERSION, preparedAt=now(), previousManifest=str(old_path))
+    manifest['files'] = {**old['files'], str(old_path): sha(old_path), **{str(p): sha(p) for p in destination.glob('*.py')}}
+    write(destination / 'manifest.json', manifest)
+    old_pid = state.get('pid')
+    old_process = process_inventory().get(old_pid)
+    if old_process:
+        if str(BASE / previous_version / 'finalize-localizations.py') + ' run' not in old_process[1]:
+            raise ValueError('Old observer identity differs')
+        if process_inventory().get(old_pid) != old_process:
+            raise ValueError('Old observer identity changed before handoff')
+        os.kill(old_pid, signal.SIGTERM)
+        for _ in range(50):
+            if process_exited(old_pid):
+                break
+            time.sleep(.1)
+        else:
+            raise ValueError('Old observer has not exited')
+    with (BASE / 'coordinator.lock').open('a+') as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        state = read(BASE / 'state.json')
+        (evidence / 'state.before.json').write_bytes((BASE / 'state.json').read_bytes())
+        # Revalidate against the stopped observer's final state; no stale guard clearing.
+        if set(a['locale'] for a in state['alerts']) != set(roots) or any(a['reason'] != reason for a in state['alerts']):
+            raise ValueError('Guard changed during observer handoff')
+        proofs = {l: validate_capacity_checkpoint(l, state['tasks'][l], state, api) for l in roots}
+        processes = process_inventory()
+        survivors = []
+        for locale, task in state['tasks'].items():
+            if task['status'] != 'running':
+                continue
+            attempt = Path(task['activeAttempt'])
+            launch_info = read(attempt / 'launch.json')
+            process = processes.get(task['workerPid'])
+            command = process[1] if process else ' '.join(launch_info['command'])
+            if not command.startswith(CODEX + ' exec ') or str(attempt / 'result.txt') not in command or (launch_info['sessionId'] and launch_info['sessionId'] not in command):
+                raise ValueError('Surviving request identity mismatch')
+            task['adoptFrom'] = {'pid': task['workerPid'], 'command': command, 'attempt': str(attempt)}
+            survivors.append(locale)
+        for locale, proof in proofs.items():
+            task = state['tasks'][locale]
+            task.update(status='queued', capacityRecovery={**proof, 'pending': True, 'preparedAt': now()})
+            task.pop('error', None)
+        state.update(pid=None, status='capacity-recovery-ready', executionVersion=VERSION,
+                     alerts=[], dispatchHeld=False, capacityRecovery=str(evidence), updatedAt=now())
+        write(evidence / 'receipt.json', {'status': 'same-session-resume-prepared', 'proofs': proofs,
+              'adoptedAssignments': survivors, 'frozenRunner': str(TOOL), 'newModelRequests': 0,
+              'usage': 'Original failed attempt ledgers retained unchanged; future attempts use session usage deltas.'})
+        write(BASE / 'state.json', state)
+    print(json.dumps({'receipt': str(evidence), 'frozenRunner': str(TOOL), 'roots': roots, 'adopted': survivors}))
 
 
 class AdoptedRequest:
@@ -1241,6 +1389,14 @@ def launch(locale, task, state):
         command += ['resume', session]
     command += ['--model', MODEL, '--json', '-o', str(attempt / 'result.txt'), '-']
     prompt = continuation(locale, phase) if session else bootstrap(locale, phase)
+    recovery = task.get('capacityRecovery', {})
+    if recovery.get('pending'):
+        prompt += f'''\nThe previous native request ended with explicit model-capacity failure, not an editorial failure.
+Your SAME session has {recovery['reviewedBefore']} / {recovery['total']} hash-verified semantic IDs already read.
+Preserve those receipts and reuse retained instructions/glossary. Do not reread accepted packets.
+Continue at the next unread packet. If all IDs are read, finish the consolidated proposal/handoff
+from your recorded findings without another full read. Preserve all earlier cycle outputs.
+'''
     (attempt / 'prompt.txt').write_text(prompt)
     write(attempt / 'launch.json', {'command': command, 'sessionId': session, 'usageBefore': usage(session),
           'reviewedBefore': packet(locale)['reviewed'], 'at': now(), 'model': MODEL, 'reasoning': 'medium'})
@@ -1368,6 +1524,14 @@ def supervise():
                         task.update(status='needs-attention', error=str(error), workerPid=None)
                         state['alerts'].append({'locale': locale, 'reason': str(error)})
                     del children[locale]
+            for locale, task in state['tasks'].items():
+                if task.get('capacityRecovery', {}).get('pending') and task['status'] != 'needs-attention':
+                    try:
+                        confirm_capacity_progress(locale, task)
+                    except Exception as error:
+                        alert = {'locale': locale, 'reason': str(error)}
+                        if alert not in state['alerts']:
+                            state['alerts'].append(alert)
             draft_blocked = any(t.get('status') == 'needs-attention' or t.get('repairPending') for t in draft['tasks'].values())
             blocked = bool(state['alerts']) or draft_blocked
             capacity = max(0, 6 - reservations - len(children))
@@ -1414,7 +1578,7 @@ def status():
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest='command', required=True)
-    for name in ('prepare', 'run', 'status', 'resume-findings', 'resume-identical-handoff', 'resume-closure-findings', 'resume-runtime-checkpoints', 'resume-cost-guard', 'upgrade-recovery-measurement', 'resume-report-boundaries'):
+    for name in ('prepare', 'run', 'status', 'resume-findings', 'resume-identical-handoff', 'resume-closure-findings', 'resume-runtime-checkpoints', 'resume-cost-guard', 'upgrade-recovery-measurement', 'resume-report-boundaries', 'resume-capacity-failures'):
         sub.add_parser(name)
     for name in ('next', 'record'):
         p = sub.add_parser(name)
@@ -1443,6 +1607,8 @@ def main():
         upgrade_recovery_measurement()
     elif args.command == 'resume-report-boundaries':
         resume_report_boundaries()
+    elif args.command == 'resume-capacity-failures':
+        resume_capacity_failures()
     elif args.command == 'next':
         next_packet(args.locale)
     elif args.command == 'record':

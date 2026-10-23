@@ -699,3 +699,31 @@ review rows/regressions and leaves the latter queued. Missing, extra, duplicate
 or substituted findings/reads and decisions without evidence are rejected.
 Run `scripts/test-editorial-reconciliation.py` for these deterministic guards;
 these tests do not establish model quality, game rendering or runtime readiness.
+
+Explicit model-capacity recovery (October 23):
+`scripts/finalize-localizations.py resume-capacity-failures` accepts only a recorded
+native `turn.failed` with the exact model-capacity message, original session,
+unique failed-attempt ledger and unchanged source/target packet prefix. It verifies
+every saved semantic receipt against its immutable packet, actual canonical rows,
+candidate fingerprint and session. A generic network error, unknown outcome,
+changed source, duplicate ledger or instruction reread remains blocked. No model
+is changed and no previous usage is discarded or counted twice.
+
+Recovery freezes a new complete runner/dependency version before handing over only
+the exact local observer. Surviving native requests retain their PIDs, sessions
+and old immutable helpers. The new observer resumes failed locales in their own
+sessions, leaving a fully read locale to finish its recorded findings/handoff and
+a partly read locale to request its next unread packet. It also continues existing
+queued work within the shared six-slot limit. Fresh locales remain barred until
+each recovered session records new semantic progress or a validated full semantic
+handoff. A new failure is guarded again; there is no automatic retry loop.
+
+`capacity-recovery-*/intent.json`, `state.before.json`, `receipt.json` and
+`observer-launch.json` preserve the observer/request identities and saved evidence.
+State publication is one atomic replacement after immutable evidence preparation;
+these files are not a filesystem transaction. If preparation or launch fails,
+inspect the version/receipt/state and exact surviving PIDs before any retry. An
+existing execution version refuses blind repetition. Regression: a 100%-read
+locale and a 26%-read locale both fail from capacity while two other workers live;
+resume the same sessions with intact usage/coverage, adopt both survivors, and
+prevent a fresh-language launch until both recovery progress gates pass.

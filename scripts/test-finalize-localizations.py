@@ -65,6 +65,129 @@ assert (base/'six-overlapped').exists()
                     self.assertIsNone(launch['sessionId'])
                     self.assertNotIn('resume', launch['command'])
 
+    def test_capacity_failure_requires_exact_session_terminal_ledger_and_saved_prefix(self):
+        with tempfile.TemporaryDirectory() as temp:
+            directory = Path(temp).resolve()
+            attempt = directory / 'attempts/semantic/0001'
+            attempt.mkdir(parents=True)
+            (directory / 'packets').mkdir()
+            (directory / 'coverage').mkdir()
+            M.write(directory / 'inputs.json', {'fixture': True})
+            row = {'uid': 'u1', 'id': 'A', 'source': 'Original', 'target': 'Existing target'}
+            packet = directory / 'packets/first.json'
+            M.write(packet, {'candidateSha256': 'candidate', 'rows': [row]})
+            receipt = directory / 'coverage/00000.json'
+            value = {'candidateSha256': 'candidate', 'reviewerSession': 'own-session', 'packetSha256': M.sha(packet),
+                     'sourceTargetPacket': str(packet), 'reviewedIds': ['A'], 'status': 'semantically-read', 'contextChecks': ['read']}
+            M.write(receipt, value)
+            M.write(attempt / 'launch.json', {'sessionId': None})
+            failure = {'type': 'turn.failed', 'error': {'message': 'Selected model is at capacity. Please try a different model.'}}
+            def events(terminal):
+                (attempt / 'events.jsonl').write_text(json.dumps({'type': 'thread.started', 'thread_id': 'own-session'})+'\n'+json.dumps(terminal)+'\n')
+            events(failure)
+            task = {'status': 'needs-attention', 'phase': 'semantic', 'workerPid': None, 'activeAttempt': str(attempt),
+                    'error': 'Failed/unknown CLI result or wrong session; no automatic replacement', 'sessions': {'semantic': 'own-session'}}
+            record = {'attempt': str(attempt), 'sessionId': 'own-session', 'exitCode': 1, 'outcome': 'CLI exited; checkpoint validation pending'}
+            state = {'attempts': [record]}
+            api = SimpleNamespace(audit_events=lambda *args: [], selected_rows=lambda _: (directory, {'candidateSha256': 'candidate'}, [row]))
+            proof = M.validate_capacity_checkpoint('x', task, state, api)
+            self.assertEqual(proof['reviewedBefore'], 1)
+            self.assertEqual(proof['sessionId'], 'own-session')
+            events({'type': 'turn.failed', 'error': {'message': 'Network error'}})
+            with self.assertRaisesRegex(ValueError, 'explicit terminal model-capacity'):
+                M.validate_capacity_checkpoint('x', task, state, api)
+            events(failure)
+            task['sessions']['semantic'] = 'other-session'
+            with self.assertRaisesRegex(ValueError, 'session identity differs'):
+                M.validate_capacity_checkpoint('x', task, state, api)
+            task['sessions']['semantic'] = 'own-session'
+            state['attempts'].append(dict(record))
+            with self.assertRaisesRegex(ValueError, 'ledger absent, ambiguous'):
+                M.validate_capacity_checkpoint('x', task, state, api)
+            state['attempts'].pop()
+            wrong = dict(value, reviewedIds=['unread'])
+            M.write(receipt, wrong)
+            with self.assertRaisesRegex(ValueError, 'actually reviewed packets'):
+                M.validate_capacity_checkpoint('x', task, state, api)
+            M.write(receipt, value)
+            row['target'] = 'Changed target'
+            with self.assertRaisesRegex(ValueError, 'exact canonical source/target prefix'):
+                M.validate_capacity_checkpoint('x', task, state, api)
+
+    def test_capacity_recovery_blocks_fresh_locales_until_real_progress_or_valid_handoff(self):
+        task = {'phase': 'semantic', 'sessions': {'semantic': 'same'},
+                'capacityRecovery': {'pending': True, 'sessionId': 'same', 'reviewedBefore': 2}}
+        state = {'tasks': {'x': task}, 'alerts': []}
+        self.assertFalse(M.fresh_locale_allowed(state))
+        with patch.object(M, 'packet', return_value={'reviewed': 2}):
+            M.confirm_capacity_progress('x', task)
+        self.assertTrue(task['capacityRecovery']['pending'])
+        with tempfile.TemporaryDirectory() as temp, patch.object(M, 'BASE', Path(temp)), patch.object(M, 'packet', return_value={'reviewed': 3}):
+            coverage = Path(temp) / 'locales/x/coverage'
+            coverage.mkdir(parents=True)
+            M.write(coverage / '0.json', {'reviewerSession': 'same'})
+            M.confirm_capacity_progress('x', task)
+        self.assertFalse(task['capacityRecovery']['pending'])
+        self.assertTrue(M.fresh_locale_allowed(state))
+        task['capacityRecovery']['pending'] = True
+        task['phase'] = 'independent'
+        M.confirm_capacity_progress('x', task)
+        self.assertFalse(task['capacityRecovery']['pending'])
+        task['repairPending'] = True
+        self.assertFalse(M.fresh_locale_allowed(state))
+
+    def test_capacity_observer_handoff_adopts_survivor_and_failure_before_state_never_dispatches(self):
+        for fail_publication in (False, True):
+            with self.subTest(fail_publication=fail_publication), tempfile.TemporaryDirectory() as temp:
+                root = Path(temp)
+                base = root / 'finalization'
+                (base / 'old').mkdir(parents=True)
+                (root / 'scripts').mkdir()
+                for name in ('finalize-localizations.py', 'monitor-localization.py', 'validate-localization-assets.py', 'localization_inventory.py'):
+                    (root / 'scripts' / name).write_text('# frozen fixture\n')
+                M.write(base / 'old/manifest.json', {'files': {}, 'locales': ['x', 'y']})
+                attempt = base / 'locales/y/attempts/semantic/0001'
+                attempt.mkdir(parents=True)
+                M.write(attempt / 'launch.json', {'sessionId': 'live-session', 'command': [M.CODEX, 'exec', 'resume', 'live-session', '-o', str(attempt / 'result.txt')]})
+                command = M.CODEX + ' exec resume live-session -o ' + str(attempt / 'result.txt')
+                error = 'Failed/unknown CLI result or wrong session; no automatic replacement'
+                state = {'executionVersion': 'old', 'pid': None, 'alerts': [{'locale': 'x', 'reason': error}],
+                    'attempts': [{'attempt': 'failed', 'usage': {'input_tokens': 123}}], 'tasks': {
+                        'x': {'status': 'needs-attention', 'phase': 'semantic', 'error': error},
+                        'y': {'status': 'running', 'phase': 'semantic', 'workerPid': 999, 'activeAttempt': str(attempt)}}}
+                M.write(base / 'state.json', state)
+                before = (base / 'state.json').read_bytes()
+                real_write = M.write
+                def guarded_write(path, value):
+                    if fail_publication and Path(path) == base / 'state.json':
+                        raise OSError('injected final state failure')
+                    real_write(path, value)
+                with patch.object(M, 'BASE', base), patch.object(M, 'ROOT', root), patch.object(M, 'VERSION', 'new'), \
+                     patch.object(M, 'TOOL', base / 'new/finalize-localizations.py'), \
+                     patch.object(M, 'module', return_value=SimpleNamespace(preflight_runtime=lambda: None)), \
+                     patch.object(M, 'validate_capacity_checkpoint', return_value={'sessionId': 'saved', 'reviewedBefore': 1, 'total': 2}), \
+                     patch.object(M, 'process_inventory', return_value={999: (1, command)}), \
+                     patch.object(M, 'write', side_effect=guarded_write), patch.object(M.subprocess, 'Popen') as dispatch, \
+                     patch.object(M.os, 'kill') as kill, contextlib.redirect_stdout(io.StringIO()):
+                    if fail_publication:
+                        with self.assertRaisesRegex(OSError, 'injected final state'):
+                            M.resume_capacity_failures()
+                        self.assertEqual((base / 'state.json').read_bytes(), before)
+                        self.assertTrue((base / 'new/manifest.json').exists())
+                        self.assertEqual(len(list(base.glob('capacity-recovery-*/receipt.json'))), 1)
+                        with self.assertRaisesRegex(ValueError, 'Recovery version already exists'):
+                            M.resume_capacity_failures()
+                    else:
+                        M.resume_capacity_failures()
+                        result = M.read(base / 'state.json')
+                        self.assertEqual(result['tasks']['y']['adoptFrom']['pid'], 999)
+                        self.assertEqual(result['tasks']['y']['adoptFrom']['command'], command)
+                        self.assertEqual(result['tasks']['x']['status'], 'queued')
+                        self.assertTrue(result['tasks']['x']['capacityRecovery']['pending'])
+                        self.assertEqual(result['attempts'], state['attempts'])
+                    dispatch.assert_not_called()
+                    kill.assert_not_called()
+
     def test_unknown_session_and_usage_are_not_zero_or_repeated(self):
         self.assertIsNone(M.usage_delta(None, {'input_tokens': 1}))
         start = {'input_tokens': 100, 'cached_input_tokens': 50, 'output_tokens': 10, 'reasoning_output_tokens': 2}
