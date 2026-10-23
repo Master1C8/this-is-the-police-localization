@@ -1,0 +1,27 @@
+{
+  "inputSha256": "9508cad50a3eee158754a9e0752d90ae00d932698cf94035814748c384d2ee2d",
+  "outputSha256": "7b379fe3987266458c8758631617b109f1a933510b63b22edc1a5bbe0a360d7b",
+  "changedMethods": [
+    "System.Void GoogleDataConnector::GetAllData()",
+    "System.Void GoogleDataConnector::LoadDataFromWebRequest(ISheetDataLoader,System.String,UnityEngine.WWW)",
+    "System.Boolean InvestigationDatabase::CheckForLanguageExclusivity(InvestigationData)",
+    "System.Void TextDatabase::ApplyLanguageChange(UnityEngine.SystemLanguage)",
+    "System.Void TextDatabase::ChangeCulture(UnityEngine.SystemLanguage)",
+    "System.String TextDatabase::LocalizeVnrLiteral(System.String,System.String,System.Boolean)",
+    "System.Boolean ClearCacheButton/\u003CClearCacheCoroutine\u003Ec__IteratorE::MoveNext()",
+    "System.Void UpdateDataButton::Update()",
+    "System.Void GameSettings::set_Current(GameSettings)",
+    "System.String NewspaperManager::GetDefaultTitle(NewspaperTypes)",
+    "System.Void WildCorruptionist::GamOver(System.Boolean)",
+    "System.Void UITextLocalizer::Localize()",
+    "System.Boolean UITextLocalizer::ShouldLocalizeVnrUI()",
+    "System.Void VersionNumberObject::Awake()",
+    "System.Void CDPlayer::UpdateLCD()",
+    "System.Void TMPro.TMP_Text::set_font(TMPro.TMP_FontAsset)",
+    "System.Void TMPro.TextMeshPro::OnEnable()",
+    "System.Void TMPro.TextMeshProUGUI::OnEnable()"
+  ],
+  "addedFields": [],
+  "unchangedWindowsMethods": 12970,
+  "readbackExact": true
+}

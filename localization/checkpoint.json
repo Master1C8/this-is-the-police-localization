@@ -1589,5 +1589,25 @@
     },
     "scope": "24 available languages; installer applies only the chosen language. Root site metadata added; all 437 original ZIP entries unchanged.",
     "remainingSeparateWork": "Website installation guide integration and social announcements. No deployment or announcement performed."
+  },
+  "projectCleanup": {
+    "status": "partial: two root-owned Windows fixtures require administrator deletion",
+    "evidence": "localization/checks/project-cleanup-20261024/result.json",
+    "beforeGiB": 622.86,
+    "afterGiB": 16.2,
+    "removedGiB": 606.66,
+    "preserved": "Sources, translations, translation exports, review evidence and both published final installer directories. Final 277 file hashes unchanged.",
+    "remainingBlocked": [
+      {
+        "path": ".tooling/windows-probe/source",
+        "ownerUid": 0,
+        "duKiB": 17184
+      },
+      {
+        "path": ".tooling/windows-probe/source-v2",
+        "ownerUid": 0,
+        "duKiB": 122284
+      }
+    ]
   }
 }

@@ -1,0 +1,42 @@
+{
+  "originalMacSha256": "f304141b34f58dc6ec7302c70f461da22deca20045499ef6c4994ae2ecf61185",
+  "localizedMacSha256": "5fb74d9d53e7b98687a6931611527149cde21b4e430608ff50043df4931c4c78",
+  "windowsSha256": "7cdb001f385ef820ed0b265edd30f5d9ccff103da7fa3d6b3078df8bc067a5dc",
+  "outputSha256": "6a619eef80323062abce1545367231384e3de88268aec0991532c4ab88df6510",
+  "changedObjects": [
+    25,
+    35,
+    47,
+    48,
+    57,
+    60,
+    65,
+    74,
+    76
+  ],
+  "mergedNativeComponents": [
+    47,
+    57,
+    60,
+    65,
+    74,
+    76
+  ],
+  "addedObjects": [
+    381,
+    382,
+    383,
+    384,
+    385,
+    386,
+    387,
+    388,
+    389
+  ],
+  "readbackExact": true,
+  "originalWindowsIdentities": {
+    "originalObjects": 380,
+    "appendedObjects": 0,
+    "allPerObjectScriptIdentitiesExact": true
+  }
+}

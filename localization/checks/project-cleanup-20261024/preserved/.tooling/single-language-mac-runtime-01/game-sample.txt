@@ -1,0 +1,32 @@
+Analysis of sampling Police (pid 84968) every 1 millisecond
+Process:         Police [84968]
+Path:            /Users/USER/*/This Is the Police VN Revival.app/Contents/MacOS/Police
+Load Address:    0x100000000
+Identifier:      Police
+Version:         ???
+Code Type:       ARM64
+Parent Process:  launchd [1]
+Target Type:     live task
+
+Date/Time:       2026-10-24 00:13:48.338 +0700
+Launch Time:     2026-10-24 00:12:39.697 +0700
+OS Version:      macOS 27.0.1 (26A434)
+Report Version:  7
+Analysis Tool:   /usr/bin/sample
+
+Physical footprint:         200K
+Physical footprint (peak):  200K
+Idle exit:                  untracked
+----
+
+Call graph:
+    859 Thread_1721143: Main Thread   DispatchQueue_<multiple>
+      859 ???  (in Rosetta Runtime Routines)  [0x7ff7ffcfed00]
+
+Total number in stack (recursive counted multiple, when >=5):
+
+Sort by top of stack, same collapsed (when >= 5):
+        ???  (in Rosetta Runtime Routines)  [0x7ff7ffcfed00]        859
+
+Binary images description not available
+

@@ -1,0 +1,2 @@
+$repo='\\Mac\Home\Desktop\This is police'
+@{utc=[DateTime]::UtcNow.ToString('o');workers=@(Get-CimInstance Win32_Process|Where-Object {$_.Name -eq 'powershell.exe' -and $_.CommandLine.Contains('VnrPoliceSingle-01')}|Select-Object ProcessId,ParentProcessId,CreationDate,ReadTransferCount,WriteTransferCount);dirs=@(Get-ChildItem 'C:\Users\antonkrutov\AppData\Local\VNRevival\ThisIsThePolice' -Directory|Select-Object Name)}|ConvertTo-Json -Depth 6|Set-Content "$repo\.tooling\windows-probe\single-progress-01.json"

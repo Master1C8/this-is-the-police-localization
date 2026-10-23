@@ -1,0 +1,27 @@
+[
+    {
+        "Name":  "GalaxyClientService.log",
+        "Length":  3956525,
+        "LastWriteTime":  "\/Date(1792770315712)\/"
+    },
+    {
+        "Name":  "GalaxyUpdater-BackgroundNormal.log",
+        "Length":  660181,
+        "LastWriteTime":  "\/Date(1792770145352)\/"
+    },
+    {
+        "Name":  "GalaxyUpdater-BackgroundPrefetch.log",
+        "Length":  389751,
+        "LastWriteTime":  "\/Date(1792769892243)\/"
+    },
+    {
+        "Name":  "CommunicationServiceInitialization.log",
+        "Length":  29869,
+        "LastWriteTime":  "\/Date(1792769528997)\/"
+    },
+    {
+        "Name":  "CommunicationService.log",
+        "Length":  2164813,
+        "LastWriteTime":  "\/Date(1792769526690)\/"
+    }
+]

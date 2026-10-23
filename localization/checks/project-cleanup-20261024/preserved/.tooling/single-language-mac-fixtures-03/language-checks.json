@@ -1,0 +1,24 @@
+{
+  "boundary" : "Real system bspatch, installer filesystem transactions, catalog validation and language switching. Synthetic game contents replace Unity; runtime startup tested separately.",
+  "checks" : [
+    "Only the selected language is installed; no full language library",
+    "First selection actually applied",
+    "Failure after selected package reached",
+    "Failed language switch retained prior selected language and complete app",
+    "Switch applied the other language rather than retaining the first",
+    "Selected site\/runtime pair persisted in installed ownership receipt",
+    "Unchanged repeat after verified switch is idempotent",
+    "Inactive pack update does not reinstall the selected language",
+    "Library update preserved active-language output",
+    "Original library restored after verified update",
+    "Source remains unchanged through both installations and failed switch",
+    "Wrong intermediate hash rejected after actual base patch, with other catalog\/source guards satisfied",
+    "Intermediate failure preserved selected package",
+    "Unknown selection rejected",
+    "Damaged distribution is rejected before installation",
+    "Modified selected-language file protected from replacement",
+    "Unknown modification preserved"
+  ],
+  "count" : 17,
+  "status" : "pass"
+}

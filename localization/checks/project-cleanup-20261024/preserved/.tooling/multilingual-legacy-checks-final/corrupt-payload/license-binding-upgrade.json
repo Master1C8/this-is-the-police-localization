@@ -1,0 +1,6 @@
+{
+  "parentManifestSha256": "9c73eb830092ae8a39107005d823882f3453d89e2ec6c4e796154fc09c51aca4",
+  "newManifestSha256": "6840314c91e5ccbcb7abd65741cfea3f0b4587943de99e68d473aea2f7dd9b05",
+  "patchesChanged": false,
+  "reason": "Bind all font license/provenance files so installer validates and delivers them into localized game copy."
+}

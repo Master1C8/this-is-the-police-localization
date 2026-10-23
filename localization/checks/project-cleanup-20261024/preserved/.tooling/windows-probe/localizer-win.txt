@@ -1,0 +1,87 @@
+TMPro.TextMeshProUGUI UITextLocalizer::Text
+System.String UITextLocalizer::TextId
+System.Void UITextLocalizer::.ctor()
+IL_0000: ldarg.0
+IL_0001: call System.Void UnityEngine.MonoBehaviour::.ctor()
+IL_0006: ret
+System.Void UITextLocalizer::Reset()
+IL_0000: ldarg.0
+IL_0001: ldarg.0
+IL_0002: call !!0 UnityEngine.Component::GetComponent<TMPro.TextMeshProUGUI>()
+IL_0007: stfld TMPro.TextMeshProUGUI UITextLocalizer::Text
+IL_000c: ret
+System.Void UITextLocalizer::OnEnable()
+IL_0000: ldarg.0
+IL_0001: call System.Void UITextLocalizer::Localize()
+IL_0006: ret
+System.Void UITextLocalizer::Localize()
+IL_0000: ldarg.0
+IL_0001: call System.Boolean UITextLocalizer::ShouldLocalizeVnrUI()
+IL_0006: brtrue IL_000c
+IL_000b: ret
+IL_000c: ldarg.0
+IL_000d: ldfld TMPro.TextMeshProUGUI UITextLocalizer::Text
+IL_0012: ldnull
+IL_0013: call System.Boolean UnityEngine.Object::op_Equality(UnityEngine.Object,UnityEngine.Object)
+IL_0018: brtrue IL_0028
+IL_001d: ldarg.0
+IL_001e: ldfld System.String UITextLocalizer::TextId
+IL_0023: brtrue IL_0029
+IL_0028: ret
+IL_0029: ldarg.0
+IL_002a: ldfld TMPro.TextMeshProUGUI UITextLocalizer::Text
+IL_002f: ldarg.0
+IL_0030: ldfld System.String UITextLocalizer::TextId
+IL_0035: call System.String TextDatabase::GetLocalizedText(System.String)
+IL_003a: callvirt System.Void TMPro.TMP_Text::set_text(System.String)
+IL_003f: ret
+System.Boolean UITextLocalizer::ShouldLocalizeVnrUI()
+IL_0000: ldarg.0
+IL_0001: ldfld System.String UITextLocalizer::TextId
+IL_0006: brfalse IL_009f
+IL_000b: ldarg.0
+IL_000c: ldfld System.String UITextLocalizer::TextId
+IL_0011: ldstr "VNR_UI_"
+IL_0016: callvirt System.Boolean System.String::StartsWith(System.String)
+IL_001b: brfalse IL_009f
+IL_0020: ldarg.0
+IL_0021: ldfld TMPro.TextMeshProUGUI UITextLocalizer::Text
+IL_0026: ldnull
+IL_0027: call System.Boolean UnityEngine.Object::op_Equality(UnityEngine.Object,UnityEngine.Object)
+IL_002c: brtrue IL_00a1
+IL_0031: call TextDatabase TextDatabase::get_Instance()
+IL_0036: ldarg.0
+IL_0037: ldfld System.String UITextLocalizer::TextId
+IL_003c: ldloca V_0
+IL_0040: callvirt System.Boolean BaseDatabase`2<TextDatabase,TextData>::TryGetValue(System.String,!1&)
+IL_0045: brfalse IL_00a1
+IL_004a: ldloc V_0
+IL_004e: ldfld System.String[] TextData::Texts
+IL_0053: stloc V_1
+IL_0057: ldloc V_1
+IL_005b: brfalse IL_00a1
+IL_0060: ldloc V_1
+IL_0064: ldlen
+IL_0065: conv.i4
+IL_0066: ldc.i4.8
+IL_0067: ble IL_00a1
+IL_006c: ldarg.0
+IL_006d: ldfld TMPro.TextMeshProUGUI UITextLocalizer::Text
+IL_0072: callvirt System.String TMPro.TMP_Text::get_text()
+IL_0077: stloc V_2
+IL_007b: ldloc V_2
+IL_007f: ldloc V_1
+IL_0083: ldc.i4.0
+IL_0084: ldelem.ref
+IL_0085: call System.Boolean System.String::op_Equality(System.String,System.String)
+IL_008a: brtrue IL_009f
+IL_008f: ldloc V_2
+IL_0093: ldloc V_1
+IL_0097: ldc.i4.8
+IL_0098: ldelem.ref
+IL_0099: call System.Boolean System.String::op_Equality(System.String,System.String)
+IL_009e: ret
+IL_009f: ldc.i4.1
+IL_00a0: ret
+IL_00a1: ldc.i4.0
+IL_00a2: ret

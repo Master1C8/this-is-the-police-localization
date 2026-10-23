@@ -1,0 +1,199 @@
+{
+  "status": "pass",
+  "catalogSha256": "70f453375a8741a8315d891e54df3e7e369023d07657bc812d7bcd0386a2aca6",
+  "results": [
+    {
+      "locale": "ru",
+      "runtimeValue": 1000,
+      "runtimeLocale": "RussianVNRevival",
+      "result": "pass",
+      "assemblySha256": "7a5d41c31ba00776be22b57cf90cec60a067aa7c350e291950a00a8550969f8e",
+      "logSha256": "52119e04af475cc1cece21f40af9e04f7074c51009b671ad51cc25d31c326a65"
+    },
+    {
+      "locale": "it",
+      "runtimeValue": 1006,
+      "runtimeLocale": "ItalianVNRevival",
+      "result": "pass",
+      "assemblySha256": "a2d908ae5544af6e9c3322e71435ef486ddb8a14cc1b2b0a28e4a43b9b5da428",
+      "logSha256": "6e0074f3b1fee90845041e743b2d13ac650abe99b8b370102f00ff9feb333635"
+    },
+    {
+      "locale": "id",
+      "runtimeValue": 1009,
+      "runtimeLocale": "IndonesianVNRevival",
+      "result": "pass",
+      "assemblySha256": "87d8039b4d682e02ee31cd0ad1845b72b120ae6c259529789205844245f7fa0f",
+      "logSha256": "cf892b4e15811b154250f62371554c9c6d7253f7bd7329afd5952fb5a91e1014"
+    },
+    {
+      "locale": "nl",
+      "runtimeValue": 1014,
+      "runtimeLocale": "DutchVNRevival",
+      "result": "pass",
+      "assemblySha256": "8d4b5412b60738263e357cabf4ed518db319af2966713711c00efa9e5cf58b9e",
+      "logSha256": "ff782bf28c022ee0c0b6ece3434baf5a9d7ac41145a55b3c403e3f7fe1a3c6e7"
+    },
+    {
+      "locale": "tr",
+      "runtimeValue": 1003,
+      "runtimeLocale": "TurkishVNRevival",
+      "result": "pass",
+      "assemblySha256": "34c584a2ecf4ac2b2172598629bf94b1107271e0440b683243b043f214490993",
+      "logSha256": "beb3f21970617260acb8a570217f9f0924e426e77b2e650dbbf7d725fdc2410b"
+    },
+    {
+      "locale": "cs",
+      "runtimeValue": 1012,
+      "runtimeLocale": "CzechVNRevival",
+      "result": "pass",
+      "assemblySha256": "6271a1c4c105dcc2cccdf55887646704a1d94c1b8ae797e269eaf897181de118",
+      "logSha256": "531906faf6fcd935ee57606f06795ac25d45039d944a78ad12434ee7a5c08ea6"
+    },
+    {
+      "locale": "hu",
+      "runtimeValue": 1013,
+      "runtimeLocale": "HungarianVNRevival",
+      "result": "pass",
+      "assemblySha256": "44524ebb2fa720ed77c2498c56f4bf6c44d1edc1d30387eea586477658c18cd1",
+      "logSha256": "047ed98d13326fc69762a07a807b0b3d6abfc26fae881f09ffde57fcb3da6c04"
+    },
+    {
+      "locale": "ro",
+      "runtimeValue": 1016,
+      "runtimeLocale": "RomanianVNRevival",
+      "result": "pass",
+      "assemblySha256": "d0e57bf4552f0fdce928b56fa147ca0f5880dc4a76eb625edfcd4ccde8545296",
+      "logSha256": "c98e67292fa6c3d197ba503e2c49a832cf711e43c2e2bcabde6d51527229833d"
+    },
+    {
+      "locale": "ar",
+      "runtimeValue": 1011,
+      "runtimeLocale": "ArabicVNRevival",
+      "result": "pass",
+      "assemblySha256": "1cbf296fb43800bd124767673c76fa548dd166c6b13da16502f3612862d44990",
+      "logSha256": "9754ab0fc45d9d54249ce6fc40898702c17381ca81ed1ffbd8ea4c5448cf1689"
+    },
+    {
+      "locale": "es-419",
+      "runtimeValue": 1001,
+      "runtimeLocale": "SpanishLatinVNRevival",
+      "result": "pass",
+      "assemblySha256": "f20f817650fe24593f977a86517c84e31a4f60622e2575560399d4c2807eb3d7",
+      "logSha256": "d2e436169a144e81420e9de62d9489e659b7e7860537a5e77b9616a9e89d0a66"
+    },
+    {
+      "locale": "ko",
+      "runtimeValue": 1002,
+      "runtimeLocale": "KoreanVNRevival",
+      "result": "pass",
+      "assemblySha256": "51b4201d12dbb321e8ba201e2b570872e2f8191eef39a71ba289d84b1f464584",
+      "logSha256": "92ffaad819302ffd6f3171329b1fd077c4bd9f36d0755d9350c325f292bb4e5c"
+    },
+    {
+      "locale": "pl",
+      "runtimeValue": 1004,
+      "runtimeLocale": "PolishVNRevival",
+      "result": "pass",
+      "assemblySha256": "79e43f1b8d6a4b9313ecdaa2bd6a2d31f8b7ca1957e7722f0fcdabb9a401c4f2",
+      "logSha256": "0e2b427b98dcb2fac059c346f66f12cc274bf73a1dc675a43f802a46d866312b"
+    },
+    {
+      "locale": "zh-TW",
+      "runtimeValue": 1005,
+      "runtimeLocale": "ChineseTraditionalVNRevival",
+      "result": "pass",
+      "assemblySha256": "6988f2a55a9727600493e797abaa916ce09dc2afad10995630e9156b9ca16982",
+      "logSha256": "1e1c7b6bc97d0ef8a2f6feacc608fd3ad88388d0ca24a99a37115445806ddcf5"
+    },
+    {
+      "locale": "th",
+      "runtimeValue": 1007,
+      "runtimeLocale": "ThaiVNRevival",
+      "result": "pass",
+      "assemblySha256": "ad7712eab83958125b5bc834fd1de0f6abcd3bc4c3e182ef089bf62722b6782b",
+      "logSha256": "bb038f6ba93fdacbf0c8f57b25ae5b0bf2d7bd339bbcb9bd3d432f056396a96c"
+    },
+    {
+      "locale": "vi",
+      "runtimeValue": 1008,
+      "runtimeLocale": "VietnameseVNRevival",
+      "result": "pass",
+      "assemblySha256": "3eb642a4a477bb47bb5783fa963c9249a12f17171df14ff8a1e688e5433e2b1e",
+      "logSha256": "1bfd5fe1cb2cec4b7e60c01033f383dabd800306dfbc7b663ba172a8aba7c586"
+    },
+    {
+      "locale": "uk",
+      "runtimeValue": 1010,
+      "runtimeLocale": "UkrainianVNRevival",
+      "result": "pass",
+      "assemblySha256": "b82f754859b7efd0df1721780229d539e1bd3294c4c198eef3a2b9b6d4cba5f0",
+      "logSha256": "ee15fdae9f8bf4bc9d34f8fa64592fc5c22c3f716b12e7cd5dadd864cf67f1e2"
+    },
+    {
+      "locale": "fa",
+      "runtimeValue": 1015,
+      "runtimeLocale": "PersianVNRevival",
+      "result": "pass",
+      "assemblySha256": "d08f3f729ef2a9ae61f94aaece93eb1454880d0673410bd9b3da43f27ea1f0f1",
+      "logSha256": "df21db9733b421d13777b715d3d72eca43ba685d45654396b0bea36cd6fdbbfe"
+    },
+    {
+      "locale": "hi",
+      "runtimeValue": 1017,
+      "runtimeLocale": "HindiVNRevival",
+      "result": "pass",
+      "assemblySha256": "4684e383a94baa0f4971d15de452c8df2b99636826a45368c9aae43980a06433",
+      "logSha256": "e6a24f2417362bdc31ab48cd7647a83136421a37bd731aaf609a3004f8f43be2"
+    },
+    {
+      "locale": "fil",
+      "runtimeValue": 1018,
+      "runtimeLocale": "FilipinoVNRevival",
+      "result": "pass",
+      "assemblySha256": "234efd1304e9a0de3f435b35fe30a35a2dde4d0f7b0fc17743a8d6999c114c49",
+      "logSha256": "ec22d90c7e2b7c8ed12287ab7edd8f5ef4e23bcee56c72d7b5e706be7985bb6c"
+    },
+    {
+      "locale": "el",
+      "runtimeValue": 1019,
+      "runtimeLocale": "GreekVNRevival",
+      "result": "pass",
+      "assemblySha256": "526013b27c5b7806c1fd936147ad911e1d68f34322a1a073d6812b57e1fc7fff",
+      "logSha256": "8ab7e8eccd2632b7a3a182a7e70264538652f2a3a50a12fa8a78ba951a1799a0"
+    },
+    {
+      "locale": "bg",
+      "runtimeValue": 1020,
+      "runtimeLocale": "BulgarianVNRevival",
+      "result": "pass",
+      "assemblySha256": "0850b79d6f885d09fb856f12a0299e79e37527f9546d6a3a3125e8185814ed18",
+      "logSha256": "22974b293618fc49554ae450d497e67ba854fe064f4c4efc3ab08f4961a05d8b"
+    },
+    {
+      "locale": "sr",
+      "runtimeValue": 1021,
+      "runtimeLocale": "SerbianVNRevival",
+      "result": "pass",
+      "assemblySha256": "f2a26d2f5e691d01907497618671c8b5d735b5518befb0f0c4a3a83d5e83d70b",
+      "logSha256": "b148aa0e5dbbc7436c489685d865d2478d62b08fff670e8063554c86b0b348b4"
+    },
+    {
+      "locale": "sw",
+      "runtimeValue": 1022,
+      "runtimeLocale": "SwahiliVNRevival",
+      "result": "pass",
+      "assemblySha256": "21b7b11c563eb68d80c9f95d6485564b977eb84d5ca524bb2130beaf498ea486",
+      "logSha256": "e413b7e066ce4120bcd03df4aebce6454f170ec9c88234674310c49b6c5a54e1"
+    },
+    {
+      "locale": "he",
+      "runtimeValue": 1023,
+      "runtimeLocale": "HebrewVNRevival",
+      "result": "pass",
+      "assemblySha256": "802dd03a3f1881a12790717cd65dd2261b3792523ccdd0c0f5f85f7bcde5bad1",
+      "logSha256": "36a130728b74dac215da3968d988f2d5c20eb16ed2f61df2c2bbbdd81e6f5e7d"
+    }
+  ],
+  "boundary": "Real packaged assembly patches and game Mono; existing-English settings overridden at native publication, selected enum serialized/restored, null-current behavior retained. Uninitialized settings replace the Unity constructor; no game scenes, profiles or saves loaded."
+}

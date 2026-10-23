@@ -1,0 +1,22 @@
+{
+    "dirs":  [
+                 {
+                     "name":  "Game",
+                     "files":  260
+                 },
+                 {
+                     "name":  "Game.stage-7cc1d0a555ac4276aa335879b84d2bbf",
+                     "files":  124
+                 }
+             ],
+    "utc":  "2026-10-23T16:58:58.9744850Z",
+    "workers":  [
+                    {
+                        "ProcessId":  8656,
+                        "ReadTransferCount":  13192046705,
+                        "WriteTransferCount":  4247814288,
+                        "KernelModeTime":  2114531250,
+                        "UserModeTime":  531093750
+                    }
+                ]
+}

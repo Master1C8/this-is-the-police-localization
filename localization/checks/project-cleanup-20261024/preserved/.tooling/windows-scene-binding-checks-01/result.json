@@ -1,0 +1,731 @@
+{
+  "status": "passed",
+  "catalogSha256": "9cc7dd869dd0185e8ece3142298f75361c47e583b21583bf0f5dd79285e36380",
+  "locales": 24,
+  "uniqueScenes": 5,
+  "localizers": 19,
+  "negativeControl": "expected native referent rejection",
+  "results": [
+    {
+      "locale": "ru",
+      "path": "Police_Data/level5",
+      "localizers": 1,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "ru",
+      "path": "Police_Data/level12",
+      "localizers": 5,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "ru",
+      "path": "Police_Data/level13",
+      "localizers": 9,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "ru",
+      "path": "Police_Data/level18",
+      "localizers": 3,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "ru",
+      "path": "Police_Data/level20",
+      "localizers": 1,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "it",
+      "path": "Police_Data/level5",
+      "localizers": 1,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "it",
+      "path": "Police_Data/level12",
+      "localizers": 5,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "it",
+      "path": "Police_Data/level13",
+      "localizers": 9,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "it",
+      "path": "Police_Data/level18",
+      "localizers": 3,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "it",
+      "path": "Police_Data/level20",
+      "localizers": 1,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "id",
+      "path": "Police_Data/level5",
+      "localizers": 1,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "id",
+      "path": "Police_Data/level12",
+      "localizers": 5,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "id",
+      "path": "Police_Data/level13",
+      "localizers": 9,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "id",
+      "path": "Police_Data/level18",
+      "localizers": 3,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "id",
+      "path": "Police_Data/level20",
+      "localizers": 1,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "nl",
+      "path": "Police_Data/level5",
+      "localizers": 1,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "nl",
+      "path": "Police_Data/level12",
+      "localizers": 5,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "nl",
+      "path": "Police_Data/level13",
+      "localizers": 9,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "nl",
+      "path": "Police_Data/level18",
+      "localizers": 3,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "nl",
+      "path": "Police_Data/level20",
+      "localizers": 1,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "tr",
+      "path": "Police_Data/level5",
+      "localizers": 1,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "tr",
+      "path": "Police_Data/level12",
+      "localizers": 5,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "tr",
+      "path": "Police_Data/level13",
+      "localizers": 9,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "tr",
+      "path": "Police_Data/level18",
+      "localizers": 3,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "tr",
+      "path": "Police_Data/level20",
+      "localizers": 1,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "cs",
+      "path": "Police_Data/level5",
+      "localizers": 1,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "cs",
+      "path": "Police_Data/level12",
+      "localizers": 5,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "cs",
+      "path": "Police_Data/level13",
+      "localizers": 9,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "cs",
+      "path": "Police_Data/level18",
+      "localizers": 3,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "cs",
+      "path": "Police_Data/level20",
+      "localizers": 1,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "hu",
+      "path": "Police_Data/level5",
+      "localizers": 1,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "hu",
+      "path": "Police_Data/level12",
+      "localizers": 5,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "hu",
+      "path": "Police_Data/level13",
+      "localizers": 9,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "hu",
+      "path": "Police_Data/level18",
+      "localizers": 3,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "hu",
+      "path": "Police_Data/level20",
+      "localizers": 1,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "ro",
+      "path": "Police_Data/level5",
+      "localizers": 1,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "ro",
+      "path": "Police_Data/level12",
+      "localizers": 5,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "ro",
+      "path": "Police_Data/level13",
+      "localizers": 9,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "ro",
+      "path": "Police_Data/level18",
+      "localizers": 3,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "ro",
+      "path": "Police_Data/level20",
+      "localizers": 1,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "ar",
+      "path": "Police_Data/level5",
+      "localizers": 1,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "ar",
+      "path": "Police_Data/level12",
+      "localizers": 5,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "ar",
+      "path": "Police_Data/level13",
+      "localizers": 9,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "ar",
+      "path": "Police_Data/level18",
+      "localizers": 3,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "ar",
+      "path": "Police_Data/level20",
+      "localizers": 1,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "es-419",
+      "path": "Police_Data/level5",
+      "localizers": 1,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "es-419",
+      "path": "Police_Data/level12",
+      "localizers": 5,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "es-419",
+      "path": "Police_Data/level13",
+      "localizers": 9,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "es-419",
+      "path": "Police_Data/level18",
+      "localizers": 3,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "es-419",
+      "path": "Police_Data/level20",
+      "localizers": 1,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "ko",
+      "path": "Police_Data/level5",
+      "localizers": 1,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "ko",
+      "path": "Police_Data/level12",
+      "localizers": 5,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "ko",
+      "path": "Police_Data/level13",
+      "localizers": 9,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "ko",
+      "path": "Police_Data/level18",
+      "localizers": 3,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "ko",
+      "path": "Police_Data/level20",
+      "localizers": 1,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "pl",
+      "path": "Police_Data/level5",
+      "localizers": 1,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "pl",
+      "path": "Police_Data/level12",
+      "localizers": 5,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "pl",
+      "path": "Police_Data/level13",
+      "localizers": 9,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "pl",
+      "path": "Police_Data/level18",
+      "localizers": 3,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "pl",
+      "path": "Police_Data/level20",
+      "localizers": 1,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "zh-TW",
+      "path": "Police_Data/level5",
+      "localizers": 1,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "zh-TW",
+      "path": "Police_Data/level12",
+      "localizers": 5,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "zh-TW",
+      "path": "Police_Data/level13",
+      "localizers": 9,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "zh-TW",
+      "path": "Police_Data/level18",
+      "localizers": 3,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "zh-TW",
+      "path": "Police_Data/level20",
+      "localizers": 1,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "th",
+      "path": "Police_Data/level5",
+      "localizers": 1,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "th",
+      "path": "Police_Data/level12",
+      "localizers": 5,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "th",
+      "path": "Police_Data/level13",
+      "localizers": 9,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "th",
+      "path": "Police_Data/level18",
+      "localizers": 3,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "th",
+      "path": "Police_Data/level20",
+      "localizers": 1,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "vi",
+      "path": "Police_Data/level5",
+      "localizers": 1,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "vi",
+      "path": "Police_Data/level12",
+      "localizers": 5,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "vi",
+      "path": "Police_Data/level13",
+      "localizers": 9,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "vi",
+      "path": "Police_Data/level18",
+      "localizers": 3,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "vi",
+      "path": "Police_Data/level20",
+      "localizers": 1,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "uk",
+      "path": "Police_Data/level5",
+      "localizers": 1,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "uk",
+      "path": "Police_Data/level12",
+      "localizers": 5,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "uk",
+      "path": "Police_Data/level13",
+      "localizers": 9,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "uk",
+      "path": "Police_Data/level18",
+      "localizers": 3,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "uk",
+      "path": "Police_Data/level20",
+      "localizers": 1,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "fa",
+      "path": "Police_Data/level5",
+      "localizers": 1,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "fa",
+      "path": "Police_Data/level12",
+      "localizers": 5,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "fa",
+      "path": "Police_Data/level13",
+      "localizers": 9,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "fa",
+      "path": "Police_Data/level18",
+      "localizers": 3,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "fa",
+      "path": "Police_Data/level20",
+      "localizers": 1,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "hi",
+      "path": "Police_Data/level5",
+      "localizers": 1,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "hi",
+      "path": "Police_Data/level12",
+      "localizers": 5,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "hi",
+      "path": "Police_Data/level13",
+      "localizers": 9,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "hi",
+      "path": "Police_Data/level18",
+      "localizers": 3,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "hi",
+      "path": "Police_Data/level20",
+      "localizers": 1,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "fil",
+      "path": "Police_Data/level5",
+      "localizers": 1,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "fil",
+      "path": "Police_Data/level12",
+      "localizers": 5,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "fil",
+      "path": "Police_Data/level13",
+      "localizers": 9,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "fil",
+      "path": "Police_Data/level18",
+      "localizers": 3,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "fil",
+      "path": "Police_Data/level20",
+      "localizers": 1,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "el",
+      "path": "Police_Data/level5",
+      "localizers": 1,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "el",
+      "path": "Police_Data/level12",
+      "localizers": 5,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "el",
+      "path": "Police_Data/level13",
+      "localizers": 9,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "el",
+      "path": "Police_Data/level18",
+      "localizers": 3,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "el",
+      "path": "Police_Data/level20",
+      "localizers": 1,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "bg",
+      "path": "Police_Data/level5",
+      "localizers": 1,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "bg",
+      "path": "Police_Data/level12",
+      "localizers": 5,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "bg",
+      "path": "Police_Data/level13",
+      "localizers": 9,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "bg",
+      "path": "Police_Data/level18",
+      "localizers": 3,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "bg",
+      "path": "Police_Data/level20",
+      "localizers": 1,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "sr",
+      "path": "Police_Data/level5",
+      "localizers": 1,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "sr",
+      "path": "Police_Data/level12",
+      "localizers": 5,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "sr",
+      "path": "Police_Data/level13",
+      "localizers": 9,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "sr",
+      "path": "Police_Data/level18",
+      "localizers": 3,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "sr",
+      "path": "Police_Data/level20",
+      "localizers": 1,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "sw",
+      "path": "Police_Data/level5",
+      "localizers": 1,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "sw",
+      "path": "Police_Data/level12",
+      "localizers": 5,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "sw",
+      "path": "Police_Data/level13",
+      "localizers": 9,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "sw",
+      "path": "Police_Data/level18",
+      "localizers": 3,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "sw",
+      "path": "Police_Data/level20",
+      "localizers": 1,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "he",
+      "path": "Police_Data/level5",
+      "localizers": 1,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "he",
+      "path": "Police_Data/level12",
+      "localizers": 5,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "he",
+      "path": "Police_Data/level13",
+      "localizers": 9,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "he",
+      "path": "Police_Data/level18",
+      "localizers": 3,
+      "nativeReferentsExact": true
+    },
+    {
+      "locale": "he",
+      "path": "Police_Data/level20",
+      "localizers": 1,
+      "nativeReferentsExact": true
+    }
+  ],
+  "boundary": "Actual restored native Windows scene files; every added localizer must target a text component in its own original GameObject. Original candidate provides the matching negative control; game rendering remains separate."
+}

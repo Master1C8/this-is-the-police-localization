@@ -1,0 +1,16 @@
+{
+  "executableSha256": "88efac937ce3325a9f2d144d1b5246dd3cd436c0e16bc573af9cc0d9ba294b29",
+  "archiveSha256": "f2efbcce2034787b7f894fd3c419a220dfa5cfbc5af807ef80a4f0cb391ebc10",
+  "archiveBytes": 75979574,
+  "packageBytes": 78258698,
+  "catalogSha256": "9cc7dd869dd0185e8ece3142298f75361c47e583b21583bf0f5dd79285e36380",
+  "sourceHashes": {
+    "installer/Windows/base-provenance.json": "595e39639d771b1925c5e13f504a80802d3cec6e948dd332b1049105df094e61",
+    "installer/Windows/Patch.cs": "eb888cc05b0e0328f67a8ac0e99ab75557b5316d629f640e28f025063a86b937",
+    "installer/Windows/PoliceTranslationInstaller.c": "d2aade83eaf93c7880f0b986491902d1d9d074eb5644772c605ffaa4d9bb04f1",
+    "installer/Windows/Installer.rc": "bf1aab9d955971051fa5f7280f28dbe9638a18673844865350886bc3682d199b",
+    "installer/Windows/Installer.manifest": "8620afc7d709f721ffef8c16d0594105e223e573c99b7f50fe7163cdcc0c55cd",
+    "installer/Windows/install.ps1": "23db0fd0c65d53e85a787f93bc66381f5c2d228985c99578a9a07a045f756ed3"
+  },
+  "status": "built-runtime-pending"
+}

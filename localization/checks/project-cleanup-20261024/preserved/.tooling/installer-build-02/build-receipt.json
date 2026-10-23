@@ -1,0 +1,64 @@
+{
+  "status": "candidate-built-not-release",
+  "app": "/Users/antonkrutov/Desktop/This is police/dist/This Is the Police RU Installer Candidate 02.app",
+  "archive": "/Users/antonkrutov/Desktop/This is police/dist/This Is the Police RU Installer Candidate 02.zip",
+  "candidateSha256": "89e241de7730a07c642727e21abe4065d180dbf4b409249eb93918aeb9736919",
+  "payloadManifestSha256": "6840314c91e5ccbcb7abd65741cfea3f0b4587943de99e68d473aea2f7dd9b05",
+  "sourceHashes": {
+    "installer/Sources/AppState.swift": "0ed7a4f39e69395ee035d4d6ae645576d42590892591f7e8a28f6533bf83bf87",
+    "installer/Sources/InstallerApp.swift": "cbe5c148442e7dfa056b8914c1d8c230d468e2378dc1edb2506b860391bdb70e",
+    "installer/Sources/InstallerCopy.swift": "259d0635f46dc1fe4c84568b66dea7cbaf8cbeb0f6da5ebc0354b5b2c6fbecff",
+    "installer/Sources/InstallerCore.swift": "90077d85c922090674cfcc85776f270a8a5380a4943ee1e2563c24c1963889ee"
+  },
+  "baseProvenanceSha256": "59df591a73b31b84fe98e99ff9538e2cdcabdf05b183ec2c90f253d8249b363a",
+  "architectures": "x86_64 arm64",
+  "minimumMacOS": "14.0",
+  "sdk": "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+  "commands": [
+    [
+      "/usr/bin/swiftc",
+      "-O",
+      "-sdk",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-module-cache-path",
+      "/private/tmp/police-installer-swift-cache",
+      "/Users/antonkrutov/Desktop/This is police/installer/Sources/AppState.swift",
+      "/Users/antonkrutov/Desktop/This is police/installer/Sources/InstallerApp.swift",
+      "/Users/antonkrutov/Desktop/This is police/installer/Sources/InstallerCopy.swift",
+      "/Users/antonkrutov/Desktop/This is police/installer/Sources/InstallerCore.swift",
+      "-o",
+      "/Users/antonkrutov/Desktop/This is police/.tooling/installer-build-02/arm64"
+    ],
+    [
+      "/usr/bin/swiftc",
+      "-O",
+      "-sdk",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-target",
+      "x86_64-apple-macosx14.0",
+      "-module-cache-path",
+      "/private/tmp/police-installer-swift-cache",
+      "/Users/antonkrutov/Desktop/This is police/installer/Sources/AppState.swift",
+      "/Users/antonkrutov/Desktop/This is police/installer/Sources/InstallerApp.swift",
+      "/Users/antonkrutov/Desktop/This is police/installer/Sources/InstallerCopy.swift",
+      "/Users/antonkrutov/Desktop/This is police/installer/Sources/InstallerCore.swift",
+      "-o",
+      "/Users/antonkrutov/Desktop/This is police/.tooling/installer-build-02/x86_64"
+    ]
+  ],
+  "appBytes": 6202242,
+  "archiveBytes": 5482374,
+  "archiveSha256": "c05b46efb3574f846faeddfa45bb4bf8702a65c781455a812dc11201fa811fdc",
+  "codeSignature": "ad-hoc; strict verification passed; not notarized",
+  "runtime": "Auto-installer not opened. Core tests and actual installed-copy launch are separate checks.",
+  "originalInstallationModified": false,
+  "ownerSavesModified": false,
+  "pending": [
+    "Independent editorial delta acceptance",
+    "Remaining special scene and selector runtime checks",
+    "Full original-app fixture copy and delivered installer integration",
+    "Canonical Git integration"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "status": "candidate-built-not-release",
+  "app": "/Users/antonkrutov/Desktop/This is police/dist/This Is the Police RU Installer Candidate 03.app",
+  "archive": "/Users/antonkrutov/Desktop/This is police/dist/This Is the Police RU Installer Candidate 03.zip",
+  "candidateSha256": "1b31ca900e66a14fcb8bed6070f1863e869293e189692b649eb9788c8e3c6259",
+  "payloadManifestSha256": "052232cbe50a7f9edf9089c68992243f081492c3632f0f7e36c114ccfbca6782",
+  "sourceHashes": {
+    "installer/Sources/AppState.swift": "0ed7a4f39e69395ee035d4d6ae645576d42590892591f7e8a28f6533bf83bf87",
+    "installer/Sources/InstallerApp.swift": "cbe5c148442e7dfa056b8914c1d8c230d468e2378dc1edb2506b860391bdb70e",
+    "installer/Sources/InstallerCopy.swift": "259d0635f46dc1fe4c84568b66dea7cbaf8cbeb0f6da5ebc0354b5b2c6fbecff",
+    "installer/Sources/InstallerCore.swift": "90077d85c922090674cfcc85776f270a8a5380a4943ee1e2563c24c1963889ee"
+  },
+  "baseProvenanceSha256": "59df591a73b31b84fe98e99ff9538e2cdcabdf05b183ec2c90f253d8249b363a",
+  "builderSha256": "f5f3b1bfb705aa6306e13c594952ca809e137769acb66b2d18d0b75d3abfd884",
+  "verifiedBinaryReuse": {
+    "buildReceiptSha256": "80b39e9d62c20bb80acedefe52bba8456bbabef214cedf4a1d17203d3a40acc6",
+    "archiveSha256": "c05b46efb3574f846faeddfa45bb4bf8702a65c781455a812dc11201fa811fdc",
+    "binarySha256BeforeResigning": "460a5b2bf1fdb05f4f2d75af44fc7f32215afb2ba4449c479f8e5b80df568aca",
+    "boundary": "Only identical source+SDK binary reused; changed payload packaged and signature verified again."
+  },
+  "executableSha256": "1b5699bc5939d196a15ccfc72c2708eb3729a65c106dc05019c9755ae8d445bb",
+  "architectures": "x86_64 arm64",
+  "minimumMacOS": "14.0",
+  "sdk": "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+  "commands": [],
+  "appBytes": 6202724,
+  "archiveBytes": 5483173,
+  "archiveSha256": "11bc38ebd467859c4f4ed84f0af289024aad552166ee321f1210f50da6e34999",
+  "codeSignature": "ad-hoc; strict verification passed; not notarized",
+  "runtime": "Auto-installer not opened. Core tests and actual installed-copy launch are separate checks.",
+  "originalInstallationModified": false,
+  "ownerSavesModified": false,
+  "pending": [
+    "Independent editorial delta acceptance",
+    "Remaining special scene and selector runtime checks",
+    "Full original-app fixture copy and delivered installer integration",
+    "Canonical Git integration"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "status": "partial: two root-owned Windows fixtures require administrator deletion",
+  "beforeDuKiB": 653118048,
+  "afterDuKiB": 16986860,
+  "projectSizeReductionGiB": 606.6619758605957,
+  "completedOriginalRoots": 217,
+  "protectedFilesUnchanged": 58165,
+  "finalFilesSha256Unchanged": 277,
+  "preservedSourceMetadataFiles": 1266,
+  "remainingBlocked": [
+    {
+      "path": ".tooling/windows-probe/source",
+      "ownerUid": 0,
+      "duKiB": 17184
+    },
+    {
+      "path": ".tooling/windows-probe/source-v2",
+      "ownerUid": 0,
+      "duKiB": 122284
+    }
+  ],
+  "scope": "Sources, translations, translation exports, review/runtime evidence and both final installer packages retained. No VM lifecycle change.",
+  "note": "du allocation accounting; APFS shared blocks/snapshots can affect actual free space."
+}

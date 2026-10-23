@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 2,
+  "game": "This Is the Police",
+  "version": "GOG Windows",
+  "siteLocale": "nl",
+  "runtimeLocale": "DutchVNRevival",
+  "candidateSha256": "99557297d7b811e7491ec6ee332b13d2ba6ae1e8fe68193a0775e52cccb7b36f",
+  "entries": [
+    {
+      "payload": "blobs/af5ca1100d88729b0b547cdaadcba49fc7cdf5a00f268e5aa99a7970343ded24.zip",
+      "patchSha256": "dbe508def526fe646dfb4c142b597486da7982cc1346d8d5996102580382bcae",
+      "sourceSha256": "bde613123d76aeff9d62e4bd3459da854aa5ce5d124eb05be260dee28a8345de",
+      "outputSha256": "af5ca1100d88729b0b547cdaadcba49fc7cdf5a00f268e5aa99a7970343ded24",
+      "outputBytes": 101774216,
+      "operation": "patch",
+      "path": "Police_Data/resources.assets",
+      "base": {
+        "payload": "blobs/c7c43c76cc4cf27630d5b2f8178a57f514a30bcc60a7c24e838a288f7e901634.zip",
+        "patchSha256": "ddc17e2e243a340a90e71243364b66f6758d6b30edb22b3f282f44dbf2dc26dd",
+        "sourceSha256": "bde613123d76aeff9d62e4bd3459da854aa5ce5d124eb05be260dee28a8345de",
+        "outputSha256": "c7c43c76cc4cf27630d5b2f8178a57f514a30bcc60a7c24e838a288f7e901634",
+        "outputBytes": 102192768,
+        "operation": "patch",
+        "path": "Police_Data/resources.assets"
+      }
+    },
+    {
+      "payload": "blobs/436a1769dbd16f345d534397f48d79cd9539cadf685ef3f1f16b99e9470dffd0.zip",
+      "patchSha256": "dce34a713b49b893f4ff5da270e0e2429b3a9e0ac1fbc2e3d492efeda6659a4b",
+      "sourceSha256": "bf340a296e4a353823b0ef107b9a42ab5beff23806a20226d0d99f2510563c1e",
+      "outputSha256": "436a1769dbd16f345d534397f48d79cd9539cadf685ef3f1f16b99e9470dffd0",
+      "outputBytes": 237688,
+      "operation": "patch",
+      "path": "Police_Data/level5"
+    },
+    {
+      "payload": "blobs/ee4d1eea8fbb24130832bfb93d86366668cb79ee15d9af3639d584a0e301d8d5.zip",
+      "patchSha256": "57dda270e3b9474eccdd59bb5dd01568ca452df88337c63d8a9205ba8d70317d",
+      "sourceSha256": "ed4509c118015b4c5e686df45fd7abca1245a4d15c01c0acd2e79cea2c84f887",
+      "outputSha256": "ee4d1eea8fbb24130832bfb93d86366668cb79ee15d9af3639d584a0e301d8d5",
+      "outputBytes": 94424,
+      "operation": "patch",
+      "path": "Police_Data/level12"
+    },
+    {
+      "payload": "blobs/6a619eef80323062abce1545367231384e3de88268aec0991532c4ab88df6510.zip",
+      "patchSha256": "b6c1e0fd51b638f8e5e30c2ffd20181707b994c517ad512e17dea79a4a851f77",
+      "sourceSha256": "7cdb001f385ef820ed0b265edd30f5d9ccff103da7fa3d6b3078df8bc067a5dc",
+      "outputSha256": "6a619eef80323062abce1545367231384e3de88268aec0991532c4ab88df6510",
+      "outputBytes": 65728,
+      "operation": "patch",
+      "path": "Police_Data/level13"
+    },
+    {
+      "payload": "blobs/7fdafaf9c1083745a4cb7d216214880d25b5138145e3d3872fa12fb54a8f7a55.zip",
+      "patchSha256": "f5707971eea8d5701c09730823663e4f63c60d13181974ab2fe18c2ad2e1c849",
+      "sourceSha256": "cf07aee51b1c1adca4b79900023add37a05e2e514c9d016afc31646e78707745",
+      "outputSha256": "7fdafaf9c1083745a4cb7d216214880d25b5138145e3d3872fa12fb54a8f7a55",
+      "outputBytes": 111080,
+      "operation": "patch",
+      "path": "Police_Data/level18"
+    },
+    {
+      "payload": "blobs/5b6beece0e034f51f361e702fcf6cd7aefce6c65683deb93b5fb144bc8cc543a.zip",
+      "patchSha256": "b28982c3847302b761352d64357809721bb852133d7ce8855308e9942c5ac77d",
+      "sourceSha256": "c1d1d7276f2cd1012084ba05752648674ce6ea37478fac38602c4a624bc1120a",
+      "outputSha256": "5b6beece0e034f51f361e702fcf6cd7aefce6c65683deb93b5fb144bc8cc543a",
+      "outputBytes": 94064,
+      "operation": "patch",
+      "path": "Police_Data/level20"
+    },
+    {
+      "payload": "blobs/e088bfba3b1483edd961b672f3dfc52063bd094f8c26ca08fe79bf4c8fe2df61.zip",
+      "patchSha256": "17a0955efb22742235e714749e4ac5507b7e1901de189f3adc258689611109ff",
+      "sourceSha256": "1f08d195611f2dda5123cfcf97a3e5f2d3fa6c9540322ca53c44d7b0f1c466b1",
+      "outputSha256": "e088bfba3b1483edd961b672f3dfc52063bd094f8c26ca08fe79bf4c8fe2df61",
+      "outputBytes": 1057792,
+      "operation": "patch",
+      "path": "Police_Data/Managed/UnityEngine.dll"
+    },
+    {
+      "payload": "blobs/07b25b8fad14a8dfd55bbc17fe4083c5b8c4c778e8e6b9adebbf8b9f6204807f.zip",
+      "patchSha256": "1ffea063e45b358abb7ee60162c1f33901ae818bd1792c4c05757095fcd1248b",
+      "sourceSha256": "9508cad50a3eee158754a9e0752d90ae00d932698cf94035814748c384d2ee2d",
+      "outputSha256": "07b25b8fad14a8dfd55bbc17fe4083c5b8c4c778e8e6b9adebbf8b9f6204807f",
+      "outputBytes": 2086400,
+      "operation": "patch",
+      "path": "Police_Data/Managed/Assembly-CSharp.dll"
+    },
+    {
+      "payload": "blobs/c9a80760957dd2d09747e500f0e47ac8630ad30e5ea7efa637d8689cecc70fba.vnrzip",
+      "operation": "new-file",
+      "outputSha256": "c9a80760957dd2d09747e500f0e47ac8630ad30e5ea7efa637d8689cecc70fba",
+      "outputBytes": 282112,
+      "path": "Police_Data/Managed/VnrFontRuntime.dll",
+      "compressed": true,
+      "payloadSha256": "713ceaa33e4b91a1affed4ebb04f6718087c6cf86006c0f2c77783c9368b404a"
+    }
+  ],
+  "licenseFiles": {
+    "PressStart2P-FONTLOG.txt": "0dadb567c03f885bf44fbd2d71102021afce9490dc4a921c42c6d3b3734c858d",
+    "PressStart2P-provenance.json": "b84debd2c840e74210bca0d20970d86ea3269abd580dc7937d8f50e7bd8d5bfb",
+    "Noto-provenance.json": "fa50630821fb52625f2bb273e6f3574fb091e8bc3b6d654f533baf279dde4673",
+    "Noto-OFL-1.1.txt": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+    "manifest.json": "43d439e22b6ae35e02ae6b1bb21c5a14e8be4e74045726507c12d66e2393e167",
+    "PressStart2P-OFL.txt": "705960c3281a5765ecc0b59bd4ed7ca59eed165748076bc2fc3e8fdbfeb944b0"
+  },
+  "sourceAppIdentity": {
+    "executableSha256": "157681c7e2cffb49b0faefae8ecc2b4d02564cabd668fa4b3c7f5c5023c556ea",
+    "globalGameManagersSha256": "11fdb574610e777ff4932bc73694e4a5993f5b4bdc442df3d50c2e6d6ee08857"
+  }
+}

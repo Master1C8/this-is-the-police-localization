@@ -1,0 +1,318 @@
+[
+    {
+        "Name":  "Managed",
+        "Length":  null
+    },
+    {
+        "Name":  "Mono",
+        "Length":  null
+    },
+    {
+        "Name":  "Plugins",
+        "Length":  null
+    },
+    {
+        "Name":  "Resources",
+        "Length":  null
+    },
+    {
+        "Name":  "StreamingAssets",
+        "Length":  null
+    },
+    {
+        "Name":  "app.info",
+        "Length":  25
+    },
+    {
+        "Name":  "globalgamemanagers",
+        "Length":  2818644
+    },
+    {
+        "Name":  "globalgamemanagers.assets",
+        "Length":  162008
+    },
+    {
+        "Name":  "level0",
+        "Length":  75716
+    },
+    {
+        "Name":  "level1",
+        "Length":  524460
+    },
+    {
+        "Name":  "level10",
+        "Length":  44352
+    },
+    {
+        "Name":  "level11",
+        "Length":  30716
+    },
+    {
+        "Name":  "level12",
+        "Length":  93812
+    },
+    {
+        "Name":  "level13",
+        "Length":  64604
+    },
+    {
+        "Name":  "level14",
+        "Length":  279684
+    },
+    {
+        "Name":  "level15",
+        "Length":  290560
+    },
+    {
+        "Name":  "level16",
+        "Length":  38892
+    },
+    {
+        "Name":  "level17",
+        "Length":  122212
+    },
+    {
+        "Name":  "level18",
+        "Length":  110708
+    },
+    {
+        "Name":  "level19",
+        "Length":  167304
+    },
+    {
+        "Name":  "level2",
+        "Length":  25108
+    },
+    {
+        "Name":  "level20",
+        "Length":  93948
+    },
+    {
+        "Name":  "level21",
+        "Length":  170628
+    },
+    {
+        "Name":  "level3",
+        "Length":  38468
+    },
+    {
+        "Name":  "level4",
+        "Length":  62476
+    },
+    {
+        "Name":  "level5",
+        "Length":  237556
+    },
+    {
+        "Name":  "level6",
+        "Length":  275396
+    },
+    {
+        "Name":  "level7",
+        "Length":  449776
+    },
+    {
+        "Name":  "level8",
+        "Length":  76368
+    },
+    {
+        "Name":  "level9",
+        "Length":  140556
+    },
+    {
+        "Name":  "resources.assets",
+        "Length":  100908204
+    },
+    {
+        "Name":  "resources.assets.resS",
+        "Length":  2966573116
+    },
+    {
+        "Name":  "resources.resource",
+        "Length":  407800736
+    },
+    {
+        "Name":  "ScreenSelector.bmp",
+        "Length":  211302
+    },
+    {
+        "Name":  "sharedassets0.assets",
+        "Length":  225345792
+    },
+    {
+        "Name":  "sharedassets0.assets.resS",
+        "Length":  78561276
+    },
+    {
+        "Name":  "sharedassets0.resource",
+        "Length":  3433312
+    },
+    {
+        "Name":  "sharedassets1.assets",
+        "Length":  106404
+    },
+    {
+        "Name":  "sharedassets1.assets.resS",
+        "Length":  4216148
+    },
+    {
+        "Name":  "sharedassets1.resource",
+        "Length":  8326528
+    },
+    {
+        "Name":  "sharedassets10.assets",
+        "Length":  51608
+    },
+    {
+        "Name":  "sharedassets10.resource",
+        "Length":  1818560
+    },
+    {
+        "Name":  "sharedassets11.assets",
+        "Length":  12568
+    },
+    {
+        "Name":  "sharedassets12.assets",
+        "Length":  866444
+    },
+    {
+        "Name":  "sharedassets12.assets.resS",
+        "Length":  36860
+    },
+    {
+        "Name":  "sharedassets12.resource",
+        "Length":  124800
+    },
+    {
+        "Name":  "sharedassets13.assets",
+        "Length":  430800
+    },
+    {
+        "Name":  "sharedassets13.resource",
+        "Length":  309056
+    },
+    {
+        "Name":  "sharedassets14.assets",
+        "Length":  1017852
+    },
+    {
+        "Name":  "sharedassets14.resource",
+        "Length":  1348672
+    },
+    {
+        "Name":  "sharedassets15.assets",
+        "Length":  9196
+    },
+    {
+        "Name":  "sharedassets16.assets",
+        "Length":  7264
+    },
+    {
+        "Name":  "sharedassets17.assets",
+        "Length":  631008
+    },
+    {
+        "Name":  "sharedassets17.assets.resS",
+        "Length":  241021860
+    },
+    {
+        "Name":  "sharedassets18.assets",
+        "Length":  9136
+    },
+    {
+        "Name":  "sharedassets19.assets",
+        "Length":  7324
+    },
+    {
+        "Name":  "sharedassets2.assets",
+        "Length":  82343156
+    },
+    {
+        "Name":  "sharedassets2.assets.resS",
+        "Length":  6999740
+    },
+    {
+        "Name":  "sharedassets2.resource",
+        "Length":  16813920
+    },
+    {
+        "Name":  "sharedassets20.assets",
+        "Length":  233692
+    },
+    {
+        "Name":  "sharedassets20.assets.resS",
+        "Length":  3447588
+    },
+    {
+        "Name":  "sharedassets20.resource",
+        "Length":  266944
+    },
+    {
+        "Name":  "sharedassets21.assets",
+        "Length":  7216
+    },
+    {
+        "Name":  "sharedassets3.assets",
+        "Length":  7600
+    },
+    {
+        "Name":  "sharedassets4.assets",
+        "Length":  723160
+    },
+    {
+        "Name":  "sharedassets4.assets.resS",
+        "Length":  1381624
+    },
+    {
+        "Name":  "sharedassets4.resource",
+        "Length":  3559840
+    },
+    {
+        "Name":  "sharedassets5.assets",
+        "Length":  595428
+    },
+    {
+        "Name":  "sharedassets5.assets.resS",
+        "Length":  262144
+    },
+    {
+        "Name":  "sharedassets5.resource",
+        "Length":  421504
+    },
+    {
+        "Name":  "sharedassets6.assets",
+        "Length":  54080
+    },
+    {
+        "Name":  "sharedassets6.resource",
+        "Length":  2849216
+    },
+    {
+        "Name":  "sharedassets7.assets",
+        "Length":  1871068
+    },
+    {
+        "Name":  "sharedassets7.assets.resS",
+        "Length":  5924328
+    },
+    {
+        "Name":  "sharedassets7.resource",
+        "Length":  7485664
+    },
+    {
+        "Name":  "sharedassets8.assets",
+        "Length":  23076
+    },
+    {
+        "Name":  "sharedassets8.assets.resS",
+        "Length":  4718664
+    },
+    {
+        "Name":  "sharedassets8.resource",
+        "Length":  50592
+    },
+    {
+        "Name":  "sharedassets9.assets",
+        "Length":  496124
+    }
+]

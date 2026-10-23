@@ -1,0 +1,969 @@
+{
+  "selection": [
+    {
+      "path": ".tooling/windows-probe/fast-04-migrate-and-select-ru.game",
+      "statInventorySha256": "ce637b8dc84beb1c21f7d59a57a0ef14a013030aa1e465582646faecf4059e44",
+      "entries": 1,
+      "logicalFileBytes": 65
+    },
+    {
+      "path": ".tooling/windows-probe/settings-ru.txt",
+      "statInventorySha256": "198dfcddc8c0d3feab8b0ea8c1f084fbd97afa549d9596629e990943e95912c0",
+      "entries": 1,
+      "logicalFileBytes": 0
+    },
+    {
+      "path": ".tooling/windows-probe/fast-installer-process-04.json",
+      "statInventorySha256": "769abbb43db393516fd32a1a33944b47fed8def0ac786858891e5b3df7a82bee",
+      "entries": 1,
+      "logicalFileBytes": 402
+    },
+    {
+      "path": ".tooling/windows-probe/inspect-final-02.ps1",
+      "statInventorySha256": "c582163a7573e845bc0196d0a8d9312ce7b36205176ab4cc04074b208a15c31d",
+      "entries": 1,
+      "logicalFileBytes": 480
+    },
+    {
+      "path": ".tooling/windows-probe/final-install-inspection-02.json",
+      "statInventorySha256": "097d22b7dde0c227562b9216fe44a12c0967ead6791f8234b1c41d1bbd6cd0dd",
+      "entries": 1,
+      "logicalFileBytes": 3346
+    },
+    {
+      "path": ".tooling/windows-probe/cancelled-clients.json",
+      "statInventorySha256": "969580057613e09c068ba64f17e2b6dd89fc3a090a694688ee8881bacf7d0917",
+      "entries": 1,
+      "logicalFileBytes": 953
+    },
+    {
+      "path": ".tooling/windows-probe/after-window-loss-05.json",
+      "statInventorySha256": "43b6998e745853ef3d2ff46b927c98466a2160ea9fca08394cbb73fc0634524d",
+      "entries": 1,
+      "logicalFileBytes": 2006
+    },
+    {
+      "path": ".tooling/windows-probe/windows-proxy-extra-launch-06.log",
+      "statInventorySha256": "900df8a3060ef1ea2c04fedb78a6fa1231b3cece67650b9b7382918a9749adfe",
+      "entries": 1,
+      "logicalFileBytes": 28928
+    },
+    {
+      "path": ".tooling/windows-probe/object-closure.py",
+      "statInventorySha256": "b23f9ca4277bb3c12c3fd1f71ff7b2b8736af5f8db6a58e9d7ff13bed6f19b72",
+      "entries": 1,
+      "logicalFileBytes": 1570
+    },
+    {
+      "path": ".tooling/windows-probe/profile-backend-04.ps1",
+      "statInventorySha256": "f808f041ac2211c11f3f39eb9272bc47043e93dfbb9dd463da1cedbc40933b32",
+      "entries": 1,
+      "logicalFileBytes": 15800
+    },
+    {
+      "path": ".tooling/windows-probe/game-errors-04.ps1",
+      "statInventorySha256": "1129e25d0294bb9127a3e8047c939afe00eaf2d6725d7b28bd18a02565fc865f",
+      "entries": 1,
+      "logicalFileBytes": 745
+    },
+    {
+      "path": ".tooling/windows-probe/run-runtime-checks.ps1",
+      "statInventorySha256": "0d42f1612a3be764cb55ac4953609b6fa836a694ed597b9824ae543fb47afbb1",
+      "entries": 1,
+      "logicalFileBytes": 621
+    },
+    {
+      "path": ".tooling/windows-probe/game-test-completion-08.json",
+      "statInventorySha256": "ad9948796d5e721296f0d0cb1c969830e586425c7a9e82c3d47e2f1a94299f09",
+      "entries": 1,
+      "logicalFileBytes": 317
+    },
+    {
+      "path": ".tooling/windows-probe/close-test-game-08.ps1",
+      "statInventorySha256": "afff11046be17af201f739f5479d3ccc09088c6ab8818e5f5fd91edc22ebf4a5",
+      "entries": 1,
+      "logicalFileBytes": 683
+    },
+    {
+      "path": ".tooling/windows-probe/final-installer-process.json",
+      "statInventorySha256": "cd7f0fa018731ca85044b30a0069839b0c1d46bd2635a3d114f13ada32681ec2",
+      "entries": 1,
+      "logicalFileBytes": 451
+    },
+    {
+      "path": ".tooling/windows-probe/real-install-v2-result.json",
+      "statInventorySha256": "5f07f8b501821f6863520e9e68f526bb9df1dcd7c0ad8c918cdbf2648ba5fb0a",
+      "entries": 1,
+      "logicalFileBytes": 171
+    },
+    {
+      "path": ".tooling/windows-probe/default-log-info-06.ps1",
+      "statInventorySha256": "318f88c1eae937ba930f0d3ba2b8a554a37c17843a2c1d3c3b64c596e73cfd5a",
+      "entries": 1,
+      "logicalFileBytes": 814
+    },
+    {
+      "path": ".tooling/windows-probe/single-extracted-02.json",
+      "statInventorySha256": "d95d3ff638d66a4341b7d5d22b83b0253a2d0cc164a849aea859ce97edbfc6ed",
+      "entries": 1,
+      "logicalFileBytes": 387
+    },
+    {
+      "path": ".tooling/windows-probe/profile-backend-05.ps1",
+      "statInventorySha256": "fbc122960eff6deb418f9d22c68f3bf1afbc5bf1fabe6ea7fe5b9c50278ee61d",
+      "entries": 1,
+      "logicalFileBytes": 15806
+    },
+    {
+      "path": ".tooling/windows-probe/single-installer-process-01.json",
+      "statInventorySha256": "faa1daeaa104f752ac0304092e0076b874ce58cd884343d82851fe682de5cd91",
+      "entries": 1,
+      "logicalFileBytes": 313
+    },
+    {
+      "path": ".tooling/windows-probe/single-real-01.game",
+      "statInventorySha256": "cd9d7472869dfbbfb1f9dde9b37618a30ef648177c76574b0fbe983cfdc46245",
+      "entries": 1,
+      "logicalFileBytes": 65
+    },
+    {
+      "path": ".tooling/windows-probe/single-progress-01.json",
+      "statInventorySha256": "969957ef5d05874922be2b0dbc7caa3c56effa0f88cbd7b4a91b518ee623c7cc",
+      "entries": 1,
+      "logicalFileBytes": 641
+    },
+    {
+      "path": ".tooling/windows-probe/switch-progress.ps1",
+      "statInventorySha256": "7a0ac660d16fc25b659c5a9cab92c48549f0a178ccf04b7da90e5ca877cac35d",
+      "entries": 1,
+      "logicalFileBytes": 563
+    },
+    {
+      "path": ".tooling/windows-probe/default-log-info-06.json",
+      "statInventorySha256": "51b2d198bd231acee45b473546d89368129004382aeaac476a08286d028ffe7d",
+      "entries": 1,
+      "logicalFileBytes": 8937
+    },
+    {
+      "path": ".tooling/windows-probe/check-backend.ps1",
+      "statInventorySha256": "f5f80979a5ec0873db54a9fcc82905545b7ae3416180b977ccd7d25a02cdf9f4",
+      "entries": 1,
+      "logicalFileBytes": 525
+    },
+    {
+      "path": ".tooling/windows-probe/check-settings.ps1",
+      "statInventorySha256": "e08dcf7bf6d4b2e507a487c360a2669d8bb00aee50c97a3692f2b98514fc5076",
+      "entries": 1,
+      "logicalFileBytes": 842
+    },
+    {
+      "path": ".tooling/windows-probe/goggame.info.json",
+      "statInventorySha256": "72be6c94461b68b7a1858c389d98a8356813f77443ced94c3efb161983a60fb3",
+      "entries": 1,
+      "logicalFileBytes": 827
+    },
+    {
+      "path": ".tooling/windows-probe/fast-04-switch-he.status",
+      "statInventorySha256": "83d9c81266c90454d98303f28feed5f1228a2aa10196372126c2f256264e14a2",
+      "entries": 1,
+      "logicalFileBytes": 27
+    },
+    {
+      "path": ".tooling/windows-probe/installer-identities-01.ps1",
+      "statInventorySha256": "c17272304779806b4f38dba5e68779c2cb032e1c079b94db44484d9e59cc9b0f",
+      "entries": 1,
+      "logicalFileBytes": 314
+    },
+    {
+      "path": ".tooling/windows-probe/duplicate-cleanup-06-progress.json",
+      "statInventorySha256": "6879147560eb32d64daf8e5bcbce05ea5baad448fd1dc5bfdcaa72c5c04b7a74",
+      "entries": 1,
+      "logicalFileBytes": 501
+    },
+    {
+      "path": ".tooling/windows-probe/comparison.json",
+      "statInventorySha256": "b322d5b883382c3dbf20291baa8c7a8f1de15d4a969e40f08b59c7e0668a9094",
+      "entries": 1,
+      "logicalFileBytes": 24061
+    },
+    {
+      "path": ".tooling/windows-probe/settings-ru-result.json",
+      "statInventorySha256": "29b47f878011379fbe600064638e1d0a8efbe24aa7f5bbc5ea78eeb3892a59c8",
+      "entries": 1,
+      "logicalFileBytes": 1235
+    },
+    {
+      "path": ".tooling/windows-probe/single-inspection-01.json",
+      "statInventorySha256": "1bcb89cc19e88dbdbaab6a2206f5c6a8b8a490bc165487a24ef8c24467088e64",
+      "entries": 1,
+      "logicalFileBytes": 3183
+    },
+    {
+      "path": ".tooling/windows-probe/install-phase-02.json",
+      "statInventorySha256": "d00444cc0acc9f61783e5296c97be8402c2bd498730d676f7019867b7a275754",
+      "entries": 1,
+      "logicalFileBytes": 1098
+    },
+    {
+      "path": ".tooling/windows-probe/collect.ps1",
+      "statInventorySha256": "0dbde453b1a347042eff435254ea3db79ca1e29719f436766156c76fe738047a",
+      "entries": 1,
+      "logicalFileBytes": 392
+    },
+    {
+      "path": ".tooling/windows-probe/game-errors-04.json",
+      "statInventorySha256": "a3db2e3822c8cc9ea84c97a0d64f1c742386a57e58d1bf9399222a59d8229793",
+      "entries": 1,
+      "logicalFileBytes": 237
+    },
+    {
+      "path": ".tooling/windows-probe/mono-files.json",
+      "statInventorySha256": "8240142e6405ae1077f80df34a6cd2cc93d11f8b3539af185e9fddf2e00bade5",
+      "entries": 1,
+      "logicalFileBytes": 1911
+    },
+    {
+      "path": ".tooling/windows-probe/run-single-tests-01.ps1",
+      "statInventorySha256": "a0de6d81dc79452520cb985b684eb82e63a58350b4b4e36de0a856165d7388aa",
+      "entries": 1,
+      "logicalFileBytes": 466
+    },
+    {
+      "path": ".tooling/windows-probe/single-real-01.json",
+      "statInventorySha256": "85d6b60e2d720a4bc677ec0a4364ddaf6eee79ef826cc546acd2c5f8f0145c9d",
+      "entries": 1,
+      "logicalFileBytes": 586
+    },
+    {
+      "path": ".tooling/windows-probe/fast-inspection-04.json",
+      "statInventorySha256": "c3036723571383458d1cbd1a86444542eebb9ece16c24c2d3576a66ea398753b",
+      "entries": 1,
+      "logicalFileBytes": 3213
+    },
+    {
+      "path": ".tooling/windows-probe/processes.json",
+      "statInventorySha256": "9dfc6bd907ce47aa297fea8ca63058924a73ce4e0179f2b139a8a98c79eaa3bf",
+      "entries": 1,
+      "logicalFileBytes": 76
+    },
+    {
+      "path": ".tooling/windows-probe/fast-real-04.json",
+      "statInventorySha256": "1e0e3f706123904dbf4509de617e4d72cf7d50c21cb8b8162ebfa2e80411b5fe",
+      "entries": 1,
+      "logicalFileBytes": 1848
+    },
+    {
+      "path": ".tooling/windows-probe/mono-inventory.ps1",
+      "statInventorySha256": "d5e07c85df4f229c4003dfd2645dbac1eb40481f5e4db937ca8c67391f48e66e",
+      "entries": 1,
+      "logicalFileBytes": 505
+    },
+    {
+      "path": ".tooling/windows-probe/real-install-v2.ps1",
+      "statInventorySha256": "9a29da2d2fad138b722d600225673e7f53395dbfc86d519aff57da91fd8224dc",
+      "entries": 1,
+      "logicalFileBytes": 1792
+    },
+    {
+      "path": ".tooling/windows-probe/launch-state-01.ps1",
+      "statInventorySha256": "d18b5af58128cd95f75ae022240bf572a1c77b73c165c2278313ddeedfcad9d0",
+      "entries": 1,
+      "logicalFileBytes": 623
+    },
+    {
+      "path": ".tooling/windows-probe/copy-inputs-v2.ps1",
+      "statInventorySha256": "fe2e2c99c4490aa8596a85d44731d6a3a1afc0cea824322630ff2a681465ea70",
+      "entries": 1,
+      "logicalFileBytes": 1282
+    },
+    {
+      "path": ".tooling/windows-probe/single-installer-process-02.json",
+      "statInventorySha256": "aabde5e1d21ba569bf52c205b9035cf4a8b4292ef733ec0b61477f7867b3d424",
+      "entries": 1,
+      "logicalFileBytes": 404
+    },
+    {
+      "path": ".tooling/windows-probe/files.json",
+      "statInventorySha256": "641de9d5a27bc6e78067f826a6c43acc1ed124b911a0b43d86c702dbdc41a68c",
+      "entries": 1,
+      "logicalFileBytes": 751
+    },
+    {
+      "path": ".tooling/windows-probe/run-single-tests-02.ps1",
+      "statInventorySha256": "b416466e00d087a8fd7dfabe906b6ec92f63a485b11b45fa9098a25b3e69b095",
+      "entries": 1,
+      "logicalFileBytes": 466
+    },
+    {
+      "path": ".tooling/windows-probe/WindowsMonoHost.exe",
+      "statInventorySha256": "233cbc10fbc86fdf8a62ea22be302a2efccd29c0bb06babb0c9f40c40b0f23cc",
+      "entries": 1,
+      "logicalFileBytes": 128190
+    },
+    {
+      "path": ".tooling/windows-probe/real-install.ps1",
+      "statInventorySha256": "85390f211e3e9f1721a2f8d58d639b469e5d215a71e0f34e110954e87bc16cea",
+      "entries": 1,
+      "logicalFileBytes": 1768
+    },
+    {
+      "path": ".tooling/windows-probe/fast-04-repeat-ru.status",
+      "statInventorySha256": "e92a962c44285502efebb0fc392ac20cdd97911956b7cf8bf8a835cf4a77936a",
+      "entries": 1,
+      "logicalFileBytes": 27
+    },
+    {
+      "path": ".tooling/windows-probe/inventory.ps1",
+      "statInventorySha256": "2bac3ba3e4d8a1c21697e3ce633e00f4662f355259ae2b945c36b49ba3ab1d12",
+      "entries": 1,
+      "logicalFileBytes": 260
+    },
+    {
+      "path": ".tooling/windows-probe/run-single-tests-03.ps1",
+      "statInventorySha256": "715d01cbbfdd3e64267ceb345525194388a4fe72371bacb22ae2ec1bd623aacf",
+      "entries": 1,
+      "logicalFileBytes": 466
+    },
+    {
+      "path": ".tooling/windows-probe/single-real-01.status",
+      "statInventorySha256": "9d2a4c1161cf58381a9c89499984984cd6f6986aa5c69869d0859f197b16be98",
+      "entries": 1,
+      "logicalFileBytes": 27
+    },
+    {
+      "path": ".tooling/windows-probe/open-single-after-current.ps1",
+      "statInventorySha256": "10105181124e3984721578d8b25be5641f2c82bc07d29ffa2540147818d364e6",
+      "entries": 1,
+      "logicalFileBytes": 1423
+    },
+    {
+      "path": ".tooling/windows-probe/final-runtime-08.json",
+      "statInventorySha256": "bd9dac20968d42bcc5d4210c73ab633cb810789600bc0a17892a47d5a368be78",
+      "entries": 1,
+      "logicalFileBytes": 763
+    },
+    {
+      "path": ".tooling/windows-probe/fast-extracted-04.json",
+      "statInventorySha256": "c666627758dfe43f55a8c03ffcb55badb10851e9eca200c0ebe427433e134887",
+      "entries": 1,
+      "logicalFileBytes": 385
+    },
+    {
+      "path": ".tooling/windows-probe/WindowsMonoHost-v2.exe",
+      "statInventorySha256": "4b1ac1286510475a6dafadbc810bf9686c7fbc76b6eac00f017e72633e760582",
+      "entries": 1,
+      "logicalFileBytes": 128190
+    },
+    {
+      "path": ".tooling/windows-probe/verify-fast-04.ps1",
+      "statInventorySha256": "2a358ef47d06516de8811c54b7fa655aff675d67ee58470724361841ca7b2f4d",
+      "entries": 1,
+      "logicalFileBytes": 5021
+    },
+    {
+      "path": ".tooling/windows-probe/restart-windowed-05.ps1",
+      "statInventorySha256": "43918443950f8d256f10a64c8ded0db1b05b94344c44f59fbf979c5e10585eaf",
+      "entries": 1,
+      "logicalFileBytes": 1068
+    },
+    {
+      "path": ".tooling/windows-probe/guest-user.json",
+      "statInventorySha256": "9c8aea2df9ebdf9693e0b83d2445513d4a107eb362fde723934dd2bbc2540d78",
+      "entries": 1,
+      "logicalFileBytes": 55
+    },
+    {
+      "path": ".tooling/windows-probe/gog-logs.json",
+      "statInventorySha256": "d87f3894e66215c86798bfac2f3d4060af01b9234c890ec4fc87b1f68272769d",
+      "entries": 1,
+      "logicalFileBytes": 751
+    },
+    {
+      "path": ".tooling/windows-probe/single-extracted-01.json",
+      "statInventorySha256": "be3923faf925569971414d9a4fe2a6375c40633895d8ebbab7024d3c8ba37f8f",
+      "entries": 1,
+      "logicalFileBytes": 387
+    },
+    {
+      "path": ".tooling/windows-probe/open-and-check-fast-03.ps1",
+      "statInventorySha256": "235461b840757968d7d8fbabf2e5a21e06c60d7135bd22abc093c713fdd433db",
+      "entries": 1,
+      "logicalFileBytes": 3511
+    },
+    {
+      "path": ".tooling/windows-probe/adapt-shell.py",
+      "statInventorySha256": "31ed909e52d8fabf9f61cf5b11c0fe2578762acc467e74d4423f7a82afeca7ed",
+      "entries": 1,
+      "logicalFileBytes": 3524
+    },
+    {
+      "path": ".tooling/windows-probe/backend-profile-04.log",
+      "statInventorySha256": "282061c475dcfa5444fac2a2aa6db86635ca43a3c563476fc26afeaa1b820b66",
+      "entries": 1,
+      "logicalFileBytes": 100
+    },
+    {
+      "path": ".tooling/windows-probe/extract-single-01.ps1",
+      "statInventorySha256": "be2465a02a30fbb9df6f26d53c5a687e089b642ce871123bc44bb810b7399ff9",
+      "entries": 1,
+      "logicalFileBytes": 1115
+    },
+    {
+      "path": ".tooling/windows-probe/run-owned-04.ps1",
+      "statInventorySha256": "4553d3b7aeee73ce2a0eb18ee20861c1932e00ed26aa8759705e6e26c307d81b",
+      "entries": 1,
+      "logicalFileBytes": 454
+    },
+    {
+      "path": ".tooling/windows-probe/hash-speed-01.json",
+      "statInventorySha256": "15afce8577963a6d5f342761e7731d67adcf3cb770195d6adaa0ecef6ae2ab68",
+      "entries": 1,
+      "logicalFileBytes": 1381
+    },
+    {
+      "path": ".tooling/windows-probe/backend-profile-05.log",
+      "statInventorySha256": "3d7be1e5b88f369737e294048d82cbdde70c9740ecfa66ebb229f277180a3792",
+      "entries": 1,
+      "logicalFileBytes": 214
+    },
+    {
+      "path": ".tooling/windows-probe/install-phase-02.ps1",
+      "statInventorySha256": "500600c4ab9ea812b12127dab7f665ba4b34855e912c32fafe2c929d2efbd3bf",
+      "entries": 1,
+      "logicalFileBytes": 745
+    },
+    {
+      "path": ".tooling/windows-probe/progress.json",
+      "statInventorySha256": "6e04fefdf1a782632a68e955e416943769bb965ac78d0c3ef41fc4784eba5438",
+      "entries": 1,
+      "logicalFileBytes": 1336
+    },
+    {
+      "path": ".tooling/windows-probe/guest-status.ps1",
+      "statInventorySha256": "b394f87364aacf6d41603b72d006b165677e52dadfdb34bd9b1ee735bfaccef5",
+      "entries": 1,
+      "logicalFileBytes": 975
+    },
+    {
+      "path": ".tooling/windows-probe/data-files.json",
+      "statInventorySha256": "c12e2af9ae9abedfc8a85b3fb477a598e4081ca17762a9028bbfa5f883a87e18",
+      "entries": 1,
+      "logicalFileBytes": 6362
+    },
+    {
+      "path": ".tooling/windows-probe/localizer-mac.txt",
+      "statInventorySha256": "59f6ff7f93907cbfffb3ded484cb209cd4e5a42854678cd98ccbd4d24327f924",
+      "entries": 1,
+      "logicalFileBytes": 2974
+    },
+    {
+      "path": ".tooling/windows-probe/run-guest.py",
+      "statInventorySha256": "52e07504d569ebddbbe91d29505593dec67eaf85983f5e516799b7905105ca7f",
+      "entries": 1,
+      "logicalFileBytes": 292
+    },
+    {
+      "path": ".tooling/windows-probe/windows-game-postexit-05.log",
+      "statInventorySha256": "c7ac9b8811f4158a5eaa81a928afc226b9b653ce11331d3d2b803011f35ad6b7",
+      "entries": 1,
+      "logicalFileBytes": 17559
+    },
+    {
+      "path": ".tooling/windows-probe/native-mono.dll",
+      "statInventorySha256": "1632871956eb68fa517c29387444dd3d5ec632fb77ba00d12f6184b718f96eb4",
+      "entries": 1,
+      "logicalFileBytes": 2114496
+    },
+    {
+      "path": ".tooling/windows-probe/open-single-02.ps1",
+      "statInventorySha256": "5e112724cd606177f837d87f985e9ce00288ed33e5e18eec49f0b141b25d999c",
+      "entries": 1,
+      "logicalFileBytes": 1553
+    },
+    {
+      "path": ".tooling/windows-probe/fast-04-migrate-and-select-ru.status",
+      "statInventorySha256": "0414b7ea959f6e5f8cecd794a321839eaf817bce28bac0764c0af0aaebf6977b",
+      "entries": 1,
+      "logicalFileBytes": 27
+    },
+    {
+      "path": ".tooling/windows-probe/worker-profile-04.json",
+      "statInventorySha256": "1f684815b82c0bb272d63ee6c935c80569db9d4e0585c657194e994907470646",
+      "entries": 1,
+      "logicalFileBytes": 753
+    },
+    {
+      "path": ".tooling/windows-probe/mac-ru",
+      "statInventorySha256": "5d99a2d044b88a197f01e66cb0cffe355abb8c15e67b03748359ed6a434efc79",
+      "entries": 12,
+      "logicalFileBytes": 208921832
+    },
+    {
+      "path": ".tooling/windows-probe/fast-extracted-03.json",
+      "statInventorySha256": "2cfcd61cf0d45c6aaf57335df752c10bebf179416b80b7ed4932eecbf4dd90d1",
+      "entries": 1,
+      "logicalFileBytes": 385
+    },
+    {
+      "path": ".tooling/windows-probe/real-install-v2-status.txt",
+      "statInventorySha256": "feccf4da7b12ac1c29076910599a7866dd57a37122d89f62104616e6813c7cdd",
+      "entries": 1,
+      "logicalFileBytes": 26
+    },
+    {
+      "path": ".tooling/windows-probe/final-install-inspection-01.json",
+      "statInventorySha256": "6c2f774f7457ac808ad3cf653e8dbbfd88724623d084b1202ec97de1b2d0137e",
+      "entries": 1,
+      "logicalFileBytes": 3346
+    },
+    {
+      "path": ".tooling/windows-probe/duplicate-cleanup-07.json",
+      "statInventorySha256": "a9f718f47e9f64773d2386ffcbda64d2880664a295a8ecc8a5e260c7183793a3",
+      "entries": 1,
+      "logicalFileBytes": 499
+    },
+    {
+      "path": ".tooling/windows-probe/disk.json",
+      "statInventorySha256": "2f1fe64d5bf7445e2bf09a67e4aaac267b16eabd81278ce21b3be07a176e7a4f",
+      "entries": 1,
+      "logicalFileBytes": 60
+    },
+    {
+      "path": ".tooling/windows-probe/native-mono-hash.json",
+      "statInventorySha256": "d244d5cdb40988a8ed77599b215a9d4451d9fb73127451c9984b1338e0b98cb0",
+      "entries": 1,
+      "logicalFileBytes": 87
+    },
+    {
+      "path": ".tooling/windows-probe/prepare-source.ps1",
+      "statInventorySha256": "e1c2dad09f09f99333241e45e905711b44624de6ba928f097a58946503941336",
+      "entries": 1,
+      "logicalFileBytes": 889
+    },
+    {
+      "path": ".tooling/windows-probe/native-settings-v2.ps1",
+      "statInventorySha256": "64d88e745884bf2c7ccf7b0d96e8228cf7b55b74c65ac98588a5de53fb490f85",
+      "entries": 1,
+      "logicalFileBytes": 1366
+    },
+    {
+      "path": ".tooling/windows-probe/snapshot.ps1",
+      "statInventorySha256": "f38ad0956036db70ead0498605a8fb3075e39b4864c418c4c64c83e2cc56a2f5",
+      "entries": 1,
+      "logicalFileBytes": 592
+    },
+    {
+      "path": ".tooling/windows-probe/object-closure.json",
+      "statInventorySha256": "59076c83a06155a946552ec43bfe0017fd3ec4145ee72f0431022803c180aec1",
+      "entries": 1,
+      "logicalFileBytes": 1910
+    },
+    {
+      "path": ".tooling/windows-probe/localizer-win.txt",
+      "statInventorySha256": "1845738d486b78267043e5cd83f0b9e18b817a4331d3d18abafa691bb44ab29f",
+      "entries": 1,
+      "logicalFileBytes": 2971
+    },
+    {
+      "path": ".tooling/windows-probe/fast-04-progress.json",
+      "statInventorySha256": "6ef398fe66f2f2e4fbfeca57fee425bef49af12775206a47f101c7082f15d9b0",
+      "entries": 1,
+      "logicalFileBytes": 1000
+    },
+    {
+      "path": ".tooling/windows-probe/native-settings-ru.json",
+      "statInventorySha256": "033b860f14499aced2d74c105e67aee3e52e815f5b524cfec3dfc1206be10536",
+      "entries": 1,
+      "logicalFileBytes": 403
+    },
+    {
+      "path": ".tooling/windows-probe/compare.py",
+      "statInventorySha256": "1894f9e9c77254e234adacc590a9cf3fa7bf5c63d39cefad1c8956fd04d333cf",
+      "entries": 1,
+      "logicalFileBytes": 1157
+    },
+    {
+      "path": ".tooling/windows-probe/hash-speed-01.ps1",
+      "statInventorySha256": "733d4235d25e59bcabcf10f2d5ee832184ea457311d7ee7317b1f15cced9bf99",
+      "entries": 1,
+      "logicalFileBytes": 857
+    },
+    {
+      "path": ".tooling/windows-probe/launch-final-installer.ps1",
+      "statInventorySha256": "9c1ae2c15e19c8fee8157156044c8861f2c79f5b390f7a22d914ee2f8d4a2213",
+      "entries": 1,
+      "logicalFileBytes": 1393
+    },
+    {
+      "path": ".tooling/windows-probe/gog-installed-status.json",
+      "statInventorySha256": "318f107bdc5210b856250bd3976b15d0733dfaa8bf07001efb3451fb6aed2773",
+      "entries": 1,
+      "logicalFileBytes": 181
+    },
+    {
+      "path": ".tooling/windows-probe/install-phase.ps1",
+      "statInventorySha256": "afb3ae87ac74d344ee9de10b4025a8598ba4ee127e571d5152bd465364022558",
+      "entries": 1,
+      "logicalFileBytes": 668
+    },
+    {
+      "path": ".tooling/windows-probe/worker-profile-05.json",
+      "statInventorySha256": "c6d6a28b3e75296fd2ec5cfcd8aa3ef2c94b34acbfd41188112c669942590542",
+      "entries": 1,
+      "logicalFileBytes": 288
+    },
+    {
+      "path": ".tooling/windows-probe/windows-ru",
+      "statInventorySha256": "37389f07c126808811d9dd125ba21098c6575f988ae933a87be354fa303890b8",
+      "entries": 3,
+      "logicalFileBytes": 2086400
+    },
+    {
+      "path": ".tooling/windows-probe/collect-after-window-loss-05.ps1",
+      "statInventorySha256": "22aa8369dc03c11bcb5447d5ee25577f57cc5920005f8e2024ebd40d7b77bee7",
+      "entries": 1,
+      "logicalFileBytes": 888
+    },
+    {
+      "path": ".tooling/windows-probe/launch-state-01.json",
+      "statInventorySha256": "7eb07e7ecf8d7203fd53dfc01fe3f39bf4d8d20e4aae0e163107419fb4965f8e",
+      "entries": 1,
+      "logicalFileBytes": 693
+    },
+    {
+      "path": ".tooling/windows-probe/final-runtime-08.ps1",
+      "statInventorySha256": "687ed5c0ec8c42dcdafbb70d320dc9b5fa5b707f524c58b1acde102aed5be627",
+      "entries": 1,
+      "logicalFileBytes": 2308
+    },
+    {
+      "path": ".tooling/windows-probe/single-progress-01.ps1",
+      "statInventorySha256": "f8b5fbf5bed6e97c62a469c91fcd4811d62bb0487e289ec268e3209f4b4f343b",
+      "entries": 1,
+      "logicalFileBytes": 514
+    },
+    {
+      "path": ".tooling/windows-probe/check-settings-02.ps1",
+      "statInventorySha256": "d08c1d326c346d7dd7f09c34e3d67c5ce15bd9945a10213e133824b5eae4d0f5",
+      "entries": 1,
+      "logicalFileBytes": 681
+    },
+    {
+      "path": ".tooling/windows-probe/switch-progress-01.json",
+      "statInventorySha256": "9145f0f19fbe8565404704d3a57ba9e6a4f352dc84d6a238a26eda730de8f5d1",
+      "entries": 1,
+      "logicalFileBytes": 709
+    },
+    {
+      "path": ".tooling/installer-fixture-02",
+      "statInventorySha256": "a70c3fb15421ec17c01fcb5f888599b52d05825621b89cf42bdacd99ca63f998",
+      "entries": 74,
+      "logicalFileBytes": 277358747
+    },
+    {
+      "path": ".tooling/single-language-mac-core-01",
+      "statInventorySha256": "cd5ecbddb99fb32a18595ded6c902391d6ecf5e3dcfee2398a334a7b8563744c",
+      "entries": 106,
+      "logicalFileBytes": 476273
+    },
+    {
+      "path": ".tooling/ru-assets-venv",
+      "statInventorySha256": "ab708fe11d9a15c7cb07f131e9c310490ebb4cc7223305010c2e3a0caae2b912",
+      "entries": 1268,
+      "logicalFileBytes": 55385232
+    },
+    {
+      "path": ".tooling/windows-scene-binding-checks-01",
+      "statInventorySha256": "ca6c3cfd541f7a729f7df4fef3860a03ecf2d8fff3f42b491a1c749a6c49d2f1",
+      "entries": 8,
+      "logicalFileBytes": 856772
+    },
+    {
+      "path": ".tooling/single-language-windows-build-01",
+      "statInventorySha256": "1456dad60a5f27ab3b2a6d161d1fb0804180a9157beb73cf325eebd580a66471",
+      "entries": 8,
+      "logicalFileBytes": 1232061
+    },
+    {
+      "path": ".tooling/single-language-mac-build-01",
+      "statInventorySha256": "a30aaa97bc9ca482efe902a8146cc2a2f2c6756806eb60b72e4b716a61e1072b",
+      "entries": 4,
+      "logicalFileBytes": 911027
+    },
+    {
+      "path": ".tooling/single-language-mac-runtime-01",
+      "statInventorySha256": "e0be818536ce2fe0f488ce07ec7f197437dc57c13274b3b759cce0f42a67b336",
+      "entries": 4,
+      "logicalFileBytes": 497575
+    },
+    {
+      "path": ".tooling/site-upload-20261024",
+      "statInventorySha256": "b50283cdb0f06445e7e87d33897800d106fddf27d3e98f675c75b8c56d01f47e",
+      "entries": 6,
+      "logicalFileBytes": 145085062
+    },
+    {
+      "path": ".tooling/windows-runtime-targets",
+      "statInventorySha256": "0f7fce42a1c0deaa5cd0a67c792f4fe69852685b8f4a8cd08249feeb0ff3dd43",
+      "entries": 25,
+      "logicalFileBytes": 33017452
+    },
+    {
+      "path": ".tooling/multilingual-installer-checks-02",
+      "statInventorySha256": "bd8cfe2515e2b696fd118d24ca4a53e5f7cc5358ffba7630cdacd6cc3f3775b8",
+      "entries": 149,
+      "logicalFileBytes": 371335
+    },
+    {
+      "path": ".tooling/requirements-ru-assets.lock",
+      "statInventorySha256": "ae20a61cd4b92e2646ffe29b8f7f28ec684ddcaf16ee5a5770447abe0024d37e",
+      "entries": 1,
+      "logicalFileBytes": 303
+    },
+    {
+      "path": ".tooling/multilingual-installer-build-20261023-02",
+      "statInventorySha256": "81a3b9b8703a98f2d1e743bb348729906cf13ef7befa138874e4d0c248b4c526",
+      "entries": 4,
+      "logicalFileBytes": 942941
+    },
+    {
+      "path": ".tooling/single-language-mac-fixtures-01",
+      "statInventorySha256": "8e7d4c3d162b86b695e8cdaaee83950cdf9070f824d4b558f1d41b4c3bd86647",
+      "entries": 121,
+      "logicalFileBytes": 326248
+    },
+    {
+      "path": ".tooling/single-language-windows-tests-01",
+      "statInventorySha256": "ec4ec81186fc347b076c24c16e8692c72239629a6b67f14ac6c32664c5156d97",
+      "entries": 9,
+      "logicalFileBytes": 26285
+    },
+    {
+      "path": ".tooling/multilingual-installer-checks-04",
+      "statInventorySha256": "7f2973bcaaa299f89f81d3d62bb2c902d38172cba72b05395d8c2c90e1e14826",
+      "entries": 176,
+      "logicalFileBytes": 375631
+    },
+    {
+      "path": ".tooling/multilingual-installer-checks-03",
+      "statInventorySha256": "9d14ac3d73b3fb53a7c88a5dc85a6be9b5cfd68be410de530d7ed4e3f0663aa2",
+      "entries": 176,
+      "logicalFileBytes": 400751
+    },
+    {
+      "path": ".tooling/windows-installer-build-02",
+      "statInventorySha256": "e3dfc2f0f7f8dfb4c98e10642f1f5c2ef26190356d1fd9ae65a7911d6af19b81",
+      "entries": 8,
+      "logicalFileBytes": 1232039
+    },
+    {
+      "path": ".tooling/police-install-fixture-02",
+      "statInventorySha256": "85dcd09a588f1bd8a91378d8f4898809aa365c943337afb20bb4ee6c58b57f6a",
+      "entries": 1,
+      "logicalFileBytes": 325480
+    },
+    {
+      "path": ".tooling/installer-build-02",
+      "statInventorySha256": "7e88d4177478999c5bfcd70434f8f979e8cefb23cf90a2b2b32bcbc0fae0815f",
+      "entries": 4,
+      "logicalFileBytes": 800515
+    },
+    {
+      "path": ".tooling/multilingual-native-runtime-20261023-01",
+      "statInventorySha256": "31979811d25d191b12657c5cbf18187f2b18f5abd0e3edb5fb52e91138175f3d",
+      "entries": 434,
+      "logicalFileBytes": 156507701
+    },
+    {
+      "path": ".tooling/windows-installer-build-03",
+      "statInventorySha256": "4ad2021cc36f42d82584c0e276849c2944a2932585c56485a772eb32e18cc954",
+      "entries": 8,
+      "logicalFileBytes": 1232039
+    },
+    {
+      "path": ".tooling/windows-installer-build-04",
+      "statInventorySha256": "be19106ff018887b953550a641a447ef8b6369e1e9b76bfc81cb6e975f1295e7",
+      "entries": 8,
+      "logicalFileBytes": 1232039
+    },
+    {
+      "path": ".tooling/installer-build-04",
+      "statInventorySha256": "972362b32f830b79363d72433baceba4c3610806bd8f40481941c4cde3a5bcf6",
+      "entries": 2,
+      "logicalFileBytes": 2350
+    },
+    {
+      "path": ".tooling/installer-build-03",
+      "statInventorySha256": "5f6eb5f9452f43777f269fcfb36fe245f9507274cd52e602807f847461c5f623",
+      "entries": 2,
+      "logicalFileBytes": 2386
+    },
+    {
+      "path": ".tooling/police-installer-core-checks",
+      "statInventorySha256": "a1b60a436914501af1b252b7f47479dfb3d551b075eb22eb9fc67effab01a0a3",
+      "entries": 1,
+      "logicalFileBytes": 349888
+    },
+    {
+      "path": ".tooling/police-installer-core-checks-02",
+      "statInventorySha256": "87cfb533530e3803ec7df75c6fd32a2fa0daabd1260f1c89364809db59296260",
+      "entries": 1,
+      "logicalFileBytes": 369536
+    },
+    {
+      "path": ".tooling/single-language-windows-build-03",
+      "statInventorySha256": "d7796aee8a369e609b78810d2e76dbfa2cba987a69a5390f267ab2d8a987ea58",
+      "entries": 8,
+      "logicalFileBytes": 1232061
+    },
+    {
+      "path": ".tooling/multilingual-legacy-checks-final",
+      "statInventorySha256": "5b06c78523086196f9cbc1aa61e99599bd50c69d946de04513f845cdce7b0681",
+      "entries": 74,
+      "logicalFileBytes": 277358812
+    },
+    {
+      "path": ".tooling/single-language-windows-build-04",
+      "statInventorySha256": "967d64b7232296a47a6ebebd7fc0474b9bd73e3823f935a69eac124796c7cb5c",
+      "entries": 8,
+      "logicalFileBytes": 1232061
+    },
+    {
+      "path": ".tooling/installer-fixture-01",
+      "statInventorySha256": "a4a0e1947f5c25c109a97b2bd08dee797f402da8d52348576bbeb19c998b4138",
+      "entries": 70,
+      "logicalFileBytes": 277191896
+    },
+    {
+      "path": ".tooling/multilingual-final-test-tools-20261023-01",
+      "statInventorySha256": "f03d86b607e867dac382d94d2f258761805d9f30a87e3dc48be61fdee82716e1",
+      "entries": 2,
+      "logicalFileBytes": 266544
+    },
+    {
+      "path": ".tooling/single-language-windows-build-02",
+      "statInventorySha256": "4ee39c8e75098134b7757e489326e612eb02d738526547571cd683d82054b04b",
+      "entries": 8,
+      "logicalFileBytes": 1232061
+    },
+    {
+      "path": "localization/candidates/windows-installer-20261023-01/build",
+      "statInventorySha256": "99b33b432b2da8ec09f3deb92b4e9eff26ccc1d5cde190134477eeae5b32f18f",
+      "entries": 649,
+      "logicalFileBytes": 7588480501
+    },
+    {
+      "path": "dist/This Is the Police RU Installer Candidate 04.zip",
+      "statInventorySha256": "3ea6e51e8b1b026204feb01733e5b4b684e9f91094ecedb17cd28e38af8ad789",
+      "entries": 1,
+      "logicalFileBytes": 5483463
+    },
+    {
+      "path": "dist/This Is the Police RU Installer.zip",
+      "statInventorySha256": "9476f499a7060d8d26dc7dcdfa66cce639ea59ee248d52ae210c2c2b9afe436a",
+      "entries": 1,
+      "logicalFileBytes": 5481851
+    },
+    {
+      "path": "dist/This Is the Police RU Installer Candidate 03.zip",
+      "statInventorySha256": "1b6d5760dd291ccf297760d7b6a1fed2f74b7936ea0b9bfc36c1f69bc34466ec",
+      "entries": 1,
+      "logicalFileBytes": 5483173
+    },
+    {
+      "path": "dist/This Is the Police Languages.sha256",
+      "statInventorySha256": "03cda08f066b5b481cc8a796f323125cc34f3a72e2410608dbb379a1cf43d0e0",
+      "entries": 1,
+      "logicalFileBytes": 99
+    },
+    {
+      "path": "dist/This Is the Police RU Installer Candidate 02.zip",
+      "statInventorySha256": "462f322c2d1c7b8cb99b9e7b86a66cc7d50eb12b1578ecfe8ab98dd0739f3e7d",
+      "entries": 1,
+      "logicalFileBytes": 5482374
+    },
+    {
+      "path": "dist/This Is the Police RU Installer Candidate 01.zip",
+      "statInventorySha256": "dc3f0edee22ce99679f393fce2c0d7b99ed8427423da881d18aa6fb76f6070aa",
+      "entries": 1,
+      "logicalFileBytes": 5471802
+    },
+    {
+      "path": "dist/This Is the Police Languages.app",
+      "statInventorySha256": "ef8cd191bdcfc74b7a211e4861d16118d2035313044e638bcee16de400ee6e9b",
+      "entries": 146,
+      "logicalFileBytes": 94611610
+    },
+    {
+      "path": "dist/1.0.0",
+      "statInventorySha256": "d7b06914280329deec312ed7bab47d51714d4dc55b5369a2b0731dc57edd1c8a",
+      "entries": 579,
+      "logicalFileBytes": 626433226
+    },
+    {
+      "path": "dist/This Is the Police RU Installer Candidate 03.app",
+      "statInventorySha256": "d20f1d6ec6ba02a5fa37637bdf6e07706d6c1d1f1906061339000f2e953f64f4",
+      "entries": 27,
+      "logicalFileBytes": 6202724
+    },
+    {
+      "path": "dist/This Is the Police RU Installer Candidate 02.app",
+      "statInventorySha256": "42362ca0ae3e374396b2b37818e28add6c3d8b706f659268a46b16a9878a1727",
+      "entries": 27,
+      "logicalFileBytes": 6202242
+    },
+    {
+      "path": "dist/This Is the Police RU Installer Candidate 01.app",
+      "statInventorySha256": "ae61d549d56b23915302bf76a0d99ff3d5d7f9fdc832667d513324d316502b78",
+      "entries": 29,
+      "logicalFileBytes": 6165596
+    },
+    {
+      "path": "dist/This Is the Police Languages.zip",
+      "statInventorySha256": "abdb15017690624612356d13429e0de3f5af180dd2a46b041c46e628dc218ac9",
+      "entries": 1,
+      "logicalFileBytes": 69096359
+    },
+    {
+      "path": "dist/This Is the Police RU Installer Candidate 04.app",
+      "statInventorySha256": "010fda86de823703a2149a5921dd91763aab39a91bf9397fc103b484d29549ad",
+      "entries": 27,
+      "logicalFileBytes": 6203629
+    },
+    {
+      "path": "dist/This Is the Police RU Installer.app",
+      "statInventorySha256": "aafa8d808f3f63e236d3ffe1ccf397371c6dc3c44470e9e3aa0e241701061d2a",
+      "entries": 27,
+      "logicalFileBytes": 6203629
+    },
+    {
+      "path": "dist/1.0.1/macos",
+      "statInventorySha256": "d0a3004359f6a604d636fc2a509e070b2efe22e1fcad27db7697d9fd699a3fe1",
+      "entries": 148,
+      "logicalFileBytes": 163668686
+    },
+    {
+      "path": "dist/1.0.1/windows-optimized",
+      "statInventorySha256": "c39527a68c742b3c041d89759d9ff3d714193315618e7ce29a49f497c5e476da",
+      "entries": 145,
+      "logicalFileBytes": 154244081
+    },
+    {
+      "path": "dist/1.0.1/windows-single-language",
+      "statInventorySha256": "ce192d5629fbe0866ac5bb31839a578027a4bd54ab4e369997165294192176bb",
+      "entries": 145,
+      "logicalFileBytes": 154242714
+    },
+    {
+      "path": "dist/1.0.1/windows",
+      "statInventorySha256": "8827646d178bc415c24edd2cafe9c4b2b615a4cbf2a751b5080592d2b162c8fc",
+      "entries": 145,
+      "logicalFileBytes": 154241350
+    }
+  ],
+  "blocked": [
+    ".tooling/windows-probe/source",
+    ".tooling/windows-probe/source-v2"
+  ],
+  "reason": "Initial cleanup removed 166 complete roots, then met root-owned Windows fixture directories. sudo requires a password; the VM is stopped. No lifecycle changes performed."
+}

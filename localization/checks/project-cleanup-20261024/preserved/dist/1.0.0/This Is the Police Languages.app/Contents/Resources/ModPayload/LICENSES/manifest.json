@@ -1,0 +1,13 @@
+{
+  "font": "Press Start 2P",
+  "derivedNames": [
+    "VN Revival Pixel Cyrillic",
+    "VN Revival Digital Cyrillic"
+  ],
+  "files": {
+    "PressStart2P-FONTLOG.txt": "0dadb567c03f885bf44fbd2d71102021afce9490dc4a921c42c6d3b3734c858d",
+    "PressStart2P-provenance.json": "b84debd2c840e74210bca0d20970d86ea3269abd580dc7937d8f50e7bd8d5bfb",
+    "PressStart2P-OFL.txt": "705960c3281a5765ecc0b59bd4ed7ca59eed165748076bc2fc3e8fdbfeb944b0"
+  },
+  "scope": "License/provenance for generated pixel and LCD glyph resources. Game-owned original font glyph derivatives require the source game."
+}

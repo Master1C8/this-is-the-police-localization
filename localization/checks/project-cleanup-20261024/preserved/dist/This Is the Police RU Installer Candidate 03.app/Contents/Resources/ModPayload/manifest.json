@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "game": "This Is the Police",
+  "version": "GOG macOS 1.1.3.0",
+  "siteLocale": "ru",
+  "runtimeLocale": "RussianVNRevival",
+  "candidateSha256": "1b31ca900e66a14fcb8bed6070f1863e869293e189692b649eb9788c8e3c6259",
+  "status": "candidate-payload-not-editorially-accepted-not-release",
+  "entries": [
+    {
+      "path": "Contents/Resources/Data/resources.assets",
+      "operation": "bspatch",
+      "payload": "patches/00.bsdiff",
+      "sourceSha256": "79e8b1fb2158655ed4f221629e3c41c87d1a821ed842d98d470cada0449e7c9c",
+      "outputSha256": "f76991f357e9012daca02485697191b44a343e6cd2094ddcfb5f3682c1e354ce",
+      "patchSha256": "345dfa415223e39ccef0d3a163babadb22bbb6e5b89bf239acfd18248aade239",
+      "patchBytes": 2820535,
+      "outputBytes": 102441408,
+      "bspatchReadback": "byte-exact",
+      "objects": 55760,
+      "exactOriginalObjectsCopied": 55703
+    },
+    {
+      "path": "Contents/Resources/Data/level5",
+      "operation": "bspatch",
+      "payload": "patches/01.bsdiff",
+      "sourceSha256": "e36e199671be78c6ef37ffdf9e1b695b65f65535c677c476b8c976bd3225bb0e",
+      "outputSha256": "d263f1b83255dec6f3c37f5e6375ffcf6b13f09000102495dc8736f109295b7f",
+      "patchSha256": "1db4cfa43c0887d66f05ec6a869be687fc866518fe2d4574388549d9f093d1fc",
+      "patchBytes": 12152,
+      "outputBytes": 237688,
+      "bspatchReadback": "byte-exact",
+      "objects": 1578,
+      "exactOriginalObjectsCopied": 1576
+    },
+    {
+      "path": "Contents/Resources/Data/level12",
+      "operation": "bspatch",
+      "payload": "patches/02.bsdiff",
+      "sourceSha256": "0d169346a2faead9574d6a8942f249fb3292d08ae61c129825f4ec91948c2c93",
+      "outputSha256": "1c251cc3810ef410a4be83792df9a398a58b272909bc5ec68151eee046c8bd77",
+      "patchSha256": "b2f3af6a4d4e978a54427ac3182778f538115e0a2dfaf26fb95e5d6f1882adb3",
+      "patchBytes": 6715,
+      "outputBytes": 94424,
+      "bspatchReadback": "byte-exact",
+      "objects": 658,
+      "exactOriginalObjectsCopied": 648
+    },
+    {
+      "path": "Contents/Resources/Data/level13",
+      "operation": "bspatch",
+      "payload": "patches/03.bsdiff",
+      "sourceSha256": "f304141b34f58dc6ec7302c70f461da22deca20045499ef6c4994ae2ecf61185",
+      "outputSha256": "e804a36422324f36cc6d68f23e2327fe524704a00f6c13a7b1290048aa34f316",
+      "patchSha256": "ecf4886a2844a88af98c0d0e6c3a8296a9a5861f67223593537c9f49ea9208c9",
+      "patchBytes": 4939,
+      "outputBytes": 65728,
+      "bspatchReadback": "byte-exact",
+      "objects": 389,
+      "exactOriginalObjectsCopied": 371
+    },
+    {
+      "path": "Contents/Resources/Data/level18",
+      "operation": "bspatch",
+      "payload": "patches/04.bsdiff",
+      "sourceSha256": "ae10770a6f28697dc7bcdc07cdf62b265c7e7031988fd1ff46dc5dca7e122265",
+      "outputSha256": "6aa95ee8596fe7e9d9b0cc295887eca5e123ef04ebd4abda823e07a335ce0643",
+      "patchSha256": "cb079eedfb647952a01212056c31e249d2f68728f4911af60bc0920479e5a986",
+      "patchBytes": 7100,
+      "outputBytes": 111080,
+      "bspatchReadback": "byte-exact",
+      "objects": 714,
+      "exactOriginalObjectsCopied": 708
+    },
+    {
+      "path": "Contents/Resources/Data/level20",
+      "operation": "bspatch",
+      "payload": "patches/05.bsdiff",
+      "sourceSha256": "699cf6f9d652ec0cebb041b2bec2f14ea40ce7f6cc9d04fe3cdee7a739a6a1e7",
+      "outputSha256": "61cb5b9f02b13d88014ebcde5af5cd00a424da5b5e7a638327194f78a5c54ef9",
+      "patchSha256": "fd8c8206a6d8567ad13a9828177a408bf5062cf537575b0ecd42d152f146efd1",
+      "patchBytes": 6583,
+      "outputBytes": 94064,
+      "bspatchReadback": "byte-exact",
+      "objects": 588,
+      "exactOriginalObjectsCopied": 586
+    },
+    {
+      "path": "Contents/Resources/Data/Managed/UnityEngine.dll",
+      "operation": "bspatch",
+      "payload": "patches/06.bsdiff",
+      "sourceSha256": "5f3c9fdb48d95220acb924bc129eb56b4cff16757d1dcd68fdb8503af7eca51e",
+      "outputSha256": "4073c9dc0953fc16af914b975040f7343f33f6a2ff1835beabce886466b10364",
+      "patchSha256": "433c2ed604d2260a5d037c24ecf7d22403b6b77b7bb23e7a7ba62b4b5192a666",
+      "patchBytes": 387581,
+      "outputBytes": 1067520,
+      "bspatchReadback": "byte-exact"
+    },
+    {
+      "path": "Contents/Resources/Data/Managed/Assembly-CSharp.dll",
+      "operation": "bspatch",
+      "payload": "patches/07.bsdiff",
+      "sourceSha256": "cea2625276f2503b77c0b2d620f284288c3dce6d54726f8b38c184c3a81171b6",
+      "outputSha256": "7ae61f7a74d33f57b4da2a80dcfecd3d237a8a58efd3396daeee8b9d399fbf36",
+      "patchSha256": "253ef439fb08c1408873a694496ce5b1ca89b79336583c969d3f06e1355a5eb7",
+      "patchBytes": 760991,
+      "outputBytes": 2086400,
+      "bspatchReadback": "byte-exact"
+    },
+    {
+      "path": "Contents/Resources/Data/Managed/VnrFontRuntime.dll",
+      "operation": "new-file",
+      "payload": "files/VnrFontRuntime.dll",
+      "sourceSha256": null,
+      "outputSha256": "bf565c3aff32d91652456228ed289d8969795e9674ace6a53b2e3f22655045bf",
+      "outputBytes": 282112
+    }
+  ],
+  "licenseFiles": {
+    "PressStart2P-FONTLOG.txt": "0dadb567c03f885bf44fbd2d71102021afce9490dc4a921c42c6d3b3734c858d",
+    "PressStart2P-OFL.txt": "705960c3281a5765ecc0b59bd4ed7ca59eed165748076bc2fc3e8fdbfeb944b0",
+    "PressStart2P-provenance.json": "b84debd2c840e74210bca0d20970d86ea3269abd580dc7937d8f50e7bd8d5bfb",
+    "manifest.json": "43d439e22b6ae35e02ae6b1bb21c5a14e8be4e74045726507c12d66e2393e167"
+  },
+  "sourceAppIdentity": {
+    "executableSha256": "5771e10a282a9b2c056d0c70ac950f231541193761faa5474f50f0dcf55f1a94",
+    "globalGameManagersSha256": "ca64324c668df712765e3b626f7d7928ad8812452c93fafc93281d6c7cc266dd"
+  },
+  "preserved": "No globalgamemanagers, Info.plist, Settings.xml, saves, original8locale replacements or artwork modifications in payload",
+  "boundary": "Every patch independently restored with system bspatch; installer transaction and actual installed package execution remain pending"
+}

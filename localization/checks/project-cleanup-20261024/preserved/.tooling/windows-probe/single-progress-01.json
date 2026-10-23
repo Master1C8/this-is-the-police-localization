@@ -1,0 +1,20 @@
+{
+    "workers":  [
+                    {
+                        "ProcessId":  8492,
+                        "ParentProcessId":  6200,
+                        "CreationDate":  "\/Date(1792775323262)\/",
+                        "ReadTransferCount":  4927686991,
+                        "WriteTransferCount":  1986
+                    }
+                ],
+    "dirs":  [
+                 {
+                     "Name":  "Game"
+                 },
+                 {
+                     "Name":  "Game.stage-ba81a6b6a56c436e98bf18dae7d4fdb5"
+                 }
+             ],
+    "utc":  "2026-10-23T17:11:23.5645188Z"
+}

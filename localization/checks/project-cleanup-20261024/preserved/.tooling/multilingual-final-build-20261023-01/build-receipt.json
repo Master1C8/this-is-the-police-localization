@@ -1,0 +1,63 @@
+{
+  "status": "candidate-built-not-release",
+  "app": "/Users/antonkrutov/Desktop/This is police/dist/1.0.0/This Is the Police Languages.app",
+  "archive": "/Users/antonkrutov/Desktop/This is police/dist/1.0.0/This Is the Police Languages.zip",
+  "locales": [
+    "ru",
+    "it",
+    "id",
+    "nl",
+    "tr",
+    "cs",
+    "hu",
+    "ro",
+    "ar",
+    "es-419",
+    "ko",
+    "pl",
+    "zh-TW",
+    "th",
+    "vi",
+    "uk",
+    "fa",
+    "hi",
+    "fil",
+    "el",
+    "bg",
+    "sr",
+    "sw",
+    "he"
+  ],
+  "payloadManifestSha256": "23539e116632c38f72679e118b5c458ad3e4ec6ec74e1f90f35eb02df189fe2a",
+  "sourceHashes": {
+    "installer/Sources/AppState.swift": "ca4254e394a51077fe882533d7b6cb3f2a3bb2ae5e69033e7e9415d53213198f",
+    "installer/Sources/InstallerApp.swift": "6d617fcab853fdc02bbc34ad69a354275b691c3e05d3db60f5619d0528883465",
+    "installer/Sources/InstallerCopy.swift": "259d0635f46dc1fe4c84568b66dea7cbaf8cbeb0f6da5ebc0354b5b2c6fbecff",
+    "installer/Sources/InstallerCore.swift": "51a9987167cb6223d95bb3ec14c0dd09b436ff9cc6ad3c8ee813be044f530a53",
+    "installer/Sources/LanguageCatalog.swift": "f5ddd6cb20ad89f893b9ce72a4f7615693d0a98e5c341b331316f897d5122077"
+  },
+  "baseProvenanceSha256": "75368e697bd3c05b8e7e1e76c6323066e4c849493be388d0e45b6af8c8236724",
+  "builderSha256": "644249385d8dff40109dc0337eee18769af9dc3fcb6642d65ec7f3e3b1388616",
+  "verifiedBinaryReuse": {
+    "buildReceiptSha256": "822255495ba06410e55b7c5dfa66cdfce32473669a11b2b69bf59ac75e05e8c3",
+    "archiveSha256": "4c8d261fec3f6c78744b63ad2d4a4348f01886f1890dd7901a7c000a13203f51",
+    "binarySha256BeforeResigning": "12290b78f231235937a2abe5f9b6444e386153218119fbf259f47ce7000304b4",
+    "boundary": "Only identical source+SDK binary reused; changed payload packaged and signature verified again."
+  },
+  "executableSha256": "3acf1c83691099102dcd74624dcbd6d2b0cde239fcebd0b2892ddff1eb5346e8",
+  "architectures": "x86_64 arm64",
+  "minimumMacOS": "14.0",
+  "sdk": "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+  "commands": [],
+  "appBytes": 94618220,
+  "archiveBytes": 69095666,
+  "archiveSha256": "ff486e09c2ee3796ee747d1f32aa4ec26e6dd69819615d8cb7e5a5f097424178",
+  "codeSignature": "ad-hoc; strict verification passed; not notarized",
+  "runtime": "Auto-installer not opened. Core tests and actual installed-copy launch are separate checks.",
+  "originalInstallationModified": false,
+  "ownerSavesModified": false,
+  "pending": [
+    "Per-locale editorial/runtime release acceptance is separate from installer verification",
+    "Full game playthrough and notarization not performed"
+  ]
+}
