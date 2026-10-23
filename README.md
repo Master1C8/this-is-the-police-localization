@@ -667,3 +667,35 @@ workers retain their immutable helpers and own sessions; context is a source dep
 not permission to reread unchanged manuals/glossaries or to claim editorial/runtime
 acceptance. Turkish uses its exact existing session for the one missing reviewed row.
 No fresh language is eligible while that repair remains pending.
+
+Editorial finding reconciliation (October 23): a correction author may propose
+rejecting an objectively unsupported independent finding. This is a bounded
+reviewer handoff, not an automatic owner-approval requirement. Preserve the blocked
+checkpoint and every original review. Run
+`.venv-localization/bin/python scripts/reconcile-editorial-rejections.py start --locale uk`
+only for the existing hash-bound proposed-rejection checkpoint. It resumes the
+original independent reviewer, loads only disputed complete rows and evidence,
+and occupies one of the six total native CLI slots. It never translates or
+changes the candidate. Include this separately recorded slot when reporting
+concurrency while the original guarded coordinator is still draining workers.
+
+After that request and the original coordinator's workers exit, `finish --locale uk`
+checks the terminal session identity, unchanged hashes, every disputed occurrence,
+explicit retain/withdraw decisions with evidence, and instruction-reread guard.
+Only independently withdrawn findings are removed in a NEW superseding review;
+the original full-closure evidence is retained explicitly, not credited as a new
+full read. Unrelated findings remain byte-identical. The author then resumes
+against the narrowed correction request; normal exact-delta review is mandatory.
+The same native session's measured usage delta is appended once to the ledger.
+
+Publication of the superseding review, repair request and state uses separate
+atomic file replacements, not a multi-file transaction. A failure between writes
+must be reconciled against `reconciliations/0001/state.before.json` and
+`repair-request.before.json`; never blindly repeat `start` or overwrite original
+checkpoint files. Unknown or unchanged findings stay blocked. Regression:
+one author disputes a grammar-only finding while an unrelated objective finding
+remains; independent withdrawal removes only the former, preserves all prior
+review rows/regressions and leaves the latter queued. Missing, extra, duplicate
+or substituted findings/reads and decisions without evidence are rejected.
+Run `scripts/test-editorial-reconciliation.py` for these deterministic guards;
+these tests do not establish model quality, game rendering or runtime readiness.
