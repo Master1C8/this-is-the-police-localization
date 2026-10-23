@@ -1671,5 +1671,18 @@
     "sourcesFinalTranslationsAndInstallersUnchanged": true,
     "workerCounterProvenance": "localization/checks/raw-log-cleanup-20261024/worker-event-summary.json",
     "runtimeTestsRepeated": false
+  },
+  "editorialWorkingMaterialsCleanup": {
+    "date": "2026-10-24",
+    "status": "verified",
+    "evidence": "localization/checks/editorial-work-cleanup-20261024",
+    "removedFiles": 7668,
+    "retainedFilesVerified": 40835,
+    "acceptedFinalLocalesVerified": 24,
+    "independentReviewGatesVerified": 23,
+    "measuredProjectReductionMiB": 148.9453125,
+    "finalReviewIndex": "localization/checks/editorial-work-cleanup-20261024/final-review-index.json",
+    "sourcesFinalTranslationsAndInstallersUnchanged": true,
+    "scope": "Obsolete unlinked multilingual editorial work only; required review dependencies retained."
   }
 }

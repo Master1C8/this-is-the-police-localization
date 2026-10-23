@@ -66,6 +66,11 @@ these accepted files. The Russian final retains its historical `.draft.jsonl` su
 Superseded generation snapshots, draft exports and older generated payloads were
 removed; editorial reviews and closure dependencies remain. The saved draft-generation
 checkpoints cannot be resumed after this cleanup.
+The accepted final review index for all 24 languages is
+`localization/checks/editorial-work-cleanup-20261024/final-review-index.json`.
+Obsolete unlinked editorial working packets were removed; final conclusions and
+their required existing dependencies remain. The builder's 23 independent-review
+acceptance gates were verified before and after that cleanup.
 
 The two retained frozen payloads below are sufficient for rebuilding the installers.
 The released icon is preserved in `installer/Assets/`, so packaging does not need an
@@ -161,7 +166,9 @@ All locales share Russian's exact source inventory, approved glossary layers and
 universal semantic/correction/independent-diff procedure. Compact game lessons are
 in `localization/review/multilingual-finalization-lessons.md`. Credits and all
 raster/vector artwork remain excluded. The coordinator never authors translation.
-Source, glossary, worker dependencies and every audit-cycle artifact stay hash-bound.
+Retained source, glossary, worker dependencies and audit evidence referenced by
+accepted final reviews stay hash-bound; obsolete unlinked working packets were
+removed by the October 24 owner-authorized cleanup.
 
 The limit is six total CLI requests, including surviving draft workers. One locked
 observer owns dispatch. Continuing work resumes its exact locale/phase session,
