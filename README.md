@@ -755,3 +755,23 @@ and failed attempt's measured usage are retained. Regression: a second correctio
 request replaces a pointer referenced by cycle-02; cycle-03 validates against the
 exact archived first request without changing cycle-02 bytes, while a changed
 candidate, corrupt archive, wrong request hash or nested lookalike path is rejected.
+
+Legacy untyped selector findings (October 23): the v13 closure guard accepts an
+untyped real-ID metadata finding only when the original independent report already
+contains its exact structured missing UID/text-ID map, the accepted adjudication
+retains every original finding field, and its closure UID list matches that map
+exactly. The anchor targets must be unchanged; neither before nor after may be
+an actual target unit. That original report must have exactly one eligible metadata
+finding to own the legacy global dependency evidence. Explicit text findings,
+ambiguous ownership, changed anchor wording, missing/mismatched evidence and extra
+dependency entries remain rejected. No wording/keyword heuristic classifies a
+finding, and final independent delta acceptance is still required.
+
+`resume-legacy-dependency` validates the original Hebrew author's unchanged prepared
+cycle-02 proposal and its exact 40-record delta (one corrected unit plus 39 new
+dependencies), freezes v13, and resumes the original distinct reviewer. It never
+edits the original independent report or the approved location target, repeats
+the full semantic read, or credits a validator as editorial acceptance. Regression:
+a real location ID anchors an untyped reverse-join finding whose before/after are
+selector descriptions; allow its exact evidenced dependency repair while refusing
+to relabel an actual target-text correction as closure-only work.

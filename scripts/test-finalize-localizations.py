@@ -16,6 +16,52 @@ SPEC.loader.exec_module(M)
 
 
 class FinalizationTests(unittest.TestCase):
+    def test_legacy_untyped_dependency_requires_original_structured_evidence_and_unchanged_anchor(self):
+        import copy
+        with tempfile.TemporaryDirectory() as temp:
+            base = Path(temp)
+            old = [{'uid': 'u1', 'id': 'A', 'target': 'Approved target'}, {'uid': 'u2', 'id': 'B', 'target': 'Related target'}]
+            candidate = base / 'previous.jsonl'
+            candidate.write_text(''.join(json.dumps(r)+'\n' for r in old))
+            previous = base / 'previous-input.json'
+            M.write(previous, {'candidate': str(candidate)})
+            finding = {'id': 'A', 'before': 'Selector has no reverse joins', 'after': 'Expand the reverse joins', 'reason': 'Missing dependency'}
+            original = {'findings': [finding], 'contextEvidence': {'missingDependencies': [{'uid': 'u2', 'id': 'B'}]}}
+            entry = dict(finding, decision='accept', resolutionKind='closure', resolution='Add exact dependency', closureUids=['u2'])
+            review = base / 'review.json'
+            adjudication = base / 'adjudication.json'
+            def run(record, proposal, rows, source_finding=None):
+                M.write(review, record)
+                M.write(adjudication, {'previousReview': str(review), 'findings': [proposal]})
+                value = {'adjudication': str(adjudication), 'files': {str(adjudication): M.sha(adjudication)},
+                         'delta': {'previousInput': str(previous)}}
+                return M.closure_resolution(source_finding or record['findings'][0], value, str(review), {r['uid']: r for r in rows})
+            self.assertEqual(run(original, entry, old), ['u2'])
+            for case in ['real-text-before', 'real-text-after', 'changed-anchor', 'missing-evidence', 'wrong-uid-id', 'explicit-text-kind', 'ambiguous-owner', 'extra-dependency']:
+                with self.subTest(case=case):
+                    record, proposal, rows = copy.deepcopy(original), copy.deepcopy(entry), copy.deepcopy(old)
+                    if case == 'real-text-before':
+                        record['findings'][0]['before'] = proposal['before'] = 'Approved target'
+                    elif case == 'real-text-after':
+                        record['findings'][0]['after'] = proposal['after'] = 'Approved target'
+                    elif case == 'changed-anchor':
+                        rows[0]['target'] = 'Changed wording'
+                    elif case == 'missing-evidence':
+                        record['contextEvidence'] = {}
+                    elif case == 'wrong-uid-id':
+                        record['contextEvidence']['missingDependencies'][0]['id'] = 'A'
+                    elif case == 'explicit-text-kind':
+                        record['findings'][0]['kind'] = proposal['kind'] = 'text'
+                    elif case == 'ambiguous-owner':
+                        record['findings'].append(dict(finding, id='B'))
+                    elif case == 'extra-dependency':
+                        proposal['closureUids'] = ['u1', 'u2']
+                    with self.assertRaisesRegex(ValueError, 'text finding cannot be relabeled'):
+                        run(record, proposal, rows)
+            changed = dict(entry, before='Substituted finding')
+            with self.assertRaisesRegex(ValueError, 'substituted the exact independent finding'):
+                run(original, changed, old)
+
     def test_request_archive_preserves_historical_bytes_without_waiving_candidate_hash(self):
         with tempfile.TemporaryDirectory() as temp, patch.object(M, 'BASE', Path(temp)):
             directory = Path(temp) / 'locales/x'

@@ -24,7 +24,7 @@ RUN = ROOT / 'localization/multilingual'
 BASE = RUN / 'finalization'
 PYTHON = ROOT / '.venv-localization/bin/python'
 CODEX = '/Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex'
-VERSION = 'editorial-v12'
+VERSION = 'editorial-v13'
 TOOL = BASE / VERSION / 'finalize-localizations.py'
 MODEL = 'gpt-6.1-sol'
 
@@ -511,11 +511,46 @@ def validate_independent_input(locale, value=None):
     return value
 
 
+def legacy_dependency_evidence(finding, entry, value, previous_review_path, by_uid):
+    """Recognize a legacy metadata finding only from original reviewer evidence.
+
+No wording heuristics: before/after cannot be real target units, anchor targets
+must be unchanged, and the reviewer must have recorded the exact missing UID map.
+"""
+    if finding.get('kind') is not None or entry.get('resolutionKind') != 'closure':
+        return False
+    review = read(previous_review_path)
+    context = review.get('contextEvidence', {})
+    dependencies = context.get('missingDependencies', []) if isinstance(context, dict) else []
+    if not isinstance(dependencies, list) or not dependencies:
+        return False
+    required = []
+    for dependency in dependencies:
+        if not isinstance(dependency, dict):
+            return False
+        uid = dependency.get('uid')
+        if uid not in by_uid or dependency.get('id') != by_uid[uid]['id'] or uid in required:
+            return False
+        required.append(uid)
+    if entry.get('closureUids') != required:
+        return False
+    previous = read(value['delta']['previousInput'])
+    old = {r['uid']: r for r in map(json.loads, Path(previous['candidate']).read_text().splitlines())}
+    anchors = [r for r in by_uid.values() if r['id'] == finding['id']]
+    if not anchors or any(r['uid'] not in old or old[r['uid']]['target'] != r['target'] for r in anchors):
+        return False
+    def metadata_record(item):
+        targets = {r['target'] for r in old.values() if r['id'] == item['id']}
+        targets.update(r['target'] for r in by_uid.values() if r['id'] == item['id'])
+        return bool(targets) and item.get('kind') is None and all(item.get(k) and item[k] not in targets for k in ('before', 'after'))
+    # Global legacy dependency evidence must have exactly one unambiguous owner.
+    owners = [f for f in review.get('findings', []) if metadata_record(f)]
+    return len(owners) == 1 and owners[0] == finding
+
+
 def closure_resolution(finding, value, previous_review_path, by_uid):
     structural_kinds = {'closure', 'dependency-closure', 'context-evidence'}
     original_structural = finding.get('kind') in structural_kinds
-    if finding['id'] in {r['id'] for r in by_uid.values()} and not original_structural:
-        raise ValueError('Prior finding left uncorrected; a text finding cannot be relabeled as closure')
     adjudication_path = value.get('adjudication')
     if not adjudication_path or value['files'].get(adjudication_path) != sha(adjudication_path):
         raise ValueError('Closure finding requires hash-bound accepted adjudication')
@@ -526,6 +561,9 @@ def closure_resolution(finding, value, previous_review_path, by_uid):
     if len(entries) != 1 or any(entries[0].get(k) != v for k,v in finding.items()):
         raise ValueError('Closure adjudication substituted the exact independent finding')
     entry = entries[0]
+    if (finding['id'] in {r['id'] for r in by_uid.values()} and not original_structural
+            and not legacy_dependency_evidence(finding, entry, value, previous_review_path, by_uid)):
+        raise ValueError('Prior finding left uncorrected; a text finding cannot be relabeled as closure')
     classified = (finding.get('kind') == 'closure' or finding['id'].startswith('closure:')
                   or entry.get('kind') == 'closure' or entry.get('resolutionKind') == 'closure')
     if finding.get('kind') not in structural_kinds | {None}:
@@ -1145,6 +1183,29 @@ def resume_request_provenance():
     resume_validated_repair(reason, 'editorial-v11', 'request-provenance-recovery', prepared_proposals={'sr': ready})
 
 
+def resume_legacy_dependency():
+    state = read(BASE / 'state.json')
+    task = state['tasks'].get('he', {})
+    reason = task.get('error', '')
+    if state.get('executionVersion') != 'editorial-v12' or 'immutable independent LOCATION0046_NAME finding' not in reason:
+        raise ValueError('Exact legacy Hebrew dependency incident absent')
+    if state['alerts'] != [{'locale': 'he', 'reason': reason}]:
+        raise ValueError('Unrelated guards must remain held')
+    directory = BASE / 'locales/he'
+    turn = read(directory / 'turn-result.json')
+    proposal = Path(turn['proposedInput']).resolve()
+    proposal.relative_to(directory / 'cycle-02')
+    if turn.get('status') != 'blocked' or turn.get('files', {}).get(str(proposal)) != sha(proposal):
+        raise ValueError('Author prepared proposal changed')
+    ready = read(proposal)
+    if ready.get('status') != 'ready-for-independent-diff':
+        raise ValueError('Prepared delta is not operationally ready')
+    records = [r for r in state['attempts'] if r.get('attempt') == task['activeAttempt']]
+    if len(records) != 1 or records[0].get('exitCode') != 0 or session_from_events(Path(task['activeAttempt']) / 'events.jsonl') != task['sessions']['correction']:
+        raise ValueError('Original author proposal request identity differs')
+    resume_validated_repair(reason, 'editorial-v12', 'legacy-dependency-recovery', prepared_proposals={'he': ready})
+
+
 def resume_identical_handoff():
     resume_validated_repair('Repair substituted its previous handoff/reviewer', 'editorial-v2', 'identity-handoff')
 
@@ -1683,7 +1744,7 @@ def status():
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest='command', required=True)
-    for name in ('prepare', 'run', 'status', 'resume-findings', 'resume-identical-handoff', 'resume-closure-findings', 'resume-runtime-checkpoints', 'resume-cost-guard', 'upgrade-recovery-measurement', 'resume-report-boundaries', 'resume-capacity-failures', 'resume-request-provenance'):
+    for name in ('prepare', 'run', 'status', 'resume-findings', 'resume-identical-handoff', 'resume-closure-findings', 'resume-runtime-checkpoints', 'resume-cost-guard', 'upgrade-recovery-measurement', 'resume-report-boundaries', 'resume-capacity-failures', 'resume-request-provenance', 'resume-legacy-dependency'):
         sub.add_parser(name)
     for name in ('next', 'record'):
         p = sub.add_parser(name)
@@ -1716,6 +1777,8 @@ def main():
         resume_capacity_failures()
     elif args.command == 'resume-request-provenance':
         resume_request_provenance()
+    elif args.command == 'resume-legacy-dependency':
+        resume_legacy_dependency()
     elif args.command == 'next':
         next_packet(args.locale)
     elif args.command == 'record':
