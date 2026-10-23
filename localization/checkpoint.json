@@ -1609,5 +1609,16 @@
         "duKiB": 122284
       }
     ]
+  },
+  "additionalCleanup": {
+    "status": "passed",
+    "evidence": "localization/checks/additional-cleanup-20261024/result.json",
+    "beforeGiB": 16.2,
+    "afterGiB": 14.57,
+    "removedGiB": 1.63,
+    "removed": "13 duplicate control assets, 30 generated compiler directories, 272 surplus DLLs",
+    "protectedFilesSha256AndMetadataUnchanged": 58683,
+    "preserved": "All source, translations/history, unique or referenced DLLs, every installer payload and both final installer directories",
+    "rootOwnedFixtures": "Unchanged; outside this pass"
   }
 }
