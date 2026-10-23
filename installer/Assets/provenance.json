@@ -1,0 +1,5 @@
+{
+  "source": "dist/1.0.1/macos-single-language/This Is the Police Languages.app/Contents/Resources/App.icns",
+  "sha256": "57148a4ade9434d99a3a4702353362ec518d43af56951158ff2950aaa58ff667",
+  "purpose": "Retained released installer icon; packaging no longer requires the original game installation."
+}

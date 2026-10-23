@@ -1,0 +1,44 @@
+[
+  {
+    "path": "dist/ru-text-assets-draft-54c3150e8977.zip",
+    "bytes": 1615266,
+    "sha256": "54c3150e8977be8efe64b4fb2e25d3f8099d7ac812fe4ef083a061e5ccbc0815",
+    "inode": 103392024,
+    "mtimeNs": 1792604512713363918
+  },
+  {
+    "path": "dist/ru-text-assets-draft-6893ec631f30.zip",
+    "bytes": 1615244,
+    "sha256": "91016fb3420af1170778dfc8d07efc4aba1f58622622f5e3bb5f5aac842cf2ce",
+    "inode": 103387859,
+    "mtimeNs": 1792603911455505122
+  },
+  {
+    "path": "dist/ru-text-assets-draft-78dce94823e5.zip",
+    "bytes": 1615419,
+    "sha256": "78dce94823e563e865a4043d0eb0a5e06009137675880a86f72d3b1bbcc32f03",
+    "inode": 103416267,
+    "mtimeNs": 1792609802360782741
+  },
+  {
+    "path": "dist/ru-text-assets-draft-c3020050f35e.zip",
+    "bytes": 1613446,
+    "sha256": "a41135dabcf8ec0fd3f574c2302fe35cb5ea2b0098e27ec2c06e1ad7f64835e7",
+    "inode": 103245487,
+    "mtimeNs": 1792557061021295133
+  },
+  {
+    "path": "dist/ru-text-assets-draft-c46d8f269fd4.zip",
+    "bytes": 1615105,
+    "sha256": "1cfa9bcdc812f37e34888001814cceba8a11eacabeceff61ad245f10995b5a61",
+    "inode": 103370371,
+    "mtimeNs": 1792596074564539522
+  },
+  {
+    "path": "localization/ru/text.ru.translated.jsonl",
+    "bytes": 3001732,
+    "sha256": "b41c5ae8a4f3d68b708b3944a6685dcc472ef5c88cd78bd87ba20cb7e4a6ee4c",
+    "inode": 103161284,
+    "mtimeNs": 1792609265412556892
+  }
+]

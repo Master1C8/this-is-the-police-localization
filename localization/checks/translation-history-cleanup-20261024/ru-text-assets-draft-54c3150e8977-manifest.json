@@ -1,0 +1,84 @@
+{
+  "game": "This Is the Police",
+  "locale": "ru",
+  "status": "editable-authored-draft-not-installable-not-release",
+  "canonicalProgress": "localization/ru/progress.json",
+  "sourceInputs": [
+    {
+      "path": "text/source.en.jsonl",
+      "kind": "game-text",
+      "sourceLocale": "en",
+      "occurrences": 10235,
+      "sha256": "06345d938d61582b97c96e7a076156afbfe40092d2e9208eb6b792dc316efe85"
+    },
+    {
+      "path": "text/extensions/ui-source.en.jsonl",
+      "kind": "serialized-logical-text",
+      "occurrences": 47,
+      "sha256": "e3ec511c28dc76d2169fd9d005088d5f68ea9cf9d2327ce149ee43b4479c39ce",
+      "sourceLocale": "en"
+    },
+    {
+      "path": "text/extensions/code-source.en.jsonl",
+      "kind": "code-visible-text",
+      "occurrences": 15,
+      "sha256": "b9413508fdb5fe7be593bc709b39a93af0fcf47898fe946cb4f5c1de1c05a152",
+      "sourceLocale": "en"
+    }
+  ],
+  "authoredOccurrences": 8235,
+  "nonemptyAuthoredOccurrences": 8233,
+  "scope": "Authored text only. Credits and artwork/textures excluded.",
+  "sourceIndependence": "No shipped Russian wording consulted.",
+  "runtimeSlot": {
+    "name": "RussianVNRevival",
+    "value": 1000,
+    "label": "Русский (VN Revival)",
+    "status": "configured-separate-slot; this archive contains editable text only"
+  },
+  "pending": [
+    "source audit closure",
+    "dependency-aware correction review",
+    "independent review",
+    "final-text runtime and font verification",
+    "installable package"
+  ],
+  "files": {
+    "text.ru.draft.jsonl": {
+      "sha256": "6893ec631f3049f22dbe27000875de774bf242893caf76a9db47ac37221f7968",
+      "bytes": 3001592
+    },
+    "text.en-ru.csv": {
+      "sha256": "813db0d1fc98c0d08727aa1fc1cef4884881634c1dd2a50c546f078b6f67ca58",
+      "bytes": 2296637
+    },
+    "glossary-ru.json": {
+      "sha256": "43624bb87654f84143e6e7db4516a96e11e200a6fb08895f1dd6a441aef01e15",
+      "bytes": 15489
+    }
+  },
+  "editorialEvidence": {
+    "baselineCoverageFile": "localization/review/ru-semantic-audit-01/full-read-coverage-01.json",
+    "baselineCoverageSha256": "5368025ba75f1f29dce566ad8a4e9b82783a98c09f9217fdee679dd2b1f01673",
+    "baselineCandidateSha256": "177fb524f90004c9d1c1e9fc9f50d2154a9c708f3d69d15fbd5e0df32acd7123",
+    "baselineReviewedOccurrences": 8235,
+    "baselineStatus": "complete author read with findings; not independent acceptance",
+    "currentCandidateSha256": "89e241de7730a07c642727e21abe4065d180dbf4b409249eb93918aeb9736919",
+    "currentStatus": "208 adjudicated correction operations reconciled; independent dependency review and final runtime pending",
+    "correctionReceiptFile": "localization/review/ru-correction-cycle-02/application-receipt.json",
+    "correctionReceiptSha256": "cb9806506be2c59a84ecc3957e98388c0d518a2460400180c08a50e5eb1217db",
+    "correctionReceiptChain": [
+      {
+        "path": "localization/review/ru-correction-cycle-01/application-receipt.json",
+        "sha256": "f16e856d1e96b496af6b600d7096330e1700a6466669c795e2723dd281b83153",
+        "candidateAfterSha256": "48c635e69d223b7bf954c8675303760062d4aebd82d909c95b3130faae983971"
+      },
+      {
+        "path": "localization/review/ru-correction-cycle-02/application-receipt.json",
+        "sha256": "cb9806506be2c59a84ecc3957e98388c0d518a2460400180c08a50e5eb1217db",
+        "candidateAfterSha256": "89e241de7730a07c642727e21abe4065d180dbf4b409249eb93918aeb9736919"
+      }
+    ],
+    "appliedCorrections": 208
+  }
+}

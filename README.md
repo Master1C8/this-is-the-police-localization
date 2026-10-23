@@ -20,8 +20,7 @@ are delivered there. Windows and macOS require the original GOG **1.1.3.0** game
 respective platform. The macOS app is universal (Apple silicon and Intel), macOS 14+.
 The Windows app is a native Win32 x64 shell tested in Windows 11 ARM through Parallels.
 Extract the entire Windows folder and keep `Resources` beside the EXE. No developer tools,
-model service or downloads are required by players. These local packages are not notarized
-or published to the website.
+model service or downloads are required by players. These local packages are not notarized.
 
 The original game and saves are preserved. The localized game lives separately at
 `%LOCALAPPDATA%/VNRevival/ThisIsThePolice/Game` on Windows and
@@ -59,14 +58,45 @@ XProtect internal error. This does not replace the successful installer/core che
 
 ### Rebuild and verify
 
+Accepted translation inputs are indexed in
+`localization/checks/translation-history-cleanup-20261024/final-translations.json`.
+There are 24 complete files, each containing 10,297 occurrences. Their hashes match
+both released platform manifests. `localization/runtime-locales.json` now points to
+these accepted files. The Russian final retains its historical `.draft.jsonl` suffix.
+Superseded generation snapshots, draft exports and older generated payloads were
+removed; editorial reviews and closure dependencies remain. The saved draft-generation
+checkpoints cannot be resumed after this cleanup.
+
+The two retained frozen payloads below are sufficient for rebuilding the installers.
+The released icon is preserved in `installer/Assets/`, so packaging does not need an
+installed game or any removed QA game copy. Use fresh output/build paths:
+
+```sh
+python3 scripts/build-ru-installer.py --version 1.0.1 --build-number 5 \
+  --payload localization/candidates/multilingual-editorial-ready-20261023-01/ModPayload \
+  --build .tooling/rebuild/macos \
+  --output 'dist/rebuild/macos/This Is the Police Languages.app'
+python3 scripts/build-windows-installer.py --version 1.0.2 \
+  --payload localization/candidates/windows-installer-bindings-20261023-01/ModPayload \
+  --build .tooling/rebuild/windows \
+  --output 'dist/rebuild/windows/This Is the Police Languages'
+```
+
+Packaging requires Xcode Command Line Tools (Swift and macOS SDK), Python 3, and,
+for Windows, Homebrew MinGW-w64 and ImageMagick at the recipe's pinned executable paths.
+Full regeneration of the game patches is a separate workflow: the older
+`build-multilingual-payload.py` recipe requires original game files and reconstructed
+QA game copies removed by the earlier cleanup. The installer packaging commands above
+use the already verified released patches.
+
 Both apps adapt the pinned Stardew base recorded in `installer/base-provenance.json`
 and `installer/Windows/base-provenance.json`. The base checkout is unchanged.
-Build macOS with `scripts/build-ru-installer.py --version 1.0.1 --build-number 5`, using
-the finalized payload. Frozen current macOS catalog SHA-256:
+Frozen current macOS catalog SHA-256:
 `23539e116632c38f72679e118b5c458ad3e4ec6ec74e1f90f35eb02df189fe2a`.
 The universal compiler, signature and archive checks run in that recipe.
 
-For Windows, capture exact original inputs with `scripts/capture-windows-source.ps1`.
+For regenerating Windows game patches, capture exact original inputs with
+`scripts/capture-windows-source.ps1`.
 Build `scripts/windows-runtime-adapter/WindowsRuntimeAdapter.csproj`, then use
 `scripts/build-windows-payload.py` with the frozen macOS payload.
 `scripts/compact-windows-payload.py` losslessly compresses font helpers.
@@ -513,8 +543,9 @@ Treat the progress hash list as the publication boundary, reconcile partial
 outputs and complete a successful assembly before handoff. This is not rollback
 or an atomic transaction across every output file.
 
-The translated-only handoff is `localization/ru/text.ru.translated.jsonl`.
-Current counts and fingerprints are in `localization/ru/progress.json`.
+The accepted complete Russian file is `localization/ru/text.ru.draft.jsonl` (10,297 entries).
+The superseded 8,235-entry translated-only handoff and old draft exports were removed
+on October 24. `localization/ru/progress.json` remains historical authoring evidence.
 
 Canonical game folder: `/Users/antonkrutov/Desktop/This is police`.
 Website master: `/Users/antonkrutov/Desktop/SiteForMods`.

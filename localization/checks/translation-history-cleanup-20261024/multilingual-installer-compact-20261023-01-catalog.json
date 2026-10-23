@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 1,
+  "languages": [
+    {
+      "siteLocale": "ru",
+      "runtimeLocale": "RussianVNRevival",
+      "displayName": "русский",
+      "manifest": "manifests/ru.json"
+    },
+    {
+      "siteLocale": "it",
+      "runtimeLocale": "ItalianVNRevival",
+      "displayName": "italiano",
+      "manifest": "manifests/it.json"
+    },
+    {
+      "siteLocale": "id",
+      "runtimeLocale": "IndonesianVNRevival",
+      "displayName": "Bahasa Indonesia",
+      "manifest": "manifests/id.json"
+    },
+    {
+      "siteLocale": "nl",
+      "runtimeLocale": "DutchVNRevival",
+      "displayName": "Nederlands",
+      "manifest": "manifests/nl.json"
+    },
+    {
+      "siteLocale": "tr",
+      "runtimeLocale": "TurkishVNRevival",
+      "displayName": "Türkçe",
+      "manifest": "manifests/tr.json"
+    },
+    {
+      "siteLocale": "cs",
+      "runtimeLocale": "CzechVNRevival",
+      "displayName": "čeština",
+      "manifest": "manifests/cs.json"
+    },
+    {
+      "siteLocale": "hu",
+      "runtimeLocale": "HungarianVNRevival",
+      "displayName": "magyar",
+      "manifest": "manifests/hu.json"
+    },
+    {
+      "siteLocale": "ro",
+      "runtimeLocale": "RomanianVNRevival",
+      "displayName": "română",
+      "manifest": "manifests/ro.json"
+    },
+    {
+      "siteLocale": "ar",
+      "runtimeLocale": "ArabicVNRevival",
+      "displayName": "العربية",
+      "manifest": "manifests/ar.json"
+    },
+    {
+      "siteLocale": "es-419",
+      "runtimeLocale": "SpanishLatinVNRevival",
+      "displayName": "español latinoamericano",
+      "manifest": "manifests/es-419.json"
+    },
+    {
+      "siteLocale": "ko",
+      "runtimeLocale": "KoreanVNRevival",
+      "displayName": "한국어",
+      "manifest": "manifests/ko.json"
+    },
+    {
+      "siteLocale": "pl",
+      "runtimeLocale": "PolishVNRevival",
+      "displayName": "polski",
+      "manifest": "manifests/pl.json"
+    },
+    {
+      "siteLocale": "zh-TW",
+      "runtimeLocale": "ChineseTraditionalVNRevival",
+      "displayName": "中文（繁體）",
+      "manifest": "manifests/zh-TW.json"
+    },
+    {
+      "siteLocale": "th",
+      "runtimeLocale": "ThaiVNRevival",
+      "displayName": "ไทย",
+      "manifest": "manifests/th.json"
+    },
+    {
+      "siteLocale": "vi",
+      "runtimeLocale": "VietnameseVNRevival",
+      "displayName": "Tiếng Việt",
+      "manifest": "manifests/vi.json"
+    },
+    {
+      "siteLocale": "uk",
+      "runtimeLocale": "UkrainianVNRevival",
+      "displayName": "українська",
+      "manifest": "manifests/uk.json"
+    },
+    {
+      "siteLocale": "fa",
+      "runtimeLocale": "PersianVNRevival",
+      "displayName": "فارسی",
+      "manifest": "manifests/fa.json"
+    },
+    {
+      "siteLocale": "hi",
+      "runtimeLocale": "HindiVNRevival",
+      "displayName": "हिन्दी",
+      "manifest": "manifests/hi.json"
+    },
+    {
+      "siteLocale": "fil",
+      "runtimeLocale": "FilipinoVNRevival",
+      "displayName": "Filipino",
+      "manifest": "manifests/fil.json"
+    },
+    {
+      "siteLocale": "el",
+      "runtimeLocale": "GreekVNRevival",
+      "displayName": "ελληνικά",
+      "manifest": "manifests/el.json"
+    },
+    {
+      "siteLocale": "bg",
+      "runtimeLocale": "BulgarianVNRevival",
+      "displayName": "български",
+      "manifest": "manifests/bg.json"
+    },
+    {
+      "siteLocale": "sr",
+      "runtimeLocale": "SerbianVNRevival",
+      "displayName": "српски",
+      "manifest": "manifests/sr.json"
+    },
+    {
+      "siteLocale": "sw",
+      "runtimeLocale": "SwahiliVNRevival",
+      "displayName": "Kiswahili",
+      "manifest": "manifests/sw.json"
+    },
+    {
+      "siteLocale": "he",
+      "runtimeLocale": "HebrewVNRevival",
+      "displayName": "עברית",
+      "manifest": "manifests/he.json"
+    }
+  ],
+  "files": {
+    "LICENSES/PressStart2P-FONTLOG.txt": "0dadb567c03f885bf44fbd2d71102021afce9490dc4a921c42c6d3b3734c858d",
+    "LICENSES/PressStart2P-provenance.json": "b84debd2c840e74210bca0d20970d86ea3269abd580dc7937d8f50e7bd8d5bfb",
+    "LICENSES/Noto-provenance.json": "fa50630821fb52625f2bb273e6f3574fb091e8bc3b6d654f533baf279dde4673",
+    "LICENSES/Noto-OFL-1.1.txt": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+    "LICENSES/manifest.json": "43d439e22b6ae35e02ae6b1bb21c5a14e8be4e74045726507c12d66e2393e167",
+    "LICENSES/PressStart2P-OFL.txt": "705960c3281a5765ecc0b59bd4ed7ca59eed165748076bc2fc3e8fdbfeb944b0",
+    "blobs/9f01f775fca4e6e58deb1a906137b10c52cbf8ddcfb5fe98711115035462764e-from-base.bsdiff": "efb25cceb5b31a715944563efaa5b2f99264cc3b0551d3f9d2f5250d1bb2d845",
+    "blobs/d6c43dcfa7bc729913b984b9f4a01a13598844c591b18e355d8ac1f9654fc790-from-base.bsdiff": "52000a3a03f388201b05ae1aadad96d37a8e17a0f59b3551095c80d761ba1788",
+    "blobs/05859d333c69fcebce0ecf39ae81441cff1b81657f95d738edfd456b48c0e447.dll": "05859d333c69fcebce0ecf39ae81441cff1b81657f95d738edfd456b48c0e447",
+    "blobs/5538a5681614852dec54a23f35722a0cb20828c213071b01f1c577b8efa9abcc-from-base.bsdiff": "97877fc6874c32bd02aa3b1ab78c9ff344ad82aaba9ca775be1ec5b98d9ec980",
+    "blobs/6f9f956602e73601546750230042624d18d7db9e6cf81d1bd88244777b6c4f4a.bsdiff": "0573a3c2d9c8a7408b4f10dd2841577cfee565d5887b05e556f6e58ec96831b8",
+    "blobs/03160ff74546356d754db44f1825da9ea47467711ce88760b8fac43fc1ca781b.dll": "03160ff74546356d754db44f1825da9ea47467711ce88760b8fac43fc1ca781b",
+    "blobs/83d0432872a22e8860d3f762415f23e063652d27b7265c44e40221b991233c6c-from-base.bsdiff": "f67f4c015d7fe8bc73d99ba5c079489859dc02737745092542811c9848f834c4",
+    "blobs/8f56463acfd619a776937f701359d60b778c3e6bf8aed8d7d1749e59004f0374.dll": "8f56463acfd619a776937f701359d60b778c3e6bf8aed8d7d1749e59004f0374",
+    "blobs/5adc82d0079a59fff28f23d23ac580fb0c69092ea0f6773a5571b862d231a483-from-base.bsdiff": "be4de0fd8c60db61def978df330cbc7b9758969bc032614e1d2c1a2c6af3b5a9",
+    "blobs/0f6726839e88b5e245469228cc2b1d8e712e60d32aa5749968ce6a98d0a7032f.dll": "0f6726839e88b5e245469228cc2b1d8e712e60d32aa5749968ce6a98d0a7032f",
+    "blobs/dface1838c2ef70e07bc83841262878f4b6ca417d716b81fbe3b32248876d5c0.bsdiff": "122db9af0a3d5dd7d6f8bfd0825fca89d14445fc13372e44c159f826dd27d8a9",
+    "blobs/93e2f8142dc2c23a5359f76d995b21805a77150caff7308cf08de55a47c3ee41.dll": "93e2f8142dc2c23a5359f76d995b21805a77150caff7308cf08de55a47c3ee41",
+    "blobs/79e43f1b8d6a4b9313ecdaa2bd6a2d31f8b7ca1957e7722f0fcdabb9a401c4f2.bsdiff": "1663dbe0021e5ca63faceef56db5c16e1c8d334a284d3dd2d9182633b09267e6",
+    "blobs/8a76abac807a02f60cc2437d7a99a50de55faf6ba6f761b54ba167fba6fdea1f.dll": "8a76abac807a02f60cc2437d7a99a50de55faf6ba6f761b54ba167fba6fdea1f",
+    "blobs/234efd1304e9a0de3f435b35fe30a35a2dde4d0f7b0fc17743a8d6999c114c49.bsdiff": "6d0dec69815ed5c2f9b674c1b4635fde1d0aea2b3c23ad7e6b31c01225e1e014",
+    "blobs/1fe48c1adb99df59c034c4868de38448908df7a8b2ebb2a2546ab14e5317c487.dll": "1fe48c1adb99df59c034c4868de38448908df7a8b2ebb2a2546ab14e5317c487",
+    "blobs/d0e57bf4552f0fdce928b56fa147ca0f5880dc4a76eb625edfcd4ccde8545296.bsdiff": "afca7a3f078cd979dee67eecfc957055b78f96a46205df39a4cc71aab94cb342",
+    "blobs/8cfc44a432efeea1415f419cf21c84b65201db417cb2d23676d8bdb7de31bbb5.bsdiff": "2517333b4dd382592950d67aa6bc43befe843522ef0298998c80f1f8a8bd4f7e",
+    "blobs/97671d86d7f6ccaffcb37f8c0bf6683b7f31048cd7782977b3b300bcdd103815.bsdiff": "9490ba71f8bb639282ee7f86a1d29abf3afc9b4b7d6fa1249c27ec591401f999",
+    "blobs/d540b8f5c7a4b4ed3cfc83ee70c1217cee153a53879f202691fccbe5414c480c-from-base.bsdiff": "4d153db41e6d53ef9ffaeecd67ba1a23b936aef8296263ccc4d522508f77b760",
+    "blobs/6271a1c4c105dcc2cccdf55887646704a1d94c1b8ae797e269eaf897181de118.bsdiff": "44b6cb314653d48b4c9fe95723112a69d7f9187a3494af896fb52ee0f4f737ab",
+    "blobs/3c1391a35c502307e030d13b073219f88e773d5827c07b668e73d89bf6579b76.bsdiff": "86020205ca67b046f66316d0769d58ee3967cd3ee77f915b8ec463263317bd99",
+    "blobs/bfe1a04840fafbcafd0cd0f5a9fdc4a041e2d952a827e6560fa73b3b3858f14e.dll": "bfe1a04840fafbcafd0cd0f5a9fdc4a041e2d952a827e6560fa73b3b3858f14e",
+    "blobs/a71dde772fb3f2dbabd00aa725eb0fd068ab7f2fcdeb68d264206041aeef96c6-from-base.bsdiff": "b32a6c12b4d87a9207a4bd955ead5d21e77aa56850e379f965e20795d9bdbda7",
+    "blobs/44524ebb2fa720ed77c2498c56f4bf6c44d1edc1d30387eea586477658c18cd1.bsdiff": "11663708adad2ef44e757ab59fdf703f1b3f3c6a02438fdffd4359e4a50e9201",
+    "blobs/7b5700e5365ae4f1b2dfbb95251b4cc763a6a146c4e741fad528c3cf60a82fb7.dll": "7b5700e5365ae4f1b2dfbb95251b4cc763a6a146c4e741fad528c3cf60a82fb7",
+    "blobs/526013b27c5b7806c1fd936147ad911e1d68f34322a1a073d6812b57e1fc7fff.bsdiff": "5f3d170f5802288a6a555ec40c2185921f16f2082f21a6f2b9d78a1ebc22703e",
+    "blobs/75a63758f52b4ed172fcf495791888dc5b508ad45ea7ddf9f089f6c218a6a1f0.dll": "75a63758f52b4ed172fcf495791888dc5b508ad45ea7ddf9f089f6c218a6a1f0",
+    "blobs/87d8039b4d682e02ee31cd0ad1845b72b120ae6c259529789205844245f7fa0f.bsdiff": "eec6fb90fdc041f757d67b482aa8685dbe0c1b6fa51f56e3d1ed8cfb639f6e5f",
+    "blobs/fa3e782b1b4865ae491351481c0abd94ccc5509521a67ef847e4ff5eee670ed0.bsdiff": "fbf2208299e4a9e952d2cfe53fcc671b8cb9c33f9bdaea855cfb8fbc40f2edc5",
+    "blobs/785d7db0881fa64273c2895eb87604dc91a44672539337c3e2cd1ef2d584da67-from-base.bsdiff": "d925b58ca3a4b59fc0b0cd35167fb3d0725864b8de79166d72f2fc9d21ca3ebe",
+    "blobs/21b7b11c563eb68d80c9f95d6485564b977eb84d5ca524bb2130beaf498ea486.bsdiff": "24f7e167534709999fd4222dda0dfcb7c103e46e23577f02067acee4756cb69f",
+    "blobs/6221c594ed3e4f5c3d9d8f65dac3c289758d3083f1ed6aaa1df39e072a126e8f.bsdiff": "03440c02b6b11319889bac881121fdf8a64532ba560846c00486ed8f411a146b",
+    "blobs/7b69bfcb4d2d46e696ef76876044dbaaa14deff9840d97622ea128e6eef705cc.bsdiff": "652e66281d9a09885bf5d118ace9f15d0b7e084aa98fffc0d50d83ea534fa399",
+    "blobs/5adc82d0079a59fff28f23d23ac580fb0c69092ea0f6773a5571b862d231a483.bsdiff": "cef4431e4d06ac977f691dcd61e3e0da7d2cc1226bab0a30fe94abf9f7c729de",
+    "blobs/dbbe398997132b14cababc7e38ba96c32c91324025beedba928b95805c41be39.dll": "dbbe398997132b14cababc7e38ba96c32c91324025beedba928b95805c41be39",
+    "blobs/1c81584d1cfa65ef42e325d56cdf496439f989134d968769f630618a9fb5df8c.bsdiff": "f8dfb467bb78b909aada40108742631494e36b174468f3a2723dbceb3c941a0b",
+    "blobs/ba4b3d6ee37a3f882a489c1531040f89bc2a4c88d37109c1c482c1427e9d2491-from-base.bsdiff": "7c691c377134f73051a9edf969f3962d12bd461a5701f1af3b87d78ce0fc2233",
+    "blobs/97f22076c40704084f9af709333b78cf36de82b5c3c69e7addf96211a68d5e01.bsdiff": "d8da0aa74067641ee86eef4165ad5290d3b48a54f473e4fa209c819be6dac8ff",
+    "blobs/2c6017acf18fffa0cf808a0f43d1e25f2fb140b80306f116564fc2be7adaa05c.bsdiff": "aa1e60fca2c7ec257bf56bede6c47afb3adbb3ce0cd2c833805e8b71337911b8",
+    "blobs/4684e383a94baa0f4971d15de452c8df2b99636826a45368c9aae43980a06433.bsdiff": "c3f6fac3446162562564cc35cf0fbb00caf90fe052966b39d8ff309b191ae931",
+    "blobs/b82f754859b7efd0df1721780229d539e1bd3294c4c198eef3a2b9b6d4cba5f0.bsdiff": "1f1c9f1900925d5d76bb070b7fb51ba9c7f8bf2bcef8f8b26da614781a1ead59",
+    "blobs/de35fdfe1aeae1d3fbe15288eb88d5ebe9a26114819d7ba69ad18dcb732374bd.bsdiff": "40e91936fd69f4f8b6bfba70a80ed836e4d5a5089c005c2486dd5429ea42cace",
+    "blobs/4073c9dc0953fc16af914b975040f7343f33f6a2ff1835beabce886466b10364.bsdiff": "433c2ed604d2260a5d037c24ecf7d22403b6b77b7bb23e7a7ba62b4b5192a666",
+    "blobs/d0ab61d8eca87b71acd2742631ef0a35c2e50821328852e39156ed2f98de645e.bsdiff": "8ef71edf011a521b9a696a627b202f56102ada69f937a0b021cbc7a36304b246",
+    "blobs/cb19b4618da3293c63db53e4f561f27a7ad26d952f10c41314791639a74e1eb8.dll": "cb19b4618da3293c63db53e4f561f27a7ad26d952f10c41314791639a74e1eb8",
+    "blobs/0850b79d6f885d09fb856f12a0299e79e37527f9546d6a3a3125e8185814ed18.bsdiff": "f2998bffbb72a83c82355ec814f8884d48bba539c04b1fde5ad23543933ea96e",
+    "blobs/b435309fdbbad53d0257a28c012728b28a4984ed58a827eb9b0b5a68f05385c2-from-base.bsdiff": "c95aaa08c40dc4ed6601c6e097a83659c3ed459be4b414d525b63e50d4ea083a",
+    "blobs/7b830f489381f4bd1b95b4c00dae33d7c55183f3c88136672e499764e4219b74-from-base.bsdiff": "558b2f4ab1cbafdf9013f6a32e09b9fcf55d9acfe98b03ca1eb7e4bd5d09e1c9",
+    "blobs/db0f86fdf31252e2e0359f50618623598e97bbfcb8aa25959fdba10e284a7e53.dll": "db0f86fdf31252e2e0359f50618623598e97bbfcb8aa25959fdba10e284a7e53",
+    "blobs/f35ac1c6ef54c368281be4b849b9c6a90cfcbebda4824f2c5465b69caf471c21.bsdiff": "bb6bd241e804ec6cf219b4915b69649ac1cbd63f2d5a6b1ef476bbef052895de",
+    "blobs/e5f2fa604313d94d96c953ffa16946f742d68d8cb2cf9f19e39d427391a0091f-from-base.bsdiff": "8feb54b8e54580fcb0ef7cefaa051182c401501b8cd6eba70cd71d3c78a34b36",
+    "blobs/b4ec7d539519c80f15fd5684db4d7af13d77ff680f70b847813a6028366aece2.dll": "b4ec7d539519c80f15fd5684db4d7af13d77ff680f70b847813a6028366aece2",
+    "blobs/6f754d0d0b94d34b97968f8e1e6ce017a9e1466c8f6416ee24b77a383e6abbc1-from-base.bsdiff": "26841619a54ed05607241cead65af4d1f789f1e8675828999c1e5aa622e59584",
+    "blobs/2f50149e2e838908fcf294c1226028e9bf0645c39d3c5ceee99ccbeb1bc38245.bsdiff": "49cd75e874dbf160661aaeedac1d382d89b992b6dbfc284fb267d03a2bf9f91e",
+    "blobs/f20f817650fe24593f977a86517c84e31a4f60622e2575560399d4c2807eb3d7.bsdiff": "90710d2c2dc979f9f61d6920fbd98beac7a7a382a26f466fde7a7ca436428473",
+    "blobs/bf565c3aff32d91652456228ed289d8969795e9674ace6a53b2e3f22655045bf.dll": "bf565c3aff32d91652456228ed289d8969795e9674ace6a53b2e3f22655045bf",
+    "blobs/566618cae3d930efaed49713c4e54db8ba6b26fe865fb577b27c484b01b98bd0-from-base.bsdiff": "3530be89169cffc19b6ac9e23bbcda1a41c2d1277f971c4676a6b5a671e784a9",
+    "blobs/ad7712eab83958125b5bc834fd1de0f6abcd3bc4c3e182ef089bf62722b6782b.bsdiff": "26ca9f1d0e19bfa85675f8553b9242e29395fe058f4cee53fda504c63fd31ed9",
+    "blobs/05bd592bd6db3d64cb00fd8fbda5d0d2e327f53df27c5c707c454351d3e5f8f6.dll": "05bd592bd6db3d64cb00fd8fbda5d0d2e327f53df27c5c707c454351d3e5f8f6",
+    "blobs/04426b0503a61d50d1e1ae949f3e4a2c76b6d15e967707579346112ca7deaead.dll": "04426b0503a61d50d1e1ae949f3e4a2c76b6d15e967707579346112ca7deaead",
+    "blobs/1e8aa79d4466f35c26c27344ee295890a9cc2afcf79116f7ec424d14b4660c33.bsdiff": "8d9b0a6bcbe038f0b7e8006e750a7bd6e39316e75c1ed61a826431c6724b3041",
+    "blobs/0aa55786a9a2d272d7325c7acd025005a8f5a5b6a57e1b83890219c5d654aa37.bsdiff": "1e2533c8c8e5ab0764f6185d3529e5e3c38782640742bd1fbab1b71ff341e564",
+    "blobs/91a266f5e0900c5f0e66d059913318d612e2a55529432f42fddd2b3f60cf1052.bsdiff": "ea9443862c47db065c1c5bac2c5882a2adb2b931327810ab1497be03ce233520",
+    "blobs/6c94fca41fe4befa3bba565e7abbe5cf6862273be49601312caea35f93e5482f.bsdiff": "bdff6ecddc6f728122aa1dd69d20752f4fb6985dd8e76afc988e4dd39c8b5e05",
+    "blobs/d08f3f729ef2a9ae61f94aaece93eb1454880d0673410bd9b3da43f27ea1f0f1.bsdiff": "37e6f48301994be818e8926241f8037e454630ff4134c03092da09109fa04cd6",
+    "blobs/34c584a2ecf4ac2b2172598629bf94b1107271e0440b683243b043f214490993.bsdiff": "f04727bc3d46897066e0f7c61956afd873acabe069be22bdd0bc53642b3e5015",
+    "blobs/1cbf296fb43800bd124767673c76fa548dd166c6b13da16502f3612862d44990.bsdiff": "b026225d902f04711b1ccd0e9fa159d6deec640ddb6fb6ec10c6bb641b84dfc1",
+    "blobs/f5747f1cb751edec91cad482ca3747250a7e051b37fa8f4ee62a4ab59a0f194b.dll": "f5747f1cb751edec91cad482ca3747250a7e051b37fa8f4ee62a4ab59a0f194b",
+    "blobs/fc4038b24133df3dab6620c718e10b20c129ab80efc62bd6152751d6dd72d0f7-from-base.bsdiff": "b12fe8529422c18ab7b787ad9aeeabdd0ec08b5a6149fb289dc186813a939c45",
+    "blobs/9311ecd9f659be67b44c6fb159ba08b0637a95016c2164754ac8119df7e6ff2b.bsdiff": "f826bdc2735b0a814a36344658d4b5e87b05fb4d2a6fed8ce85ccc331afb1b03",
+    "blobs/7a5d41c31ba00776be22b57cf90cec60a067aa7c350e291950a00a8550969f8e.bsdiff": "fd2251818287b7963e8cedbf93174e1125313f9e1fab8f6c9798fff94dc7df7e",
+    "blobs/802dd03a3f1881a12790717cd65dd2261b3792523ccdd0c0f5f85f7bcde5bad1.bsdiff": "66146846a176626c8f99f2fe003fdb15fec025d4963531387dd630fadf028e94",
+    "blobs/3eb642a4a477bb47bb5783fa963c9249a12f17171df14ff8a1e688e5433e2b1e.bsdiff": "70307108a5cec73836132da9865fefbfe2bfcd46a82b949397cfa06ddbe231ff",
+    "blobs/2d123c12a934c8e84b8f07ea0fa80311bbbd4da8252ecdae72d3f1784a318b6b-from-base.bsdiff": "0b428a5074e8c8279c937593f21cd6efea24a0e0c3cbdce92194c786ef5e3a64",
+    "blobs/0c9a80943c37b927f84af1db1a7250aaee0afad51a56b6e227bf784f15081e86-from-base.bsdiff": "f9dbdd336b32c6b647be5166c5f253da7ac8d1f9f7a39a466f6a6f974665fced",
+    "blobs/add8f55b169d62fd904008c1e5fe8a4e54231c61b93f2b12b05f6083553c83b1.dll": "add8f55b169d62fd904008c1e5fe8a4e54231c61b93f2b12b05f6083553c83b1",
+    "blobs/c9a80760957dd2d09747e500f0e47ac8630ad30e5ea7efa637d8689cecc70fba.dll": "c9a80760957dd2d09747e500f0e47ac8630ad30e5ea7efa637d8689cecc70fba",
+    "blobs/7589d49ef39f2b11368dca3e73eb06c519fa1077376be298962291d49e0d8a04.bsdiff": "a04c61253f29bfa7f07f129f3d2615c608f5140b36e4f0847d12988e5f08f1c2",
+    "blobs/6988f2a55a9727600493e797abaa916ce09dc2afad10995630e9156b9ca16982.bsdiff": "ca452beb02a667042a8a388e7bb4f37df79f42667b4786d46c2c5362fa8b7198",
+    "blobs/28e257ba35956e7f3bf13ae21c8d8b369e63eb9d7f304824a6b52aaa588b7530.dll": "28e257ba35956e7f3bf13ae21c8d8b369e63eb9d7f304824a6b52aaa588b7530",
+    "blobs/42cb7bbdba58f13b4b5155d842574b090de782d294a31d817dd72c492564937e-from-base.bsdiff": "072cc1fc09a7f4608ff32f046e09ed45a22bd135af8e13d5994f2e3358752eb8",
+    "blobs/51b4201d12dbb321e8ba201e2b570872e2f8191eef39a71ba289d84b1f464584.bsdiff": "34f48b58342b3fe6c825ef2ccd94623b76c177858539020d5c527c9b04f0c80b",
+    "blobs/aafa4dba2c28a3f905400d6e06eb6ce28838eba228dcfeb0f150dfd843a0069b.bsdiff": "1592fdb5002d871b2283d62cefbd0900b6eace9f78dde325e8624f8db767b4ee",
+    "blobs/6204a1e9fec6431c390162d178547fd43c63f2e38fc047edafb0a3652987aa7e-from-base.bsdiff": "b0728a38d44c616256279bdd95ecdf50262478bf8323e2187a591cf639d671ff",
+    "blobs/7fec2ba324d1af6495fc85ea0a1af7bc97b9b95f537912b07eead84b0c56de34.bsdiff": "e15d2b0103272929e6b6764e2687ed1fcb4c142fbcc19f1238e947f81362969e",
+    "blobs/7d5197d5c134554c5c0ca84d3828dba7ca49d9183b14be29f2161bf7f703b987.dll": "7d5197d5c134554c5c0ca84d3828dba7ca49d9183b14be29f2161bf7f703b987",
+    "blobs/5fb74d9d53e7b98687a6931611527149cde21b4e430608ff50043df4931c4c78.bsdiff": "7ecc70faa1a1658770e54b0c34dd345e74014a8ee5227d4aa50c0ce8a9d109b7",
+    "blobs/a2d908ae5544af6e9c3322e71435ef486ddb8a14cc1b2b0a28e4a43b9b5da428.bsdiff": "f4a5bbcba7b05d7e2caa722f9484b7e496501cfc9f46c4054647a66d7fd3d369",
+    "blobs/05612c29cbd2dc0565338af4485d86bf22589a928bd4b9a52d3e075d2a8ff570.dll": "05612c29cbd2dc0565338af4485d86bf22589a928bd4b9a52d3e075d2a8ff570",
+    "blobs/9a920f999aefa6ab763b3d3a1a6a2405968f1ecd88273a8ce5b1255e376ef984.bsdiff": "c2d78b2109ecee1be6a9d24a48f139f48fe3dbd4626db07d284012b924ebf529",
+    "blobs/f2a26d2f5e691d01907497618671c8b5d735b5518befb0f0c4a3a83d5e83d70b.bsdiff": "b4f7fa349d4809476a1fd450308b6af5817c2a5b763ece205b1d3bdea8a1490c",
+    "blobs/68833fb5427596247d642aabb576225a78ed72291b7361d523c0c7d031f69825-from-base.bsdiff": "b8c797fe512b8097d01ba4dcf3b25a93f25aa914b02beabff2c51e90e62d87de",
+    "blobs/3477c057013a2ab4ce6b29d23041084f59f6aeb638e8bdeebd85e5d3fa597018-from-base.bsdiff": "f0a57dac19a6945b24e8ccb032b41479758d5a5c65c1c417a083afae2a268512",
+    "blobs/fae5beb8f0feb6b22c59323aa094ef8fc8159d9688da6a76c07c605fd233497b.bsdiff": "d60cdd22eed86812831e35974cb6f439845c7d51617018ed881ed521287eb6e2",
+    "blobs/249c84f7d211714ba5cd1e7a70b7b804ca05e207c9c1ff1ea32ae8f6e2191108-from-base.bsdiff": "7c6738f64b1ade3f750f9143a02438709e7db22acd03c2f2442be899de7db405",
+    "blobs/128f08a0b4e54df9a927ec69d3969e7a5f8e59f499c557ea9bfe199cd847cfdb-from-base.bsdiff": "bd77ca858de87d40dc78e8cff416f15bbab7c06c767834c2bc0ee91991b28bcd",
+    "blobs/c029bfac4a4721f2d99a0901e48c839a234a377403455e2a365edf340d14a0e6.dll": "c029bfac4a4721f2d99a0901e48c839a234a377403455e2a365edf340d14a0e6",
+    "blobs/8d4b5412b60738263e357cabf4ed518db319af2966713711c00efa9e5cf58b9e.bsdiff": "140a957b550d042a50dbc085e4ba33d83a4c6971f712290dc7f22be935b32ed2",
+    "blobs/9f2f8942d6cc3ad010638e1dbaf2f89a3c516ad6876a1f76482734f2c2d445c6.bsdiff": "da072b10a8ff7a47b11d4d87f1a7039e6ab64c20100f308141f004e4ca11f0c5",
+    "blobs/3210e1d872d71033d0a8eb46b5426ae6d210e8753b678ca4b00031868b392ae3-from-base.bsdiff": "95e76027b39fae63680960102547366f098e764203a88b48aa233b643875c3ee",
+    "blobs/e84ec3cc483bf65a38a288ce96f93d8c39631e53c202cb04a5b04380aedb744a.bsdiff": "48b05ec3a47b864ac32910345257f3767919787d006cc10c318954c85dc43670",
+    "manifests/tr.json": "78266550be73487e7917e3ae830bb8af22ba35a6993282cefc1c3105b2995ad8",
+    "manifests/hu.json": "b81fcd311dcfce1fab117a47bd2596fa93e8bee9ba474d145c001991f3b1ccbd",
+    "manifests/nl.json": "c6f7459b863ef8e092cf4df696355527aa178596df05f865e88fa2eb0cebcfae",
+    "manifests/ru.json": "0d533607d61a66f7691afde3bc4527b09de372777f6a92cde6932f469dfa4a7d",
+    "manifests/pl.json": "ecc9a609fa5077eb4d45e9459ff8235c31f966e69aee99efbb69f6ec5c968303",
+    "manifests/uk.json": "ccb2a4299044acb1c8b4d089d9429ada9a8297a7ab535c36c264fc430db95f06",
+    "manifests/fil.json": "9882ab5250d899051112e9d01a193fc371f7f4f2fb69281090daa4d04ceaa24e",
+    "manifests/it.json": "75733af21a61774ab796debf4016ddb8f12b245f301e18a510e73af23fc69f33",
+    "manifests/sr.json": "40d17e1eb0dcd5fd7402ed20bbca8c5cb979cccce950c731e7930920d3599631",
+    "manifests/es-419.json": "d5e419787cdfaf9badbe79297505b5ccbd4aec12c0f2b4182f8dda56b538de4e",
+    "manifests/el.json": "940becb393665eaadcd46f62d50ac2e439d2c9200f9de6a7c42da3f80711cc38",
+    "manifests/bg.json": "7d85da190fcfa56e937a78c0aec3a8460fc938a59ca4bf2ad0e12d6144915a7e",
+    "manifests/ro.json": "212f0f01340b13e54c2d7fba1de796623099730a1e7a33dee192721a6efd163c",
+    "manifests/hi.json": "5868cf2341fb1ddf29f6c8bea7013b63c2bba7001ad3982d1d57d207870a43d5",
+    "manifests/ko.json": "55608ac65889c01abb2575df3901e5a559ffd28778e6b956d464de3fe209803e",
+    "manifests/he.json": "26067f5742459cc5c4cd86ef23c5bf5863d6df2791520a95b53909f930fc0c91",
+    "manifests/zh-TW.json": "0de43d0262e2ecb228b9fc11925fbd63a6e4f2e9f1992e6eee3e197097e1da44",
+    "manifests/vi.json": "7bbc569d7d582b55688b8442ad908c81be98bb3de313110402889f922f5cdc45",
+    "manifests/fa.json": "aafad0aa2a4880aa5bf899f788c9bf7205f56b6ecea3cc4edef536eadfcec004",
+    "manifests/cs.json": "510c2e00017cd1c85804fac02004af7d9f299b3642fd746af59788b4c825408c",
+    "manifests/id.json": "966ae4705b1de2666b987ebdb4c1b924d852f6bd9c3ca9f280bd88bcede24011",
+    "manifests/sw.json": "bc045474aab7268ef33d9ccd8869b6bdcff21e5196dd29246c1e4d8503c27cca",
+    "manifests/th.json": "6e2daf29e3b505aef3d241219271fed9fb4b640039327ae7fdc88ab579e3728e",
+    "manifests/ar.json": "88b6057f58405caab6dea2b07bb86ca50b0bdd971b0e1c46d61f529aaf5b5e22"
+  }
+}

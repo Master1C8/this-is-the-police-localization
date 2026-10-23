@@ -1620,5 +1620,32 @@
     "protectedFilesSha256AndMetadataUnchanged": 58683,
     "preserved": "All source, translations/history, unique or referenced DLLs, every installer payload and both final installer directories",
     "rootOwnedFixtures": "Unchanged; outside this pass"
+  },
+  "translationHistoryCleanup": {
+    "date": "2026-10-24",
+    "status": "verified",
+    "evidence": "localization/checks/translation-history-cleanup-20261024",
+    "removedFiles": 6229,
+    "removedBytes": 10145883256,
+    "acceptedFinalLocales": 24,
+    "occurrencesPerLocale": 10297,
+    "sourceIndex": "localization/checks/translation-history-cleanup-20261024/final-translations.json",
+    "retainedFilesVerified": 48329,
+    "releasedInstallerFilesUnchanged": 277,
+    "freshInstallerBuilds": [
+      "macos universal arm64+x86_64; strict ad-hoc signature and archive checks",
+      "Windows x64 shell compile; archive integrity and locale readback"
+    ],
+    "temporaryRebuildOutputsRemoved": true,
+    "externalIconDependencyRemoved": true,
+    "draftHistoryResumable": false,
+    "fullPatchRegenerationTested": false,
+    "footprint": {
+      "beforeKiB": 15281912,
+      "afterKiB": 5402064,
+      "netDecreaseGiB": 9.422157287597656,
+      "afterGiB": 5.1518096923828125,
+      "measurementBoundary": "After verified cleanup, fresh-build temporary disposal, and staging accepted finals; before documentation commit. Git history retained."
+    }
   }
 }

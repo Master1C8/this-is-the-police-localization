@@ -68,7 +68,7 @@ def main():
     shutil.copyfile(payload/'catalog.json',packaged/'catalog.json')
     for name in ['blobs','manifests','LICENSES']:
         shutil.copytree(payload/name,packaged/name)
-    shutil.copyfile('/Applications/This Is the Police.app/Contents/Resources/PlayerIcon.icns',app/'Contents/Resources/App.icns')
+    shutil.copyfile(ROOT/'installer/Assets/App.icns',app/'Contents/Resources/App.icns')
     info={'CFBundleIdentifier':'fun.vnrevival.police.installer','CFBundleName':'This Is the Police Translation Installer',
           'CFBundleExecutable':binary.name,'CFBundleIconFile':'App.icns','CFBundlePackageType':'APPL',
           'CFBundleShortVersionString':args.version,'CFBundleVersion':args.build_number,'LSMinimumSystemVersion':'14.0',

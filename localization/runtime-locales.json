@@ -29,11 +29,11 @@
       "culture": "it-IT",
       "preserveBuiltInRussian": true,
       "preserveAllOriginalSlots": true,
-      "candidatePath": "localization/multilingual/locales/it/generations/530e09f9b917b9a5e87cc75b7ee800d62defd0994d2bdb20071250fcb25c5759/text.it.draft.jsonl",
+      "candidatePath": "localization/multilingual/finalization/locales/it/cycle-02/candidate.final.jsonl",
       "qaSourceRun": "localization/candidates/locale-qa-it-20261022-02",
       "qaOnly": true,
       "fontCoverage": "unverified",
-      "editorial": "draft"
+      "editorial": "reviewed"
     },
     "id": {
       "runtimeLocale": "IndonesianVNRevival",
@@ -42,11 +42,11 @@
       "culture": "id-ID",
       "preserveBuiltInRussian": true,
       "preserveAllOriginalSlots": true,
-      "candidatePath": "localization/multilingual/locales/id/generations/283fa9c74cb9eb7d80413d3824085b0f6e967fbfd8719737a8c0d985a0d1eda1/text.id.draft.jsonl",
+      "candidatePath": "localization/multilingual/finalization/locales/id/cycle-02/candidate.final.jsonl",
       "qaSourceRun": "localization/candidates/locale-qa-id-20261022-01",
       "qaOnly": true,
       "fontCoverage": "unverified",
-      "editorial": "draft"
+      "editorial": "reviewed"
     },
     "nl": {
       "runtimeLocale": "DutchVNRevival",
@@ -55,11 +55,11 @@
       "culture": "nl-NL",
       "preserveBuiltInRussian": true,
       "preserveAllOriginalSlots": true,
-      "candidatePath": "localization/multilingual/locales/nl/generations/1c939ce0512678a4ce4621b3928c13b5f89ae11a803847d52d7fff52ff58e54d/text.nl.draft.jsonl",
+      "candidatePath": "localization/multilingual/finalization/locales/nl/cycle-02/candidate.final.jsonl",
       "qaSourceRun": "localization/candidates/locale-qa-nl-20261022-01",
       "qaOnly": true,
       "fontCoverage": "unverified",
-      "editorial": "draft"
+      "editorial": "reviewed"
     },
     "tr": {
       "runtimeLocale": "TurkishVNRevival",
@@ -68,11 +68,11 @@
       "culture": "tr-TR",
       "preserveBuiltInRussian": true,
       "preserveAllOriginalSlots": true,
-      "candidatePath": "localization/multilingual/locales/tr/generations/f6fde8846f5d3031555f105ad528997f9db587703dbe5c427949c08a84540948/text.tr.draft.jsonl",
+      "candidatePath": "localization/multilingual/finalization/locales/tr/cycle-02/candidate.final.jsonl",
       "qaSourceRun": "localization/candidates/locale-qa-tr-20261022-01",
       "qaOnly": true,
       "fontCoverage": "unverified",
-      "editorial": "draft"
+      "editorial": "reviewed"
     },
     "cs": {
       "runtimeLocale": "CzechVNRevival",
@@ -81,11 +81,11 @@
       "culture": "cs-CZ",
       "preserveBuiltInRussian": true,
       "preserveAllOriginalSlots": true,
-      "candidatePath": "localization/multilingual/locales/cs/generations/f044893d142abe8a35d249e2c21135fd7e61d9c3a4e3115ad1a634f2d67fa7a3/text.cs.draft.jsonl",
+      "candidatePath": "localization/multilingual/finalization/locales/cs/cycle-02/candidate.final.jsonl",
       "qaSourceRun": "localization/candidates/locale-qa-cs-20261022-01",
       "qaOnly": true,
       "fontCoverage": "unverified",
-      "editorial": "draft"
+      "editorial": "reviewed"
     },
     "hu": {
       "runtimeLocale": "HungarianVNRevival",
@@ -94,11 +94,11 @@
       "culture": "hu-HU",
       "preserveBuiltInRussian": true,
       "preserveAllOriginalSlots": true,
-      "candidatePath": "localization/multilingual/locales/hu/generations/3174bc3d53c82f1dd44fc4861fb3bb0ed571506cd0f91be12328fa3d6de27364/text.hu.draft.jsonl",
+      "candidatePath": "localization/multilingual/finalization/locales/hu/cycle-02/candidate.final.jsonl",
       "qaSourceRun": "localization/candidates/locale-qa-hu-20261022-01",
       "qaOnly": true,
       "fontCoverage": "unverified",
-      "editorial": "draft"
+      "editorial": "reviewed"
     },
     "ro": {
       "runtimeLocale": "RomanianVNRevival",
@@ -107,11 +107,11 @@
       "culture": "ro-RO",
       "preserveBuiltInRussian": true,
       "preserveAllOriginalSlots": true,
-      "candidatePath": "localization/multilingual/locales/ro/generations/d03edf6425f79d3ab2d803b843afafb9e1ff8fc1999a344aeadf6de9d927c497/text.ro.draft.jsonl",
+      "candidatePath": "localization/multilingual/finalization/locales/ro/cycle-02/candidate.final.jsonl",
       "qaSourceRun": "localization/candidates/locale-qa-ro-20261022-02",
       "qaOnly": true,
       "fontCoverage": "unverified",
-      "editorial": "draft",
+      "editorial": "reviewed",
       "runtimePreparation": "static-readback-passed-runtime-pending"
     },
     "ar": {
@@ -121,11 +121,11 @@
       "culture": "ar-SA",
       "preserveBuiltInRussian": true,
       "preserveAllOriginalSlots": true,
-      "candidatePath": "localization/multilingual/locales/ar/generations/72ab927fe4d4d45bc8719668375d9e0dc1652e41c1c043d181309ff6c1a1931a/text.ar.draft.jsonl",
+      "candidatePath": "localization/multilingual/finalization/locales/ar/cycle-03/candidate.final.jsonl",
       "qaSourceRun": "localization/candidates/locale-qa-ar-20261023-01",
       "qaOnly": true,
       "fontCoverage": "unverified",
-      "editorial": "draft",
+      "editorial": "reviewed",
       "runtimePreparation": "static-readback-passed-runtime-pending"
     },
     "es-419": {
@@ -137,10 +137,10 @@
       "preserveAllOriginalSlots": true,
       "qaOnly": true,
       "runtimePreparation": "static-readback-passed-runtime-pending",
-      "candidatePath": "localization/multilingual/locales/es-419/generations/0ed72b7ab3c50737b942fa3bb084d63b8cb9d23a78ece7217ee066b306f3222a/text.es-419.draft.jsonl",
+      "candidatePath": "localization/multilingual/finalization/locales/es-419/cycle-02/candidate.final.jsonl",
       "qaSourceRun": "localization/candidates/locale-qa-es-419-20261022-03",
       "fontCoverage": "unverified",
-      "editorial": "draft"
+      "editorial": "reviewed"
     },
     "ko": {
       "runtimeLocale": "KoreanVNRevival",
@@ -151,10 +151,10 @@
       "preserveAllOriginalSlots": true,
       "qaOnly": true,
       "runtimePreparation": "static-readback-passed-runtime-pending",
-      "candidatePath": "localization/multilingual/locales/ko/generations/d277e282e5c22ade2286035f80c0bb36964100a33813ddcfaa4953dba66e5077/text.ko.draft.jsonl",
+      "candidatePath": "localization/multilingual/finalization/locales/ko/cycle-02/candidate.final.jsonl",
       "qaSourceRun": "localization/candidates/locale-qa-ko-20261022-02",
       "fontCoverage": "unverified",
-      "editorial": "draft"
+      "editorial": "reviewed"
     },
     "pl": {
       "runtimeLocale": "PolishVNRevival",
@@ -165,10 +165,10 @@
       "preserveAllOriginalSlots": true,
       "qaOnly": true,
       "runtimePreparation": "static-readback-passed-runtime-pending",
-      "candidatePath": "localization/multilingual/locales/pl/generations/ea8800dc275a7715727397fb3beb53962552075e0da52a9437a76ef2e130ace8/text.pl.draft.jsonl",
+      "candidatePath": "localization/multilingual/finalization/locales/pl/cycle-03/candidate.final.jsonl",
       "qaSourceRun": "localization/candidates/locale-qa-pl-20261022-03",
       "fontCoverage": "unverified",
-      "editorial": "draft"
+      "editorial": "reviewed"
     },
     "zh-TW": {
       "runtimeLocale": "ChineseTraditionalVNRevival",
@@ -179,10 +179,10 @@
       "preserveAllOriginalSlots": true,
       "qaOnly": true,
       "runtimePreparation": "static-readback-passed-runtime-pending",
-      "candidatePath": "localization/multilingual/locales/zh-TW/generations/eacffece1627039b2dfec5af5d0848bbdd5995897d046fc2e655fb4d79560cfe/text.zh-TW.draft.jsonl",
+      "candidatePath": "localization/multilingual/finalization/locales/zh-TW/cycle-02/candidate.final.jsonl",
       "qaSourceRun": "localization/candidates/locale-qa-zh-TW-20261022-03",
       "fontCoverage": "unverified",
-      "editorial": "draft"
+      "editorial": "reviewed"
     },
     "th": {
       "runtimeLocale": "ThaiVNRevival",
@@ -193,10 +193,10 @@
       "preserveAllOriginalSlots": true,
       "qaOnly": true,
       "runtimePreparation": "static-readback-passed-runtime-pending",
-      "candidatePath": "localization/multilingual/locales/th/generations/5d42a1899c0f53465742aed0c9dbd24238b3fab9e6cf71bdb075c74c473e2db8/text.th.draft.jsonl",
+      "candidatePath": "localization/multilingual/finalization/locales/th/cycle-02/candidate.final.jsonl",
       "qaSourceRun": "localization/candidates/locale-qa-th-20261022-03",
       "fontCoverage": "unverified",
-      "editorial": "draft"
+      "editorial": "reviewed"
     },
     "vi": {
       "runtimeLocale": "VietnameseVNRevival",
@@ -207,10 +207,10 @@
       "preserveAllOriginalSlots": true,
       "qaOnly": true,
       "runtimePreparation": "static-readback-passed-runtime-pending",
-      "candidatePath": "localization/multilingual/locales/vi/generations/dfd3069b1f5a27b1809af7256f50625995d2f7ccd10140a748e2cf4a6293f777/text.vi.draft.jsonl",
+      "candidatePath": "localization/multilingual/finalization/locales/vi/cycle-02/candidate.final.jsonl",
       "qaSourceRun": "localization/candidates/locale-qa-vi-20261022-03",
       "fontCoverage": "unverified",
-      "editorial": "draft"
+      "editorial": "reviewed"
     },
     "uk": {
       "runtimeLocale": "UkrainianVNRevival",
@@ -221,10 +221,10 @@
       "preserveAllOriginalSlots": true,
       "qaOnly": true,
       "runtimePreparation": "static-readback-passed-runtime-pending",
-      "candidatePath": "localization/multilingual/locales/uk/generations/bc903986299e91bea25238861157656786a74ba0db5f31751ca2704f88efbde2/text.uk.draft.jsonl",
+      "candidatePath": "localization/multilingual/finalization/locales/uk/cycle-03/candidate.final.jsonl",
       "qaSourceRun": "localization/candidates/locale-qa-uk-20261022-03",
       "fontCoverage": "unverified",
-      "editorial": "draft"
+      "editorial": "reviewed"
     },
     "fa": {
       "runtimeLocale": "PersianVNRevival",
@@ -235,10 +235,10 @@
       "preserveAllOriginalSlots": true,
       "qaOnly": true,
       "runtimePreparation": "static-readback-passed-runtime-pending",
-      "candidatePath": "localization/multilingual/locales/fa/generations/07eb16b4a5513fd81fdda16dd44b1e37d7863f74acd83baa33e7dfb3834cc1ee/text.fa.draft.jsonl",
+      "candidatePath": "localization/multilingual/finalization/locales/fa/cycle-02/candidate.final.jsonl",
       "qaSourceRun": "localization/candidates/locale-qa-fa-20261023-01",
       "fontCoverage": "unverified",
-      "editorial": "draft"
+      "editorial": "reviewed"
     },
     "hi": {
       "runtimeLocale": "HindiVNRevival",
@@ -249,10 +249,10 @@
       "preserveAllOriginalSlots": true,
       "qaOnly": true,
       "runtimePreparation": "static-readback-passed-runtime-pending",
-      "candidatePath": "localization/multilingual/locales/hi/generations/8bf5aba06ea01697d68e6f4b4c3b0837e80c5b4bd76058f3c5faadf4c93d13c4/text.hi.draft.jsonl",
+      "candidatePath": "localization/multilingual/finalization/locales/hi/candidate.final.jsonl",
       "qaSourceRun": "localization/candidates/locale-qa-hi-20261022-03",
       "fontCoverage": "unverified",
-      "editorial": "draft"
+      "editorial": "reviewed"
     },
     "fil": {
       "runtimeLocale": "FilipinoVNRevival",
@@ -263,10 +263,10 @@
       "preserveAllOriginalSlots": true,
       "qaOnly": true,
       "runtimePreparation": "static-readback-passed-runtime-pending",
-      "candidatePath": "localization/multilingual/locales/fil/generations/e70071436380fde3e1fc5afda841496065f864b32dff71b06f68d9cb088634dc/text.fil.draft.jsonl",
+      "candidatePath": "localization/multilingual/finalization/locales/fil/candidate.final.jsonl",
       "qaSourceRun": "localization/candidates/locale-qa-fil-20261022-05",
       "fontCoverage": "unverified",
-      "editorial": "draft",
+      "editorial": "reviewed",
       "cultureDataLocale": "fil-PH",
       "cultureCompatibility": "Legacy game Mono lacks fil/tl; supported en-PH numeric base with ordered standard Filipino date names/patterns copied from modern ICU. UI identity remains FilipinoVNRevival1018."
     },
@@ -279,10 +279,10 @@
       "preserveAllOriginalSlots": true,
       "qaOnly": true,
       "runtimePreparation": "static-readback-passed-runtime-pending",
-      "candidatePath": "localization/multilingual/locales/el/generations/756dfc306ea57d3d66328558f76b52f6189659f311503bfb3ddfcea565b487ad/text.el.draft.jsonl",
+      "candidatePath": "localization/multilingual/finalization/locales/el/cycle-02/candidate.final.jsonl",
       "qaSourceRun": "localization/candidates/locale-qa-el-20261023-01",
       "fontCoverage": "unverified",
-      "editorial": "draft"
+      "editorial": "reviewed"
     },
     "bg": {
       "runtimeLocale": "BulgarianVNRevival",
@@ -293,10 +293,10 @@
       "preserveAllOriginalSlots": true,
       "qaOnly": true,
       "runtimePreparation": "static-readback-passed-runtime-pending",
-      "candidatePath": "localization/multilingual/locales/bg/generations/5f9517f87a5b586fa765949e0b962827e5f4cd4b1a19b9755b3f4da6d19bbdb4/text.bg.draft.jsonl",
+      "candidatePath": "localization/multilingual/finalization/locales/bg/candidate.final.jsonl",
       "qaSourceRun": "localization/candidates/locale-qa-bg-20261023-01",
       "fontCoverage": "unverified",
-      "editorial": "draft"
+      "editorial": "reviewed"
     },
     "sr": {
       "runtimeLocale": "SerbianVNRevival",
@@ -309,10 +309,10 @@
       "runtimePreparation": "static-readback-passed-runtime-pending",
       "cultureDataLocale": "sr-Cyrl-RS",
       "cultureCompatibility": "Legacy Mono lacks all sr cultures. Native hr-HR N2/negative-N0/P1 output matches modern sr-Cyrl-RS; standard Serbian date data is injected only into custom locale.",
-      "candidatePath": "localization/multilingual/locales/sr/generations/c78e9490086081c18eee42bcc59554b8f0b840320b7245ec87fe85561d1cc0b7/text.sr.draft.jsonl",
+      "candidatePath": "localization/multilingual/finalization/locales/sr/cycle-03/candidate.final.jsonl",
       "qaSourceRun": "localization/candidates/locale-qa-sr-20261023-01",
       "fontCoverage": "unverified",
-      "editorial": "draft"
+      "editorial": "reviewed"
     },
     "sw": {
       "runtimeLocale": "SwahiliVNRevival",
@@ -323,10 +323,10 @@
       "preserveAllOriginalSlots": true,
       "qaOnly": true,
       "runtimePreparation": "static-readback-passed-runtime-pending",
-      "candidatePath": "localization/multilingual/locales/sw/generations/39d100c51ff22abc6d10dccda3db512c3f10a03799e0c97914a47962f985e79f/text.sw.draft.jsonl",
+      "candidatePath": "localization/multilingual/finalization/locales/sw/cycle-02/candidate.final.jsonl",
       "qaSourceRun": "localization/candidates/locale-qa-sw-20261023-02",
       "fontCoverage": "unverified",
-      "editorial": "draft"
+      "editorial": "reviewed"
     },
     "he": {
       "runtimeLocale": "HebrewVNRevival",
@@ -337,10 +337,10 @@
       "preserveAllOriginalSlots": true,
       "qaOnly": true,
       "runtimePreparation": "static-readback-passed-runtime-pending",
-      "candidatePath": "localization/multilingual/locales/he/generations/05f5e386f3b7c6ea017c64d9e43e3f497d94b9592d254f02201feae87baecfc3/text.he.draft.jsonl",
+      "candidatePath": "localization/multilingual/finalization/locales/he/cycle-02/candidate.final.jsonl",
       "qaSourceRun": "localization/candidates/locale-qa-he-20261023-02",
       "fontCoverage": "unverified",
-      "editorial": "draft"
+      "editorial": "reviewed"
     }
   }
 }

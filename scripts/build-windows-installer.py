@@ -13,7 +13,7 @@ def main():
  for name,digest in catalog['files'].items():assert sha(payload/name)==digest
  languages=catalog['languages'];(build/'languages.h').write_text('#define LANGUAGE_COUNT 24\nstatic const WCHAR *languageCodes[] = {'+','.join('L"'+x['siteLocale']+'"' for x in languages)+'};\nstatic const WCHAR *languageNames[] = {'+','.join('L"'+x['displayName']+'"' for x in languages)+'};\n')
  for name in ['Installer.manifest','Installer.rc']:shutil.copyfile(ROOT/'installer/Windows'/name,build/name)
- subprocess.run(['/usr/bin/sips','-s','format','png','/Applications/This Is the Police.app/Contents/Resources/PlayerIcon.icns','--out',str(build/'icon.png')],check=True,stdout=subprocess.DEVNULL)
+ subprocess.run(['/usr/bin/sips','-s','format','png',str(ROOT/'installer/Assets/App.icns'),'--out',str(build/'icon.png')],check=True,stdout=subprocess.DEVNULL)
  subprocess.run(['/opt/homebrew/bin/magick',str(build/'icon.png'),'-define','icon:auto-resize=256,128,64,48,32,16',str(build/'App.ico')],check=True)
  subprocess.run(['/opt/homebrew/bin/x86_64-w64-mingw32-windres','-DVERSION_MAJOR='+version[0],'-DVERSION_MINOR='+version[1],'-DVERSION_PATCH='+version[2],'-DVERSION_TEXT=\\"'+a.version+'\\"','Installer.rc','-O','coff','-o','resources.o'],cwd=build,check=True)
  out.mkdir(parents=True);exe=out/'Police Translation Installer.exe'
