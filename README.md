@@ -51,7 +51,7 @@ deployment or notarization is implied by a local installer build.
 ## Current multilingual finalization — October 23, 2026
 
 Owner-authorized text finalization uses `scripts/finalize-localizations.py`.
-The current immutable coordinator is `editorial-v8`, selected by `executionVersion`
+The current immutable coordinator is `editorial-v10`, selected by `executionVersion`
 in `localization/multilingual/finalization/state.json` and its version-specific
 manifest. The historical root manifest and earlier execution snapshots remain
 unchanged because prior handoffs bind them. `status` separates draft and semantic
@@ -78,15 +78,37 @@ closure, then exactly corrected IDs + new closure IDs + explicitly invalidated
 prior IDs. Reuse verified unchanged evidence; never repeat a full read for a local
 repair. Editorial acceptance, resources/package, runtime and screenshots are separate.
 
-Finding IDs need not be translation IDs. Text findings require actual corrections.
+Finding IDs alone do not classify a finding. Original text findings require actual corrections.
 Closure-only findings require an exact accepted hash-bound adjudication, unique
 canonical occurrence UIDs in both closure and delta, and a reproducible hash-bound
 selector/specification. Accept classification from the original finding or its
 bound adjudication; preserve legacy reviews unchanged. Structured missingDependencies
 must map UID and text ID to the canonical inventory. Reject unresolved/rejected/
 substituted findings, missing dependencies and attempts to relabel an unchanged text
-finding as structural. Regression: KO's two correct buttons and PL's twelve missing
+finding as structural. Explicit original `dependency-closure` and `context-evidence`
+findings retain all their original fields, even when keyed by a real text ID. Their
+accepted, hash-bound adjudication uses `resolutionKind: closure`; changed original
+kinds or invented target edits are rejected. Both `selectorSha256` and
+`selectorCodeSha256` bind the selector; conflicting aliases fail. Regression: KO's two correct buttons and PL's twelve missing
 consumer/regression dependencies require closure additions, not invented wording edits.
+
+Independent regression evidence may be an ID-keyed object or a list of explicit
+unique ID records. Validate all 15 identities/results without converting dictionaries
+to a set or discarding duplicates. CS's first handoff incorrectly bound the live
+`active-attempt.json`; freeze its exact hash-matching historical bytes and retain the
+original handoff before relocating that one provenance reference. Never ignore changed
+semantic input hashes. Future semantic/correction publication freezes this marker
+before launching the next phase. VI's completed independent review and ID's nine-row
+evidence delta are reused without another full read or duplicate usage.
+
+Report-boundary recovery publishes several atomic files, not one filesystem transaction.
+If preparation fails before state publication, retain its intent and snapshots; reuse an
+exact already-written repair request only after checking every binding. Reconcile the
+unique completed attempt rather than submitting inference again. `editorial-v9` is a
+preserved preparation attempt with no model requests; `editorial-v10` prevalidates the
+promoted guard-only ID proposal before publishing it. Fresh locales remain excluded
+while any existing repair is pending. See
+`localization/review/report-boundary-repair-20261023.json` for version-bound evidence.
 
 Read monitoring rejects repeated unchanged manuals/glossaries. Token normalization
 compares complete nonoverlapping context-compaction cycles using actual cumulative

@@ -24,7 +24,7 @@ RUN = ROOT / 'localization/multilingual'
 BASE = RUN / 'finalization'
 PYTHON = ROOT / '.venv-localization/bin/python'
 CODEX = '/Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex'
-VERSION = 'editorial-v8'
+VERSION = 'editorial-v10'
 TOOL = BASE / VERSION / 'finalize-localizations.py'
 MODEL = 'gpt-6.1-sol'
 
@@ -347,6 +347,8 @@ def continuation(locale, phase):
 Current controller/helper: {TOOL}. Older frozen helpers are historical evidence; do not rerun their repaired guards.
 Never reload unchanged manuals between packets. Do real source-to-target and native-language reading;
 machine validation is not semantic evidence. Continue many packets in one turn; do not stop after one packet.
+Never hash live active-attempt.json, state files or growing event logs as immutable editorial inputs;
+retain a frozen hash-bound snapshot when their provenance matters. Keep original finding fields unchanged.
 On genuine missing context/technical blockage, write {directory / 'turn-result.json'} with status=blocked,
 exact reason and nextAction. Do not start another language. On context-limit return status=continue,
 reason and reviewedCount; continuation must include actual new review coverage, not metadata-only work.
@@ -368,6 +370,8 @@ correctedIds:<UID list differing from previous candidate>,invalidatedIds:<explic
 reviewIds:<exact ordered delta UID list>,reviewRows:<complete delta source/target rows>}}.
 Closure-only findings use kind='closure' (or an existing closure: finding ID), an explicit accepted
 adjudication and exact closureUids in its adjudication entry; keep those correct targets unchanged.
+Existing dependency-closure/context-evidence findings retain their original kind and IDs (including real
+text IDs); use resolutionKind='closure' in the accepted adjudication instead of relabeling the finding.
 Bind adjudication and selector code in files. Legacy findings with literal TextDatabase/NNNNN references
 may use those exact UIDs instead. Unknown or unresolved obligations remain blocked.
 All paths, selector code, components and contexts must be bound in the handoff files map. UID lists are
@@ -437,11 +441,12 @@ Finally turn-result.json status='independent-ready'. Clean static review does no
 '''
 
 
-def validate_independent_input(locale):
+def validate_independent_input(locale, value=None):
     directory, inputs, rows = load_locale(locale)
     if packet(locale)['reviewed'] != 8229:
         raise ValueError('Full semantic coverage incomplete')
-    value = read(directory / 'independent-input.json')
+    if value is None:
+        value = read(directory / 'independent-input.json')
     if value.get('status') != 'ready-for-independent-diff' or value.get('fullSemanticCoverage') != 8229:
         raise ValueError('Independent handoff not ready')
     for field in ('candidate', 'changedIds', 'closureIds', 'reviewRows', 'closureSpec', 'regressionReport'):
@@ -476,7 +481,9 @@ def validate_independent_input(locale):
 
 
 def closure_resolution(finding, value, previous_review_path, by_uid):
-    if finding['id'] in {r['id'] for r in by_uid.values()}:
+    structural_kinds = {'closure', 'dependency-closure', 'context-evidence'}
+    original_structural = finding.get('kind') in structural_kinds
+    if finding['id'] in {r['id'] for r in by_uid.values()} and not original_structural:
         raise ValueError('Prior finding left uncorrected; a text finding cannot be relabeled as closure')
     adjudication_path = value.get('adjudication')
     if not adjudication_path or value['files'].get(adjudication_path) != sha(adjudication_path):
@@ -488,7 +495,11 @@ def closure_resolution(finding, value, previous_review_path, by_uid):
     if len(entries) != 1 or any(entries[0].get(k) != v for k,v in finding.items()):
         raise ValueError('Closure adjudication substituted the exact independent finding')
     entry = entries[0]
-    if finding.get('kind')!='closure' and not finding['id'].startswith('closure:') and entry.get('kind')!='closure':
+    classified = (finding.get('kind') == 'closure' or finding['id'].startswith('closure:')
+                  or entry.get('kind') == 'closure' or entry.get('resolutionKind') == 'closure')
+    if finding.get('kind') not in structural_kinds | {None}:
+        classified = False
+    if not classified:
         raise ValueError('Prior finding left uncorrected; explicit closure classification required')
     if entry.get('decision') != 'accept' or not entry.get('resolution', '').strip():
         raise ValueError('Closure finding has no accepted resolution')
@@ -563,9 +574,62 @@ def validate_delta(value, request):
             raise ValueError('Closure resolution needs a bound reproducible selector specification')
         spec = read(spec_path)
         selector = spec.get('selectorCode')
-        if not selector or value['files'].get(selector) != sha(selector) or spec.get('selectorSha256') != sha(selector):
+        selector_hashes = [spec[k] for k in ('selectorSha256', 'selectorCodeSha256') if k in spec]
+        if not selector or value['files'].get(selector) != sha(selector) or not selector_hashes or any(h != sha(selector) for h in selector_hashes):
             raise ValueError('Closure resolution needs bound selector code, not appended generated IDs')
     return ordered
+
+
+def regression_check_ids(checks):
+    """Accept keyed records or explicit unique ID records without discarding evidence."""
+    if isinstance(checks, dict):
+        if not all(isinstance(k, str) and isinstance(v, dict) and v for k, v in checks.items()):
+            raise ValueError('Malformed independent regression records')
+        return set(checks)
+    if isinstance(checks, list):
+        ids = [r.get('id') if isinstance(r, dict) else None for r in checks]
+        if not all(isinstance(i, str) and i for i in ids) or len(ids) != len(set(ids)):
+            raise ValueError('Duplicate or missing independent regression ID')
+        if not all(r.get('result') or r.get('status') for r in checks):
+            raise ValueError('Independent regression record has no result')
+        return set(ids)
+    raise ValueError('Malformed independent regression records')
+
+
+def freeze_handoff_marker(locale):
+    """Relocate one exact bound launch marker; never ignore a changed semantic input."""
+    directory = BASE / 'locales' / locale
+    current = directory / 'independent-input.json'
+    before = current.read_bytes()
+    value = read(current)
+    marker = str(directory / 'active-attempt.json')
+    expected = value['files'].get(marker)
+    if expected is None:
+        return None
+    candidates = [(directory / 'active-attempt.json').read_bytes()]
+    for launch in sorted((directory / 'attempts').glob('*/[0-9]*/launch.json')):
+        # These are the exact two fields written by launch(), with its JSON encoding.
+        candidates.append((json.dumps({'events': str(launch.parent / 'events.jsonl'),
+                                       'phase': launch.parent.parent.name}, ensure_ascii=False, indent=2) + '\n').encode())
+    matches = {b for b in candidates if hashlib.sha256(b).hexdigest() == expected}
+    if len(matches) != 1:
+        raise ValueError('Bound launch marker cannot be reconstructed byte-exactly')
+    snapshot = directory / 'handoff-snapshots' / hashlib.sha256(before).hexdigest()
+    snapshot.mkdir(parents=True, exist_ok=True)
+    for name, data in [('independent-input.before.json', before), ('active-attempt.json', next(iter(matches)))]:
+        path = snapshot / name
+        if path.exists() and path.read_bytes() != data:
+            raise ValueError('Immutable handoff provenance snapshot differs')
+        if not path.exists():
+            path.write_bytes(data)
+    frozen = str(snapshot / 'active-attempt.json')
+    value['files'].pop(marker)
+    value['files'][frozen] = expected
+    write(current, value)
+    return {'previousInput': str(snapshot / 'independent-input.before.json'),
+            'previousInputSha256': hashlib.sha256(before).hexdigest(), 'snapshot': frozen,
+            'snapshotSha256': expected, 'updatedInputSha256': sha(current),
+            'boundary': 'Only a live operational marker reference relocated to its exact historical bytes; every semantic artifact binding retained.'}
 
 
 def queue_correction(locale, task, value, review_path):
@@ -578,16 +642,29 @@ def queue_correction(locale, task, value, review_path):
     if identity in task.get('priorFindingFingerprints', []):
         raise ValueError('Same independent findings repeated without verified repair; inspect the boundary')
     task.setdefault('priorFindingFingerprints', []).append(identity)
-    snapshots = directory / 'repair-requests'
-    snapshots.mkdir(exist_ok=True)
-    number = len(list(snapshots.glob('*.json'))) + 1
-    prior_input = snapshots / f'{number:02d}-previous-input.json'
-    write(prior_input, value)
-    request = {'locale': locale, 'at': now(), 'previousInput': str(prior_input),
-        'previousInputSha256': sha(prior_input), 'previousReview': str(review_path),
-        'previousReviewSha256': sha(review_path), 'findingCount': len(review['findings']),
-        'policy': 'Consolidated correction and exact independent delta; do not repeat full semantic read.'}
-    write(directory / 'repair-request.json', request)
+    request_path = directory / 'repair-request.json'
+    previous = read(request_path) if request_path.exists() else None
+    # A failed multi-file checkpoint may have written this exact request before
+    # state.json was published. Reuse it only after every content binding matches.
+    reusable = (previous and previous.get('locale') == locale
+                and previous.get('previousReview') == str(review_path)
+                and previous.get('previousReviewSha256') == sha(review_path)
+                and previous.get('findingCount') == len(review['findings'])
+                and sha(previous['previousInput']) == previous['previousInputSha256']
+                and read(previous['previousInput']) == value)
+    if reusable:
+        request = previous
+    else:
+        snapshots = directory / 'repair-requests'
+        snapshots.mkdir(exist_ok=True)
+        number = len(list(snapshots.glob('*.json'))) + 1
+        prior_input = snapshots / f'{number:02d}-previous-input.json'
+        write(prior_input, value)
+        request = {'locale': locale, 'at': now(), 'previousInput': str(prior_input),
+            'previousInputSha256': sha(prior_input), 'previousReview': str(review_path),
+            'previousReviewSha256': sha(review_path), 'findingCount': len(review['findings']),
+            'policy': 'Consolidated correction and exact independent delta; do not repeat full semantic read.'}
+        write(request_path, request)
     task['sessions']['correction'] = task['sessions']['semantic']
     task['sessions']['independent-delta'] = task['sessions']['independent']
     task.update(phase='correction', status='queued', repairPending=True, repairRequest=request,
@@ -852,6 +929,93 @@ def accept_recorded_checkpoint(locale, task, state):
         raise ValueError('Recorded request has no complete terminal result')
     accept_checkpoint(locale,task,session,launch_info,record,state)
     record['checkpointValidatedAt']=now()
+
+
+def resume_report_boundaries():
+    """Recover the three verified v8 report-boundary failures without new inference."""
+    previous_version = 'editorial-v8'
+    with (BASE / 'coordinator.lock').open('a+') as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        state = read(BASE / 'state.json')
+        processes = process_inventory()
+        if state.get('pid') in processes or any(command.startswith(CODEX + ' exec ') and str(BASE/'locales') in command
+                                               for _, command in processes.values()):
+            raise ValueError('Existing observer/requests must be preserved and reconciled')
+        if state.get('executionVersion') != previous_version:
+            raise ValueError('Report repair requires the exact v8 checkpoint')
+        errors = {'vi': "unhashable type: 'dict'", 'cs': 'Independent handoff hash mismatch'}
+        if set(a['locale'] for a in state['alerts']) != {'vi','id','cs'}:
+            raise ValueError('Unexpected blockers; do not clear unrelated guards')
+        for locale, reason in errors.items():
+            if state['tasks'][locale].get('error') != reason or state['tasks'][locale]['status'] != 'needs-attention':
+                raise ValueError('Exact report-boundary checkpoint absent')
+        id_task = state['tasks']['id']
+        if id_task.get('phase') != 'correction' or not id_task.get('error','').startswith('Worker blocker: Both evidence corrections are accepted and packaged'):
+            raise ValueError('Exact evidence-classification checkpoint absent')
+        proposal_path = BASE/'locales/id/cycle-02/proposed-independent-input.json'
+        proposal = read(proposal_path)
+        blocked = read(BASE/'locales/id/turn-result.json')
+        if (blocked.get('proposal') != str(proposal_path) or blocked.get('proposalSha256') != sha(proposal_path)
+                or proposal.get('status') != 'blocked-controller-contract'):
+            raise ValueError('Blocked author proposal identity/status changed')
+        # The guard-only blocked proposal is retained verbatim. Promote only its
+        # operational readiness label, after validating all other fields/deltas.
+        ready = dict(proposal, status='ready-for-independent-diff')
+        old_path = BASE / previous_version / 'manifest.json'
+        old = read(old_path)
+        for path, fingerprint in old['files'].items():
+            if sha(path) != fingerprint:
+                raise ValueError('Prior frozen dependency changed')
+        destination = BASE / VERSION
+        if destination.exists():
+            raise ValueError('Repair revision already exists; reconcile its receipt')
+        stamp = datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%S%f')
+        evidence = BASE / ('report-boundary-recovery-' + stamp)
+        evidence.mkdir()
+        (evidence/'state.before.json').write_bytes((BASE/'state.json').read_bytes())
+        for locale in ('vi','id','cs'):
+            for name in ('independent-input.json','turn-result.json'):
+                (evidence/(locale+'-'+name)).write_bytes((BASE/'locales'/locale/name).read_bytes())
+        write(evidence/'intent.json', {'status':'preparing', 'version':VERSION, 'previousVersion':previous_version,
+              'scope':'Report-schema/provenance repair only; no source/target wording or original finding changes.'})
+        destination.mkdir()
+        for name in ('finalize-localizations.py','monitor-localization.py','validate-localization-assets.py','localization_inventory.py'):
+            shutil.copy2(ROOT/'scripts'/name,destination/name)
+        manifest = dict(old, version=VERSION, preparedAt=now(), previousManifest=str(old_path))
+        manifest['files'] = {**old['files'], str(old_path):sha(old_path), **{str(p):sha(p) for p in destination.glob('*.py')}}
+        write(destination/'manifest.json',manifest)
+        preflight_runtime()
+        validate_independent_input('id',ready)
+        ids = validate_delta(ready,id_task['repairRequest'])
+        # The original CS marker is reconstructible from the exact native launch encoding/hash.
+        provenance = freeze_handoff_marker('cs')
+        for locale in ('vi','cs'):
+            accept_recorded_checkpoint(locale,state['tasks'][locale],state)
+        attempt = Path(id_task['activeAttempt'])
+        records = [r for r in state['attempts'] if r.get('attempt') == str(attempt)]
+        if len(records)!=1 or records[0].get('exitCode')!=0 or records[0]['outcome']!='CLI exited; checkpoint validation pending':
+            raise ValueError('No unique completed evidence-repair request')
+        if session_from_events(attempt/'events.jsonl') != records[0]['sessionId']:
+            raise ValueError('Evidence-repair session identity changed')
+        if read(BASE/'locales/id/independent-input.json') not in (read(id_task['repairRequest']['previousInput']),proposal,ready):
+            raise ValueError('Current handoff no longer equals the author-retained previous input')
+        write(BASE/'locales/id/independent-input.json',ready)
+        validate_independent_input('id')
+        id_task.update(phase='independent-delta',status='queued',workerPid=None,repairPending=True)
+        records[0].update(outcome='queued',checkpointValidatedAt=now(),evidenceRepairDeltaCount=len(ids))
+        for locale in ('vi','id','cs'):
+            state['tasks'][locale].pop('error',None)
+        state.update(pid=None,status='report-boundaries-repaired',alerts=[],dispatchHeld=False,
+                     executionVersion=VERSION,reportBoundaryRecovery=str(evidence),updatedAt=now())
+        write(evidence/'receipt.json',{'status':'three-report-boundaries-validated','frozenRunner':str(TOOL),
+              'csOperationalSnapshot':provenance,'idExactDeltaCount':len(ids),
+              'viAndCs':'Existing completed independent reviews accepted into their original-author correction phases.',
+              'sameSessionAssignments':{l:state['tasks'][l]['sessions'] for l in ('vi','id','cs')},
+              'newModelRequests':0,'usageAccounting':'Existing attempt ledgers retained; no added or duplicated request usage.',
+              'newLocales':'Remain excluded while any existing correction is pending.'})
+        write(BASE/'state.json',state)
+        print(json.dumps({'receipt':str(evidence),'frozenRunner':str(TOOL),
+                          'existingQueue':{l:state['tasks'][l]['phase'] for l in ('vi','id','uk','ar','cs','hu')}}))
 
 
 def resume_runtime_checkpoints():
@@ -1119,9 +1283,11 @@ def accept_checkpoint(locale, task, session, launch_info, record, state):
             raise ValueError('No verified progress; do not blindly redispatch')
         task['status'] = 'queued'
     elif task['phase'] == 'semantic' and result['status'] == 'semantic-ready':
+        freeze_handoff_marker(locale)
         validate_independent_input(locale)
         task.update(phase='independent', status='queued')
     elif task['phase'] == 'correction' and result['status'] == 'correction-ready':
+        freeze_handoff_marker(locale)
         value = validate_independent_input(locale)
         validate_delta(value, task['repairRequest'])
         task.update(phase='independent-delta', status='queued')
@@ -1137,7 +1303,7 @@ def accept_checkpoint(locale, task, session, launch_info, record, state):
         if review.get('reviewedUids') != expected or review.get('candidateSha256') != sha(value['candidate']) or review.get('closureIdsSha256') != sha(value['closureIds']):
             raise ValueError('Independent read does not match candidate and complete closure')
         rules = {r['id'] for r in read(ROOT / 'localization/review/mandatory-regressions.json')['rules']}
-        if set(review.get('regressionChecks', {})) != rules:
+        if regression_check_ids(review.get('regressionChecks')) != rules:
             raise ValueError('Independent mandatory regression coverage incomplete')
         if review.get('status') == 'findings' and review.get('findings'):
             queue_correction(locale, task, value, review_path)
@@ -1248,7 +1414,7 @@ def status():
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest='command', required=True)
-    for name in ('prepare', 'run', 'status', 'resume-findings', 'resume-identical-handoff', 'resume-closure-findings', 'resume-runtime-checkpoints', 'resume-cost-guard', 'upgrade-recovery-measurement'):
+    for name in ('prepare', 'run', 'status', 'resume-findings', 'resume-identical-handoff', 'resume-closure-findings', 'resume-runtime-checkpoints', 'resume-cost-guard', 'upgrade-recovery-measurement', 'resume-report-boundaries'):
         sub.add_parser(name)
     for name in ('next', 'record'):
         p = sub.add_parser(name)
@@ -1275,6 +1441,8 @@ def main():
         resume_cost_guard()
     elif args.command == 'upgrade-recovery-measurement':
         upgrade_recovery_measurement()
+    elif args.command == 'resume-report-boundaries':
+        resume_report_boundaries()
     elif args.command == 'next':
         next_packet(args.locale)
     elif args.command == 'record':

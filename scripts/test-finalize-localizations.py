@@ -127,6 +127,20 @@ assert (base/'six-overlapped').exists()
                  patch.object(M, 'validate_independent_input', return_value=value), \
                  patch.object(M, 'session_from_events', return_value='reviewer'), patch.object(M, 'usage', return_value=None):
                 M.finish('x', task, SimpleNamespace(returncode=0), state)
+                # Crash after queue files were written but before state publication:
+                # reuse the completed request and exact prepared handoff, not inference.
+                first_request=(directory/'repair-request.json').read_bytes()
+                (attempt/'events.jsonl').write_text(json.dumps({'type':'turn.completed'})+'\n')
+                (attempt/'result.txt').write_text('completed')
+                recovered={'phase':'independent','activeAttempt':str(attempt),
+                           'sessions':{'semantic':'author','independent':'reviewer'}}
+                pending=dict(state['attempts'][0],outcome='CLI exited; checkpoint validation pending')
+                recovered_state={'tasks':{'x':recovered},'attempts':[pending],'alerts':[]}
+                M.accept_recorded_checkpoint('x',recovered,recovered_state)
+                self.assertEqual((directory/'repair-request.json').read_bytes(),first_request)
+                self.assertEqual(len(list((directory/'repair-requests').glob('*.json'))),1)
+                self.assertEqual(len(recovered_state['attempts']),1)
+                self.assertEqual(recovered['phase'],'correction')
             self.assertEqual(task['phase'], 'correction')
             self.assertEqual(task['status'], 'queued')
             self.assertEqual(task['sessions']['correction'], 'author')
@@ -180,6 +194,24 @@ assert (base/'six-overlapped').exists()
             legacy['id']='B';entry=dict(legacy,kind='closure',decision='accept',resolution='Cannot waive a text finding',closureUids=['c'])
             M.write(review,{'reviewedUids':['a','b'],'findings':[{'id':'A'},legacy]});bind_resolution()
             with self.assertRaisesRegex(ValueError,'text finding cannot be relabeled'):M.validate_delta(value,request)
+            # An ORIGINAL evidence finding may use a text ID; its fields cannot be relabeled.
+            for kind in ['dependency-closure','context-evidence']:
+                original=dict(legacy,kind=kind)
+                M.write(review,{'reviewedUids':['a','b'],'findings':[{'id':'A'},original]})
+                entry=dict(original,resolutionKind='closure',decision='accept',resolution='Repair evidence only',closureUids=['c'])
+                bind_resolution();self.assertEqual(M.validate_delta(value,request),['a','c'])
+                # Both supported selector digest names remain binding, including conflicting aliases.
+                M.write(spec,{'selectorCode':str(selector),'selectorCodeSha256':M.sha(selector)})
+                bind_resolution();self.assertEqual(M.validate_delta(value,request),['a','c'])
+                M.write(spec,{'selectorCode':str(selector),'selectorSha256':'0'*64,'selectorCodeSha256':M.sha(selector)})
+                bind_resolution()
+                with self.assertRaisesRegex(ValueError,'bound selector code'):M.validate_delta(value,request)
+                M.write(spec,{'selectorCode':str(selector),'selectorSha256':M.sha(selector)})
+                # A text finding cannot be laundered through the resolutionKind alias.
+                original['kind']='text';M.write(review,{'reviewedUids':['a','b'],'findings':[{'id':'A'},original]})
+                entry=dict(original,resolutionKind='closure',decision='accept',resolution='Not allowed',closureUids=['c'])
+                bind_resolution()
+                with self.assertRaisesRegex(ValueError,'text finding cannot be relabeled'):M.validate_delta(value,request)
             M.write(review,{'reviewedUids':['a','b'],'findings':[{'id':'A'},finding]})
             entry=dict(finding,decision='accept',resolution='Retain unchanged c as a new dependency',closureUids=['c'])
             bind_resolution()
@@ -225,6 +257,45 @@ assert (base/'six-overlapped').exists()
                 self.assertEqual(request.poll(),0)
             self.assertTrue(request.succeeded)
             self.assertIsNone(request.returncode)
+
+    def test_regression_record_shapes_preserve_unique_complete_ids(self):
+        self.assertEqual(M.regression_check_ids({'R01':{'result':'finding'}}),{'R01'})
+        self.assertEqual(M.regression_check_ids([{'id':'R01','status':'findings','result':'actual evidence'}]),{'R01'})
+        with self.assertRaisesRegex(ValueError,'Duplicate or missing'):
+            M.regression_check_ids([{'id':'R01','result':'pass'},{'id':'R01','result':'pass'}])
+        with self.assertRaisesRegex(ValueError,'no result'):M.regression_check_ids([{'id':'R01'}])
+        with self.assertRaisesRegex(ValueError,'Malformed'):M.regression_check_ids('R01')
+
+    def test_live_handoff_marker_is_frozen_byte_exactly_without_waiving_other_hashes(self):
+        with tempfile.TemporaryDirectory() as temp:
+            base=Path(temp).resolve();directory=base/'locales/x';launch=directory/'attempts/semantic/0001/launch.json'
+            M.write(launch,{'sessionId':'author'})
+            marker=directory/'active-attempt.json'
+            M.write(marker,{'events':str(launch.parent/'events.jsonl'),'phase':'semantic'})
+            original=marker.read_bytes();expected=M.sha(marker)
+            candidate=directory/'candidate.jsonl';candidate.write_text('original')
+            value={'status':'ready-for-independent-diff','fullSemanticCoverage':8229,'files':{str(marker):expected,str(candidate):M.sha(candidate)}}
+            for key in ['candidate','changedIds','closureIds','reviewRows','closureSpec','regressionReport']:
+                f=candidate if key=='candidate' else directory/(key+'.json');f.write_text('original')
+                value[key]=str(f);value['files'][str(f)]=M.sha(f)
+            M.write(directory/'independent-input.json',value)
+            M.write(marker,{'events':str(directory/'attempts/independent/0001/events.jsonl'),'phase':'independent'})
+            live=marker.read_bytes()
+            with patch.object(M,'BASE',base):
+                proof=M.freeze_handoff_marker('x');new=M.read(directory/'independent-input.json')
+                self.assertEqual(Path(proof['snapshot']).read_bytes(),original)
+                self.assertEqual(marker.read_bytes(),live)
+                self.assertNotIn(str(marker),new['files'])
+                self.assertEqual(new['files'][str(candidate)],value['files'][str(candidate)])
+                self.assertIsNone(M.freeze_handoff_marker('x'))
+                candidate.write_text('corrupt semantic input')
+                with patch.object(M,'load_locale',return_value=(directory,{},[])),patch.object(M,'packet',return_value={'reviewed':8229}):
+                    with self.assertRaisesRegex(ValueError,'Independent handoff hash mismatch'):M.validate_independent_input('x')
+                bad=dict(value,files={str(marker):'0'*64})
+                M.write(directory/'independent-input.json',bad);before=(directory/'independent-input.json').read_bytes()
+                with self.assertRaisesRegex(ValueError,'cannot be reconstructed'):M.freeze_handoff_marker('x')
+                self.assertEqual((directory/'independent-input.json').read_bytes(),before)
+                self.assertEqual(marker.read_bytes(),live)
 
 
 
