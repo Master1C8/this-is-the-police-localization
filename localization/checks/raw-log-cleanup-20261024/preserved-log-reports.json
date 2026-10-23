@@ -1,0 +1,1734 @@
+[
+  {
+    "path": "localization/checks/multilingual-final-20261023/build.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/multilingual-final-20261023/capture-ar.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/multilingual-final-20261023/capture-fa.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/multilingual-final-20261023/capture-he.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/multilingual-final-20261023/capture-hi.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/multilingual-final-20261023/capture-th.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/multilingual-final-20261023/full-install.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/multilingual-final-20261023/native.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/multilingual-final-20261023/qa-source-he.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/multilingual-installer-20261023/hash-baseline.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/multilingual-installer-20261023/hash-fixed.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/project-cleanup-20261024/preserved/.tooling/multilingual-final-native-20261023-01/ar.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/project-cleanup-20261024/preserved/.tooling/multilingual-final-native-20261023-01/bg.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/project-cleanup-20261024/preserved/.tooling/multilingual-final-native-20261023-01/cs.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/project-cleanup-20261024/preserved/.tooling/multilingual-final-native-20261023-01/el.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/project-cleanup-20261024/preserved/.tooling/multilingual-final-native-20261023-01/es-419.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/project-cleanup-20261024/preserved/.tooling/multilingual-final-native-20261023-01/fa.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/project-cleanup-20261024/preserved/.tooling/multilingual-final-native-20261023-01/fil.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/project-cleanup-20261024/preserved/.tooling/multilingual-final-native-20261023-01/he.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/project-cleanup-20261024/preserved/.tooling/multilingual-final-native-20261023-01/hi.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/project-cleanup-20261024/preserved/.tooling/multilingual-final-native-20261023-01/hu.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/project-cleanup-20261024/preserved/.tooling/multilingual-final-native-20261023-01/id.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/project-cleanup-20261024/preserved/.tooling/multilingual-final-native-20261023-01/it.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/project-cleanup-20261024/preserved/.tooling/multilingual-final-native-20261023-01/ko.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/project-cleanup-20261024/preserved/.tooling/multilingual-final-native-20261023-01/nl.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/project-cleanup-20261024/preserved/.tooling/multilingual-final-native-20261023-01/pl.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/project-cleanup-20261024/preserved/.tooling/multilingual-final-native-20261023-01/ro.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/project-cleanup-20261024/preserved/.tooling/multilingual-final-native-20261023-01/ru.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/project-cleanup-20261024/preserved/.tooling/multilingual-final-native-20261023-01/sr.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/project-cleanup-20261024/preserved/.tooling/multilingual-final-native-20261023-01/sw.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/project-cleanup-20261024/preserved/.tooling/multilingual-final-native-20261023-01/th.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/project-cleanup-20261024/preserved/.tooling/multilingual-final-native-20261023-01/tr.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/project-cleanup-20261024/preserved/.tooling/multilingual-final-native-20261023-01/uk.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/project-cleanup-20261024/preserved/.tooling/multilingual-final-native-20261023-01/vi.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/project-cleanup-20261024/preserved/.tooling/multilingual-final-native-20261023-01/zh-TW.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/project-cleanup-20261024/preserved/.tooling/multilingual-native-runtime-20261023-01/ar.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/project-cleanup-20261024/preserved/.tooling/multilingual-native-runtime-20261023-01/bg.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/project-cleanup-20261024/preserved/.tooling/multilingual-native-runtime-20261023-01/cs.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/project-cleanup-20261024/preserved/.tooling/multilingual-native-runtime-20261023-01/el.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/project-cleanup-20261024/preserved/.tooling/multilingual-native-runtime-20261023-01/es-419.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/project-cleanup-20261024/preserved/.tooling/multilingual-native-runtime-20261023-01/fa.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/project-cleanup-20261024/preserved/.tooling/multilingual-native-runtime-20261023-01/fil.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/project-cleanup-20261024/preserved/.tooling/multilingual-native-runtime-20261023-01/he.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/project-cleanup-20261024/preserved/.tooling/multilingual-native-runtime-20261023-01/hi.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/project-cleanup-20261024/preserved/.tooling/multilingual-native-runtime-20261023-01/hu.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/project-cleanup-20261024/preserved/.tooling/multilingual-native-runtime-20261023-01/id.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/project-cleanup-20261024/preserved/.tooling/multilingual-native-runtime-20261023-01/it.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/project-cleanup-20261024/preserved/.tooling/multilingual-native-runtime-20261023-01/ko.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/project-cleanup-20261024/preserved/.tooling/multilingual-native-runtime-20261023-01/nl.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/project-cleanup-20261024/preserved/.tooling/multilingual-native-runtime-20261023-01/pl.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/project-cleanup-20261024/preserved/.tooling/multilingual-native-runtime-20261023-01/ro.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/project-cleanup-20261024/preserved/.tooling/multilingual-native-runtime-20261023-01/ru.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/project-cleanup-20261024/preserved/.tooling/multilingual-native-runtime-20261023-01/sr.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/project-cleanup-20261024/preserved/.tooling/multilingual-native-runtime-20261023-01/sw.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/project-cleanup-20261024/preserved/.tooling/multilingual-native-runtime-20261023-01/th.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/project-cleanup-20261024/preserved/.tooling/multilingual-native-runtime-20261023-01/tr.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/project-cleanup-20261024/preserved/.tooling/multilingual-native-runtime-20261023-01/uk.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/project-cleanup-20261024/preserved/.tooling/multilingual-native-runtime-20261023-01/vi.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/project-cleanup-20261024/preserved/.tooling/multilingual-native-runtime-20261023-01/zh-TW.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/project-cleanup-20261024/preserved/.tooling/windows-probe/backend-profile-04.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/project-cleanup-20261024/preserved/.tooling/windows-probe/backend-profile-05.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/project-cleanup-20261024/preserved/.tooling/windows-probe/windows-game-04.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/project-cleanup-20261024/preserved/.tooling/windows-probe/windows-game-postexit-05.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/project-cleanup-20261024/preserved/.tooling/windows-probe/windows-proxy-extra-launch-06.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/project-cleanup-20261024/preserved/.tooling/windows-probe/windows-windowed-08.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/single-language-installer-20261024/windows-final-runtime.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/single-language-installer-20261024/windows-fullscreen-startup.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/single-language-installer-20261024/windows-proxy-extra-launch.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/single-language-installer-20261024/worker-prefix-profile.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/translation-history-cleanup-20261024/macos-rebuild.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/translation-history-cleanup-20261024/windows-rebuild.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/windows-installer-20261023/native-runtime/ar.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/windows-installer-20261023/native-runtime/bg.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/windows-installer-20261023/native-runtime/cs.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/windows-installer-20261023/native-runtime/el.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/windows-installer-20261023/native-runtime/es-419.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/windows-installer-20261023/native-runtime/fa.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/windows-installer-20261023/native-runtime/fil.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/windows-installer-20261023/native-runtime/he.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/windows-installer-20261023/native-runtime/hi.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/windows-installer-20261023/native-runtime/hu.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/windows-installer-20261023/native-runtime/id.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/windows-installer-20261023/native-runtime/it.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/windows-installer-20261023/native-runtime/ko.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/windows-installer-20261023/native-runtime/nl.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/windows-installer-20261023/native-runtime/pl.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/windows-installer-20261023/native-runtime/ro.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/windows-installer-20261023/native-runtime/ru.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/windows-installer-20261023/native-runtime/sr.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/windows-installer-20261023/native-runtime/sw.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/windows-installer-20261023/native-runtime/th.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/windows-installer-20261023/native-runtime/tr.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/windows-installer-20261023/native-runtime/uk.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/windows-installer-20261023/native-runtime/vi.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/checks/windows-installer-20261023/native-runtime/zh-TW.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/multilingual/locales/ar/attempts/0001/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/ar/attempts/0004/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/bg/attempts/0003/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/bg/attempts/0004/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/bg/attempts/0005/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/cs/attempts/0001/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/cs/attempts/0004/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/el/attempts/0003/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/el/attempts/0004/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/el/attempts/0005/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/el/attempts/0006/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/es-419/attempts/0001/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/es-419/attempts/0002/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/es-419/attempts/0003/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/es-419/attempts/0004/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/es-419/attempts/0005/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/es-419/attempts/0007/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/es-419/attempts/0008/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/es-419/attempts/0009/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/es-419/attempts/0012/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/fa/attempts/0001/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/fa/attempts/0002/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/fa/attempts/0005/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/fil/attempts/0088/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/fil/attempts/0089/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/he/attempts/0001/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/he/attempts/0002/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/he/attempts/0004/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/hi/attempts/0001/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/hi/attempts/0002/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/hu/attempts/0001/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/hu/attempts/0002/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/hu/attempts/0003/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/id/attempts/0001/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/id/attempts/0007/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/id/repairs/0001-jack-address/assembler.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/it/attempts/0001/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/it/attempts/0002/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/it/attempts/0003/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/it/attempts/0004/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/it/attempts/0006/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/it/attempts/0007/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/it/attempts/0008/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/it/attempts/0009/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/it/attempts/0010/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/it/attempts/0011/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/it/attempts/0012/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/ko/attempts/0001/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/ko/attempts/0002/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/ko/attempts/0003/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/ko/attempts/0004/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/ko/attempts/0005/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/ko/attempts/0007/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/ko/attempts/0008/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/ko/attempts/0009/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/ko/attempts/0010/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/ko/attempts/0012/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/nl/attempts/0001/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/nl/attempts/0002/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/nl/attempts/0003/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/nl/attempts/0004/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/nl/attempts/0005/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/pl/attempts/0001/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/pl/attempts/0002/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/pl/attempts/0003/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/pl/attempts/0004/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/pl/attempts/0006/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/pl/attempts/0007/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/pl/attempts/0008/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/pl/attempts/0009/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/pl/attempts/0012/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/ro/attempts/0001/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/ro/attempts/0002/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/ro/attempts/0003/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/ro/attempts/0004/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/ro/attempts/0005/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/ro/attempts/0008/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/sr/attempts/0003/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/sr/attempts/0004/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/sr/attempts/0006/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/sw/attempts/0001/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/sw/attempts/0002/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/sw/attempts/0003/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/sw/attempts/0004/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/sw/attempts/0005/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/sw/attempts/0006/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/sw/attempts/0007/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/th/attempts/0001/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/th/attempts/0002/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/th/attempts/0003/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/th/attempts/0007/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/tr/attempts/0001/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/tr/attempts/0002/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/tr/attempts/0003/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/tr/attempts/0004/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/tr/attempts/0006/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/tr/attempts/0007/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/tr/attempts/0008/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/tr/attempts/0009/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/tr/attempts/0011/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/tr/attempts/0011/fidelity-repair/assembler.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/tr/attempts/0013/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/uk/attempts/0003/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/vi/attempts/0001/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/vi/attempts/0002/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/vi/attempts/0003/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/vi/attempts/0007/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/vi/killer-binding.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/zh-TW/attempts/0001/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/zh-TW/attempts/0002/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/zh-TW/attempts/0003/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/zh-TW/attempts/0004/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/zh-TW/attempts/0006/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/zh-TW/attempts/0007/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/zh-TW/attempts/0008/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/zh-TW/attempts/0009/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/locales/zh-TW/attempts/0011/assembly.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/monitor-access-20261022T101819922430.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/multilingual/monitor-restart-20261022.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/final-20261023-ar-01/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/final-20261023-ar-01/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/final-20261023-fa-01/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/final-20261023-fa-01/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/final-20261023-he-01/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/final-20261023-he-01/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/final-20261023-hi-01/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/final-20261023-hi-01/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/final-20261023-th-01/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/final-20261023-th-01/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261022-01/ar/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261022-01/ar/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261022-01/cs/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261022-01/cs/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261022-01/es-419/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261022-01/es-419/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261022-01/fa/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261022-01/fa/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261022-01/fil/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261022-01/fil/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261022-01/hi/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261022-01/hi/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261022-01/hu/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261022-01/hu/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261022-01/id/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261022-01/id/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261022-01/it/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261022-01/it/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261022-01/ko/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261022-01/ko/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261022-01/nl/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261022-01/nl/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261022-01/pl/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261022-01/pl/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261022-01/ro/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261022-01/ro/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261022-01/ru/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261022-01/ru/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261022-01/th/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261022-01/th/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261022-01/tr/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261022-01/tr/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261022-01/uk/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261022-01/uk/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261022-01/vi/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261022-01/vi/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261022-01/zh-TW/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261022-01/zh-TW/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261023-01/ar/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261023-01/ar/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261023-01/bg/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261023-01/bg/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261023-01/cs/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261023-01/cs/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261023-01/el/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261023-01/el/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261023-01/es-419/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261023-01/es-419/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261023-01/fa/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261023-01/fa/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261023-01/fil/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261023-01/fil/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261023-01/he/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261023-01/he/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261023-01/hi/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261023-01/hi/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261023-01/hu/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261023-01/hu/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261023-01/id/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261023-01/id/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261023-01/it/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261023-01/it/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261023-01/ko/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261023-01/ko/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261023-01/nl/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261023-01/nl/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261023-01/pl/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261023-01/pl/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261023-01/ro/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261023-01/ro/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261023-01/ru/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261023-01/ru/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261023-01/sr/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261023-01/sr/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261023-01/sw/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261023-01/sw/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261023-01/th/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261023-01/th/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261023-01/tr/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261023-01/tr/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261023-01/uk/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261023-01/uk/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261023-01/vi/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261023-01/vi/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261023-01/zh-TW/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/multilingual-20261023-01/zh-TW/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-ar-20261022-01/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-ar-20261022-01/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-ar-20261022-02/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-ar-20261022-02/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-ar-20261022-03/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-ar-20261022-03/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-ar-20261023-01/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-ar-20261023-01/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-bg-20261023-01/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-bg-20261023-01/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-cs-20261022-01/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-cs-20261022-01/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-el-20261023-01/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-el-20261023-01/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-es-419-20261022-01/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-es-419-20261022-01/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-es-419-20261022-02/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-es-419-20261022-02/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-fa-20261022-01/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-fa-20261022-01/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-fa-20261023-01/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-fa-20261023-01/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-fil-20261022-01/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-fil-20261022-01/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-fil-20261022-02/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-fil-20261022-02/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-fil-20261022-03/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-fil-20261022-03/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-he-20261023-01/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-he-20261023-01/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-he-20261023-02/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-he-20261023-02/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-hi-20261022-01/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-hi-20261022-01/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-hu-20261022-01/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-hu-20261022-01/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-hu-20261022-02/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-hu-20261022-02/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-id-20261022-01/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-id-20261022-01/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-it-20261022-01/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-it-20261022-01/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-ko-20261022-01/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-ko-20261022-01/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-ko-20261022-02/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-ko-20261022-02/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-nl-20261022-01/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-nl-20261022-01/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-pl-20261022-01/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-pl-20261022-01/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-ro-20261022-01/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-ro-20261022-01/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-ro-20261022-02/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-ro-20261022-02/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-ro-20261022-03/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-ro-20261022-03/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-ru-20261022-01/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-ru-20261022-01/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-ru-20261022-02/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-ru-20261022-02/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-ru-20261022-03/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-ru-20261022-03/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-ru-20261022-04/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-ru-20261022-04/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-ru-20261022-05/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-ru-20261022-05/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-ru-20261022-06/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-ru-20261022-06/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-ru-20261022-07/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-ru-20261022-07/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-ru-20261022-08/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-ru-20261022-08/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-sr-20261023-01/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-sr-20261023-01/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-sw-20261023-01/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-sw-20261023-01/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-sw-20261023-02/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-sw-20261023-02/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-sw-20261023-03/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-sw-20261023-03/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-th-20261022-01/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-th-20261022-01/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-tr-20261022-01/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-tr-20261022-01/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-tr-20261022-02/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-tr-20261022-02/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-tr-20261022-03/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-tr-20261022-03/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-tr-20261022-04/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-tr-20261022-04/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-tr-20261022-05/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-tr-20261022-05/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-uk-20261022-01/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-uk-20261022-01/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-vi-20261022-01/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-vi-20261022-01/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-zh-TW-20261022-01/review/cleanup.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/screenshots/seven-screen-zh-TW-20261022-01/review/launch.log",
+    "reason": "Structured receipt or explicit test result"
+  },
+  {
+    "path": "localization/site-publication/20261024/content-audit.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/site-publication/20261024/final-content-audit.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/site-publication/20261024/final-release-capture.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/site-publication/20261024/final-usage-verify.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/site-publication/20261024/macos-final-verify.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/site-publication/20261024/macos-metadata-plan.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/site-publication/20261024/macos-metadata-upload.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/site-publication/20261024/macos-public-download.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/site-publication/20261024/macos-upload.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/site-publication/20261024/macos-verify.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/site-publication/20261024/public-page-check.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/site-publication/20261024/registered-content-audit.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/site-publication/20261024/release-apply.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/site-publication/20261024/release-capture.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/site-publication/20261024/release-plan.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/site-publication/20261024/usage-apply.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/site-publication/20261024/usage-plan.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/site-publication/20261024/usage-verify.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/site-publication/20261024/windows-final-verify.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/site-publication/20261024/windows-metadata-plan.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/site-publication/20261024/windows-metadata-upload.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/site-publication/20261024/windows-public-download.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/site-publication/20261024/windows-upload-after-release.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/site-publication/20261024/windows-upload.log",
+    "reason": "Final check/publication evidence"
+  },
+  {
+    "path": "localization/site-publication/20261024/windows-verify.log",
+    "reason": "Final check/publication evidence"
+  }
+]

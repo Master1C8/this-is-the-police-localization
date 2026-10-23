@@ -1,0 +1,5162 @@
+[
+  {
+    "path": "localization/multilingual/finalization/locales/ar/attempts/correction/0001/events.jsonl",
+    "sha256": "6b7ca9ba35d9c3a18e915b9ccccd2a4e61702d3b26d70cf3205f04f0ccfd0730",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 36,
+      "turn.started": 1,
+      "item.started": 28,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 12707682,
+        "cached_input_tokens": 11572480,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 103140,
+        "reasoning_output_tokens": 12067
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/ar/attempts/independent/0001/events.jsonl",
+    "sha256": "1b42fecdcfac97cb6d96e0204615d429a517d2dbe16291640a881fa7a0ed04d4",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 57,
+      "turn.started": 1,
+      "item.started": 49,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 1853376,
+        "cached_input_tokens": 1606144,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 12129,
+        "reasoning_output_tokens": 1454
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/ar/attempts/independent-delta/0001/events.jsonl",
+    "sha256": "a4516746ac57f1a49dbbf897bade435273e6e7d3683b3d16dd56a6a1c67a06a9",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 44,
+      "turn.started": 1,
+      "item.started": 37,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 3259990,
+        "cached_input_tokens": 2847104,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 22314,
+        "reasoning_output_tokens": 2222
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/ar/attempts/semantic/0001/events.jsonl",
+    "sha256": "c990afc744259cba1422a8771bb1de55bc474a9c0f1c60ed40629be0b62c824d",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 381,
+      "turn.started": 1,
+      "item.started": 323,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 11619931,
+        "cached_input_tokens": 10593152,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 93857,
+        "reasoning_output_tokens": 11513
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/bg/attempts/independent/0001/events.jsonl",
+    "sha256": "4d8105d1ca97a57730fe5a4ca6b914cfc15908de73577c07ed17d5856e60540c",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 54,
+      "turn.started": 1,
+      "item.started": 47,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 1390455,
+        "cached_input_tokens": 1254400,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 8932,
+        "reasoning_output_tokens": 498
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/bg/attempts/semantic/0001/events.jsonl",
+    "sha256": "abbe587854cfa44a680aa15130a067608288e88214013bc6aad78f101a38f08f",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 564,
+      "turn.started": 1,
+      "item.started": 504,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 11804608,
+        "cached_input_tokens": 10494336,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 99921,
+        "reasoning_output_tokens": 8540
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/cs/attempts/correction/0001/events.jsonl",
+    "sha256": "9e7353a0e8da07b3dbe651482fc33a9e4f57697b5672aac4f6a5934810762ab8",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 26,
+      "turn.started": 1,
+      "item.started": 21,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 11674841,
+        "cached_input_tokens": 10417152,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 104837,
+        "reasoning_output_tokens": 12453
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/cs/attempts/independent/0001/events.jsonl",
+    "sha256": "6c25a2674e9b31cf74ca26deb25185543f6599d0215229aa92ba5c132c0a9f93",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 47,
+      "turn.started": 1,
+      "item.started": 40,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 1477781,
+        "cached_input_tokens": 1278336,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 10851,
+        "reasoning_output_tokens": 1417
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/cs/attempts/independent-delta/0001/events.jsonl",
+    "sha256": "025a64a36f269023b61f44347d97c4e55cd8a6ebb16b818d452fe681c1f9e4c1",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 23,
+      "turn.started": 1,
+      "item.started": 18,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 2207787,
+        "cached_input_tokens": 1951872,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 19069,
+        "reasoning_output_tokens": 2012
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/cs/attempts/semantic/0001/events.jsonl",
+    "sha256": "9ba3b1b77b135d6362229cf2fc51f0b144c7116e4c5db8ce068ee5ca0ee1c386",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 494,
+      "turn.started": 1,
+      "item.started": 439,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 10983886,
+        "cached_input_tokens": 9797632,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 96067,
+        "reasoning_output_tokens": 11484
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/el/attempts/correction/0001/events.jsonl",
+    "sha256": "3a76fb372011e820092de7f9440e0c8cf3a6e12dbadaa80121bc33cde3121438",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 28,
+      "turn.started": 1,
+      "item.started": 21,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 17222546,
+        "cached_input_tokens": 15492096,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 139740,
+        "reasoning_output_tokens": 14470
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/el/attempts/independent/0001/events.jsonl",
+    "sha256": "995f03e1ae57a3282d3addeb9dbbe21a9b6fa73c533be138773a40d02608467a",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 71,
+      "turn.started": 1,
+      "item.started": 60,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 2381601,
+        "cached_input_tokens": 2102912,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 13807,
+        "reasoning_output_tokens": 1546
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/el/attempts/independent-delta/0001/events.jsonl",
+    "sha256": "0157a29980412777109b8289a798809907cd6a785f909961ba827498c3e046fe",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 17,
+      "turn.started": 1,
+      "item.started": 12,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 2836279,
+        "cached_input_tokens": 2481920,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 19684,
+        "reasoning_output_tokens": 2335
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/el/attempts/semantic/0001/events.jsonl",
+    "sha256": "42d58f5e605d81b323fe08ab9fae58f87161f2d7fb7bc3d08d5b9faf2a9e3c2f",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 723,
+      "turn.started": 1,
+      "item.started": 647,
+      "error": 1,
+      "turn.failed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": []
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/el/attempts/semantic/0002/events.jsonl",
+    "sha256": "536102a349239a0b9d1e75c89236cd8e90545f20393f6fecfd6d0f8e014c7023",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 15,
+      "turn.started": 1,
+      "item.started": 11,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 16452500,
+        "cached_input_tokens": 14808832,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 130286,
+        "reasoning_output_tokens": 13285
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/es-419/attempts/correction/0001/events.jsonl",
+    "sha256": "d4007d8bf4b4d39d9debc8af44a7bbc465745ace608437b74f66d21220a45a72",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 20,
+      "turn.started": 1,
+      "item.started": 15,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 15451983,
+        "cached_input_tokens": 13959040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 123589,
+        "reasoning_output_tokens": 11181
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/es-419/attempts/independent/0001/events.jsonl",
+    "sha256": "5d672359c06d0e3596f2fd514a0feb2a9297cf6cbb080fd8d7e1b3cb36a1b63e",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 65,
+      "turn.started": 1,
+      "item.started": 56,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 1973168,
+        "cached_input_tokens": 1748608,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 12062,
+        "reasoning_output_tokens": 874
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/es-419/attempts/independent-delta/0001/events.jsonl",
+    "sha256": "a01eba945fe127f751ae301d47cc0ca79adc8330bce973a2f5d7f28098c20d54",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 27,
+      "turn.started": 1,
+      "item.started": 22,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 2686107,
+        "cached_input_tokens": 2403072,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 18458,
+        "reasoning_output_tokens": 1625
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/es-419/attempts/semantic/0001/events.jsonl",
+    "sha256": "00ead1bc515d8ced626a9c3e6eeade9f9ff178f4f4276b8337a12afdb56a7167",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 125,
+      "turn.started": 1,
+      "item.started": 113
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": []
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/es-419/attempts/semantic/0002/events.jsonl",
+    "sha256": "27649caf22ec124a1398610491e80910e3c460ad19263651ab450ab9f521e8d8",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 376,
+      "turn.started": 1,
+      "item.started": 329,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 12169467,
+        "cached_input_tokens": 10980608,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 90447,
+        "reasoning_output_tokens": 6530
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/es-419/attempts/semantic/0003/events.jsonl",
+    "sha256": "bf29a77ed9f0cecb76578e098f5442745d33b25485dc2224a622dda37d71811f",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 112,
+      "turn.started": 1,
+      "item.started": 97,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 14906402,
+        "cached_input_tokens": 13476864,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 116720,
+        "reasoning_output_tokens": 10422
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/fa/attempts/correction/0001/events.jsonl",
+    "sha256": "ee7052966c1599b2c4f01d617e5117041f23289dac85c0280e6d6ceba3ca4b74",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 25,
+      "turn.started": 1,
+      "item.started": 19,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 11180668,
+        "cached_input_tokens": 9917056,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 103680,
+        "reasoning_output_tokens": 7425
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/fa/attempts/independent/0001/events.jsonl",
+    "sha256": "44508ed243ef5c4ad9df976c423b23496993c2cbf7be4d5f8a565e145bdb996d",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 54,
+      "turn.started": 1,
+      "item.started": 47,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 1302205,
+        "cached_input_tokens": 1146880,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9672,
+        "reasoning_output_tokens": 1332
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/fa/attempts/independent-delta/0001/events.jsonl",
+    "sha256": "69310b5917d9a0e159a0c981203c20306330d6cd263c744524d732a9b289f972",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 17,
+      "turn.started": 1,
+      "item.started": 12,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 1763063,
+        "cached_input_tokens": 1561216,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 14455,
+        "reasoning_output_tokens": 1563
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/fa/attempts/semantic/0001/events.jsonl",
+    "sha256": "a680fcd297bc5de8cd0ba3862cd0e9c7f32aecd1bfb1501fae00df73af2764c2",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 458,
+      "turn.started": 1,
+      "item.started": 403,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 10344298,
+        "cached_input_tokens": 9195904,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 95191,
+        "reasoning_output_tokens": 6479
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/fil/attempts/independent/0001/events.jsonl",
+    "sha256": "8c256d7f8c12d5839b6d88cab9748f500118a34c12328ae8413d90e6840c807b",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 42,
+      "turn.started": 1,
+      "item.started": 35,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 1261004,
+        "cached_input_tokens": 1094400,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 7494,
+        "reasoning_output_tokens": 555
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/fil/attempts/semantic/0001/events.jsonl",
+    "sha256": "53ab11d112e6e76356e292ca7708b31cc01214ce2b4030e7e2bcdf2c33c63afa",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 478,
+      "turn.started": 1,
+      "item.started": 417,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 10453539,
+        "cached_input_tokens": 9315840,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 95281,
+        "reasoning_output_tokens": 8555
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/he/attempts/correction/0001/events.jsonl",
+    "sha256": "706c4e43d9e363e8d32b322e5816cc79eb1bc8668149be65deb3d0b8edf48984",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 27,
+      "turn.started": 1,
+      "item.started": 21,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 17238990,
+        "cached_input_tokens": 15885568,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 140352,
+        "reasoning_output_tokens": 19972
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/he/attempts/independent/0001/events.jsonl",
+    "sha256": "8f60cf7c06b0832be3c2febd64222b0e12c55698a31a1874feb3706f52221796",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 67,
+      "turn.started": 1,
+      "item.started": 59,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 2153670,
+        "cached_input_tokens": 1912832,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 13606,
+        "reasoning_output_tokens": 2286
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/he/attempts/independent-delta/0001/events.jsonl",
+    "sha256": "ec9b28988cd9151cde9cbc4fa5fbe786863f1b280fa18f8ed7601cab9f188297",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 17,
+      "turn.started": 1,
+      "item.started": 12,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 2756348,
+        "cached_input_tokens": 2465280,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 18863,
+        "reasoning_output_tokens": 2949
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/he/attempts/semantic/0001/events.jsonl",
+    "sha256": "fe4df79e4889435128e97006c701ea92c3c30c1bbd70c97445e24cd75ce2dda3",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 621,
+      "turn.started": 1,
+      "item.started": 553,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 16646105,
+        "cached_input_tokens": 15360256,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 131339,
+        "reasoning_output_tokens": 18777
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/hi/attempts/independent/0001/events.jsonl",
+    "sha256": "ae680c62800a2fdc3bc88bca9c50b5fb35625ce247d5342980e6da0e82153718",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 90,
+      "turn.started": 1,
+      "item.started": 78,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 2677260,
+        "cached_input_tokens": 2293248,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 17163,
+        "reasoning_output_tokens": 2057
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/hi/attempts/semantic/0001/events.jsonl",
+    "sha256": "7c81d4d4abca79cb163fbe04d4fea8dcb042701c48bcd084ef7f090195296782",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 651,
+      "turn.started": 1,
+      "item.started": 574,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 14410615,
+        "cached_input_tokens": 12934144,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 121482,
+        "reasoning_output_tokens": 14371
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/hu/attempts/correction/0001/events.jsonl",
+    "sha256": "92b333596e0d9ad623f7e475dccd14e7a2db039f4b42fd2f8507bd36594494a4",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 28,
+      "turn.started": 1,
+      "item.started": 22,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 11612596,
+        "cached_input_tokens": 10313984,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 105547,
+        "reasoning_output_tokens": 9507
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/hu/attempts/independent/0001/events.jsonl",
+    "sha256": "667dc20d664978dc0d8d41418e98fa92a3990038d9ca7d786af33c8fec410654",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 52,
+      "turn.started": 1,
+      "item.started": 42,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 1698709,
+        "cached_input_tokens": 1481344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 11432,
+        "reasoning_output_tokens": 1199
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/hu/attempts/independent-delta/0001/events.jsonl",
+    "sha256": "af34d0aac22b5308dcb5c1f799cc5b90d54ba8d9f07454cb23e18ba5dea6a62c",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 11,
+      "turn.started": 1,
+      "item.started": 7,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 2058360,
+        "cached_input_tokens": 1789440,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 15517,
+        "reasoning_output_tokens": 1471
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/hu/attempts/semantic/0001/events.jsonl",
+    "sha256": "a97841453e94f1a4d1c7b10261af3786d60f11121ad4d432898e288ce00bf75d",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 534,
+      "turn.started": 1,
+      "item.started": 478,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 10988181,
+        "cached_input_tokens": 9791488,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 97035,
+        "reasoning_output_tokens": 8619
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/id/attempts/correction/0001/events.jsonl",
+    "sha256": "d11f3ac4e39ad2df648931afa73ddb70b8673d8617175c93456249de29171f0e",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 15,
+      "turn.started": 1,
+      "item.started": 10,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 10943908,
+        "cached_input_tokens": 9885568,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 92075,
+        "reasoning_output_tokens": 6933
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/id/attempts/independent/0001/events.jsonl",
+    "sha256": "4dfa4972f4a50c7b76ff987ee561df99f622de0f022fde39d1bb319e781a083d",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 33,
+      "turn.started": 1,
+      "item.started": 26,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 991519,
+        "cached_input_tokens": 870656,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 8830,
+        "reasoning_output_tokens": 1413
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/id/attempts/independent-delta/0001/events.jsonl",
+    "sha256": "f4a41f3fb707a4b50617417e7ae184fd53a404c2b98846a18bb78151ac674ec5",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 13,
+      "turn.started": 1,
+      "item.started": 8,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 1420509,
+        "cached_input_tokens": 1253120,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 13155,
+        "reasoning_output_tokens": 1683
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/id/attempts/semantic/0001/events.jsonl",
+    "sha256": "3414aac1067fc74dfe1e306bae4e0dfa18064629f0d3f27dc0971b2bddc1f99c",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 399,
+      "turn.started": 1,
+      "item.started": 348,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 10455615,
+        "cached_input_tokens": 9434240,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 86535,
+        "reasoning_output_tokens": 6508
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/it/attempts/correction/0001/events.jsonl",
+    "sha256": "dc0ebb637228e9ed66df72adb3a4cb6f0662b3363e30008b63c7198add4a01a0",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 35,
+      "turn.started": 1,
+      "item.started": 29,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 13053303,
+        "cached_input_tokens": 11675520,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 111385,
+        "reasoning_output_tokens": 9839
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/it/attempts/independent/0001/events.jsonl",
+    "sha256": "09bdc249c076b87cf5940048725c046a7ad054965ce027a131a90d9ca3c8d0f8",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 55,
+      "turn.started": 1,
+      "item.started": 46,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 1703449,
+        "cached_input_tokens": 1511424,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 12222,
+        "reasoning_output_tokens": 1708
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/it/attempts/independent-delta/0001/events.jsonl",
+    "sha256": "592692fbd92f4ed62607aea545738d99595c8d3be34390e1777ec814871a2cf2",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 16,
+      "turn.started": 1,
+      "item.started": 11,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 2178714,
+        "cached_input_tokens": 1931904,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 18399,
+        "reasoning_output_tokens": 2618
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/it/attempts/semantic/0001/events.jsonl",
+    "sha256": "6772d851e9c06b3d28068122da285e9b87fb4ebb668cd3a37dedd4b1fe6f14d8",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 501,
+      "turn.started": 1,
+      "item.started": 444,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 12016553,
+        "cached_input_tokens": 10725120,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 100653,
+        "reasoning_output_tokens": 8475
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/ko/attempts/correction/0001/events.jsonl",
+    "sha256": "6db305b72cabf9e77d446269a355f6e1cceccd089eacf2d0c010fb305d7384d8",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 23,
+      "turn.started": 1,
+      "item.started": 16,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 13762204,
+        "cached_input_tokens": 12242304,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 107516,
+        "reasoning_output_tokens": 8729
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/ko/attempts/independent/0001/events.jsonl",
+    "sha256": "b063db9f9cf72ac74999fe6bfe40467f987c8cae025d421de1fe1d7bfaddfa3c",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 64,
+      "turn.started": 1,
+      "item.started": 56,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 1991206,
+        "cached_input_tokens": 1783040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 11523,
+        "reasoning_output_tokens": 881
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/ko/attempts/independent-delta/0001/events.jsonl",
+    "sha256": "44ca78c57431cdfbdad95fb1f893ed503d4a7a00ec76fb4f66d6b4d771057994",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 14,
+      "turn.started": 1,
+      "item.started": 9,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 2367239,
+        "cached_input_tokens": 2108672,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 15204,
+        "reasoning_output_tokens": 1062
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/ko/attempts/semantic/0001/events.jsonl",
+    "sha256": "14349bb7de801764f76091bd11034fa3480a0af81a0b3df5ef3bf44b55b7de1a",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 111,
+      "turn.started": 1,
+      "item.started": 97
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": []
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/ko/attempts/semantic/0002/events.jsonl",
+    "sha256": "f128a685a6fda0ccf383279e662bbe3c3e249f478c8a8ef2ca8c3564464e113d",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 424,
+      "turn.started": 1,
+      "item.started": 378,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 11962234,
+        "cached_input_tokens": 10602752,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 84270,
+        "reasoning_output_tokens": 6193
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/ko/attempts/semantic/0003/events.jsonl",
+    "sha256": "ab1fe3f3092f9557f3d267e5f2f991c6c95978acea47fefc4bc5b10c37de78b2",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 51,
+      "turn.started": 1,
+      "item.started": 44,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 13109603,
+        "cached_input_tokens": 11649408,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 99561,
+        "reasoning_output_tokens": 7752
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/nl/attempts/correction/0001/events.jsonl",
+    "sha256": "166b89cd9ed4657cac33b5e6e54eb13abbc27529464fa915cdc33fec489d4697",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 19,
+      "turn.started": 1,
+      "item.started": 14,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 11911505,
+        "cached_input_tokens": 10752000,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 99771,
+        "reasoning_output_tokens": 8485
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/nl/attempts/independent/0001/events.jsonl",
+    "sha256": "abfcc09c76f333705852d83f8b869167c2f50543ea9f2a0c73238f8b9e027e5a",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 54,
+      "turn.started": 1,
+      "item.started": 46,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 1581573,
+        "cached_input_tokens": 1411584,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9800,
+        "reasoning_output_tokens": 717
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/nl/attempts/independent-delta/0001/events.jsonl",
+    "sha256": "d3e3f8f2290d7d73ccf41f7198da50e9882af8debdea7c24770ac50c66b328fc",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 17,
+      "turn.started": 1,
+      "item.started": 12,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 2152509,
+        "cached_input_tokens": 1931648,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 14558,
+        "reasoning_output_tokens": 916
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/nl/attempts/semantic/0001/events.jsonl",
+    "sha256": "198d14a3c03d297b0afc3b4e66cdfa2e4463492ca2a066bdc5cb789bdc51d9c9",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 528,
+      "turn.started": 1,
+      "item.started": 477,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 11435428,
+        "cached_input_tokens": 10314880,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 94712,
+        "reasoning_output_tokens": 8079
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/pl/attempts/correction/0001/events.jsonl",
+    "sha256": "d974d8ff4808eaad10e3e1b28b7cac09b32568d76bbe1def2017aebe56047183",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 20,
+      "turn.started": 1,
+      "item.started": 16,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 16543357,
+        "cached_input_tokens": 15139840,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 122677,
+        "reasoning_output_tokens": 13756
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/pl/attempts/correction/0002/events.jsonl",
+    "sha256": "756fad5616aa74904ff0845872c8949202bfcc1783a7a73891e03db33e054c36",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 24,
+      "turn.started": 1,
+      "item.started": 19,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 17513082,
+        "cached_input_tokens": 16046720,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 131047,
+        "reasoning_output_tokens": 14958
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/pl/attempts/independent/0001/events.jsonl",
+    "sha256": "fcbc90010583b7a7624ab6d8aa9fb796fbb8cb2d6e3598320af65b671242897e",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 58,
+      "turn.started": 1,
+      "item.started": 49,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 1768907,
+        "cached_input_tokens": 1498880,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 11076,
+        "reasoning_output_tokens": 935
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/pl/attempts/independent-delta/0001/events.jsonl",
+    "sha256": "22054f35f3229862288b2653ef943f09db4bc8f84edbbca2a61e554ed09c103f",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 23,
+      "turn.started": 1,
+      "item.started": 17,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 2546595,
+        "cached_input_tokens": 2196608,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 17524,
+        "reasoning_output_tokens": 1209
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/pl/attempts/semantic/0001/events.jsonl",
+    "sha256": "320e697c4c9940cab8e259ccc0f2cc2442e121203b9e6ea415f25cdcef20972c",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 45,
+      "turn.started": 1,
+      "item.started": 40
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": []
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/pl/attempts/semantic/0002/events.jsonl",
+    "sha256": "42be7de1cd1f21e9d80f3338d5a18f7c9ec32995fbe2c7071df55bd63455898c",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 482,
+      "turn.started": 1,
+      "item.started": 430,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 13013891,
+        "cached_input_tokens": 11915136,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 90973,
+        "reasoning_output_tokens": 7850
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/pl/attempts/semantic/0003/events.jsonl",
+    "sha256": "61f9715aea2f7c62fcfb84b2fb7cd07ab7206279fe853133e8ad2a629a41ac12",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 96,
+      "turn.started": 1,
+      "item.started": 81,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 16074382,
+        "cached_input_tokens": 14726528,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 118368,
+        "reasoning_output_tokens": 13047
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/ro/attempts/correction/0001/events.jsonl",
+    "sha256": "466c9d06c4c2fc5cebc9dd333c21a6433570646d900bdb365f300457021b4c1f",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 48,
+      "turn.started": 1,
+      "item.started": 40,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 13436018,
+        "cached_input_tokens": 11940480,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 123086,
+        "reasoning_output_tokens": 13689
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/ro/attempts/independent/0001/events.jsonl",
+    "sha256": "178c6816daaf61093c6c33b0d9b528b6c605ea2f29e15d0a7cbc8f2ec295d66b",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 38,
+      "turn.started": 1,
+      "item.started": 31,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 1224653,
+        "cached_input_tokens": 1033216,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 11332,
+        "reasoning_output_tokens": 1382
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/ro/attempts/independent-delta/0001/events.jsonl",
+    "sha256": "966bbba1ea445843aec0e4179daa775fcf9bfcf751f07efcaf54b99fc8423bbe",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 29,
+      "turn.started": 1,
+      "item.started": 23,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 2171029,
+        "cached_input_tokens": 1878016,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 20302,
+        "reasoning_output_tokens": 2466
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/ro/attempts/semantic/0001/events.jsonl",
+    "sha256": "9d53f63040efcdfc4d44430517c8c88d8d2de570eb233995c16f2b7f26f02419",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 499,
+      "turn.started": 1,
+      "item.started": 439,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 12051104,
+        "cached_input_tokens": 10701696,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 106985,
+        "reasoning_output_tokens": 10826
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/sr/attempts/correction/0001/events.jsonl",
+    "sha256": "3e7e6acbd98c6184246f45227a1b18bfd882b6528f5c660aaf849f8ef7b7d16d",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 41,
+      "turn.started": 1,
+      "item.started": 33,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 14369562,
+        "cached_input_tokens": 12922752,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 119110,
+        "reasoning_output_tokens": 14731
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/sr/attempts/correction/0002/events.jsonl",
+    "sha256": "bc5e41bd32934e55d0c9da696fe807d8f43c512b78fb0288a5ac6316f4a39142",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 28,
+      "turn.started": 1,
+      "item.started": 23,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 15080130,
+        "cached_input_tokens": 13568128,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 127764,
+        "reasoning_output_tokens": 16036
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/sr/attempts/independent/0001/events.jsonl",
+    "sha256": "efc154a531c64f7f3a5a6d115b1125c94c9f675930ae050b7937bb370241925a",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 60,
+      "turn.started": 1,
+      "item.started": 50,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 2063703,
+        "cached_input_tokens": 1805696,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 15461,
+        "reasoning_output_tokens": 2880
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/sr/attempts/independent-delta/0001/events.jsonl",
+    "sha256": "3c4f91329d212d31c07e006cdbca66bfbe034f82fd145eb6b11ee0b8ba00ce59",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 21,
+      "turn.started": 1,
+      "item.started": 15,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 2846389,
+        "cached_input_tokens": 2478080,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 23853,
+        "reasoning_output_tokens": 3539
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/sr/attempts/independent-delta/0002/events.jsonl",
+    "sha256": "7ce811820a1685cc0e43fa1ca6f3c488dda9aaef1d52aa83247bbc7cc7685db2",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 21,
+      "turn.started": 1,
+      "item.started": 16,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 3479342,
+        "cached_input_tokens": 3008000,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 31196,
+        "reasoning_output_tokens": 4096
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/sr/attempts/semantic/0001/events.jsonl",
+    "sha256": "d0c95e63cfee60e60936f3f78b2a8c9cc354942defe4c44ae53818680c23e8f4",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 589,
+      "turn.started": 1,
+      "item.started": 528,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 13161347,
+        "cached_input_tokens": 11856256,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 107214,
+        "reasoning_output_tokens": 13759
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/sw/attempts/correction/0001/events.jsonl",
+    "sha256": "1491ae41758ea6ec94704169d76b10b0bab9c4e4116dd083d699bfa3ddafe64f",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 30,
+      "turn.started": 1,
+      "item.started": 24,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 14425196,
+        "cached_input_tokens": 13091840,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 128292,
+        "reasoning_output_tokens": 14898
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/sw/attempts/independent/0001/events.jsonl",
+    "sha256": "049c26c7a771c24ef5e27853cbcb13f372e5b10969c6cf722f948a0e55de16c9",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 65,
+      "turn.started": 1,
+      "item.started": 54,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 2179359,
+        "cached_input_tokens": 1958272,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 13146,
+        "reasoning_output_tokens": 994
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/sw/attempts/independent-delta/0001/events.jsonl",
+    "sha256": "a2b968e022e109ebe81b188f98a866bdb224b53260e119a5fbbb371d88ab4d21",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 17,
+      "turn.started": 1,
+      "item.started": 12,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 2724851,
+        "cached_input_tokens": 2444800,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 19043,
+        "reasoning_output_tokens": 1361
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/sw/attempts/semantic/0001/events.jsonl",
+    "sha256": "a185e4043ca040bdfc40b621e6f25211797df1cf98e3d97bc16c4862fe047c92",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 145,
+      "turn.started": 1,
+      "item.started": 130,
+      "error": 1,
+      "turn.failed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": []
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/sw/attempts/semantic/0002/events.jsonl",
+    "sha256": "d525c538c29d01bf41c066c8fa818bbb41bcb3f1532ea54f313947235741e8ee",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 410,
+      "turn.started": 1,
+      "item.started": 359,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 13577572,
+        "cached_input_tokens": 12311808,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 119100,
+        "reasoning_output_tokens": 13906
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/th/attempts/correction/0001/events.jsonl",
+    "sha256": "325792a3ed5d3e9b76d42255bb8470854af2edd63bbc974fe6f3c15db7ffd20d",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 30,
+      "turn.started": 1,
+      "item.started": 25,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 10270007,
+        "cached_input_tokens": 9179136,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 93880,
+        "reasoning_output_tokens": 7024
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/th/attempts/independent/0001/events.jsonl",
+    "sha256": "54f4caaee5c1643218f26f25fdca1be49373293806f8f7df23ad5853d6d08c75",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 52,
+      "turn.started": 1,
+      "item.started": 44,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 1513380,
+        "cached_input_tokens": 1353856,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 11481,
+        "reasoning_output_tokens": 1850
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/th/attempts/independent-delta/0001/events.jsonl",
+    "sha256": "3b98b563a67bd7de377075609d8531115773589d9caf941206de2e22aad21a1d",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 29,
+      "turn.started": 1,
+      "item.started": 23,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 2615009,
+        "cached_input_tokens": 2340608,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 19710,
+        "reasoning_output_tokens": 2500
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/th/attempts/semantic/0001/events.jsonl",
+    "sha256": "da122fa4db291cdff60817e92e118f3f6b221ae90724af34d81b7fcabbe985a4",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 523,
+      "turn.started": 1,
+      "item.started": 469,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 9228390,
+        "cached_input_tokens": 8224128,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 83700,
+        "reasoning_output_tokens": 5746
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/tr/attempts/correction/0001/events.jsonl",
+    "sha256": "8a975848b8550678e8de091dbf91e847cb0b7589a3e552ff542935d02404d147",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 26,
+      "turn.started": 1,
+      "item.started": 20,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 13782809,
+        "cached_input_tokens": 12372608,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 117761,
+        "reasoning_output_tokens": 10338
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/tr/attempts/independent/0001/events.jsonl",
+    "sha256": "23a120768e9440d6824e61c438491cd4acaf1728c35d06a42fe0faf288cdcc60",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 63,
+      "turn.started": 1,
+      "item.started": 51,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 2087302,
+        "cached_input_tokens": 1810944,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 14414,
+        "reasoning_output_tokens": 1271
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/tr/attempts/independent-delta/0001/events.jsonl",
+    "sha256": "b2ef0db39cb66761bef055e14f5df1804d26f54b7f62a508971e67585b4f7c35",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 11,
+      "turn.started": 1,
+      "item.started": 6,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 2364586,
+        "cached_input_tokens": 2063360,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 17976,
+        "reasoning_output_tokens": 1435
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/tr/attempts/semantic/0001/events.jsonl",
+    "sha256": "19b9adbfcfd31a3e41da8eb65945b915967a8b65009b1cdcda0a56f576878dc8",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 191,
+      "turn.started": 1,
+      "item.started": 173
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": []
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/tr/attempts/semantic/0002/events.jsonl",
+    "sha256": "43b01eb54c9ce4c9954bfcaeabc31dc344214e7ae4b278bb4766f40ae4de3adc",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 451,
+      "turn.started": 1,
+      "item.started": 406,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 13118416,
+        "cached_input_tokens": 11793920,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 108476,
+        "reasoning_output_tokens": 8941
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/uk/attempts/correction/0001/events.jsonl",
+    "sha256": "73a9dc9a73bd7e1dee3b86bb505aaa9faccf1d3c8ed4131d987d1dd80d1da825",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 26,
+      "turn.started": 1,
+      "item.started": 21,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 14435514,
+        "cached_input_tokens": 13247616,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 116407,
+        "reasoning_output_tokens": 15110
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/uk/attempts/correction/0002/events.jsonl",
+    "sha256": "e43bd7e3f4552a1d8ad0ad06c4d1afe2d4889de9e997a0a423c63f2f1a5e61e8",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 26,
+      "turn.started": 1,
+      "item.started": 20,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 15033000,
+        "cached_input_tokens": 13786112,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 125702,
+        "reasoning_output_tokens": 16639
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/uk/attempts/independent/0001/events.jsonl",
+    "sha256": "416e27ad2b0db58e43fc8f64254296d70f84f8fae45f6f7c51bd0f009c734aba",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 58,
+      "turn.started": 1,
+      "item.started": 49,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 2085390,
+        "cached_input_tokens": 1852160,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 13191,
+        "reasoning_output_tokens": 1729
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/uk/attempts/independent-delta/0001/events.jsonl",
+    "sha256": "3877f25ebdc4d7c782933a406f5a69026bc5c48104f0856873769f82accd1f11",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 25,
+      "turn.started": 1,
+      "item.started": 19,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 3259764,
+        "cached_input_tokens": 2876416,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 22806,
+        "reasoning_output_tokens": 2205
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/uk/attempts/semantic/0001/events.jsonl",
+    "sha256": "6f41fdef9b82ce7b817284f9853926fe1b712db28996902b7b70dfafab9d43eb",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 641,
+      "turn.started": 1,
+      "item.started": 577,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 13874213,
+        "cached_input_tokens": 12747520,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 110907,
+        "reasoning_output_tokens": 14546
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/uk/reconciliations/0001/events.jsonl",
+    "sha256": "820423f2c015470f3c63a5fb3cb7c81a5d5ca03e8cddaf3fc78b9078a02c3d0e",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 12,
+      "turn.started": 1,
+      "item.started": 8,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 2487213,
+        "cached_input_tokens": 2215808,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 15491,
+        "reasoning_output_tokens": 1981
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/vi/attempts/correction/0001/events.jsonl",
+    "sha256": "f57d6e283af751897bf37acfbd35db2b5727a735af262800054bcd2c2aad8e8f",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 19,
+      "turn.started": 1,
+      "item.started": 14,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 12851696,
+        "cached_input_tokens": 11578624,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 109771,
+        "reasoning_output_tokens": 10143
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/vi/attempts/independent/0001/events.jsonl",
+    "sha256": "c0c88579ab536f8e1fabdc142b6ea0c132e85fdab34a9883c0ee7ab205369efe",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 43,
+      "turn.started": 1,
+      "item.started": 35,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 1578030,
+        "cached_input_tokens": 1416192,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 12925,
+        "reasoning_output_tokens": 1256
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/vi/attempts/independent-delta/0001/events.jsonl",
+    "sha256": "331bf72a4058ef42fa2a4e1d8bdd4ae5cde20ab567b30152bf07ec8791b19b06",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 14,
+      "turn.started": 1,
+      "item.started": 9,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 1948318,
+        "cached_input_tokens": 1723648,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 18292,
+        "reasoning_output_tokens": 1632
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/vi/attempts/semantic/0001/events.jsonl",
+    "sha256": "0ce4457bf369b38f8b2d0bd65045dbd5c3e2f554c0feb1389f14fe6849d60375",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 557,
+      "turn.started": 1,
+      "item.started": 498,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 12326907,
+        "cached_input_tokens": 11107584,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 100375,
+        "reasoning_output_tokens": 8929
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/zh-TW/attempts/correction/0001/events.jsonl",
+    "sha256": "32bc53ddaa66581727f435975c738fc397e2c157b4f2785dedf7d251095684c7",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 38,
+      "turn.started": 1,
+      "item.started": 31,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 11600800,
+        "cached_input_tokens": 10390400,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 102831,
+        "reasoning_output_tokens": 8843
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/zh-TW/attempts/independent/0001/events.jsonl",
+    "sha256": "bdb9bdfe33cc7645f1b5de29668178b46dd13fb96740e6f79383e65d59433c3f",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 45,
+      "turn.started": 1,
+      "item.started": 37,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 1348791,
+        "cached_input_tokens": 1154944,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 10050,
+        "reasoning_output_tokens": 1036
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/zh-TW/attempts/independent-delta/0001/events.jsonl",
+    "sha256": "56f9d23048326b4bdae2ee8c6012caf8c111ebdbf4c4cacb456307969d3515c7",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 25,
+      "turn.started": 1,
+      "item.started": 19,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 2134875,
+        "cached_input_tokens": 1820416,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 16154,
+        "reasoning_output_tokens": 1456
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/zh-TW/attempts/semantic/0001/events.jsonl",
+    "sha256": "02a30ed501df10b75c3423cbe614f84787c89b6ab778903df562934e388defe7",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 387,
+      "turn.started": 1,
+      "item.started": 340,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 8158181,
+        "cached_input_tokens": 7277056,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 68529,
+        "reasoning_output_tokens": 5059
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/finalization/locales/zh-TW/attempts/semantic/0002/events.jsonl",
+    "sha256": "3dff74f80def9b998357e4a70d86cbc6e95db8a230f544c195a3806f84e0c70f",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 92,
+      "turn.started": 1,
+      "item.started": 78,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 10546034,
+        "cached_input_tokens": 9434368,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 90759,
+        "reasoning_output_tokens": 7583
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/ar/attempts/0001/events.jsonl",
+    "sha256": "c483e1214317764f7bd56c7ae298d3e7952374a4497a08d87c0b03ee276f6256",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 56,
+      "turn.started": 1,
+      "item.started": 44,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 1726710,
+        "cached_input_tokens": 1533952,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 29084,
+        "reasoning_output_tokens": 2295
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/ar/attempts/0002/events.jsonl",
+    "sha256": "5915107c7a9fa8b1c2a5a3cf9bc4dd8066e67b4284d643b7409276e15e9d1356",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 58,
+      "turn.started": 1,
+      "item.started": 42
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": []
+  },
+  {
+    "path": "localization/multilingual/locales/ar/attempts/0003/events.jsonl",
+    "sha256": "d282634b010a039ceb5a29e7217e6368f03201243e244e389a3eb2dee8ad7e68",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 4,
+      "turn.started": 1,
+      "item.started": 3,
+      "error": 1,
+      "turn.failed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": []
+  },
+  {
+    "path": "localization/multilingual/locales/ar/attempts/0004/events.jsonl",
+    "sha256": "6996086609992a42cc047dd2ca15a47e8a5447f4581737bd1f3a32fe462501a0",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 484,
+      "turn.started": 1,
+      "item.started": 396,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 17298782,
+        "cached_input_tokens": 15707648,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 362886,
+        "reasoning_output_tokens": 27047
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/bg/attempts/0001/events.jsonl",
+    "sha256": "14397f470904b21f22d02ca01afac8b18a7c3167e52a7bfbd2f58a97bdb4449a",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 76,
+      "turn.started": 1,
+      "item.started": 63,
+      "error": 1,
+      "turn.failed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": []
+  },
+  {
+    "path": "localization/multilingual/locales/bg/attempts/0002/events.jsonl",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "eventTypes": {},
+    "malformedLines": 0,
+    "completedTurnUsage": []
+  },
+  {
+    "path": "localization/multilingual/locales/bg/attempts/0003/events.jsonl",
+    "sha256": "628e2764029f8f7a15d0995cd09050c3cdaeeee12b6903523397f7fda31c78fc",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 136,
+      "turn.started": 1,
+      "item.started": 110,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 5866045,
+        "cached_input_tokens": 5285760,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 95682,
+        "reasoning_output_tokens": 5977
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/bg/attempts/0004/events.jsonl",
+    "sha256": "d56049467c187e6dde6779fc35f066ffbf59d86d3a1f8273859959d31383cd68",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 259,
+      "turn.started": 1,
+      "item.started": 222,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 11938019,
+        "cached_input_tokens": 10824192,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 164942,
+        "reasoning_output_tokens": 11157
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/bg/attempts/0005/events.jsonl",
+    "sha256": "3ecf00e07d06050a02c9c1e9d4288729108bdc94f5388d4e3c8707abda868f90",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 390,
+      "turn.started": 1,
+      "item.started": 310,
+      "error": 2,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 24689807,
+        "cached_input_tokens": 22233856,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 468964,
+        "reasoning_output_tokens": 27392
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/cs/attempts/0001/events.jsonl",
+    "sha256": "942ccc8fb25cc4c9c85831fc56a78bf4012899d62dc86b5fb17edb1e560f4be6",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 85,
+      "turn.started": 1,
+      "item.started": 67,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 2635665,
+        "cached_input_tokens": 2461568,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 57148,
+        "reasoning_output_tokens": 5393
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/cs/attempts/0002/events.jsonl",
+    "sha256": "07ae1a39f3635d012144b4ebc8e9770f68de683e0f272850d0b02d8aac4d40b6",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 24,
+      "turn.started": 1,
+      "item.started": 18
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": []
+  },
+  {
+    "path": "localization/multilingual/locales/cs/attempts/0003/events.jsonl",
+    "sha256": "f8544e88ff24b562cb34290afee7d8a171d5cad1e4a6f4312433e8aeb04fa01a",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 18,
+      "turn.started": 1,
+      "item.started": 12,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 3793236,
+        "cached_input_tokens": 3544320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 82018,
+        "reasoning_output_tokens": 7132
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/cs/attempts/0004/events.jsonl",
+    "sha256": "d5a7ea26b2673b6eb20e02381ef803e8f8133707e665ffaf7fd857f6f4f045a0",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 407,
+      "turn.started": 1,
+      "item.started": 319,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 17525880,
+        "cached_input_tokens": 16063616,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 432560,
+        "reasoning_output_tokens": 35185
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/el/attempts/0001/events.jsonl",
+    "sha256": "a4067b897b42bbdf8af658a0f0628026fedbe0285b751153eb886dd3db24c682",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 562,
+      "turn.started": 1,
+      "item.started": 479
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": []
+  },
+  {
+    "path": "localization/multilingual/locales/el/attempts/0002/events.jsonl",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "eventTypes": {},
+    "malformedLines": 0,
+    "completedTurnUsage": []
+  },
+  {
+    "path": "localization/multilingual/locales/el/attempts/0003/events.jsonl",
+    "sha256": "b6af8b42ded2d7501574af275ee1906668729d2a688954a8fc49799d49293639",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 81,
+      "turn.started": 1,
+      "item.started": 68,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 19762655,
+        "cached_input_tokens": 18351616,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 277344,
+        "reasoning_output_tokens": 16661
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/el/attempts/0004/events.jsonl",
+    "sha256": "f97698b6eae8c55ddca5afdf055d356ee0603f4a7c16bff9ced48c4ca2dfc09e",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 29,
+      "turn.started": 1,
+      "item.started": 20,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 20708271,
+        "cached_input_tokens": 19207808,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 307618,
+        "reasoning_output_tokens": 17471
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/el/attempts/0005/events.jsonl",
+    "sha256": "48313104dee4ea344a53be462dcfbfbed49dc074dc96e7c5af20f3b6a34baa08",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 47,
+      "turn.started": 1,
+      "item.started": 34,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 22261096,
+        "cached_input_tokens": 20637696,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 349844,
+        "reasoning_output_tokens": 20767
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/el/attempts/0006/events.jsonl",
+    "sha256": "743fd3190bfd87a1077fbb452b32e7e3107b14fac602a1849830b19932202eb1",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 256,
+      "turn.started": 1,
+      "item.started": 201,
+      "error": 1,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 32201754,
+        "cached_input_tokens": 29881600,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 608291,
+        "reasoning_output_tokens": 30667
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/es-419/attempts/0001/events.jsonl",
+    "sha256": "9b7507708811efd44e132deceb3e0b35b54b1985b04ca0b5a23def1496270a2c",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 31,
+      "turn.started": 1,
+      "item.started": 24,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 668823,
+        "cached_input_tokens": 573696,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9161,
+        "reasoning_output_tokens": 506
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/es-419/attempts/0002/events.jsonl",
+    "sha256": "8d8af0cf41961e74a6123e1f4c22084309acb0d563b3e108cb717e2e54bb7910",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 26,
+      "turn.started": 1,
+      "item.started": 20,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 580546,
+        "cached_input_tokens": 476800,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 7338,
+        "reasoning_output_tokens": 502
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/es-419/attempts/0003/events.jsonl",
+    "sha256": "258c5bc66838080776f7443657ee2f14694fd58f658bcf531997d6f6d86681b6",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 43,
+      "turn.started": 1,
+      "item.started": 36,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 982371,
+        "cached_input_tokens": 861696,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 12857,
+        "reasoning_output_tokens": 622
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/es-419/attempts/0004/events.jsonl",
+    "sha256": "7fb1698f0bcf4140101441bf0c107fc347c37960b2cdba1eb4c8ee385c70c4cc",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 40,
+      "turn.started": 1,
+      "item.started": 34,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 810498,
+        "cached_input_tokens": 721152,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 8941,
+        "reasoning_output_tokens": 623
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/es-419/attempts/0005/events.jsonl",
+    "sha256": "6292974b75e34bf737eedb05f5fda62e61e5178e6426615d45cf838ed0816d94",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 36,
+      "turn.started": 1,
+      "item.started": 29,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 747410,
+        "cached_input_tokens": 626688,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 8649,
+        "reasoning_output_tokens": 698
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/es-419/attempts/0006/events.jsonl",
+    "sha256": "0971cc2346f8de0e340f1407a7e5944b924e5ac7d9f886e27a73e5dc5b6e3924",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 20,
+      "turn.started": 1,
+      "item.started": 17
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": []
+  },
+  {
+    "path": "localization/multilingual/locales/es-419/attempts/0007/events.jsonl",
+    "sha256": "bffb8a367e825f98510f3ab0725dfefc27e15174cf32afe2130f53106211cdf6",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 64,
+      "turn.started": 1,
+      "item.started": 53,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 3723676,
+        "cached_input_tokens": 3551872,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 41641,
+        "reasoning_output_tokens": 5734
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/es-419/attempts/0008/events.jsonl",
+    "sha256": "3893384d0d6b88c14ff91636214892e0a91826daabe53a1144c0e8179d969c9b",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 54,
+      "turn.started": 1,
+      "item.started": 44,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 8983653,
+        "cached_input_tokens": 8723072,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 83515,
+        "reasoning_output_tokens": 14820
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/es-419/attempts/0009/events.jsonl",
+    "sha256": "6becfee5501d555355e12b2620df3d83826fb05d6b492c24beed659af29f1061",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 234,
+      "turn.started": 1,
+      "item.started": 209,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 16060152,
+        "cached_input_tokens": 15440640,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 190406,
+        "reasoning_output_tokens": 23682
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/es-419/attempts/0010/events.jsonl",
+    "sha256": "3674195a081492d91414779922bde0edeacba4bce80dfd9a4c39e50a7d7a9757",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 126,
+      "turn.started": 1,
+      "item.started": 107
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": []
+  },
+  {
+    "path": "localization/multilingual/locales/es-419/attempts/0011/events.jsonl",
+    "sha256": "54107f8fa5c576bba6bbeda9467d3b65c7b31f149aeea1294610efdb7ad3da72",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 14,
+      "turn.started": 1,
+      "item.started": 9,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 18990038,
+        "cached_input_tokens": 18084480,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 280664,
+        "reasoning_output_tokens": 26380
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/es-419/attempts/0012/events.jsonl",
+    "sha256": "f0437e6f256f5944efc0b5a1d03aec6e9f6d7c79c9bd1f8c6d20211aae771403",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 254,
+      "turn.started": 1,
+      "item.started": 216,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 23727785,
+        "cached_input_tokens": 22228608,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 467994,
+        "reasoning_output_tokens": 30393
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/fa/attempts/0001/events.jsonl",
+    "sha256": "92cc0c8a2eb1f96e39c769cd2d7e00f3e4651006f426982747700de1f978a47c",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 153,
+      "turn.started": 1,
+      "item.started": 121,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 4666467,
+        "cached_input_tokens": 4262016,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 112577,
+        "reasoning_output_tokens": 8827
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/fa/attempts/0002/events.jsonl",
+    "sha256": "d29a3deea52070f66b1bd381ed2e6865b193d0b97802e6c23c6b633fc92d1ee5",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 99,
+      "turn.started": 1,
+      "item.started": 81,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 7622557,
+        "cached_input_tokens": 7011712,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 150222,
+        "reasoning_output_tokens": 12034
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/fa/attempts/0003/events.jsonl",
+    "sha256": "55d7f141bc1ac0c054443cd320a74845a61b0c4808cfdc828d959fb3219c9840",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 657,
+      "turn.started": 1,
+      "item.started": 548
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": []
+  },
+  {
+    "path": "localization/multilingual/locales/fa/attempts/0004/events.jsonl",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "eventTypes": {},
+    "malformedLines": 0,
+    "completedTurnUsage": []
+  },
+  {
+    "path": "localization/multilingual/locales/fa/attempts/0005/events.jsonl",
+    "sha256": "f43883689d2073c9276f591817e305233d8b91785cdb8f31e88536cab38d840e",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 36,
+      "turn.started": 1,
+      "item.started": 27,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 30921928,
+        "cached_input_tokens": 28068352,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 539731,
+        "reasoning_output_tokens": 33341
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/fil/attempts/0001/events.jsonl",
+    "sha256": "c4831ed59f688f4457255089dea02385be4080e88f20dea38703bc46af9bd267",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 585,
+      "turn.started": 1,
+      "item.started": 502,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 15476854,
+        "cached_input_tokens": 14132608,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 233243,
+        "reasoning_output_tokens": 17757
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/fil/attempts/0073/events.jsonl",
+    "sha256": "e711b65497f9b9ec18e6367a2bb84565851d3897e22dc81beddb26736b220891",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 92,
+      "turn.started": 1,
+      "item.started": 76
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": []
+  },
+  {
+    "path": "localization/multilingual/locales/fil/attempts/0087/events.jsonl",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "eventTypes": {},
+    "malformedLines": 0,
+    "completedTurnUsage": []
+  },
+  {
+    "path": "localization/multilingual/locales/fil/attempts/0088/events.jsonl",
+    "sha256": "94d45bf295ea65c5169477d674feb3a8ba94483575cad4a4d39fd66faabbfb73",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 42,
+      "turn.started": 1,
+      "item.started": 32,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 19440073,
+        "cached_input_tokens": 17668480,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 332247,
+        "reasoning_output_tokens": 22061
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/fil/attempts/0089/events.jsonl",
+    "sha256": "eae2d24bde119b001cda2a479fa7bf1021a851dfa04b24217e5e4e7c65c63f00",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 186,
+      "turn.started": 1,
+      "item.started": 144,
+      "error": 1,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 25185276,
+        "cached_input_tokens": 22747520,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 502311,
+        "reasoning_output_tokens": 30645
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/he/attempts/0001/events.jsonl",
+    "sha256": "817d1483370c0e43707bbb16afa11e3f2f46cef96cc6efb8326892b7898d8a16",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 102,
+      "turn.started": 1,
+      "item.started": 81,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 3277396,
+        "cached_input_tokens": 3047680,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 62537,
+        "reasoning_output_tokens": 6505
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/he/attempts/0002/events.jsonl",
+    "sha256": "1534e7fe80bd314eb051e0b6eec5fbf7f9e5c56faad6af66f37549fc9dfaba34",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 291,
+      "turn.started": 1,
+      "item.started": 242,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 12096434,
+        "cached_input_tokens": 11193600,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 172490,
+        "reasoning_output_tokens": 13705
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/he/attempts/0003/events.jsonl",
+    "sha256": "f55e9c73e39add2e382f4a19a998ae8b435c0b2dd03da656eedc768915002001",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 304,
+      "turn.started": 1,
+      "item.started": 253
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": []
+  },
+  {
+    "path": "localization/multilingual/locales/he/attempts/0004/events.jsonl",
+    "sha256": "e97ce2e1cf70205ea43ce4eb0b5ecad5516fea8029a588126db45b210a499ea3",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 160,
+      "turn.started": 1,
+      "item.started": 121,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 26356393,
+        "cached_input_tokens": 24312704,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 455292,
+        "reasoning_output_tokens": 33449
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/hi/attempts/0001/events.jsonl",
+    "sha256": "dba1d0ad2b12f734e9cb28e42e2062e4ead3723d7b542a468b3ed463b0b6492c",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 117,
+      "turn.started": 1,
+      "item.started": 93,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 3741280,
+        "cached_input_tokens": 3465472,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 94195,
+        "reasoning_output_tokens": 5512
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/hi/attempts/0002/events.jsonl",
+    "sha256": "b2b7792b8c578658167c67d63a44a0ce4177279a5d76f01eba11b97cf5ff6594",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 775,
+      "turn.started": 1,
+      "item.started": 649,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 27702361,
+        "cached_input_tokens": 25265152,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 513393,
+        "reasoning_output_tokens": 35935
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/hu/attempts/0001/events.jsonl",
+    "sha256": "2c18682ec55339ff5a2e1532b0f56e7f67b0b44ca42d1f96c3958ecb4e33de64",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 179,
+      "turn.started": 1,
+      "item.started": 153,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 3610320,
+        "cached_input_tokens": 3299328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 109328,
+        "reasoning_output_tokens": 7759
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/hu/attempts/0002/events.jsonl",
+    "sha256": "f529f203600791eb5155a4a540826e443547d240b28328fd5f25769c1eedd177",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 485,
+      "turn.started": 1,
+      "item.started": 415,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 13936178,
+        "cached_input_tokens": 12515584,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 290462,
+        "reasoning_output_tokens": 17771
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/hu/attempts/0003/events.jsonl",
+    "sha256": "2c8fef6d6a1372df2e9609cb2db69153e0f44300f8993cc61c6394942ac5af5b",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 257,
+      "turn.started": 1,
+      "item.started": 201,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 22163768,
+        "cached_input_tokens": 19978624,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 515400,
+        "reasoning_output_tokens": 28867
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/id/attempts/0001/events.jsonl",
+    "sha256": "4840ae8cda88594c7b0b9a7c26c0799efdb2ce82a1462b1bcaf0f3950631ef7e",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 177,
+      "turn.started": 1,
+      "item.started": 154,
+      "error": 1,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 5371294,
+        "cached_input_tokens": 4906752,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 94824,
+        "reasoning_output_tokens": 5837
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/id/attempts/0002/events.jsonl",
+    "sha256": "a3a01f4c5cd5dc483c26f2dde8aa3107a70a363c54bbc2077c1ad3960914daa6",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 19,
+      "turn.started": 1,
+      "item.started": 14
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": []
+  },
+  {
+    "path": "localization/multilingual/locales/id/attempts/0004/events.jsonl",
+    "sha256": "be701590749d8d84618c5c61955e332be502c22de2ed5fc1108badf3c27bcbdb",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 11,
+      "turn.started": 1,
+      "item.started": 7,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 6239639,
+        "cached_input_tokens": 5640832,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 106091,
+        "reasoning_output_tokens": 6918
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/id/attempts/0005/events.jsonl",
+    "sha256": "9a308057e8f3b180fd2ce51c735f98eed32c00de751b50022c9a4dfe44b53737",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 80,
+      "turn.started": 1,
+      "item.started": 61,
+      "error": 1,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 8681201,
+        "cached_input_tokens": 7825152,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 142933,
+        "reasoning_output_tokens": 9291
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/id/attempts/0006/events.jsonl",
+    "sha256": "74f420fceee85f3c8d1f3e932f2fd9cfcc5759d899595b066d58f3888e3e3313",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 42,
+      "turn.started": 1,
+      "item.started": 31,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 10200212,
+        "cached_input_tokens": 9222784,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 160671,
+        "reasoning_output_tokens": 10729
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/id/attempts/0007/events.jsonl",
+    "sha256": "9a025c8852b90311bfe5333b568955fc88be2dd33b84746273518dbeb377ee71",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 256,
+      "turn.started": 1,
+      "item.started": 201,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 18109579,
+        "cached_input_tokens": 16401024,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 381005,
+        "reasoning_output_tokens": 22948
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/it/attempts/0001/events.jsonl",
+    "sha256": "b77b5bf110528e2f459a5830560f2faa27e4d46a5156a27ff6c97b02898a4de9",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 34,
+      "turn.started": 1,
+      "item.started": 28,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 513083,
+        "cached_input_tokens": 401408,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 6982,
+        "reasoning_output_tokens": 312
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/it/attempts/0002/events.jsonl",
+    "sha256": "5c48114c89cd4804f726f1b1d7be92723119b0d09690a4367c566681599e19c5",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 27,
+      "turn.started": 1,
+      "item.started": 21,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 778901,
+        "cached_input_tokens": 679040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 8144,
+        "reasoning_output_tokens": 447
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/it/attempts/0003/events.jsonl",
+    "sha256": "1ac464f7928c6f4f2ab0f60f2f498b540c91a925bb0044d4274aca44721618e5",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 42,
+      "turn.started": 1,
+      "item.started": 35,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 846546,
+        "cached_input_tokens": 754816,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 18251,
+        "reasoning_output_tokens": 1858
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/it/attempts/0004/events.jsonl",
+    "sha256": "d7f97f346c41739203eaa2ca400dfe613c99be44ddbef98fec4272675c43d0f9",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 44,
+      "turn.started": 1,
+      "item.started": 36,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 1225762,
+        "cached_input_tokens": 1058688,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 19867,
+        "reasoning_output_tokens": 993
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/it/attempts/0005/events.jsonl",
+    "sha256": "2d4f5e98395bd12dc3fc42f00749f0c9e938450877ffc636e660e18b140a53d8",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 24,
+      "turn.started": 1,
+      "item.started": 19
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": []
+  },
+  {
+    "path": "localization/multilingual/locales/it/attempts/0006/events.jsonl",
+    "sha256": "ff6475a4e0ac33d3a3d8d1ab09d0d7373d1b630543ec00512cadf21555d9a5ac",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 44,
+      "turn.started": 1,
+      "item.started": 38,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 1643896,
+        "cached_input_tokens": 1499776,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 32698,
+        "reasoning_output_tokens": 2002
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/it/attempts/0007/events.jsonl",
+    "sha256": "a9aa5840685be5156dfe58273dbd009a141e4ea7dd2572a02090b9c2cf57d815",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 60,
+      "turn.started": 1,
+      "item.started": 52,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 4088961,
+        "cached_input_tokens": 3870720,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 66292,
+        "reasoning_output_tokens": 3816
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/it/attempts/0008/events.jsonl",
+    "sha256": "f823516082321239cc5c3574139de6bf5b98d82934b949e36bc6e496071fd653",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 36,
+      "turn.started": 1,
+      "item.started": 30,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 6382630,
+        "cached_input_tokens": 6101632,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 94053,
+        "reasoning_output_tokens": 6518
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/it/attempts/0009/events.jsonl",
+    "sha256": "61738b64090e5548d40ca9e0dd8b3be9d83356ebf4b17c1f27c445b693184235",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 34,
+      "turn.started": 1,
+      "item.started": 28,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 9748258,
+        "cached_input_tokens": 9392256,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 128847,
+        "reasoning_output_tokens": 9508
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/it/attempts/0010/events.jsonl",
+    "sha256": "e16a196181a88fc69fe9b9ef90179915b287b0951daed210461230a5d1aeab43",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 1144,
+      "turn.started": 1,
+      "item.started": 1088,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 33904912,
+        "cached_input_tokens": 33002240,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 262136,
+        "reasoning_output_tokens": 21860
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/it/attempts/0011/events.jsonl",
+    "sha256": "d554bdc06dcedbea8a7c6aa21da363b3580fbf3f00113813ade45ae32e554c3d",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 85,
+      "turn.started": 1,
+      "item.started": 69,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 35384588,
+        "cached_input_tokens": 34262400,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 325339,
+        "reasoning_output_tokens": 24223
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/it/attempts/0012/events.jsonl",
+    "sha256": "6948d67d266c860dc18951e0188b26a63e9c877b05742ac3e316d5d6eb7db39e",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 345,
+      "turn.started": 1,
+      "item.started": 295,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 41744339,
+        "cached_input_tokens": 39829888,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 542466,
+        "reasoning_output_tokens": 29629
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/ko/attempts/0001/events.jsonl",
+    "sha256": "7e2991f6e9450011790f75477f7aea26b28d6ff86fde7ea40484df89a05798a3",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 34,
+      "turn.started": 1,
+      "item.started": 28,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 570564,
+        "cached_input_tokens": 490240,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9716,
+        "reasoning_output_tokens": 354
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/ko/attempts/0002/events.jsonl",
+    "sha256": "0540a994313a68a4c4583b97119ae240cb7f52167e51cff878991868d92a7572",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 37,
+      "turn.started": 1,
+      "item.started": 30,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 793895,
+        "cached_input_tokens": 722432,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 10440,
+        "reasoning_output_tokens": 863
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/ko/attempts/0003/events.jsonl",
+    "sha256": "4af672847ead56c2f17628f37a1020472fe4e1874008abdb023e50dd19cde498",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 34,
+      "turn.started": 1,
+      "item.started": 28,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 746997,
+        "cached_input_tokens": 653440,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9660,
+        "reasoning_output_tokens": 491
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/ko/attempts/0004/events.jsonl",
+    "sha256": "cfd52b03023cce26d2e32b8cb07fd256e8ed6f87114356b58619cff655cb6fdb",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 37,
+      "turn.started": 1,
+      "item.started": 30,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 893342,
+        "cached_input_tokens": 808704,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 10304,
+        "reasoning_output_tokens": 301
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/ko/attempts/0005/events.jsonl",
+    "sha256": "77a4ca9ef585ad0e332e9405008deccbb56ab80eb6db6abe57765badd082bd1a",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 33,
+      "turn.started": 1,
+      "item.started": 27,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 767507,
+        "cached_input_tokens": 675200,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 10348,
+        "reasoning_output_tokens": 524
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/ko/attempts/0006/events.jsonl",
+    "sha256": "93653406d4c7f233b2bcc3b57d5a593f289de386e1adae40c398262708f46bb3",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 25,
+      "turn.started": 1,
+      "item.started": 21
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": []
+  },
+  {
+    "path": "localization/multilingual/locales/ko/attempts/0007/events.jsonl",
+    "sha256": "d88468198691ac98bedbbe56a68c3b6b222999051a5d68901d58320e837a00be",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 65,
+      "turn.started": 1,
+      "item.started": 57,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 4246387,
+        "cached_input_tokens": 3942016,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 59351,
+        "reasoning_output_tokens": 4898
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/ko/attempts/0008/events.jsonl",
+    "sha256": "c0239e7ab91f30f605c082a02cbfc0a2138bc309c26ebbdfff54ac91684d313c",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 56,
+      "turn.started": 1,
+      "item.started": 48,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 11409148,
+        "cached_input_tokens": 10964480,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 100874,
+        "reasoning_output_tokens": 11777
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/ko/attempts/0009/events.jsonl",
+    "sha256": "e36e1fb694973938ae103af37ef3ad85647f99e0c58fa6f376c470b3819b1a5c",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 134,
+      "turn.started": 1,
+      "item.started": 115,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 16752979,
+        "cached_input_tokens": 15924736,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 183611,
+        "reasoning_output_tokens": 17611
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/ko/attempts/0010/events.jsonl",
+    "sha256": "147bec0813a3f38e0d1736f6d3fd699ac8183f174a5d0a4031bc8fa52e7933d3",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 70,
+      "turn.started": 1,
+      "item.started": 57,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 18567917,
+        "cached_input_tokens": 17562624,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 207957,
+        "reasoning_output_tokens": 18971
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/ko/attempts/0011/events.jsonl",
+    "sha256": "996fe976a4e1ed3123300b79233c443d312c7e6edb6a821e0a269325c93ed316",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 384,
+      "turn.started": 1,
+      "item.started": 320,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 26910481,
+        "cached_input_tokens": 24956800,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 508065,
+        "reasoning_output_tokens": 25476
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/ko/attempts/0012/events.jsonl",
+    "sha256": "6955ca1e17e8a3168561e7ce740629cfd2e9c672b07764ed38f588b52156cbe2",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 9,
+      "turn.started": 1,
+      "item.started": 5,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 27145472,
+        "cached_input_tokens": 25183744,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 511084,
+        "reasoning_output_tokens": 25902
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/nl/attempts/0001/events.jsonl",
+    "sha256": "75191ac9879286f7a58e6257630a69d77b8e54dadd52069d0ab84985f97e97b0",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 43,
+      "turn.started": 1,
+      "item.started": 34,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 1273234,
+        "cached_input_tokens": 1158528,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 21543,
+        "reasoning_output_tokens": 1128
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/nl/attempts/0002/events.jsonl",
+    "sha256": "60dba8aa714cd5078dbd82ff1f3531312cc142ba0caff4e4912d5120538b461a",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 45,
+      "turn.started": 1,
+      "item.started": 33,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 2701413,
+        "cached_input_tokens": 2473600,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 64263,
+        "reasoning_output_tokens": 2755
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/nl/attempts/0003/events.jsonl",
+    "sha256": "7239d3c424e97b8ee9adb3057e012f6fca8edc725105a483316d053c217d40be",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 256,
+      "turn.started": 1,
+      "item.started": 213,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 11195269,
+        "cached_input_tokens": 10173056,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 187517,
+        "reasoning_output_tokens": 12949
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/nl/attempts/0004/events.jsonl",
+    "sha256": "ec6c4225bdd9abc86b91619a98d37b5bdd2709a60a876cb5de77fcd5055a4a0a",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 144,
+      "turn.started": 1,
+      "item.started": 114,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 14758084,
+        "cached_input_tokens": 13316864,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 307313,
+        "reasoning_output_tokens": 20350
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/nl/attempts/0005/events.jsonl",
+    "sha256": "11ea7434a9f17b7fabd9251ab4e4958b26f6940700b075dcb56569ffd9d52cbe",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 101,
+      "turn.started": 1,
+      "item.started": 82,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 17664868,
+        "cached_input_tokens": 15930112,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 378217,
+        "reasoning_output_tokens": 23957
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/pl/attempts/0001/events.jsonl",
+    "sha256": "e6ee6b2fe4581de3e0748fc043933fbb453f2a3bb97b2b45f3da2ab69912285c",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 43,
+      "turn.started": 1,
+      "item.started": 35,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 910809,
+        "cached_input_tokens": 793088,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 17183,
+        "reasoning_output_tokens": 1923
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/pl/attempts/0002/events.jsonl",
+    "sha256": "f4c20773f384d7add4178a865d07ee6f13d9fadb8eefd3089541d6d1897428fe",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 36,
+      "turn.started": 1,
+      "item.started": 30,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 711044,
+        "cached_input_tokens": 589440,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9086,
+        "reasoning_output_tokens": 357
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/pl/attempts/0003/events.jsonl",
+    "sha256": "9b6c4a910e9c3d34d87e90e0a6beeba47331981d1efe112a147ac78efe69ddf5",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 34,
+      "turn.started": 1,
+      "item.started": 27,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 653550,
+        "cached_input_tokens": 556160,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9531,
+        "reasoning_output_tokens": 315
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/pl/attempts/0004/events.jsonl",
+    "sha256": "5851e64c43635ffed730423dea113e5c29132fec0e2b745dba27598db4632656",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 41,
+      "turn.started": 1,
+      "item.started": 33,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 696038,
+        "cached_input_tokens": 582528,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 10645,
+        "reasoning_output_tokens": 661
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/pl/attempts/0005/events.jsonl",
+    "sha256": "b9078e0fc36fe98d2b1ba8ac36f03ff07cb1e0abe0657ce6cc4b9a13447cbd67",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 26,
+      "turn.started": 1,
+      "item.started": 23
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": []
+  },
+  {
+    "path": "localization/multilingual/locales/pl/attempts/0006/events.jsonl",
+    "sha256": "61e7975b664b0ebd86056be2aa191c5024882bef533be6cf4f7bb6bbeb47a449",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 53,
+      "turn.started": 1,
+      "item.started": 41,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 3311589,
+        "cached_input_tokens": 3132544,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 49701,
+        "reasoning_output_tokens": 3734
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/pl/attempts/0007/events.jsonl",
+    "sha256": "8bddcf4f1d23d09c9d6e02a7fe18289e513c78f489f040279ee82d31df3bcbc6",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 45,
+      "turn.started": 1,
+      "item.started": 37,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 7855947,
+        "cached_input_tokens": 7493888,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 91027,
+        "reasoning_output_tokens": 9158
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/pl/attempts/0008/events.jsonl",
+    "sha256": "4f8c2c564c08114e5f29f5cc6589ac62216cbeb6959f62aaa5120336169b07f3",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 34,
+      "turn.started": 1,
+      "item.started": 26,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 15117950,
+        "cached_input_tokens": 14666240,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 128677,
+        "reasoning_output_tokens": 20393
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/pl/attempts/0009/events.jsonl",
+    "sha256": "ec0cdcf21bbcca72e8bf73ba90862e1e493c947df349250ce03712cb25cddd6c",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 536,
+      "turn.started": 1,
+      "item.started": 489,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 30913653,
+        "cached_input_tokens": 29901568,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 284362,
+        "reasoning_output_tokens": 35647
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/pl/attempts/0010/events.jsonl",
+    "sha256": "df99f50620d592485e77cd07c4d2a06c56304c7c8a9c5b632a26793f780ec9f3",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 118,
+      "turn.started": 1,
+      "item.started": 101
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": []
+  },
+  {
+    "path": "localization/multilingual/locales/pl/attempts/0011/events.jsonl",
+    "sha256": "1b162a23643c0285f7eceead9ca793907b6bf1b13ffc7369d98312e954ce56ac",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 16,
+      "turn.started": 1,
+      "item.started": 12,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 33370980,
+        "cached_input_tokens": 32081152,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 376423,
+        "reasoning_output_tokens": 40170
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/pl/attempts/0012/events.jsonl",
+    "sha256": "f6d59f09db8233a61af5fc9685ee361b231d798739d044d4b94a8d523874bb01",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 318,
+      "turn.started": 1,
+      "item.started": 277,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 39010932,
+        "cached_input_tokens": 37009536,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 596207,
+        "reasoning_output_tokens": 47869
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/ro/attempts/0001/events.jsonl",
+    "sha256": "5636b3dfb967aec85cc4ffcd92df1c3c2d81d29d4ee22798d304cee676bf37cd",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 97,
+      "turn.started": 1,
+      "item.started": 79,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 3129227,
+        "cached_input_tokens": 2925824,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 75567,
+        "reasoning_output_tokens": 4900
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/ro/attempts/0002/events.jsonl",
+    "sha256": "d4fc70737ac5cde58a7fab6d8a99cc2a1b1ce4bfa2f4c0b9f792857f3ddfc870",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 30,
+      "turn.started": 1,
+      "item.started": 22,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 4097343,
+        "cached_input_tokens": 3785088,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 94511,
+        "reasoning_output_tokens": 6159
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/ro/attempts/0003/events.jsonl",
+    "sha256": "0c4d4e58d99b8e853d03fe9db134686d69237a3eb41e916cb527bee8330c3f87",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 117,
+      "turn.started": 1,
+      "item.started": 96,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 7353316,
+        "cached_input_tokens": 6806400,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 134214,
+        "reasoning_output_tokens": 8694
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/ro/attempts/0004/events.jsonl",
+    "sha256": "6265dd9755451e11576517e4b5ae228b5968029313504e45dc5c2b9f730359d2",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 170,
+      "turn.started": 1,
+      "item.started": 142,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 11677368,
+        "cached_input_tokens": 10761344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 179037,
+        "reasoning_output_tokens": 11020
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/ro/attempts/0005/events.jsonl",
+    "sha256": "a1ffcc88943c0580a7fb3779dfdf00024d6266c8300d94ad8532274c12aced73",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 195,
+      "turn.started": 1,
+      "item.started": 157,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 17398978,
+        "cached_input_tokens": 15942656,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 296283,
+        "reasoning_output_tokens": 19404
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/ro/attempts/0006/events.jsonl",
+    "sha256": "a4da29a0bc8c3047de685515ef3a38b0b2f5bc5774022be29ae46e56fa62ea11",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 130,
+      "turn.started": 1,
+      "item.started": 95,
+      "error": 1,
+      "turn.failed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": []
+  },
+  {
+    "path": "localization/multilingual/locales/ro/attempts/0007/events.jsonl",
+    "sha256": "fcdf09daf9a895d6678bc148a48abb0aa8c3f1b4e8ea85534da92d8f82fc8786",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 9,
+      "turn.started": 1,
+      "item.started": 6,
+      "error": 1,
+      "turn.failed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": []
+  },
+  {
+    "path": "localization/multilingual/locales/ro/attempts/0008/events.jsonl",
+    "sha256": "b1c5094bccf04496d3775d4fc9b2766f322722cb96a53364b0afc2491c0bde98",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 29,
+      "turn.started": 1,
+      "item.started": 20,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 24648365,
+        "cached_input_tokens": 22530048,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 494261,
+        "reasoning_output_tokens": 35770
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/sr/attempts/0001/events.jsonl",
+    "sha256": "bb685da786e0e1684ecb32a82589402e8e816a435f4f2ebb019472b8cf750b24",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 90,
+      "turn.started": 1,
+      "item.started": 72
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": []
+  },
+  {
+    "path": "localization/multilingual/locales/sr/attempts/0002/events.jsonl",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "eventTypes": {},
+    "malformedLines": 0,
+    "completedTurnUsage": []
+  },
+  {
+    "path": "localization/multilingual/locales/sr/attempts/0003/events.jsonl",
+    "sha256": "ad3d6714a1e025d3f861bbd15c5cf99dba7b949c35e3b6df6174d598338d24ef",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 105,
+      "turn.started": 1,
+      "item.started": 84,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 5821179,
+        "cached_input_tokens": 5326080,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 121161,
+        "reasoning_output_tokens": 7250
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/sr/attempts/0004/events.jsonl",
+    "sha256": "cf376f8c022d762ab5cc6d66a891f8ef8cc89814f0c9a1526ae39cd9ddac58fb",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 438,
+      "turn.started": 1,
+      "item.started": 377,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 16862237,
+        "cached_input_tokens": 15565184,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 251413,
+        "reasoning_output_tokens": 16402
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/sr/attempts/0005/events.jsonl",
+    "sha256": "fe99bb2126dbab6722d064f52ec830823fdaa027a5febdc06c78dec85489bc06",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 196,
+      "turn.started": 1,
+      "item.started": 154,
+      "error": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": []
+  },
+  {
+    "path": "localization/multilingual/locales/sr/attempts/0006/events.jsonl",
+    "sha256": "7000a7655821abc2e3609329c0ca94bda92ea6c768aa52689f7d4bd899f4f964",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 171,
+      "turn.started": 1,
+      "item.started": 133,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 28535473,
+        "cached_input_tokens": 26076928,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 587093,
+        "reasoning_output_tokens": 29626
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/sw/attempts/0001/events.jsonl",
+    "sha256": "4cc44a213d507cf4dfad0adca57c28b841b972e9a98357cb3ba17f9e8d7e9a0a",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 94,
+      "turn.started": 1,
+      "item.started": 76,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 2955148,
+        "cached_input_tokens": 2681216,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 49442,
+        "reasoning_output_tokens": 4042
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/sw/attempts/0002/events.jsonl",
+    "sha256": "09bd07abc33056dfb4a003966be0b0539b511a981c5c884e842f60adbe36d223",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 62,
+      "turn.started": 1,
+      "item.started": 48,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 4528516,
+        "cached_input_tokens": 4103040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 84348,
+        "reasoning_output_tokens": 6337
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/sw/attempts/0003/events.jsonl",
+    "sha256": "c7f435dba35ea13e764f525b7e69e6a487cb217e8d6cbd9914889326a9a0b770",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 201,
+      "turn.started": 1,
+      "item.started": 168,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 9992054,
+        "cached_input_tokens": 9186048,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 143063,
+        "reasoning_output_tokens": 12023
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/sw/attempts/0004/events.jsonl",
+    "sha256": "f0e2ed0f67818cff1c0acc7a16e955db2a36ccf29c5995d26fe9f55e3c7f2929",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 279,
+      "turn.started": 1,
+      "item.started": 236,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 18310153,
+        "cached_input_tokens": 16763392,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 247370,
+        "reasoning_output_tokens": 18847
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/sw/attempts/0005/events.jsonl",
+    "sha256": "99f4f4a0fdf41340e14ade3c3663f32800f84cd8ffbe00b4ae52db147afbd1ea",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 87,
+      "turn.started": 1,
+      "item.started": 65,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 21060513,
+        "cached_input_tokens": 19232384,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 325118,
+        "reasoning_output_tokens": 22462
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/sw/attempts/0006/events.jsonl",
+    "sha256": "f93b00ad8d12285cb2beaccd5baf5756a8e6cc940cc1de4452a3c3d8573b51fa",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 31,
+      "turn.started": 1,
+      "item.started": 23,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 21895457,
+        "cached_input_tokens": 19972864,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 348272,
+        "reasoning_output_tokens": 24043
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/sw/attempts/0007/events.jsonl",
+    "sha256": "ce4bc3bc1083dbe213807b3efc557220cbb88771fca68c22d661887be2e6bcd9",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 132,
+      "turn.started": 1,
+      "item.started": 98,
+      "error": 2,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 26549087,
+        "cached_input_tokens": 24171904,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 464562,
+        "reasoning_output_tokens": 30529
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/th/attempts/0001/events.jsonl",
+    "sha256": "a4b8495ec65b924d85ca7fd3cf4a1e18b27b02d821571f2fa90779e9473a2555",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 74,
+      "turn.started": 1,
+      "item.started": 61,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 2080800,
+        "cached_input_tokens": 1925248,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 33523,
+        "reasoning_output_tokens": 2731
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/th/attempts/0002/events.jsonl",
+    "sha256": "aa0b4c97dd015717db9bba34091a979b0c66561a59770fef02fa3153c83178eb",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 92,
+      "turn.started": 1,
+      "item.started": 75,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 5210984,
+        "cached_input_tokens": 4869248,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 85730,
+        "reasoning_output_tokens": 7512
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/th/attempts/0003/events.jsonl",
+    "sha256": "f47538de4bfe69fc0564a9643ac72748e193956191f290ed49ae0d8c76925dd2",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 137,
+      "turn.started": 1,
+      "item.started": 113,
+      "error": 1,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 10952623,
+        "cached_input_tokens": 10133248,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 149343,
+        "reasoning_output_tokens": 12912
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/th/attempts/0004/events.jsonl",
+    "sha256": "d93e4a40ecaf9ec7c97c0eec943fee4058510d1b5971d8c967c7a7b832381deb",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 44,
+      "turn.started": 1,
+      "item.started": 36,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 12216495,
+        "cached_input_tokens": 11263616,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 166326,
+        "reasoning_output_tokens": 14889
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/th/attempts/0005/events.jsonl",
+    "sha256": "87c28b6fb501fad8e7e884795da01d734ec73fc057e99befe1fa04cc4e786b79",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 13,
+      "turn.started": 1,
+      "item.started": 8,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 12539996,
+        "cached_input_tokens": 11560960,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 168405,
+        "reasoning_output_tokens": 15168
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/th/attempts/0006/events.jsonl",
+    "sha256": "207468faaccbcdf21eb3759fe78bfe0896b9d5aa9b551077224243ff6f15251d",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 30,
+      "turn.started": 1,
+      "item.started": 23,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 13473444,
+        "cached_input_tokens": 12435712,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 174485,
+        "reasoning_output_tokens": 16341
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/th/attempts/0007/events.jsonl",
+    "sha256": "b6ea70cd9fad0037f36c48ace49a18a9895c2747b83b8d1fe097d0f3ce0cdaa3",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 302,
+      "turn.started": 1,
+      "item.started": 234,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 24008836,
+        "cached_input_tokens": 22128384,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 451282,
+        "reasoning_output_tokens": 32365
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/tr/attempts/0001/events.jsonl",
+    "sha256": "61b76781e68e1ef6c7dba23b53f34df3433835956cdf23c2cf73280a86249402",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 45,
+      "turn.started": 1,
+      "item.started": 37,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 967089,
+        "cached_input_tokens": 813824,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 18177,
+        "reasoning_output_tokens": 856
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/tr/attempts/0002/events.jsonl",
+    "sha256": "dc622be49b954b188de8a08c82f3c02f46c2bd5469c850e91e143fcfda4936c2",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 32,
+      "turn.started": 1,
+      "item.started": 26,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 688930,
+        "cached_input_tokens": 563200,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9042,
+        "reasoning_output_tokens": 191
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/tr/attempts/0003/events.jsonl",
+    "sha256": "af6c022eaf5c6facd4300925b06000e56674708266fdcb62d8a38740242137f1",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 34,
+      "turn.started": 1,
+      "item.started": 27,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 675681,
+        "cached_input_tokens": 589568,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9499,
+        "reasoning_output_tokens": 257
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/tr/attempts/0004/events.jsonl",
+    "sha256": "5b0ebb970033887a09dc20d31e49a880df0b6d2d1419be9e1087ebd4eaefcc29",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 29,
+      "turn.started": 1,
+      "item.started": 23,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 746980,
+        "cached_input_tokens": 664320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 8628,
+        "reasoning_output_tokens": 325
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/tr/attempts/0005/events.jsonl",
+    "sha256": "234dda007527bca90ca1a3d580d7906f5c9157d16a036b961f8aa142792fa34a",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 22,
+      "turn.started": 1,
+      "item.started": 17
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": []
+  },
+  {
+    "path": "localization/multilingual/locales/tr/attempts/0006/events.jsonl",
+    "sha256": "2ade3b10713ece456c173e1fe56020a95a99834ecc74164f119aa2af24874a48",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 60,
+      "turn.started": 1,
+      "item.started": 52,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 3815259,
+        "cached_input_tokens": 3666176,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 49596,
+        "reasoning_output_tokens": 5977
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/tr/attempts/0007/events.jsonl",
+    "sha256": "8b5152b0f3f7fcbf7da1925d11dadbcf588edc45239df7284977068afdfac061",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 46,
+      "turn.started": 1,
+      "item.started": 39,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 8225366,
+        "cached_input_tokens": 8042752,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 83484,
+        "reasoning_output_tokens": 12301
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/tr/attempts/0008/events.jsonl",
+    "sha256": "27e7d361745735b81f7df5397cba79a24cdf6efb9c008cee0c98c2c7d97d4e21",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 52,
+      "turn.started": 1,
+      "item.started": 44,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 19596370,
+        "cached_input_tokens": 19336064,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 127586,
+        "reasoning_output_tokens": 25243
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/tr/attempts/0009/events.jsonl",
+    "sha256": "f021569eaf867192750a08e2d250a62c17dbae6e431690fd845c41526d81916f",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 168,
+      "turn.started": 1,
+      "item.started": 148,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 24709791,
+        "cached_input_tokens": 24171008,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 198152,
+        "reasoning_output_tokens": 30692
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/tr/attempts/0010/events.jsonl",
+    "sha256": "c9a5340a2f749d711a8b6d5ef0b7f4909c31c98695dad7332b6b8e7a0b8c9dfc",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 53,
+      "turn.started": 1,
+      "item.started": 44,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 26352698,
+        "cached_input_tokens": 25688960,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 212748,
+        "reasoning_output_tokens": 32408
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/tr/attempts/0011/events.jsonl",
+    "sha256": "21e33a3da926dbe5d32647eb2dd670f815a105f80073295290b610de0ac34c1f",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 157,
+      "turn.started": 1,
+      "item.started": 135,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 30414684,
+        "cached_input_tokens": 29459712,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 302385,
+        "reasoning_output_tokens": 37563
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/tr/attempts/0012/events.jsonl",
+    "sha256": "e78ecf2b652d3492fd16b2926eed77f2b532b376ed4f2d18b5e6f5875cb5ae15",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 310,
+      "turn.started": 1,
+      "item.started": 260,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 38254115,
+        "cached_input_tokens": 36703872,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 531488,
+        "reasoning_output_tokens": 44467
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/tr/attempts/0013/events.jsonl",
+    "sha256": "06e68fdde363b58ffdd50e6fc32f8dc21de192b4a562606fb8be816952ce8411",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 13,
+      "turn.started": 1,
+      "item.started": 9,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 38520877,
+        "cached_input_tokens": 36929536,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 533439,
+        "reasoning_output_tokens": 44497
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/uk/attempts/0001/events.jsonl",
+    "sha256": "6710c44e6500b81ca7f3063f08b5018e0bdd4dc7ee2a31b51f6a83ccab2ff86f",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 125,
+      "turn.started": 1,
+      "item.started": 107
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": []
+  },
+  {
+    "path": "localization/multilingual/locales/uk/attempts/0002/events.jsonl",
+    "sha256": "8957e3d31d740f0ca19c0975a9fbaac9bf90074f0bbd598d6df43642d3ef7018",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 21,
+      "turn.started": 1,
+      "item.started": 13,
+      "error": 1,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 4027709,
+        "cached_input_tokens": 3723776,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 93202,
+        "reasoning_output_tokens": 5463
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/uk/attempts/0003/events.jsonl",
+    "sha256": "a2d19646a13df7e4f4597a3cf5980f2ba0082633e86543cc28c8c1ae07a0447e",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 474,
+      "turn.started": 1,
+      "item.started": 375,
+      "error": 2,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 21519552,
+        "cached_input_tokens": 20086144,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 474639,
+        "reasoning_output_tokens": 39985
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/vi/attempts/0001/events.jsonl",
+    "sha256": "ad9c2c8ef4e90e50ca90849dc839ae0474b384be3592b47124ddd4b9087ba6cf",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 6,
+      "turn.started": 1,
+      "item.started": 2,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 86932,
+        "cached_input_tokens": 66816,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 873,
+        "reasoning_output_tokens": 353
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/vi/attempts/0002/events.jsonl",
+    "sha256": "4f02eaa8b274fbbaaeedc7f89811bb441f9ee83f6add64642a4983769f1ef0c5",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 183,
+      "turn.started": 1,
+      "item.started": 156,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 6145412,
+        "cached_input_tokens": 5637120,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 80493,
+        "reasoning_output_tokens": 7118
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/vi/attempts/0003/events.jsonl",
+    "sha256": "4e8bcf2ed6651109f0438817846023a9f624cffc5e0fda284ce1630b3d787376",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 113,
+      "turn.started": 1,
+      "item.started": 91,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 12386831,
+        "cached_input_tokens": 11420288,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 146693,
+        "reasoning_output_tokens": 12985
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/vi/attempts/0004/events.jsonl",
+    "sha256": "7d7b8743062bb6ba33ff9a55479516b0d5c78edb76b0e1c43bcd63f570a8fa7f",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 22,
+      "turn.started": 1,
+      "item.started": 16,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 13054397,
+        "cached_input_tokens": 12052864,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 152788,
+        "reasoning_output_tokens": 14214
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/vi/attempts/0005/events.jsonl",
+    "sha256": "1f7db06ca06d89ffa1f9c4b89209d538fbd1a29f811af57303438a9899a459b1",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 18,
+      "turn.started": 1,
+      "item.started": 12,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 13407793,
+        "cached_input_tokens": 12374784,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 154891,
+        "reasoning_output_tokens": 14430
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/vi/attempts/0006/events.jsonl",
+    "sha256": "152a3e83b96b0dd9ce28081449630488c8f26c2cc7142f42c9781ec1bc7b12f4",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 94,
+      "turn.started": 1,
+      "item.started": 79,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 16580501,
+        "cached_input_tokens": 15323520,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 176765,
+        "reasoning_output_tokens": 17410
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/vi/attempts/0007/events.jsonl",
+    "sha256": "3834a581d68039c5ca6589f6721903f8a3bd98c01aee6805496b158217507b79",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 271,
+      "turn.started": 1,
+      "item.started": 217,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 27055342,
+        "cached_input_tokens": 25031552,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 436096,
+        "reasoning_output_tokens": 31006
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/zh-TW/attempts/0001/events.jsonl",
+    "sha256": "6b06a50edc3b5533f22991114fded8508e889f4f7b55dcd7a6bf65828764c538",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 40,
+      "turn.started": 1,
+      "item.started": 33,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 866924,
+        "cached_input_tokens": 777600,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 13603,
+        "reasoning_output_tokens": 538
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/zh-TW/attempts/0002/events.jsonl",
+    "sha256": "27f93e822663f72c7548e83c3a25ea053e4c17b2afdaa04fdca1dc6d872a915c",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 33,
+      "turn.started": 1,
+      "item.started": 27,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 674497,
+        "cached_input_tokens": 584704,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 8189,
+        "reasoning_output_tokens": 175
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/zh-TW/attempts/0003/events.jsonl",
+    "sha256": "bd44b356f436175b712b0ff445292e7db8435fd4d511ce47138c2437b9e02876",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 33,
+      "turn.started": 1,
+      "item.started": 26,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 678980,
+        "cached_input_tokens": 597248,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 10432,
+        "reasoning_output_tokens": 1045
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/zh-TW/attempts/0004/events.jsonl",
+    "sha256": "3027782b25c69fc69d9cd9856bd3cc7c2c6d6fb77d41ccee9408f4ca1beeee56",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 33,
+      "turn.started": 1,
+      "item.started": 26,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 750991,
+        "cached_input_tokens": 663936,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 10210,
+        "reasoning_output_tokens": 819
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/zh-TW/attempts/0005/events.jsonl",
+    "sha256": "d480ae4465740c27ec74b249d11908796efa4dc1b316c084490dda143348ff03",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 27,
+      "turn.started": 1,
+      "item.started": 22
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": []
+  },
+  {
+    "path": "localization/multilingual/locales/zh-TW/attempts/0006/events.jsonl",
+    "sha256": "12ca2fb9c871e02ed4dc36eadafe7be08e045e3dfcf969ef0003a7fbb9890b76",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 59,
+      "turn.started": 1,
+      "item.started": 51,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 3147206,
+        "cached_input_tokens": 2970112,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 39019,
+        "reasoning_output_tokens": 2783
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/zh-TW/attempts/0007/events.jsonl",
+    "sha256": "ed0c3e933b50b6656d0c4fe8d4e49049313fa276d0a37fa84062d12796179071",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 58,
+      "turn.started": 1,
+      "item.started": 49,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 7279881,
+        "cached_input_tokens": 7015552,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 75300,
+        "reasoning_output_tokens": 7317
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/zh-TW/attempts/0008/events.jsonl",
+    "sha256": "8045bdf4ff29644e246542eb7ef1065e166366ebd6d64644a3c756c4aae56117",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 51,
+      "turn.started": 1,
+      "item.started": 42,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 13185637,
+        "cached_input_tokens": 12581504,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 101042,
+        "reasoning_output_tokens": 12742
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/zh-TW/attempts/0009/events.jsonl",
+    "sha256": "19ef2c6a026a554fec2b38f71f9dd5b88fb998caf7b748e7263b0594ffbe91ed",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 17,
+      "turn.started": 1,
+      "item.started": 11,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 13732144,
+        "cached_input_tokens": 13076736,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 108659,
+        "reasoning_output_tokens": 13923
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/zh-TW/attempts/0010/events.jsonl",
+    "sha256": "ad086a685f2a9f453fe2cc533877ce05087c9a9559673466d68eb1dd69ed6ae9",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 514,
+      "turn.started": 1,
+      "item.started": 421,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 27262305,
+        "cached_input_tokens": 25219584,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 491647,
+        "reasoning_output_tokens": 25872
+      }
+    ]
+  },
+  {
+    "path": "localization/multilingual/locales/zh-TW/attempts/0011/events.jsonl",
+    "sha256": "5b7841b4e647923025f83067a753140576f5aefec1d152aad230cbb38c348167",
+    "eventTypes": {
+      "thread.started": 1,
+      "item.completed": 13,
+      "turn.started": 1,
+      "item.started": 9,
+      "turn.completed": 1
+    },
+    "malformedLines": 0,
+    "completedTurnUsage": [
+      {
+        "input_tokens": 27528661,
+        "cached_input_tokens": 25477504,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 494165,
+        "reasoning_output_tokens": 26031
+      }
+    ]
+  }
+]

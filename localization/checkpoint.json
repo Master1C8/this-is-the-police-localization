@@ -1658,5 +1658,18 @@
     "allocatedBytesRemovedEstimate": 263995392,
     "measuredProjectReductionMiB": 251.76171875,
     "sourcesFinalTranslationsAndInstallersUnchanged": true
+  },
+  "rawLogCleanup": {
+    "date": "2026-10-24",
+    "status": "verified",
+    "evidence": "localization/checks/raw-log-cleanup-20261024",
+    "rawLogsRemoved": 863,
+    "logicalBytesRemoved": 356160740,
+    "retainedFilesVerified": 48492,
+    "preservedFinalLogReports": 433,
+    "measuredProjectReductionMiB": 341.296875,
+    "sourcesFinalTranslationsAndInstallersUnchanged": true,
+    "workerCounterProvenance": "localization/checks/raw-log-cleanup-20261024/worker-event-summary.json",
+    "runtimeTestsRepeated": false
   }
 }

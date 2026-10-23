@@ -1,0 +1,6 @@
+{
+  "status": "guarded-before-deletion",
+  "cause": "One worker stream is under the verified reconciliations lane rather than attempts. Its first event is thread.started.",
+  "path": "localization/multilingual/finalization/locales/uk/reconciliations/0001/events.jsonl",
+  "deletedFiles": 0
+}

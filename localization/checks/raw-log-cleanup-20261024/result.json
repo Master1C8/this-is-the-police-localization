@@ -1,0 +1,9 @@
+{
+  "status": "verified",
+  "rawLogsRemoved": 863,
+  "logicalBytesRemoved": 356160740,
+  "retainedFilesVerified": 48492,
+  "beforeKiB": 4943080,
+  "afterKiB": 4593592,
+  "preservedFinalLogReports": 433
+}
