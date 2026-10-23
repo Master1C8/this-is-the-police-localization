@@ -1,0 +1,20 @@
+Window: "VN Revival Languages for This Is the Police", App: This Is the Police Translation Installer.
+0 standard window VN Revival Languages for This Is the Police, ID: SwiftUI.WindowGroup<SwiftUI.ModifiedContent<arm64.ContentView, SwiftUI._FrameLayout>>-1-AppWindow-1, Secondary Actions: Raise
+	1 container
+		2 image (selected) Description: Выбрано, ID: checkmark.circle.fill
+		3 text Ready Selected language installed
+		4 pop up button Game language, Value: עברית
+		5 button Launch game
+	6 close button
+	7 zoom button (disabled)
+	8 minimize button
+	9 text VN Revival Languages for This Is the Police
+10 menu bar
+	11 This Is the Police Translation Installer
+	12 File
+	13 Edit
+	14 View
+	15 Window
+	16 Help
+
+The focused UI element is 0 standard window VN Revival Languages for This Is the Police, ID: SwiftUI.WindowGroup<SwiftUI.ModifiedContent<arm64.ContentView, SwiftUI._FrameLayout>>-1-AppWindow-1, Secondary Actions: Raise

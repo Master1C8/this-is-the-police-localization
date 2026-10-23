@@ -1,52 +1,121 @@
 # This Is the Police localization
 
-## Multilingual installer — October 23, 2026
+## Windows and macOS installers — October 24, 2026
 
-The native macOS installer adapts the existing Russian app and its pinned Stardew
-base. It targets the original GOG macOS 1.1.3.0 game on macOS 14 or later. Opening
-it installs all 24 current language packs into a separate owned game copy. The
-language menu above **Launch game** selects the startup language; changing it
-atomically stages and publishes that locale before launch. The last successful
-language and manually selected original-game path are retained for the next run.
-No developer tools, model service or download is required by players.
+The owner changed the installation contract on October 24: **install only the selected
+language**. Both apps open at a language menu. Choose one of the 24 available languages,
+click **Install language**, wait for success, then click **Launch game**. Opening the app
+or changing the menu alone does not start installation. The last successful selection
+is remembered. Changing language replaces the active translation; it does not install
+other language packs or copy the full language library into the game.
 
-The original game is read-only. A lock, complete ownership inventory, patch/output
-hashes and a recovery journal protect installation and updates. Unknown changes
-in the localized copy stop replacement. Every installed copy contains the complete
-hash-bound language library, regardless of the selected language. Native settings
-publication applies that locale to both loaded and newly created settings before
-startup consumers; the original eight language branches remain intact. The
-installer does not edit settings or save files.
+Current packages:
 
-Hash inventories use a fixed 1 MiB POSIX buffer. Do not replace this with repeated
-Foundation `FileHandle.read` calls on an installer background thread: autoreleased
-data accumulated across multi-GB copies, exhausted swap/disk space and interrupted
-installation. `installer/Tests/HashMemoryChecks.swift` compares the historical reader
-with the actual core on six complete reads of the same pinned 101,156,844-byte asset;
-digests must agree and the fixed implementation must retain bounded memory. Measure
-with `/usr/bin/time -l`; filesystem cache is not controlled, so this is a memory
-regression, not a timing benchmark. Full-game fixtures must support continuation of
-an existing owned copy and still verify source preservation and selected outputs.
+- Windows: `dist/1.0.2/windows/This Is the Police Languages.zip`.
+- macOS: `dist/1.0.1/macos-single-language/This Is the Police Languages.zip`.
 
-Build `scripts/installer-language-adapter/InstallerLanguageAdapter.csproj`, then
-use `.venv-localization/bin/python scripts/build-multilingual-payload.py --output
-localization/candidates/<new-run>`. This intermediate bundle is not distributable.
-Run `.venv-localization/bin/python scripts/finalize-installer-payload.py --run
-<run> --output localization/candidates/<final-run>` before packaging. That recipe
-compacts shared resources, copies the unchanged official columns inside TextDatabase
-rather than repeating the whole object, and refreshes changed complex-script maps
-against the exact frozen candidate. Every two-step patch is independently restored
-with system bspatch. `scripts/build-ru-installer.py` now packages the all-language
-catalog through the existing universal macOS build/sign/archive path. Test the
-transaction with `scripts/test-multilingual-installer.py --output
-.tooling/<new-run>` and packaged startup code with
-`scripts/test-installer-language-runtime.py`. Binary-span regressions cover overlapping
-old/new values in both directions and reject changes to official language columns.
+Both packages include the available choices for offline use. This differs from what is
+installed into the game: only the chosen language's nine outputs and required licenses
+are delivered there. Windows and macOS require the original GOG **1.1.3.0** game for their
+respective platform. The macOS app is universal (Apple silicon and Intel), macOS 14+.
+The Windows app is a native Win32 x64 shell tested in Windows 11 ARM through Parallels.
+Extract the entire Windows folder and keep `Resources` beside the EXE. No developer tools,
+model service or downloads are required by players. These local packages are not notarized
+or published to the website.
 
-Package hashes, native-Mono checks and fixture installation evidence live in
-`localization/checks/`. Installer functionality is separate from each locale's
-ongoing editorial/runtime release acceptance. No website upload, application
-deployment or notarization is implied by a local installer build.
+The original game and saves are preserved. The localized game lives separately at
+`%LOCALAPPDATA%/VNRevival/ThisIsThePolice/Game` on Windows and
+`~/Applications/This Is the Police VN Revival.app` on macOS. Close that copy before
+updating or changing language. Locks, SHA-256 checks of installer-owned files, staged publication
+and recovery journals protect updates. Changed translations and unknown added paths stop
+replacement. Windows retains changes to existing untouched game assets without rewriting them.
+The first installation still needs a separate game copy. Windows language changes reuse
+unchanged files from the verified owned copy through same-volume hard links, never from
+the original game. Every replacement unlinks its staged name before writing. Windows verifies all translation,
+license, selection and launch files; it retains the complete filename inventory. Untouched
+assets retain their file identity and bytes through staged hard links, including existing
+owner modifications. Their gigabytes are no longer hashed on every language change. Rollback tests
+include different old/new bytes and all three directory-publication failure boundaries.
+An older all-language installation is migrated without retaining its language library.
+Windows Unity logs are redirected outside the protected game folder to `game.log` beside
+`Game`. Native game settings receive the chosen locale at startup; official language
+branches are retained. The installer does not edit settings or saves.
+
+Current build and test evidence is in
+`localization/checks/single-language-installer-20261024/`. The October 23 all-language
+reports remain historical evidence for unchanged payloads and native runtime adapters;
+they do not establish the revised single-language installation contract. Actual packaged
+runtime verification is recorded separately from compilation and synthetic fixtures. The final Windows package was extracted in the VM and used for
+Russian → repeated Russian → Hebrew application. Measured elapsed times in this VM were
+49.5, 56.0 and 52.9 seconds; these include worker startup and validation. This is not a
+controlled cold-cache speed ratio against the earlier build. The first full game copy
+remains a separate cost. The actual final game loaded saved `HebrewVNRevival`, activated
+its font runtime and rendered readable Hebrew cinematic subtitles. The screenshot is
+`windows-windowed-07.png`; requested windowed arguments and actual screenshot dimensions
+are recorded rather than assuming the requested viewport was enforced.
+macOS packaged UI installation and installer restart persistence passed. Its game process
+started, but that new macOS game render was not verified; the OS launch trace reported an
+XProtect internal error. This does not replace the successful installer/core checks.
+
+### Rebuild and verify
+
+Both apps adapt the pinned Stardew base recorded in `installer/base-provenance.json`
+and `installer/Windows/base-provenance.json`. The base checkout is unchanged.
+Build macOS with `scripts/build-ru-installer.py --version 1.0.1 --build-number 5`, using
+the finalized payload. Frozen current macOS catalog SHA-256:
+`23539e116632c38f72679e118b5c458ad3e4ec6ec74e1f90f35eb02df189fe2a`.
+The universal compiler, signature and archive checks run in that recipe.
+
+For Windows, capture exact original inputs with `scripts/capture-windows-source.ps1`.
+Build `scripts/windows-runtime-adapter/WindowsRuntimeAdapter.csproj`, then use
+`scripts/build-windows-payload.py` with the frozen macOS payload.
+`scripts/compact-windows-payload.py` losslessly compresses font helpers.
+Package with `scripts/build-windows-installer.py --version 1.0.2`; the recipe verifies
+catalog files, compiles the native shell, checks the archive and enforces the 100 MB limit. The runtime adapter references the
+existing Mono.Cecil dependency at `scripts/runtime-adapter/bin/Debug/net8.0/Mono.Cecil.dll`;
+build that prerequisite with the workstation's configured `CecilPath` before a clean adapter build.
+Run guest probes through short `prlctl exec` invocations of immutable `.ps1` files;
+long encoded commands hung before starting a guest PowerShell process in this environment.
+Reconcile the client and guest process identities before retrying a launch. Fullscreen/normal VM surfaces
+on this workstation returned frames without reliably forwarding guest input. Coherence
+exposed the game's own proxy window. Attaching with `cua.getApp` to a Parallels app proxy
+can itself launch the guest executable, including on an attempt that later times out.
+Do not repeatedly attach as if this were read-only: reconcile the exact game path,
+PID and start time after each attempt. Prefer screenshot-only reads after the initial
+binding, and use one controlled windowed game instance. Regression: one running game,
+two proxy attachment attempts (one timed out), two additional guest game processes and
+a default `Police_Data/output_log.txt`. Account for all instances; close only verified
+test processes, and move the verified task-created log to evidence before checking the
+owned filename inventory. Normalize timestamp operands to UTC when comparing file times;
+`DateTime.Parse` of a `Z` string can return local time while `CreationTimeUtc` is UTC.
+
+Native Windows assemblies and platform asset metadata are retained. Scene GameObject IDs
+match across these builds, but component IDs can differ: preserve native component arrays
+**and remap new localizers' Text references through those arrays**. The surname text is
+macOS component 1075 and Windows component 1072. Appending the macOS reference unchanged
+targets the wrong Windows object. `scripts/test-windows-scene-bindings.py` independently
+restores all five scene patches across all 24 languages and rejects the older bad candidate.
+
+`scripts/test-multilingual-installer.py` exercises selected-language installation with real
+system bspatch and synthetic game files. `installer/Tests/CoreChecks.swift` tests native
+process guards and recovery after real child-process interruption. Its post-publication
+recovery retains the verified published app; it is not rollback across a published app.
+`scripts/test-windows-installer.ps1` exercises the real packaged backend, compressed helper
+readback, changed language bytes, unchanged file identity, no installed language library,
+rollback, and protection of changed or foreign destinations on synthetic files.
+`scripts/test-windows-owned-inventory.ps1` rejects a missing protected-file SHA even when
+the filename list is intact; the former baseline accepts that same damaged receipt,
+and restoring the complete receipt is the positive control.
+The native Mono probes test startup locale, enum serialization and complex-script maps;
+they do not prove rendered game layout. All 24 unchanged Windows adapters passed those
+probes; `native-runtime-reuse.json` binds the results to the corrected payload.
+
+macOS hash inventories use a fixed 1 MiB POSIX buffer. Repeated Foundation `FileHandle.read`
+calls previously accumulated autoreleased data during multi-GB installations.
+`installer/Tests/HashMemoryChecks.swift` preserves the concrete bounded-memory regression.
+The selected manifest's complete deterministic fingerprint controls repeat installation;
+a catalog update affecting only another locale must not reinstall the active language,
+while changed selected patch metadata must invalidate the no-op path.
 
 ## Current multilingual finalization — October 23, 2026
 

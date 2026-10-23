@@ -1,0 +1,7 @@
+{
+  "result": "pass",
+  "rejectedBoundary": "candidate fingerprint differs from packaged text",
+  "exitCode": 1,
+  "outputCreated": false,
+  "scope": "Real prior package and canonical runtime identities; only candidate bytes differ. No game or profile writes."
+}

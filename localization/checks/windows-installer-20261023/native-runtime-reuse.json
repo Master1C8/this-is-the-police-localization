@@ -1,0 +1,7 @@
+{
+  "status": "unchanged-native-runtime-results-reused",
+  "previousCatalogSha256": "0b5d424110779d5e154faa13cc5754327c74136250f2e00c4618d113a1cb6be8",
+  "catalogSha256": "9cc7dd869dd0185e8ece3142298f75361c47e583b21583bf0f5dd79285e36380",
+  "localesVerified": 24,
+  "boundary": "Every non-scene entry, including resource output, assembly patches and compressed font helpers, is identical to the exact package tested in native Windows Mono. Only the five shared scene patches changed."
+}

@@ -1,0 +1,24 @@
+{
+    "games":  [
+                  {
+                      "path":  "C:\\Users\\antonkrutov\\AppData\\Local\\VNRevival\\ThisIsThePolice\\Game\\Police.exe",
+                      "pid":  6604,
+                      "startedUtc":  "2026-10-23T18:07:53.7390800Z"
+                  },
+                  {
+                      "path":  "C:\\Users\\antonkrutov\\AppData\\Local\\VNRevival\\ThisIsThePolice\\Game\\Police.exe",
+                      "pid":  6692,
+                      "startedUtc":  "2026-10-23T18:08:58.9560141Z"
+                  }
+              ],
+    "utc":  "2026-10-23T18:18:43.7665862Z",
+    "errors":  [
+                   {
+                       "TimeCreated":  "\/Date(1792778527869)\/",
+                       "Id":  1001,
+                       "ProviderName":  "Windows Error Reporting",
+                       "Message":  "Fault bucket 1363612523132185190, type 5\r\nEvent Name: RADAR_PRE_LEAK_WOW64\r\nResponse: Not available\r\nCab Id: 0\r\n\r\nProblem signature:\r\nP1: Police.exe\r\nP2: 5.4.5.37947\r\nP3: 10.0.26200.2.0.0\r\nP4: \r\nP5: \r\nP6: \r\nP7: \r\nP8: \r\nP9: \r\nP10: \r\n\r\nAttached files:\r\n\\\\?\\C:\\Users\\antonkrutov\\AppData\\Local\\Temp\\RDR3555.tmp\\empty.txt\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\Temp\\WER.92fb726c-5e53-4878-b79f-b98e152ead8a.tmp.WERInternalMetadata.xml\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\Temp\\WER.11ed858c-d45d-4d2b-aa43-38ecf9686cbe.tmp.csv\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\Temp\\WER.bfce6381-73d4-4919-8607-2f916fa499e3.tmp.txt\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\Temp\\WER.8052630f-69a1-4f9d-aaec-f67a70a62047.tmp.xml\r\n\r\nThese files may be available here:\r\nNULL\r\n\r\nAnalysis symbol: \r\nRechecking for solution: 0\r\nReport Id: 38e2d400-873a-496e-9848-7cb04dad2325\r\nReport Status: 268435456\r\nHashed bucket: 2d63bd92f928e4dc32ec865d74916a66\r\nCab Guid: 0"
+                   }
+               ],
+    "defaultLogExists":  true
+}

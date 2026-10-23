@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "game": "this-is-the-police",
+  "locale": "ru",
+  "entries": 80,
+  "verifiedAtUtc": "2026-10-20T18:18:38.012751+00:00",
+  "ownerAuthorization": "Explicit request to publish the directly authored Russian glossary.",
+  "sourceCliFingerprint": "1ac8f64c523d866e6af1b579d1b23256c5bdc0bc0405fb331ba46079f70c38da",
+  "sourceRawSha256": "f763ac1a3cc869a123464834b35687c1d3e1d23b37758eb98b7579b8043e28cd",
+  "translationRawSha256": "43624bb87654f84143e6e7db4516a96e11e200a6fb08895f1dd6a441aef01e15",
+  "translationCommit": "6f256a3",
+  "reviewIndex": "data/game-drafts/this-is-the-police-glossary/reviews/ru-20261021/coverage-index.json",
+  "apply": "applied: this-is-the-police translation ru — 80 entries.",
+  "verification": "current: this-is-the-police translation ru — 80 entries.",
+  "verificationBoundary": "Fresh production database comparison checks exact count, unique IDs and every Russian term/meaning against the reviewed repository layer. Protected publisher also verifies exact English source parity. This is not an independent rendered-HTML comparison.",
+  "pageUrl": "https://vnrevival.fun/ru/games/this-is-the-police",
+  "logsRawSha256": {
+    "police-ru-publication.log": "6c22148364419a9a1b81fc21b4f11d5a9558078d9293c21ea54746a9f956ef89",
+    "police-ru-publication-verified.log": "1c713e6fe14c6237ddd7bf9868d1f3698e255c723da15afd05d056908d84b004"
+  },
+  "deployment": "not-requested-not-run",
+  "astra": "not-used"
+}

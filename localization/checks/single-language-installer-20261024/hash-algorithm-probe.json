@@ -1,0 +1,30 @@
+{
+    "utc":  "2026-10-23T17:21:45.7258810Z",
+    "file":  "C:\\Program Files\\GOG Galaxy\\Games\\This Is the Police\\Police_Data\\resources.assets",
+    "results":  [
+                    {
+                        "seconds":  3.8557886,
+                        "sha256":  "bde613123d76aeff9d62e4bd3459da854aa5ce5d124eb05be260dee28a8345de",
+                        "bytes":  100908204,
+                        "mode":  "GetFileHash"
+                    },
+                    {
+                        "seconds":  0.4947355,
+                        "sha256":  "bde613123d76aeff9d62e4bd3459da854aa5ce5d124eb05be260dee28a8345de",
+                        "bytes":  100908204,
+                        "mode":  "SHA256Cng"
+                    },
+                    {
+                        "seconds":  0.24309129999999998,
+                        "sha256":  "bde613123d76aeff9d62e4bd3459da854aa5ce5d124eb05be260dee28a8345de",
+                        "bytes":  100908204,
+                        "mode":  "GetFileHash"
+                    },
+                    {
+                        "seconds":  0.22985719999999998,
+                        "sha256":  "bde613123d76aeff9d62e4bd3459da854aa5ce5d124eb05be260dee28a8345de",
+                        "bytes":  100908204,
+                        "mode":  "SHA256Cng"
+                    }
+                ]
+}

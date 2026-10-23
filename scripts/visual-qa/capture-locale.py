@@ -22,7 +22,9 @@ def main():
     if args.list:
         subprocess.run(['/usr/bin/python3',str(Path(__file__).with_name('run-capture-protocol.py')),'--list'],check=True);return
     if not args.output:p.error('--output is required')
-    catalog=json.loads((ROOT/'localization/runtime-locales.json').read_text())['locales']
+    runtime_manifest=Path(os.environ.get('POLICE_CAPTURE_RUNTIME_MANIFEST',str(ROOT/'localization/runtime-locales.json'))).resolve()
+    runtime_manifest.relative_to(ROOT)
+    catalog=json.loads(runtime_manifest.read_text())['locales']
     if args.locale not in catalog:p.error('No installed/verified runtime adapter for '+args.locale+'; text draft alone is insufficient')
     config=catalog[args.locale]
     if not config.get('qaSourceRun') or not config.get('candidatePath'):p.error('Locale identity is registered but its game package is not prepared: '+args.locale)
@@ -39,8 +41,9 @@ def main():
     controller=ROOT/'localization/probes'/('seven-screen-controller-'+stamp);controller.mkdir()
     helpers=[ROOT/'scripts'/name for name in ['send-probe-command.py','launch-ru-candidate-qa.py','finish-ru-candidate-qa.py']]
     helpers += [Path(__file__).with_name(name) for name in ['run-capture-protocol.py','session-guard.py','seven-screens.json']]
-    helpers += [ROOT/'localization/runtime-locales.json',Path(__file__)]
+    helpers += [Path(__file__)]
     for path in helpers:shutil.copyfile(path,controller/path.name)
+    shutil.copyfile(runtime_manifest,controller/'runtime-locales.json')
     snapshot={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in controller.iterdir() if p.is_file()}
     (controller/'snapshot.json').write_text(json.dumps(snapshot,indent=2)+'\n')
     bridge=ROOT/'localization/probes'/('seven-screen-bridge-'+stamp)

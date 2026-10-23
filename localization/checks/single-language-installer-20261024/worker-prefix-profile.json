@@ -1,0 +1,6 @@
+{
+    "message":  "Close the localized game before updating it.",
+    "seconds":  16.478839999999998,
+    "boundary":  "Actual final package and original game inputs; running-game guard intentionally stops before updating. Only prefix phase timing is meaningful.",
+    "exit":  1
+}

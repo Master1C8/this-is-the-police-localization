@@ -57,13 +57,12 @@ struct ContentView: View {
             controls
         }
         .padding(30)
-        .task { await state.start() }
     }
 
     @ViewBuilder
     private var controls: some View {
         switch state.phase {
-        case .ready:
+        case .choosing, .ready:
             Picker("Game language", selection: $state.selectedLocale) {
                 ForEach(state.languages) { language in
                     Text(language.displayName).tag(language.siteLocale)
@@ -72,7 +71,11 @@ struct ContentView: View {
             .pickerStyle(.menu)
             .frame(width: 330)
             .disabled(state.isLaunching)
-            Button(state.copy.launchButton, action: state.launchGame)
+            .onChange(of: state.selectedLocale) { _, _ in state.prepareSelection() }
+            Button(state.phase == .ready ? state.copy.launchButton : "Install language") {
+                if state.phase == .ready { state.launchGame() }
+                else { Task { await state.retry() } }
+            }
                 .disabled(state.isLaunching)
                 .buttonStyle(.borderedProminent)
                 .controlSize(.large)
@@ -97,7 +100,7 @@ struct ContentView: View {
 
     private var iconName: String {
         switch state.phase {
-        case .preparing, .installing: "arrow.down.circle.fill"
+        case .choosing, .preparing, .installing: "arrow.down.circle.fill"
         case .ready: "checkmark.circle.fill"
         case .failed: "exclamationmark.triangle.fill"
         }
@@ -105,7 +108,7 @@ struct ContentView: View {
 
     private var iconColor: Color {
         switch state.phase {
-        case .preparing, .installing: .accentColor
+        case .choosing, .preparing, .installing: .accentColor
         case .ready: .green
         case .failed: .orange
         }

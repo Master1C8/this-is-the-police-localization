@@ -26,12 +26,12 @@ struct LanguageChecks {
         let original = try InstallerCore.hash(source.appendingPathComponent("Contents/Resources/Data/resources.assets"))
         _ = try core.install(source: source, payload: payload, package: ru, library: catalog)
         let installedLibrary = destination.appendingPathComponent("Contents/Resources/VNRevivalLanguages")
-        try require(try LanguageCatalog.load(installedLibrary).languages.count == 2, "All language packs installed regardless of active selection")
+        try require(!fm.fileExists(atPath: installedLibrary.path), "Only the selected language is installed; no full language library")
         try require(try InstallerCore.hash(destination.appendingPathComponent(ru.entries[0].path)) == ru.entries[0].outputSha256, "First selection actually applied")
         let before = try Data(contentsOf: destination.appendingPathComponent("manifest.json"))
-        let failing = InstallerCore(destination: destination, fault: { if $0 == "after-library" { throw LanguageCheckError.injected } }, runningProbe: { false })
+        let failing = InstallerCore(destination: destination, fault: { if $0 == "after-selected-package" { throw LanguageCheckError.injected } }, runningProbe: { false })
         do { _ = try failing.install(source: source, payload: payload, package: tr, library: catalog); throw LanguageCheckError.failed("Fault not reached") }
-        catch LanguageCheckError.injected { checks.append("Failure after library copy reached") }
+        catch LanguageCheckError.injected { checks.append("Failure after selected package reached") }
         try require(try Data(contentsOf: destination.appendingPathComponent("manifest.json")) == before, "Failed language switch retained prior selected language and complete app")
         _ = try core.install(source: source, payload: payload, package: tr, library: catalog)
         try require(try InstallerCore.hash(destination.appendingPathComponent(tr.entries[0].path)) == tr.entries[0].outputSha256, "Switch applied the other language rather than retaining the first")
@@ -53,7 +53,7 @@ struct LanguageChecks {
         try JSONSerialization.data(withJSONObject: updatedCatalog).write(to: updatedCatalogURL)
         let newLibrary = try LanguageCatalog.load(updated)
         _ = try core.install(source: source, payload: updated, package: tr, library: newLibrary)
-        try require(try LanguageCatalog.load(installedLibrary).fingerprint == newLibrary.fingerprint, "Inactive language update installed even when the active candidate is unchanged")
+        try require(try Data(contentsOf: destination.appendingPathComponent("manifest.json")) == saved, "Inactive pack update does not reinstall the selected language")
         try require(try InstallerCore.hash(destination.appendingPathComponent(tr.entries[0].path)) == tr.entries[0].outputSha256, "Library update preserved active-language output")
         // Return to the original library before subsequent failure controls.
         _ = try core.install(source: source, payload: payload, package: tr, library: catalog)
@@ -81,10 +81,10 @@ struct LanguageChecks {
         try fm.copyItem(at: payload, to: corrupt)
         let input = try InstallerCore.safeFile(corrupt, tr.entries[0].payload)
         try Data([0, 1, 2]).write(to: input)
-        try rejects("Corrupted non-active language prevents incomplete all-language installation") { _ = try LanguageCatalog.load(corrupt) }
-        let altered = installedLibrary.appendingPathComponent(tr.entries[0].payload)
+        try rejects("Damaged distribution is rejected before installation") { _ = try LanguageCatalog.load(corrupt) }
+        let altered = destination.appendingPathComponent(tr.entries[0].path)
         try Data([9]).write(to: altered)
-        try rejects("Modified installed library protected from replacement") { _ = try core.install(source: source, payload: payload, package: ru, library: catalog) }
+        try rejects("Modified selected-language file protected from replacement") { _ = try core.install(source: source, payload: payload, package: ru, library: catalog) }
         try require(try Data(contentsOf: altered) == Data([9]), "Unknown modification preserved")
         let receipt: [String: Any] = ["status": "pass", "checks": checks, "count": checks.count,
             "boundary": "Real system bspatch, installer filesystem transactions, catalog validation and language switching. Synthetic game contents replace Unity; runtime startup tested separately."]

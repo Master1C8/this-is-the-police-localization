@@ -41,6 +41,7 @@ def write(path, value):
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('--output', type=Path, required=True)
+    p.add_argument('--require-reviewed', action='store_true', help='Require all 23 additional locale candidates to match clean final independent reviews')
     a = p.parse_args(); out = a.output.resolve(); out.relative_to(ROOT/'localization/candidates')
     assert not out.exists(), 'Preserve previous runs'
     out.mkdir(); work = out/'build'; work.mkdir(); payload = out/'ModPayload'; payload.mkdir()
@@ -49,6 +50,16 @@ def main():
     locales = json.loads(locales_path.read_text())['locales']
     state_path = ROOT/'localization/multilingual/finalization/state.json'
     state = json.loads(state_path.read_text())
+    if a.require_reviewed:
+        assert state['status'] == 'editorial-queue-finished-package-runtime-pending' and not state['alerts'] and not state.get('pid')
+        assert set(state['tasks']) == set(locales) - {'ru'}
+        for loc, task in state['tasks'].items():
+            assert task['status'] == 'editorial-reviewed-package-runtime-pending', (loc, 'Editorial acceptance missing')
+            review = json.loads(Path(task['editorialReview']).read_text())
+            handoff = json.loads((ROOT/'localization/multilingual/finalization/locales'/loc/'independent-input.json').read_text())
+            assert review['status'] == 'clean' and not review['findings']
+            assert sha(Path(task['finalCandidate'])) == review['candidateSha256'] == sha(Path(handoff['candidate']))
+            assert sha(Path(handoff['closureIds'])) == review['closureIdsSha256']
     # Freeze the selection once; workers may continue publishing later versions.
     write(work/'runtime-locales.snapshot.json', json.loads(locales_path.read_text()))
     write(work/'editorial-state.snapshot.json', state)

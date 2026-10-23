@@ -1,0 +1,22 @@
+{"source": "/Users/antonkrutov/Desktop/This is police/localization/candidates/final-qa-source-ar-20261023-01", "runtimeManifest": "/Users/antonkrutov/Desktop/This is police/localization/candidates/final-qa-source-ar-20261023-01/runtime-locales.json", "locale": "ar"}
+{"state": "unlocked", "source": "explicit IOConsoleLocked flag with unique current-user console session"}
+
+Сборка успешно завершена.
+    Предупреждений: 0
+    Ошибок: 0
+
+Прошло времени 00:00:00.76
+Компилятор Microsoft (R) Visual C# версии 4.8.0-7.25569.25 (38896ab4)
+© Корпорация Майкрософт (Microsoft Corporation). Все права защищены.
+
+{"output": "/Users/antonkrutov/Desktop/This is police/localization/probes/seven-screen-bridge-20261023T081545017139", "fixtureCount": 62, "bridgeSha256": "9dcca7e9248b1f023c799fba6417f32d734664bc042de35b0def29aade6a8ee5"}
+{"status":"single-disposable-hook-verified-runtime-pending","mustNotShip":true,"sourceBaseline":false,"releaseAssemblySha256":"1cbf296fb43800bd124767673c76fa548dd166c6b13da16502f3612862d44990","outputAssemblySha256":"6d7124a24b518bc9fe64026ed8cb2893b8015c97abf931528de9a5c65437ddff","bridgeSha256":"9dcca7e9248b1f023c799fba6417f32d734664bc042de35b0def29aade6a8ee5","originalMethodsCompared":12988,"releaseInstructionProjectionExact":true,"changedMethod":"System.Void InputManager::Update()"}
+{"run": "/Users/antonkrutov/Desktop/This is police/localization/candidates/seven-screen-ar-20261023T081545017139", "profile": "/Users/antonkrutov/Library/Application Support/VNRevivalQA/PoliceRUProbeSevenScreens20261023T081545017139", "mustNotShip": true}
+[1/7 | 14%] Captured ar-01-opening-good-manners.png
+[2/7 | 29%] Captured ar-02-main-menu.png
+[3/7 | 43%] Captured ar-03-three-newspapers.png
+[4/7 | 57%] Captured ar-04-shift-roster.png
+[5/7 | 71%] Captured ar-05-expanded-music-catalog.png
+[6/7 | 86%] Captured ar-06-city-and-officers.png
+[7/7 | 100%] Captured ar-07-necklace-investigation.png
+Seven native frames captured; visual review pending: /Users/antonkrutov/Desktop/This is police/localization/screenshots/final-20261023-ar-01

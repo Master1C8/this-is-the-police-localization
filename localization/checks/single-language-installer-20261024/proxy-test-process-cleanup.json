@@ -1,0 +1,14 @@
+[
+    {
+        "path":  "C:\\Users\\antonkrutov\\AppData\\Local\\VNRevival\\ThisIsThePolice\\Game\\Police.exe",
+        "pid":  6604,
+        "startedUtc":  "2026-10-23T18:07:53.7390800Z",
+        "state":  "stopped-verified-test-copy"
+    },
+    {
+        "path":  "C:\\Users\\antonkrutov\\AppData\\Local\\VNRevival\\ThisIsThePolice\\Game\\Police.exe",
+        "pid":  6692,
+        "startedUtc":  "2026-10-23T18:08:58.9560141Z",
+        "state":  "stopped-verified-test-copy"
+    }
+]

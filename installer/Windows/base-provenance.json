@@ -1,0 +1,18 @@
+{
+  "base": "/Users/antonkrutov/Desktop/StardewTranslationInstaller",
+  "head": "cb5be4e2b63c1cb16d5e7c07df019e0374fc2cbc",
+  "sourceFiles": {
+    "Windows/StardewTranslationInstaller.c": "893e11567bd9041def074414d650af5e61f7aaa80d5b2d6950a21ceea6d581b9",
+    "Windows/install.ps1": "dccca3ebfa066661985e04f4838111aa5857880afe21836c1a79421e63b653b5",
+    "Windows/Installer.rc": "353995311b5edd229938923c940a0d2113f5a1c890d8e6a7fa49f4c1843b4bf4",
+    "Windows/Installer.manifest": "ccd8aba6711f174453f3ee06438f59fedf83a8ff0f19a51500dbbdd62bd6f5ae",
+    "Scripts/build-windows-release.sh": "4f19e56f4fc41ba3b0d109562ee2e4bd2a5716725d26156e0f908d993aebf3e0"
+  },
+  "adaptation": {
+    "shell": "Retain native Win32 explicit selected-language installation, folder selection, retry, status worker and launch; add the same game-specific startup-language selector as the macOS app.",
+    "backend": "Port the existing owned-copy staging, complete hash inventory, rollback and selected-language install contract to Windows PowerShell and .NET Framework; no player downloads or developer tools.",
+    "assets": "Retain native Windows Unity assets and runtime; transfer verified localization object/method deltas from the frozen existing delivery.",
+    "patch": "Reuse verified serialized spans, encoded as standard ZIP control and literal streams for built-in Windows .NET decompression."
+  },
+  "baseModified": false
+}

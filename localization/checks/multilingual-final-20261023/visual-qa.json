@@ -1,0 +1,50 @@
+{
+  "status": "pass",
+  "totalScreens": 35,
+  "locales": [
+    {
+      "locale": "ar",
+      "result": "pass",
+      "screens": 7,
+      "candidateSha256": "903f256e61090d5f72deb3e6fbce2e743016d780daf74a499809c6c6c0d7b2e9",
+      "evidence": "/Users/antonkrutov/Desktop/This is police/localization/screenshots/final-20261023-ar-01/review/evidence.json",
+      "evidenceSha256": "ad4999522f83d902c314442f9756821f84b7ccd2ef8ec577029fa71c88fcda1a"
+    },
+    {
+      "locale": "fa",
+      "result": "pass",
+      "screens": 7,
+      "candidateSha256": "a47ec45a9ffb4d2951c1180006863cabba0a78fa603fcb251873627ee3ac69f9",
+      "evidence": "/Users/antonkrutov/Desktop/This is police/localization/screenshots/final-20261023-fa-01/review/evidence.json",
+      "evidenceSha256": "8a7f398500c0c885976053f827399ff7c3ab1d411f4137ab7afeacdcad9871f9"
+    },
+    {
+      "locale": "hi",
+      "result": "pass",
+      "screens": 7,
+      "candidateSha256": "1a0ebf61b407de803703a902517cb29aff125ec077f58e4504ec2f8050cdacaf",
+      "evidence": "/Users/antonkrutov/Desktop/This is police/localization/screenshots/final-20261023-hi-01/review/evidence.json",
+      "evidenceSha256": "c3786a03d41d46ada40fc13eee56da4a576c7d4440efbdc78eed51fba67c70d2"
+    },
+    {
+      "locale": "th",
+      "result": "pass",
+      "screens": 7,
+      "candidateSha256": "58e5ea485bc5d9896e00d768ad55db6b14d46b29b7ec2cb426c39e80678eefe2",
+      "evidence": "/Users/antonkrutov/Desktop/This is police/localization/screenshots/final-20261023-th-01/review/evidence.json",
+      "evidenceSha256": "f067c6d1de49ec43ef05480a12ceddce115662846f3e3a7adf96f99907293712"
+    },
+    {
+      "locale": "he",
+      "result": "pass",
+      "screens": 7,
+      "candidateSha256": "1a77e84549f66f56d8763ec8a85ccd22a46828bf7907faff8fd887d5862660b8",
+      "evidence": "/Users/antonkrutov/Desktop/This is police/localization/screenshots/final-20261023-he-01/review/evidence.json",
+      "evidenceSha256": "45ae938cc62e71cb18aaf7b65155efd5543e5987c5083229fbdcdfd2c9c1242c"
+    }
+  ],
+  "gameProcessesStopped": true,
+  "ownerProfilesUnchanged": true,
+  "temporaryHooksRemoved": true,
+  "boundary": "Seven real native game frames per refreshed complex-script package, source/runtime hashes bound to final installer payload. Deterministic day-16 fixture, no campaign progression or owner-save loading. Visual inspection covers all35 frames; no whole-game playthrough."
+}

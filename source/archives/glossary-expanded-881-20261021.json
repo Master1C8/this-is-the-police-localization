@@ -1,0 +1,6169 @@
+[
+  {
+    "id": "jack-boyd",
+    "priority": "P0",
+    "term": "Jack Boyd",
+    "meaning": "Male; he/him. Player character and Freeburg's police chief, newly sixty at the opening. Gruff, sardonic first-person narration.",
+    "category": "Characters"
+  },
+  {
+    "id": "stewart-rogers",
+    "priority": "P0",
+    "term": "Stewart Rogers",
+    "meaning": "Male; he/him. Mayor of Freeburg; usually addressed as Mayor Rogers.",
+    "category": "Characters"
+  },
+  {
+    "id": "francis-kendrick",
+    "priority": "P0",
+    "term": "Francis Kendrick",
+    "meaning": "Male; he/him. Jack's deputy at the opening.",
+    "category": "Characters"
+  },
+  {
+    "id": "christopher-sand",
+    "priority": "P0",
+    "term": "Christopher G. Sand",
+    "meaning": "Male; he/him. Head of the established Sand crime family; formal, ceremonious speech.",
+    "category": "Characters"
+  },
+  {
+    "id": "vicus-varga",
+    "priority": "P0",
+    "term": "Vicus Varga",
+    "meaning": "Male; he/him. Leader of the rival Varga crime family.",
+    "category": "Characters"
+  },
+  {
+    "id": "laura-boyd",
+    "priority": "P0",
+    "term": "Laura Boyd",
+    "meaning": "Female; she/her. Jack's estranged wife.",
+    "category": "Characters"
+  },
+  {
+    "id": "sally-markham",
+    "priority": "P0",
+    "term": "Sally Markham",
+    "meaning": "Female; she/her. Laura's mother; addressed as Mrs. Markham.",
+    "category": "Characters"
+  },
+  {
+    "id": "lana-berman",
+    "priority": "P0",
+    "term": "Lana Berman",
+    "meaning": "Female; she/her. Deputy prosecutor seeking the chief prosecutor post; initially an unidentified caller. Distinct from Laura Boyd.",
+    "category": "Characters"
+  },
+  {
+    "id": "troy-starr",
+    "priority": "P0",
+    "term": "Troy Starr",
+    "meaning": "Male; he/him. Mayor Rogers's assistant.",
+    "category": "Characters"
+  },
+  {
+    "id": "kevin-paulsen",
+    "priority": "P0",
+    "term": "Kevin Paulsen",
+    "meaning": "Male; he/him. Proposed replacement for Jack as police chief.",
+    "category": "Characters"
+  },
+  {
+    "id": "eugene-chaffee",
+    "priority": "P0",
+    "term": "Eugene Chaffee / Robespierre",
+    "meaning": "Male; he/him. Political challenger to Rogers; initially known as Robespierre. Preserve the later identity reveal.",
+    "category": "Characters"
+  },
+  {
+    "id": "mr-fry",
+    "priority": "P0",
+    "term": "Mr. Fry",
+    "meaning": "Male; he/him. Preserve the title when used; his dealings with Jack are clandestine.",
+    "category": "Characters"
+  },
+  {
+    "id": "freeburg",
+    "priority": "P0",
+    "term": "Freeburg",
+    "meaning": "City where the game takes place.",
+    "category": "Places"
+  },
+  {
+    "id": "city-hall",
+    "priority": "P0",
+    "term": "City Hall",
+    "meaning": "Municipal government and its building; distinguish the institution from the assault target where context requires.",
+    "category": "Institutions"
+  },
+  {
+    "id": "sands",
+    "priority": "P0",
+    "term": "The Sands",
+    "meaning": "Christopher G. Sand's crime family.",
+    "category": "Organizations"
+  },
+  {
+    "id": "vargas",
+    "priority": "P0",
+    "term": "The Vargas",
+    "meaning": "Vicus Varga's crime family.",
+    "category": "Organizations"
+  },
+  {
+    "id": "mafia",
+    "priority": "P0",
+    "term": "Mafia",
+    "meaning": "Organized crime faction offering assignments and illicit services.",
+    "category": "Organizations"
+  },
+  {
+    "id": "prosecutors-office",
+    "priority": "P1",
+    "term": "Prosecutor's Office",
+    "meaning": "Public prosecution authority.",
+    "category": "Institutions"
+  },
+  {
+    "id": "professionalism",
+    "priority": "P0",
+    "term": "Professionalism",
+    "meaning": "Employee competence statistic, not conduct or courtesy.",
+    "category": "Mechanics"
+  },
+  {
+    "id": "stripes",
+    "priority": "P0",
+    "term": "Stripes",
+    "meaning": "Employee promotion marks; the internal key is Badges.",
+    "category": "Mechanics"
+  },
+  {
+    "id": "officer",
+    "priority": "P0",
+    "term": "Officer",
+    "meaning": "Police employee dispatched to calls; distinct from a detective.",
+    "category": "Roles"
+  },
+  {
+    "id": "detective",
+    "priority": "P0",
+    "term": "Detective",
+    "meaning": "Police employee assigned to investigations.",
+    "category": "Roles"
+  },
+  {
+    "id": "swat",
+    "priority": "P0",
+    "term": "SWAT",
+    "meaning": "Specialized police unit dispatched as support.",
+    "category": "Roles"
+  },
+  {
+    "id": "paddy-wagon",
+    "priority": "P0",
+    "term": "Paddy Wagon",
+    "meaning": "Police prisoner transport vehicle.",
+    "category": "Equipment"
+  },
+  {
+    "id": "shift",
+    "priority": "P0",
+    "term": "Shift",
+    "meaning": "Employee work group, identified as A or B.",
+    "category": "Mechanics"
+  },
+  {
+    "id": "job-slot",
+    "priority": "P1",
+    "term": "Job Slot",
+    "meaning": "Authorized staffing capacity for an officer or detective.",
+    "category": "Mechanics"
+  },
+  {
+    "id": "reinforcements",
+    "priority": "P0",
+    "term": "Reinforcements",
+    "meaning": "Additional officers requested during a call.",
+    "category": "Mechanics"
+  },
+  {
+    "id": "false-alarm",
+    "priority": "P1",
+    "term": "False Alarm",
+    "meaning": "Reported incident with no actual crime requiring intervention.",
+    "category": "Mechanics"
+  },
+  {
+    "id": "investigation",
+    "priority": "P0",
+    "term": "Investigation",
+    "meaning": "Detective case involving evidence frames and suspect identification.",
+    "category": "Mechanics"
+  },
+  {
+    "id": "frame",
+    "priority": "P0",
+    "term": "Frame",
+    "meaning": "Illustrated version of events in an investigation; select the correct frames and arrange them chronologically.",
+    "category": "Mechanics"
+  },
+  {
+    "id": "suspect",
+    "priority": "P0",
+    "term": "Suspect",
+    "meaning": "Person suspected in a case; distinguish from a confirmed offender.",
+    "category": "Roles"
+  },
+  {
+    "id": "offender",
+    "priority": "P1",
+    "term": "Offender",
+    "meaning": "Person responsible for the reported offense.",
+    "category": "Roles"
+  },
+  {
+    "id": "lead-investigator",
+    "priority": "P1",
+    "term": "Lead investigator",
+    "meaning": "Detective leading the arrest team.",
+    "category": "Roles"
+  },
+  {
+    "id": "snitch",
+    "priority": "P0",
+    "term": "Snitch",
+    "meaning": "Paid informant within the police staff.",
+    "category": "Roles"
+  },
+  {
+    "id": "informant",
+    "priority": "P1",
+    "term": "Informant",
+    "meaning": "Source of intelligence for an investigation or the final assault.",
+    "category": "Roles"
+  },
+  {
+    "id": "municipal-assignment",
+    "priority": "P1",
+    "term": "Municipal Assignment",
+    "meaning": "Assignment from City Hall.",
+    "category": "Mechanics"
+  },
+  {
+    "id": "mafia-assignment",
+    "priority": "P1",
+    "term": "Mafia Assignment",
+    "meaning": "Assignment performed for organized crime.",
+    "category": "Mechanics"
+  },
+  {
+    "id": "crime-trap",
+    "priority": "P1",
+    "term": "Crime Trap",
+    "meaning": "Mafia service using a staged call to set a trap.",
+    "category": "Mechanics"
+  },
+  {
+    "id": "investigation-trap",
+    "priority": "P1",
+    "term": "Investigation Trap",
+    "meaning": "Mafia service using an investigation to set a trap.",
+    "category": "Mechanics"
+  },
+  {
+    "id": "hearing",
+    "priority": "P0",
+    "term": "Hearing",
+    "meaning": "Formal questioning by prosecutors about a police operation.",
+    "category": "Mechanics"
+  },
+  {
+    "id": "political-views",
+    "priority": "P0",
+    "term": "Political views",
+    "meaning": "Employee allegiance in the Rogers–Robespierre struggle.",
+    "category": "Mechanics"
+  },
+  {
+    "id": "assault-operation",
+    "priority": "P0",
+    "term": "Assault",
+    "meaning": "Planned tactical attack in the finale; distinct from the crime category Assault.",
+    "category": "Mechanics"
+  },
+  {
+    "id": "assaulter",
+    "priority": "P1",
+    "term": "Assaulter",
+    "meaning": "Member of the finale's assault team.",
+    "category": "Roles"
+  },
+  {
+    "id": "breacher",
+    "priority": "P1",
+    "term": "Breacher",
+    "meaning": "Assault specialist who forces entry.",
+    "category": "Roles"
+  },
+  {
+    "id": "sniper",
+    "priority": "P1",
+    "term": "Sniper",
+    "meaning": "Long-range marksman in the assault team.",
+    "category": "Roles"
+  },
+  {
+    "id": "water-assaulter",
+    "priority": "P1",
+    "term": "Water Assaulter",
+    "meaning": "Assault specialist deployed by water.",
+    "category": "Roles"
+  },
+  {
+    "id": "team-leader",
+    "priority": "P1",
+    "term": "Team Leader",
+    "meaning": "Commander of the assault squad.",
+    "category": "Roles"
+  },
+  {
+    "id": "armored-vehicle",
+    "priority": "P1",
+    "term": "Armored Vehicle",
+    "meaning": "Armored support for the finale's assault.",
+    "category": "Equipment"
+  },
+  {
+    "id": "mercutio-pond",
+    "priority": "P1",
+    "term": "Mercutio Pond",
+    "meaning": "Landmark on the finale's tactical map.",
+    "category": "Places"
+  },
+  {
+    "id": "iago-stadium",
+    "priority": "P1",
+    "term": "Iago Stadium",
+    "meaning": "Landmark on the finale's tactical map.",
+    "category": "Places"
+  },
+  {
+    "id": "chaffee-house",
+    "priority": "P0",
+    "term": "Chaffee House Restaurant",
+    "meaning": "Chaffee's restaurant and a finale assault target.",
+    "category": "Places"
+  },
+  {
+    "id": "st-johns-cathedral",
+    "priority": "P1",
+    "term": "St. John's Cathedral",
+    "meaning": "Freeburg cathedral.",
+    "category": "Places"
+  },
+  {
+    "id": "university-of-freeburg",
+    "priority": "P1",
+    "term": "University of Freeburg",
+    "meaning": "Freeburg university.",
+    "category": "Places"
+  },
+  {
+    "id": "museum-of-feelings",
+    "priority": "P1",
+    "term": "Museum of Feelings and Fine Art",
+    "meaning": "Freeburg museum.",
+    "category": "Places"
+  },
+  {
+    "id": "corn-monument",
+    "priority": "P1",
+    "term": "Corn Monument",
+    "meaning": "Freeburg landmark.",
+    "category": "Places"
+  },
+  {
+    "id": "atticus-tower",
+    "priority": "P1",
+    "term": "Atticus Tower",
+    "meaning": "Named building in Freeburg.",
+    "category": "Places"
+  },
+  {
+    "id": "bank-of-freeburg",
+    "priority": "P1",
+    "term": "Bank of Freeburg",
+    "meaning": "Named bank in Freeburg.",
+    "category": "Places"
+  },
+  {
+    "id": "rubinovich-casino",
+    "priority": "P1",
+    "term": "Rubinovich Casino",
+    "meaning": "Named casino in Freeburg.",
+    "category": "Places"
+  },
+  {
+    "id": "brodvell-asylum",
+    "priority": "P1",
+    "term": "Brodvell Asylum",
+    "meaning": "Named asylum in Freeburg.",
+    "category": "Places"
+  },
+  {
+    "id": "desire-park",
+    "priority": "P1",
+    "term": "Desire Park",
+    "meaning": "Named park in Freeburg.",
+    "category": "Places"
+  },
+  {
+    "id": "diamond-dogs",
+    "priority": "P1",
+    "term": "Diamond Dogs State Penitentiary",
+    "meaning": "Named prison.",
+    "category": "Places"
+  },
+  {
+    "id": "freeburg-tribune",
+    "priority": "P1",
+    "term": "Freeburg Tribune",
+    "meaning": "Local newspaper.",
+    "category": "Media"
+  },
+  {
+    "id": "red-masks",
+    "priority": "P1",
+    "term": "The Red Masks",
+    "meaning": "Criminal gang.",
+    "category": "Organizations"
+  },
+  {
+    "id": "atala-funeral-home",
+    "priority": "P1",
+    "term": "Atala Funeral Home",
+    "meaning": "Funeral business and the name of a criminal gang.",
+    "category": "Organizations"
+  },
+  {
+    "id": "keylesses",
+    "priority": "P1",
+    "term": "Keylesses",
+    "meaning": "Criminal gang.",
+    "category": "Organizations"
+  },
+  {
+    "id": "the-church-gang",
+    "priority": "P1",
+    "term": "The Church",
+    "meaning": "Criminal gang; distinguish this gang name from the religious institution in context.",
+    "category": "Organizations"
+  },
+  {
+    "id": "snow-warriors",
+    "priority": "P1",
+    "term": "Snow Warriors",
+    "meaning": "Criminal gang.",
+    "category": "Organizations"
+  },
+  {
+    "id": "pagangsters",
+    "priority": "P1",
+    "term": "The Pagangsters",
+    "meaning": "Criminal gang; the name blends pagan and gangsters.",
+    "category": "Organizations"
+  },
+  {
+    "id": "wheels-of-empire",
+    "priority": "P1",
+    "term": "Wheels of Empire",
+    "meaning": "Criminal gang.",
+    "category": "Organizations"
+  },
+  {
+    "id": "uterus-magna",
+    "priority": "P1",
+    "term": "Uterus Magna",
+    "meaning": "Criminal gang.",
+    "category": "Organizations"
+  },
+  {
+    "id": "traveling-circus",
+    "priority": "P1",
+    "term": "Traveling Circus",
+    "meaning": "Criminal gang.",
+    "category": "Organizations"
+  },
+  {
+    "id": "guardian-angels",
+    "priority": "P1",
+    "term": "Guardian Angels",
+    "meaning": "Criminal gang.",
+    "category": "Organizations"
+  },
+  {
+    "id": "flesh-and-bone",
+    "priority": "P1",
+    "term": "Flesh and Bone",
+    "meaning": "Criminal gang.",
+    "category": "Organizations"
+  },
+  {
+    "id": "story-mode",
+    "priority": "P1",
+    "term": "Story",
+    "meaning": "Narrative campaign mode.",
+    "category": "Modes"
+  },
+  {
+    "id": "sandbox",
+    "priority": "P1",
+    "term": "Sandbox",
+    "meaning": "Alternate game mode; employees can be renamed.",
+    "category": "Modes"
+  },
+  {
+    "id": "cop0001",
+    "priority": "P1",
+    "term": "Victor Buttinsky",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0002",
+    "priority": "P1",
+    "term": "Martin Robbins",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0003",
+    "priority": "P1",
+    "term": "Buck Yancey",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0004",
+    "priority": "P1",
+    "term": "Hideo Sogo",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0005",
+    "priority": "P1",
+    "term": "Frances Burch",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0006",
+    "priority": "P1",
+    "term": "Aliasghar Samadi",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0007",
+    "priority": "P1",
+    "term": "Richard Van Dahl",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0008",
+    "priority": "P1",
+    "term": "Jeffery Gardner",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0009",
+    "priority": "P1",
+    "term": "Jill Austin",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0010",
+    "priority": "P1",
+    "term": "Kin Tsubaki",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0011",
+    "priority": "P1",
+    "term": "Lee Song",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0012",
+    "priority": "P1",
+    "term": "Rick Cougaranis",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0013",
+    "priority": "P1",
+    "term": "Michael Lampard",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0014",
+    "priority": "P1",
+    "term": "Victor Vasques",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0015",
+    "priority": "P1",
+    "term": "Sasha Strong",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0016",
+    "priority": "P1",
+    "term": "Roberta Timpson",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0017",
+    "priority": "P1",
+    "term": "Frances Burch Jr.",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0018",
+    "priority": "P1",
+    "term": "Hideo Kojo",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0019",
+    "priority": "P1",
+    "term": "Maksim Powers",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0020",
+    "priority": "P1",
+    "term": "Curtis Adams",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0021",
+    "priority": "P1",
+    "term": "Daniel Mefford",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0022",
+    "priority": "P1",
+    "term": "Kyle Tremaine",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0023",
+    "priority": "P1",
+    "term": "Aaron Stovall",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0024",
+    "priority": "P1",
+    "term": "Frank Woodard",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0025",
+    "priority": "P1",
+    "term": "Antonio Franco",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0026",
+    "priority": "P1",
+    "term": "Linda Purdy",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0027",
+    "priority": "P1",
+    "term": "Janice Grant",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0028",
+    "priority": "P1",
+    "term": "Casey Cooper",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0029",
+    "priority": "P1",
+    "term": "Carmen Brock",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0030",
+    "priority": "P1",
+    "term": "Joan Sterling",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0031",
+    "priority": "P1",
+    "term": "Donnie Coleman",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0032",
+    "priority": "P1",
+    "term": "Fred Gilbert",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0033",
+    "priority": "P1",
+    "term": "Bert Steele",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0034",
+    "priority": "P1",
+    "term": "Jonathon Bush",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0035",
+    "priority": "P1",
+    "term": "Clifton Higgins",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0036",
+    "priority": "P1",
+    "term": "Nanami Kochi",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0037",
+    "priority": "P1",
+    "term": "Zachary Goodwin",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0038",
+    "priority": "P1",
+    "term": "Marta Roy",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0039",
+    "priority": "P1",
+    "term": "Marcia Price",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0040",
+    "priority": "P1",
+    "term": "Mohammed Quintana",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0041",
+    "priority": "P1",
+    "term": "Bertram Prado",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0042",
+    "priority": "P1",
+    "term": "Wilfredo Rocha",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0043",
+    "priority": "P1",
+    "term": "Adrian Cain",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0044",
+    "priority": "P1",
+    "term": "Stijn Floridor",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0045",
+    "priority": "P1",
+    "term": "Colin Oscar-Peterson",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0046",
+    "priority": "P1",
+    "term": "Samuel Williams",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0047",
+    "priority": "P1",
+    "term": "Matthew Hollinger",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0048",
+    "priority": "P1",
+    "term": "Haruyo Asano",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0049",
+    "priority": "P1",
+    "term": "Eileen Curtis",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0050",
+    "priority": "P1",
+    "term": "Elizabeth Frazer",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0051",
+    "priority": "P1",
+    "term": "Brandi Bailey",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0052",
+    "priority": "P1",
+    "term": "Elizabeth Little",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0053",
+    "priority": "P1",
+    "term": "Teresa Chavez",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0054",
+    "priority": "P1",
+    "term": "Sarah Millsap",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0055",
+    "priority": "P1",
+    "term": "Patricia Anderson",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0056",
+    "priority": "P1",
+    "term": "Shantell Middleton",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0057",
+    "priority": "P1",
+    "term": "Sherry Huff",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0058",
+    "priority": "P1",
+    "term": "Elisa Koenig",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0059",
+    "priority": "P1",
+    "term": "Chloe Numata",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0060",
+    "priority": "P1",
+    "term": "Tamae Sugiura",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0061",
+    "priority": "P1",
+    "term": "Sanae Iwase",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0062",
+    "priority": "P1",
+    "term": "Riyoka Murata",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0063",
+    "priority": "P1",
+    "term": "Ping Chin",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0064",
+    "priority": "P1",
+    "term": "Ken Oshiro",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0065",
+    "priority": "P1",
+    "term": "Norito Ozaki",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0066",
+    "priority": "P1",
+    "term": "Naruto Kodou",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0067",
+    "priority": "P1",
+    "term": "Michiya Koizumi",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0068",
+    "priority": "P1",
+    "term": "Yuji Sanu",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0069",
+    "priority": "P1",
+    "term": "Leslie King",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0070",
+    "priority": "P1",
+    "term": "Nika Syahovich",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0071",
+    "priority": "P1",
+    "term": "George Mitchell",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0072",
+    "priority": "P1",
+    "term": "Adam Gist",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0073",
+    "priority": "P1",
+    "term": "Glenn Gay",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0074",
+    "priority": "P1",
+    "term": "Albert Daniel",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0075",
+    "priority": "P1",
+    "term": "Edward Vasilev",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0076",
+    "priority": "P1",
+    "term": "Donald Stokes",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0077",
+    "priority": "P1",
+    "term": "Justin Flores",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0078",
+    "priority": "P1",
+    "term": "Taigo Ine",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0079",
+    "priority": "P1",
+    "term": "George Gorshkov",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0080",
+    "priority": "P1",
+    "term": "Adam Jensen",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0081",
+    "priority": "P1",
+    "term": "Samuel Kubota",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0082",
+    "priority": "P1",
+    "term": "Kitaru Hidaka",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0083",
+    "priority": "P1",
+    "term": "Ling Fang",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0084",
+    "priority": "P1",
+    "term": "Johny Iwamoto",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0085",
+    "priority": "P1",
+    "term": "Marcin Zagrodzki",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0086",
+    "priority": "P1",
+    "term": "Jonathan Roth",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0087",
+    "priority": "P1",
+    "term": "Jonathan Fahl",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0088",
+    "priority": "P1",
+    "term": "Maximilian Austin",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0089",
+    "priority": "P1",
+    "term": "Brody Pope",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0090",
+    "priority": "P1",
+    "term": "Ryan Darnell",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0091",
+    "priority": "P1",
+    "term": "Alpan Yildirim",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0092",
+    "priority": "P1",
+    "term": "Ricky L. Darius",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0093",
+    "priority": "P1",
+    "term": "Redd Wolfe",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0094",
+    "priority": "P1",
+    "term": "Max S. Feinberg",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0095",
+    "priority": "P1",
+    "term": "Robert Trebor",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0096",
+    "priority": "P1",
+    "term": "Mother Baker",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0097",
+    "priority": "P1",
+    "term": "Brittany Alejandro",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0098",
+    "priority": "P1",
+    "term": "Lisa Simpson",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0099",
+    "priority": "P1",
+    "term": "Karri Hunter",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0100",
+    "priority": "P1",
+    "term": "Robert Trebor",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0101",
+    "priority": "P1",
+    "term": "Antonio Lazarini",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0102",
+    "priority": "P1",
+    "term": "Michael G. Scott",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0103",
+    "priority": "P1",
+    "term": "Marcus Nordlander",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0104",
+    "priority": "P1",
+    "term": "Creed Ironrose",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0105",
+    "priority": "P1",
+    "term": "Jay J-Boogie",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0106",
+    "priority": "P1",
+    "term": "Marcus Krause",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0107",
+    "priority": "P1",
+    "term": "Robert Magnamara Jr.",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0108",
+    "priority": "P1",
+    "term": "Caleb Forney",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0109",
+    "priority": "P1",
+    "term": "Sean Chivers",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0110",
+    "priority": "P1",
+    "term": "Melissa Spain",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0111",
+    "priority": "P1",
+    "term": "Adele Gauthier",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0112",
+    "priority": "P1",
+    "term": "Tina Kennedy",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0113",
+    "priority": "P1",
+    "term": "Nellie O'Sullivan",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0114",
+    "priority": "P1",
+    "term": "Tina Fontenot",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0115",
+    "priority": "P1",
+    "term": "Beverly Best",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0116",
+    "priority": "P1",
+    "term": "Barbara Mixon",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0117",
+    "priority": "P1",
+    "term": "Alice Crosby",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0118",
+    "priority": "P1",
+    "term": "Gaye Castile",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0119",
+    "priority": "P1",
+    "term": "Sharon Morris",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0120",
+    "priority": "P1",
+    "term": "Heather Griffith",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0121",
+    "priority": "P1",
+    "term": "Elysia Pavlovena",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0122",
+    "priority": "P1",
+    "term": "Nicole Smith",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0123",
+    "priority": "P1",
+    "term": "Kathy Mazza",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0124",
+    "priority": "P1",
+    "term": "Mai Wuggles",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0125",
+    "priority": "P1",
+    "term": "Mai Bastian",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0126",
+    "priority": "P1",
+    "term": "Gage Hayter",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0127",
+    "priority": "P1",
+    "term": "Jim Kolesar",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0128",
+    "priority": "P1",
+    "term": "Mark Fischbach",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0129",
+    "priority": "P1",
+    "term": "Sonny Bonds",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0130",
+    "priority": "P1",
+    "term": "Samuel Read",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0131",
+    "priority": "P1",
+    "term": "Ryan Hoskin",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0132",
+    "priority": "P1",
+    "term": "Tim Obie",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0133",
+    "priority": "P1",
+    "term": "Justin Davis",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0134",
+    "priority": "P1",
+    "term": "Olivia White",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0135",
+    "priority": "P1",
+    "term": "Elodie Antanashi",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0136",
+    "priority": "P1",
+    "term": "Jake Rushing",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0137",
+    "priority": "P1",
+    "term": "Farty McDuck",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0138",
+    "priority": "P1",
+    "term": "Sam McSpankley",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0139",
+    "priority": "P1",
+    "term": "Halley Orion",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0140",
+    "priority": "P1",
+    "term": "Sven Yorgenson",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0141",
+    "priority": "P1",
+    "term": "Peter Mun",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0142",
+    "priority": "P1",
+    "term": "Gabriel Johnson",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0143",
+    "priority": "P1",
+    "term": "Harold Calhoun",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0144",
+    "priority": "P1",
+    "term": "Maximilian Bloomingdale",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0145",
+    "priority": "P1",
+    "term": "Oleg Belozeroff",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0146",
+    "priority": "P1",
+    "term": "Ricardo Megadopolous",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0147",
+    "priority": "P1",
+    "term": "Hanlan O'Hanrahanan",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0148",
+    "priority": "P1",
+    "term": "Tom Roy",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0149",
+    "priority": "P1",
+    "term": "Julian Godbomber",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0150",
+    "priority": "P1",
+    "term": "James Wilkinson",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0151",
+    "priority": "P1",
+    "term": "Susie Gibbons",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0152",
+    "priority": "P1",
+    "term": "Margaret Chavers",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0153",
+    "priority": "P1",
+    "term": "Marguerite Barton",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0154",
+    "priority": "P1",
+    "term": "Tony Baloney",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0155",
+    "priority": "P1",
+    "term": "PC Playtonic",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0156",
+    "priority": "P1",
+    "term": "Juhana Jaaksi",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0157",
+    "priority": "P1",
+    "term": "Edith Forbes",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0158",
+    "priority": "P1",
+    "term": "Jonathan Hoad",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0159",
+    "priority": "P1",
+    "term": "Donna Fitzsimmons",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0160",
+    "priority": "P1",
+    "term": "Scott Huang",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0161",
+    "priority": "P1",
+    "term": "Crystal McCoy",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0162",
+    "priority": "P1",
+    "term": "Debora Proctor",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0163",
+    "priority": "P1",
+    "term": "Andre Donut",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0164",
+    "priority": "P1",
+    "term": "Andrea Adams",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0165",
+    "priority": "P1",
+    "term": "Luka Chovich",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0166",
+    "priority": "P1",
+    "term": "Tyler Robbins",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0167",
+    "priority": "P1",
+    "term": "Tim McDonald",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0168",
+    "priority": "P1",
+    "term": "Jackie Kemp",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0169",
+    "priority": "P1",
+    "term": "Jan Kojak",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0170",
+    "priority": "P1",
+    "term": "Chris Lovasz",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0171",
+    "priority": "P1",
+    "term": "Larry Petska",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0172",
+    "priority": "P1",
+    "term": "James Burey",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0173",
+    "priority": "P1",
+    "term": "Sebastian Sevchenko",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0174",
+    "priority": "P1",
+    "term": "Phyllis Dowell",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0175",
+    "priority": "P1",
+    "term": "George Crombie",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0176",
+    "priority": "P1",
+    "term": "Ivan Durak",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0177",
+    "priority": "P1",
+    "term": "Sharon Flowers",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop0178",
+    "priority": "P1",
+    "term": "Salik Persy",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0001",
+    "priority": "P1",
+    "term": "Johnathan Beasley",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0002",
+    "priority": "P1",
+    "term": "Lyndon Moser",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0003",
+    "priority": "P1",
+    "term": "John Davenport",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0004",
+    "priority": "P1",
+    "term": "Nick Hunter",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0005",
+    "priority": "P1",
+    "term": "Laura Mole",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0006",
+    "priority": "P1",
+    "term": "Tony De Britto",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0007",
+    "priority": "P1",
+    "term": "Jack Rositski",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0008",
+    "priority": "P1",
+    "term": "Phil Clements",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0009",
+    "priority": "P1",
+    "term": "Lyman Skinner",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0010",
+    "priority": "P1",
+    "term": "Anna Sandstrom",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0011",
+    "priority": "P1",
+    "term": "James Jackson",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0012",
+    "priority": "P1",
+    "term": "Peter Vickers",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0013",
+    "priority": "P1",
+    "term": "Sandra Nava",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0014",
+    "priority": "P1",
+    "term": "Tomas Sellers",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0015",
+    "priority": "P1",
+    "term": "Harry Hall",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0016",
+    "priority": "P1",
+    "term": "Todd Morgan",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0017",
+    "priority": "P1",
+    "term": "Keith Coleman",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0018",
+    "priority": "P1",
+    "term": "Mark Moody",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0019",
+    "priority": "P1",
+    "term": "Lyndsey Zeigler",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0020",
+    "priority": "P1",
+    "term": "Benny Cross",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0021",
+    "priority": "P1",
+    "term": "Rodolfo Armstrong",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0022",
+    "priority": "P1",
+    "term": "Kenneth Wise",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0023",
+    "priority": "P1",
+    "term": "Chauncey Newberry",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0024",
+    "priority": "P1",
+    "term": "Samuel Sope",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0025",
+    "priority": "P1",
+    "term": "Markus Yessel",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0026",
+    "priority": "P1",
+    "term": "Milton Walmsley",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0027",
+    "priority": "P1",
+    "term": "Javier Fouse",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0028",
+    "priority": "P1",
+    "term": "Robert Sharrow",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0029",
+    "priority": "P1",
+    "term": "Boris Akers",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0030",
+    "priority": "P1",
+    "term": "Gene Tarr",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0031",
+    "priority": "P1",
+    "term": "Ni Lai",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0032",
+    "priority": "P1",
+    "term": "Jim Kang",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0033",
+    "priority": "P1",
+    "term": "Dong Mai",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0034",
+    "priority": "P1",
+    "term": "Ryan Casey",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0035",
+    "priority": "P1",
+    "term": "Shirley Johnson",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0036",
+    "priority": "P1",
+    "term": "Adelaide Anderson",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0037",
+    "priority": "P1",
+    "term": "Dennis Wolf",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0038",
+    "priority": "P1",
+    "term": "Douglas Wolf",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0039",
+    "priority": "P1",
+    "term": "George Treadaway",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0040",
+    "priority": "P1",
+    "term": "Freddie Williams",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0041",
+    "priority": "P1",
+    "term": "Matthew Marlow",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0042",
+    "priority": "P1",
+    "term": "Sam Kodou",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0043",
+    "priority": "P1",
+    "term": "Suhei Kanou",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0044",
+    "priority": "P1",
+    "term": "Art Gordin",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0045",
+    "priority": "P1",
+    "term": "Johny Iron",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0046",
+    "priority": "P1",
+    "term": "Cecilia Soliz",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0047",
+    "priority": "P1",
+    "term": "Cynthia Ames",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0048",
+    "priority": "P1",
+    "term": "Lyra Turner",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0049",
+    "priority": "P1",
+    "term": "Alex Porter",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0050",
+    "priority": "P1",
+    "term": "Joshua E. Harr",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0051",
+    "priority": "P1",
+    "term": "Erik Banner",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0052",
+    "priority": "P1",
+    "term": "Vince Clortho",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0053",
+    "priority": "P1",
+    "term": "Mary Baysinger",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0054",
+    "priority": "P1",
+    "term": "Dr. Debbie Flagella",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0055",
+    "priority": "P1",
+    "term": "Bertha Billups",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0056",
+    "priority": "P1",
+    "term": "Ruby Simms",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0057",
+    "priority": "P1",
+    "term": "Margaret Belcher",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0058",
+    "priority": "P1",
+    "term": "Kathie Johnson",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0059",
+    "priority": "P1",
+    "term": "George Carson",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0060",
+    "priority": "P1",
+    "term": "Teresa Weaver",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0061",
+    "priority": "P1",
+    "term": "Frank Drebin",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0062",
+    "priority": "P1",
+    "term": "Bork Glasgow",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0063",
+    "priority": "P1",
+    "term": "Jack Papworth",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0064",
+    "priority": "P1",
+    "term": "Tim Luckett",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0065",
+    "priority": "P1",
+    "term": "Alfonso de Lózar",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0066",
+    "priority": "P1",
+    "term": "Piotr Kociubiński",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0067",
+    "priority": "P1",
+    "term": "Justin Case",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0068",
+    "priority": "P1",
+    "term": "James Winebarger",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0069",
+    "priority": "P1",
+    "term": "Oyemushan Oleho",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0070",
+    "priority": "P1",
+    "term": "Richard Kuzma",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0071",
+    "priority": "P1",
+    "term": "Helen Bowling",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0072",
+    "priority": "P1",
+    "term": "Tomas Schmeling",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "det0073",
+    "priority": "P1",
+    "term": "Rachel Ledesma",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1001",
+    "priority": "P1",
+    "term": "William Adama",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1002",
+    "priority": "P1",
+    "term": "Aric Barcelona",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1003",
+    "priority": "P1",
+    "term": "Odin Beard",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1004",
+    "priority": "P1",
+    "term": "Blake Lakewood",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1005",
+    "priority": "P1",
+    "term": "Chand Svare Ghei",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1006",
+    "priority": "P1",
+    "term": "Charles Cecil",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1007",
+    "priority": "P1",
+    "term": "Chasen Chandler",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1008",
+    "priority": "P1",
+    "term": "Chris Guerin",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1009",
+    "priority": "P1",
+    "term": "Damon Trouve",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1010",
+    "priority": "P1",
+    "term": "Dan Charleston",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1011",
+    "priority": "P1",
+    "term": "Dave Hatton",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1012",
+    "priority": "P1",
+    "term": "Samuel Kaen",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1013",
+    "priority": "P1",
+    "term": "Dennis Klass",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1014",
+    "priority": "P1",
+    "term": "Devlin Hernke",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1015",
+    "priority": "P1",
+    "term": "Eamonn Glenn",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1016",
+    "priority": "P1",
+    "term": "Elias Vella",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1017",
+    "priority": "P1",
+    "term": "Eric Grimes",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1018",
+    "priority": "P1",
+    "term": "Felix Beckmann",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1019",
+    "priority": "P1",
+    "term": "Frank Scanlon",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1020",
+    "priority": "P1",
+    "term": "Fredrik Aberg",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1021",
+    "priority": "P1",
+    "term": "Grizzly McNally",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1022",
+    "priority": "P1",
+    "term": "Haneiro Perez",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1023",
+    "priority": "P1",
+    "term": "Herbert Matthews Degar",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1024",
+    "priority": "P1",
+    "term": "Jamie Ellis",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1025",
+    "priority": "P1",
+    "term": "Jeffrey Kingston",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1026",
+    "priority": "P1",
+    "term": "Jim Kendall",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1027",
+    "priority": "P1",
+    "term": "Jonathan Caddy",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1028",
+    "priority": "P1",
+    "term": "Jonathan Gillette",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1029",
+    "priority": "P1",
+    "term": "Joshua Smith",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1030",
+    "priority": "P1",
+    "term": "Judas Drake",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1031",
+    "priority": "P1",
+    "term": "Juliano Simonetti",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1032",
+    "priority": "P1",
+    "term": "Justin Vermillion",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1033",
+    "priority": "P1",
+    "term": "Kunihiko Ozaki",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1034",
+    "priority": "P1",
+    "term": "Lake Kubilius",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1035",
+    "priority": "P1",
+    "term": "Liam Dodd",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1036",
+    "priority": "P1",
+    "term": "Lukas Daniel Klausner",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1037",
+    "priority": "P1",
+    "term": "Michael Foxman",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1038",
+    "priority": "P1",
+    "term": "Michael Shaw",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1039",
+    "priority": "P1",
+    "term": "Mike Quach",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1040",
+    "priority": "P1",
+    "term": "Ned Bukarica",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1041",
+    "priority": "P1",
+    "term": "Nestor Aquino",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1042",
+    "priority": "P1",
+    "term": "Nikos Cintron",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1043",
+    "priority": "P1",
+    "term": "Nor Azman",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1044",
+    "priority": "P1",
+    "term": "Paul Cook",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1045",
+    "priority": "P1",
+    "term": "Poots McGillicuddy",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1046",
+    "priority": "P1",
+    "term": "Roscoe Revek",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1047",
+    "priority": "P1",
+    "term": "Rex Kwan-Do",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1048",
+    "priority": "P1",
+    "term": "Scott Hutcheson",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1049",
+    "priority": "P1",
+    "term": "Silvio Meile",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1050",
+    "priority": "P1",
+    "term": "Stanislav Ca'Botta",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1051",
+    "priority": "P1",
+    "term": "Stephen Maryniak",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1052",
+    "priority": "P1",
+    "term": "Thomas S Chang",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1053",
+    "priority": "P1",
+    "term": "Tagard McStone",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1054",
+    "priority": "P1",
+    "term": "Tommy Everts",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1055",
+    "priority": "P1",
+    "term": "Daniel Beardsell",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1056",
+    "priority": "P1",
+    "term": "Geoffrey Silk",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1057",
+    "priority": "P1",
+    "term": "Jon Shannow",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1058",
+    "priority": "P1",
+    "term": "Joshua Giuliano",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1059",
+    "priority": "P1",
+    "term": "Rick Dixon",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1060",
+    "priority": "P1",
+    "term": "Robert Korden",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1061",
+    "priority": "P1",
+    "term": "Ryan Underwood",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1062",
+    "priority": "P1",
+    "term": "William Taylor",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "cop1063",
+    "priority": "P1",
+    "term": "Chankit Pongdhana",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Police staff"
+  },
+  {
+    "id": "emma",
+    "priority": "P0",
+    "term": "Emma",
+    "meaning": "Female; she/her. Jack's secretary.",
+    "category": "Characters"
+  },
+  {
+    "id": "martin-stett",
+    "priority": "P0",
+    "term": "Martin Stett",
+    "meaning": "Male; he/him. Jack's replacement deputy after Kendrick.",
+    "category": "Characters"
+  },
+  {
+    "id": "ethan-palmer",
+    "priority": "P0",
+    "term": "Ethan Palmer",
+    "meaning": "Male; he/him. Federal agent investigating the Dentist murders.",
+    "category": "Characters"
+  },
+  {
+    "id": "kruchinsky",
+    "priority": "P1",
+    "term": "Dr. Kruchinsky",
+    "meaning": "Gender/pronouns unknown; neutral wording. Jack's doctor.",
+    "category": "Characters"
+  },
+  {
+    "id": "steve",
+    "priority": "P1",
+    "term": "Steve",
+    "meaning": "Male; he/him. Jehovah's Witness visiting Jack.",
+    "category": "Characters"
+  },
+  {
+    "id": "sand-driver",
+    "priority": "P1",
+    "term": "Man (ranch driver)",
+    "meaning": "Male; pronouns unknown; neutral reference. Unnamed driver taking Jack to the ranch.",
+    "category": "Characters"
+  },
+  {
+    "id": "waitress-scene",
+    "priority": "P1",
+    "term": "Waitress",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Restaurant waitress addressed as Monica.",
+    "category": "Characters"
+  },
+  {
+    "id": "agent-avrahami",
+    "priority": "P1",
+    "term": "Agent Avrahami",
+    "meaning": "Male; pronouns unestablished; neutral reference. Speaker labelled FEDERAL 1.",
+    "category": "Characters"
+  },
+  {
+    "id": "agent-roberts",
+    "priority": "P1",
+    "term": "Agent Roberts",
+    "meaning": "Male; pronouns unestablished; neutral reference. Speaker labelled FEDERAL 2.",
+    "category": "Characters"
+  },
+  {
+    "id": "hospital-nurse",
+    "priority": "P1",
+    "term": "Nurse",
+    "meaning": "Gender/pronouns unknown; neutral wording. Unnamed hospital speaker.",
+    "category": "Characters"
+  },
+  {
+    "id": "news-anchor",
+    "priority": "P1",
+    "term": "News Anchor",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Characters"
+  },
+  {
+    "id": "security-officer",
+    "priority": "P1",
+    "term": "Security Officer",
+    "meaning": "Gender/pronouns unknown; neutral wording. Speaker announcing Jack's arrival.",
+    "category": "Characters"
+  },
+  {
+    "id": "maitre",
+    "priority": "P1",
+    "term": "Maître",
+    "meaning": "Gender/pronouns unknown; neutral wording. Speaker refusing Jack admission to a private club.",
+    "category": "Characters"
+  },
+  {
+    "id": "original-dentist",
+    "priority": "P0",
+    "term": "The Dentist",
+    "meaning": "Male; he/him. Original serial killer, distinct from the Freeburg copycat; his death is disclosed only later.",
+    "category": "Characters"
+  },
+  {
+    "id": "jordan-dawson",
+    "priority": "P0",
+    "term": "Jordan Dawson",
+    "meaning": "Female; she/her. Copycat behind the new Dentist murders. Preserve the concealed identity and early investigators' mistaken male profile.",
+    "category": "Characters"
+  },
+  {
+    "id": "ron-atticus",
+    "priority": "P1",
+    "term": "Ron Atticus",
+    "meaning": "Gender/pronouns unknown; neutral wording. Head of Atticus Corp.",
+    "category": "Characters"
+  },
+  {
+    "id": "bishop-of-freeburg",
+    "priority": "P1",
+    "term": "The Bishop of Freeburg",
+    "meaning": "Male; pronouns unestablished; neutral wording. Church contact offering religious services.",
+    "category": "Characters"
+  },
+  {
+    "id": "avi-carlos",
+    "priority": "P1",
+    "term": "Avi Carlos",
+    "meaning": "Gender/pronouns unknown; neutral wording. Labor Union contact.",
+    "category": "Characters"
+  },
+  {
+    "id": "atticus-corp",
+    "priority": "P1",
+    "term": "Atticus Corp.",
+    "meaning": "Corporation offering assignments, staffing support and other services.",
+    "category": "Organizations"
+  },
+  {
+    "id": "labor-union",
+    "priority": "P1",
+    "term": "The Labor Union",
+    "meaning": "Organization offering police employment and political services.",
+    "category": "Organizations"
+  },
+  {
+    "id": "church-institution",
+    "priority": "P1",
+    "term": "The Church",
+    "meaning": "Religious institution offering services through the Bishop of Freeburg; distinct from the gang of the same name.",
+    "category": "Organizations"
+  },
+  {
+    "id": "church-thirteenth-coming",
+    "priority": "P1",
+    "term": "Church of the 13th Coming of Christ",
+    "meaning": "Religious group referenced in local incidents and informant testimony.",
+    "category": "Organizations"
+  },
+  {
+    "id": "copcake",
+    "priority": "P0",
+    "term": "copcake",
+    "meaning": "Chaffee's pet name for Jack; a cop/cupcake pun, explicitly acknowledged as wordplay.",
+    "category": "Expressions"
+  },
+  {
+    "id": "jackass-comic",
+    "priority": "P1",
+    "term": "The Jackass",
+    "meaning": "In-game comic title; retain its title function and insulting donkey/fool sense.",
+    "category": "Media"
+  },
+  {
+    "id": "super-magdalene",
+    "priority": "P1",
+    "term": "Super Magdalene 3",
+    "meaning": "Arcade machine title.",
+    "category": "Media"
+  },
+  {
+    "id": "hell-fighter",
+    "priority": "P1",
+    "term": "Hell Fighter",
+    "meaning": "Arcade game title.",
+    "category": "Media"
+  },
+  {
+    "id": "golden-beast-hunt",
+    "priority": "P1",
+    "term": "Golden Beast Hunt",
+    "meaning": "Annual shooting competition.",
+    "category": "Events"
+  },
+  {
+    "id": "justice-for-all",
+    "priority": "P1",
+    "term": "Justice for All",
+    "meaning": "Television show produced by Derek Allen.",
+    "category": "Media"
+  },
+  {
+    "id": "sexy-uniform",
+    "priority": "P1",
+    "term": "Sexy Uniform",
+    "meaning": "Magazine title.",
+    "category": "Media"
+  },
+  {
+    "id": "genaro-crespo",
+    "priority": "P1",
+    "term": "Genaro Crespo",
+    "meaning": "Gender/pronouns unknown; neutral wording. Recording artist named in a side-quest reward.",
+    "category": "Characters"
+  },
+  {
+    "id": "manuel-torreblanca",
+    "priority": "P1",
+    "term": "Manuel Torreblanca",
+    "meaning": "Male; he/him. Star represented by Thiago Luna.",
+    "category": "Characters"
+  },
+  {
+    "id": "ebisawa-sukeyasu",
+    "priority": "P1",
+    "term": "Ebisawa Sukeyasu",
+    "meaning": "Male; he/him. Visiting Japanese star.",
+    "category": "Characters"
+  },
+  {
+    "id": "emeraldwalls",
+    "priority": "P1",
+    "term": "EmeraldWalls",
+    "meaning": "Company hired to reinforce Chaffee's house.",
+    "category": "Organizations"
+  },
+  {
+    "id": "view-wizards",
+    "priority": "P1",
+    "term": "View Wizards",
+    "meaning": "Window-cleaning service.",
+    "category": "Organizations"
+  },
+  {
+    "id": "jesus-got-your-back",
+    "priority": "P1",
+    "term": "Jesus Got Your Back",
+    "meaning": "Insurance company.",
+    "category": "Organizations"
+  },
+  {
+    "id": "deprazikaps",
+    "priority": "P1",
+    "term": "deprazikaps",
+    "meaning": "Expensive medicine stolen from a pharmacy.",
+    "category": "Items"
+  },
+  {
+    "id": "side0001",
+    "priority": "P1",
+    "term": "Charles Dille",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Side-quest speakers"
+  },
+  {
+    "id": "side0002",
+    "priority": "P1",
+    "term": "Fabrice Souplet",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Side-quest speakers"
+  },
+  {
+    "id": "side0003",
+    "priority": "P1",
+    "term": "Demi Grenier",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Side-quest speakers"
+  },
+  {
+    "id": "side0004",
+    "priority": "P1",
+    "term": "Jorge Dean",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Side-quest speakers"
+  },
+  {
+    "id": "side0005",
+    "priority": "P1",
+    "term": "Ernest Fitzgerald",
+    "meaning": "Male; he/him.",
+    "category": "Side-quest speakers"
+  },
+  {
+    "id": "side0006",
+    "priority": "P1",
+    "term": "Kazuki Tamura",
+    "meaning": "Male; he/him.",
+    "category": "Side-quest speakers"
+  },
+  {
+    "id": "side0007",
+    "priority": "P1",
+    "term": "Amy Marban",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Side-quest speakers"
+  },
+  {
+    "id": "side0008",
+    "priority": "P1",
+    "term": "Sam Sorkin",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Side-quest speakers"
+  },
+  {
+    "id": "side0009",
+    "priority": "P1",
+    "term": "Nancy French",
+    "meaning": "Female; she/her.",
+    "category": "Side-quest speakers"
+  },
+  {
+    "id": "side0010",
+    "priority": "P1",
+    "term": "Meng Cheng",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Side-quest speakers"
+  },
+  {
+    "id": "side0011",
+    "priority": "P1",
+    "term": "Joseph Oliveira",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Side-quest speakers"
+  },
+  {
+    "id": "side0012",
+    "priority": "P1",
+    "term": "Ariel Coyer",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Side-quest speakers"
+  },
+  {
+    "id": "side0013",
+    "priority": "P1",
+    "term": "Fernando Rivera",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Side-quest speakers"
+  },
+  {
+    "id": "side0014",
+    "priority": "P1",
+    "term": "Henry Sand",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Side-quest speakers"
+  },
+  {
+    "id": "side0015",
+    "priority": "P1",
+    "term": "Ulrich Bieber",
+    "meaning": "Male; he/him.",
+    "category": "Side-quest speakers"
+  },
+  {
+    "id": "side0017",
+    "priority": "P1",
+    "term": "Dr. Fiona Cieslak",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Side-quest speakers"
+  },
+  {
+    "id": "side0018",
+    "priority": "P1",
+    "term": "Edward Herzig",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Side-quest speakers"
+  },
+  {
+    "id": "side0019",
+    "priority": "P1",
+    "term": "Charlotte Keesler",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Side-quest speakers"
+  },
+  {
+    "id": "side0020",
+    "priority": "P1",
+    "term": "Victor Jush",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Side-quest speakers"
+  },
+  {
+    "id": "side0021",
+    "priority": "P1",
+    "term": "Derek Allen",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Side-quest speakers"
+  },
+  {
+    "id": "side0023",
+    "priority": "P1",
+    "term": "Thiago Luna",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Side-quest speakers"
+  },
+  {
+    "id": "side0024",
+    "priority": "P1",
+    "term": "Shawn Cottrell",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Side-quest speakers"
+  },
+  {
+    "id": "side0025",
+    "priority": "P1",
+    "term": "Robert Devlin",
+    "meaning": "Male; he/him.",
+    "category": "Side-quest speakers"
+  },
+  {
+    "id": "side0026",
+    "priority": "P1",
+    "term": "Christabel Grimard",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Side-quest speakers"
+  },
+  {
+    "id": "side0027",
+    "priority": "P1",
+    "term": "MC Drumpf",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Side-quest speakers"
+  },
+  {
+    "id": "side0029",
+    "priority": "P1",
+    "term": "Angela Pate",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Side-quest speakers"
+  },
+  {
+    "id": "side0030",
+    "priority": "P1",
+    "term": "Paul Lassart",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Side-quest speakers"
+  },
+  {
+    "id": "side0031",
+    "priority": "P1",
+    "term": "Fergus Slattery",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Side-quest speakers"
+  },
+  {
+    "id": "side0032",
+    "priority": "P1",
+    "term": "Clementine Burrows",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Side-quest speakers"
+  },
+  {
+    "id": "climax0001",
+    "priority": "P1",
+    "term": "Emma Bushby",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Finale informants"
+  },
+  {
+    "id": "climax0002",
+    "priority": "P1",
+    "term": "Maribel Saunders",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Finale informants"
+  },
+  {
+    "id": "climax0003",
+    "priority": "P1",
+    "term": "Richard Davis",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Finale informants"
+  },
+  {
+    "id": "climax0004",
+    "priority": "P1",
+    "term": "Ivan Biryukov",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Finale informants"
+  },
+  {
+    "id": "climax0005",
+    "priority": "P1",
+    "term": "Christopher Reyes",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Finale informants"
+  },
+  {
+    "id": "climax0006",
+    "priority": "P1",
+    "term": "Tuula Gustafsson",
+    "meaning": "Male; he/him.",
+    "category": "Finale informants"
+  },
+  {
+    "id": "climax0007",
+    "priority": "P1",
+    "term": "Ruth Longworth",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Finale informants"
+  },
+  {
+    "id": "climax0008",
+    "priority": "P1",
+    "term": "Mounir Hendrikx",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Finale informants"
+  },
+  {
+    "id": "climax0009",
+    "priority": "P1",
+    "term": "Chloe Leach",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Finale informants"
+  },
+  {
+    "id": "climax0010",
+    "priority": "P1",
+    "term": "Sylvester Deleon",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Finale informants"
+  },
+  {
+    "id": "climax0011",
+    "priority": "P1",
+    "term": "Evelyn Miller",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Finale informants"
+  },
+  {
+    "id": "climax0012",
+    "priority": "P1",
+    "term": "Quintino Mancini",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Finale informants"
+  },
+  {
+    "id": "climax0013",
+    "priority": "P1",
+    "term": "Dennis Hall",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Finale informants"
+  },
+  {
+    "id": "climax0014",
+    "priority": "P1",
+    "term": "Lazarus Kajane",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Finale informants"
+  },
+  {
+    "id": "climax0015",
+    "priority": "P1",
+    "term": "David Erb",
+    "meaning": "Male; he/him.",
+    "category": "Finale informants"
+  },
+  {
+    "id": "climax0016",
+    "priority": "P1",
+    "term": "Michael Crowder",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Finale informants"
+  },
+  {
+    "id": "climax0017",
+    "priority": "P1",
+    "term": "Robert Whittingham",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Finale informants"
+  },
+  {
+    "id": "climax1001",
+    "priority": "P1",
+    "term": "Aaron Coleman",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Finale informants"
+  },
+  {
+    "id": "climax1002",
+    "priority": "P1",
+    "term": "Aaron Jensen",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Finale informants"
+  },
+  {
+    "id": "climax1003",
+    "priority": "P1",
+    "term": "Adrian Paunescu",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Finale informants"
+  },
+  {
+    "id": "climax1004",
+    "priority": "P1",
+    "term": "Angela Payne",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Finale informants"
+  },
+  {
+    "id": "climax1005",
+    "priority": "P1",
+    "term": "Antonio Mendez",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Finale informants"
+  },
+  {
+    "id": "climax1006",
+    "priority": "P1",
+    "term": "Edward Milch",
+    "meaning": "Male; he/him.",
+    "category": "Finale informants"
+  },
+  {
+    "id": "climax1007",
+    "priority": "P1",
+    "term": "Elden Nguyen",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Finale informants"
+  },
+  {
+    "id": "climax1008",
+    "priority": "P1",
+    "term": "Gus van der Walt",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Finale informants"
+  },
+  {
+    "id": "climax1009",
+    "priority": "P1",
+    "term": "Larry Cook",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Finale informants"
+  },
+  {
+    "id": "climax1010",
+    "priority": "P1",
+    "term": "Marek Luzar",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Finale informants"
+  },
+  {
+    "id": "climax1011",
+    "priority": "P1",
+    "term": "Mitchell Howell",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Finale informants"
+  },
+  {
+    "id": "climax1012",
+    "priority": "P1",
+    "term": "Rachel Keys",
+    "meaning": "Female; she/her.",
+    "category": "Finale informants"
+  },
+  {
+    "id": "climax1013",
+    "priority": "P1",
+    "term": "Richard Hughes",
+    "meaning": "Male; he/him.",
+    "category": "Finale informants"
+  },
+  {
+    "id": "climax1014",
+    "priority": "P1",
+    "term": "Tamara Edelstein",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Finale informants"
+  },
+  {
+    "id": "climax1015",
+    "priority": "P1",
+    "term": "Tara Harsh",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Finale informants"
+  },
+  {
+    "id": "climax1016",
+    "priority": "P1",
+    "term": "Thomas Gardner",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Finale informants"
+  },
+  {
+    "id": "invest0001-witness1",
+    "priority": "P1",
+    "term": "Eric Graham",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0001-witness2",
+    "priority": "P1",
+    "term": "Glenn Clayton",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0001-witness3",
+    "priority": "P1",
+    "term": "Lawrence Carr",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0001-witness4",
+    "priority": "P1",
+    "term": "Stacey Cobb",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0001-witness5",
+    "priority": "P1",
+    "term": "Daryl Carpenter",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0002-witness1",
+    "priority": "P1",
+    "term": "Matt Paul",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0002-witness2",
+    "priority": "P1",
+    "term": "Jerome Alvarez",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0002-witness3",
+    "priority": "P1",
+    "term": "Anna Kalinowski",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0002-witness4",
+    "priority": "P1",
+    "term": "Eugene Hopkins",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0002-witness5",
+    "priority": "P1",
+    "term": "Rolando Boone",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0003-witness1",
+    "priority": "P1",
+    "term": "Michael Hall",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0003-witness2",
+    "priority": "P1",
+    "term": "Irene Bronk",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0003-witness3",
+    "priority": "P1",
+    "term": "Josh Fitter",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0003-witness4",
+    "priority": "P1",
+    "term": "Steven Gaines",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0003-witness5",
+    "priority": "P1",
+    "term": "Charla Calvo",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0004-witness1",
+    "priority": "P1",
+    "term": "Judith Morrow",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0004-witness2",
+    "priority": "P1",
+    "term": "Ashton Morrow",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0004-witness3",
+    "priority": "P1",
+    "term": "Royce Wheeler",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0004-witness4",
+    "priority": "P1",
+    "term": "Gabrielle Olivares",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0005-witness1",
+    "priority": "P1",
+    "term": "Bao Liang",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0005-witness2",
+    "priority": "P1",
+    "term": "Dwayne Fishman",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0005-witness3",
+    "priority": "P1",
+    "term": "Anita J. Olivarez",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0005-witness4",
+    "priority": "P1",
+    "term": "Kathy Phillips",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0005-witness5",
+    "priority": "P1",
+    "term": "Thomas Patterson",
+    "meaning": "Gender/pronouns unknown; neutral wording. Label says Mrs. Patterson; testimony names Thomas Patterson.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0008-witness1",
+    "priority": "P1",
+    "term": "James Duff",
+    "meaning": "Male; he/him.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0008-witness2",
+    "priority": "P1",
+    "term": "Smead Roby",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0008-witness3",
+    "priority": "P1",
+    "term": "Kerry Duff",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0008-witness4",
+    "priority": "P1",
+    "term": "Slovenko Mavzer",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0008-witness5",
+    "priority": "P1",
+    "term": "Felicia Ding",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0009-witness1",
+    "priority": "P1",
+    "term": "Simona Rodriguez",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0009-witness2",
+    "priority": "P1",
+    "term": "Colin Marcus",
+    "meaning": "Gender unestablished; he/him.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0009-witness3",
+    "priority": "P1",
+    "term": "Aaron Jones",
+    "meaning": "Male; he/him.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0009-witness4",
+    "priority": "P1",
+    "term": "Laslow Bodnar",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0010-witness2",
+    "priority": "P1",
+    "term": "Mindy Reyes",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0010-witness3",
+    "priority": "P1",
+    "term": "Prince Jones",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0010-witness4",
+    "priority": "P1",
+    "term": "Jay Sklar",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0011-witness1",
+    "priority": "P1",
+    "term": "Ross Murphy",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0011-witness3",
+    "priority": "P1",
+    "term": "Ivan Blazikovsky",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0012-witness1",
+    "priority": "P1",
+    "term": "Micheal Ayers",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0012-witness2",
+    "priority": "P1",
+    "term": "Sylvia James",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0012-witness3",
+    "priority": "P1",
+    "term": "Sean Galaviz",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0013-witness1",
+    "priority": "P1",
+    "term": "Nona Perez",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0013-witness5",
+    "priority": "P1",
+    "term": "Daisuke Nakada",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0014-witness1",
+    "priority": "P1",
+    "term": "Gladys McCain",
+    "meaning": "Female; she/her.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0014-witness2",
+    "priority": "P1",
+    "term": "Gordon McCain",
+    "meaning": "Male; he/him.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0014-witness3",
+    "priority": "P1",
+    "term": "Timothy Gallagher",
+    "meaning": "Male; he/him.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0014-witness5",
+    "priority": "P1",
+    "term": "Rick Holmes",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0015-witness3",
+    "priority": "P1",
+    "term": "Mrs. Origi",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0015-witness5",
+    "priority": "P1",
+    "term": "Peter Anduray",
+    "meaning": "Gender unestablished; he/him.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0016-witness1",
+    "priority": "P1",
+    "term": "Rafael Campos",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0016-witness3",
+    "priority": "P1",
+    "term": "Bram Van der Hoff",
+    "meaning": "Male; he/him.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0016-witness4",
+    "priority": "P1",
+    "term": "Jeremiah Stevens",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0017-witness5",
+    "priority": "P1",
+    "term": "Harvey Allen",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0019-witness1",
+    "priority": "P1",
+    "term": "Alina Kulyk",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0019-witness3",
+    "priority": "P1",
+    "term": "Liam Butler",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0019-witness5",
+    "priority": "P1",
+    "term": "George Mason",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0021-witness1",
+    "priority": "P1",
+    "term": "Jim Bates",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0021-witness4",
+    "priority": "P1",
+    "term": "T. Gilliam",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0021-witness5",
+    "priority": "P1",
+    "term": "Jennifer Grosse",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0024-witness2",
+    "priority": "P1",
+    "term": "Silvia Arana",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0024-witness3",
+    "priority": "P1",
+    "term": "Mel Pape",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0024-witness4",
+    "priority": "P1",
+    "term": "Larry Pergola",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0024-witness5",
+    "priority": "P1",
+    "term": "Claire Barrett",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0025-witness2",
+    "priority": "P1",
+    "term": "Jerzy Kottel",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0025-witness3",
+    "priority": "P1",
+    "term": "David McKay",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0025-witness4",
+    "priority": "P1",
+    "term": "Pavel Koci",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0025-witness5",
+    "priority": "P1",
+    "term": "Navin Armstrong",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0026-witness1",
+    "priority": "P1",
+    "term": "Gary Poulsen",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0026-witness2",
+    "priority": "P1",
+    "term": "Alina Pogrebnjak",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0026-witness5",
+    "priority": "P1",
+    "term": "Quek Swee Tian",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0030-witness2",
+    "priority": "P1",
+    "term": "Jina Song",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0030-witness5",
+    "priority": "P1",
+    "term": "Jim Song",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0037-witness1",
+    "priority": "P1",
+    "term": "Mindy Cort",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0037-witness2",
+    "priority": "P1",
+    "term": "Alex Jacobs",
+    "meaning": "Male; he/him.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0037-witness5",
+    "priority": "P1",
+    "term": "Jing Mi",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0041-witness1",
+    "priority": "P1",
+    "term": "Hanna Nelson",
+    "meaning": "Female; she/her.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0041-witness2",
+    "priority": "P1",
+    "term": "Emily Carr",
+    "meaning": "Female; she/her.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0041-witness3",
+    "priority": "P1",
+    "term": "John Zimmerman",
+    "meaning": "Male; he/him.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0042-witness1",
+    "priority": "P1",
+    "term": "Sarah Sahak",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0046-witness1",
+    "priority": "P1",
+    "term": "Clara Mason",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0046-witness2",
+    "priority": "P1",
+    "term": "Jerome Nunez",
+    "meaning": "Male; he/him.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0046-witness3",
+    "priority": "P1",
+    "term": "Tomas Cruz",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0049-witness2",
+    "priority": "P1",
+    "term": "Eli Welling",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0052-witness1",
+    "priority": "P1",
+    "term": "Nacho Soriano",
+    "meaning": "Male; he/him.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0052-witness2",
+    "priority": "P1",
+    "term": "Carl Peppers",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0052-witness3",
+    "priority": "P1",
+    "term": "Nikolai Dougan",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0052-witness4",
+    "priority": "P1",
+    "term": "Dennis Oyro",
+    "meaning": "Male; pronouns unknown; neutral reference.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0052-witness5",
+    "priority": "P1",
+    "term": "Ike Mancini",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0055-witness1",
+    "priority": "P1",
+    "term": "Chloe Amber",
+    "meaning": "Female; pronouns unknown; neutral reference.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0058-witness1",
+    "priority": "P1",
+    "term": "Paula Laukkanen",
+    "meaning": "Female; she/her.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0058-witness2",
+    "priority": "P1",
+    "term": "Stanislav Belousov",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0058-witness3",
+    "priority": "P1",
+    "term": "Aidan Thorpe",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "gang0001-member1",
+    "priority": "P1",
+    "term": "Jin Yang",
+    "meaning": "Female; she/her.",
+    "category": "Gang members"
+  },
+  {
+    "id": "gang0001-member2",
+    "priority": "P1",
+    "term": "Ning He",
+    "meaning": "Male; he/him.",
+    "category": "Gang members"
+  },
+  {
+    "id": "gang0001-member3",
+    "priority": "P1",
+    "term": "Kuan-Yin Lin",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Gang members"
+  },
+  {
+    "id": "gang0002-member1",
+    "priority": "P1",
+    "term": "Federica Laterza",
+    "meaning": "Female; she/her.",
+    "category": "Gang members"
+  },
+  {
+    "id": "gang0002-member2",
+    "priority": "P1",
+    "term": "Dante Gambino",
+    "meaning": "Male; he/him.",
+    "category": "Gang members"
+  },
+  {
+    "id": "gang0002-member3",
+    "priority": "P1",
+    "term": "Bruno Savini",
+    "meaning": "Male; he/him.",
+    "category": "Gang members"
+  },
+  {
+    "id": "gang0003-member1",
+    "priority": "P1",
+    "term": "Juan Camilo Salas",
+    "meaning": "Male; he/him.",
+    "category": "Gang members"
+  },
+  {
+    "id": "gang0003-member2",
+    "priority": "P1",
+    "term": "Stuart Hayes",
+    "meaning": "Male; he/him.",
+    "category": "Gang members"
+  },
+  {
+    "id": "gang0003-member3",
+    "priority": "P1",
+    "term": "Nina Ware",
+    "meaning": "Female; she/her.",
+    "category": "Gang members"
+  },
+  {
+    "id": "gang0003-member4",
+    "priority": "P1",
+    "term": "Tanner Scott",
+    "meaning": "Male; he/him.",
+    "category": "Gang members"
+  },
+  {
+    "id": "gang0004-member1",
+    "priority": "P1",
+    "term": "The Bishop",
+    "meaning": "Male; he/him. Criminal gang leader; identity with the Church service contact is unconfirmed.",
+    "category": "Gang members"
+  },
+  {
+    "id": "gang0004-member2",
+    "priority": "P1",
+    "term": "Joseph Costello",
+    "meaning": "Male; he/him.",
+    "category": "Gang members"
+  },
+  {
+    "id": "gang0004-member3",
+    "priority": "P1",
+    "term": "Aaron Huber",
+    "meaning": "Male; he/him.",
+    "category": "Gang members"
+  },
+  {
+    "id": "gang0005-member2",
+    "priority": "P1",
+    "term": "Andrzej Varga",
+    "meaning": "Male; he/him.",
+    "category": "Gang members"
+  },
+  {
+    "id": "gang0005-member3",
+    "priority": "P1",
+    "term": "David Vasquez",
+    "meaning": "Male; he/him.",
+    "category": "Gang members"
+  },
+  {
+    "id": "gang0005-member4",
+    "priority": "P1",
+    "term": "Samuel Bustamante",
+    "meaning": "Male; he/him.",
+    "category": "Gang members"
+  },
+  {
+    "id": "gang0005-member5",
+    "priority": "P1",
+    "term": "Conall O'Toole",
+    "meaning": "Male; he/him. Volatile, profane interrogation speech.",
+    "category": "Gang members"
+  },
+  {
+    "id": "gang0006-member2",
+    "priority": "P1",
+    "term": "Orson Sand",
+    "meaning": "Male; he/him.",
+    "category": "Gang members"
+  },
+  {
+    "id": "gang0006-member3",
+    "priority": "P1",
+    "term": "Martin Sand",
+    "meaning": "Male; he/him.",
+    "category": "Gang members"
+  },
+  {
+    "id": "gang0006-member4",
+    "priority": "P1",
+    "term": "George Sand",
+    "meaning": "Male; he/him.",
+    "category": "Gang members"
+  },
+  {
+    "id": "gang0006-member5",
+    "priority": "P1",
+    "term": "Henry Sand",
+    "meaning": "Male; he/him. Gang record; identity with the side-quest sender Henry Sand is unconfirmed.",
+    "category": "Gang members"
+  },
+  {
+    "id": "gang0007-member1",
+    "priority": "P1",
+    "term": "Garrett Hall",
+    "meaning": "Male; he/him.",
+    "category": "Gang members"
+  },
+  {
+    "id": "gang0007-member2",
+    "priority": "P1",
+    "term": "Peter Murphy",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Gang members"
+  },
+  {
+    "id": "gang0007-member3",
+    "priority": "P1",
+    "term": "Margery Lump",
+    "meaning": "Female; she/her.",
+    "category": "Gang members"
+  },
+  {
+    "id": "gang0007-member4",
+    "priority": "P1",
+    "term": "Bob Farber",
+    "meaning": "Male; he/him.",
+    "category": "Gang members"
+  },
+  {
+    "id": "gang0008-member1",
+    "priority": "P1",
+    "term": "Moray Jocky",
+    "meaning": "Male; he/him.",
+    "category": "Gang members"
+  },
+  {
+    "id": "gang0008-member2",
+    "priority": "P1",
+    "term": "Kester Athol",
+    "meaning": "Gender unestablished; he/him.",
+    "category": "Gang members"
+  },
+  {
+    "id": "gang0008-member3",
+    "priority": "P1",
+    "term": "Fraser Rorie",
+    "meaning": "Male; he/him.",
+    "category": "Gang members"
+  },
+  {
+    "id": "gang0009-member1",
+    "priority": "P1",
+    "term": "Simon Gorodnichev",
+    "meaning": "Male; he/him.",
+    "category": "Gang members"
+  },
+  {
+    "id": "gang0009-member2",
+    "priority": "P1",
+    "term": "Anton Tretyakov",
+    "meaning": "Male; he/him.",
+    "category": "Gang members"
+  },
+  {
+    "id": "gang0009-member3",
+    "priority": "P1",
+    "term": "Gregory Polzin",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Gang members"
+  },
+  {
+    "id": "gang0010-member1",
+    "priority": "P1",
+    "term": "Dominique Givry",
+    "meaning": "Female; she/her.",
+    "category": "Gang members"
+  },
+  {
+    "id": "gang0010-member2",
+    "priority": "P1",
+    "term": "Marie Rochefort",
+    "meaning": "Female; she/her.",
+    "category": "Gang members"
+  },
+  {
+    "id": "gang0010-member3",
+    "priority": "P1",
+    "term": "Louise Roulet",
+    "meaning": "Female; she/her.",
+    "category": "Gang members"
+  },
+  {
+    "id": "gang0011-member1",
+    "priority": "P1",
+    "term": "Davi Almeida",
+    "meaning": "Male; he/him.",
+    "category": "Gang members"
+  },
+  {
+    "id": "gang0011-member2",
+    "priority": "P1",
+    "term": "Murilo Diaz",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Gang members"
+  },
+  {
+    "id": "gang0011-member3",
+    "priority": "P1",
+    "term": "Guilherme Alves Santos",
+    "meaning": "Male; he/him.",
+    "category": "Gang members"
+  },
+  {
+    "id": "gang0012-member1",
+    "priority": "P1",
+    "term": "Lindor Ibarra",
+    "meaning": "Male; he/him.",
+    "category": "Gang members"
+  },
+  {
+    "id": "gang0012-member2",
+    "priority": "P1",
+    "term": "Vincent Galvez",
+    "meaning": "Male; he/him.",
+    "category": "Gang members"
+  },
+  {
+    "id": "gang0012-member3",
+    "priority": "P1",
+    "term": "Michel Salgado",
+    "meaning": "Gender/pronouns unknown; neutral wording.",
+    "category": "Gang members"
+  },
+  {
+    "id": "gang0013-member1",
+    "priority": "P1",
+    "term": "Jian Kao",
+    "meaning": "Male; he/him.",
+    "category": "Gang members"
+  },
+  {
+    "id": "gang0013-member2",
+    "priority": "P1",
+    "term": "Lin Tseng",
+    "meaning": "Female; she/her.",
+    "category": "Gang members"
+  },
+  {
+    "id": "gang0013-member3",
+    "priority": "P1",
+    "term": "Sheng Hsu",
+    "meaning": "Male; he/him.",
+    "category": "Gang members"
+  },
+  {
+    "id": "invest0014-witness4",
+    "priority": "P1",
+    "term": "Adrian",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Teenage witness in a corn costume; not identified with other Adrians.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0015-witness1",
+    "priority": "P1",
+    "term": "John Kaylis",
+    "meaning": "Male; he/him. Child witness in the Fiona Kaylis case.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0030-witness1",
+    "priority": "P1",
+    "term": "Michael Song",
+    "meaning": "Male; he/him. Eleven-year-old choir member.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0010-witness5",
+    "priority": "P2",
+    "term": "Medical examiner",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Report source in the Edgar Sanchez case.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0011-witness2",
+    "priority": "P2",
+    "term": "Medical Examiner",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Report source in the Pazzi case.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0013-witness2",
+    "priority": "P2",
+    "term": "Medical examiner",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Report source in investigation INVEST0013.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0015-witness2",
+    "priority": "P2",
+    "term": "Medical examiner",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Report source in the Fiona Kaylis case.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0015-witness4",
+    "priority": "P2",
+    "term": "First responding officer",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Witness in the Fiona Kaylis case.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0017-witness1",
+    "priority": "P2",
+    "term": "Coast Guard",
+    "meaning": "Collective testimony using we; individual identities and gender/pronouns unestablished.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0017-witness2",
+    "priority": "P2",
+    "term": "Medical examiner",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Report source in the tugboat deaths case.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0017-witness3",
+    "priority": "P2",
+    "term": "Fire investigator",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Report source in the tugboat fire case.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0019-witness2",
+    "priority": "P2",
+    "term": "Forensic examiner",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Report source in the car-bomb case.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0021-witness2",
+    "priority": "P2",
+    "term": "Doctor",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Report source in investigation INVEST0021.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0025-witness1",
+    "priority": "P2",
+    "term": "Theater management",
+    "meaning": "Organizational report source; no individual speaker or gender/pronouns established.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0030-witness3",
+    "priority": "P2",
+    "term": "Medical expert",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Report source in the Michael Song case.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0037-witness3",
+    "priority": "P2",
+    "term": "Medical Examiner",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Report source in the Mindy Cort and Alex Jacobs case.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0038-witness3",
+    "priority": "P2",
+    "term": "Medical examiner",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Report source in the Angela Peterson case.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0040-witness4",
+    "priority": "P2",
+    "term": "Forensic examiner",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Report source in the church bombing case.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0041-witness4",
+    "priority": "P2",
+    "term": "Medical examiner",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Report source in the Hanna Nelson case.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0042-witness3",
+    "priority": "P2",
+    "term": "The medical examiner",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Report source in the Boghos Sahak case.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0050-witness3",
+    "priority": "P2",
+    "term": "Actors",
+    "meaning": "Collective witness label; testimony uses we. Individual identities and gender/pronouns unestablished.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "invest0055-witness2",
+    "priority": "P2",
+    "term": "Medical examiner",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Report source in the Chloe Amber case.",
+    "category": "Investigation witnesses"
+  },
+  {
+    "id": "inface001-messenger",
+    "priority": "P2",
+    "term": "Station messenger",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Reports the visiting Tibetan monk.",
+    "category": "Characters"
+  },
+  {
+    "id": "chef-mastroianni",
+    "priority": "P2",
+    "term": "Chef Mastroianni",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Offers a police-station feast.",
+    "category": "Characters"
+  },
+  {
+    "id": "blake-cage",
+    "priority": "P2",
+    "term": "Blake Cage",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Righteous Life journalist.",
+    "category": "Characters"
+  },
+  {
+    "id": "inface004-garage-owner",
+    "priority": "P2",
+    "term": "Garage owner",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Anonymous fuel requester.",
+    "category": "Characters"
+  },
+  {
+    "id": "cornelius-blunt",
+    "priority": "P2",
+    "term": "Cornelius Blunt",
+    "meaning": "Male; pronouns unestablished; neutral wording. Wealthy petitioner.",
+    "category": "Characters"
+  },
+  {
+    "id": "mark-reewy",
+    "priority": "P2",
+    "term": "Deputy Director Mark Reewy",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Sends intern detectives.",
+    "category": "Characters"
+  },
+  {
+    "id": "maestro-ribletto",
+    "priority": "P2",
+    "term": "Maestro Ribletto",
+    "meaning": "Male; he/him. Hypnotist; retain the title Maestro.",
+    "category": "Characters"
+  },
+  {
+    "id": "eleonora-waterbury",
+    "priority": "P1",
+    "term": "Dr. Eleonora Waterbury",
+    "meaning": "Gender unestablished; she/her. Psychologist conducting Jack's test; retain Dr.",
+    "category": "Characters"
+  },
+  {
+    "id": "yan-kuzovlev",
+    "priority": "P2",
+    "term": "Yan Kuzovlev",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Music reviewer.",
+    "category": "Characters"
+  },
+  {
+    "id": "glasses-saleswoman",
+    "priority": "P2",
+    "term": "Saleswoman",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Addressed as Saleswoman; sells Jack glasses.",
+    "category": "Characters"
+  },
+  {
+    "id": "dentist-case-detectives",
+    "priority": "P2",
+    "term": "Detectives",
+    "meaning": "Collective speakers; preserve plurality. Individual gender/pronouns unestablished; neutral wording.",
+    "category": "Characters"
+  },
+  {
+    "id": "dentist-case-medical-examiner",
+    "priority": "P2",
+    "term": "Medical Examiner",
+    "meaning": "Gender/pronouns unestablished; neutral wording.",
+    "category": "Characters"
+  },
+  {
+    "id": "dentist-case-blood-expert",
+    "priority": "P2",
+    "term": "Blood Expert",
+    "meaning": "Gender/pronouns unestablished; neutral wording.",
+    "category": "Characters"
+  },
+  {
+    "id": "dentist-case-criminal-profiler",
+    "priority": "P2",
+    "term": "Criminal Profiler",
+    "meaning": "Gender/pronouns unestablished; neutral wording. The male-killer profile is provisional, not a fact about Jordan Dawson.",
+    "category": "Characters"
+  },
+  {
+    "id": "anonymous-body-requester",
+    "priority": "P2",
+    "term": "???",
+    "meaning": "Anonymous requester of officers' bodies. Gender/pronouns unestablished; neutral wording.",
+    "category": "Characters"
+  },
+  {
+    "id": "consulting-detective",
+    "priority": "P2",
+    "term": "Consulting detective",
+    "meaning": "Unnamed retired detective. Gender/pronouns unestablished; neutral wording.",
+    "category": "Characters"
+  },
+  {
+    "id": "harley-jones",
+    "priority": "P2",
+    "term": "Harley Jones",
+    "meaning": "Male; he/him.",
+    "category": "Characters"
+  },
+  {
+    "id": "sarah-wilkinson",
+    "priority": "P2",
+    "term": "Sarah Wilkinson",
+    "meaning": "Female; she/her.",
+    "category": "Characters"
+  },
+  {
+    "id": "gordon-booker",
+    "priority": "P2",
+    "term": "Gordon Booker",
+    "meaning": "Male; he/him.",
+    "category": "Characters"
+  },
+  {
+    "id": "betty-sanchez",
+    "priority": "P2",
+    "term": "Betty Sanchez",
+    "meaning": "Gender unestablished; she/her.",
+    "category": "Characters"
+  },
+  {
+    "id": "takara-montez",
+    "priority": "P2",
+    "term": "Takara Montez",
+    "meaning": "Gender unestablished; she/her.",
+    "category": "Characters"
+  },
+  {
+    "id": "carl-carder",
+    "priority": "P2",
+    "term": "Dr. Carl Carder",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Retain Dr.",
+    "category": "Characters"
+  },
+  {
+    "id": "roland-sleyton",
+    "priority": "P2",
+    "term": "Roland Sleyton",
+    "meaning": "Gender/pronouns unestablished; neutral wording.",
+    "category": "Characters"
+  },
+  {
+    "id": "sonia-franco",
+    "priority": "P2",
+    "term": "Sonia Franco",
+    "meaning": "Gender/pronouns unestablished; neutral wording.",
+    "category": "Characters"
+  },
+  {
+    "id": "cynthia-jason",
+    "priority": "P2",
+    "term": "Cynthia Jason",
+    "meaning": "Female; she/her. Called Cynthia Jackson in the same incident's report.",
+    "category": "Characters"
+  },
+  {
+    "id": "viola-corley",
+    "priority": "P2",
+    "term": "Viola Corley",
+    "meaning": "Gender unestablished; she/her.",
+    "category": "Characters"
+  },
+  {
+    "id": "rhianna-smith",
+    "priority": "P2",
+    "term": "Rhianna Smith",
+    "meaning": "Gender unestablished; she/her.",
+    "category": "Characters"
+  },
+  {
+    "id": "marisa-brown",
+    "priority": "P2",
+    "term": "Marisa Brown",
+    "meaning": "Gender unestablished; she/her.",
+    "category": "Characters"
+  },
+  {
+    "id": "leboko-clark",
+    "priority": "P2",
+    "term": "Leboko Clark",
+    "meaning": "Male; pronouns unestablished; neutral wording.",
+    "category": "Characters"
+  },
+  {
+    "id": "ernest-irwin",
+    "priority": "P2",
+    "term": "Ernest Irwin",
+    "meaning": "Gender/pronouns unestablished; neutral wording.",
+    "category": "Characters"
+  },
+  {
+    "id": "dolores-ponder",
+    "priority": "P2",
+    "term": "Dolores Ponder",
+    "meaning": "Gender unestablished; she/her.",
+    "category": "Characters"
+  },
+  {
+    "id": "yang-yang-hu",
+    "priority": "P2",
+    "term": "Yang Yang Hu",
+    "meaning": "Gender unestablished; she/her.",
+    "category": "Characters"
+  },
+  {
+    "id": "abigail-jones",
+    "priority": "P2",
+    "term": "Abigail Jones",
+    "meaning": "Gender unestablished; she/her.",
+    "category": "Characters"
+  },
+  {
+    "id": "maria-serpentine",
+    "priority": "P2",
+    "term": "Maria Serpentine",
+    "meaning": "Gender/pronouns unestablished; neutral wording.",
+    "category": "Characters"
+  },
+  {
+    "id": "hilda-hutchinson",
+    "priority": "P2",
+    "term": "Hilda Hutchinson",
+    "meaning": "Gender/pronouns unestablished; neutral wording.",
+    "category": "Characters"
+  },
+  {
+    "id": "peggy-smith",
+    "priority": "P2",
+    "term": "Peggy Smith",
+    "meaning": "Gender unestablished; she/her.",
+    "category": "Characters"
+  },
+  {
+    "id": "klim-yuriev",
+    "priority": "P2",
+    "term": "Mr. Klim Yuriev",
+    "meaning": "Gender unestablished; he/him. Retain Mr.",
+    "category": "Characters"
+  },
+  {
+    "id": "amanda-price",
+    "priority": "P2",
+    "term": "Amanda Price",
+    "meaning": "Gender unestablished; she/her.",
+    "category": "Characters"
+  },
+  {
+    "id": "anna-gruz",
+    "priority": "P2",
+    "term": "Mrs. Anna Gruz",
+    "meaning": "Gender unestablished; she/her. Retain Mrs.",
+    "category": "Characters"
+  },
+  {
+    "id": "thomas-baxter",
+    "priority": "P2",
+    "term": "Mr. Thomas Baxter",
+    "meaning": "Gender unestablished; he/him. Retain Mr.",
+    "category": "Characters"
+  },
+  {
+    "id": "roberta-lynn",
+    "priority": "P2",
+    "term": "Mrs. Roberta Lynn",
+    "meaning": "Female; she/her. Retain Mrs.",
+    "category": "Characters"
+  },
+  {
+    "id": "paul-herges",
+    "priority": "P2",
+    "term": "Mr. Paul Herges",
+    "meaning": "Gender unestablished; he/him. Retain Mr.",
+    "category": "Characters"
+  },
+  {
+    "id": "martha-mier",
+    "priority": "P2",
+    "term": "Martha Mier",
+    "meaning": "Gender unestablished; she/her.",
+    "category": "Characters"
+  },
+  {
+    "id": "roberto-morales",
+    "priority": "P2",
+    "term": "Roberto Morales",
+    "meaning": "Gender/pronouns unestablished; neutral wording.",
+    "category": "Characters"
+  },
+  {
+    "id": "morris-queen",
+    "priority": "P2",
+    "term": "Mr. Morris Queen",
+    "meaning": "Gender unestablished; he/him. Retain Mr.",
+    "category": "Characters"
+  },
+  {
+    "id": "emmet-brooks",
+    "priority": "P2",
+    "term": "Emmet Brooks",
+    "meaning": "Gender/pronouns unestablished; neutral wording.",
+    "category": "Characters"
+  },
+  {
+    "id": "betty-davis",
+    "priority": "P2",
+    "term": "Betty Davis",
+    "meaning": "Gender unestablished; she/her.",
+    "category": "Characters"
+  },
+  {
+    "id": "dollores-parks",
+    "priority": "P2",
+    "term": "Dollores Parks",
+    "meaning": "Gender/pronouns unestablished; neutral wording.",
+    "category": "Characters"
+  },
+  {
+    "id": "frank-seter",
+    "priority": "P2",
+    "term": "Mr. Frank Seter",
+    "meaning": "Gender unestablished; he/him. Retain Mr.",
+    "category": "Characters"
+  },
+  {
+    "id": "lily-austen",
+    "priority": "P2",
+    "term": "Lily Austen",
+    "meaning": "Female; she/her. Anonymous caller whose identity is revealed in the report.",
+    "category": "Characters"
+  },
+  {
+    "id": "eleanor-compton",
+    "priority": "P2",
+    "term": "Mrs. Eleanor Compton",
+    "meaning": "Gender unestablished; she/her. Retain Mrs.",
+    "category": "Characters"
+  },
+  {
+    "id": "bill-buckler",
+    "priority": "P2",
+    "term": "Bill Buckler",
+    "meaning": "Gender unestablished; he/him. Farmer appearing in multiple incidents.",
+    "category": "Characters"
+  },
+  {
+    "id": "sigmund-hamerling",
+    "priority": "P2",
+    "term": "Sigmund Hamerling",
+    "meaning": "Male; pronouns unestablished; neutral wording. Artist whose performances can be mistaken for crimes.",
+    "category": "Characters"
+  },
+  {
+    "id": "miguel-marquinhos",
+    "priority": "P2",
+    "term": "Miguel Marquinhos",
+    "meaning": "Gender unestablished; he/him.",
+    "category": "Characters"
+  },
+  {
+    "id": "emma-hadzic",
+    "priority": "P2",
+    "term": "Emma Hadzic",
+    "meaning": "Gender unestablished; she/her.",
+    "category": "Characters"
+  },
+  {
+    "id": "joseph-lowery",
+    "priority": "P2",
+    "term": "Joseph Lowery",
+    "meaning": "Gender unestablished; he/him. Child caller; preserve the later identity reveal.",
+    "category": "Characters"
+  },
+  {
+    "id": "daniel-crockett",
+    "priority": "P2",
+    "term": "Daniel Crockett",
+    "meaning": "Gender unestablished; he/him.",
+    "category": "Characters"
+  },
+  {
+    "id": "theodore-deramus",
+    "priority": "P2",
+    "term": "Theodore Deramus",
+    "meaning": "Gender unestablished; he/him.",
+    "category": "Characters"
+  },
+  {
+    "id": "cornella-davis",
+    "priority": "P2",
+    "term": "Cornella Davis",
+    "meaning": "Gender/pronouns unestablished; neutral wording.",
+    "category": "Characters"
+  },
+  {
+    "id": "alana-moraes",
+    "priority": "P2",
+    "term": "Alana Moraes",
+    "meaning": "Female; she/her.",
+    "category": "Characters"
+  },
+  {
+    "id": "mana-bush",
+    "priority": "P2",
+    "term": "Mana Bush",
+    "meaning": "Gender unestablished; she/her.",
+    "category": "Characters"
+  },
+  {
+    "id": "aaron-griggs",
+    "priority": "P2",
+    "term": "Aaron Griggs",
+    "meaning": "Gender/pronouns unestablished; neutral wording.",
+    "category": "Characters"
+  },
+  {
+    "id": "janet-salazar-guerrero",
+    "priority": "P2",
+    "term": "Janet Salazar Guerrero",
+    "meaning": "Gender unestablished; she/her.",
+    "category": "Characters"
+  },
+  {
+    "id": "erin-fredette",
+    "priority": "P2",
+    "term": "Erin Fredette",
+    "meaning": "Gender unestablished; she/her.",
+    "category": "Characters"
+  },
+  {
+    "id": "john-hockensmith",
+    "priority": "P2",
+    "term": "John Hockensmith",
+    "meaning": "Gender/pronouns unestablished; neutral wording.",
+    "category": "Characters"
+  },
+  {
+    "id": "donnie-husted",
+    "priority": "P2",
+    "term": "Donnie Husted",
+    "meaning": "Gender/pronouns unestablished; neutral wording.",
+    "category": "Characters"
+  },
+  {
+    "id": "patricia-buckler",
+    "priority": "P2",
+    "term": "Patricia Buckler",
+    "meaning": "Gender unestablished; she/her.",
+    "category": "Characters"
+  },
+  {
+    "id": "ralph-ingle",
+    "priority": "P2",
+    "term": "Ralph Ingle",
+    "meaning": "Gender unestablished; he/him.",
+    "category": "Characters"
+  },
+  {
+    "id": "john-whitman",
+    "priority": "P2",
+    "term": "Mr. John Whitman",
+    "meaning": "Gender unestablished; he/him. Retain Mr.",
+    "category": "Characters"
+  },
+  {
+    "id": "crystal-herrington",
+    "priority": "P2",
+    "term": "Crystal Herrington",
+    "meaning": "Gender/pronouns unestablished; neutral wording.",
+    "category": "Characters"
+  },
+  {
+    "id": "clara-jenkins",
+    "priority": "P2",
+    "term": "Clara Jenkins",
+    "meaning": "Female; pronouns unestablished; neutral wording.",
+    "category": "Characters"
+  },
+  {
+    "id": "phyllis-emery",
+    "priority": "P2",
+    "term": "Phyllis Emery",
+    "meaning": "Gender unestablished; she/her.",
+    "category": "Characters"
+  },
+  {
+    "id": "morris-brown",
+    "priority": "P2",
+    "term": "Morris Brown",
+    "meaning": "Gender unestablished; he/him.",
+    "category": "Characters"
+  },
+  {
+    "id": "leroy-everett",
+    "priority": "P2",
+    "term": "Leroy Everett",
+    "meaning": "Gender/pronouns unestablished; neutral wording.",
+    "category": "Characters"
+  },
+  {
+    "id": "linda-howard",
+    "priority": "P2",
+    "term": "Linda Howard",
+    "meaning": "Female; she/her.",
+    "category": "Characters"
+  },
+  {
+    "id": "betty-medina",
+    "priority": "P2",
+    "term": "Betty Medina",
+    "meaning": "Gender/pronouns unestablished; neutral wording.",
+    "category": "Characters"
+  },
+  {
+    "id": "julko-grobler",
+    "priority": "P2",
+    "term": "Julko Grobler",
+    "meaning": "Gender unestablished; he/him. Also called Mr. Gobler and Mr. Grobler; retain Mr. where used.",
+    "category": "Characters"
+  },
+  {
+    "id": "jose-sugg",
+    "priority": "P2",
+    "term": "Jose Sugg",
+    "meaning": "Male; pronouns unestablished; neutral wording.",
+    "category": "Characters"
+  },
+  {
+    "id": "russell-slifer",
+    "priority": "P2",
+    "term": "Russell Slifer",
+    "meaning": "Gender/pronouns unestablished; neutral wording.",
+    "category": "Characters"
+  },
+  {
+    "id": "lorie-knauer",
+    "priority": "P2",
+    "term": "Lorie Knauer",
+    "meaning": "Female; she/her.",
+    "category": "Characters"
+  },
+  {
+    "id": "michael-may",
+    "priority": "P2",
+    "term": "Michael May",
+    "meaning": "Gender/pronouns unestablished; neutral wording.",
+    "category": "Characters"
+  },
+  {
+    "id": "robert-wilson",
+    "priority": "P2",
+    "term": "Mr. Robert Wilson",
+    "meaning": "Gender unestablished; he/him. Retain Mr.",
+    "category": "Characters"
+  },
+  {
+    "id": "aayan-kazmi",
+    "priority": "P2",
+    "term": "Aayan Kazmi",
+    "meaning": "Gender unestablished; he/him.",
+    "category": "Characters"
+  },
+  {
+    "id": "naomi-rutherford",
+    "priority": "P2",
+    "term": "Naomi Rutherford",
+    "meaning": "Female; pronouns unestablished; neutral wording.",
+    "category": "Characters"
+  },
+  {
+    "id": "sherry-miller",
+    "priority": "P2",
+    "term": "Sherry Miller",
+    "meaning": "Gender unestablished; she/her.",
+    "category": "Characters"
+  },
+  {
+    "id": "martin-coker",
+    "priority": "P2",
+    "term": "Martin Coker",
+    "meaning": "Gender/pronouns unestablished; neutral wording.",
+    "category": "Characters"
+  },
+  {
+    "id": "shuang-mao",
+    "priority": "P2",
+    "term": "Mrs. Shuang Mao",
+    "meaning": "Gender unestablished; she/her. Retain Mrs.",
+    "category": "Characters"
+  },
+  {
+    "id": "frank-zucker",
+    "priority": "P2",
+    "term": "Frank Zucker",
+    "meaning": "Gender unestablished; he/him.",
+    "category": "Characters"
+  },
+  {
+    "id": "mr-norris",
+    "priority": "P2",
+    "term": "Mr. Norris",
+    "meaning": "Male; he/him. Recurring elderly caller; retain Mr.",
+    "category": "Characters"
+  },
+  {
+    "id": "eugene-ward",
+    "priority": "P2",
+    "term": "Eugene Ward",
+    "meaning": "Gender unestablished; he/him.",
+    "category": "Characters"
+  },
+  {
+    "id": "mr-adams",
+    "priority": "P2",
+    "term": "Mr. Adams",
+    "meaning": "Gender unestablished; he/him. Retain Mr.; distinct from callers addressed as Mrs. Adams.",
+    "category": "Characters"
+  },
+  {
+    "id": "lisa-guillen",
+    "priority": "P2",
+    "term": "Lisa Guillen",
+    "meaning": "Female; pronouns unestablished; neutral wording.",
+    "category": "Characters"
+  },
+  {
+    "id": "mrs-kent",
+    "priority": "P2",
+    "term": "Mrs. Kent",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Retain Mrs.",
+    "category": "Characters"
+  },
+  {
+    "id": "mrs-magat",
+    "priority": "P2",
+    "term": "Mrs. Magat",
+    "meaning": "Gender unestablished; she/her. Retain Mrs.",
+    "category": "Characters"
+  },
+  {
+    "id": "mrs-kazorla",
+    "priority": "P2",
+    "term": "Mrs. Kazorla",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Retain Mrs.",
+    "category": "Characters"
+  },
+  {
+    "id": "mrs-richardson",
+    "priority": "P2",
+    "term": "Mrs. Richardson",
+    "meaning": "Female; she/her. Retain Mrs.",
+    "category": "Characters"
+  },
+  {
+    "id": "mrs-adams",
+    "priority": "P2",
+    "term": "Mrs. Adams",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Retain Mrs.; no established identity with Kimberly Adams.",
+    "category": "Characters"
+  },
+  {
+    "id": "georgina-miller",
+    "priority": "P2",
+    "term": "Georgina Miller",
+    "meaning": "Gender unestablished; she/her.",
+    "category": "Characters"
+  },
+  {
+    "id": "clark-mcclellan",
+    "priority": "P2",
+    "term": "Clark McClellan",
+    "meaning": "Male; he/him. Anonymous caller identified in the report.",
+    "category": "Characters"
+  },
+  {
+    "id": "mr-conelly",
+    "priority": "P2",
+    "term": "Mr. Conelly",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Retain Mr.",
+    "category": "Characters"
+  },
+  {
+    "id": "joseph-hopper",
+    "priority": "P2",
+    "term": "Joseph Hopper",
+    "meaning": "Gender unestablished; he/him.",
+    "category": "Characters"
+  },
+  {
+    "id": "sharon-roberts",
+    "priority": "P2",
+    "term": "Sharon Roberts",
+    "meaning": "Female; she/her.",
+    "category": "Characters"
+  },
+  {
+    "id": "mr-mordeev",
+    "priority": "P2",
+    "term": "Mr. Mordeev",
+    "meaning": "Gender unestablished; he/him. Retain Mr.",
+    "category": "Characters"
+  },
+  {
+    "id": "mrs-lombardi",
+    "priority": "P2",
+    "term": "Mrs. Lombardi",
+    "meaning": "Female; pronouns unestablished; neutral wording. Retain Mrs.",
+    "category": "Characters"
+  },
+  {
+    "id": "alice-hawthorne",
+    "priority": "P2",
+    "term": "Alice Hawthorne",
+    "meaning": "Gender/pronouns unestablished; neutral wording.",
+    "category": "Characters"
+  },
+  {
+    "id": "mr-sahin",
+    "priority": "P2",
+    "term": "Mr. Sahin",
+    "meaning": "Gender unestablished; he/him. Retain Mr.",
+    "category": "Characters"
+  },
+  {
+    "id": "beth-fouch",
+    "priority": "P2",
+    "term": "Beth Fouch",
+    "meaning": "Female; pronouns unestablished; neutral wording.",
+    "category": "Characters"
+  },
+  {
+    "id": "vanessa-gantt",
+    "priority": "P2",
+    "term": "Vanessa Gantt",
+    "meaning": "Gender unestablished; she/her.",
+    "category": "Characters"
+  },
+  {
+    "id": "stanley-gower",
+    "priority": "P2",
+    "term": "Mr. Stanley Gower",
+    "meaning": "Gender unestablished; he/him. Retain Mr.",
+    "category": "Characters"
+  },
+  {
+    "id": "judith-webb",
+    "priority": "P2",
+    "term": "Ms. Judith Webb",
+    "meaning": "Female; she/her. Retain Ms.",
+    "category": "Characters"
+  },
+  {
+    "id": "mrs-gunderson",
+    "priority": "P2",
+    "term": "Mrs. Gunderson",
+    "meaning": "Gender unestablished; she/her. Retain Mrs.",
+    "category": "Characters"
+  },
+  {
+    "id": "pavel-holub",
+    "priority": "P2",
+    "term": "Mr. Pavel Holub",
+    "meaning": "Gender unestablished; he/him. Retain Mr.",
+    "category": "Characters"
+  },
+  {
+    "id": "jeanette-allen",
+    "priority": "P2",
+    "term": "Jeanette Allen",
+    "meaning": "Gender unestablished; she/her. Nun.",
+    "category": "Characters"
+  },
+  {
+    "id": "leonard-rodriguez",
+    "priority": "P2",
+    "term": "Leonard Rodriguez",
+    "meaning": "Gender/pronouns unestablished; neutral wording.",
+    "category": "Characters"
+  },
+  {
+    "id": "mrs-anderson",
+    "priority": "P2",
+    "term": "Mrs. Anderson",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Retain Mrs.",
+    "category": "Characters"
+  },
+  {
+    "id": "carrie-martin",
+    "priority": "P2",
+    "term": "Carrie Martin",
+    "meaning": "Gender/pronouns unestablished; neutral wording.",
+    "category": "Characters"
+  },
+  {
+    "id": "mrs-ferguson",
+    "priority": "P2",
+    "term": "Mrs. Ferguson",
+    "meaning": "Female; she/her. Retain Mrs.",
+    "category": "Characters"
+  },
+  {
+    "id": "mrs-hatch",
+    "priority": "P2",
+    "term": "Mrs. Hatch",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Retain Mrs.",
+    "category": "Characters"
+  },
+  {
+    "id": "mrs-maldonado",
+    "priority": "P2",
+    "term": "Mrs. Maldonado",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Retain Mrs.",
+    "category": "Characters"
+  },
+  {
+    "id": "mrs-cronkite",
+    "priority": "P2",
+    "term": "Mrs. Cronkite",
+    "meaning": "Gender unestablished; she/her. Retain Mrs.",
+    "category": "Characters"
+  },
+  {
+    "id": "mr-jakobsky",
+    "priority": "P2",
+    "term": "Mr. Jakobsky",
+    "meaning": "Gender unestablished; he/him. Retain Mr.",
+    "category": "Characters"
+  },
+  {
+    "id": "mr-portman",
+    "priority": "P2",
+    "term": "Mr. Portman",
+    "meaning": "Gender unestablished; he/him. Retain Mr.",
+    "category": "Characters"
+  },
+  {
+    "id": "mr-soldado",
+    "priority": "P2",
+    "term": "Mr. Soldado",
+    "meaning": "Male; he/him. Retain Mr.",
+    "category": "Characters"
+  },
+  {
+    "id": "ms-dunbar",
+    "priority": "P2",
+    "term": "Ms. Dunbar",
+    "meaning": "Gender unestablished; she/her. Retain Ms.",
+    "category": "Characters"
+  },
+  {
+    "id": "cynthia-yaeger",
+    "priority": "P2",
+    "term": "Cynthia Yaeger",
+    "meaning": "Gender/pronouns unestablished; neutral wording.",
+    "category": "Characters"
+  },
+  {
+    "id": "mrs-majeed",
+    "priority": "P2",
+    "term": "Mrs. Majeed",
+    "meaning": "Gender unestablished; she/her. Retain Mrs.",
+    "category": "Characters"
+  },
+  {
+    "id": "mrs-bukovsky",
+    "priority": "P2",
+    "term": "Mrs. Bukovsky",
+    "meaning": "Gender unestablished; she/her. Retain Mrs.",
+    "category": "Characters"
+  },
+  {
+    "id": "mrs-abbott",
+    "priority": "P2",
+    "term": "Mrs. Abbott",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Retain Mrs.",
+    "category": "Characters"
+  },
+  {
+    "id": "mrs-mozley",
+    "priority": "P2",
+    "term": "Mrs. Mozley",
+    "meaning": "Gender unestablished; she/her. Retain Mrs.",
+    "category": "Characters"
+  },
+  {
+    "id": "ola-padgett",
+    "priority": "P2",
+    "term": "Ola Padgett",
+    "meaning": "Gender unestablished; she/her. Also addressed as Mrs. Padgett; retain Mrs.",
+    "category": "Characters"
+  },
+  {
+    "id": "mrs-kaba",
+    "priority": "P2",
+    "term": "Mrs. Kaba",
+    "meaning": "Gender unestablished; she/her. Retain Mrs.",
+    "category": "Characters"
+  },
+  {
+    "id": "mrs-poultry",
+    "priority": "P2",
+    "term": "Mrs. Poultry",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Retain Mrs.",
+    "category": "Characters"
+  },
+  {
+    "id": "brenda-largas",
+    "priority": "P2",
+    "term": "Brenda Largas",
+    "meaning": "Gender/pronouns unestablished; neutral wording.",
+    "category": "Characters"
+  },
+  {
+    "id": "mrs-ocallaghan",
+    "priority": "P2",
+    "term": "Mrs. O'Callaghan",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Retain Mrs.",
+    "category": "Characters"
+  },
+  {
+    "id": "mrs-wright",
+    "priority": "P2",
+    "term": "Mrs. Wright",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Retain Mrs.",
+    "category": "Characters"
+  },
+  {
+    "id": "mrs-brooks",
+    "priority": "P2",
+    "term": "Mrs. Brooks",
+    "meaning": "Gender unestablished; she/her. Retain Mrs.",
+    "category": "Characters"
+  },
+  {
+    "id": "li-bo",
+    "priority": "P2",
+    "term": "Ms. Li Bo",
+    "meaning": "Gender unestablished; she/her. Retain Ms.",
+    "category": "Characters"
+  },
+  {
+    "id": "mrs-sanford",
+    "priority": "P2",
+    "term": "Mrs. Sanford",
+    "meaning": "Gender unestablished; she/her. Retain Mrs.",
+    "category": "Characters"
+  },
+  {
+    "id": "mr-popescu",
+    "priority": "P2",
+    "term": "Mr. Popescu",
+    "meaning": "Male; he/him. Retain Mr.",
+    "category": "Characters"
+  },
+  {
+    "id": "mr-qureshi",
+    "priority": "P2",
+    "term": "Mr. Qureshi",
+    "meaning": "Gender unestablished; he/him. Retain Mr.; recurring hot dog vendor.",
+    "category": "Characters"
+  },
+  {
+    "id": "debra-sewell",
+    "priority": "P2",
+    "term": "Debra Sewell",
+    "meaning": "Gender/pronouns unestablished; neutral wording.",
+    "category": "Characters"
+  },
+  {
+    "id": "mrs-dumitru",
+    "priority": "P2",
+    "term": "Mrs. Dumitru",
+    "meaning": "Gender unestablished; she/her. Retain Mrs.",
+    "category": "Characters"
+  },
+  {
+    "id": "mrs-barnes",
+    "priority": "P2",
+    "term": "Mrs. Barnes",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Retain Mrs.",
+    "category": "Characters"
+  },
+  {
+    "id": "mrs-caputo",
+    "priority": "P2",
+    "term": "Mrs. Caputo",
+    "meaning": "Gender unestablished; she/her. Retain Mrs.",
+    "category": "Characters"
+  },
+  {
+    "id": "tommy-bill",
+    "priority": "P2",
+    "term": "Tommy Bill",
+    "meaning": "Gender/pronouns unestablished; neutral wording. CEO of Tommy the Plumber.",
+    "category": "Characters"
+  },
+  {
+    "id": "mrs-bangazao",
+    "priority": "P2",
+    "term": "Mrs. Bangazao",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Retain Mrs.",
+    "category": "Characters"
+  },
+  {
+    "id": "mr-turner",
+    "priority": "P2",
+    "term": "Mr. Turner",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Retain Mr.",
+    "category": "Characters"
+  },
+  {
+    "id": "mrs-torres",
+    "priority": "P2",
+    "term": "Mrs. Torres",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Retain Mrs.",
+    "category": "Characters"
+  },
+  {
+    "id": "sister-ratched",
+    "priority": "P2",
+    "term": "Sister Ratched",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Retain Sister.",
+    "category": "Characters"
+  },
+  {
+    "id": "miss-lupe",
+    "priority": "P2",
+    "term": "Miss Lupe",
+    "meaning": "Gender unestablished; she/her. Retain Miss.",
+    "category": "Characters"
+  },
+  {
+    "id": "deborah-cheatham",
+    "priority": "P2",
+    "term": "Deborah Cheatham",
+    "meaning": "Gender unestablished; she/her.",
+    "category": "Characters"
+  },
+  {
+    "id": "frances-fry",
+    "priority": "P2",
+    "term": "Frances Fry",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Reports a bus incident; distinct from its quoted driver.",
+    "category": "Characters"
+  },
+  {
+    "id": "mr-santos",
+    "priority": "P2",
+    "term": "Mr. Santos",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Retain Mr.",
+    "category": "Characters"
+  },
+  {
+    "id": "virginia-hyde",
+    "priority": "P2",
+    "term": "Virginia Hyde",
+    "meaning": "Gender unestablished; she/her.",
+    "category": "Characters"
+  },
+  {
+    "id": "miss-memphis",
+    "priority": "P2",
+    "term": "Miss Memphis",
+    "meaning": "Female; pronouns unestablished; neutral wording. Identified as a girl in the report; retain Miss.",
+    "category": "Characters"
+  },
+  {
+    "id": "mr-cocu",
+    "priority": "P2",
+    "term": "Mr. Cocu",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Retain Mr.",
+    "category": "Characters"
+  },
+  {
+    "id": "leah-pipes",
+    "priority": "P2",
+    "term": "Leah Pipes",
+    "meaning": "Gender unestablished; she/her. Also addressed as Mrs. Pipes; retain Mrs.",
+    "category": "Characters"
+  },
+  {
+    "id": "patrick-banks",
+    "priority": "P2",
+    "term": "Patrick Banks",
+    "meaning": "Gender/pronouns unestablished; neutral wording.",
+    "category": "Characters"
+  },
+  {
+    "id": "mrs-pearson",
+    "priority": "P2",
+    "term": "Mrs. Pearson",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Retain Mrs.",
+    "category": "Characters"
+  },
+  {
+    "id": "mrs-asamoah",
+    "priority": "P2",
+    "term": "Mrs. Asamoah",
+    "meaning": "Gender unestablished; she/her. Retain Mrs.",
+    "category": "Characters"
+  },
+  {
+    "id": "george-edwards",
+    "priority": "P2",
+    "term": "George Edwards",
+    "meaning": "Gender/pronouns unestablished; neutral wording.",
+    "category": "Characters"
+  },
+  {
+    "id": "mrs-clark",
+    "priority": "P2",
+    "term": "Mrs. Clark",
+    "meaning": "Female; pronouns unestablished; neutral wording. Retain Mrs.",
+    "category": "Characters"
+  },
+  {
+    "id": "mrs-barson",
+    "priority": "P2",
+    "term": "Mrs. Barson",
+    "meaning": "Gender unestablished; she/her. Retain Mrs.",
+    "category": "Characters"
+  },
+  {
+    "id": "mrs-montgomery",
+    "priority": "P2",
+    "term": "Mrs. Montgomery",
+    "meaning": "Female; she/her. Retain Mrs.",
+    "category": "Characters"
+  },
+  {
+    "id": "mrs-antonio",
+    "priority": "P2",
+    "term": "Mrs. Antonio",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Retain Mrs.",
+    "category": "Characters"
+  },
+  {
+    "id": "florence-jones",
+    "priority": "P2",
+    "term": "Florence Jones",
+    "meaning": "Gender unestablished; she/her.",
+    "category": "Characters"
+  },
+  {
+    "id": "sheryl-crow",
+    "priority": "P2",
+    "term": "Sheryl Crow",
+    "meaning": "Female; pronouns unestablished; neutral wording. Local caller; no established identity with the real singer.",
+    "category": "Characters"
+  },
+  {
+    "id": "clara-harper",
+    "priority": "P2",
+    "term": "Clara Harper",
+    "meaning": "Female; she/her.",
+    "category": "Characters"
+  },
+  {
+    "id": "ray-bloomfield",
+    "priority": "P2",
+    "term": "Ray Bloomfield",
+    "meaning": "Gender unestablished; he/him.",
+    "category": "Characters"
+  },
+  {
+    "id": "alana-shearer",
+    "priority": "P2",
+    "term": "Alana Shearer",
+    "meaning": "Gender unestablished; she/her.",
+    "category": "Characters"
+  },
+  {
+    "id": "amy-fowler",
+    "priority": "P2",
+    "term": "Amy Fowler",
+    "meaning": "Gender unestablished; she/her.",
+    "category": "Characters"
+  },
+  {
+    "id": "mrs-peterson",
+    "priority": "P2",
+    "term": "Mrs. Peterson",
+    "meaning": "Gender unestablished; she/her. Retain Mrs.",
+    "category": "Characters"
+  },
+  {
+    "id": "marcus-fitzgerald",
+    "priority": "P2",
+    "term": "Marcus Fitzgerald",
+    "meaning": "Male; he/him. Caller identified in the report; preserve the reveal.",
+    "category": "Characters"
+  },
+  {
+    "id": "debbie-alfaro",
+    "priority": "P2",
+    "term": "Debbie Alfaro",
+    "meaning": "Gender unestablished; she/her. Waitress, 40.",
+    "category": "Characters"
+  },
+  {
+    "id": "camilla-capps",
+    "priority": "P2",
+    "term": "Camilla Capps",
+    "meaning": "Gender unestablished; she/her. Denies parishioners' accusation; preserve attribution.",
+    "category": "Characters"
+  },
+  {
+    "id": "lillian-singleton",
+    "priority": "P2",
+    "term": "Lillian Singleton",
+    "meaning": "Gender unestablished; she/her. Also addressed as Mrs. Singleton; retain Mrs.",
+    "category": "Characters"
+  },
+  {
+    "id": "dylan-burns",
+    "priority": "P2",
+    "term": "Dylan Burns",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Parking attendant; not established as the Dylan mentioned in Jack's scenes.",
+    "category": "Characters"
+  },
+  {
+    "id": "grisham-frank",
+    "priority": "P2",
+    "term": "Grisham Frank",
+    "meaning": "Gender unestablished; he/him.",
+    "category": "Characters"
+  },
+  {
+    "id": "tiffany-lee",
+    "priority": "P2",
+    "term": "Tiffany Lee",
+    "meaning": "Gender unestablished; she/her.",
+    "category": "Characters"
+  },
+  {
+    "id": "felipe-santos",
+    "priority": "P2",
+    "term": "Felipe Santos",
+    "meaning": "Male; he/him.",
+    "category": "Characters"
+  },
+  {
+    "id": "clark-mitchell",
+    "priority": "P2",
+    "term": "Clark Mitchell",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Reporting photo employee, distinct from the customer.",
+    "category": "Characters"
+  },
+  {
+    "id": "bruno-boyce",
+    "priority": "P2",
+    "term": "Bruno Boyce",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Shop owner, distinct from the employee recognizing a robber.",
+    "category": "Characters"
+  },
+  {
+    "id": "harry-tipton",
+    "priority": "P2",
+    "term": "Harry Tipton",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Also addressed as Mr. Tipton; retain Mr.",
+    "category": "Characters"
+  },
+  {
+    "id": "e-moody",
+    "priority": "P2",
+    "term": "E. Moody",
+    "meaning": "Gender unestablished; he/him.",
+    "category": "Characters"
+  },
+  {
+    "id": "henry-harker",
+    "priority": "P2",
+    "term": "Henry Harker",
+    "meaning": "Gender/pronouns unestablished; neutral wording.",
+    "category": "Characters"
+  },
+  {
+    "id": "betty-belli",
+    "priority": "P2",
+    "term": "Betty Belli",
+    "meaning": "Female; she/her.",
+    "category": "Characters"
+  },
+  {
+    "id": "rasul-hadat",
+    "priority": "P2",
+    "term": "Rasul Hadat",
+    "meaning": "Gender unestablished; he/him. Described as a businessman.",
+    "category": "Characters"
+  },
+  {
+    "id": "jasper-redmond",
+    "priority": "P2",
+    "term": "Jasper Redmond",
+    "meaning": "Gender unestablished; he/him. City official.",
+    "category": "Characters"
+  },
+  {
+    "id": "spencer-nettles",
+    "priority": "P2",
+    "term": "Spencer Nettles",
+    "meaning": "Male; he/him.",
+    "category": "Characters"
+  },
+  {
+    "id": "lindy-bryant",
+    "priority": "P2",
+    "term": "Lindy Bryant",
+    "meaning": "Female; she/her. Also addressed as Ms. Bryant; retain Ms.",
+    "category": "Characters"
+  },
+  {
+    "id": "jose-mumaw",
+    "priority": "P2",
+    "term": "Jose Mumaw",
+    "meaning": "Gender unestablished; he/him.",
+    "category": "Characters"
+  },
+  {
+    "id": "nicole-shelton",
+    "priority": "P2",
+    "term": "Nicole Shelton",
+    "meaning": "Gender/pronouns unestablished; neutral wording.",
+    "category": "Characters"
+  },
+  {
+    "id": "carolina-cunningham",
+    "priority": "P2",
+    "term": "Carolina Cunningham",
+    "meaning": "Gender/pronouns unestablished; neutral wording.",
+    "category": "Characters"
+  },
+  {
+    "id": "alevtina-vassilieva",
+    "priority": "P2",
+    "term": "Alevtina Vassilieva",
+    "meaning": "Gender unestablished; she/her.",
+    "category": "Characters"
+  },
+  {
+    "id": "shanon-waldroup",
+    "priority": "P2",
+    "term": "Shanon Waldroup",
+    "meaning": "Gender unestablished; he/him.",
+    "category": "Characters"
+  },
+  {
+    "id": "marzena-pawlak",
+    "priority": "P2",
+    "term": "Marzena Pawlak",
+    "meaning": "Gender unestablished; she/her. Also addressed as Ms. Pawlak; retain Ms.",
+    "category": "Characters"
+  },
+  {
+    "id": "richard-lester",
+    "priority": "P2",
+    "term": "Richard Lester",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Papa Carl's manager.",
+    "category": "Characters"
+  },
+  {
+    "id": "jezabel-escalante",
+    "priority": "P2",
+    "term": "Jezabel Escalante",
+    "meaning": "Gender/pronouns unestablished; neutral wording.",
+    "category": "Characters"
+  },
+  {
+    "id": "tony-bingham",
+    "priority": "P2",
+    "term": "Tony Bingham",
+    "meaning": "Gender/pronouns unestablished; neutral wording.",
+    "category": "Characters"
+  },
+  {
+    "id": "christopher-rhodes",
+    "priority": "P2",
+    "term": "Christopher Rhodes",
+    "meaning": "Male; pronouns unestablished; neutral wording. Distinct from the visiting man.",
+    "category": "Characters"
+  },
+  {
+    "id": "linda-hill",
+    "priority": "P2",
+    "term": "Linda Hill",
+    "meaning": "Gender/pronouns unestablished; neutral wording.",
+    "category": "Characters"
+  },
+  {
+    "id": "tamara-postogna",
+    "priority": "P2",
+    "term": "Tamara Postogna",
+    "meaning": "Gender unestablished; she/her.",
+    "category": "Characters"
+  },
+  {
+    "id": "kenya-anderson",
+    "priority": "P2",
+    "term": "Kenya Anderson",
+    "meaning": "Gender/pronouns unestablished; neutral wording.",
+    "category": "Characters"
+  },
+  {
+    "id": "otis-adams",
+    "priority": "P2",
+    "term": "Otis Adams",
+    "meaning": "Male; pronouns unestablished; neutral wording. Also spelled Admas in the source.",
+    "category": "Characters"
+  },
+  {
+    "id": "cathleen-bethune",
+    "priority": "P2",
+    "term": "Cathleen Bethune",
+    "meaning": "Gender/pronouns unestablished; neutral wording.",
+    "category": "Characters"
+  },
+  {
+    "id": "gladys-schell",
+    "priority": "P2",
+    "term": "Gladys Schell",
+    "meaning": "Gender unestablished; she/her. Also addressed as Ms. Schell; retain Ms.",
+    "category": "Characters"
+  },
+  {
+    "id": "jason-prewitt",
+    "priority": "P2",
+    "term": "Jason Prewitt",
+    "meaning": "Gender unestablished; he/him.",
+    "category": "Characters"
+  },
+  {
+    "id": "robert-childress",
+    "priority": "P2",
+    "term": "Robert Childress",
+    "meaning": "Gender unestablished; he/him.",
+    "category": "Characters"
+  },
+  {
+    "id": "kathleen-campos",
+    "priority": "P2",
+    "term": "Kathleen Campos",
+    "meaning": "Female; she/her. Schoolgirl.",
+    "category": "Characters"
+  },
+  {
+    "id": "adair-ortiz",
+    "priority": "P2",
+    "term": "Adair Ortiz",
+    "meaning": "Male; he/him. Also called Ada and Mr. Ortiz; retain Mr.",
+    "category": "Characters"
+  },
+  {
+    "id": "dennis-chapman",
+    "priority": "P2",
+    "term": "Dennis Chapman",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Also addressed as Mr. Chapman; retain Mr.",
+    "category": "Characters"
+  },
+  {
+    "id": "wanda-parker",
+    "priority": "P2",
+    "term": "Wanda Parker",
+    "meaning": "Gender unestablished; she/her.",
+    "category": "Characters"
+  },
+  {
+    "id": "tanya-rodrigues",
+    "priority": "P2",
+    "term": "Tanya Rodrigues",
+    "meaning": "Female; she/her. Thirteen-year-old kidnapping victim.",
+    "category": "Characters"
+  },
+  {
+    "id": "veronica-long",
+    "priority": "P2",
+    "term": "Veronica Long",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Jewellery owner, distinct from Clara Long.",
+    "category": "Characters"
+  },
+  {
+    "id": "clara-long",
+    "priority": "P2",
+    "term": "Clara Long",
+    "meaning": "Female; she/her. Veronica Long's friend; no family relationship established.",
+    "category": "Characters"
+  },
+  {
+    "id": "brett-bryant",
+    "priority": "P2",
+    "term": "Brett Bryant",
+    "meaning": "Gender/pronouns unestablished; neutral wording.",
+    "category": "Characters"
+  },
+  {
+    "id": "marisa-gomez",
+    "priority": "P2",
+    "term": "Marisa Gomez",
+    "meaning": "Gender/pronouns unestablished; neutral wording.",
+    "category": "Characters"
+  },
+  {
+    "id": "michael-gipson",
+    "priority": "P2",
+    "term": "Michael Gipson",
+    "meaning": "Gender unestablished; he/him.",
+    "category": "Characters"
+  },
+  {
+    "id": "emilio-montez-medrano",
+    "priority": "P2",
+    "term": "Emilio Montez Medrano",
+    "meaning": "Gender unestablished; he/him. Also addressed as Mr. Medrano; retain Mr.",
+    "category": "Characters"
+  },
+  {
+    "id": "ivan-bykov",
+    "priority": "P2",
+    "term": "Ivan Bykov",
+    "meaning": "Gender unestablished; he/him. Writer.",
+    "category": "Characters"
+  },
+  {
+    "id": "april-alston",
+    "priority": "P2",
+    "term": "April Alston",
+    "meaning": "Gender/pronouns unestablished; neutral wording.",
+    "category": "Characters"
+  },
+  {
+    "id": "kimberly-adams",
+    "priority": "P2",
+    "term": "Kimberly Adams",
+    "meaning": "Gender unestablished; she/her. Also addressed as Mrs. Adams; not established as the earlier caller of that name.",
+    "category": "Characters"
+  },
+  {
+    "id": "vitaly-samsonov",
+    "priority": "P2",
+    "term": "Vitaly Samsonov",
+    "meaning": "Gender unestablished; he/him.",
+    "category": "Characters"
+  },
+  {
+    "id": "mrs-kazmi",
+    "priority": "P2",
+    "term": "Mrs. Kazmi",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Retain Mrs.",
+    "category": "Characters"
+  },
+  {
+    "id": "mikolaj",
+    "priority": "P2",
+    "term": "Mikolaj",
+    "meaning": "Gender/pronouns unestablished; neutral wording. First of two clowns; preserve the later psychiatric-history reveal.",
+    "category": "Characters"
+  },
+  {
+    "id": "fluty-fanny-armed-clown",
+    "priority": "P2",
+    "term": "Armed clown at Fluty Fanny",
+    "meaning": "Gender unestablished; he/him. Second clown, distinct from Mikolaj; preserve the later psychiatric-history reveal.",
+    "category": "Characters"
+  },
+  {
+    "id": "mrs-house",
+    "priority": "P2",
+    "term": "Mrs. House",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Retain Mrs.",
+    "category": "Characters"
+  },
+  {
+    "id": "mr-coleman",
+    "priority": "P2",
+    "term": "Mr. Coleman",
+    "meaning": "Gender unestablished; he/him. Retain Mr.",
+    "category": "Characters"
+  },
+  {
+    "id": "ida-martinez",
+    "priority": "P2",
+    "term": "Ida Martinez",
+    "meaning": "Gender/pronouns unestablished; neutral wording.",
+    "category": "Characters"
+  },
+  {
+    "id": "aydamir-akhtakhanov",
+    "priority": "P2",
+    "term": "Aydamir Akhtakhanov",
+    "meaning": "Gender unestablished; he/him.",
+    "category": "Characters"
+  },
+  {
+    "id": "michael-boutte",
+    "priority": "P2",
+    "term": "Michael Boutte",
+    "meaning": "Male; he/him. Claimed fire-department rank and alleged arson remain attributed accounts.",
+    "category": "Characters"
+  },
+  {
+    "id": "sierra-bitner",
+    "priority": "P2",
+    "term": "Sierra Bitner",
+    "meaning": "Gender unestablished; she/her.",
+    "category": "Characters"
+  },
+  {
+    "id": "mrs-mirren",
+    "priority": "P2",
+    "term": "Mrs. Mirren",
+    "meaning": "Gender/pronouns unestablished; neutral wording. Retain Mrs.",
+    "category": "Characters"
+  },
+  {
+    "id": "drew-bogdanovich",
+    "priority": "P2",
+    "term": "Drew Bogdanovich",
+    "meaning": "Gender unestablished; he/him.",
+    "category": "Characters"
+  },
+  {
+    "id": "stephanie-aguilar",
+    "priority": "P2",
+    "term": "Stephanie Aguilar",
+    "meaning": "Female; she/her. Elderly caller.",
+    "category": "Characters"
+  },
+  {
+    "id": "viola-ester",
+    "priority": "P2",
+    "term": "Viola Ester",
+    "meaning": "Female; she/her.",
+    "category": "Characters"
+  },
+  {
+    "id": "debby",
+    "priority": "P2",
+    "term": "Debby",
+    "meaning": "Gender unestablished; she/her. Associated with Debby's Cafe; the news also spells the cafe Debbie's.",
+    "category": "Characters"
+  }
+]

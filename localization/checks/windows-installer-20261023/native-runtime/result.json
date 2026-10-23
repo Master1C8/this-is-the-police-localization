@@ -1,0 +1,199 @@
+{
+    "status":  "passed",
+    "catalogSha256":  "0b5d424110779d5e154faa13cc5754327c74136250f2e00c4618d113a1cb6be8",
+    "results":  [
+                    {
+                        "runtimeValue":  1000,
+                        "assemblySha256":  "a74d55d857d5a1dd78340445fee596e5e0751b5b63810dd34e39c4417ab9e6e8",
+                        "runtimeLocale":  "RussianVNRevival",
+                        "logSha256":  "7859915c4bd1b19e50e621993b403d2492bc8ce40097fcff26537e97833e7121",
+                        "stdout":  "PASS|1000|RussianVNRevival|existing-English-overridden|enum-roundtrip|null-preserved|shaped=0\r\n",
+                        "locale":  "ru"
+                    },
+                    {
+                        "runtimeValue":  1006,
+                        "assemblySha256":  "a14fce25c2bd0218fd84a4aa418f0a5372cb9948686a0b2724776c74647b317a",
+                        "runtimeLocale":  "ItalianVNRevival",
+                        "logSha256":  "a35ca789f0bd3bb25cda315cfab8b355ef4535d6b065d6ec346c796292709a52",
+                        "stdout":  "PASS|1006|ItalianVNRevival|existing-English-overridden|enum-roundtrip|null-preserved|shaped=0\r\n",
+                        "locale":  "it"
+                    },
+                    {
+                        "runtimeValue":  1009,
+                        "assemblySha256":  "e9c81430d95c4dff378561100976596b7b61ba9760f8b244a9c3e597308c74b4",
+                        "runtimeLocale":  "IndonesianVNRevival",
+                        "logSha256":  "5cfd75e77742ebade270c2e13703c3785855269ec898f621fdd10cbf82c69cc5",
+                        "stdout":  "PASS|1009|IndonesianVNRevival|existing-English-overridden|enum-roundtrip|null-preserved|shaped=0\r\n",
+                        "locale":  "id"
+                    },
+                    {
+                        "runtimeValue":  1014,
+                        "assemblySha256":  "07b25b8fad14a8dfd55bbc17fe4083c5b8c4c778e8e6b9adebbf8b9f6204807f",
+                        "runtimeLocale":  "DutchVNRevival",
+                        "logSha256":  "da46088802ecba1cb09cc2e1243742d3e8b0011ec48fd09ba963ef4021bd6a30",
+                        "stdout":  "PASS|1014|DutchVNRevival|existing-English-overridden|enum-roundtrip|null-preserved|shaped=0\r\n",
+                        "locale":  "nl"
+                    },
+                    {
+                        "runtimeValue":  1003,
+                        "assemblySha256":  "8ffab19b3d9aaff7cf50da7ad8bb048e5196649fc3824e583129c3a985f261b5",
+                        "runtimeLocale":  "TurkishVNRevival",
+                        "logSha256":  "4eed8298db277199c42aa49d463b9e8b831c4a5c66480276678a2825c93f49e4",
+                        "stdout":  "PASS|1003|TurkishVNRevival|existing-English-overridden|enum-roundtrip|null-preserved|shaped=0\r\n",
+                        "locale":  "tr"
+                    },
+                    {
+                        "runtimeValue":  1012,
+                        "assemblySha256":  "4f32671ba1e4ea928cb56c82aab2c0028c9be6b0b6919449a4c56f508b3947cf",
+                        "runtimeLocale":  "CzechVNRevival",
+                        "logSha256":  "bd76fdfcfb2215fddcead8feacce9bb6467b47e9d2a80cabc505141fa52ca6f4",
+                        "stdout":  "PASS|1012|CzechVNRevival|existing-English-overridden|enum-roundtrip|null-preserved|shaped=0\r\n",
+                        "locale":  "cs"
+                    },
+                    {
+                        "runtimeValue":  1013,
+                        "assemblySha256":  "7b379fe3987266458c8758631617b109f1a933510b63b22edc1a5bbe0a360d7b",
+                        "runtimeLocale":  "HungarianVNRevival",
+                        "logSha256":  "972aee5bf5a5c5044180eaf78a0e6f7324b4d6bdf6c26c9b9d6e0dcfaa1295c5",
+                        "stdout":  "PASS|1013|HungarianVNRevival|existing-English-overridden|enum-roundtrip|null-preserved|shaped=0\r\n",
+                        "locale":  "hu"
+                    },
+                    {
+                        "runtimeValue":  1016,
+                        "assemblySha256":  "79a753b6b03cc9da0a77bb507d5943610417fd6ca44daabd7f709b610213761b",
+                        "runtimeLocale":  "RomanianVNRevival",
+                        "logSha256":  "e749e75d7b011f86c5e7ff0b266c725c9eb408dc3c84929005a2f13b4731763e",
+                        "stdout":  "PASS|1016|RomanianVNRevival|existing-English-overridden|enum-roundtrip|null-preserved|shaped=10297\r\n",
+                        "locale":  "ro"
+                    },
+                    {
+                        "runtimeValue":  1011,
+                        "assemblySha256":  "1b20b780b582294e7015b9409aee3e0b1113797c5b4f79e9ae862d09714a7c9c",
+                        "runtimeLocale":  "ArabicVNRevival",
+                        "logSha256":  "31bb674badc49b214eb376fb577f347ae76c484f9b553f9e95050f75ab94bd2d",
+                        "stdout":  "PASS|1011|ArabicVNRevival|existing-English-overridden|enum-roundtrip|null-preserved|shaped=10297\r\n",
+                        "locale":  "ar"
+                    },
+                    {
+                        "runtimeValue":  1001,
+                        "assemblySha256":  "a9f1624a3bbbeb1b4485de8c1e381866d142f28eab5b2493d7581f93b7ab8831",
+                        "runtimeLocale":  "SpanishLatinVNRevival",
+                        "logSha256":  "329bb5722b82c7f602b38e6e371778eeb3ee81cd132f5be8d46b56098d7a630d",
+                        "stdout":  "PASS|1001|SpanishLatinVNRevival|existing-English-overridden|enum-roundtrip|null-preserved|shaped=10297\r\n",
+                        "locale":  "es-419"
+                    },
+                    {
+                        "runtimeValue":  1002,
+                        "assemblySha256":  "566039f0b5b71160e4e83e898119e588a435a998e751de7f7f8034979fb717c2",
+                        "runtimeLocale":  "KoreanVNRevival",
+                        "logSha256":  "cb882f628a91e88838070c0b6b48bdb780c5e56c0939d2bd714990a7000f8c43",
+                        "stdout":  "PASS|1002|KoreanVNRevival|existing-English-overridden|enum-roundtrip|null-preserved|shaped=10297\r\n",
+                        "locale":  "ko"
+                    },
+                    {
+                        "runtimeValue":  1004,
+                        "assemblySha256":  "9883c24ef1015efdd70234a718448a2cfbf537bac4899803c8c98ca6bf902a0b",
+                        "runtimeLocale":  "PolishVNRevival",
+                        "logSha256":  "1ae74caf866e10096e46d87437ed7a6f883b5230bff41920a46b458361d0c3d4",
+                        "stdout":  "PASS|1004|PolishVNRevival|existing-English-overridden|enum-roundtrip|null-preserved|shaped=10297\r\n",
+                        "locale":  "pl"
+                    },
+                    {
+                        "runtimeValue":  1005,
+                        "assemblySha256":  "5714415aa6e5eacf603f66eada6dd7ede0a35e92fb6dcf30246f838d1ac6e950",
+                        "runtimeLocale":  "ChineseTraditionalVNRevival",
+                        "logSha256":  "18a2c796bba86bace87a509889679daa78432b60e9bc67e89703a2a68b08bc64",
+                        "stdout":  "PASS|1005|ChineseTraditionalVNRevival|existing-English-overridden|enum-roundtrip|null-preserved|shaped=10297\r\n",
+                        "locale":  "zh-TW"
+                    },
+                    {
+                        "runtimeValue":  1007,
+                        "assemblySha256":  "bde5bfc08d38352be1ed2e295e6ae3b67de2a75b326c8013f24d89bae9311591",
+                        "runtimeLocale":  "ThaiVNRevival",
+                        "logSha256":  "10d0ad0f46b02674f54fb20fc2f74f063d6a23904eb32d07ea88b96071ed4d89",
+                        "stdout":  "PASS|1007|ThaiVNRevival|existing-English-overridden|enum-roundtrip|null-preserved|shaped=10297\r\n",
+                        "locale":  "th"
+                    },
+                    {
+                        "runtimeValue":  1008,
+                        "assemblySha256":  "a8c56ea65188adfcdc9547145be5410b0242d667a51985f87841fb0812e22cc3",
+                        "runtimeLocale":  "VietnameseVNRevival",
+                        "logSha256":  "d2a165c8e085eec89b2e89aa93d3ddc9784861c217d98e1c41a0988964125120",
+                        "stdout":  "PASS|1008|VietnameseVNRevival|existing-English-overridden|enum-roundtrip|null-preserved|shaped=10297\r\n",
+                        "locale":  "vi"
+                    },
+                    {
+                        "runtimeValue":  1010,
+                        "assemblySha256":  "71fa86f2d63dbc7795c71c055626e7b730637c884b776d80f51ae7c5a278718c",
+                        "runtimeLocale":  "UkrainianVNRevival",
+                        "logSha256":  "59b1ba4df88ebff5ebf74849285925c44fe4c49aecec245430dbc3407c857696",
+                        "stdout":  "PASS|1010|UkrainianVNRevival|existing-English-overridden|enum-roundtrip|null-preserved|shaped=10297\r\n",
+                        "locale":  "uk"
+                    },
+                    {
+                        "runtimeValue":  1015,
+                        "assemblySha256":  "a15db081719acbb621459c169cd702f36a71da4bb15d27d3da22ed28dbf75857",
+                        "runtimeLocale":  "PersianVNRevival",
+                        "logSha256":  "f6a503e770ec122f6d2a0c3105c4bbf99b1edade7421de7ccb94cc257588a626",
+                        "stdout":  "PASS|1015|PersianVNRevival|existing-English-overridden|enum-roundtrip|null-preserved|shaped=10297\r\n",
+                        "locale":  "fa"
+                    },
+                    {
+                        "runtimeValue":  1017,
+                        "assemblySha256":  "9da1f92c44f91856b51b2ae11b98e58718990e254bbc3aa1dbf4029b45b176e5",
+                        "runtimeLocale":  "HindiVNRevival",
+                        "logSha256":  "e34d1f6b37facf10238eb2f89d7d3f0cf0b72837bed24ade5d7e9bfc135e0adc",
+                        "stdout":  "PASS|1017|HindiVNRevival|existing-English-overridden|enum-roundtrip|null-preserved|shaped=10297\r\n",
+                        "locale":  "hi"
+                    },
+                    {
+                        "runtimeValue":  1018,
+                        "assemblySha256":  "da47e95c5e17f8aecabf2bfc0772f369bddfa0a61183ec9ab987ee2b91e43773",
+                        "runtimeLocale":  "FilipinoVNRevival",
+                        "logSha256":  "3eff74df986b1bf0a74d158c15ed110cbb9abc663bbaa2ee48557034d7f74a84",
+                        "stdout":  "PASS|1018|FilipinoVNRevival|existing-English-overridden|enum-roundtrip|null-preserved|shaped=10297\r\n",
+                        "locale":  "fil"
+                    },
+                    {
+                        "runtimeValue":  1019,
+                        "assemblySha256":  "ccd0aa955c54be04e1ca8f7b152007a85ff9dde84fd3ad84cd24d011c75a1f07",
+                        "runtimeLocale":  "GreekVNRevival",
+                        "logSha256":  "eec8b7f132711ebfafb2ff551eae55c38cb0a632b86bd8ea19d5ad93cb258517",
+                        "stdout":  "PASS|1019|GreekVNRevival|existing-English-overridden|enum-roundtrip|null-preserved|shaped=10297\r\n",
+                        "locale":  "el"
+                    },
+                    {
+                        "runtimeValue":  1020,
+                        "assemblySha256":  "5613964d1f12f6b11f579f217f87388475c5b2cb789460f086b7f292a1c9539f",
+                        "runtimeLocale":  "BulgarianVNRevival",
+                        "logSha256":  "f5af95485a7b8b4bda2cef4f77eed2d14e53ea4492b02f8bae0f9fcdf91a16da",
+                        "stdout":  "PASS|1020|BulgarianVNRevival|existing-English-overridden|enum-roundtrip|null-preserved|shaped=10297\r\n",
+                        "locale":  "bg"
+                    },
+                    {
+                        "runtimeValue":  1021,
+                        "assemblySha256":  "3ef0a8ef27b37424e00ee913a42e3471b5387c3dbc150345d236b54b527b56a1",
+                        "runtimeLocale":  "SerbianVNRevival",
+                        "logSha256":  "2735a71b1d0b48061fef541f3db27211b568a24efb995af3a8ed473925c84eb6",
+                        "stdout":  "PASS|1021|SerbianVNRevival|existing-English-overridden|enum-roundtrip|null-preserved|shaped=10297\r\n",
+                        "locale":  "sr"
+                    },
+                    {
+                        "runtimeValue":  1022,
+                        "assemblySha256":  "ebe733bfbeacfc0433d2fab985fe07c7a1a0a39252d0b02fcf19e8a37de5e608",
+                        "runtimeLocale":  "SwahiliVNRevival",
+                        "logSha256":  "aa00e4e86d98e6b175d6f7411dd3132a5bcafa5098d2358ef43774354d66b658",
+                        "stdout":  "PASS|1022|SwahiliVNRevival|existing-English-overridden|enum-roundtrip|null-preserved|shaped=10297\r\n",
+                        "locale":  "sw"
+                    },
+                    {
+                        "runtimeValue":  1023,
+                        "assemblySha256":  "05e3a42fe2c693585df3f666310dcd4ebcab80e136dfe1fc85e24503a2f11797",
+                        "runtimeLocale":  "HebrewVNRevival",
+                        "logSha256":  "9725a4a4c384f1370d672900ac272f9a40c370dfe8ccf16799331ce34bc088e1",
+                        "stdout":  "PASS|1023|HebrewVNRevival|existing-English-overridden|enum-roundtrip|null-preserved|shaped=10297\r\n",
+                        "locale":  "he"
+                    }
+                ],
+    "boundary":  "Final package assembly patches and compressed helpers restored by Windows patch code; actual Windows game Mono runs native settings publication and enum persistence. Uninitialized settings replace Unity constructors; scenes and player profiles are not loaded."
+}

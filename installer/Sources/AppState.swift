@@ -2,6 +2,7 @@ import AppKit
 import Foundation
 
 enum InstallerPhase: Equatable {
+    case choosing
     case preparing
     case installing
     case ready
@@ -10,7 +11,7 @@ enum InstallerPhase: Equatable {
 
 @MainActor
 final class AppState: ObservableObject {
-    @Published private(set) var phase: InstallerPhase = .preparing
+    @Published private(set) var phase: InstallerPhase = .choosing
     @Published private(set) var message: String
     @Published private(set) var copy: InstallerCopy
     @Published var selectedLocale = "ru"
@@ -29,7 +30,7 @@ final class AppState: ObservableObject {
     init() {
         let fallback = InstallerCopy.fallback
         copy = fallback
-        message = fallback.preparingMessage
+        message = "Choose the language to install."
         do {
             let urls = try Self.resourceURLs()
             let loadedCatalog = try LanguageCatalog.load(urls.payload)
@@ -49,11 +50,18 @@ final class AppState: ObservableObject {
 
     var phaseTitle: String {
         switch phase {
+        case .choosing: "Choose language"
         case .preparing: copy.preparingTitle
         case .installing: copy.installingTitle
         case .ready: copy.readyTitle
         case .failed: copy.failedTitle
         }
+    }
+
+    func prepareSelection() {
+        guard phase == .ready else { return }
+        phase = .choosing
+        message = "Choose the language to install."
     }
 
     func start() async {
@@ -171,8 +179,8 @@ private extension InstallerCopy {
         chooseGameTitle: "Choose This Is the Police",
         chooseGameMessage: "Choose the original This Is the Police.app.",
         chooseGamePrompt: "Choose",
-        installingTranslationMessage: "Installing all VN Revival language packs…",
-        installedMessage: "All translations installed",
+        installingTranslationMessage: "Installing the selected language…",
+        installedMessage: "Selected language installed",
         launchingMessage: "Launching This Is the Police…",
         steamFailedMessage: "Steam could not be opened. Launch This Is the Police from your Steam library.",
         installationErrorMessage: "Installation did not finish. The original game has been preserved.",

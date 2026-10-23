@@ -4,6 +4,7 @@ import argparse
 import copy
 import hashlib
 import json
+import os
 import re
 import subprocess
 from pathlib import Path
@@ -47,7 +48,9 @@ else:
 e = json.loads((source/'evidence.json').read_text())
 assert (e['processStoppedVerified'] or (not (source/'launch-intent.json').exists() and not e.get('pid')))
 assert not e['adapter']['disposableQABridge']
-catalog=json.loads((ROOT/'localization/runtime-locales.json').read_text())['locales']
+runtime_manifest=Path(os.environ.get('POLICE_CAPTURE_RUNTIME_MANIFEST',str(ROOT/'localization/runtime-locales.json'))).resolve()
+runtime_manifest.relative_to(ROOT)
+catalog=json.loads(runtime_manifest.read_text())['locales']
 assert a.locale in catalog, 'Locale runtime adapter is not prepared'
 locale=catalog[a.locale]
 candidate=locale.get('candidatePath','localization/ru/text.ru.draft.jsonl' if a.locale=='ru' else None)

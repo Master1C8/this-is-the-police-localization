@@ -1,0 +1,12 @@
+{
+  "status": "pass",
+  "archiveSha256": "ff486e09c2ee3796ee747d1f32aa4ec26e6dd69819615d8cb7e5a5f097424178",
+  "catalogSha256": "23539e116632c38f72679e118b5c458ad3e4ec6ec74e1f90f35eb02df189fe2a",
+  "filesVerified": 132,
+  "languages": 24,
+  "version": "1.0.0",
+  "architectures": "x86_64 arm64",
+  "strictSignatureOfExtractedApp": "pass",
+  "qaBridgeAbsent": true,
+  "boundary": "Actual delivered ZIP extracted with ditto; every catalog file and executable hash checked. Installer was not opened."
+}

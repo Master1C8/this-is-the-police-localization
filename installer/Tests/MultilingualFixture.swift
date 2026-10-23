@@ -33,17 +33,16 @@ struct MultilingualFixture {
             let selected = Set(package.entries.map(\.path))
             for (name,digest) in original where !selected.contains(name) { precondition(installed[name] == digest, "Original file changed: " + name) }
             let installedLibrary = destination.appendingPathComponent("Contents/Resources/VNRevivalLanguages")
-            let delivered = try LanguageCatalog.load(installedLibrary)
-            precondition(delivered.fingerprint == catalog.fingerprint && delivered.languages.count == catalog.languages.count)
+            precondition(!FileManager.default.fileExists(atPath: installedLibrary.path))
             let record = try JSONSerialization.jsonObject(with: Data(contentsOf: destination.appendingPathComponent("manifest.json"))) as! [String: Any]
             precondition(record["siteLocale"] as? String == locale && record["runtimeLocale"] as? String == package.runtimeLocale)
-            results.append(["locale": locale, "outputsExact": true, "allLanguagePacksInstalled": true, "selectedPairPersisted": true, "unselectedSourceFilesExact": true])
+            results.append(["locale": locale, "outputsExact": true, "onlySelectedLanguageInstalled": true, "selectedPairPersisted": true, "unselectedSourceFilesExact": true])
             print("Installed and verified \(locale) (\(results.count)/\(locales.count))")
         }
         let sourceAfter = try snapshot(source)
         precondition(sourceAfter == original, "Source installation changed")
         let receipt: [String: Any] = ["status": "pass", "source": source.path, "installedApp": destination.path, "catalogSha256": catalog.fingerprint!, "sourceUnchanged": true, "sourceInventory": original, "sourceFileCount": original.count, "resumedExistingOwnedCopy": resuming, "results": results,
-            "boundary": "Real installer core, actual game inputs and system bspatch; all unchanged source files and all installed locale payloads verified. Does not launch Unity or test GUI."]
+            "boundary": "Real installer core, actual game inputs and system bspatch; all unchanged source files and only the selected locale installed and verified. Does not launch Unity or test GUI."]
         try JSONSerialization.data(withJSONObject: receipt, options: [.prettyPrinted,.sortedKeys]).write(to: output.appendingPathComponent("install-checks.json"))
     }
 }

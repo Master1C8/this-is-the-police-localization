@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "game": "this-is-the-police",
+  "sourceLocale": "en",
+  "intendedUse": "standard-localization",
+  "status": "draft-needs-roster-completion-and-two-editorial-layers",
+  "entries": 764,
+  "canonicalSourceIntegrated": false,
+  "productionPublished": false,
+  "ownerDecision": {
+    "date": "2026-10-20",
+    "scope": "Speakers with gender/pronouns unestablished after research",
+    "policy": "Retain uncertainty and use neutral wording",
+    "approved": true
+  },
+  "editorialLayers": {
+    "layer1": {
+      "status": "not-run",
+      "acceptedReceipts": []
+    },
+    "layer2": {
+      "status": "not-run",
+      "acceptedReceipts": []
+    }
+  },
+  "draftingEvidenceRead": {
+    "employeeRoster": 314,
+    "sideQuestRecords": 32,
+    "finaleInformantRecords": 33,
+    "honorificWitnessSources": 93,
+    "scopeNote": "Source discovery/drafting reads, not editorial acceptance coverage.",
+    "investigationLabelCluePairs": 275,
+    "gang0005InterrogationQuestionAnswerPairs": 12,
+    "sceneTextFields": 1684,
+    "messageFamilies": [
+      "SPECIAL",
+      "EVENT",
+      "ATTICUS",
+      "CHURCH",
+      "LABOUR",
+      "INFACE",
+      "MURDER",
+      "RGI",
+      "HEAR",
+      "PRESS"
+    ],
+    "crimeDescriptionReportPairs": 900,
+    "crimeScopeNote": "All CRIME0001–0700 and CRIME5001–5200 fields inspected; empty source fields do not count as read wording.",
+    "questTextFields": 1228
+  },
+  "checks": {
+    "extractionRepeat": "passed: 38 outputs byte-identical",
+    "textDatabaseByteConsumption": "passed",
+    "serialKillerByteConsumption": "passed: 780/780",
+    "localShapeAndEvidenceReferences": "764 candidate IDs unique; all mapped evidence keys exist. Structural only; no semantic acceptance.",
+    "canonicalGlossaryCheck": "passed for unchanged 622-entry canonical source; not a candidate acceptance check",
+    "runtime": "not-run",
+    "reinsertion": "not-run",
+    "focusedGlossaryTests": {
+      "command": "./vnrevival test glossaries",
+      "result": "passed: 59/59",
+      "boundary": "Repository glossary tooling/contracts; does not establish candidate semantic quality or full roster coverage",
+      "stdoutSha256": "111ffc09ec6f4f9279271aca86dbb105fd48a15ce442e7a31057e13bcd82ec41"
+    },
+    "diffWhitespace": "git diff --check passed"
+  },
+  "size": {
+    "schemaVersion": 1,
+    "file": "/Users/antonkrutov/Desktop/This is police/source/glossary.draft.json",
+    "entries": 651,
+    "sourceLocale": "en",
+    "tokenizer": {
+      "package": "js-tiktoken",
+      "version": "1.0.21",
+      "encoding": "o200k_base"
+    },
+    "scope": "Local text count for a fixed encoding; not model request usage, billed tokens, or a speed prediction.",
+    "artifact": {
+      "sha256": "e958dddf1ab9efad7b85032b2ec75eb8a3a3c0e6775b31e77bf2f6d017c9b997",
+      "bytes": 117092,
+      "tokens": 35047
+    },
+    "reference": {
+      "format": "source-reference-v1: compact JSON {sourceLocale,entries:[{id,term,meaning}]}, original order, no trailing newline",
+      "sha256": "b2e4c0f68ab45664a7ce51c2c8c559df7e740aa144401e8d12dadce4df97c3d6",
+      "tokens": 16691,
+      "excluded": "Other source metadata, evidence, shared instructions, target locale and conversation history; count the actual working file separately when used."
+    },
+    "meanings": {
+      "tokens": 6153,
+      "format": "Meanings joined by one newline; diagnostic only, not additive with reference tokens.",
+      "largest": [
+        {
+          "id": "jack-boyd",
+          "tokens": 30
+        },
+        {
+          "id": "invest0014-witness4",
+          "tokens": 25
+        },
+        {
+          "id": "jordan-dawson",
+          "tokens": 25
+        },
+        {
+          "id": "original-dentist",
+          "tokens": 25
+        },
+        {
+          "id": "lana-berman",
+          "tokens": 24
+        }
+      ]
+    },
+    "notice": {
+      "level": "warning",
+      "message": "Substantial context use. Review the largest descriptions and repeated guidance now."
+    },
+    "policy": "Project editorial thresholds, not model limits. Advisory only; preserve required facts and IDs. Empty/partial drafts are not complete or accepted."
+  },
+  "previousComparableCompactCount": 15633,
+  "compactTokenDelta": 1058,
+  "files": {
+    "glossary.draft.json": "3f25604a58df432b23d16e0f5227acb9aa448f293aba84c6bfac770621ade145",
+    "glossary-evidence.json": "ae0d3ab0733071932fb542c50e7e49d9c6a4327189b4f9b4d59f93842fd7c237",
+    "witness-aliases.json": "27d293d474822a4d6d6b24f134052b5babd4b70e4eebebcff61ed54754c76fa8",
+    "speaker-candidates.json": "bafbf2212086a0095f31e3f4f84234d09dc418d81069b335cfda3b063f385c84",
+    "glossary-sources.md": "13370a686441c4816b76caea79f63870a07032cef7c23634d2005b0d884ab878",
+    "extracted/manifest.json": "9147ece9ee909e18b28900156235c3061af148f2f3f7c24b08672e4fad2567f4",
+    "investigation-roster-findings-20261020.md": "64d590af7d6263d6e4080148d82d079146472d2fed01ef14b70ae698781294ed",
+    "investigation-candidate-edits-20261020.json": "3bcaf0f163fe172a001e28683c3e06c6d394aa8f997d1733c59523e4a4183cfa",
+    "investigation-discovery-receipt-20261020.json": "a732f76a1be965368cd4cde809f993e0fc21110676bd91edcaaa6d24463cb2fc",
+    "scene-roster-findings-20261020.md": "a2c1fef5a0747e622f50a6386f8c53b2634eabbd22fce94ed879d71ff880eacb",
+    "scene-discovery-receipt-20261020.json": "27491f20e6d85b520b4ce727606558697ce3ad438a14f09a544eb2a4e7988d77",
+    "message-discovery-receipt-20261020.json": "6f9518efaecad419f1ff30866e705de483fae9e4087a8368000efa553ebaea4d",
+    "message-roster-findings-20261020.md": "0abf2b6b3e0567d478f89ed03a45ad811d3edeb6e7c90267282a23146981eea9",
+    "crime-discovery-receipt-0031-0410-20261020.json": "2985343fa077ab7c2eba758af438db5a0c186fee6bafb36d0912a617ce1be2a0",
+    "crime-roster-findings-0031-0410-20261020.md": "fc57072d9d85f8ba5a7f69e9b552a2bd22201e33012f90ebc74725ef9bd771dc",
+    "crime-roster-findings-0411-0700-20261020.md": "4fd00bd24bef4d54c0c12aae1977d523020b334718ec488bfdca91a93a8fea06",
+    "crime-discovery-receipt-0411-0700-20261020.json": "bb55f3c44f00aaba4311682815625e8996e6df9f775542e74de1be4193f58ab2",
+    "crime-roster-findings-5001-5200-20261020.md": "4771116207980dbb5ed9c2f5de00689430217f9e0dfdab0e0924271be75d4579",
+    "crime-discovery-receipt-5001-5200-20261020.json": "7cdb3abfb8f71beef82d52fcf0f2910431075b39353ca9d34deb6971ffc7e266",
+    "quest-roster-findings-20261021.md": "fd9eb8a3c8379713ba648fab0f258d84a6f5b06061eb236c52841ba1c91e08e9",
+    "quest-discovery-receipt-20261021.json": "a199b142d0b514f0379c70939cdd3a1aa5d374d438805c73eb648b151b27e1f3",
+    "news-assignment-roster-findings-20261021.md": "a931cd1cb5a4c34d4596c1158c8822e0e89b89a905b5ac416aedb24b4fd05a75",
+    "news-assignment-discovery-receipt-20261021.json": "dd35008cafab7459c4c4333645a97b8ee905d0638bc4ce53402ae2b6bf685ab3",
+    "interface-roster-findings-20261021.md": "d8f2fd4224e19c7baeb76597a4a37a7027702318642d8fefa7199b982445e79f",
+    "interface-discovery-receipt-20261021.json": "addf25970e45376fe2089b815e8294e28fde1c8b81b27e568d190958dfa54790",
+    "interface-candidate-edits-20261021.json": "d378e4d848daeb4424b2a2c67b86af715946010f0e99d67b11965d4f46b1e747",
+    "crime-named-speakers-0031-0410-authored.tsv": "535a49d79c62b43b340f806ee071aa26e9408223239c7d745551c382254d6d03"
+  },
+  "continuation": "Crime, quest, news/assignments and residual interface discovery reads complete. Interface additions normalized: Robert Devlin evidence merged into existing side0025; no duplicate retained. 104 named crime speakers added from authored TSV. Continue named 0411–0700 and 5001–5200, anonymous speaking-role reconciliation, four topic-labelled informant chains and final factual selection before both editorial layers. Preserve dirty 622-entry site draft.",
+  "canonicalSourcePath": "data/games/this-is-the-police/glossary.json",
+  "canonicalCliSourceFingerprint": "25a18880ae988db6dc4df7843b76503bfdbf41ea57a96f74ecc4bb5dee4c4e4c",
+  "productionMirrorReceipt": "data/games/this-is-the-police/glossary-publication.json",
+  "editorialAccepted": false,
+  "canonicalEntries": 622,
+  "canonicalMirrorState": "The prior 622-entry working source remains canonical and mirrored. The 764-entry game candidate is not integrated or editorially accepted.",
+  "currentDiscoveryReceipt": "quest-discovery-receipt-20261021.json",
+  "remaining": [
+    "Finish speaker roster reconciliation using saved complete discovery findings; no need to reread 275 investigation pairs",
+    "Resolve topic-labelled informant attribution and remaining aliases/facts",
+    "Both full clean fidelity and separate English editorial layers remain not-run",
+    "Measure final candidate and validate; review exact local source delta, safe Git ownership and protected source boundary; no production publication"
+  ],
+  "usage": {
+    "scope": "single exposed request snapshot; no reliable task baseline, not task total or charge",
+    "cutoff": "2026-10-20T15:27:00.436Z",
+    "inputTokens": 127199,
+    "cachedInputTokens": 126592,
+    "outputTokens": 37,
+    "reasoningOutputTokens": 0,
+    "totalTokens": 127236,
+    "taskTotal": null,
+    "reportingTail": "unmeasured",
+    "continuationReason": "Automatic compaction continues the same task; previous snapshot is historical, not a task total.",
+    "currentContinuationTelemetry": "unknown; not zero",
+    "currentContinuation": "Request telemetry unavailable; unknown, not zero."
+  },
+  "canonicalDraftNotesRawSha256": "916aff392ace36300522906eebf6241ed43503a24421b5038eff8cf007186a8d",
+  "notesHistoryPolicy": "Game and site draft notes preserve their respective prior historical text; both receive the same current-progress prefix. files hashes refer to the game source workspace.",
+  "sizeStatus": "651-entry measurement retained as historical; current 764-entry size measurement pending."
+}

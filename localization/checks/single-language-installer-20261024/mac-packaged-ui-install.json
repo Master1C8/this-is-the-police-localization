@@ -1,0 +1,15 @@
+{
+  "capturedUtc": "2026-10-23T17:19:16.304487+00:00",
+  "status": "passed",
+  "installedVia": "Packaged macOS UI: Hebrew, Install language, then Launch game",
+  "app": "/Users/antonkrutov/Applications/This Is the Police VN Revival.app",
+  "locale": "he",
+  "installedLanguageCount": 1,
+  "noFullLanguageLibrary": true,
+  "allOwnershipFilesExact": 147,
+  "selectedOutputsExact": 9,
+  "licensesExact": 6,
+  "originalInventoryUnchanged": true,
+  "installerRestart": "Hebrew remembered; initial picker and explicit Install language shown",
+  "gameLaunch": "Installer started exact owned game process 84968. Rendering not verified: process sampled waiting in Rosetta runtime; syspolicyd reported XProtect internal error. Existing Unity Player.log is old and not evidence for this launch."
+}

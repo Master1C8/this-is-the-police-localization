@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "game": "this-is-the-police",
+  "sourceLocale": "en",
+  "entries": 80,
+  "importantCharacters": 24,
+  "terms": 56,
+  "sourceCliFingerprint": "1ac8f64c523d866e6af1b579d1b23256c5bdc0bc0405fb331ba46079f70c38da",
+  "sourceRawSha256": "f763ac1a3cc869a123464834b35687c1d3e1d23b37758eb98b7579b8043e28cd",
+  "sourceCommit": "afe0d2e1321cbf02103eb91f10d9f3da74f95fd4",
+  "verifiedAtUtc": "2026-10-20T17:58:40.079389+00:00",
+  "ownerAuthorization": "2026-10-21: upload the curated 80-entry English glossary to the site.",
+  "reviewedPlanFingerprint": "b36b1b27a70f84e02650d364a006a447c3d12d434d6df47305cdd03d67777e97",
+  "plan": {
+    "add": 1,
+    "update": 65,
+    "remove": 543,
+    "meaningUpdates": 5,
+    "otherUpdates": "order compaction after pruning"
+  },
+  "backup": {
+    "path": "/opt/vnrevival/.deploy/backups/database-before-glossary-source-this-is-the-police-20261020T175736Z.dump",
+    "sha256": "e5c476f39e6e5ae1bbca5fc3e56002f6a98b805cf47b5bcea25277e1253f8093",
+    "validation": "CLI verified complete PostgreSQL custom dump with pg_restore --list before writing."
+  },
+  "apply": "passed; 80 entries; exact fresh source parity verified by protected publisher",
+  "repeatDryRun": {
+    "status": "current",
+    "entries": 80,
+    "add": 0,
+    "update": 0,
+    "remove": 0,
+    "planFingerprint": "a20edb94e0649fd69f12949aab4b3dc0d63b193e31aab8ebee54672e8e8ee2ce"
+  },
+  "publicPageCheck": "CLI game changelog inspect-public passed; zero failed pages. Checks canonical page availability/release labels; not an independent all-entry HTML glossary comparison.",
+  "pageUrl": "https://vnrevival.fun/ru/games/this-is-the-police",
+  "structuralChecks": "glossary check passed; focused glossary tests 59/59 passed",
+  "editorialAccepted": false,
+  "editorialNote": "Explicitly owner-selected curation uploaded; publication does not fabricate two complete source editorial layers.",
+  "secondaryReferenceEntries": 801,
+  "secondaryReferencePath": "data/game-drafts/this-is-the-police-glossary/reference-list.json",
+  "astra": "stopped; no worker or translation task started",
+  "deployment": "not-run-not-requested",
+  "logs": {
+    "police-80-source-plan.log": "a97a141239fd046e05801408bf4bb319227adee82d07f83e0533126ef10dbce0",
+    "police-80-source-apply.log": "a632b7da8bbc5ddc2c743a791c25dd4e82b402c3feb656f8aa7dbb72373c61e5",
+    "police-80-source-verified.log": "9d962897826828505298f4dd34019078023e5545c5ace22b9a3b86066f354b60",
+    "police-80-public-pages.log": "05610b5d3f68e69c385cba212b198cc6d3c413195182f0d109a1f925a3c17cec",
+    "police-80-tests.log": "0ae83e889673f23abd69ba88b8eceef3eb1a8ca67ab3430a306502ce38be151b"
+  },
+  "previousPublication": {
+    "entries": 622
+  }
+}

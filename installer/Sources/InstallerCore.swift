@@ -29,6 +29,12 @@ struct PayloadManifest: Codable, Sendable {
     let licenseFiles: [String: String]
     let sourceAppIdentity: Identity
 
+    func fingerprint() throws -> String {
+        let encoder = JSONEncoder()
+        encoder.outputFormatting = [.sortedKeys]
+        return SHA256.hash(data: try encoder.encode(self)).map { String(format: "%02x", $0) }.joined()
+    }
+
     static func load(_ root: URL, manifest: String = "manifest.json", locale: String = "ru", runtime: String = "RussianVNRevival") throws -> Self {
         let value = try JSONDecoder().decode(Self.self, from: Data(contentsOf: InstallerCore.safeFile(root, manifest)))
         let paths = ["resources.assets", "level5", "level12", "level13", "level18", "level20",
@@ -174,6 +180,7 @@ struct InstallerCore {
         var librarySha256: String? = nil
         var siteLocale: String? = nil
         var runtimeLocale: String? = nil
+        var packageSha256: String? = nil
     }
     private struct Journal: Codable {
         let token: String
@@ -252,10 +259,11 @@ struct InstallerCore {
         _ = try Self.safeFile(parent, journalURL.lastPathComponent)
         try recover(journalURL)
         try validateSource(source, package: package)
+        let packageFingerprint = try package.fingerprint()
         if fm.fileExists(atPath: destination.path) {
             guard let owned = try? ownership(destination) else { throw InstallError.foreignDestination }
-            if owned.candidateSha256 == package.candidateSha256 && owned.librarySha256 == library?.fingerprint
-                && (library == nil || owned.siteLocale == package.siteLocale) { return destination }
+            if owned.packageSha256 == packageFingerprint && owned.candidateSha256 == package.candidateSha256 && owned.librarySha256 == nil
+                && owned.siteLocale == package.siteLocale { return destination }
         }
         let token = UUID().uuidString
         let stage = parent.appendingPathComponent(".vn-revival-staging-"+token)
@@ -306,20 +314,9 @@ struct InstallerCore {
                 try fm.createDirectory(at: target.deletingLastPathComponent(), withIntermediateDirectories: true)
                 try fm.copyItem(at:file,to:target)
             }
-            if let library {
-                let target = stagedApp.appendingPathComponent("Contents/Resources/VNRevivalLanguages")
-                guard !fm.fileExists(atPath: target.path) else { throw InstallError.foreignDestination }
-                try fm.createDirectory(at: target, withIntermediateDirectories: false)
-                for name in ["catalog.json"] + library.files.keys.sorted() {
-                    let input = try Self.safeFile(payload, name), output = try Self.safeFile(target, name)
-                    try fm.createDirectory(at: output.deletingLastPathComponent(), withIntermediateDirectories: true)
-                    try fm.copyItem(at: input, to: output)
-                }
-                try library.validate(at: target)
-                try fault?("after-library")
-            }
+            try fault?("after-selected-package")
             let receipt = Ownership(uniqueID:Self.uniqueID, candidateSha256:package.candidateSha256, files:try tree(stagedApp),
-                librarySha256:library?.fingerprint, siteLocale:package.siteLocale, runtimeLocale:package.runtimeLocale)
+                librarySha256:nil, siteLocale:package.siteLocale, runtimeLocale:package.runtimeLocale, packageSha256:packageFingerprint)
             try write(receipt, stagedApp.appendingPathComponent("manifest.json"))
             journal.ready = true; try write(journal, journalURL)
             try assertNotRunning()

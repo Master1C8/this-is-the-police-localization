@@ -11,7 +11,7 @@
   "adaptation": {
     "InstallerApp.swift": "Retain native SwiftUI flow; add the explicit owner-requested startup-language menu above Launch game.",
     "AppState.swift": "Retain automatic discovery/install, folder choice, retry and launch; select and remember startup locale and original-game path.",
-    "InstallerCore.swift": "Retain separate owned app, staging/hash/backup/journal protection. Install the complete deduplicated library and atomically publish the selected locale; shared verified base patch avoids repeating original resources.",
+    "InstallerCore.swift": "Retain separate owned app, staging/hash/backup/journal protection. Install only the selected locale and atomically publish its owned app; shared verified base patch avoids repeating original resources.",
     "Dependencies": "No player dependencies. Embedded locale/font runtimes and system bspatch; no QA hooks or profile modifications.",
     "launch": "Launch separate patched GOG app through NSWorkspace; source game and Settings/saves untouched by installer."
   },

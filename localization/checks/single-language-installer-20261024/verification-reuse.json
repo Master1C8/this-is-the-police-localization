@@ -1,0 +1,11 @@
+{
+  "windowsFinalBackendSha256": "4b27b81c80c822752f03ca0909760f3b4d96a09f1f85ac75d987a11fd7cccfb2",
+  "primaryFixtures": {
+    "report": "windows-fixtures.json",
+    "backendSha256": "aa2f3c478aed131590a80e24b1d7d51f7efaa50970e8ab4a8bdf003e5311176e",
+    "cases": 12
+  },
+  "delta": "Final backend adds a guard rejecting protected paths absent from the SHA inventory. Focused regression tests the damaged receipt against both the accepting baseline and rejecting final backend, plus restored positive control. Actual final-package updates separately passed.",
+  "payloadReuse": "Final Windows catalog 9cc7dd869dd0185e8ece3142298f75361c47e583b21583bf0f5dd79285e36380 unchanged from all-24 native runtime and scene binding checks. macOS catalog 23539e116632c38f72679e118b5c458ad3e4ec6ec74e1f90f35eb02df189fe2a unchanged. UI/core install changes do not regenerate text, scenes, runtime assemblies or font maps.",
+  "invalidProfile": "First prefix profile used a SYSTEM-owned fixture from a current-user process and failed Access denied. Its elapsed time is not a successful install measurement. Actual-game prefix profile intentionally reaches the running-game rejection; its phase times cover only that prefix."
+}

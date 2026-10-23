@@ -1,0 +1,40 @@
+{
+    "results":  [
+                    {
+                        "seconds":  49.5379687,
+                        "exit":  0,
+                        "ownershipUnchanged":  false,
+                        "finishedUtc":  "2026-10-23T17:49:44.6351156Z",
+                        "name":  "migrate-and-select-ru",
+                        "status":  "Selected language installed",
+                        "locale":  "ru",
+                        "startedUtc":  "2026-10-23T17:48:55.0370513Z"
+                    },
+                    {
+                        "seconds":  56.0432007,
+                        "exit":  0,
+                        "ownershipUnchanged":  true,
+                        "finishedUtc":  "2026-10-23T17:50:40.8735377Z",
+                        "name":  "repeat-ru",
+                        "status":  "Selected language installed",
+                        "locale":  "ru",
+                        "startedUtc":  "2026-10-23T17:49:44.8064939Z"
+                    },
+                    {
+                        "seconds":  52.9451488,
+                        "exit":  0,
+                        "ownershipUnchanged":  false,
+                        "finishedUtc":  "2026-10-23T17:51:34.0843870Z",
+                        "name":  "switch-he",
+                        "status":  "Selected language installed",
+                        "locale":  "he",
+                        "startedUtc":  "2026-10-23T17:50:40.9110054Z"
+                    }
+                ],
+    "backendSha256":  "4b27b81c80c822752f03ca0909760f3b4d96a09f1f85ac75d987a11fd7cccfb2",
+    "unchangedExecutableFileIdentity":  true,
+    "saveFileCount":  0,
+    "package":  "C:\\Users\\ANTONK~1\\AppData\\Local\\Temp\\VnrPoliceFast-04\\This Is the Police Languages",
+    "status":  "passed",
+    "savesUnchanged":  true
+}

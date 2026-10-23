@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Package the adapted all-language native installer without opening its auto-install UI."""
+"""Package the native installer with a language picker; only the selected language is installed."""
 import argparse
 import hashlib
 import json
@@ -18,6 +18,8 @@ def main():
     parser.add_argument('--build',type=Path,required=True)
     parser.add_argument('--output',type=Path,required=True)
     parser.add_argument('--reuse-build',type=Path,help='Reuse an unchanged binary only after pinned source/archive/SDK verification')
+    parser.add_argument('--version',default='0.2.0',help='Bundle version for this packaged delivery')
+    parser.add_argument('--build-number',default='2',help='Monotonic bundle build number')
     args=parser.parse_args()
     payload,build,app=args.payload.resolve(),args.build.resolve(),args.output.resolve()
     payload.relative_to(ROOT/'localization/candidates')
@@ -68,7 +70,7 @@ def main():
     shutil.copyfile('/Applications/This Is the Police.app/Contents/Resources/PlayerIcon.icns',app/'Contents/Resources/App.icns')
     info={'CFBundleIdentifier':'fun.vnrevival.police.installer','CFBundleName':'This Is the Police Translation Installer',
           'CFBundleExecutable':binary.name,'CFBundleIconFile':'App.icns','CFBundlePackageType':'APPL',
-          'CFBundleShortVersionString':'0.2.0','CFBundleVersion':'2','LSMinimumSystemVersion':'14.0',
+          'CFBundleShortVersionString':args.version,'CFBundleVersion':args.build_number,'LSMinimumSystemVersion':'14.0',
           'NSHighResolutionCapable':True}
     with (app/'Contents/Info.plist').open('wb') as stream: plistlib.dump(info,stream)
     subprocess.run(['/usr/bin/codesign','--force','--deep','--sign','-',str(app)],check=True)
@@ -87,7 +89,7 @@ def main():
         'architectures':architectures,'minimumMacOS':'14.0','sdk':sdk,'commands':commands,
         'appBytes':size,'archiveBytes':archive.stat().st_size,'archiveSha256':sha(archive),
         'codeSignature':'ad-hoc; strict verification passed; not notarized',
-        'runtime':'Auto-installer not opened. Core tests and actual installed-copy launch are separate checks.',
+        'runtime':'Installer UI not opened. Core tests and actual installed-copy launch are separate checks.',
         'originalInstallationModified':False,'ownerSavesModified':False,
         'pending':['Per-locale editorial/runtime release acceptance is separate from installer verification','Full game playthrough and notarization not performed']}
     (build/'build-receipt.json').write_text(json.dumps(receipt,indent=2)+'\n')
