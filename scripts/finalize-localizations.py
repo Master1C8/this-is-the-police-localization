@@ -24,7 +24,7 @@ RUN = ROOT / 'localization/multilingual'
 BASE = RUN / 'finalization'
 PYTHON = ROOT / '.venv-localization/bin/python'
 CODEX = '/Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex'
-VERSION = 'editorial-v11'
+VERSION = 'editorial-v12'
 TOOL = BASE / VERSION / 'finalize-localizations.py'
 MODEL = 'gpt-6.1-sol'
 
@@ -54,6 +54,37 @@ def write(path, value):
     temporary = path.with_name(path.name + '.tmp-' + str(os.getpid()))
     temporary.write_text(json.dumps(value, ensure_ascii=False, indent=2) + '\n')
     temporary.replace(path)
+
+
+def archive_request(path, data=None):
+    """Preserve exact operational request bytes before any pointer replacement."""
+    path = Path(path)
+    data = path.read_bytes() if data is None else data
+    digest = hashlib.sha256(data).hexdigest()
+    target = path.parent / 'repair-request-history' / digest / 'repair-request.json'
+    if target.exists() and target.read_bytes() != data:
+        raise ValueError('Immutable request archive differs')
+    if not target.exists():
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_bytes(data)
+    return target
+
+
+def verify_bound_file(path, fingerprint):
+    """Resolve ONLY a locale's mutable request to hash-identical archived bytes."""
+    path = Path(path)
+    if path.is_file() and sha(path) == fingerprint:
+        return path
+    try:
+        relative = path.relative_to(BASE / 'locales')
+    except ValueError:
+        raise ValueError('Bound input hash mismatch: ' + str(path))
+    if len(relative.parts) != 2 or relative.parts[1] != 'repair-request.json':
+        raise ValueError('Bound input hash mismatch: ' + str(path))
+    snapshot = path.parent / 'repair-request-history' / fingerprint / 'repair-request.json'
+    if not re.fullmatch('[0-9a-f]{64}', fingerprint) or not snapshot.is_file() or sha(snapshot) != fingerprint:
+        raise ValueError('Exact historical request snapshot missing or changed')
+    return snapshot
 
 
 def module(name, path):
@@ -347,8 +378,9 @@ def continuation(locale, phase):
 Current controller/helper: {TOOL}. Older frozen helpers are historical evidence; do not rerun their repaired guards.
 Never reload unchanged manuals between packets. Do real source-to-target and native-language reading;
 machine validation is not semantic evidence. Continue many packets in one turn; do not stop after one packet.
-Never hash live active-attempt.json, state files or growing event logs as immutable editorial inputs;
+Never hash live active-attempt.json, repair-request.json, state files or growing event logs as immutable editorial inputs;
 retain a frozen hash-bound snapshot when their provenance matters. Keep original finding fields unchanged.
+Repair request snapshots are under repair-request-history/<sha256>/repair-request.json; bind those immutable paths.
 On genuine missing context/technical blockage, write {directory / 'turn-result.json'} with status=blocked,
 exact reason and nextAction. Do not start another language. On context-limit return status=continue,
 reason and reviewedCount; continuation must include actual new review coverage, not metadata-only work.
@@ -455,8 +487,7 @@ def validate_independent_input(locale, value=None):
         if str(path) not in value['files']:
             raise ValueError('Handoff artifact not hash bound: ' + field)
     for path, fingerprint in value['files'].items():
-        if sha(path) != fingerprint:
-            raise ValueError('Independent handoff hash mismatch')
+        verify_bound_file(path, fingerprint)
     candidate = list(map(json.loads, Path(value['candidate']).read_text().splitlines()))
     sources = list(map(json.loads, (RUN / 'source.en.jsonl').read_text().splitlines()))
     frozen_module('final_input_validator', 'validate-localization-assets.py').validate_candidate(sources, candidate, read(RUN / 'preserve.json'))
@@ -533,8 +564,7 @@ def validate_delta(value, request):
             raise ValueError('Unbound delta component: ' + key)
     previous = read(delta['previousInput'])
     for path, fingerprint in previous['files'].items():
-        if sha(path) != fingerprint:
-            raise ValueError('Prior immutable handoff was changed: ' + path)
+        verify_bound_file(path, fingerprint)
     old = list(map(json.loads, Path(previous['candidate']).read_text().splitlines()))
     current = list(map(json.loads, Path(value['candidate']).read_text().splitlines()))
     if len(old) != len(current) or any(a['uid'] != b['uid'] for a,b in zip(old,current)):
@@ -644,6 +674,8 @@ def queue_correction(locale, task, value, review_path):
     task.setdefault('priorFindingFingerprints', []).append(identity)
     request_path = directory / 'repair-request.json'
     previous = read(request_path) if request_path.exists() else None
+    if previous is not None:
+        archive_request(request_path)
     # A failed multi-file checkpoint may have written this exact request before
     # state.json was published. Reuse it only after every content binding matches.
     reusable = (previous and previous.get('locale') == locale
@@ -665,6 +697,7 @@ def queue_correction(locale, task, value, review_path):
             'previousReviewSha256': sha(review_path), 'findingCount': len(review['findings']),
             'policy': 'Consolidated correction and exact independent delta; do not repeat full semantic read.'}
         write(request_path, request)
+    archive_request(request_path)
     task['sessions']['correction'] = task['sessions']['semantic']
     task['sessions']['independent-delta'] = task['sessions']['independent']
     task.update(phase='correction', status='queued', repairPending=True, repairRequest=request,
@@ -920,7 +953,7 @@ def resume_findings():
         print(json.dumps(receipt))
 
 
-def resume_validated_repair(reason, previous_version, receipt_prefix, completed=False, semantic_resume=False, measurement_upgrade=False):
+def resume_validated_repair(reason, previous_version, receipt_prefix, completed=False, semantic_resume=False, measurement_upgrade=False, prepared_proposals=None):
     """Validate the exact local repair and adopt every surviving request unchanged."""
     state = read(BASE / 'state.json')
     roots = [l for l,t in state['tasks'].items() if t.get('status') == 'needs-attention'
@@ -953,7 +986,7 @@ def resume_validated_repair(reason, previous_version, receipt_prefix, completed=
             proofs[locale]=(validate_legacy_closure_checkpoint(locale,state['tasks'][locale]) if state['tasks'][locale]['status']=='needs-attention' else annotate_cost_epoch(locale,state['tasks'][locale],state));continue
         if semantic_resume:
             proofs[locale]=validate_cost_recovery(locale,state['tasks'][locale]);continue
-        value = validate_independent_input(locale)
+        value = validate_independent_input(locale, prepared_proposals[locale]) if prepared_proposals and locale in prepared_proposals else validate_independent_input(locale)
         task = state['tasks'][locale]
         ids = (validate_delta(value, task['repairRequest']) if 'delta' in value and task.get('repairRequest')
                else Path(value['closureIds']).read_text().splitlines())
@@ -1026,8 +1059,19 @@ def resume_validated_repair(reason, previous_version, receipt_prefix, completed=
             elif completed:
                 accept_recorded_checkpoint(locale,task,state)
             else:
+                if prepared_proposals and locale in prepared_proposals:
+                    current = BASE / 'locales' / locale / 'independent-input.json'
+                    (receipt_dir / (locale + '-independent-input.before.json')).write_bytes(current.read_bytes())
+                    value = validate_independent_input(locale, prepared_proposals[locale])
+                    validate_delta(value, task['repairRequest'])
+                    write(current, value)
                 validate_delta(validate_independent_input(locale),task['repairRequest'])
                 task.update(status='queued', phase='independent-delta', workerPid=None)
+                if prepared_proposals and locale in prepared_proposals:
+                    records = [r for r in state['attempts'] if r.get('attempt') == task['activeAttempt']]
+                    if len(records) != 1 or records[0].get('exitCode') != 0:
+                        raise ValueError('Prepared correction lacks unique completed request ledger')
+                    records[0].update(outcome='queued-after-exact-provenance-recovery', checkpointValidatedAt=now())
             task.pop('error',None)
         state['alerts'] = [a for a in state['alerts'] if not(a['locale'] in roots and a['reason'] in allowed_reasons)]
         state.update(status='handoff-ready', pid=None, executionVersion=VERSION,
@@ -1038,6 +1082,67 @@ def resume_validated_repair(reason, previous_version, receipt_prefix, completed=
                 'scope':'No target wording changed or worker request repeated. Exact repaired delta verified; distinct independent reviewer acceptance remains required.'}
         write(receipt_dir/'receipt.json',result)
         print(json.dumps(result))
+
+
+def restore_request_snapshot(locale, expected):
+    """Recover exact old request bytes from its actual native command output."""
+    directory = BASE / 'locales' / locale
+    matches = {}
+    for events in sorted((directory / 'attempts').glob('*/*/events.jsonl')):
+        for line in events.read_text().splitlines():
+            try:
+                event = json.loads(line)
+            except ValueError:
+                continue
+            item = event.get('item', {})
+            if event.get('type') != 'item.completed' or item.get('type') != 'command_execution' or 'repair-request' not in item.get('command', ''):
+                continue
+            output = item.get('aggregated_output', '')
+            for position, char in enumerate(output):
+                if char != '{':
+                    continue
+                try:
+                    value, _ = json.JSONDecoder().raw_decode(output[position:])
+                except ValueError:
+                    continue
+                if not isinstance(value, dict) or value.get('locale') != locale or 'previousInputSha256' not in value:
+                    continue
+                data = (json.dumps(value, ensure_ascii=False, indent=2) + '\n').encode()
+                if hashlib.sha256(data).hexdigest() == expected:
+                    matches[data] = {'events': str(events), 'eventsSha256': sha(events), 'itemId': item['id']}
+    if len(matches) != 1:
+        raise ValueError('Historical request cannot be reconstructed byte-exactly')
+    data, proof = next(iter(matches.items()))
+    target = archive_request(directory / 'repair-request.json', data)
+    return {'snapshot': str(target), 'sha256': expected, **proof}
+
+
+def resume_request_provenance():
+    state = read(BASE / 'state.json')
+    task = state['tasks'].get('sr', {})
+    reason = task.get('error', '')
+    if state.get('executionVersion') != 'editorial-v11' or 'its files map binds the mutable sr/repair-request.json' not in reason:
+        raise ValueError('Exact mutable-request provenance incident absent')
+    if state['alerts'] != [{'locale': 'sr', 'reason': reason}]:
+        raise ValueError('Unrelated guards must remain held')
+    directory = BASE / 'locales/sr'
+    previous = read(task['repairRequest']['previousInput'])
+    expected = previous['files'][str(directory / 'repair-request.json')]
+    proof = restore_request_snapshot('sr', expected)
+    # All old handoff/review bytes remain in place; only the operational pointer
+    # gets a new ready value after the exact blocked proposal passes every gate.
+    turn = read(directory / 'turn-result.json')
+    proposal = Path(turn['preparedProposal']).resolve()
+    proposal.relative_to(directory / 'cycle-03')
+    value = read(proposal)
+    if turn.get('status') != 'blocked' or value.get('status') != 'blocked':
+        raise ValueError('Author blocked proposal changed')
+    ready = dict(value, status='ready-for-independent-diff')
+    ledger = [r for r in state['attempts'] if r.get('attempt') == task['activeAttempt']]
+    if len(ledger) != 1 or ledger[0].get('exitCode') != 0 or session_from_events(Path(task['activeAttempt']) / 'events.jsonl') != task['sessions']['correction']:
+        raise ValueError('Completed original-author proposal identity differs')
+    write(directory / 'repair-request-history' / expected / 'recovery-proof.json', proof)
+    resume_validated_repair(reason, 'editorial-v11', 'request-provenance-recovery', prepared_proposals={'sr': ready})
 
 
 def resume_identical_handoff():
@@ -1578,7 +1683,7 @@ def status():
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest='command', required=True)
-    for name in ('prepare', 'run', 'status', 'resume-findings', 'resume-identical-handoff', 'resume-closure-findings', 'resume-runtime-checkpoints', 'resume-cost-guard', 'upgrade-recovery-measurement', 'resume-report-boundaries', 'resume-capacity-failures'):
+    for name in ('prepare', 'run', 'status', 'resume-findings', 'resume-identical-handoff', 'resume-closure-findings', 'resume-runtime-checkpoints', 'resume-cost-guard', 'upgrade-recovery-measurement', 'resume-report-boundaries', 'resume-capacity-failures', 'resume-request-provenance'):
         sub.add_parser(name)
     for name in ('next', 'record'):
         p = sub.add_parser(name)
@@ -1609,6 +1714,8 @@ def main():
         resume_report_boundaries()
     elif args.command == 'resume-capacity-failures':
         resume_capacity_failures()
+    elif args.command == 'resume-request-provenance':
+        resume_request_provenance()
     elif args.command == 'next':
         next_packet(args.locale)
     elif args.command == 'record':

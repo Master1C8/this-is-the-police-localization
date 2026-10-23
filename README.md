@@ -727,3 +727,31 @@ existing execution version refuses blind repetition. Regression: a 100%-read
 locale and a 26%-read locale both fail from capacity while two other workers live;
 resume the same sessions with intact usage/coverage, adopt both survivors, and
 prevent a fresh-language launch until both recovery progress gates pass.
+
+Mutable request provenance (October 23): `queue_correction` archives the exact
+current `repair-request.json` bytes before replacement and archives the new
+request under `repair-request-history/<sha256>/repair-request.json`. Authors must
+bind those immutable paths instead of the operational pointer. Historical
+handoffs remain byte-identical. `verify_bound_file` resolves only the exact
+locale-root request pointer to a hash-identical archived request; every other
+bound file, including target candidates, still requires its actual matching
+hash. Do not restore an old request over the current pointer or waive a mismatch.
+
+For the verified Serbian v11 incident, `resume-request-provenance` reconstructs
+the original request from the actual native command output and requires the
+exact old SHA-256. It preserves that evidence, validates the author's blocked
+cycle-03 proposal and its exact one-occurrence delta, then promotes only the
+operational readiness status in a new current handoff. The old handoff, review,
+candidate and closure are unchanged. A frozen v12 observer adopts the surviving
+Hebrew request and resumes the original distinct reviewer; no repeated full
+semantic read or additional author translation is needed. Unknown history or
+any unrelated guard remains blocked.
+
+Handoff promotion and coordinator state are separately atomic replacements,
+not a multi-file transaction. The recovery directory retains the old current
+handoff and state; an interrupted preparation must be reconciled using those
+files and the frozen-version receipt before any repeat. The prepared proposal
+and failed attempt's measured usage are retained. Regression: a second correction
+request replaces a pointer referenced by cycle-02; cycle-03 validates against the
+exact archived first request without changing cycle-02 bytes, while a changed
+candidate, corrupt archive, wrong request hash or nested lookalike path is rejected.

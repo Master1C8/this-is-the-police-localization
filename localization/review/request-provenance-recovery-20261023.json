@@ -1,0 +1,38 @@
+{
+  "at": "2026-10-23T06:13:44.089132+00:00",
+  "executionVersion": "editorial-v12",
+  "rootCause": "queue_correction replaced a mutable repair-request pointer referenced by an earlier immutable handoff",
+  "recoveryReceipt": "/Users/antonkrutov/Desktop/This is police/localization/multilingual/finalization/request-provenance-recovery-20261023T060910757400",
+  "historicalRequestSnapshot": "/Users/antonkrutov/Desktop/This is police/localization/multilingual/finalization/locales/sr/repair-request-history/2ac54b5364cd6e0b7a5bd571c7d6439af2a2038235671f5ab506477376600aec/repair-request.json",
+  "previousInputSha256": "cf92661b9a0e18260dab7bda90abc21d7cb531b26235b8d4fa721b05baf117c8",
+  "previousReviewSha256": "1df25b1d002449dbe8429087dda67ade5de6f31f6d43cd91c49c6b4e12e8ef67",
+  "validatedDelta": [
+    "TextDatabase/00743"
+  ],
+  "active": {
+    "sr": {
+      "phase": "independent-delta",
+      "pid": 40642,
+      "verifiedLive": true,
+      "rereads": []
+    },
+    "sw": {
+      "phase": "independent",
+      "pid": 40649,
+      "verifiedLive": true,
+      "rereads": []
+    },
+    "he": {
+      "phase": "independent",
+      "pid": 40703,
+      "verifiedLive": true,
+      "rereads": []
+    }
+  },
+  "tests": {
+    "finalization": 22,
+    "reconciliation": 8
+  },
+  "runtime": "not-run",
+  "coordinatorUsage": "Mixed/unmeasured; reporting tail/platform overhead unmeasured"
+}

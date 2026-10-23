@@ -16,6 +16,69 @@ SPEC.loader.exec_module(M)
 
 
 class FinalizationTests(unittest.TestCase):
+    def test_request_archive_preserves_historical_bytes_without_waiving_candidate_hash(self):
+        with tempfile.TemporaryDirectory() as temp, patch.object(M, 'BASE', Path(temp)):
+            directory = Path(temp) / 'locales/x'
+            request = directory / 'repair-request.json'
+            M.write(request, {'original': True})
+            old_bytes = request.read_bytes()
+            old_hash = M.sha(request)
+            snapshot = M.archive_request(request)
+            M.write(request, {'new': True})
+            self.assertEqual(M.verify_bound_file(request, old_hash), snapshot)
+            self.assertEqual(snapshot.read_bytes(), old_bytes)
+            candidate = directory / 'candidate.jsonl'
+            candidate.write_bytes(b'changed target')
+            with self.assertRaisesRegex(ValueError, 'Bound input hash mismatch'):
+                M.verify_bound_file(candidate, old_hash)
+            nested = directory / 'context/repair-request.json'
+            nested.parent.mkdir()
+            nested.write_bytes(b'other')
+            with self.assertRaisesRegex(ValueError, 'Bound input hash mismatch'):
+                M.verify_bound_file(nested, old_hash)
+            snapshot.write_bytes(b'corrupted archive')
+            with self.assertRaisesRegex(ValueError, 'snapshot missing or changed'):
+                M.verify_bound_file(request, old_hash)
+
+    def test_normal_correction_archives_request_before_next_cycle_replaces_pointer(self):
+        with tempfile.TemporaryDirectory() as temp, patch.object(M, 'BASE', Path(temp)):
+            directory = Path(temp) / 'locales/x'
+            directory.mkdir(parents=True)
+            review = directory / 'review-1.json'
+            M.write(review, {'findings': [{'id': 'a', 'reason': 'objective'}]})
+            task = {'sessions': {'semantic': 'author', 'independent': 'reviewer'}}
+            value = {'candidate': 'unchanged', 'files': {}}
+            M.queue_correction('x', task, value, review)
+            request = directory / 'repair-request.json'
+            before = request.read_bytes()
+            digest = M.sha(request)
+            second = directory / 'review-2.json'
+            M.write(second, {'findings': [{'id': 'b', 'reason': 'dependency'}]})
+            M.queue_correction('x', task, value, second)
+            self.assertNotEqual(request.read_bytes(), before)
+            self.assertEqual(M.verify_bound_file(request, digest).read_bytes(), before)
+            self.assertEqual(len(list((directory / 'repair-request-history').glob('*/repair-request.json'))), 2)
+
+    def test_historical_request_reconstruction_requires_exact_original_hash(self):
+        with tempfile.TemporaryDirectory() as temp, patch.object(M, 'BASE', Path(temp)):
+            directory = Path(temp) / 'locales/x'
+            attempt = directory / 'attempts/correction/0001'
+            attempt.mkdir(parents=True)
+            request = directory / 'repair-request.json'
+            M.write(request, {'locale': 'x', 'previousInputSha256': 'original', 'at': 'timestamp'})
+            original = request.read_bytes()
+            digest = M.sha(request)
+            (attempt / 'events.jsonl').write_text(json.dumps({'type': 'item.completed', 'item': {
+                'id': 'original-command', 'type': 'command_execution', 'command': 'cat repair-request.json',
+                'aggregated_output': original.decode()}})+'\n')
+            M.write(request, {'later': True})
+            proof = M.restore_request_snapshot('x', digest)
+            self.assertEqual(Path(proof['snapshot']).read_bytes(), original)
+            self.assertEqual(proof['itemId'], 'original-command')
+            self.assertEqual(M.read(request), {'later': True})
+            with self.assertRaisesRegex(ValueError, 'cannot be reconstructed byte-exactly'):
+                M.restore_request_snapshot('x', '0' * 64)
+
     def test_reserve_between_legacy_requests_and_surviving_children(self):
         run = str(M.RUN)
         state = {'pid': 10, 'tasks': {
@@ -413,7 +476,7 @@ assert (base/'six-overlapped').exists()
                 self.assertIsNone(M.freeze_handoff_marker('x'))
                 candidate.write_text('corrupt semantic input')
                 with patch.object(M,'load_locale',return_value=(directory,{},[])),patch.object(M,'packet',return_value={'reviewed':8229}):
-                    with self.assertRaisesRegex(ValueError,'Independent handoff hash mismatch'):M.validate_independent_input('x')
+                    with self.assertRaisesRegex(ValueError,'Bound input hash mismatch'):M.validate_independent_input('x')
                 bad=dict(value,files={str(marker):'0'*64})
                 M.write(directory/'independent-input.json',bad);before=(directory/'independent-input.json').read_bytes()
                 with self.assertRaisesRegex(ValueError,'cannot be reconstructed'):M.freeze_handoff_marker('x')
