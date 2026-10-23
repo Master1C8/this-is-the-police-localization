@@ -1,0 +1,37 @@
+{
+  "status": "upload pending: Model usage CLI exact-revision guard rejected write",
+  "game": "this-is-the-police",
+  "repositoryVisibility": "PRIVATE",
+  "repositoryMainCommit": "30500d2",
+  "artifacts": [
+    {
+      "platform": "windows",
+      "version": "1.0.2",
+      "path": "dist/1.0.2/windows/This Is the Police Languages.zip",
+      "bytes": 75980682,
+      "sha256": "38b1a346f82f09a401b623e90f383b2b3953a34b756690faeb237e03589a6320",
+      "archiveDryRun": "ADD; no existing attachment"
+    },
+    {
+      "platform": "macos",
+      "version": "1.0.1",
+      "path": "dist/1.0.1/macos-single-language/This Is the Police Languages.zip",
+      "bytes": 69089005,
+      "sha256": "647c82aecb3c0872f1d44e8f76435426b16442beff878d7322d8beca55637946",
+      "archiveDryRun": "ADD; no existing attachment"
+    }
+  ],
+  "modelUsage": {
+    "records": 46,
+    "sessions": 69,
+    "inputTokens": 969029334,
+    "cachedInputTokens": 885789312,
+    "outputTokens": 14201390,
+    "reasoningTokens": 1039012,
+    "totalTokens": 983230724,
+    "coverage": "Measured subtotal; excluded scopes listed in usage-evidence.json. No actual cost claimed.",
+    "productionWrite": "rejected before content write: running site 036fde4a56f3, local 16332ca04a23"
+  },
+  "projectLink": "Private localizationProjectUrl written through guarded game edit; publication and visibility preserved",
+  "blocker": "Owner authorization requested for narrow CLI compatibility fix; no deployment requested or performed"
+}

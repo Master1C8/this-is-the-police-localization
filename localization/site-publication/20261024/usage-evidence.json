@@ -1,0 +1,2323 @@
+{
+  "measurementCutoff": "2026-10-23T21:42:14.671027+00:00",
+  "method": "One final cumulative counter per unique worker session minus earliest recorded baseline. No historical milestone snapshots added. Cache and reasoning remain subsets. Exact measured subtotal; not complete project usage.",
+  "sessions": [
+    {
+      "session": "01a16557-cec1-7461-829b-90bfc75643fa",
+      "model": "gpt-6.1-sol",
+      "locale": "ar",
+      "taskType": "editorial-audit",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/finalization/locales/ar/attempts/correction/0001/launch.json",
+        "localization/multilingual/finalization/locales/ar/attempts/semantic/0001/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-23T00:16:45.077Z",
+      "latestCumulative": {
+        "input_tokens": 12707682,
+        "cached_input_tokens": 11572480,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 103140,
+        "reasoning_output_tokens": 12067,
+        "total_tokens": 12810822
+      },
+      "measuredDelta": {
+        "input_tokens": 12707682,
+        "cached_input_tokens": 11572480,
+        "output_tokens": 103140,
+        "reasoning_output_tokens": 12067
+      },
+      "journalTailSha256": "0532773a1003339755d98f91b0b62c86ec63cb7bb8048115e0de67656aef9341"
+    },
+    {
+      "session": "01a165a3-2d8d-7f41-8efc-59b82bf608ed",
+      "model": "gpt-6.1-sol",
+      "locale": "ar",
+      "taskType": "editorial-audit",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/finalization/locales/ar/attempts/independent/0001/launch.json",
+        "localization/multilingual/finalization/locales/ar/attempts/independent-delta/0001/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-23T00:27:21.588Z",
+      "latestCumulative": {
+        "input_tokens": 3259990,
+        "cached_input_tokens": 2847104,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 22314,
+        "reasoning_output_tokens": 2222,
+        "total_tokens": 3282304
+      },
+      "measuredDelta": {
+        "input_tokens": 3259990,
+        "cached_input_tokens": 2847104,
+        "output_tokens": 22314,
+        "reasoning_output_tokens": 2222
+      },
+      "journalTailSha256": "86139df4d69541bc0a323d38e0783f82ce2ab72838fc49a4262a2f51c7e821d0"
+    },
+    {
+      "session": "01a16710-950a-76e3-ad92-350e0eeb9b4f",
+      "model": "gpt-6.1-sol",
+      "locale": "bg",
+      "taskType": "editorial-audit",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/finalization/locales/bg/attempts/independent/0001/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-23T04:50:38.207Z",
+      "latestCumulative": {
+        "input_tokens": 1390455,
+        "cached_input_tokens": 1254400,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 8932,
+        "reasoning_output_tokens": 498,
+        "total_tokens": 1399387
+      },
+      "measuredDelta": {
+        "input_tokens": 1390455,
+        "cached_input_tokens": 1254400,
+        "output_tokens": 8932,
+        "reasoning_output_tokens": 498
+      },
+      "journalTailSha256": "dd663e07043ff38f5569a8ff3d6a9c1e34eb06e2b8f75bc250e7edc724d88397"
+    },
+    {
+      "session": "01a16691-8097-7d81-addf-658074184639",
+      "model": "gpt-6.1-sol",
+      "locale": "bg",
+      "taskType": "editorial-audit",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/finalization/locales/bg/attempts/semantic/0001/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-23T04:41:32.476Z",
+      "latestCumulative": {
+        "input_tokens": 11804608,
+        "cached_input_tokens": 10494336,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 99921,
+        "reasoning_output_tokens": 8540,
+        "total_tokens": 11904529
+      },
+      "measuredDelta": {
+        "input_tokens": 11804608,
+        "cached_input_tokens": 10494336,
+        "output_tokens": 99921,
+        "reasoning_output_tokens": 8540
+      },
+      "journalTailSha256": "2c54fbf5910acef4ba57480cfdf70f62c9cded426331105bd0f7857a462c5bfa"
+    },
+    {
+      "session": "01a16557-d2c8-7792-9119-19a1b37bc33a",
+      "model": "gpt-6.1-sol",
+      "locale": "cs",
+      "taskType": "editorial-audit",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/finalization/locales/cs/attempts/correction/0001/launch.json",
+        "localization/multilingual/finalization/locales/cs/attempts/semantic/0001/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-23T00:13:48.913Z",
+      "latestCumulative": {
+        "input_tokens": 11674841,
+        "cached_input_tokens": 10417152,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 104837,
+        "reasoning_output_tokens": 12453,
+        "total_tokens": 11779678
+      },
+      "measuredDelta": {
+        "input_tokens": 11674841,
+        "cached_input_tokens": 10417152,
+        "output_tokens": 104837,
+        "reasoning_output_tokens": 12453
+      },
+      "journalTailSha256": "5241996d4273a7a097944c3a79d59eac764fb5b01c397bb378ef52c36977c0f1"
+    },
+    {
+      "session": "01a165a4-cdee-7431-9148-8c7ec790d728",
+      "model": "gpt-6.1-sol",
+      "locale": "cs",
+      "taskType": "editorial-audit",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/finalization/locales/cs/attempts/independent/0001/launch.json",
+        "localization/multilingual/finalization/locales/cs/attempts/independent-delta/0001/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-23T00:18:49.352Z",
+      "latestCumulative": {
+        "input_tokens": 2207787,
+        "cached_input_tokens": 1951872,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 19069,
+        "reasoning_output_tokens": 2012,
+        "total_tokens": 2226856
+      },
+      "measuredDelta": {
+        "input_tokens": 2207787,
+        "cached_input_tokens": 1951872,
+        "output_tokens": 19069,
+        "reasoning_output_tokens": 2012
+      },
+      "journalTailSha256": "2239a872ccb7d1a2a74111b5f66ca50a16280e97e928f38c91de1a03b453826c"
+    },
+    {
+      "session": "01a16639-4c66-7191-8086-f6ed8b596c59",
+      "model": "gpt-6.1-sol",
+      "locale": "el",
+      "taskType": "editorial-audit",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/finalization/locales/el/attempts/correction/0001/launch.json",
+        "localization/multilingual/finalization/locales/el/attempts/semantic/0001/launch.json",
+        "localization/multilingual/finalization/locales/el/attempts/semantic/0002/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-23T04:26:00.131Z",
+      "latestCumulative": {
+        "input_tokens": 17222546,
+        "cached_input_tokens": 15492096,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 139740,
+        "reasoning_output_tokens": 14470,
+        "total_tokens": 17362286
+      },
+      "measuredDelta": {
+        "input_tokens": 17222546,
+        "cached_input_tokens": 15492096,
+        "output_tokens": 139740,
+        "reasoning_output_tokens": 14470
+      },
+      "journalTailSha256": "3407e57c58959558c560e94789797a4c34ffafbe145c8aa4ea16700abc802dbb"
+    },
+    {
+      "session": "01a166ef-d1ee-7fe2-8afe-9da111d13d03",
+      "model": "gpt-6.1-sol",
+      "locale": "el",
+      "taskType": "editorial-audit",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/finalization/locales/el/attempts/independent/0001/launch.json",
+        "localization/multilingual/finalization/locales/el/attempts/independent-delta/0001/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-23T04:31:43.116Z",
+      "latestCumulative": {
+        "input_tokens": 2836279,
+        "cached_input_tokens": 2481920,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 19684,
+        "reasoning_output_tokens": 2335,
+        "total_tokens": 2855963
+      },
+      "measuredDelta": {
+        "input_tokens": 2836279,
+        "cached_input_tokens": 2481920,
+        "output_tokens": 19684,
+        "reasoning_output_tokens": 2335
+      },
+      "journalTailSha256": "1fad5d50c82f14b0561f8b87b02ebf68b00a48226c6a14dcc5c008f6ff87c83a"
+    },
+    {
+      "session": "01a16462-4564-7a22-987b-dabe9cd4e5d2",
+      "model": "gpt-6.1-sol",
+      "locale": "es-419",
+      "taskType": "editorial-audit",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/finalization/locales/es-419/attempts/correction/0001/launch.json",
+        "localization/multilingual/finalization/locales/es-419/attempts/semantic/0001/launch.json",
+        "localization/multilingual/finalization/locales/es-419/attempts/semantic/0002/launch.json",
+        "localization/multilingual/finalization/locales/es-419/attempts/semantic/0003/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-22T19:58:54.644Z",
+      "latestCumulative": {
+        "input_tokens": 15451983,
+        "cached_input_tokens": 13959040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 123589,
+        "reasoning_output_tokens": 11181,
+        "total_tokens": 15575572
+      },
+      "measuredDelta": {
+        "input_tokens": 15451983,
+        "cached_input_tokens": 13959040,
+        "output_tokens": 123589,
+        "reasoning_output_tokens": 11181
+      },
+      "journalTailSha256": "81014146ebd84310542ddd858f8911c9c8bfdce12d5c778dd3a3b62e6dd2bd0c"
+    },
+    {
+      "session": "01a16502-67ff-7253-862a-6e4c9e892543",
+      "model": "gpt-6.1-sol",
+      "locale": "es-419",
+      "taskType": "editorial-audit",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/finalization/locales/es-419/attempts/independent/0001/launch.json",
+        "localization/multilingual/finalization/locales/es-419/attempts/independent-delta/0001/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-22T20:07:00.700Z",
+      "latestCumulative": {
+        "input_tokens": 2686107,
+        "cached_input_tokens": 2403072,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 18458,
+        "reasoning_output_tokens": 1625,
+        "total_tokens": 2704565
+      },
+      "measuredDelta": {
+        "input_tokens": 2686107,
+        "cached_input_tokens": 2403072,
+        "output_tokens": 18458,
+        "reasoning_output_tokens": 1625
+      },
+      "journalTailSha256": "78f0b1142d0d069787304831fe8b5158c75f8e7a15f1adcba6ac87c4188cee4a"
+    },
+    {
+      "session": "01a16639-407e-7c50-a548-70d2e1507c29",
+      "model": "gpt-6.1-sol",
+      "locale": "fa",
+      "taskType": "editorial-audit",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/finalization/locales/fa/attempts/correction/0001/launch.json",
+        "localization/multilingual/finalization/locales/fa/attempts/semantic/0001/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-23T02:18:03.357Z",
+      "latestCumulative": {
+        "input_tokens": 11180668,
+        "cached_input_tokens": 9917056,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 103680,
+        "reasoning_output_tokens": 7425,
+        "total_tokens": 11284348
+      },
+      "measuredDelta": {
+        "input_tokens": 11180668,
+        "cached_input_tokens": 9917056,
+        "output_tokens": 103680,
+        "reasoning_output_tokens": 7425
+      },
+      "journalTailSha256": "102f212817bf3d1358ddc62af0b60ed2b293393520e30a8ba32af05e8e6e7ada"
+    },
+    {
+      "session": "01a1667b-a49a-74a0-8633-59c5c7704208",
+      "model": "gpt-6.1-sol",
+      "locale": "fa",
+      "taskType": "editorial-audit",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/finalization/locales/fa/attempts/independent/0001/launch.json",
+        "localization/multilingual/finalization/locales/fa/attempts/independent-delta/0001/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-23T02:22:43.291Z",
+      "latestCumulative": {
+        "input_tokens": 1763063,
+        "cached_input_tokens": 1561216,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 14455,
+        "reasoning_output_tokens": 1563,
+        "total_tokens": 1777518
+      },
+      "measuredDelta": {
+        "input_tokens": 1763063,
+        "cached_input_tokens": 1561216,
+        "output_tokens": 14455,
+        "reasoning_output_tokens": 1563
+      },
+      "journalTailSha256": "a2669a75a9ba68b6f69ca1bd940feba33f6540aae029accee8fb227754e7a154"
+    },
+    {
+      "session": "01a16697-722e-7800-bc75-c975047ec2a7",
+      "model": "gpt-6.1-sol",
+      "locale": "fil",
+      "taskType": "editorial-audit",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/finalization/locales/fil/attempts/independent/0001/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-23T02:38:03.395Z",
+      "latestCumulative": {
+        "input_tokens": 1261004,
+        "cached_input_tokens": 1094400,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 7494,
+        "reasoning_output_tokens": 555,
+        "total_tokens": 1268498
+      },
+      "measuredDelta": {
+        "input_tokens": 1261004,
+        "cached_input_tokens": 1094400,
+        "output_tokens": 7494,
+        "reasoning_output_tokens": 555
+      },
+      "journalTailSha256": "5376a4d7a36653888142a134541c4adba9511820a32df4bb7c50a752110b2ef9"
+    },
+    {
+      "session": "01a16639-49b0-7963-bc60-caf81f22ae7b",
+      "model": "gpt-6.1-sol",
+      "locale": "fil",
+      "taskType": "editorial-audit",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/finalization/locales/fil/attempts/semantic/0001/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-23T02:29:12.922Z",
+      "latestCumulative": {
+        "input_tokens": 10453539,
+        "cached_input_tokens": 9315840,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 95281,
+        "reasoning_output_tokens": 8555,
+        "total_tokens": 10548820
+      },
+      "measuredDelta": {
+        "input_tokens": 10453539,
+        "cached_input_tokens": 9315840,
+        "output_tokens": 95281,
+        "reasoning_output_tokens": 8555
+      },
+      "journalTailSha256": "7ab4f553ff4154623d537cdccf65aa4d6fb60923c7cac36dd3364e749f8fea40"
+    },
+    {
+      "session": "01a166ef-d3d7-7730-9146-6aeb9a169058",
+      "model": "gpt-6.1-sol",
+      "locale": "he",
+      "taskType": "editorial-audit",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/finalization/locales/he/attempts/correction/0001/launch.json",
+        "localization/multilingual/finalization/locales/he/attempts/semantic/0001/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-23T06:33:24.500Z",
+      "latestCumulative": {
+        "input_tokens": 17238990,
+        "cached_input_tokens": 15885568,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 140352,
+        "reasoning_output_tokens": 19972,
+        "total_tokens": 17379342
+      },
+      "measuredDelta": {
+        "input_tokens": 17238990,
+        "cached_input_tokens": 15885568,
+        "output_tokens": 140352,
+        "reasoning_output_tokens": 19972
+      },
+      "journalTailSha256": "18027c115c2db118e35cb5f4237de854cf869d57f8d1aa178f66564fdd922dd3"
+    },
+    {
+      "session": "01a16762-18f1-7801-9ccf-5bb3ab167d6a",
+      "model": "gpt-6.1-sol",
+      "locale": "he",
+      "taskType": "editorial-audit",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/finalization/locales/he/attempts/independent/0001/launch.json",
+        "localization/multilingual/finalization/locales/he/attempts/independent-delta/0001/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-23T07:06:12.679Z",
+      "latestCumulative": {
+        "input_tokens": 2756348,
+        "cached_input_tokens": 2465280,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 18863,
+        "reasoning_output_tokens": 2949,
+        "total_tokens": 2775211
+      },
+      "measuredDelta": {
+        "input_tokens": 2756348,
+        "cached_input_tokens": 2465280,
+        "output_tokens": 18863,
+        "reasoning_output_tokens": 2949
+      },
+      "journalTailSha256": "02e3b22337d83417d557436b4c985279fe58b2ceb2710fdefedfd0487c1a42f9"
+    },
+    {
+      "session": "01a166ed-3c1b-72c0-bf4f-ab9ffe67d72d",
+      "model": "gpt-6.1-sol",
+      "locale": "hi",
+      "taskType": "editorial-audit",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/finalization/locales/hi/attempts/independent/0001/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-23T04:31:22.197Z",
+      "latestCumulative": {
+        "input_tokens": 2677260,
+        "cached_input_tokens": 2293248,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 17163,
+        "reasoning_output_tokens": 2057,
+        "total_tokens": 2694423
+      },
+      "measuredDelta": {
+        "input_tokens": 2677260,
+        "cached_input_tokens": 2293248,
+        "output_tokens": 17163,
+        "reasoning_output_tokens": 2057
+      },
+      "journalTailSha256": "d8b4e0fc6d844d451e2aec22a945a4aff0265b16320a2dcb98ec075b0f1b7776"
+    },
+    {
+      "session": "01a16639-4664-7101-8a92-9f2214501764",
+      "model": "gpt-6.1-sol",
+      "locale": "hi",
+      "taskType": "editorial-audit",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/finalization/locales/hi/attempts/semantic/0001/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-23T03:26:27.427Z",
+      "latestCumulative": {
+        "input_tokens": 14410615,
+        "cached_input_tokens": 12934144,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 121482,
+        "reasoning_output_tokens": 14371,
+        "total_tokens": 14532097
+      },
+      "measuredDelta": {
+        "input_tokens": 14410615,
+        "cached_input_tokens": 12934144,
+        "output_tokens": 121482,
+        "reasoning_output_tokens": 14371
+      },
+      "journalTailSha256": "b0196f167918c77e6099afa479584495445911f43185ef81bb55c56f35b37879"
+    },
+    {
+      "session": "01a1656c-b945-7e23-9d30-9ae4f4c3a981",
+      "model": "gpt-6.1-sol",
+      "locale": "hu",
+      "taskType": "editorial-audit",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/finalization/locales/hu/attempts/correction/0001/launch.json",
+        "localization/multilingual/finalization/locales/hu/attempts/semantic/0001/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-23T00:26:34.896Z",
+      "latestCumulative": {
+        "input_tokens": 11612596,
+        "cached_input_tokens": 10313984,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 105547,
+        "reasoning_output_tokens": 9507,
+        "total_tokens": 11718143
+      },
+      "measuredDelta": {
+        "input_tokens": 11612596,
+        "cached_input_tokens": 10313984,
+        "output_tokens": 105547,
+        "reasoning_output_tokens": 9507
+      },
+      "journalTailSha256": "502b48244ac96864dfbda4d47ca821fd3d5999859c31af3f371538e9ff10fd6b"
+    },
+    {
+      "session": "01a16616-93a7-76e2-9158-193ca4a2c425",
+      "model": "gpt-6.1-sol",
+      "locale": "hu",
+      "taskType": "editorial-audit",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/finalization/locales/hu/attempts/independent/0001/launch.json",
+        "localization/multilingual/finalization/locales/hu/attempts/independent-delta/0001/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-23T00:30:12.554Z",
+      "latestCumulative": {
+        "input_tokens": 2058360,
+        "cached_input_tokens": 1789440,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 15517,
+        "reasoning_output_tokens": 1471,
+        "total_tokens": 2073877
+      },
+      "measuredDelta": {
+        "input_tokens": 2058360,
+        "cached_input_tokens": 1789440,
+        "output_tokens": 15517,
+        "reasoning_output_tokens": 1471
+      },
+      "journalTailSha256": "77cace8c4ade83492be61978a8b22b1f9dddd28652eb7e4a7b7211355d84304d"
+    },
+    {
+      "session": "01a16557-c974-7921-acb7-99616141d9ca",
+      "model": "gpt-6.1-sol",
+      "locale": "id",
+      "taskType": "editorial-audit",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/finalization/locales/id/attempts/correction/0001/launch.json",
+        "localization/multilingual/finalization/locales/id/attempts/semantic/0001/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-22T22:05:49.596Z",
+      "latestCumulative": {
+        "input_tokens": 10943908,
+        "cached_input_tokens": 9885568,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 92075,
+        "reasoning_output_tokens": 6933,
+        "total_tokens": 11035983
+      },
+      "measuredDelta": {
+        "input_tokens": 10943908,
+        "cached_input_tokens": 9885568,
+        "output_tokens": 92075,
+        "reasoning_output_tokens": 6933
+      },
+      "journalTailSha256": "0b55a6914aa0b6761ab4aded5442e998a34f33378197c776ca9f7564d6b7bc6b"
+    },
+    {
+      "session": "01a1659d-445f-72e0-be42-f04372f15e13",
+      "model": "gpt-6.1-sol",
+      "locale": "id",
+      "taskType": "editorial-audit",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/finalization/locales/id/attempts/independent/0001/launch.json",
+        "localization/multilingual/finalization/locales/id/attempts/independent-delta/0001/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-23T00:11:31.836Z",
+      "latestCumulative": {
+        "input_tokens": 1420509,
+        "cached_input_tokens": 1253120,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 13155,
+        "reasoning_output_tokens": 1683,
+        "total_tokens": 1433664
+      },
+      "measuredDelta": {
+        "input_tokens": 1420509,
+        "cached_input_tokens": 1253120,
+        "output_tokens": 13155,
+        "reasoning_output_tokens": 1683
+      },
+      "journalTailSha256": "7fc33a1dd138a008980a4cbcf3ac84852610b4453e50b048b0d74a98a5f01260"
+    },
+    {
+      "session": "01a164f3-317a-74e1-80a3-fd40938b616c",
+      "model": "gpt-6.1-sol",
+      "locale": "it",
+      "taskType": "editorial-audit",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/finalization/locales/it/attempts/correction/0001/launch.json",
+        "localization/multilingual/finalization/locales/it/attempts/semantic/0001/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-22T20:34:27.468Z",
+      "latestCumulative": {
+        "input_tokens": 13053303,
+        "cached_input_tokens": 11675520,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 111385,
+        "reasoning_output_tokens": 9839,
+        "total_tokens": 13164688
+      },
+      "measuredDelta": {
+        "input_tokens": 13053303,
+        "cached_input_tokens": 11675520,
+        "output_tokens": 111385,
+        "reasoning_output_tokens": 9839
+      },
+      "journalTailSha256": "b5d84d8ff29d0825863415d0ddcaefe62d00bb08ad12b9db57b2f8af430137b3"
+    },
+    {
+      "session": "01a1653f-fbe1-7e32-8c34-896ce8687a1a",
+      "model": "gpt-6.1-sol",
+      "locale": "it",
+      "taskType": "editorial-audit",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/finalization/locales/it/attempts/independent/0001/launch.json",
+        "localization/multilingual/finalization/locales/it/attempts/independent-delta/0001/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-22T20:38:48.887Z",
+      "latestCumulative": {
+        "input_tokens": 2178714,
+        "cached_input_tokens": 1931904,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 18399,
+        "reasoning_output_tokens": 2618,
+        "total_tokens": 2197113
+      },
+      "measuredDelta": {
+        "input_tokens": 2178714,
+        "cached_input_tokens": 1931904,
+        "output_tokens": 18399,
+        "reasoning_output_tokens": 2618
+      },
+      "journalTailSha256": "fb03b14923425cc6d941908dd4cda5c2db400790ae9d86a5a04e46d51df262fc"
+    },
+    {
+      "session": "01a16462-49c7-7783-a4c8-64e95b07fdb3",
+      "model": "gpt-6.1-sol",
+      "locale": "ko",
+      "taskType": "editorial-audit",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/finalization/locales/ko/attempts/correction/0001/launch.json",
+        "localization/multilingual/finalization/locales/ko/attempts/semantic/0001/launch.json",
+        "localization/multilingual/finalization/locales/ko/attempts/semantic/0002/launch.json",
+        "localization/multilingual/finalization/locales/ko/attempts/semantic/0003/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-22T19:07:06.802Z",
+      "latestCumulative": {
+        "input_tokens": 13762204,
+        "cached_input_tokens": 12242304,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 107516,
+        "reasoning_output_tokens": 8729,
+        "total_tokens": 13869720
+      },
+      "measuredDelta": {
+        "input_tokens": 13762204,
+        "cached_input_tokens": 12242304,
+        "output_tokens": 107516,
+        "reasoning_output_tokens": 8729
+      },
+      "journalTailSha256": "f2e09b093a7dfca28fb938d8315c078618784b7910c1b979840fefd76de8e336"
+    },
+    {
+      "session": "01a164f2-0e16-73c2-8260-d94ce6ac23a2",
+      "model": "gpt-6.1-sol",
+      "locale": "ko",
+      "taskType": "editorial-audit",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/finalization/locales/ko/attempts/independent/0001/launch.json",
+        "localization/multilingual/finalization/locales/ko/attempts/independent-delta/0001/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-22T19:58:24.762Z",
+      "latestCumulative": {
+        "input_tokens": 2367239,
+        "cached_input_tokens": 2108672,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 15204,
+        "reasoning_output_tokens": 1062,
+        "total_tokens": 2382443
+      },
+      "measuredDelta": {
+        "input_tokens": 2367239,
+        "cached_input_tokens": 2108672,
+        "output_tokens": 15204,
+        "reasoning_output_tokens": 1062
+      },
+      "journalTailSha256": "cdeaf77b53589345dada3b323c7b63c83e741de10389e51483dfdd73a5d4b7b3"
+    },
+    {
+      "session": "01a16639-3e87-7350-806b-364b95ec5a45",
+      "model": "gpt-6.1-sol",
+      "locale": "nl",
+      "taskType": "editorial-audit",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/finalization/locales/nl/attempts/correction/0001/launch.json",
+        "localization/multilingual/finalization/locales/nl/attempts/semantic/0001/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-23T02:34:49.590Z",
+      "latestCumulative": {
+        "input_tokens": 11911505,
+        "cached_input_tokens": 10752000,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 99771,
+        "reasoning_output_tokens": 8485,
+        "total_tokens": 12011276
+      },
+      "measuredDelta": {
+        "input_tokens": 11911505,
+        "cached_input_tokens": 10752000,
+        "output_tokens": 99771,
+        "reasoning_output_tokens": 8485
+      },
+      "journalTailSha256": "32c882e8a54e8d7c496788d06fb6e62ef680dfa868df16c97489f77b96d0a73a"
+    },
+    {
+      "session": "01a1668c-f5cb-7380-a8a1-2588cad650c3",
+      "model": "gpt-6.1-sol",
+      "locale": "nl",
+      "taskType": "editorial-audit",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/finalization/locales/nl/attempts/independent/0001/launch.json",
+        "localization/multilingual/finalization/locales/nl/attempts/independent-delta/0001/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-23T02:40:41.392Z",
+      "latestCumulative": {
+        "input_tokens": 2152509,
+        "cached_input_tokens": 1931648,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 14558,
+        "reasoning_output_tokens": 916,
+        "total_tokens": 2167067
+      },
+      "measuredDelta": {
+        "input_tokens": 2152509,
+        "cached_input_tokens": 1931648,
+        "output_tokens": 14558,
+        "reasoning_output_tokens": 916
+      },
+      "journalTailSha256": "86f72099accf88723091455661ef6556a7f65032434f77799d9e721cdb4000e3"
+    },
+    {
+      "session": "01a1646c-4c24-7852-ab41-4a4cefd1aa2b",
+      "model": "gpt-6.1-sol",
+      "locale": "pl",
+      "taskType": "editorial-audit",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/finalization/locales/pl/attempts/correction/0001/launch.json",
+        "localization/multilingual/finalization/locales/pl/attempts/correction/0002/launch.json",
+        "localization/multilingual/finalization/locales/pl/attempts/semantic/0001/launch.json",
+        "localization/multilingual/finalization/locales/pl/attempts/semantic/0002/launch.json",
+        "localization/multilingual/finalization/locales/pl/attempts/semantic/0003/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-22T20:30:33.233Z",
+      "latestCumulative": {
+        "input_tokens": 17513082,
+        "cached_input_tokens": 16046720,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 131047,
+        "reasoning_output_tokens": 14958,
+        "total_tokens": 17644129
+      },
+      "measuredDelta": {
+        "input_tokens": 17513082,
+        "cached_input_tokens": 16046720,
+        "output_tokens": 131047,
+        "reasoning_output_tokens": 14958
+      },
+      "journalTailSha256": "e17305b2581dbd658ed2adc5c4371bf30f7841feea6df4783eef6511ef5fafb2"
+    },
+    {
+      "session": "01a1652e-7bbe-71f2-a33d-4058b4fca5bf",
+      "model": "gpt-6.1-sol",
+      "locale": "pl",
+      "taskType": "editorial-audit",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/finalization/locales/pl/attempts/independent/0001/launch.json",
+        "localization/multilingual/finalization/locales/pl/attempts/independent-delta/0001/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-22T20:36:17.891Z",
+      "latestCumulative": {
+        "input_tokens": 2546595,
+        "cached_input_tokens": 2196608,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 17524,
+        "reasoning_output_tokens": 1209,
+        "total_tokens": 2564119
+      },
+      "measuredDelta": {
+        "input_tokens": 2546595,
+        "cached_input_tokens": 2196608,
+        "output_tokens": 17524,
+        "reasoning_output_tokens": 1209
+      },
+      "journalTailSha256": "8ef8dc255ae81b7409fa67ed67554e917b5b827e7484bd5969bf03dd4aeef41b"
+    },
+    {
+      "session": "01a16639-4427-7093-a246-4f718179c75d",
+      "model": "gpt-6.1-sol",
+      "locale": "ro",
+      "taskType": "editorial-audit",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/finalization/locales/ro/attempts/correction/0001/launch.json",
+        "localization/multilingual/finalization/locales/ro/attempts/semantic/0001/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-23T02:59:17.155Z",
+      "latestCumulative": {
+        "input_tokens": 13436018,
+        "cached_input_tokens": 11940480,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 123086,
+        "reasoning_output_tokens": 13689,
+        "total_tokens": 13559104
+      },
+      "measuredDelta": {
+        "input_tokens": 13436018,
+        "cached_input_tokens": 11940480,
+        "output_tokens": 123086,
+        "reasoning_output_tokens": 13689
+      },
+      "journalTailSha256": "9a5915a9deb7947175cb9ab1d86a8e02a1693bf65b181bc102b69d19eef9b7e4"
+    },
+    {
+      "session": "01a16696-e8e8-7e63-a5f5-d1c717ca0857",
+      "model": "gpt-6.1-sol",
+      "locale": "ro",
+      "taskType": "editorial-audit",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/finalization/locales/ro/attempts/independent/0001/launch.json",
+        "localization/multilingual/finalization/locales/ro/attempts/independent-delta/0001/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-23T03:07:25.071Z",
+      "latestCumulative": {
+        "input_tokens": 2171029,
+        "cached_input_tokens": 1878016,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 20302,
+        "reasoning_output_tokens": 2466,
+        "total_tokens": 2191331
+      },
+      "measuredDelta": {
+        "input_tokens": 2171029,
+        "cached_input_tokens": 1878016,
+        "output_tokens": 20302,
+        "reasoning_output_tokens": 2466
+      },
+      "journalTailSha256": "164f3e04ad5deea4bfd3b3e5bc7614131af394263346a7bd5ea0a558d0946a43"
+    },
+    {
+      "session": "01a166a1-ec21-7553-8194-19a2dd492754",
+      "model": "gpt-6.1-sol",
+      "locale": "sr",
+      "taskType": "editorial-audit",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/finalization/locales/sr/attempts/correction/0001/launch.json",
+        "localization/multilingual/finalization/locales/sr/attempts/correction/0002/launch.json",
+        "localization/multilingual/finalization/locales/sr/attempts/semantic/0001/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-23T05:35:10.704Z",
+      "latestCumulative": {
+        "input_tokens": 15080130,
+        "cached_input_tokens": 13568128,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 127764,
+        "reasoning_output_tokens": 16036,
+        "total_tokens": 15207894
+      },
+      "measuredDelta": {
+        "input_tokens": 15080130,
+        "cached_input_tokens": 13568128,
+        "output_tokens": 127764,
+        "reasoning_output_tokens": 16036
+      },
+      "journalTailSha256": "5574da0bf2542e1aa389cebf630ebf0c4175239da33145032f3498aa85acdd23"
+    },
+    {
+      "session": "01a16716-8ff5-77a1-af62-eb019b5aecb2",
+      "model": "gpt-6.1-sol",
+      "locale": "sr",
+      "taskType": "editorial-audit",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/finalization/locales/sr/attempts/independent/0001/launch.json",
+        "localization/multilingual/finalization/locales/sr/attempts/independent-delta/0001/launch.json",
+        "localization/multilingual/finalization/locales/sr/attempts/independent-delta/0002/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-23T06:19:18.730Z",
+      "latestCumulative": {
+        "input_tokens": 3479342,
+        "cached_input_tokens": 3008000,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 31196,
+        "reasoning_output_tokens": 4096,
+        "total_tokens": 3510538
+      },
+      "measuredDelta": {
+        "input_tokens": 3479342,
+        "cached_input_tokens": 3008000,
+        "output_tokens": 31196,
+        "reasoning_output_tokens": 4096
+      },
+      "journalTailSha256": "b78f65009423472a713c9de118e65d9763574571346a8e67940a8d4d794b96b7"
+    },
+    {
+      "session": "01a166a1-ed97-7d63-b0c7-4b4ca6bfee13",
+      "model": "gpt-6.1-sol",
+      "locale": "sw",
+      "taskType": "editorial-audit",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/finalization/locales/sw/attempts/correction/0001/launch.json",
+        "localization/multilingual/finalization/locales/sw/attempts/semantic/0001/launch.json",
+        "localization/multilingual/finalization/locales/sw/attempts/semantic/0002/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-23T06:31:34.918Z",
+      "latestCumulative": {
+        "input_tokens": 14425196,
+        "cached_input_tokens": 13091840,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 128292,
+        "reasoning_output_tokens": 14898,
+        "total_tokens": 14553488
+      },
+      "measuredDelta": {
+        "input_tokens": 14425196,
+        "cached_input_tokens": 13091840,
+        "output_tokens": 128292,
+        "reasoning_output_tokens": 14898
+      },
+      "journalTailSha256": "e607ce82daa61c13ed4c2d1c987ec3d59bf7810fad446962b02258cf8002c675"
+    },
+    {
+      "session": "01a16762-1362-7cf2-92c6-074d955c43c3",
+      "model": "gpt-6.1-sol",
+      "locale": "sw",
+      "taskType": "editorial-audit",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/finalization/locales/sw/attempts/independent/0001/launch.json",
+        "localization/multilingual/finalization/locales/sw/attempts/independent-delta/0001/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-23T06:36:51.058Z",
+      "latestCumulative": {
+        "input_tokens": 2724851,
+        "cached_input_tokens": 2444800,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 19043,
+        "reasoning_output_tokens": 1361,
+        "total_tokens": 2743894
+      },
+      "measuredDelta": {
+        "input_tokens": 2724851,
+        "cached_input_tokens": 2444800,
+        "output_tokens": 19043,
+        "reasoning_output_tokens": 1361
+      },
+      "journalTailSha256": "63f18bc88a4caeab2a19c452d4fd38a7599f6fded2fd4a738a3f9b13128be4be"
+    },
+    {
+      "session": "01a164f3-e735-76f1-b841-68ebba7e53b4",
+      "model": "gpt-6.1-sol",
+      "locale": "th",
+      "taskType": "editorial-audit",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/finalization/locales/th/attempts/correction/0001/launch.json",
+        "localization/multilingual/finalization/locales/th/attempts/semantic/0001/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-22T20:32:32.634Z",
+      "latestCumulative": {
+        "input_tokens": 10270007,
+        "cached_input_tokens": 9179136,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 93880,
+        "reasoning_output_tokens": 7024,
+        "total_tokens": 10363887
+      },
+      "measuredDelta": {
+        "input_tokens": 10270007,
+        "cached_input_tokens": 9179136,
+        "output_tokens": 93880,
+        "reasoning_output_tokens": 7024
+      },
+      "journalTailSha256": "c0c2c8d5d00a6769ee62641eaebd337ce7e455f14014e4577bb9bfdc6218dab5"
+    },
+    {
+      "session": "01a1653f-fceb-76c0-b19d-ee351e4e1aaa",
+      "model": "gpt-6.1-sol",
+      "locale": "th",
+      "taskType": "editorial-audit",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/finalization/locales/th/attempts/independent/0001/launch.json",
+        "localization/multilingual/finalization/locales/th/attempts/independent-delta/0001/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-22T20:40:08.054Z",
+      "latestCumulative": {
+        "input_tokens": 2615009,
+        "cached_input_tokens": 2340608,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 19710,
+        "reasoning_output_tokens": 2500,
+        "total_tokens": 2634719
+      },
+      "measuredDelta": {
+        "input_tokens": 2615009,
+        "cached_input_tokens": 2340608,
+        "output_tokens": 19710,
+        "reasoning_output_tokens": 2500
+      },
+      "journalTailSha256": "3f5a6f749a51ede3aafd67fce9817c53e5c92054431494563ae0ad75cc95b9a4"
+    },
+    {
+      "session": "01a16462-5c27-7333-a42c-adda86b7c33b",
+      "model": "gpt-6.1-sol",
+      "locale": "tr",
+      "taskType": "editorial-audit",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/finalization/locales/tr/attempts/correction/0001/launch.json",
+        "localization/multilingual/finalization/locales/tr/attempts/semantic/0001/launch.json",
+        "localization/multilingual/finalization/locales/tr/attempts/semantic/0002/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-22T18:43:19.291Z",
+      "latestCumulative": {
+        "input_tokens": 13782809,
+        "cached_input_tokens": 12372608,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 117761,
+        "reasoning_output_tokens": 10338,
+        "total_tokens": 13900570
+      },
+      "measuredDelta": {
+        "input_tokens": 13782809,
+        "cached_input_tokens": 12372608,
+        "output_tokens": 117761,
+        "reasoning_output_tokens": 10338
+      },
+      "journalTailSha256": "18679ed3d7885e5fd7092115568176176f9c839a7f58cf120414fee2f3c1ff11"
+    },
+    {
+      "session": "01a164bb-02eb-78f1-981c-88b9d036a29f",
+      "model": "gpt-6.1-sol",
+      "locale": "tr",
+      "taskType": "editorial-audit",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/finalization/locales/tr/attempts/independent/0001/launch.json",
+        "localization/multilingual/finalization/locales/tr/attempts/independent-delta/0001/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-22T18:50:11.893Z",
+      "latestCumulative": {
+        "input_tokens": 2364586,
+        "cached_input_tokens": 2063360,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 17976,
+        "reasoning_output_tokens": 1435,
+        "total_tokens": 2382562
+      },
+      "measuredDelta": {
+        "input_tokens": 2364586,
+        "cached_input_tokens": 2063360,
+        "output_tokens": 17976,
+        "reasoning_output_tokens": 1435
+      },
+      "journalTailSha256": "4c466bca707eeb35e882470001735c97a881c45683f48a88dae197a4c437761d"
+    },
+    {
+      "session": "01a16557-cc6a-7a01-b7df-b9f00cfdc8a7",
+      "model": "gpt-6.1-sol",
+      "locale": "uk",
+      "taskType": "editorial-audit",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/finalization/locales/uk/attempts/correction/0001/launch.json",
+        "localization/multilingual/finalization/locales/uk/attempts/correction/0002/launch.json",
+        "localization/multilingual/finalization/locales/uk/attempts/semantic/0001/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-23T00:38:20.481Z",
+      "latestCumulative": {
+        "input_tokens": 15033000,
+        "cached_input_tokens": 13786112,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 125702,
+        "reasoning_output_tokens": 16639,
+        "total_tokens": 15158702
+      },
+      "measuredDelta": {
+        "input_tokens": 15033000,
+        "cached_input_tokens": 13786112,
+        "output_tokens": 125702,
+        "reasoning_output_tokens": 16639
+      },
+      "journalTailSha256": "0432fecb403d41804f930b8ea4a72799b0ba4f5860354e665dd5c2c254cc1a74"
+    },
+    {
+      "session": "01a16616-8c45-7103-8b42-b5aec096efcd",
+      "model": "gpt-6.1-sol",
+      "locale": "uk",
+      "taskType": "editorial-audit",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/finalization/locales/uk/attempts/independent/0001/launch.json",
+        "localization/multilingual/finalization/locales/uk/attempts/independent-delta/0001/launch.json",
+        "localization/multilingual/finalization/locales/uk/reconciliations/0001/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-23T00:46:21.529Z",
+      "latestCumulative": {
+        "input_tokens": 3259764,
+        "cached_input_tokens": 2876416,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 22806,
+        "reasoning_output_tokens": 2205,
+        "total_tokens": 3282570
+      },
+      "measuredDelta": {
+        "input_tokens": 3259764,
+        "cached_input_tokens": 2876416,
+        "output_tokens": 22806,
+        "reasoning_output_tokens": 2205
+      },
+      "journalTailSha256": "dc27b2b79b499bd9ba122a68affffb034eb4bfd03fcbae559dbdd09348f0a3bd"
+    },
+    {
+      "session": "01a16557-c919-7c41-af82-35f752e19e3d",
+      "model": "gpt-6.1-sol",
+      "locale": "vi",
+      "taskType": "editorial-audit",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/finalization/locales/vi/attempts/correction/0001/launch.json",
+        "localization/multilingual/finalization/locales/vi/attempts/semantic/0001/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-23T00:13:40.162Z",
+      "latestCumulative": {
+        "input_tokens": 12851696,
+        "cached_input_tokens": 11578624,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 109771,
+        "reasoning_output_tokens": 10143,
+        "total_tokens": 12961467
+      },
+      "measuredDelta": {
+        "input_tokens": 12851696,
+        "cached_input_tokens": 11578624,
+        "output_tokens": 109771,
+        "reasoning_output_tokens": 10143
+      },
+      "journalTailSha256": "cda529391c90d3e2137496a78a6783f0fa6a0e7a95760b4c23901fe81895a7a0"
+    },
+    {
+      "session": "01a1659d-6231-7e22-90a6-eb491fdcfd03",
+      "model": "gpt-6.1-sol",
+      "locale": "vi",
+      "taskType": "editorial-audit",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/finalization/locales/vi/attempts/independent/0001/launch.json",
+        "localization/multilingual/finalization/locales/vi/attempts/independent-delta/0001/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-23T00:18:04.487Z",
+      "latestCumulative": {
+        "input_tokens": 1948318,
+        "cached_input_tokens": 1723648,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 18292,
+        "reasoning_output_tokens": 1632,
+        "total_tokens": 1966610
+      },
+      "measuredDelta": {
+        "input_tokens": 1948318,
+        "cached_input_tokens": 1723648,
+        "output_tokens": 18292,
+        "reasoning_output_tokens": 1632
+      },
+      "journalTailSha256": "b8b5337ea1289aed6697cd8cbfec41eabbca51a2e897dfa10b1d4e0c443b7f59"
+    },
+    {
+      "session": "01a164f3-2f52-7aa2-95d3-b2521332479e",
+      "model": "gpt-6.1-sol",
+      "locale": "zh-TW",
+      "taskType": "editorial-audit",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/finalization/locales/zh-TW/attempts/correction/0001/launch.json",
+        "localization/multilingual/finalization/locales/zh-TW/attempts/semantic/0001/launch.json",
+        "localization/multilingual/finalization/locales/zh-TW/attempts/semantic/0002/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-22T20:56:22.083Z",
+      "latestCumulative": {
+        "input_tokens": 11600800,
+        "cached_input_tokens": 10390400,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 102831,
+        "reasoning_output_tokens": 8843,
+        "total_tokens": 11703631
+      },
+      "measuredDelta": {
+        "input_tokens": 11600800,
+        "cached_input_tokens": 10390400,
+        "output_tokens": 102831,
+        "reasoning_output_tokens": 8843
+      },
+      "journalTailSha256": "9a008f7d973b01195d0db7835d633fdb9f8865936206ac298881ca85158405f8"
+    },
+    {
+      "session": "01a16554-b32b-74e3-9a31-a2d63378e6cb",
+      "model": "gpt-6.1-sol",
+      "locale": "zh-TW",
+      "taskType": "editorial-audit",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/finalization/locales/zh-TW/attempts/independent/0001/launch.json",
+        "localization/multilingual/finalization/locales/zh-TW/attempts/independent-delta/0001/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-22T21:03:00.189Z",
+      "latestCumulative": {
+        "input_tokens": 2134875,
+        "cached_input_tokens": 1820416,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 16154,
+        "reasoning_output_tokens": 1456,
+        "total_tokens": 2151029
+      },
+      "measuredDelta": {
+        "input_tokens": 2134875,
+        "cached_input_tokens": 1820416,
+        "output_tokens": 16154,
+        "reasoning_output_tokens": 1456
+      },
+      "journalTailSha256": "0931cfaa2f1cc420acaddf671fdc2afc606bebb326c6e44693be8cd036e31bd2"
+    },
+    {
+      "session": "01a15d13-3ad3-72a2-a7e3-d7ddb015d1a0",
+      "model": "gpt-6.1-sol",
+      "locale": "ar",
+      "taskType": "game-translation",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/locales/ar/attempts/0001/launch.json",
+        "localization/multilingual/locales/ar/attempts/0002/launch.json",
+        "localization/multilingual/locales/ar/attempts/0003/launch.json",
+        "localization/multilingual/locales/ar/attempts/0004/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-21T22:46:27.566Z",
+      "latestCumulative": {
+        "input_tokens": 17298782,
+        "cached_input_tokens": 15707648,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 362886,
+        "reasoning_output_tokens": 27047,
+        "total_tokens": 17661668
+      },
+      "measuredDelta": {
+        "input_tokens": 17298782,
+        "cached_input_tokens": 15707648,
+        "output_tokens": 362886,
+        "reasoning_output_tokens": 27047
+      },
+      "journalTailSha256": "e45ec98cf6230954855ffd4bcdf4978c9551a399bfa67126e2b0bd1a6f80ea0b"
+    },
+    {
+      "session": "01a16289-6acb-73b2-9d1c-eb6f0835e775",
+      "model": "gpt-6.1-sol",
+      "locale": "bg",
+      "taskType": "game-translation",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/locales/bg/attempts/0001/launch.json",
+        "localization/multilingual/locales/bg/attempts/0002/launch.json",
+        "localization/multilingual/locales/bg/attempts/0003/launch.json",
+        "localization/multilingual/locales/bg/attempts/0004/launch.json",
+        "localization/multilingual/locales/bg/attempts/0005/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-22T16:06:53.516Z",
+      "latestCumulative": {
+        "input_tokens": 24689807,
+        "cached_input_tokens": 22233856,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 468964,
+        "reasoning_output_tokens": 27392,
+        "total_tokens": 25158771
+      },
+      "measuredDelta": {
+        "input_tokens": 24689807,
+        "cached_input_tokens": 22233856,
+        "output_tokens": 468964,
+        "reasoning_output_tokens": 27392
+      },
+      "journalTailSha256": "44151524fcbfd629a3cbcfbbc5ca3424a30300a08d63303a65c59cbb7a6add8a"
+    },
+    {
+      "session": "01a15d15-2a7c-7fe0-b495-f137e03497d6",
+      "model": "gpt-6.1-sol",
+      "locale": "cs",
+      "taskType": "game-translation",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/locales/cs/attempts/0001/launch.json",
+        "localization/multilingual/locales/cs/attempts/0002/launch.json",
+        "localization/multilingual/locales/cs/attempts/0003/launch.json",
+        "localization/multilingual/locales/cs/attempts/0004/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-21T23:29:30.624Z",
+      "latestCumulative": {
+        "input_tokens": 17525880,
+        "cached_input_tokens": 16063616,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 432560,
+        "reasoning_output_tokens": 35185,
+        "total_tokens": 17958440
+      },
+      "measuredDelta": {
+        "input_tokens": 17525880,
+        "cached_input_tokens": 16063616,
+        "output_tokens": 432560,
+        "reasoning_output_tokens": 35185
+      },
+      "journalTailSha256": "dfe12bd4ba858174c6c6e53a40bac438faf54b6a5045cce50d3380a7de1592bb"
+    },
+    {
+      "session": "01a161de-f621-73f2-bfda-54ebd1d46002",
+      "model": "gpt-6.1-sol",
+      "locale": "el",
+      "taskType": "game-translation",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/locales/el/attempts/0001/launch.json",
+        "localization/multilingual/locales/el/attempts/0002/launch.json",
+        "localization/multilingual/locales/el/attempts/0003/launch.json",
+        "localization/multilingual/locales/el/attempts/0004/launch.json",
+        "localization/multilingual/locales/el/attempts/0005/launch.json",
+        "localization/multilingual/locales/el/attempts/0006/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-22T15:26:09.286Z",
+      "latestCumulative": {
+        "input_tokens": 32201754,
+        "cached_input_tokens": 29881600,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 608291,
+        "reasoning_output_tokens": 30667,
+        "total_tokens": 32810045
+      },
+      "measuredDelta": {
+        "input_tokens": 32201754,
+        "cached_input_tokens": 29881600,
+        "output_tokens": 608291,
+        "reasoning_output_tokens": 30667
+      },
+      "journalTailSha256": "1cea432f4f462e86115fb3925b583aac9755dec1fac4c832756a847332429107"
+    },
+    {
+      "session": "01a15c83-efe9-7eb3-8e94-c4ada0d08834",
+      "model": "gpt-6.1-sol",
+      "locale": "es-419",
+      "taskType": "game-translation",
+      "baseline": {
+        "input_tokens": 306966,
+        "cached_input_tokens": 234624,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1784,
+        "reasoning_output_tokens": 80,
+        "total_tokens": 308750
+      },
+      "launches": [
+        "localization/multilingual/locales/es-419/attempts/0007/launch.json",
+        "localization/multilingual/locales/es-419/attempts/0008/launch.json",
+        "localization/multilingual/locales/es-419/attempts/0009/launch.json",
+        "localization/multilingual/locales/es-419/attempts/0010/launch.json",
+        "localization/multilingual/locales/es-419/attempts/0011/launch.json",
+        "localization/multilingual/locales/es-419/attempts/0012/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-21T17:27:19.523Z",
+      "latestCumulative": {
+        "input_tokens": 23727785,
+        "cached_input_tokens": 22228608,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 467994,
+        "reasoning_output_tokens": 30393,
+        "total_tokens": 24195779
+      },
+      "measuredDelta": {
+        "input_tokens": 23420819,
+        "cached_input_tokens": 21993984,
+        "output_tokens": 466210,
+        "reasoning_output_tokens": 30313
+      },
+      "journalTailSha256": "ce869f71b8431863de807454043ed7a73f2094648c4afd91bf562f834b293290"
+    },
+    {
+      "session": "01a160c0-3098-7390-b011-42502ee82195",
+      "model": "gpt-6.1-sol",
+      "locale": "fa",
+      "taskType": "game-translation",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/locales/fa/attempts/0001/launch.json",
+        "localization/multilingual/locales/fa/attempts/0002/launch.json",
+        "localization/multilingual/locales/fa/attempts/0003/launch.json",
+        "localization/multilingual/locales/fa/attempts/0004/launch.json",
+        "localization/multilingual/locales/fa/attempts/0005/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-22T10:40:21.437Z",
+      "latestCumulative": {
+        "input_tokens": 30921928,
+        "cached_input_tokens": 28068352,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 539731,
+        "reasoning_output_tokens": 33341,
+        "total_tokens": 31461659
+      },
+      "measuredDelta": {
+        "input_tokens": 30921928,
+        "cached_input_tokens": 28068352,
+        "output_tokens": 539731,
+        "reasoning_output_tokens": 33341
+      },
+      "journalTailSha256": "1ab82fd827c6e7e848ea687d5cdf75bbc0c76baa39ddbbee36bc8692ed2b1367"
+    },
+    {
+      "session": "01a16133-9159-7923-87fd-ca50221d06e7",
+      "model": "gpt-6.1-sol",
+      "locale": "fil",
+      "taskType": "game-translation",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/locales/fil/attempts/0001/launch.json",
+        "localization/multilingual/locales/fil/attempts/0073/launch.json",
+        "localization/multilingual/locales/fil/attempts/0087/launch.json",
+        "localization/multilingual/locales/fil/attempts/0088/launch.json",
+        "localization/multilingual/locales/fil/attempts/0089/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-22T13:47:54.057Z",
+      "latestCumulative": {
+        "input_tokens": 25185276,
+        "cached_input_tokens": 22747520,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 502311,
+        "reasoning_output_tokens": 30645,
+        "total_tokens": 25687587
+      },
+      "measuredDelta": {
+        "input_tokens": 25185276,
+        "cached_input_tokens": 22747520,
+        "output_tokens": 502311,
+        "reasoning_output_tokens": 30645
+      },
+      "journalTailSha256": "f6e36896148c223ae66fcae424fcfa6dbb29c4af2176d3ccae13531d2d2c1810"
+    },
+    {
+      "session": "01a16332-c7b1-75c2-86fa-6cf9b57a2444",
+      "model": "gpt-6.1-sol",
+      "locale": "he",
+      "taskType": "game-translation",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/locales/he/attempts/0001/launch.json",
+        "localization/multilingual/locales/he/attempts/0002/launch.json",
+        "localization/multilingual/locales/he/attempts/0003/launch.json",
+        "localization/multilingual/locales/he/attempts/0004/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-22T18:41:10.505Z",
+      "latestCumulative": {
+        "input_tokens": 26356393,
+        "cached_input_tokens": 24312704,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 455292,
+        "reasoning_output_tokens": 33449,
+        "total_tokens": 26811685
+      },
+      "measuredDelta": {
+        "input_tokens": 26356393,
+        "cached_input_tokens": 24312704,
+        "output_tokens": 455292,
+        "reasoning_output_tokens": 33449
+      },
+      "journalTailSha256": "d7fc6845b361535d42784ff0200db26e5e447193b7175dd22ee9b0376edea2ac"
+    },
+    {
+      "session": "01a160cc-79f0-7991-8875-1721d84c600a",
+      "model": "gpt-6.1-sol",
+      "locale": "hi",
+      "taskType": "game-translation",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/locales/hi/attempts/0001/launch.json",
+        "localization/multilingual/locales/hi/attempts/0002/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-22T06:27:41.231Z",
+      "latestCumulative": {
+        "input_tokens": 27702361,
+        "cached_input_tokens": 25265152,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 513393,
+        "reasoning_output_tokens": 35935,
+        "total_tokens": 28215754
+      },
+      "measuredDelta": {
+        "input_tokens": 27702361,
+        "cached_input_tokens": 25265152,
+        "output_tokens": 513393,
+        "reasoning_output_tokens": 35935
+      },
+      "journalTailSha256": "3050eb65a057efd4b2a5da991a51453044bdb9aabcdde01fa5feee35ca764d82"
+    },
+    {
+      "session": "01a160bf-a68f-7451-ba43-5549c288306e",
+      "model": "gpt-6.1-sol",
+      "locale": "hu",
+      "taskType": "game-translation",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/locales/hu/attempts/0001/launch.json",
+        "localization/multilingual/locales/hu/attempts/0002/launch.json",
+        "localization/multilingual/locales/hu/attempts/0003/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-22T05:50:22.316Z",
+      "latestCumulative": {
+        "input_tokens": 22163768,
+        "cached_input_tokens": 19978624,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 515400,
+        "reasoning_output_tokens": 28867,
+        "total_tokens": 22679168
+      },
+      "measuredDelta": {
+        "input_tokens": 22163768,
+        "cached_input_tokens": 19978624,
+        "output_tokens": 515400,
+        "reasoning_output_tokens": 28867
+      },
+      "journalTailSha256": "5c1bf89f42e9e492d1b5c4c5a9b8b3c464771a664ab51af35dc7ff3c720a9447"
+    },
+    {
+      "session": "01a15cef-9ad2-7ad0-b61c-9f35ad56b1fa",
+      "model": "gpt-6.1-sol",
+      "locale": "id",
+      "taskType": "game-translation",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/locales/id/attempts/0001/launch.json",
+        "localization/multilingual/locales/id/attempts/0002/launch.json",
+        "localization/multilingual/locales/id/attempts/0004/launch.json",
+        "localization/multilingual/locales/id/attempts/0005/launch.json",
+        "localization/multilingual/locales/id/attempts/0006/launch.json",
+        "localization/multilingual/locales/id/attempts/0007/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-21T22:02:53.639Z",
+      "latestCumulative": {
+        "input_tokens": 18109579,
+        "cached_input_tokens": 16401024,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 381005,
+        "reasoning_output_tokens": 22948,
+        "total_tokens": 18490584
+      },
+      "measuredDelta": {
+        "input_tokens": 18109579,
+        "cached_input_tokens": 16401024,
+        "output_tokens": 381005,
+        "reasoning_output_tokens": 22948
+      },
+      "journalTailSha256": "edd735ccb69ada1c912a731a12f5e20dbe06c95d4d9b35b3681608ff9d0e0f36"
+    },
+    {
+      "session": "01a15c82-1e41-7f13-a3bc-aee4b0ac27dc",
+      "model": "gpt-6.1-sol",
+      "locale": "it",
+      "taskType": "game-translation",
+      "baseline": {
+        "input_tokens": 392481,
+        "cached_input_tokens": 314880,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 6156,
+        "reasoning_output_tokens": 182,
+        "total_tokens": 398637
+      },
+      "launches": [
+        "localization/multilingual/locales/it/attempts/0006/launch.json",
+        "localization/multilingual/locales/it/attempts/0007/launch.json",
+        "localization/multilingual/locales/it/attempts/0008/launch.json",
+        "localization/multilingual/locales/it/attempts/0009/launch.json",
+        "localization/multilingual/locales/it/attempts/0010/launch.json",
+        "localization/multilingual/locales/it/attempts/0011/launch.json",
+        "localization/multilingual/locales/it/attempts/0012/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-21T19:51:56.782Z",
+      "latestCumulative": {
+        "input_tokens": 41744339,
+        "cached_input_tokens": 39829888,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 542466,
+        "reasoning_output_tokens": 29629,
+        "total_tokens": 42286805
+      },
+      "measuredDelta": {
+        "input_tokens": 41351858,
+        "cached_input_tokens": 39515008,
+        "output_tokens": 536310,
+        "reasoning_output_tokens": 29447
+      },
+      "journalTailSha256": "f5194d774d616a84b71845b872f8308ba3027b961b3210d1012276159ea69d82"
+    },
+    {
+      "session": "01a15c83-4c9c-7e51-bce2-b74fbf305a90",
+      "model": "gpt-6.1-sol",
+      "locale": "ko",
+      "taskType": "game-translation",
+      "baseline": {
+        "input_tokens": 433821,
+        "cached_input_tokens": 359296,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2587,
+        "reasoning_output_tokens": 127,
+        "total_tokens": 436408
+      },
+      "launches": [
+        "localization/multilingual/locales/ko/attempts/0007/launch.json",
+        "localization/multilingual/locales/ko/attempts/0008/launch.json",
+        "localization/multilingual/locales/ko/attempts/0009/launch.json",
+        "localization/multilingual/locales/ko/attempts/0010/launch.json",
+        "localization/multilingual/locales/ko/attempts/0011/launch.json",
+        "localization/multilingual/locales/ko/attempts/0012/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-21T20:14:29.502Z",
+      "latestCumulative": {
+        "input_tokens": 27145472,
+        "cached_input_tokens": 25183744,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 511084,
+        "reasoning_output_tokens": 25902,
+        "total_tokens": 27656556
+      },
+      "measuredDelta": {
+        "input_tokens": 26711651,
+        "cached_input_tokens": 24824448,
+        "output_tokens": 508497,
+        "reasoning_output_tokens": 25775
+      },
+      "journalTailSha256": "a411a363aa6ff862b7ce4d06889f1e2d96f220b5bbc12c5cbeaf83072bc6f0b1"
+    },
+    {
+      "session": "01a160c0-3082-7af0-a5f9-c6c97d590df0",
+      "model": "gpt-6.1-sol",
+      "locale": "nl",
+      "taskType": "game-translation",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/locales/nl/attempts/0001/launch.json",
+        "localization/multilingual/locales/nl/attempts/0002/launch.json",
+        "localization/multilingual/locales/nl/attempts/0003/launch.json",
+        "localization/multilingual/locales/nl/attempts/0004/launch.json",
+        "localization/multilingual/locales/nl/attempts/0005/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-22T04:29:19.067Z",
+      "latestCumulative": {
+        "input_tokens": 17664868,
+        "cached_input_tokens": 15930112,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 378217,
+        "reasoning_output_tokens": 23957,
+        "total_tokens": 18043085
+      },
+      "measuredDelta": {
+        "input_tokens": 17664868,
+        "cached_input_tokens": 15930112,
+        "output_tokens": 378217,
+        "reasoning_output_tokens": 23957
+      },
+      "journalTailSha256": "596aa3bbf6f81adfd5f8e8d8eca3bb6d5ca33f876b04bd5f7d6b7baf37898b30"
+    },
+    {
+      "session": "01a15c84-0c28-77b2-ab78-ba304c51a232",
+      "model": "gpt-6.1-sol",
+      "locale": "pl",
+      "taskType": "game-translation",
+      "baseline": {
+        "input_tokens": 298202,
+        "cached_input_tokens": 233728,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1733,
+        "reasoning_output_tokens": 54,
+        "total_tokens": 299935
+      },
+      "launches": [
+        "localization/multilingual/locales/pl/attempts/0006/launch.json",
+        "localization/multilingual/locales/pl/attempts/0007/launch.json",
+        "localization/multilingual/locales/pl/attempts/0008/launch.json",
+        "localization/multilingual/locales/pl/attempts/0009/launch.json",
+        "localization/multilingual/locales/pl/attempts/0010/launch.json",
+        "localization/multilingual/locales/pl/attempts/0011/launch.json",
+        "localization/multilingual/locales/pl/attempts/0012/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-21T17:50:31.877Z",
+      "latestCumulative": {
+        "input_tokens": 39010932,
+        "cached_input_tokens": 37009536,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 596207,
+        "reasoning_output_tokens": 47869,
+        "total_tokens": 39607139
+      },
+      "measuredDelta": {
+        "input_tokens": 38712730,
+        "cached_input_tokens": 36775808,
+        "output_tokens": 594474,
+        "reasoning_output_tokens": 47815
+      },
+      "journalTailSha256": "a1ae91f45f2132c48bd49e9ea89d2e5fa187edc7986ac0178a401dc802242809"
+    },
+    {
+      "session": "01a160c0-308f-79d1-a88f-da216616c739",
+      "model": "gpt-6.1-sol",
+      "locale": "ro",
+      "taskType": "game-translation",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/locales/ro/attempts/0001/launch.json",
+        "localization/multilingual/locales/ro/attempts/0002/launch.json",
+        "localization/multilingual/locales/ro/attempts/0003/launch.json",
+        "localization/multilingual/locales/ro/attempts/0004/launch.json",
+        "localization/multilingual/locales/ro/attempts/0005/launch.json",
+        "localization/multilingual/locales/ro/attempts/0006/launch.json",
+        "localization/multilingual/locales/ro/attempts/0007/launch.json",
+        "localization/multilingual/locales/ro/attempts/0008/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-22T08:02:52.001Z",
+      "latestCumulative": {
+        "input_tokens": 24648365,
+        "cached_input_tokens": 22530048,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 494261,
+        "reasoning_output_tokens": 35770,
+        "total_tokens": 25142626
+      },
+      "measuredDelta": {
+        "input_tokens": 24648365,
+        "cached_input_tokens": 22530048,
+        "output_tokens": 494261,
+        "reasoning_output_tokens": 35770
+      },
+      "journalTailSha256": "1fba01a54704fefa117c56e5ca4f1408569c197c7dcca918a8394a90a1f28580"
+    },
+    {
+      "session": "01a16289-6b22-76a1-b8f0-9118e3a17963",
+      "model": "gpt-6.1-sol",
+      "locale": "sr",
+      "taskType": "game-translation",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/locales/sr/attempts/0001/launch.json",
+        "localization/multilingual/locales/sr/attempts/0002/launch.json",
+        "localization/multilingual/locales/sr/attempts/0003/launch.json",
+        "localization/multilingual/locales/sr/attempts/0004/launch.json",
+        "localization/multilingual/locales/sr/attempts/0005/launch.json",
+        "localization/multilingual/locales/sr/attempts/0006/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-22T18:51:02.530Z",
+      "latestCumulative": {
+        "input_tokens": 28535473,
+        "cached_input_tokens": 26076928,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 587093,
+        "reasoning_output_tokens": 29626,
+        "total_tokens": 29122566
+      },
+      "measuredDelta": {
+        "input_tokens": 28535473,
+        "cached_input_tokens": 26076928,
+        "output_tokens": 587093,
+        "reasoning_output_tokens": 29626
+      },
+      "journalTailSha256": "7a68e8da4355cfd459264e589f293009479e44c956b6dc75b95ef12ab1e41813"
+    },
+    {
+      "session": "01a16324-9c39-79c3-977d-68053ff26b5f",
+      "model": "gpt-6.1-sol",
+      "locale": "sw",
+      "taskType": "game-translation",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/locales/sw/attempts/0001/launch.json",
+        "localization/multilingual/locales/sw/attempts/0002/launch.json",
+        "localization/multilingual/locales/sw/attempts/0003/launch.json",
+        "localization/multilingual/locales/sw/attempts/0004/launch.json",
+        "localization/multilingual/locales/sw/attempts/0005/launch.json",
+        "localization/multilingual/locales/sw/attempts/0006/launch.json",
+        "localization/multilingual/locales/sw/attempts/0007/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-22T16:22:38.553Z",
+      "latestCumulative": {
+        "input_tokens": 26549087,
+        "cached_input_tokens": 24171904,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 464562,
+        "reasoning_output_tokens": 30529,
+        "total_tokens": 27013649
+      },
+      "measuredDelta": {
+        "input_tokens": 26549087,
+        "cached_input_tokens": 24171904,
+        "output_tokens": 464562,
+        "reasoning_output_tokens": 30529
+      },
+      "journalTailSha256": "f6483e905e3dc7e855e6339504e07b47da375107abdd2e3dcd58c7734d96db33"
+    },
+    {
+      "session": "01a15cb8-2cb1-7c13-bb82-c0b54992a4ec",
+      "model": "gpt-6.1-sol",
+      "locale": "th",
+      "taskType": "game-translation",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/locales/th/attempts/0001/launch.json",
+        "localization/multilingual/locales/th/attempts/0002/launch.json",
+        "localization/multilingual/locales/th/attempts/0003/launch.json",
+        "localization/multilingual/locales/th/attempts/0004/launch.json",
+        "localization/multilingual/locales/th/attempts/0005/launch.json",
+        "localization/multilingual/locales/th/attempts/0006/launch.json",
+        "localization/multilingual/locales/th/attempts/0007/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-21T20:17:44.526Z",
+      "latestCumulative": {
+        "input_tokens": 24008836,
+        "cached_input_tokens": 22128384,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 451282,
+        "reasoning_output_tokens": 32365,
+        "total_tokens": 24460118
+      },
+      "measuredDelta": {
+        "input_tokens": 24008836,
+        "cached_input_tokens": 22128384,
+        "output_tokens": 451282,
+        "reasoning_output_tokens": 32365
+      },
+      "journalTailSha256": "39d1f243071447f08e3f2a543870127c31f07a34b984a625834bf35970780786"
+    },
+    {
+      "session": "01a15c82-4b4c-7082-844b-504db7e10ad6",
+      "model": "gpt-6.1-sol",
+      "locale": "tr",
+      "taskType": "game-translation",
+      "baseline": {
+        "input_tokens": 505083,
+        "cached_input_tokens": 426624,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 5961,
+        "reasoning_output_tokens": 352,
+        "total_tokens": 511044
+      },
+      "launches": [
+        "localization/multilingual/locales/tr/attempts/0006/launch.json",
+        "localization/multilingual/locales/tr/attempts/0007/launch.json",
+        "localization/multilingual/locales/tr/attempts/0008/launch.json",
+        "localization/multilingual/locales/tr/attempts/0009/launch.json",
+        "localization/multilingual/locales/tr/attempts/0010/launch.json",
+        "localization/multilingual/locales/tr/attempts/0011/launch.json",
+        "localization/multilingual/locales/tr/attempts/0012/launch.json",
+        "localization/multilingual/locales/tr/attempts/0013/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-22T01:21:43.903Z",
+      "latestCumulative": {
+        "input_tokens": 38520877,
+        "cached_input_tokens": 36929536,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 533439,
+        "reasoning_output_tokens": 44497,
+        "total_tokens": 39054316
+      },
+      "measuredDelta": {
+        "input_tokens": 38015794,
+        "cached_input_tokens": 36502912,
+        "output_tokens": 527478,
+        "reasoning_output_tokens": 44145
+      },
+      "journalTailSha256": "8a2c44ccdd0606b2c1d4931b6f0fa0630aa06ed5f4372152eec5addccbcce045"
+    },
+    {
+      "session": "01a15d12-b100-76b2-9764-c7a7fcd176cc",
+      "model": "gpt-6.1-sol",
+      "locale": "uk",
+      "taskType": "game-translation",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/locales/uk/attempts/0001/launch.json",
+        "localization/multilingual/locales/uk/attempts/0002/launch.json",
+        "localization/multilingual/locales/uk/attempts/0003/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-21T20:01:41.120Z",
+      "latestCumulative": {
+        "input_tokens": 21519552,
+        "cached_input_tokens": 20086144,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 474639,
+        "reasoning_output_tokens": 39985,
+        "total_tokens": 21994191
+      },
+      "measuredDelta": {
+        "input_tokens": 21519552,
+        "cached_input_tokens": 20086144,
+        "output_tokens": 474639,
+        "reasoning_output_tokens": 39985
+      },
+      "journalTailSha256": "c90ec04f05a45fdf86f7336383dbbbdc06068e060a05352e99856126e5ec8430"
+    },
+    {
+      "session": "01a15cbd-7ab4-7d11-9559-4de2ad8f02f2",
+      "model": "gpt-6.1-sol",
+      "locale": "vi",
+      "taskType": "game-translation",
+      "baseline": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "launches": [
+        "localization/multilingual/locales/vi/attempts/0001/launch.json",
+        "localization/multilingual/locales/vi/attempts/0002/launch.json",
+        "localization/multilingual/locales/vi/attempts/0003/launch.json",
+        "localization/multilingual/locales/vi/attempts/0004/launch.json",
+        "localization/multilingual/locales/vi/attempts/0005/launch.json",
+        "localization/multilingual/locales/vi/attempts/0006/launch.json",
+        "localization/multilingual/locales/vi/attempts/0007/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-21T20:00:54.458Z",
+      "latestCumulative": {
+        "input_tokens": 27055342,
+        "cached_input_tokens": 25031552,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 436096,
+        "reasoning_output_tokens": 31006,
+        "total_tokens": 27491438
+      },
+      "measuredDelta": {
+        "input_tokens": 27055342,
+        "cached_input_tokens": 25031552,
+        "output_tokens": 436096,
+        "reasoning_output_tokens": 31006
+      },
+      "journalTailSha256": "cd10fc47de2e3f950e5f078d022346cb7a922abbf6ae546e8d70f964f9509b8a"
+    },
+    {
+      "session": "01a15c82-091b-7da0-bd21-c5ca1bcadf22",
+      "model": "gpt-6.1-sol",
+      "locale": "zh-TW",
+      "taskType": "game-translation",
+      "baseline": {
+        "input_tokens": 530949,
+        "cached_input_tokens": 445824,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 6445,
+        "reasoning_output_tokens": 249,
+        "total_tokens": 537394
+      },
+      "launches": [
+        "localization/multilingual/locales/zh-TW/attempts/0006/launch.json",
+        "localization/multilingual/locales/zh-TW/attempts/0007/launch.json",
+        "localization/multilingual/locales/zh-TW/attempts/0008/launch.json",
+        "localization/multilingual/locales/zh-TW/attempts/0009/launch.json",
+        "localization/multilingual/locales/zh-TW/attempts/0010/launch.json",
+        "localization/multilingual/locales/zh-TW/attempts/0011/launch.json"
+      ],
+      "lastCounterTimestamp": "2026-10-21T23:15:29.282Z",
+      "latestCumulative": {
+        "input_tokens": 27528661,
+        "cached_input_tokens": 25477504,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 494165,
+        "reasoning_output_tokens": 26031,
+        "total_tokens": 28022826
+      },
+      "measuredDelta": {
+        "input_tokens": 26997712,
+        "cached_input_tokens": 25031680,
+        "output_tokens": 487720,
+        "reasoning_output_tokens": 25782
+      },
+      "journalTailSha256": "447245e40bf85aed5c85fc553e61a08990c6e03f71ca94f14b4589d0ac185e74"
+    }
+  ],
+  "unmeasured": [],
+  "explicitExcludedScopes": [
+    "Glossary work",
+    "Russian localization and parent/coordinator work",
+    "Windows/macOS installer engineering and QA",
+    "Upload task and reporting tail"
+  ]
+}
