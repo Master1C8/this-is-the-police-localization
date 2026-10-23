@@ -1,0 +1,9 @@
+{
+  "beforeDeletionKiB": 5424220,
+  "helperSha256": "d8816aeb0d042d3c0edff50ca20309d4ac9f2eef94895ddd924a3f3bf730f214",
+  "selectionSha256": "6e3b27a36c969529b4bfe4b3964c44c21c2464892f96181bbb7ac365066c329e",
+  "planSha256": "64e879e3a951c39dd140575a10dc44326556b112a32dfcceddfb12f39a4f0e52",
+  "afterDeletionKiB": 5166416,
+  "measuredProjectReductionMiB": 251.76171875,
+  "gitHistoryScope": "Local history only; preserve complete GitHub history"
+}

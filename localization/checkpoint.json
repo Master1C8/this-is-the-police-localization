@@ -1647,5 +1647,16 @@
       "afterGiB": 5.1518096923828125,
       "measurementBoundary": "After verified cleanup, fresh-build temporary disposal, and staging accepted finals; before documentation commit. Git history retained."
     }
+  },
+  "reviewedDuplicateCleanup": {
+    "date": "2026-10-24",
+    "status": "verified",
+    "evidence": "localization/checks/duplicate-cleanup-20261024",
+    "removedFiles": 2841,
+    "protectedFilesVerified": 49347,
+    "duplicateKeepersVerified": 2491,
+    "allocatedBytesRemovedEstimate": 263995392,
+    "measuredProjectReductionMiB": 251.76171875,
+    "sourcesFinalTranslationsAndInstallersUnchanged": true
   }
 }
