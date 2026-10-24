@@ -71,6 +71,10 @@ The accepted final review index for all 24 languages is
 Obsolete unlinked editorial working packets were removed; final conclusions and
 their required existing dependencies remain. The builder's 23 independent-review
 acceptance gates were verified before and after that cleanup.
+The separately reviewed 337 MiB duplicate/build-copy cleanup is complete; its
+verification records are in `localization/checks/build-duplicate-cleanup-20261024/`.
+Both released payload trees, their canonical font/source inputs and the final
+installers remain byte-identical.
 
 The two retained frozen payloads below are sufficient for rebuilding the installers.
 The released icon is preserved in `installer/Assets/`, so packaging does not need an

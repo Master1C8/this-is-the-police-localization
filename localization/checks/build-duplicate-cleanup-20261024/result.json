@@ -1,0 +1,14 @@
+{
+  "status": "verified",
+  "removedFiles": 1414,
+  "removedGeneratedDuplicates": 1397,
+  "removedObsoleteBuildTranslations": 17,
+  "retainedFilesVerified": 39429,
+  "retainedKeepersVerified": 551,
+  "acceptedFinalLanguagesVerified": 24,
+  "releasedPayloadsVerified": 2,
+  "logicalBytesRemoved": 351599853,
+  "estimatedAllocatedBytes": 353595392,
+  "beforeKiB": 4454508,
+  "afterKiB": 4109200
+}
