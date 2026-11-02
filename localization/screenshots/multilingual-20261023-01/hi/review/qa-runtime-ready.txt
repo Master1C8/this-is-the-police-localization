@@ -1,4 +1,0 @@
-locale=HindiVNRevival
-runtimeValue=1017
-culture=hi-IN
-scene=Startup

@@ -1,4 +1,0 @@
-locale=TurkishVNRevival
-runtimeValue=1003
-culture=tr-TR
-scene=Startup

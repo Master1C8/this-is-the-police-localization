@@ -1,4 +1,0 @@
-locale=ThaiVNRevival
-runtimeValue=1007
-culture=th-TH
-scene=Startup

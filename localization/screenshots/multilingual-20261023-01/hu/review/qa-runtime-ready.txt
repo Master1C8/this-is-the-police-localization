@@ -1,4 +1,0 @@
-locale=HungarianVNRevival
-runtimeValue=1013
-culture=hu-HU
-scene=Startup

@@ -1,4 +1,0 @@
-locale=SpanishLatinVNRevival
-runtimeValue=1001
-culture=es-MX
-scene=Startup

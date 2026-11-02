@@ -15,3 +15,18 @@ Use new output/build paths. Requires macOS Swift/Command Line Tools, Python 3.9+
 Current scripts and authored data support later changes; regenerating changed Unity patches additionally requires the matching original game and the owning font/patch workflow. Historical audit/attempt data can be read with `git show REV:path` or restored at exact prerequisite paths from the indexed revision. They are not authority to resume historical model/game jobs. Original games, saves and credentials are not redistributed by this archive.
 
 After verification remove restored ModPayloads, generated candidate/extraction data, `.tooling/`, `dist/`, caches and historical review intermediates again. Preserve authored source, editable fonts/assets, compact acceptance indexes and normal Git metadata. No publication, deployment or new game launch is part of this archive.
+
+## Remaining privileged cleanup
+
+All verified writable generated outputs were removed after the current source-only
+restore and macOS/Windows rebuilds. Two obsolete root-owned QA trees remain:
+`localization/checks/windows-installer-20261023/native-runtime` and
+`localization/checks/in-place-installer-20261024/windows-real` (32 files,
+32,227 logical bytes). No ordinary user write access and no noninteractive sudo
+permission were available. Final archival remains pending their narrow removal;
+they were not relocated. The audit supplies a fingerprinted administrator cleanup
+helper in ProjectStorageAudit. Original saves/game data are not selected.
+
+Historical screenshot reviews and old delivery metadata remain in Git
+`b03f10a4adb97b9f99fef8432677ad82c6a5eea6`; current compact acceptance/index pins
+remain here and original evidence stays recoverable from the existing draft.

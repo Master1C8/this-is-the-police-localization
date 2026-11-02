@@ -1,3 +1,0 @@
-pid=49313
-activityActive=True
-policy=user-initiated-allowing-idle-system-sleep

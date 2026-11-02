@@ -1,4 +1,0 @@
-locale=CzechVNRevival
-runtimeValue=1012
-culture=cs-CZ
-scene=Startup

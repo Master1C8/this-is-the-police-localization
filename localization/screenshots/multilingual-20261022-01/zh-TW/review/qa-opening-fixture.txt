@@ -1,8 +1,0 @@
-source=SINTRO
-item=SCENE1677
-seek=80.25
-nativeIndex=11
-start=80
-rawEnd=0
-effectiveEnd=89
-path=Native Initialize and UpdateSubtitles; original source interval, wording and movie unchanged

@@ -1,4 +1,0 @@
-locale=PolishVNRevival
-runtimeValue=1004
-culture=pl-PL
-scene=Startup
