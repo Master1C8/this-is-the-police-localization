@@ -1,38 +1,34 @@
-param([Parameter(Mandatory=$true)][string]$Repository,[Parameter(Mandatory=$true)][string]$Output,[string]$Previous='C:\Windows\Temp\vnr-police-single-tests-03')
+param([Parameter(Mandatory=$true)][string]$Repository,[Parameter(Mandatory=$true)][string]$Output,[string]$Previous='C:\Windows\Temp\vnr-police-in-place-tests-02')
+# Focused current-contract regression; the complete test suite includes this pair.
 $ErrorActionPreference='Stop';$ProgressPreference='SilentlyContinue'
-if(Test-Path $Output){throw 'Preserve prior results'}
+if(Test-Path -LiteralPath $Output){throw 'Preserve earlier results'}
 New-Item $Output -ItemType Directory|Out-Null
-$fixture=Join-Path $Output 'fixture';$dest=Join-Path $Output 'owned-game';$src=Join-Path $Previous 'source'
+$src=Join-Path $Output 'source';$fixture=Join-Path $Output 'fixture'
+Copy-Item (Join-Path $Previous 'source') $src -Recurse
 Copy-Item (Join-Path $Previous 'fixture') $fixture -Recurse
-Copy-Item (Join-Path $Previous 'owned-game') $dest -Recurse
-$extra=Join-Path $dest 'other-mod.txt'
-if([IO.File]::ReadAllText($extra) -ne 'owner mod'){throw 'Unexpected fixture extra'}
-Remove-Item -LiteralPath $extra
-$payload=Join-Path $fixture 'Resources\ModPayload';$zip=Join-Path $payload 'blobs\helper.zip'
-$bytes=[IO.File]::ReadAllBytes($zip)
-if([Text.Encoding]::UTF8.GetString($bytes[($bytes.Length-6)..($bytes.Length-1)]) -ne 'tamper'){throw 'Unexpected prior damage fixture'}
-[IO.File]::WriteAllBytes($zip,$bytes[0..($bytes.Length-7)])
-$catalog=Get-Content (Join-Path $payload 'catalog.json') -Raw|ConvertFrom-Json
-if((Get-FileHash $zip -Algorithm SHA256).Hash.ToLowerInvariant() -ne $catalog.files.'blobs/helper.zip'){throw 'Fixture package restoration differs'}
-$backend=Join-Path $fixture 'Resources\install.ps1'
-$baseline=Join-Path $Output 'baseline.ps1';Copy-Item $backend $baseline
-Copy-Item (Join-Path $Repository 'installer\Windows\install.ps1') $backend -Force
-$receipt=Join-Path $dest '.vnr-ownership.json';$saved=[IO.File]::ReadAllText($receipt)
-$owned=$saved|ConvertFrom-Json;$owned.files.PSObject.Properties.Remove('Police_Data/resources.assets')
-[IO.File]::WriteAllText($receipt,($owned|ConvertTo-Json -Depth 30))
-$damaged=[IO.File]::ReadAllText($receipt)
-$results=@()
-function Run([string]$name,[string]$script,[int]$expected,[string]$reason=''){
- $status=Join-Path $Output ($name+'.status');$game=Join-Path $Output ($name+'.game')
- & powershell.exe -NoProfile -NonInteractive -ExecutionPolicy Bypass -File $script -BaseDirectory $fixture -StatusFile $status -GamePathFile $game -GamePath $src -Destination $dest -Locale it
- $code=$LASTEXITCODE;$message=[IO.File]::ReadAllText($status)
- if($code -ne $expected -or ($reason -and !$message.Contains($reason))){throw "$name failed: $code $message"}
- return @{name=$name;exit=$code;message=$message}
+$meta=Join-Path $src '.vnrevival-police';$owner=Join-Path $meta 'owner.json'
+$o=Get-Content $owner -Raw|ConvertFrom-Json;$o.gamePath=$src
+$o|ConvertTo-Json -Depth 10|Set-Content $owner -Encoding UTF8
+# The full suite deliberately damages this blob in its final negative case.
+$zip=Join-Path $fixture 'Resources/ModPayload/blobs/helper.zip';$catalog=Get-Content (Join-Path $fixture 'Resources/ModPayload/catalog.json') -Raw|ConvertFrom-Json
+if((Get-FileHash $zip).Hash.ToLowerInvariant() -ne $catalog.files.'blobs/helper.zip'){
+ $b=[IO.File]::ReadAllBytes($zip)
+ if([Text.Encoding]::UTF8.GetString($b[($b.Length-6)..($b.Length-1)]) -ne 'tamper'){throw 'Unknown prior blob damage'}
+ [IO.File]::WriteAllBytes($zip,$b[0..($b.Length-7)])
 }
-$results+=Run 'baseline-missing-owned-hash' $baseline 0
-$results+=Run 'reject-missing-owned-hash' $backend 1 'existing localized copy has changed'
-if([IO.File]::ReadAllText($receipt) -ne $damaged){throw 'Rejected receipt changed'}
-[IO.File]::WriteAllText($receipt,$saved)
-$results+=Run 'complete-inventory-positive-control' $backend 0
-if([IO.File]::ReadAllText($receipt) -ne $saved){throw 'Positive control rewrote receipt'}
-@{status='passed';tests=$results;backendSha256=(Get-FileHash $backend -Algorithm SHA256).Hash.ToLowerInvariant();baselineSha256=(Get-FileHash $baseline -Algorithm SHA256).Hash.ToLowerInvariant();boundary='Missing protected-file SHA rejected with matching filename inventory, valid package, source and selected locale. Prior baseline accepted the same damaged receipt; restored positive control passes.'}|ConvertTo-Json -Depth 8|Set-Content (Join-Path $Output 'result.json')
+Copy-Item (Join-Path $Repository 'installer/Windows/install.ps1') (Join-Path $fixture 'Resources/install.ps1') -Force
+$state=Join-Path $meta 'state.json';$saved=[IO.File]::ReadAllBytes($state)
+$record=[Text.Encoding]::UTF8.GetString($saved)|ConvertFrom-Json;$locale=$record.siteLocale
+$record.files.PSObject.Properties.Remove('Police_Data/resources.assets')
+$record|ConvertTo-Json -Depth 30|Set-Content $state -Encoding UTF8
+$results=@()
+foreach($kind in @('missing-hash','complete-state')){
+ if($kind -eq 'complete-state'){[IO.File]::WriteAllBytes($state,$saved)}
+ $status=Join-Path $Output ($kind+'.status');$target=Join-Path $Output ($kind+'.game')
+ & powershell.exe -NoProfile -NonInteractive -ExecutionPolicy Bypass -File (Join-Path $fixture 'Resources/install.ps1') -BaseDirectory $fixture -StatusFile $status -GamePathFile $target -GamePath $src -Locale $locale
+ $code=$LASTEXITCODE;$message=[IO.File]::ReadAllText($status)
+ if($kind -eq 'missing-hash'){if($code -ne 1 -or !$message.Contains('inventory is incomplete')){throw 'Missing hash was not rejected at the intended boundary'}}
+ elseif($code -ne 0 -or [IO.File]::ReadAllText($target) -ne $src){throw 'Matching complete-state positive control failed'}
+ $results+=@{name=$kind;exit=$code;message=$message}
+}
+@{status='passed';tests=$results;boundary='In-place current inventory missing protected hash with valid package, backups and game identity; complete-state positive control.'}|ConvertTo-Json -Depth 10|Set-Content (Join-Path $Output 'result.json') -Encoding UTF8

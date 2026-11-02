@@ -1,16 +1,17 @@
-param([Parameter(Mandatory=$true)][string]$Repository,[Parameter(Mandatory=$true)][string]$Output)
+param([Parameter(Mandatory=$true)][string]$Repository,[Parameter(Mandatory=$true)][string]$Output,[switch]$ResumeFresh)
 Set-StrictMode -Version Latest
 $ErrorActionPreference='Stop'
 $ProgressPreference='SilentlyContinue'
-if(Test-Path -LiteralPath $Output){throw 'Preserve earlier test output'}
-New-Item $Output -ItemType Directory | Out-Null
 $fixture=Join-Path $Output 'fixture';$src=Join-Path $Output 'source';$dest=Join-Path $Output 'owned-game';$resources=Join-Path $fixture 'Resources';$payload=Join-Path $resources 'ModPayload'
+function Hash([string]$p){(Get-FileHash -LiteralPath $p -Algorithm SHA256).Hash.ToLowerInvariant()}
+function Json([string]$p,$x){[IO.File]::WriteAllText($p,($x | ConvertTo-Json -Depth 20),[Text.UTF8Encoding]::new($false))}
+if(!$ResumeFresh){
+ if(Test-Path -LiteralPath $Output){throw 'Preserve earlier test output'}
+ New-Item $Output -ItemType Directory|Out-Null
 New-Item (Join-Path $payload 'blobs') -ItemType Directory -Force | Out-Null
 New-Item (Join-Path $payload 'manifests') -ItemType Directory | Out-Null
 New-Item (Join-Path $src 'Police_Data') -ItemType Directory -Force | Out-Null
 Copy-Item (Join-Path $Repository 'installer\Windows\install.ps1'),(Join-Path $Repository 'installer\Windows\Patch.cs') $resources
-function Hash([string]$p){(Get-FileHash -LiteralPath $p -Algorithm SHA256).Hash.ToLowerInvariant()}
-function Json([string]$p,$x){[IO.File]::WriteAllText($p,($x | ConvertTo-Json -Depth 20),[Text.UTF8Encoding]::new($false))}
 [IO.File]::WriteAllText((Join-Path $src 'Police.exe'),'fixture executable')
 [IO.File]::WriteAllText((Join-Path $src 'Police_Data\globalgamemanagers'),'fixture identity')
 [IO.File]::WriteAllText((Join-Path $src 'Police_Data\resources.assets'),'original:abcdefghij')
@@ -43,54 +44,98 @@ foreach($l in $languages){
 }
 $files=@{};Get-ChildItem $payload -Recurse -File | ForEach-Object {$files[$_.FullName.Substring($payload.Length+1).Replace('\','/')]=Hash $_.FullName}
 Json (Join-Path $payload 'catalog.json') @{schemaVersion=1;languages=$languages;files=$files}
-$results=[Collections.Generic.List[object]]::new()
-function Run([string]$name,[int]$expected,[string]$reason='',[string]$fault='',[string]$locale='ru',[string]$destination=$dest){
+}
+$dest=$src;$results=[Collections.Generic.List[object]]::new()
+if($ResumeFresh){
+ $prior=Get-Content (Join-Path $Output 'progress.json') -Raw|ConvertFrom-Json
+ if(@($prior).Count -ne 2 -or $prior[0].name -ne 'fresh-rollback' -or $prior[1].name -ne 'fresh'){throw 'Resume requires the exact verified fresh checkpoint'}
+ if((Hash (Join-Path $resources 'install.ps1')) -ne (Hash (Join-Path $Repository 'installer/Windows/install.ps1'))){throw 'Backend changed since checkpoint'}
+ if(Test-Path (Join-Path $src '.vnrevival-police/transaction')){throw 'Checkpoint has pending transaction'}
+ foreach($r in $prior){$results.Add($r)}
+}
+function Snapshot([string]$path){
+ $h=@{};foreach($f in Get-ChildItem -LiteralPath $path -Recurse -File -Force){$h[$f.FullName.Substring($path.Length+1)]=Hash $f.FullName};return ($h|ConvertTo-Json -Compress -Depth 10)
+}
+function Run([string]$name,[int]$expected,[string]$reason='',[string]$fault='',[string]$locale='ru'){
  $status=Join-Path $Output ($name+'.status');$game=Join-Path $Output ($name+'.game')
- $arguments=@('-NoLogo','-NoProfile','-NonInteractive','-ExecutionPolicy','Bypass','-File',(Join-Path $resources 'install.ps1'),'-BaseDirectory',$fixture,'-StatusFile',$status,'-GamePathFile',$game,'-GamePath',$src,'-Destination',$destination,'-Locale',$locale)
+ $arguments=@('-NoLogo','-NoProfile','-NonInteractive','-ExecutionPolicy','Bypass','-File',(Join-Path $resources 'install.ps1'),'-BaseDirectory',$fixture,'-StatusFile',$status,'-GamePathFile',$game,'-GamePath',$src,'-Locale',$locale)
  if($fault){$arguments+=@('-Fault',$fault)}
  & powershell.exe @arguments
- $actual=$LASTEXITCODE;$message=[IO.File]::ReadAllText($status)
+ $actual=$LASTEXITCODE;$message=if(Test-Path $status){[IO.File]::ReadAllText($status)}else{''}
  if($actual -ne $expected -or ($reason -and !$message.Contains($reason))){throw "$name failed: exit $actual, $message"}
+ if($actual -eq 0 -and [IO.File]::ReadAllText($game) -ne $src){throw 'Launch target is not the installed game'}
  $results.Add(@{name=$name;exit=$actual;message=$message})
  Json (Join-Path $Output 'progress.json') $results.ToArray()
 }
-Run 'fresh' 0
-if([IO.File]::ReadAllText((Join-Path $dest 'Police_Data/resources.assets')) -ne 'original:localized'){throw 'Incorrect patch output'}
-if([IO.File]::ReadAllText((Join-Path $dest 'selected-locale.txt')) -ne 'ru'){throw 'Locale not persisted'}
-if([IO.File]::ReadAllText((Join-Path $dest 'Police_Data/helper.dll')) -ne 'fixture helper'){throw 'Compressed helper output differs'}
-if(Test-Path (Join-Path $dest 'VNRevivalLanguages')){throw 'Unselected language library was installed'}
-if([IO.File]::ReadAllText((Join-Path $dest 'VNRevivalLicenses/OFL.txt')) -ne 'fixture font license'){throw 'Selected font license missing'}
-$unchangedId=(& fsutil.exe file queryfileid (Join-Path $dest 'owner-save.sav') | Out-String)
-if($LASTEXITCODE -ne 0){throw 'Cannot verify unchanged file identity'}
-$firstOwnership=Hash (Join-Path $dest '.vnr-ownership.json')
+if($ResumeFresh){$originalAsset=Hash (Join-Path $src '.vnrevival-police/originals/Police_Data/resources.assets')}else{
+ $originalAsset=Hash (Join-Path $src 'Police_Data/resources.assets')
+ Run 'fresh-rollback' 1 'Injected after-file-2 failure' 'after-file-2'
+ if((Hash (Join-Path $src 'Police_Data/resources.assets')) -ne $originalAsset -or (Test-Path (Join-Path $src 'Police_Data/helper.dll'))){throw 'First-install rollback did not restore vanilla game'}
+ Run 'fresh' 0
+}
+if([IO.File]::ReadAllText((Join-Path $src 'Police_Data/resources.assets')) -ne 'original:localized'){throw 'Incorrect real patch output'}
+if([IO.File]::ReadAllText((Join-Path $src 'Police_Data/helper.dll')) -ne 'fixture helper'){throw 'Compressed helper differs'}
+$meta=Join-Path $src '.vnrevival-police';$state=Join-Path $meta 'state.json'
+if((Hash (Join-Path $meta 'originals/Police_Data/resources.assets')) -ne $originalAsset){throw 'Original backup differs'}
+if(@(Get-ChildItem (Join-Path $meta 'originals') -Recurse -File).Count -ne 1){throw 'Backup includes files that were not overwritten'}
+if(Test-Path (Join-Path $Output 'owned-game')){throw 'Separate game created'}
+if([IO.File]::ReadAllText((Join-Path $meta 'licenses/OFL.txt')) -ne 'fixture font license'){throw 'License missing'}
+# Match read-only files copied from the actual frozen SMB payload.
+$readOnlyLicense=Join-Path $meta 'licenses/OFL.txt'
+[IO.File]::SetAttributes($readOnlyLicense,([IO.File]::GetAttributes($readOnlyLicense) -bor [IO.FileAttributes]::ReadOnly))
+$first=Snapshot $src;$backups=Snapshot (Join-Path $meta 'originals')
 Run 'repeat' 0
-if((Hash (Join-Path $dest '.vnr-ownership.json')) -ne $firstOwnership){throw 'Repeat ownership differs'}
-[IO.File]::WriteAllText((Join-Path $dest 'owner-save.sav'),'preserve changed unowned content')
-foreach($fault in @('before-publish','between-renames','after-publish')){
+if((Snapshot $src) -ne $first){throw 'Repeat changed verified first installation'}
+[IO.File]::WriteAllText((Join-Path $src 'other-mod.txt'),'owner mod')
+[IO.File]::WriteAllText((Join-Path $src 'owner-save.sav'),'owner changed save')
+$unchangedId=(& fsutil.exe file queryfileid (Join-Path $src 'owner-save.sav')|Out-String)
+if($LASTEXITCODE -ne 0){throw 'Cannot verify unchanged file identity'}
+$prior=Snapshot $src
+foreach($fault in @('after-stage-0','before-publish','after-file-0','after-file-2','after-publish')){
  Run ('rollback-'+$fault) 1 ('Injected '+$fault+' failure') $fault 'it'
- if((Hash (Join-Path $dest '.vnr-ownership.json')) -ne $firstOwnership -or [IO.File]::ReadAllText((Join-Path $dest 'selected-locale.txt')) -ne 'ru'){throw 'Rollback changed prior selection or inventory'}
- if([IO.File]::ReadAllText((Join-Path $dest 'Police_Data/resources.assets')) -ne 'original:localized'){throw 'Rollback changed shared file bytes'}
- if([IO.File]::ReadAllText((Join-Path $dest 'owner-save.sav')) -ne 'preserve changed unowned content'){throw 'Rollback changed an unowned asset'}
+ if((Snapshot $src) -ne $prior){throw ('Rollback changed prior selected files: '+$fault)}
+}
+foreach($fault in @('crash-after-file-0','crash-after-file-2','crash-readonly-before-replace')){
+ Run $fault 73 '' $fault 'it'
+ if(!(Test-Path (Join-Path $meta 'transaction/journal.json'))){throw 'Crash did not retain journal'}
+ Run ('recover-'+$fault) 1 'Injected after-stage-0 failure' 'after-stage-0' 'it'
+ if((Snapshot $src) -ne $prior){throw 'Prior state was not recovered before retry preparation'}
+ if(([IO.File]::GetAttributes($readOnlyLicense) -band [IO.FileAttributes]::ReadOnly) -eq 0){throw 'Readonly flag not recovered after process interruption'}
 }
 Run 'switch' 0 '' '' 'it'
-if([IO.File]::ReadAllText((Join-Path $dest 'selected-locale.txt')) -ne 'it'){throw 'Selection did not persist'}
-if([IO.File]::ReadAllText((Join-Path $dest 'Police_Data/resources.assets')) -ne 'original:different'){throw 'Switched output differs'}
-if((& fsutil.exe file queryfileid (Join-Path $dest 'owner-save.sav') | Out-String) -ne $unchangedId){throw 'Language switch recopied unchanged game files'}
-if(Test-Path (Join-Path $dest 'VNRevivalLanguages')){throw 'Switch installed unselected language library'}
-if([IO.File]::ReadAllText((Join-Path $dest 'owner-save.sav')) -ne 'preserve changed unowned content'){throw 'Switch changed an unowned asset'}
-[IO.File]::WriteAllText((Join-Path $dest 'Police_Data/resources.assets'),'owner changed translation')
-Run 'changed-translation' 1 'existing localized copy has changed' '' 'it'
-if([IO.File]::ReadAllText((Join-Path $dest 'Police_Data/resources.assets')) -ne 'owner changed translation'){throw 'Modified translation overwritten'}
-[IO.File]::WriteAllText((Join-Path $dest 'Police_Data/resources.assets'),'original:different')
-Run 'restored-translation-positive-control' 0 '' '' 'it'
-[IO.File]::WriteAllText((Join-Path $dest 'other-mod.txt'),'owner mod')
-Run 'changed-copy' 1 'existing localized copy has changed'
-if([IO.File]::ReadAllText((Join-Path $dest 'other-mod.txt')) -ne 'owner mod'){throw 'Other mod changed'}
-$foreign=Join-Path $Output 'foreign';New-Item $foreign -ItemType Directory | Out-Null
-[IO.File]::WriteAllText((Join-Path $foreign 'owner.txt'),'owner data')
-Run 'foreign-destination' 1 'destination belongs to another application' '' 'ru' $foreign
+if([IO.File]::ReadAllText((Join-Path $src 'Police_Data/resources.assets')) -ne 'original:different'){throw 'Switch did not apply distinct language bytes'}
+if((Get-Content $state -Raw|ConvertFrom-Json).siteLocale -ne 'it'){throw 'Selection not persisted'}
+if((Snapshot (Join-Path $meta 'originals')) -ne $backups){throw 'Language switch replaced original backup'}
+if(([IO.File]::GetAttributes($readOnlyLicense) -band [IO.FileAttributes]::ReadOnly) -eq 0){throw 'Read-only destination attribute lost during switch'}
+if([IO.File]::ReadAllText((Join-Path $src 'other-mod.txt')) -ne 'owner mod' -or [IO.File]::ReadAllText((Join-Path $src 'owner-save.sav')) -ne 'owner changed save'){throw 'Unrelated mod/save changed'}
+if((& fsutil.exe file queryfileid (Join-Path $src 'owner-save.sav')|Out-String) -ne $unchangedId){throw 'Untouched file was recopied'}
+$switched=Snapshot $src
+Run 'switch-repeat' 0 '' '' 'it'
+if((Snapshot $src) -ne $switched){throw 'Repeat switch changed files'}
+Run 'return-ru' 0
+Run 'committed-crash' 73 '' 'crash-after-commit' 'it'
+Run 'committed-recovery' 1 'Injected after-stage-0 failure' 'after-stage-0' 'ru'
+if((Snapshot $src) -ne $switched){throw 'Committed recovery lost new language'}
+[IO.File]::WriteAllText((Join-Path $src 'Police_Data/resources.assets'),'owner changed translation')
+Run 'changed-translation' 1 'installed translation or backup has changed' '' 'ru'
+if([IO.File]::ReadAllText((Join-Path $src 'Police_Data/resources.assets')) -ne 'owner changed translation'){throw 'Owner translation overwritten'}
+[IO.File]::WriteAllText((Join-Path $src 'Police_Data/resources.assets'),'original:different')
+Run 'restored-translation-control' 0 '' '' 'it'
+$backup=Join-Path $meta 'originals/Police_Data/resources.assets';$bytes=[IO.File]::ReadAllBytes($backup)
+[IO.File]::WriteAllText($backup,'bad backup')
+Run 'damaged-backup' 1 'Original backup verification failed' '' 'ru'
+[IO.File]::WriteAllBytes($backup,$bytes)
+# Reject missing protected-file hashes with otherwise valid package and identity.
+$stateBytes=[IO.File]::ReadAllBytes($state);$stateValue=Get-Content $state -Raw|ConvertFrom-Json;$stateValue.files.PSObject.Properties.Remove('Police_Data/resources.assets');Json $state $stateValue
+Run 'incomplete-state' 1 'inventory is incomplete' '' 'ru'
+[IO.File]::WriteAllBytes($state,$stateBytes)
+Run 'restored-backup-state-control' 0 '' '' 'it'
 Run 'unknown-locale' 1 'Unknown localization language' '' 'missing'
+$exe=Join-Path $src 'Police.exe';$exeBytes=[IO.File]::ReadAllBytes($exe)
+Copy-Item 'C:\Windows\System32\PING.EXE' $exe -Force
+$p=Start-Process -FilePath $exe -ArgumentList @('-t','127.0.0.1') -PassThru -WindowStyle Hidden
+try{Run 'native-running-game' 1 'Close This Is the Police'}finally{Stop-Process -Id $p.Id -ErrorAction SilentlyContinue;$p.WaitForExit();[IO.File]::WriteAllBytes($exe,$exeBytes)}
+Run 'native-running-positive-control' 0 '' '' 'it'
 [IO.File]::AppendAllText((Join-Path $payload 'blobs/helper.zip'),'tamper')
 Run 'damaged-payload' 1 'translation package is damaged'
-if([IO.File]::ReadAllText((Join-Path $src 'Police_Data/resources.assets')) -ne 'original:abcdefghij' -or [IO.File]::ReadAllText((Join-Path $src 'owner-save.sav')) -ne 'keep owner save'){throw 'Original or save changed'}
-Json (Join-Path $Output 'result.json') @{status='passed';tests=$results.ToArray();boundary='Real packaged Windows backend and patch code on synthetic tiny game assets; Unchanged assets retain their file identity and modified contents; SHA-256 guards every installer-owned translation, license, metadata and launch file. Real-game UI and runtime are separate.'}
+Json (Join-Path $Output 'result.json') @{status='passed';tests=$results.ToArray();boundary='Native Windows PowerShell 5.1 and .NET patch code; real in-place file replacement, immutable backups, process exits and journal recovery on small synthetic resources. Save/mod identity preserved. Real GOG files and GUI checked separately.'}

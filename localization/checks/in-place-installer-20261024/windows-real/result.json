@@ -1,0 +1,28 @@
+﻿{
+    "backendSha256":  "8a88f312830ce17bbf7892c1bce69ed0da1b22b5628271d264ce35627fb41e49",
+    "catalogSha256":  "9cc7dd869dd0185e8ece3142298f75361c47e583b21583bf0f5dd79285e36380",
+    "boundary":  "Actual installed GOG Windows game; packaged native backend and patch code; original backups and outputs SHA-256 verified, unselected file sizes/timestamps preserved, original executable retains NTFS identity. Does not launch Unity or exercise Win32 UI.",
+    "resumedPostInstallVerification":  true,
+    "installedGame":  "C:\\Program Files\\GOG Galaxy\\Games\\This Is the Police",
+    "results":  [
+                    {
+                        "seconds":  4.0510132,
+                        "sameGamePath":  true,
+                        "outputsExact":  true,
+                        "originalBackupsExact":  true,
+                        "unselectedFiles":  119,
+                        "untouchedExecutableFileId":  true,
+                        "locale":  "ru"
+                    },
+                    {
+                        "seconds":  10.0079499,
+                        "sameGamePath":  true,
+                        "outputsExact":  true,
+                        "originalBackupsExact":  true,
+                        "unselectedFiles":  119,
+                        "untouchedExecutableFileId":  true,
+                        "locale":  "he"
+                    }
+                ],
+    "status":  "passed"
+}

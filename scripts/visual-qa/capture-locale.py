@@ -18,6 +18,7 @@ def main():
     p.add_argument('--output',type=Path)
     p.add_argument('--source-run',type=Path)
     p.add_argument('--list',action='store_true')
+    p.add_argument('--rtl-layout-contracts',action='store_true')
     args=p.parse_args()
     if args.list:
         subprocess.run(['/usr/bin/python3',str(Path(__file__).with_name('run-capture-protocol.py')),'--list'],check=True);return
@@ -62,6 +63,8 @@ def main():
     subprocess.run([str(DOTNET),str(ROOT/'scripts/qa-hook-adapter/bin/Debug/net8.0/QaHookAdapter.dll'),str(assembly),str(bridge/'PoliceProbeBridge.dll'),str(hook),'--expected-assembly-sha256',expected],env=env,check=True)
     subprocess.run([str(ROOT/'.venv-localization/bin/python'),str(ROOT/'scripts/stage-current-qa-hook.py'),'--source-run',str(source),'--hook',str(hook),'--output',str(run),'--locale',args.locale,'--offline-storefront','--profile-name','PoliceRUProbeSevenScreens'+stamp],env=env,check=True)
     capture_env=dict(env,POLICE_PROJECT_ROOT=str(ROOT),POLICE_CAPTURE_HELPERS=str(controller),POLICE_CAPTURE_RUNTIME_MANIFEST=str(controller/'runtime-locales.json'),POLICE_QA_ACTIVITY_DYLIB=str(activity),POLICE_QA_ACTIVITY_SHA256=hashlib.sha256(activity.read_bytes()).hexdigest())
-    subprocess.run(['/usr/bin/python3',str(controller/'run-capture-protocol.py'),'--locale',args.locale,'--run',str(run),'--output',str(output)],env=capture_env,check=True)
+    capture_args=['/usr/bin/python3',str(controller/'run-capture-protocol.py'),'--locale',args.locale,'--run',str(run),'--output',str(output)]
+    if args.rtl_layout_contracts:capture_args.append('--rtl-layout-contracts')
+    subprocess.run(capture_args,env=capture_env,check=True)
 
 if __name__=='__main__':main()

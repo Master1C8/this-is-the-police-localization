@@ -269,7 +269,7 @@ public static class ScreenshotProtocol
         var missing=new List<string>();
         var shapeType=Type.GetType("VNRevival.TextShaper, VnrFontRuntime");
         var shape=shapeType==null?null:shapeType.GetMethod("Shape");
-        lines.AppendLine("object\trtl\tlogicalBase64\tbufferCodepoints\tfontNamesBase64\tfontSize\trectWidth\trectHeight");
+        lines.AppendLine("object\trtl\tlogicalBase64\tbufferCodepoints\tfontNamesBase64\tfontSize\trectWidth\trectHeight\talignment\tlineExtents");
         foreach(var text in UnityEngine.Object.FindObjectsOfType<TMP_Text>()) {
             if(!text.gameObject.activeInHierarchy || String.IsNullOrEmpty(text.text))continue;
             var buffer=(int[])Field(text,"m_char_buffer");var codes=new List<string>();
@@ -291,7 +291,13 @@ public static class ScreenshotProtocol
             if(text.textInfo!=null && text.textInfo.characterInfo!=null)
                 foreach(var info in text.textInfo.characterInfo)if(info.fontAsset!=null)fonts.Add(info.fontAsset.name);
             var rect=text.GetComponent<RectTransform>();
-            lines.AppendLine(text.name.Replace("\t"," ")+"\t"+text.isRightToLeftText+"\t"+Convert.ToBase64String(Encoding.UTF8.GetBytes(text.text))+"\t"+String.Join(",",codes.ToArray())+"\t"+Convert.ToBase64String(Encoding.UTF8.GetBytes(String.Join("|",new List<string>(fonts).ToArray())))+"\t"+text.fontSize+"\t"+(rect==null?0:rect.rect.width)+"\t"+(rect==null?0:rect.rect.height));
+            var extents=new List<string>();
+            if(text.textInfo!=null && text.textInfo.lineInfo!=null)
+                for(int i=0;i<text.textInfo.lineCount;i++) {
+                    var line=text.textInfo.lineInfo[i];
+                    extents.Add(line.lineExtents.min.x.ToString(System.Globalization.CultureInfo.InvariantCulture)+":"+line.lineExtents.max.x.ToString(System.Globalization.CultureInfo.InvariantCulture));
+                }
+            lines.AppendLine(text.name.Replace("\t"," ")+"\t"+text.isRightToLeftText+"\t"+Convert.ToBase64String(Encoding.UTF8.GetBytes(text.text))+"\t"+String.Join(",",codes.ToArray())+"\t"+Convert.ToBase64String(Encoding.UTF8.GetBytes(String.Join("|",new List<string>(fonts).ToArray())))+"\t"+text.fontSize+"\t"+(rect==null?0:rect.rect.width)+"\t"+(rect==null?0:rect.rect.height)+"\t"+text.alignment+"\t"+String.Join(";",extents.ToArray()));
         }
         File.WriteAllText(Path.Combine(root,filename+".glyphs.tsv"),lines.ToString());
         if(missing.Count>0) {

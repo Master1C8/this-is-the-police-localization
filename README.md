@@ -1,60 +1,167 @@
 # This Is the Police localization
 
-## Windows and macOS installers — October 24, 2026
+## RTL paragraph alignment repair — October 24, 2026
 
-The owner changed the installation contract on October 24: **install only the selected
-language**. Both apps open at a language menu. Choose one of the 24 available languages,
-click **Install language**, wait for success, then click **Launch game**. Opening the app
-or changing the menu alone does not start installation. The last successful selection
-is remembered. Changing language replaces the active translation; it does not install
-other language packs or copy the full language library into the game.
+Version **1.1.3** is under `dist/1.1.3/` for macOS and Windows. The shared RTL
+shaper now mirrors left/right text alignment using this game's actual legacy
+TMP enum, preserves each vertical anchor and centered/justified alignment,
+and restores adapter-owned alignment for LTR-only content or original languages.
+It observes subsequent native alignment changes and preserves native changes
+that occur before restoration. Authored text, shaping maps, font resources,
+all game patches and the Serbian weight repair are unchanged. Only the Arabic,
+Persian and Hebrew font helper assemblies changed from 1.1.2.
 
-Current packages:
+Regression: the Arabic necklace clue was correctly shaped and read right to left,
+but inherited TopLeft alignment. Its short final line appeared on the left.
+RTL direction alone does not mirror TMP alignment. Do not use newer TMP bit
+flags here: this build uses legacy enum values 0–23. The enum metadata,
+136 state checks per locale, previous-shaper negative control and complete
+archive readback are in `localization/checks/rtl-layout-repair-20261024/`.
+The state tests use TMP property stubs; native rendering is a separate gate.
 
-- Windows: `dist/1.0.2/windows/This Is the Police Languages.zip`.
-- macOS: `dist/1.0.1/macos-single-language/This Is the Police Languages.zip`.
+`scripts/repair-runtime-direction.py` verifies every embedded resource against
+the frozen accepted resources before recompiling. `--reuse-helpers` permits
+Windows packaging to use byte-identical already-verified macOS helper outputs
+only when both source files and every embedded resource match. The screenshot
+bridge records actual alignment and line extents. Its optional
+`--rtl-layout-contracts` run exercises real native geometry and language-change
+callbacks on task-owned offscreen labels through all eight original languages;
+it does not test language-picker UI.
 
-Both packages include the available choices for offline use. This differs from what is
-installed into the game: only the chosen language's nine outputs and required licenses
-are delivered there. Windows and macOS require the original GOG **1.1.3.0** game for their
-respective platform. The macOS app is universal (Apple silicon and Intel), macOS 14+.
-The Windows app is a native Win32 x64 shell tested in Windows 11 ARM through Parallels.
-Extract the entire Windows folder and keep `Resources` beside the EXE. No developer tools,
-model service or downloads are required by players. These local packages are not notarized.
+Native acceptance passed for all three RTL locales: 21 final 1440×900 frames
+directly inspected, 288 actual TMP geometry/language callback checks and 471
+rendered fields matching their own packaged exact shaping-map entries. Dynamic
+and fallback fields outside those exact entries are excluded from that count.
+The reviewed gallery is `localization/screenshots/rtl-layout-reviewed-20261024/index.html`.
+Each capture verified shutdown, temporary hook removal, storefront-library
+restoration, unchanged owner profiles and no campaign save writes. Nine captured
+game outputs per locale match the delivered macOS payload. Windows contains the
+same helper bytes and passed complete archive readback; rendered Windows UI was
+not recaptured. The owner's installed game was not changed by these QA runs.
+Use the 1.1.3 installer to apply the chosen RTL language. Both platform installers
+were published on VN Revival on October 24, 2026, with the release version and
+changelog updated to 1.1.3. Publication receipts are in
+`localization/site-publication/20261024-v1.1.3/`. The site checksum registry and
+reviewed installation profiles are committed and pushed in SiteForMods as
+`fd2b17df`; their public display awaits a separately authorized application
+deployment. Game-source Git integration remains blocked by the missing `.git`.
 
-The original game and saves are preserved. The localized game lives separately at
-`%LOCALAPPDATA%/VNRevival/ThisIsThePolice/Game` on Windows and
-`~/Applications/This Is the Police VN Revival.app` on macOS. Close that copy before
-updating or changing language. Locks, SHA-256 checks of installer-owned files, staged publication
-and recovery journals protect updates. Changed translations and unknown added paths stop
-replacement. Windows retains changes to existing untouched game assets without rewriting them.
-The first installation still needs a separate game copy. Windows language changes reuse
-unchanged files from the verified owned copy through same-volume hard links, never from
-the original game. Every replacement unlinks its staged name before writing. Windows verifies all translation,
-license, selection and launch files; it retains the complete filename inventory. Untouched
-assets retain their file identity and bytes through staged hard links, including existing
-owner modifications. Their gigabytes are no longer hashed on every language change. Rollback tests
-include different old/new bytes and all three directory-publication failure boundaries.
-An older all-language installation is migrated without retaining its language library.
-Windows Unity logs are redirected outside the protected game folder to `game.log` beside
-`Game`. Native game settings receive the chosen locale at startup; official language
-branches are retained. The installer does not edit settings or saves.
+## Serbian font-weight repair — October 24, 2026
 
-Current build and test evidence is in
-`localization/checks/single-language-installer-20261024/`. The October 23 all-language
-reports remain historical evidence for unchanged payloads and native runtime adapters;
-they do not establish the revised single-language installation contract. Actual packaged
-runtime verification is recorded separately from compilation and synthetic fixtures. The final Windows package was extracted in the VM and used for
-Russian → repeated Russian → Hebrew application. Measured elapsed times in this VM were
-49.5, 56.0 and 52.9 seconds; these include worker startup and validation. This is not a
-controlled cold-cache speed ratio against the earlier build. The first full game copy
-remains a separate cost. The actual final game loaded saved `HebrewVNRevival`, activated
-its font runtime and rendered readable Hebrew cinematic subtitles. The screenshot is
-`windows-windowed-07.png`; requested windowed arguments and actual screenshot dimensions
-are recorded rather than assuming the requested viewport was enforced.
-macOS packaged UI installation and installer restart persistence passed. Its game process
-started, but that new macOS game render was not verified; the OS launch trace reported an
-XProtect internal error. This does not replace the successful installer/core checks.
+The Serbian weight repair was delivered in **1.1.2**, under `dist/1.1.2-final/` on both platforms.
+The earlier `dist/1.1.2/` build is an intermediate packaging checkpoint; use the
+`1.1.2-final` installers, whose Serbian manifest also installs the new font licenses.
+Only the Serbian font helper and its license metadata changed from 1.1.1.
+All translation text, game patches and the other 23 locale manifests are unchanged.
+
+`scripts/repair-serbian-fonts.py` derives both payloads from the frozen 1.1.1
+payloads. It preserves all 33 embedded resources and adds 12 face-specific
+fallback records for missing Cyrillic glyphs. Original glyphs retain priority.
+The runtime selects a fallback by the original face, so Serbian Ђ/Њ/Ј match
+Roboto Black or Open Sans ExtraBold in newspapers and the regular face in dates.
+The game's embedded Roboto Black/Bold/Thin faces and hash-pinned upstream
+Roboto, Open Sans, Lato, Roboto Slab and Marck Script inputs are recorded in
+`localization/fonts/vendor/serbian-roles/provenance.json`, with their licenses.
+Do not replace these role records with one Regular fallback: complete character
+coverage alone previously hid the visibly thinner Serbian letters.
+
+`scripts/visual-qa/prepare-payload-qa.py` reconstructs a disposable QA app from
+the exact release payload and the installed game's verified original backups.
+It verifies all nine game outputs and the original eight language columns before
+the existing seven-screen runner adds its temporary bridge. The owner's game,
+settings and campaign saves are not modified by capture.
+
+Verification and attempt accounting are in
+`localization/checks/serbian-weight-repair-20261024/`. The shared command sender
+now waits up to 30 seconds for the same nonce; the former five-second wait could
+expire during a cold map load even though the state request later returned PASS.
+Timeout still stops the run without resubmitting. Preserve the failed run and
+reconcile its exact response, process and cleanup receipt before any new launch.
+
+The accepted replacement set is
+`localization/screenshots/serbian-weight-repair-20261024-02/`: seven native
+1440×900 frames, all directly reviewed, with actual TMP font-selection traces.
+The local gallery is `localization/screenshots/serbian-weight-reviewed-20261024/index.html`.
+Capture verified owner profiles unchanged, no campaign save writes, exact shutdown,
+temporary hook removal and storefront-library restoration. The nine captured game
+outputs match the final macOS package. Windows ships the identical corrected helper;
+rendered Windows UI was not recaptured. No website upload or deployment was performed.
+Canonical Git integration remains unavailable because this folder has no `.git`.
+
+## Windows and macOS in-place installers — October 24, 2026
+
+Previous delivery: **1.1.1** on both platforms. Choose one language, click **Install language**,
+then **Launch game**. The installer applies only that language directly to the installed
+GOG 1.1.3.0 game and launches that same game. It never creates a second game copy.
+Both packages contain all 24 choices for offline use. Changing the selection alone does
+not start installation. The last successful language and installed-game path are remembered.
+
+- macOS universal app: `dist/1.1.1/macos/This Is the Police Languages.zip` (macOS 14+).
+- Windows x64 app: `dist/1.1.1/windows/This Is the Police Languages.zip` (also Windows 11 ARM via Parallels).
+
+Extract the entire Windows folder and keep `Resources` beside the EXE. Windows requests
+administrator permission to patch games in protected directories such as `Program Files`.
+On macOS choose the installed `This Is the Police.app`; it must be writable by your account.
+No developer tools, model service or downloads are required by players. Packages are not notarized.
+
+Current artifact and direction-regression evidence is recorded in
+`localization/checks/direction-repair-20261024/`. Native macOS captures exercise all eight
+original languages after Hebrew, Arabic and Persian, including a repeated custom/English
+round trip. Windows game Mono processes all 10,297 final occurrences for each affected
+locale. This does not establish rendered Windows UI coverage. The unchanged installer
+transaction mechanism retains its 95 macOS assertions, two native process checks and
+28 native Windows fixture cases in `localization/checks/in-place-installer-20261024/`.
+Both installed GOG games were updated in place with original-backup verification.
+
+### Official-language direction repair (1.1.1)
+
+Leaving Hebrew, Arabic or Persian now restores each TMP object's original direction.
+The former inactive shaping path returned without releasing RTL state, so native
+English labels such as `LANGUAGE` rendered as `EGAUGNAL`. The shared shaper now owns
+and restores only its own changes, both at language change and geometry input.
+Final translations, font atlas resources and all existing game patches are unchanged.
+Only the three affected font helper assemblies changed in each platform payload.
+
+The repair recipe is `scripts/repair-runtime-direction.py`: it extracts and verifies
+all embedded resources from each retained frozen helper, then recompiles the canonical
+font/shaper sources into a new payload. Existing frozen payloads remain intact.
+Regression sources are `scripts/direction-tests/` and
+`scripts/visual-qa/capture-direction-regression.py`; test evidence is under
+`localization/checks/direction-repair-20261024/`. Native visual checks use the game's
+OptionsList callback and a settled visible OtherOptions group. MainMenu.Initialized
+alone precedes completion of the startup coroutine and does not prove screen readiness.
+
+### Backups and recovery
+
+Before the first replacement, the installer copies only the eight overwritten game files
+into `.vnrevival-police/originals/` inside the installed game folder/app bundle, preserving
+their relative paths. `originals.json` records the supported originals and files newly
+introduced by the translation. These backups are verified and never replaced by translated
+files. No full game backup is made. Do not delete this directory while the translation is
+installed: language changes and recovery depend on it.
+
+Only the selected language's nine game outputs, its licenses and installation state are
+installed. Saved games, settings and unrelated mods are not edited. Files that conflict
+with a translation target, changed installed translations, altered backups and unsafe
+links stop installation rather than being overwritten. Close the game before installing
+or switching languages. Language changes build from verified original backups, not from
+already translated resources. Unchanged game files are neither recopied nor inventoried.
+
+Prepared outputs and rollback snapshots are kept temporarily under
+`.vnrevival-police/transaction/`. Each individual replacement is atomic; replacement of
+the whole set is a journalled transaction, not a single filesystem operation. Exceptions
+before commit restore the previous files and selected-language state. After a process
+interruption, the next installation recovers that same transaction before preparing a
+new language. A durable committed transaction keeps its verified new files. Unexpected
+user changes during recovery are preserved and require attention. Recovery is tested for
+process crashes; arbitrary power-loss/filesystem corruption is not claimed.
+
+Older separately localized copies are not deleted or modified. The Windows legacy path
+record may be read only to find the original installed game. Existing desktop/storefront
+shortcuts now open the translated original as well. Earlier releases used a separate
+copy; their superseded local archives and the old macOS game copy were removed after
+release1.1.1. Cleanup evidence is in `localization/checks/post-repair-cleanup-20261024/`.
+Current installers, final translations, source code and frozen rebuild payloads remain.
 
 ### Rebuild and verify
 
@@ -81,12 +188,12 @@ The released icon is preserved in `installer/Assets/`, so packaging does not nee
 installed game or any removed QA game copy. Use fresh output/build paths:
 
 ```sh
-python3 scripts/build-ru-installer.py --version 1.0.1 --build-number 5 \
-  --payload localization/candidates/multilingual-editorial-ready-20261023-01/ModPayload \
+python3 scripts/build-ru-installer.py --version 1.1.1 --build-number 111 \
+  --payload localization/candidates/direction-repair-macos-20261024-01/ModPayload \
   --build .tooling/rebuild/macos \
   --output 'dist/rebuild/macos/This Is the Police Languages.app'
-python3 scripts/build-windows-installer.py --version 1.0.2 \
-  --payload localization/candidates/windows-installer-bindings-20261023-01/ModPayload \
+python3 scripts/build-windows-installer.py --version 1.1.1 \
+  --payload localization/candidates/direction-repair-windows-20261024-01/ModPayload \
   --build .tooling/rebuild/windows \
   --output 'dist/rebuild/windows/This Is the Police Languages'
 ```
@@ -101,7 +208,7 @@ use the already verified released patches.
 Both apps adapt the pinned Stardew base recorded in `installer/base-provenance.json`
 and `installer/Windows/base-provenance.json`. The base checkout is unchanged.
 Frozen current macOS catalog SHA-256:
-`23539e116632c38f72679e118b5c458ad3e4ec6ec74e1f90f35eb02df189fe2a`.
+`3a19d0ea7494a5ba0b1760fa5a7aa8551ec297fb9fe4dabccf204bc4439ab721`.
 The universal compiler, signature and archive checks run in that recipe.
 
 For regenerating Windows game patches, capture exact original inputs with
@@ -135,16 +242,21 @@ macOS component 1075 and Windows component 1072. Appending the macOS reference u
 targets the wrong Windows object. `scripts/test-windows-scene-bindings.py` independently
 restores all five scene patches across all 24 languages and rejects the older bad candidate.
 
-`scripts/test-multilingual-installer.py` exercises selected-language installation with real
-system bspatch and synthetic game files. `installer/Tests/CoreChecks.swift` tests native
-process guards and recovery after real child-process interruption. Its post-publication
-recovery retains the verified published app; it is not rollback across a published app.
-`scripts/test-windows-installer.ps1` exercises the real packaged backend, compressed helper
-readback, changed language bytes, unchanged file identity, no installed language library,
-rollback, and protection of changed or foreign destinations on synthetic files.
-`scripts/test-windows-owned-inventory.ps1` rejects a missing protected-file SHA even when
-the filename list is intact; the former baseline accepts that same damaged receipt,
-and restoring the complete receipt is the positive control.
+`scripts/test-multilingual-installer.py` exercises in-place selected-language installation
+with real system bspatch and synthetic game files. `LanguageChecks.swift` covers original
+backups, repeat installation, switches, exceptions between file publications and recovery
+after real child-process interruptions. `CoreChecks.swift` exercises the native process
+probe with a task-owned executable and a stopped-process positive control.
+`scripts/test-windows-installer.ps1` exercises the native PowerShell backend and patch
+code, compressed helper readback, exact changed-language bytes, immutable backups,
+unchanged save/mod file identity, first-install rollback, interrupted switch recovery,
+committed recovery and protection of changed files or incomplete ownership state.
+The earlier separate-copy inventory test and old receipts remain historical evidence;
+they do not establish the current in-place contract.
+Windows PowerShell 5.1 file replacement must pass `[NullString]::Value` to the
+.NET `File.Replace` backup-path parameter. `$null` binds as an empty path in this
+call and fails before publication; the fresh-install/rollback tests cover the regression.
+
 The native Mono probes test startup locale, enum serialization and complex-script maps;
 they do not prove rendered game layout. All 24 unchanged Windows adapters passed those
 probes; `native-runtime-reuse.json` binds the results to the corrected payload.

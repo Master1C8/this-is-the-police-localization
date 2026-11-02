@@ -1,0 +1,21 @@
+{
+  "game": "this-is-the-police",
+  "version": "1.1.3",
+  "authorizedScope": "Owner requested updating website installers in this game project.",
+  "modelUsage": {
+    "action": "SKIP; exact production match",
+    "records": 46,
+    "totalTokens": 983230724,
+    "scope": "Existing measured game translation and editorial work; artifact repair preserves all authored translations.",
+    "manifest": "../20261024/model-usage.json"
+  },
+  "github": {
+    "accountVerified": "Master1C8",
+    "repositoryIdentityVerified": true,
+    "visibilityPreserved": "PRIVATE",
+    "storedPrivateProjectLink": "Dry-run: No content changes",
+    "canonicalCheckoutGit": "Absent, as previously recorded; no repository or source provenance invented"
+  },
+  "acceptedArtifactEvidence": "../../checks/rtl-layout-repair-20261024/archive-readback.json",
+  "applicationDeploymentAuthorized": false
+}

@@ -19,6 +19,38 @@ localized text and game-thread state; this avoids coordinate-dependent navigatio
 Each run freezes its controller, later-loaded helpers, recipe and runtime mapping.
 The native bridge is compiled into a unique run directory. Never ship QA hooks.
 
+For current release payloads after historical QA app cleanup, use
+`prepare-payload-qa.py --locale sr --payload <macOS-ModPayload> --output
+localization/candidates/<fresh-name>`, then pass that output to
+`capture-locale.py --source-run`. This projects exact patched outputs from the
+verified installed original backups; it does not install into the owner's game.
+The original eight text columns are verified before the shared capture path runs.
+
+The nonce-bound command sender waits up to 30 seconds by default. A cold native
+map load exceeded the former five-second observer while the same state request
+later returned PASS and `stage=map, ready=True`. A pending response still stops
+capture; reconcile its exact nonce and cleanup before a new run. Never resend it
+or send a different diagnostic command while its outcome remains unresolved.
+
+Serbian uses optional face-specific fallback records built by
+`scripts/repair-serbian-fonts.py`. Review Ђ/Њ/Ј in both heavy newspaper headlines
+and regular dates, plus the opening subtitle and serif investigation text.
+Check the actual selected runtime font names as well as glyph coverage. A single
+Noto Sans Regular fallback passed coverage while producing visibly lighter letters.
+
+For RTL layout repairs, add `--rtl-layout-contracts` to `capture-locale.py`.
+After the menu frame, the bridge tests real TMP geometry on three task-owned
+offscreen labels, including repeated geometry, pure-LTR values, centered text
+and restoration through all eight original TextDatabase language callbacks.
+The labels are destroyed and the installed language restored before continuing.
+This verifies native language callbacks, not language-picker UI. Preserve the
+separate property-stub tests and previous-shaper negative control as narrower
+state-machine evidence. Native glyph traces now include alignment and per-line
+extents; inspect the actual PNG as well, particularly the final short RTL line.
+Use the game's legacy alignment enum, never modern TMP bit masks. Do not mirror
+centered text, overwrite a later native layout change or leave RTL alignment on
+an LTR-only name/date after the direction flag has been released.
+
 ## Required scenes
 
 | Order | Native target | Readiness evidence |
@@ -269,3 +301,27 @@ Preserve these regressions when changing the protocol:
 - Retain native movie drawing while freezing its delta-time playhead. Check the
   actual PNG when preview and runtime state disagree; use a controlled synthetic
   black frame to test blank-image rejection, with a real caption as positive control.
+
+## Official-language direction regression
+
+`capture-direction-regression.py` projects a hash-verified payload into a unique APFS
+QA clone and uses the existing nonce-bound game-thread bridge. Never run it while an
+owner game is open. It isolates the native profile, holds only that clone's GOG glue
+libraries, restores them after exact process shutdown, and verifies owner profiles.
+Use a new output path and compile the current bridge with `build-extension-contract-bridge.py`.
+The helper must never enter a player package.
+
+The native `MainMenu.Initialized` flag becomes true before its initialization coroutine
+finishes. A later `ShowInitialGroup` can replace a requested options screen. Require the
+actual `currentGroup`, its `IsVisible` animation parameter and completed animation before
+clicking and capturing. The first direction run was rejected because it captured the
+main menu despite successful settings callbacks. Do not credit those frames as options QA.
+
+For every installed RTL helper, select its ninth language, then all eight original
+languages, then the installed language and English again through `OptionsList`'s native
+callback. Capture the same settled Others-options panel. Require no active native label
+to retain RTL mode, restore original font objects, and inspect every frame for letter
+order. Include native-direction true and unowned-object controls in the isolated code
+tests: restoring the adapter's changes must not erase pre-existing native direction.
+The canonical shaper releases owned direction both on locale change and at the geometry
+boundary, even for a null geometry buffer. Keep packaged resources and logical strings exact.

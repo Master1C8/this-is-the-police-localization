@@ -91,8 +91,9 @@ def main():
         'architectures':architectures,'minimumMacOS':'14.0','sdk':sdk,'commands':commands,
         'appBytes':size,'archiveBytes':archive.stat().st_size,'archiveSha256':sha(archive),
         'codeSignature':'ad-hoc; strict verification passed; not notarized',
-        'runtime':'Installer UI not opened. Core tests and actual installed-copy launch are separate checks.',
-        'originalInstallationModified':False,'ownerSavesModified':False,
+        'runtime':'Installer UI not opened. Core tests and actual installed-game launch are separate checks.',
+        'installationMode':'in-place; only selected language; original overwritten files backed up',
+        'originalInstallationModifiedByBuild':False,'ownerSavesModified':False,
         'pending':['Per-locale editorial/runtime release acceptance is separate from installer verification','Full game playthrough and notarization not performed']}
     (build/'build-receipt.json').write_text(json.dumps(receipt,indent=2)+'\n')
     print(json.dumps({k:receipt[k] for k in ['app','appBytes','archiveBytes','archiveSha256']}))

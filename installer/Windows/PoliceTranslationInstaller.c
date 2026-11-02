@@ -35,6 +35,20 @@ static void setControlFont(HWND control) {
     SendMessageW(control, WM_SETFONT, (WPARAM)uiFont, TRUE);
 }
 
+static BOOL prepareGameLogPath(WCHAR *path, size_t capacity) {
+    if (capacity < MAX_PATH) return FALSE;
+    if (SHGetFolderPathW(NULL, CSIDL_LOCAL_APPDATA | CSIDL_FLAG_CREATE, NULL, SHGFP_TYPE_CURRENT, path) != S_OK) return FALSE;
+    const WCHAR *folder = L"\\VNRevival\\ThisIsThePolice";
+    if (wcslen(path) + wcslen(folder) + wcslen(L"\\game.log") + 1 > capacity) return FALSE;
+    wcscat(path, folder);
+    int result = SHCreateDirectoryExW(NULL, path, NULL);
+    if (result != ERROR_SUCCESS && result != ERROR_ALREADY_EXISTS) return FALSE;
+    DWORD attributes = GetFileAttributesW(path);
+    if (attributes == INVALID_FILE_ATTRIBUTES || !(attributes & FILE_ATTRIBUTE_DIRECTORY)) return FALSE;
+    wcscat(path, L"\\game.log");
+    return TRUE;
+}
+
 static void showInstallingState(void) {
     EnableWindow(languageMenu, FALSE);
     WCHAR message[512];
@@ -281,19 +295,17 @@ static LRESULT CALLBACK windowProcedure(HWND window, UINT message, WPARAM wParam
                         WCHAR gameExecutable[MAX_PATH * 4];
                         swprintf(gameExecutable, _countof(gameExecutable), L"%ls\\Police.exe", installedGamePath);
                         if (GetFileAttributesW(gameExecutable) == INVALID_FILE_ATTRIBUTES) {
-                            showFailureState(L"The localized game was not found. Retry the installation.");
+                            showFailureState(L"The installed game was not found. Retry the installation.");
                         } else {
                             // Unity's default output_log.txt is inside Police_Data.
                             // Keep runtime logs outside the protected game inventory.
                             WCHAR logPath[MAX_PATH * 4], arguments[MAX_PATH * 5];
-                            wcscpy(logPath, installedGamePath);
-                            WCHAR *end = wcsrchr(logPath, L'\\');
-                            if (!end) { showFailureState(L"The game path is unavailable."); return 0; }
-                            *end = L'\0';
-                            wcscat(logPath, L"\\game.log");
+                            if (!prepareGameLogPath(logPath, _countof(logPath))) {
+                                showFailureState(L"The game log folder is unavailable."); return 0;
+                            }
                             swprintf(arguments, _countof(arguments), L"-logFile \"%ls\"", logPath);
                             if ((INT_PTR)ShellExecuteW(window, L"open", gameExecutable, arguments, installedGamePath, SW_SHOWNORMAL) <= 32) {
-                                showFailureState(L"The localized game could not start. Retry the installation.");
+                                showFailureState(L"The installed game could not start. Retry the installation.");
                             } else {
                                 DestroyWindow(window);
                             }

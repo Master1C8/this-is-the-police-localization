@@ -1698,5 +1698,48 @@
     "releasedPayloadsVerified": 2,
     "measuredProjectReductionMiB": 337.21484375,
     "sourcesFinalTranslationsInstallersAndRebuildInputsUnchanged": true
+  },
+  "serbianFontWeightRepair": {
+    "date": "2026-10-24",
+    "scope": "Serbian font-weight repair and local screenshot refresh; no authored text or site changes",
+    "resources": "passed; 12 per-face fallbacks; all 33 original embedded resources exact",
+    "package": "passed; macOS universal and Windows 1.1.2 archives under dist/1.1.2-final",
+    "runtime": "passed native macOS seven-screen protocol; Windows helper byte-exact but rendered Windows UI not rerun",
+    "visual": "passed; all seven final 1440x900 frames directly inspected",
+    "screenshots": "localization/screenshots/serbian-weight-repair-20261024-02/review/evidence.json",
+    "evidence": "localization/checks/serbian-weight-repair-20261024",
+    "ownerProfilesAndSaves": "verified unchanged; task-owned game stopped and hook removed",
+    "canonicalIntegration": "blocked: canonical Desktop folder has no .git repository",
+    "sitePublication": "not requested; no upload or deployment"
+  },
+  "rtlLayoutRepair": {
+    "date": "2026-10-24",
+    "version": "1.1.3",
+    "scope": "Shared Arabic/Persian/Hebrew alignment repair and local screenshot refresh",
+    "resources": "passed; all embedded font/shaping bytes unchanged",
+    "package": "passed; both archives fully read back; matching corrected helpers",
+    "runtime": "passed native macOS: 96 actual geometry/language callbacks checks per RTL locale across all eight original languages; picker UI not exercised",
+    "visual": "passed; all 21 final 1440x900 frames directly inspected",
+    "evidence": "localization/checks/rtl-layout-repair-20261024/result.json",
+    "gallery": "localization/screenshots/rtl-layout-reviewed-20261024/index.html",
+    "windowsRenderedUi": "not-run",
+    "ownerProfilesAndSaves": "unchanged; all QA games stopped, hooks removed, storefront libraries restored",
+    "canonicalIntegration": "blocked: canonical folder has no .git",
+    "sitePublication": "not requested"
+  },
+  "siteScreenshotsRefresh": {
+    "date": "2026-10-24",
+    "status": "published-and-verified",
+    "game": "this-is-the-police",
+    "locales": [
+      "sr",
+      "ar",
+      "fa",
+      "he"
+    ],
+    "replaced": 28,
+    "verification": "0 additions, 0 replacements, 28 skips; all four public pages HTTP 200 and contain seven new source hashes each",
+    "receipt": "localization/screenshots/site-refresh-20261024-01/publication-receipt.json",
+    "installerArchives": "unchanged by this screenshot-only operation"
   }
 }

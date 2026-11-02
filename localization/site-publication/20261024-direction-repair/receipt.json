@@ -1,0 +1,62 @@
+{
+  "status": "published-and-public-downloads-verified",
+  "game": "this-is-the-police",
+  "version": "1.1.1",
+  "releases": [
+    {
+      "game": "this-is-the-police",
+      "platform": "windows",
+      "version": "1.1.1",
+      "fileId": "61",
+      "filename": "this-is-the-police-windows-cdc1cc61d60d.zip",
+      "sizeBytes": 75986821,
+      "fileUpdatedAt": "2026-10-24T01:44:29.116Z",
+      "sha256": "cdc1cc61d60d32d8e2ff6244fc65fe08c6d62dc4aab6212af51e84e97b8535c5",
+      "sourceCommit": null
+    },
+    {
+      "game": "this-is-the-police",
+      "platform": "macos",
+      "version": "1.1.1",
+      "fileId": "62",
+      "filename": "this-is-the-police-macos-bd41c89ca28a.zip",
+      "sizeBytes": 69124614,
+      "fileUpdatedAt": "2026-10-24T01:45:31.068Z",
+      "sha256": "bd41c89ca28a31e20a723b475b6565f18f1c3a24e4a41f59ea84a20be2edd75e",
+      "sourceCommit": null
+    }
+  ],
+  "downloads": [
+    {
+      "filename": "/Users/antonkrutov/Desktop/This is police/dist/1.1.1/public-download-check/windows.zip",
+      "sizeBytes": 75986821,
+      "sha256": "cdc1cc61d60d32d8e2ff6244fc65fe08c6d62dc4aab6212af51e84e97b8535c5",
+      "url": "https://vnrevival.fun/api/mod-files/file/this-is-the-police-windows-cdc1cc61d60d.zip"
+    },
+    {
+      "filename": "/Users/antonkrutov/Desktop/This is police/dist/1.1.1/public-download-check/macos.zip",
+      "sizeBytes": 69124614,
+      "sha256": "bd41c89ca28a31e20a723b475b6565f18f1c3a24e4a41f59ea84a20be2edd75e",
+      "url": "https://vnrevival.fun/api/mod-files/file/this-is-the-police-macos-bd41c89ca28a.zip"
+    }
+  ],
+  "registryCommit": "af0a58e1fad467e910bf78332756d8f792381cdf",
+  "registryPushed": true,
+  "publicPagesChecked": 31,
+  "failedPages": 0,
+  "archiveSyncReadback": "Both platforms SKIP; exact match",
+  "modelUsage": "Existing 46 confirmed translation/editorial records reused unchanged; no new translation work.",
+  "sourceCommit": null,
+  "originalGamesUpdated": true,
+  "technicalEvidence": "localization/checks/direction-repair-20261024/result.json",
+  "siteContentAudit": {
+    "verifiedDownloads": true,
+    "preExistingGaps": [
+      "No reviewed installation guide profile for either platform",
+      "No confirmed Telegram publication",
+      "No confirmed Discord publication"
+    ]
+  },
+  "applicationDeployment": false,
+  "disposableCopiesRemoved": true
+}

@@ -84,11 +84,10 @@ final class AppState: ObservableObject {
         phase = .installing
         do {
             message = copy.installingTranslationMessage
-            let destination = core.destination
             installedApp = try await withCheckedThrowingContinuation { continuation in
                 DispatchQueue.global(qos: .userInitiated).async {
                     do {
-                        let app = try InstallerCore(destination: destination).install(source: installation, payload: resources.payload, package: package, library: catalog)
+                        let app = try InstallerCore().install(source: installation, payload: resources.payload, package: package, library: catalog)
                         continuation.resume(returning: app)
                     } catch { continuation.resume(throwing: error) }
                 }
@@ -138,7 +137,7 @@ final class AppState: ObservableObject {
     private func openInstalledGame() {
         guard let installation = installedApp else { return }
         let running = NSWorkspace.shared.runningApplications.filter { $0.bundleIdentifier == "unity.Weappy.This Is The Police" }
-        guard running.isEmpty else { return fail("Close the running game before launching the localized copy.") }
+        guard running.isEmpty else { return fail("Close the running game before launching it again.") }
         let configuration = NSWorkspace.OpenConfiguration()
         configuration.createsNewApplicationInstance = true
         message = copy.launchingMessage
@@ -146,7 +145,7 @@ final class AppState: ObservableObject {
             Task { @MainActor in
                 if let error { return self?.fail(error.localizedDescription) ?? () }
                 guard app?.bundleURL?.standardizedFileURL == installation.standardizedFileURL else {
-                    return self?.fail("The localized copy could not be launched.") ?? ()
+                    return self?.fail("The installed game could not be launched.") ?? ()
                 }
                 DispatchQueue.main.asyncAfter(deadline: .now() + 1) { NSApplication.shared.terminate(nil) }
             }
@@ -183,7 +182,7 @@ private extension InstallerCopy {
         installedMessage: "Selected language installed",
         launchingMessage: "Launching This Is the Police…",
         steamFailedMessage: "Steam could not be opened. Launch This Is the Police from your Steam library.",
-        installationErrorMessage: "Installation did not finish. The original game has been preserved.",
+        installationErrorMessage: "Installation did not finish. Backups are preserved; retry to recover.",
         downloadingSMAPI: "Downloading SMAPI {version}…",
         downloadingContentPatcher: "Downloading Content Patcher {version}…",
         launchButton: "Launch game",

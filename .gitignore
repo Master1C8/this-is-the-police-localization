@@ -28,3 +28,10 @@ tasks/
 
 # Historical build archives; final delivery archives are explicitly tracked.
 dist/*
+
+# Output storage audit, 2026-11-03: originals are retained in draft Releases.
+/localization/screenshots/**/*.png
+/localization/screenshots/**/*.jpg
+/localization/screenshots/**/*.jpeg
+/localization/screenshots/**/*.webp
+/.recovery/

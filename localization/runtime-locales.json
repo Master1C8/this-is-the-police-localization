@@ -122,11 +122,12 @@
       "preserveBuiltInRussian": true,
       "preserveAllOriginalSlots": true,
       "candidatePath": "localization/multilingual/finalization/locales/ar/cycle-03/candidate.final.jsonl",
-      "qaSourceRun": "localization/candidates/locale-qa-ar-20261023-01",
+      "qaSourceRun": "localization/candidates/rtl-layout-ar-payload-qa-20261024-01",
       "qaOnly": true,
-      "fontCoverage": "unverified",
+      "fontCoverage": "passed-seven-screen-rtl-layout",
       "editorial": "reviewed",
-      "runtimePreparation": "static-readback-passed-runtime-pending"
+      "runtimePreparation": "verified-release-payload-seven-screens-and-native-rtl-layout-contracts",
+      "screenshots": "localization/screenshots/rtl-layout-ar-20261024-01/review/evidence.json"
     },
     "es-419": {
       "runtimeLocale": "SpanishLatinVNRevival",
@@ -234,11 +235,12 @@
       "preserveBuiltInRussian": true,
       "preserveAllOriginalSlots": true,
       "qaOnly": true,
-      "runtimePreparation": "static-readback-passed-runtime-pending",
+      "runtimePreparation": "verified-release-payload-seven-screens-and-native-rtl-layout-contracts",
       "candidatePath": "localization/multilingual/finalization/locales/fa/cycle-02/candidate.final.jsonl",
-      "qaSourceRun": "localization/candidates/locale-qa-fa-20261023-01",
-      "fontCoverage": "unverified",
-      "editorial": "reviewed"
+      "qaSourceRun": "localization/candidates/rtl-layout-fa-payload-qa-20261024-01",
+      "fontCoverage": "passed-seven-screen-rtl-layout",
+      "editorial": "reviewed",
+      "screenshots": "localization/screenshots/rtl-layout-fa-20261024-01/review/evidence.json"
     },
     "hi": {
       "runtimeLocale": "HindiVNRevival",
@@ -306,13 +308,14 @@
       "preserveBuiltInRussian": true,
       "preserveAllOriginalSlots": true,
       "qaOnly": true,
-      "runtimePreparation": "static-readback-passed-runtime-pending",
+      "runtimePreparation": "verified-release-payload-projection-seven-native-screens",
       "cultureDataLocale": "sr-Cyrl-RS",
       "cultureCompatibility": "Legacy Mono lacks all sr cultures. Native hr-HR N2/negative-N0/P1 output matches modern sr-Cyrl-RS; standard Serbian date data is injected only into custom locale.",
       "candidatePath": "localization/multilingual/finalization/locales/sr/cycle-03/candidate.final.jsonl",
-      "qaSourceRun": "localization/candidates/locale-qa-sr-20261023-01",
-      "fontCoverage": "unverified",
-      "editorial": "reviewed"
+      "qaSourceRun": "localization/candidates/serbian-weight-payload-qa-20261024-01",
+      "fontCoverage": "passed-native-seven-screen-weight-review",
+      "editorial": "reviewed",
+      "screenshots": "localization/screenshots/serbian-weight-repair-20261024-02/review/evidence.json"
     },
     "sw": {
       "runtimeLocale": "SwahiliVNRevival",
@@ -336,11 +339,12 @@
       "preserveBuiltInRussian": true,
       "preserveAllOriginalSlots": true,
       "qaOnly": true,
-      "runtimePreparation": "static-readback-passed-runtime-pending",
+      "runtimePreparation": "verified-release-payload-seven-screens-and-native-rtl-layout-contracts",
       "candidatePath": "localization/multilingual/finalization/locales/he/cycle-02/candidate.final.jsonl",
-      "qaSourceRun": "localization/candidates/locale-qa-he-20261023-02",
-      "fontCoverage": "unverified",
-      "editorial": "reviewed"
+      "qaSourceRun": "localization/candidates/rtl-layout-he-payload-qa-20261024-01",
+      "fontCoverage": "passed-seven-screen-rtl-layout",
+      "editorial": "reviewed",
+      "screenshots": "localization/screenshots/rtl-layout-he-20261024-01/review/evidence.json"
     }
   }
 }

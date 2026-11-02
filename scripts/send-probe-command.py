@@ -29,7 +29,8 @@ def publish_command(run,payload):
         if temporary.exists():temporary.unlink()
 
 def main():
-    ap=argparse.ArgumentParser();ap.add_argument('--run',type=Path,required=True);ap.add_argument('--command',required=True);a=ap.parse_args()
+    ap=argparse.ArgumentParser();ap.add_argument('--run',type=Path,required=True);ap.add_argument('--command',required=True);ap.add_argument('--timeout',type=float,default=30);a=ap.parse_args()
+    if not 1<=a.timeout<=120:ap.error('--timeout must be between 1 and 120 seconds')
     run=a.run.resolve()
     try:run.relative_to(ROOT/'localization/probes')
     except ValueError:run.relative_to(ROOT/'localization/candidates')
@@ -48,13 +49,16 @@ def main():
     payload=uuid.uuid4().hex+'|'+a.command
     publish_command(run,payload)
     result=None
-    for _ in range(50):
+    # Cold scene/atlas loads can block Unity's game thread longer than five
+    # seconds. Observe this same nonce; never resend a timed-out request.
+    deadline=time.monotonic()+a.timeout
+    while time.monotonic()<deadline:
         if response.exists():
             candidate=response.read_text()
             if candidate.startswith(('PASS '+payload,'FAIL '+payload)):result=candidate;break
         time.sleep(.1)
     record={'payload':payload,'pid':pid,'result':result,'status':'pending' if result is None else 'pass' if result.startswith('PASS ') else 'fail'}
-    if record['status']=='pass' and a.command.startswith(('capture:native:', 'protocol:capture:')):
+    if record['status']=='pass' and a.command.startswith(('capture:native:', 'protocol:capture:', 'direction:capture:')):
         # Unity acknowledges the request before the asynchronous PNG is written.
         # Do not let a following close/choice race the captured frame.
         capture=run/'raw'/a.command.split(':',2)[2]

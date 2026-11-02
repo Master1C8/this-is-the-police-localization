@@ -35,6 +35,7 @@ def main():
     parser.add_argument('--locale',default='ru')
     parser.add_argument('--run',type=Path)
     parser.add_argument('--output',type=Path)
+    parser.add_argument('--rtl-layout-contracts',action='store_true')
     args=parser.parse_args()
     recipe=read(Path(__file__).with_name('seven-screens.json'))
     if args.list:
@@ -150,6 +151,12 @@ def main():
             write(review/'evidence.json',report)
             completed=len(report['screens']);total=len(recipe['screens'])
             print(f'[{completed}/{total} | {completed/total:.0%}] Captured '+filename,flush=True)
+            if args.rtl_layout_contracts and screen['stage']=='menu':
+                command('direction:layout-contracts')
+                check=read(run/'qa-layout-contracts.json')
+                if check['status']!='pass' or check['nativeLanguages']!=8:raise RuntimeError('Native layout contracts failed')
+                for name in ['qa-layout-contracts.json','qa-layout-contracts.tsv']:shutil.copyfile(run/name,review/name)
+                report['nativeLayoutContracts']=check
         report['automatedResult']='pass';report['result']='capture-pass-review-pending'
     except BaseException as error:
         report.update(automatedResult='fail',result='automated-fail',failure=type(error).__name__+': '+str(error))

@@ -72,46 +72,51 @@ enum InstallError: LocalizedError {
         case .unsupportedGame: "Choose the original GOG macOS version 1.1.3.0 of This Is the Police."
         case .unsafePath: "The selected folder contains an unsafe link."
         case .foreignDestination: "The destination belongs to another application and will be preserved."
-        case .changedOwnedCopy: "The existing localized copy has changed and will be preserved."
+        case .changedOwnedCopy: "An installed translation or backup has changed and will be preserved."
         case .busy: "Another installation is already running."
         case .interrupted: "An interrupted installation needs recovery before continuing."
-        case .gameRunning: "Close the localized game before updating it."
+        case .gameRunning: "Close This Is the Police before installing or changing language."
         }
     }
 }
 
 struct InstallerCore {
-    static let uniqueID = "VNRevival.ThisIsThePolice"
-    let destination: URL
+    static let uniqueID = "VNRevival.ThisIsThePolice.InPlace.v1"
+    static let metadata = ".vnrevival-police"
     var fault: ((String) throws -> Void)? = nil
     var runningProbe: (() throws -> Bool)? = nil
     private let fm = FileManager.default
-    init(destination: URL = FileManager.default.homeDirectoryForCurrentUser
-        .appendingPathComponent("Applications/This Is the Police VN Revival.app"),
-         fault: ((String) throws -> Void)? = nil, runningProbe: (() throws -> Bool)? = nil) {
-        self.destination = destination
-        self.fault = fault
-        self.runningProbe = runningProbe
+
+    private struct Marker: Codable { let uniqueID: String; let gamePath: String }
+    private struct Originals: Codable { let files: [String: String]; let added: [String] }
+    private struct Ownership: Codable {
+        let uniqueID: String
+        let siteLocale: String
+        let runtimeLocale: String
+        let packageSha256: String
+        let files: [String: String]
+    }
+    private struct Journal: Codable {
+        let token: String
+        let gamePath: String
+        let before: [String: String]
+        let after: [String: String]
+        var committed: Bool
     }
 
-    private func assertNotRunning() throws {
-        if let runningProbe {
-            if try runningProbe() { throw InstallError.gameRunning }
-            return
-        }
+    private func assertNotRunning(_ game: URL) throws {
+        if let runningProbe { if try runningProbe() { throw InstallError.gameRunning }; return }
         let process = Process(), pipe = Pipe()
-        process.executableURL = URL(fileURLWithPath:"/bin/ps")
-        process.arguments = ["-axo","command="]
-        process.standardOutput = pipe
+        process.executableURL = URL(fileURLWithPath: "/bin/ps")
+        process.arguments = ["-axo", "command="]; process.standardOutput = pipe
         try process.run()
-        let data = pipe.fileHandleForReading.readDataToEndOfFile()
-        process.waitUntilExit()
+        let data = pipe.fileHandleForReading.readDataToEndOfFile(); process.waitUntilExit()
         guard process.terminationStatus == 0 else { throw InstallError.busy }
-        let expected = destination.appendingPathComponent("Contents/MacOS/Police").path
-        let commands = String(decoding:data,as:UTF8.self).split(separator:"\n")
-        if commands.contains(where: { $0 == expected || $0.hasPrefix(expected+" ") }) { throw InstallError.gameRunning }
+        let expected = game.appendingPathComponent("Contents/MacOS/Police").path
+        if String(decoding: data, as: UTF8.self).split(separator: "\n").contains(where: { $0 == expected || $0.hasPrefix(expected + " ") }) {
+            throw InstallError.gameRunning
+        }
     }
-
     static func hash(_ file: URL) throws -> String {
         // Foundation FileHandle reads accumulate autoreleased NSData on a long
         // background installation. Multi-GB game inventories must stay bounded.
@@ -134,7 +139,7 @@ struct InstallerCore {
     }
 
     static func safeFile(_ root: URL, _ relative: String) throws -> URL {
-        guard !relative.hasPrefix("/"), !relative.split(separator: "/").contains("..") else { throw InstallError.unsafePath }
+        guard !relative.isEmpty, !relative.hasPrefix("/"), relative.split(separator: "/", omittingEmptySubsequences: false).allSatisfy({ !$0.isEmpty && $0 != "." && $0 != ".." }) else { throw InstallError.unsafePath }
         let result = root.appendingPathComponent(relative)
         var cursor = root.standardizedFileURL
         guard cursor.resolvingSymlinksInPath() == cursor else { throw InstallError.unsafePath }
@@ -146,194 +151,242 @@ struct InstallerCore {
         return result
     }
 
-    func resolveInstallation(_ selected: URL, package: PayloadManifest) -> URL? {
-        let candidates = [selected, selected.appendingPathComponent("This Is the Police.app")]
-        return candidates.first { (try? validateSource($0, package: package)) != nil }
-    }
 
+    private func read<T: Decodable>(_ type: T.Type, _ file: URL) throws -> T {
+        _ = try Self.safeFile(file.deletingLastPathComponent(), file.lastPathComponent)
+        return try JSONDecoder().decode(type, from: Data(contentsOf: file))
+    }
+    private func write<T: Encodable>(_ value: T, _ file: URL) throws {
+        let encoder = JSONEncoder(); encoder.outputFormatting = [.sortedKeys]
+        try encoder.encode(value).write(to: file, options: .atomic)
+    }
+    private func exists(_ file: URL) -> Bool { fm.fileExists(atPath: file.path) }
+    private func identity(_ game: URL, _ package: PayloadManifest) throws {
+        guard try Self.hash(Self.safeFile(game, "Contents/MacOS/Police")) == package.sourceAppIdentity.executableSha256,
+              try Self.hash(Self.safeFile(game, "Contents/Resources/Data/globalgamemanagers")) == package.sourceAppIdentity.globalGameManagersSha256,
+              !exists(game.appendingPathComponent("manifest.json")) else { throw InstallError.unsupportedGame }
+    }
+    private func marker(_ game: URL) throws {
+        let value = try read(Marker.self, Self.safeFile(game, Self.metadata + "/owner.json"))
+        guard value.uniqueID == Self.uniqueID, value.gamePath == game.path else { throw InstallError.foreignDestination }
+    }
+    func resolveInstallation(_ selected: URL, package: PayloadManifest) -> URL? {
+        [selected.standardizedFileURL, selected.appendingPathComponent("This Is the Police.app").standardizedFileURL].first { game in
+            do {
+                try identity(game, package)
+                if exists(game.appendingPathComponent(Self.metadata)) { try marker(game) }
+                return true
+            } catch { return false }
+        }
+    }
     func detectInstallation(package: PayloadManifest) -> URL? {
-        [URL(fileURLWithPath: "/Applications/This Is the Police.app"),
-         fm.homeDirectoryForCurrentUser.appendingPathComponent("Applications/This Is the Police.app")]
+        [URL(fileURLWithPath: "/Applications/This Is the Police.app"), fm.homeDirectoryForCurrentUser.appendingPathComponent("Applications/This Is the Police.app")]
             .compactMap { resolveInstallation($0, package: package) }.first
     }
-
-    private func validateSource(_ app: URL, package: PayloadManifest) throws {
-        guard app.standardizedFileURL != destination.standardizedFileURL,
-              !fm.fileExists(atPath:app.appendingPathComponent("manifest.json").path),
-              !fm.fileExists(atPath:app.appendingPathComponent("Contents/Resources/VNRevivalLicenses").path),
-              try Self.hash(Self.safeFile(app, "Contents/MacOS/Police")) == package.sourceAppIdentity.executableSha256,
-              try Self.hash(Self.safeFile(app, "Contents/Resources/Data/globalgamemanagers")) == package.sourceAppIdentity.globalGameManagersSha256 else {
-            throw InstallError.unsupportedGame
-        }
-        for entry in package.entries {
-            let path = try Self.safeFile(app, entry.path)
-            if let expected = entry.sourceSha256 {
-                guard try Self.hash(path) == expected else { throw InstallError.unsupportedGame }
-            } else if fm.fileExists(atPath: path.path) { throw InstallError.unsupportedGame }
+    private func matches(_ game: URL, _ files: [String: String]) throws {
+        for (name, digest) in files {
+            guard try Self.hash(Self.safeFile(game, name)) == digest else { throw InstallError.changedOwnedCopy }
         }
     }
-
-    private struct Ownership: Codable {
-        let uniqueID: String
-        let candidateSha256: String
-        let files: [String: String]
-        var librarySha256: String? = nil
-        var siteLocale: String? = nil
-        var runtimeLocale: String? = nil
-        var packageSha256: String? = nil
+    private func allowed(_ name: String, _ package: PayloadManifest) -> Bool {
+        package.entries.contains { $0.path == name } || name == Self.metadata + "/state.json" || name.hasPrefix(Self.metadata + "/licenses/")
     }
-    private struct Journal: Codable {
-        let token: String
-        let destination: String
-        let staging: String
-        let backup: String
-        var ready: Bool
+    private func replace(_ source: URL, _ target: URL) throws {
+        try fm.createDirectory(at: target.deletingLastPathComponent(), withIntermediateDirectories: true)
+        guard Darwin.rename(source.path, target.path) == 0 else { throw POSIXError(POSIXErrorCode(rawValue: errno) ?? .EIO) }
     }
-
-    private func tree(_ root: URL) throws -> [String: String] {
-        guard let enumerator = fm.enumerator(at: root, includingPropertiesForKeys: [.isRegularFileKey, .isSymbolicLinkKey]) else {
-            throw InstallError.unsafePath
+    private func recover(_ game: URL, _ package: PayloadManifest) throws {
+        let transaction = try Self.safeFile(game, Self.metadata + "/transaction")
+        guard exists(transaction) else { return }
+        let journalFile = try Self.safeFile(transaction, "journal.json")
+        // A transaction without a durable journal has not published any game file.
+        if !exists(journalFile) {
+            let token = try String(contentsOf: Self.safeFile(transaction, "owner-token"), encoding: .utf8)
+            guard UUID(uuidString: token) != nil else { throw InstallError.interrupted }
+            try fm.removeItem(at: transaction); return
         }
-        var values: [String: String] = [:]
-        for case let file as URL in enumerator {
-            let relative = String(file.path.dropFirst(root.path.count+1))
-            if relative == "manifest.json" { continue }
-            let attrs = try file.resourceValues(forKeys: [.isRegularFileKey, .isSymbolicLinkKey])
-            if attrs.isSymbolicLink == true {
-                values[relative] = "symlink:" + (try fm.destinationOfSymbolicLink(atPath: file.path))
-            } else if attrs.isRegularFile == true { values[relative] = try Self.hash(file) }
+        let j = try read(Journal.self, journalFile)
+        guard j.gamePath == game.path, UUID(uuidString: j.token) != nil,
+              try String(contentsOf: Self.safeFile(transaction, "owner-token"), encoding: .utf8) == j.token,
+              Set(j.before.keys).union(j.after.keys).allSatisfy({ allowed($0, package) }) else { throw InstallError.interrupted }
+        let paths = Set(j.before.keys).union(j.after.keys).sorted()
+        // Check all paths before recovery writes; preserve unexpected user changes.
+        for name in paths {
+            let file = try Self.safeFile(game, name)
+            if exists(file) {
+                let digest = try Self.hash(file)
+                if j.committed {
+                    guard digest == j.after[name] else { throw InstallError.changedOwnedCopy }
+                } else {
+                    guard digest == j.before[name] || digest == j.after[name] else { throw InstallError.changedOwnedCopy }
+                }
+            } else if j.committed && j.after[name] != nil { throw InstallError.changedOwnedCopy }
         }
-        return values
-    }
-
-    private func ownership(_ root: URL) throws -> Ownership {
-        _ = try Self.safeFile(root, "manifest.json")
-        let value = try JSONDecoder().decode(Ownership.self, from: Data(contentsOf: root.appendingPathComponent("manifest.json")))
-        guard value.uniqueID == Self.uniqueID, try tree(root) == value.files else { throw InstallError.changedOwnedCopy }
-        return value
-    }
-
-    private func write<T: Encodable>(_ value: T, _ path: URL) throws {
-        let encoder = JSONEncoder()
-        encoder.outputFormatting = [.sortedKeys]
-        try encoder.encode(value).write(to: path, options: .atomic)
-    }
-
-    private func recover(_ journalURL: URL) throws {
-        guard fm.fileExists(atPath: journalURL.path) else { return }
-        let j = try JSONDecoder().decode(Journal.self, from: Data(contentsOf: journalURL))
-        let parent = destination.deletingLastPathComponent()
-        let stage = URL(fileURLWithPath: j.staging), backup = URL(fileURLWithPath: j.backup)
-        guard j.destination == destination.path,
-              stage == parent.appendingPathComponent(".vn-revival-staging-"+j.token),
-              backup == parent.appendingPathComponent(".vn-revival-backup-"+j.token),
-              UUID(uuidString: j.token) != nil else { throw InstallError.interrupted }
-        if fm.fileExists(atPath: stage.path) {
-            let marker = stage.appendingPathComponent("owner-token")
-            guard (try? String(contentsOf: marker, encoding: .utf8)) == j.token,
-                  stage.resolvingSymlinksInPath() == stage else { throw InstallError.interrupted }
+        if j.committed { try matches(game, j.after) }
+        else {
+            for name in j.before.keys {
+                guard try Self.hash(Self.safeFile(transaction, "previous/" + name)) == j.before[name] else { throw InstallError.interrupted }
+            }
+            for (index, name) in paths.enumerated() {
+                let target = try Self.safeFile(game, name)
+                if let old = j.before[name] {
+                    if exists(target), try Self.hash(target) == old { continue }
+                    let temp = transaction.appendingPathComponent("restore-" + String(index))
+                    if exists(temp) { try fm.removeItem(at: temp) }
+                    try fm.copyItem(at: Self.safeFile(transaction, "previous/" + name), to: temp)
+                    try replace(temp, target)
+                } else if exists(target) { try fm.removeItem(at: target) }
+            }
         }
-        if fm.fileExists(atPath: backup.path) {
-            _ = try ownership(backup)
-            if !fm.fileExists(atPath: destination.path) { try fm.moveItem(at: backup, to: destination) }
-            else { _ = try ownership(destination); try fm.removeItem(at: backup) }
-        }
-        if fm.fileExists(atPath: stage.path) { try fm.removeItem(at: stage) }
-        try fm.removeItem(at: journalURL)
+        try fm.removeItem(at: transaction)
     }
-
+    private func originals(_ game: URL, _ package: PayloadManifest) throws -> Originals {
+        let root = try Self.safeFile(game, Self.metadata)
+        let index = try Self.safeFile(root, "originals.json")
+        let required = Dictionary(uniqueKeysWithValues: package.entries.compactMap { e in e.sourceSha256.map { (e.path, $0) } })
+        let added = package.entries.filter { $0.sourceSha256 == nil }.map(\.path).sorted()
+        if exists(index) {
+            let value = try read(Originals.self, index)
+            guard value.files == required, value.added == added else { throw InstallError.unsupportedGame }
+            try matches(root, Dictionary(uniqueKeysWithValues: value.files.map { ("originals/" + $0.key, $0.value) }))
+            return value
+        }
+        // Backups are immutable; an interrupted backup copy can be completed only
+        // when every already-written file has the exact supported original bytes.
+        for (name, digest) in required {
+            let source = try Self.safeFile(game, name), target = try Self.safeFile(root, "originals/" + name)
+            guard try Self.hash(source) == digest else { throw InstallError.unsupportedGame }
+            if exists(target) {
+                guard try Self.hash(target) == digest else { throw InstallError.changedOwnedCopy }
+            } else {
+                try fm.createDirectory(at: target.deletingLastPathComponent(), withIntermediateDirectories: true)
+                try fm.copyItem(at: source, to: target)
+                guard try Self.hash(target) == digest else { throw InstallError.changedOwnedCopy }
+            }
+        }
+        for name in added { guard !exists(try Self.safeFile(game, name)) else { throw InstallError.changedOwnedCopy } }
+        let value = Originals(files: required, added: added); try write(value, index); return value
+    }
     func install(source: URL, payload: URL, package: PayloadManifest, library: LanguageCatalog? = nil) throws -> URL {
+        let game = source.standardizedFileURL
         if let library { try library.validate(at: payload) }
-        try assertNotRunning()
-        let parent = destination.deletingLastPathComponent()
-        guard parent.resolvingSymlinksInPath() == parent else { throw InstallError.unsafePath }
-        try fm.createDirectory(at: parent, withIntermediateDirectories: true)
-        let lockURL = parent.appendingPathComponent(".vnrevival-police.lock")
-        _ = try Self.safeFile(parent, lockURL.lastPathComponent)
-        let descriptor = open(lockURL.path, O_CREAT | O_RDWR | O_NOFOLLOW, S_IRUSR | S_IWUSR)
-        guard descriptor >= 0 else { throw InstallError.busy }
-        defer { close(descriptor) }
-        guard flock(descriptor, LOCK_EX | LOCK_NB) == 0 else { throw InstallError.busy }
-        defer { flock(descriptor, LOCK_UN) }
-        let journalURL = parent.appendingPathComponent(".vnrevival-police-transaction.json")
-        _ = try Self.safeFile(parent, journalURL.lastPathComponent)
-        try recover(journalURL)
-        try validateSource(source, package: package)
-        let packageFingerprint = try package.fingerprint()
-        if fm.fileExists(atPath: destination.path) {
-            guard let owned = try? ownership(destination) else { throw InstallError.foreignDestination }
-            if owned.packageSha256 == packageFingerprint && owned.candidateSha256 == package.candidateSha256 && owned.librarySha256 == nil
-                && owned.siteLocale == package.siteLocale { return destination }
+        try assertNotRunning(game); try identity(game, package)
+        let root = try Self.safeFile(game, Self.metadata)
+        if exists(root) { try marker(game) }
+        else {
+            // Validate every original and new-file collision before creating metadata.
+            for e in package.entries {
+                let file = try Self.safeFile(game, e.path)
+                if let digest = e.sourceSha256 { guard try Self.hash(file) == digest else { throw InstallError.unsupportedGame } }
+                else if exists(file) { throw InstallError.changedOwnedCopy }
+            }
+            try fm.createDirectory(at: root, withIntermediateDirectories: false)
+            try write(Marker(uniqueID: Self.uniqueID, gamePath: game.path), root.appendingPathComponent("owner.json"))
         }
+        let lock = try Self.safeFile(root, "lock")
+        let fd = open(lock.path, O_CREAT | O_RDWR | O_NOFOLLOW, S_IRUSR | S_IWUSR)
+        guard fd >= 0 else { throw InstallError.busy }; defer { close(fd) }
+        guard flock(fd, LOCK_EX | LOCK_NB) == 0 else { throw InstallError.busy }; defer { flock(fd, LOCK_UN) }
+        try recover(game, package)
+        let originals = try originals(game, package)
+        let fingerprint = try package.fingerprint()
+        let stateFile = try Self.safeFile(root, "state.json")
+        var oldFiles = [String: String]()
+        if exists(stateFile) {
+            let old = try read(Ownership.self, stateFile)
+            guard old.uniqueID == Self.uniqueID,
+                  Set(old.files.keys).isSuperset(of: Set(package.entries.map(\.path))),
+                  old.files.keys.allSatisfy({ allowed($0, package) && $0 != Self.metadata + "/state.json" }) else { throw InstallError.changedOwnedCopy }
+            try matches(game, old.files); oldFiles = old.files
+            if old.siteLocale == package.siteLocale && old.packageSha256 == fingerprint { return game }
+        } else {
+            try matches(game, originals.files)
+            for name in originals.added { guard !exists(try Self.safeFile(game, name)) else { throw InstallError.changedOwnedCopy } }
+        }
+        let transaction = try Self.safeFile(root, "transaction")
+        try fm.createDirectory(at: transaction, withIntermediateDirectories: false)
         let token = UUID().uuidString
-        let stage = parent.appendingPathComponent(".vn-revival-staging-"+token)
-        let backup = parent.appendingPathComponent(".vn-revival-backup-"+token)
-        var journal = Journal(token:token, destination:destination.path, staging:stage.path, backup:backup.path, ready:false)
-        try write(journal, journalURL)
-        try fm.createDirectory(at: stage, withIntermediateDirectories: false)
-        try token.write(to:stage.appendingPathComponent("owner-token"), atomically:true, encoding:.utf8)
-        let stagedApp = stage.appendingPathComponent("Game.app")
+        try token.write(to: transaction.appendingPathComponent("owner-token"), atomically: true, encoding: .utf8)
         do {
-            try fm.copyItem(at: source, to: stagedApp)
-            try validateSource(stagedApp, package:package)
+            var next = [String: String]()
             for (index, entry) in package.entries.enumerated() {
-                let target = try Self.safeFile(stagedApp, entry.path)
+                let output = try Self.safeFile(transaction, "staged/" + entry.path)
+                try fm.createDirectory(at: output.deletingLastPathComponent(), withIntermediateDirectories: true)
                 let input = try Self.safeFile(payload, entry.payload)
                 guard try Self.hash(input) == (entry.patchSha256 ?? entry.outputSha256) else { throw InstallError.invalidPayload }
-                let generated = stage.appendingPathComponent("patched-"+String(index))
                 if entry.operation == "bspatch" {
-                    var patchSource = target
+                    var src = try Self.safeFile(root, "originals/" + entry.path)
                     if let base = entry.basePatch {
+                        let intermediate = transaction.appendingPathComponent("base-" + String(index))
                         let baseFile = try Self.safeFile(payload, base)
                         guard try Self.hash(baseFile) == entry.basePatchSha256 else { throw InstallError.invalidPayload }
-                        let intermediate = stage.appendingPathComponent("base-"+String(index))
-                        let prepare = Process()
-                        prepare.executableURL = URL(fileURLWithPath:"/usr/bin/bspatch")
-                        prepare.arguments = [target.path, intermediate.path, baseFile.path]
-                        try prepare.run(); prepare.waitUntilExit()
-                        guard prepare.terminationStatus == 0, try Self.hash(intermediate) == entry.baseOutputSha256 else { throw InstallError.invalidPayload }
-                        patchSource = intermediate
+                        try patch(src, baseFile, intermediate)
+                        guard try Self.hash(intermediate) == entry.baseOutputSha256 else { throw InstallError.invalidPayload }
+                        src = intermediate
                     }
-                    let process = Process()
-                    process.executableURL = URL(fileURLWithPath:"/usr/bin/bspatch")
-                    process.arguments = [patchSource.path, generated.path, input.path]
-                    try process.run(); process.waitUntilExit()
-                    guard process.terminationStatus == 0 else { throw InstallError.invalidPayload }
-                } else { try fm.copyItem(at:input, to:generated) }
-                guard try Self.hash(generated) == entry.outputSha256 else { throw InstallError.invalidPayload }
-                if fm.fileExists(atPath:target.path) { try fm.removeItem(at:target) }
-                try fm.moveItem(at:generated, to:target)
-                try fault?("after-file-"+String(index))
+                    try patch(src, input, output)
+                } else { try fm.copyItem(at: input, to: output) }
+                guard try Self.hash(output) == entry.outputSha256 else { throw InstallError.invalidPayload }
+                next[entry.path] = entry.outputSha256
+                try fault?("after-stage-" + String(index))
             }
-            let licenses = stagedApp.appendingPathComponent("Contents/Resources/VNRevivalLicenses")
-            try fm.createDirectory(at:licenses,withIntermediateDirectories:false)
             for (name, digest) in package.licenseFiles {
-                let file = try Self.safeFile(payload,"LICENSES/"+name)
-                guard try Self.hash(file) == digest else { throw InstallError.invalidPayload }
-                let target = try Self.safeFile(licenses, name)
+                let relative = Self.metadata + "/licenses/" + name
+                let target = try Self.safeFile(transaction, "staged/" + relative)
                 try fm.createDirectory(at: target.deletingLastPathComponent(), withIntermediateDirectories: true)
-                try fm.copyItem(at:file,to:target)
+                let input = try Self.safeFile(payload, "LICENSES/" + name)
+                guard try Self.hash(input) == digest else { throw InstallError.invalidPayload }
+                try fm.copyItem(at: input, to: target); next[relative] = digest
             }
-            try fault?("after-selected-package")
-            let receipt = Ownership(uniqueID:Self.uniqueID, candidateSha256:package.candidateSha256, files:try tree(stagedApp),
-                librarySha256:nil, siteLocale:package.siteLocale, runtimeLocale:package.runtimeLocale, packageSha256:packageFingerprint)
-            try write(receipt, stagedApp.appendingPathComponent("manifest.json"))
-            journal.ready = true; try write(journal, journalURL)
-            try assertNotRunning()
-            if fm.fileExists(atPath:destination.path) {
-                _ = try ownership(destination)
-                try fm.moveItem(at:destination, to:backup)
+            let stateName = Self.metadata + "/state.json"
+            let newState = try Self.safeFile(transaction, "staged/" + stateName)
+            try fm.createDirectory(at: newState.deletingLastPathComponent(), withIntermediateDirectories: true)
+            try write(Ownership(uniqueID: Self.uniqueID, siteLocale: package.siteLocale, runtimeLocale: package.runtimeLocale,
+                                packageSha256: fingerprint, files: next), newState)
+            next[stateName] = try Self.hash(newState)
+            var before = oldFiles
+            if exists(stateFile) { before[stateName] = try Self.hash(stateFile) }
+            if oldFiles.isEmpty { before.merge(originals.files) { a, _ in a } }
+            let paths = Set(before.keys).union(next.keys).sorted()
+            for name in paths {
+                let file = try Self.safeFile(game, name)
+                if let expected = before[name] {
+                    guard try Self.hash(file) == expected else { throw InstallError.changedOwnedCopy }
+                    let saved = try Self.safeFile(transaction, "previous/" + name)
+                    try fm.createDirectory(at: saved.deletingLastPathComponent(), withIntermediateDirectories: true)
+                    try fm.copyItem(at: file, to: saved)
+                    guard try Self.hash(saved) == expected else { throw InstallError.changedOwnedCopy }
+                } else if exists(file) { throw InstallError.changedOwnedCopy }
             }
-            try fault?("after-backup")
-            try fm.moveItem(at:stagedApp, to:destination)
-            try fault?("after-publish")
-            _ = try ownership(destination)
-            try recover(journalURL)
-            return destination
+            var j = Journal(token: token, gamePath: game.path, before: before, after: next, committed: false)
+            let journal = transaction.appendingPathComponent("journal.json")
+            try write(j, journal)
+            try fault?("before-publish"); try assertNotRunning(game)
+            // Per-file atomic replacement with durable rollback across files.
+            // state.json is published last; a crash before committed restores before.
+            let publication = paths.filter { $0 != stateName } + [stateName]
+            for (index, name) in publication.enumerated() {
+                let target = try Self.safeFile(game, name)
+                if let expected = before[name] { guard try Self.hash(target) == expected else { throw InstallError.changedOwnedCopy } }
+                else if exists(target) { throw InstallError.changedOwnedCopy }
+                if next[name] != nil { try replace(Self.safeFile(transaction, "staged/" + name), target) }
+                else if exists(target) { try fm.removeItem(at: target) }
+                try fault?("after-file-" + String(index))
+            }
+            try fault?("after-publish"); try matches(game, next)
+            j.committed = true; try write(j, journal)
+            try fault?("after-commit")
+            try recover(game, package)
+            return game
         } catch {
-            // The original game is never written. Keep recovery failures explicit.
-            do { try recover(journalURL) } catch { throw InstallError.interrupted }
+            do { try recover(game, package) } catch { throw InstallError.interrupted }
             throw error
         }
+    }
+    private func patch(_ source: URL, _ patch: URL, _ output: URL) throws {
+        let process = Process(); process.executableURL = URL(fileURLWithPath: "/usr/bin/bspatch")
+        process.arguments = [source.path, output.path, patch.path]
+        try process.run(); process.waitUntilExit()
+        guard process.terminationStatus == 0 else { throw InstallError.invalidPayload }
     }
 }

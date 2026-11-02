@@ -16,6 +16,76 @@ namespace VNRevival
             new Dictionary<string, string>(StringComparer.Ordinal);
         private static readonly int Mode;
         private static readonly bool RightToLeft;
+        private static readonly Dictionary<TMP_Text, bool> OriginalDirections =
+            new Dictionary<TMP_Text, bool>();
+        private sealed class AlignmentState
+        {
+            public TextAlignmentOptions Original;
+            public TextAlignmentOptions Applied;
+        }
+        private static readonly Dictionary<TMP_Text, AlignmentState> Alignments =
+            new Dictionary<TMP_Text, AlignmentState>();
+
+        private static TextAlignmentOptions MirrorAlignment(TextAlignmentOptions value)
+        {
+            // These are the game's actual legacy TMP enum members, not the
+            // bit flags used by later TMP versions. Preserve vertical anchors.
+            switch (value)
+            {
+                case TextAlignmentOptions.TopLeft: return TextAlignmentOptions.TopRight;
+                case TextAlignmentOptions.TopRight: return TextAlignmentOptions.TopLeft;
+                case TextAlignmentOptions.Left: return TextAlignmentOptions.Right;
+                case TextAlignmentOptions.Right: return TextAlignmentOptions.Left;
+                case TextAlignmentOptions.BottomLeft: return TextAlignmentOptions.BottomRight;
+                case TextAlignmentOptions.BottomRight: return TextAlignmentOptions.BottomLeft;
+                case TextAlignmentOptions.BaselineLeft: return TextAlignmentOptions.BaselineRight;
+                case TextAlignmentOptions.BaselineRight: return TextAlignmentOptions.BaselineLeft;
+                case TextAlignmentOptions.MidlineLeft: return TextAlignmentOptions.MidlineRight;
+                case TextAlignmentOptions.MidlineRight: return TextAlignmentOptions.MidlineLeft;
+                case TextAlignmentOptions.CaplineLeft: return TextAlignmentOptions.CaplineRight;
+                case TextAlignmentOptions.CaplineRight: return TextAlignmentOptions.CaplineLeft;
+                default: return value;
+            }
+        }
+
+        private static void RestoreAlignment(TMP_Text target)
+        {
+            AlignmentState state;
+            if (!Alignments.TryGetValue(target, out state)) return;
+            // A native layout change after our write belongs to the game.
+            if (target.alignment == state.Applied) target.alignment = state.Original;
+            Alignments.Remove(target);
+        }
+
+        private static void ApplyDirection(TMP_Text target, string value)
+        {
+            if (!OriginalDirections.ContainsKey(target))
+                OriginalDirections.Add(target, target.isRightToLeftText);
+            bool rtl = RequiresRightToLeft(value);
+            target.isRightToLeftText = rtl;
+            if (!rtl) { RestoreAlignment(target); return; }
+            AlignmentState state;
+            if (!Alignments.TryGetValue(target, out state))
+            {
+                state = new AlignmentState { Original = target.alignment };
+                Alignments.Add(target, state);
+            }
+            else if (target.alignment != state.Applied)
+                state.Original = target.alignment;
+            state.Applied = MirrorAlignment(state.Original);
+            if (target.alignment != state.Applied) target.alignment = state.Applied;
+        }
+
+        public static void RestoreDirection(TMP_Text target)
+        {
+            RestoreAlignment(target);
+            bool original;
+            if (OriginalDirections.TryGetValue(target, out original))
+            {
+                target.isRightToLeftText = original;
+                OriginalDirections.Remove(target);
+            }
+        }
         private static readonly HashSet<string> Unmapped=new HashSet<string>(StringComparer.Ordinal);
         public static string[] GetUnmappedSpans() {var values=new string[Unmapped.Count];Unmapped.CopyTo(values);return values;}
 
@@ -242,11 +312,12 @@ namespace VNRevival
         // logical. Also covers SetText(format), StringBuilder and char arrays.
         public static int[] PrepareBuffer(TMP_Text target,int[] input)
         {
-            if(!VnrFontRuntime.Active || input==null)return input;
+            if(!VnrFontRuntime.Active) { RestoreDirection(target); return input; }
+            if(input==null)return input;
             var logical=new StringBuilder();
             for(int i=0;i<input.Length && input[i]!=0;i++)logical.Append(Char.ConvertFromUtf32(input[i]));
             string value=logical.ToString();
-            target.isRightToLeftText=RequiresRightToLeft(value);
+            ApplyDirection(target,value);
             string shaped=Shape(value);
             if(shaped==value)return input;
             int[] output=new int[shaped.Length+1];int n=0;
@@ -276,8 +347,16 @@ namespace VNRevival
             // RTL switch reverses those LTR-only values character-by-character,
             // so enable it only when this particular value contains script
             // characters that actually require RTL layout.
-            target.isRightToLeftText = RequiresRightToLeft(value);
-            target.text = Shape(value);
+            if (VnrFontRuntime.Active)
+            {
+                ApplyDirection(target, value);
+                target.text = Shape(value);
+            }
+            else
+            {
+                RestoreDirection(target);
+                target.text = value;
+            }
         }
     }
 }

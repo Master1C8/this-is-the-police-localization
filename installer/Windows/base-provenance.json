@@ -10,9 +10,16 @@
   },
   "adaptation": {
     "shell": "Retain native Win32 explicit selected-language installation, folder selection, retry, status worker and launch; add the same game-specific startup-language selector as the macOS app.",
-    "backend": "Port the existing owned-copy staging, complete hash inventory, rollback and selected-language install contract to Windows PowerShell and .NET Framework; no player downloads or developer tools.",
+    "backend": "Retain PowerShell/.NET hash checks and verified patch code; install selected outputs in the installed game using immutable original-file backups and journalled per-file staging/rollback. Require administrator rights for protected game folders; no game copy or player downloads.",
     "assets": "Retain native Windows Unity assets and runtime; transfer verified localization object/method deltas from the frozen existing delivery.",
     "patch": "Reuse verified serialized spans, encoded as standard ZIP control and literal streams for built-in Windows .NET decompression."
   },
-  "baseModified": false
+  "baseModified": false,
+  "inPlaceRevision": {
+    "date": "2026-10-24",
+    "authorization": "Owner explicitly requested both installers to modify the installed game directly, with backups of overwritten originals.",
+    "mechanism": "Retain native UI, selected-language manifests, SHA-256 validation and patch engine; replace full-game copy with immutable per-file originals, prepared outputs, prior-file snapshots and journalled in-place publication/recovery.",
+    "launch": "Launch the same installed game path returned by installation.",
+    "scope": "Original game resources intentionally patched; saves, settings, unrelated mods and old separately localized copies preserved."
+  }
 }

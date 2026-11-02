@@ -2,68 +2,109 @@ param(
  [Parameter(Mandatory=$true)][string]$BaseDirectory,
  [Parameter(Mandatory=$true)][string]$StatusFile,
  [Parameter(Mandatory=$true)][string]$GamePathFile,
- [string]$GamePath='', [string]$Locale='ru', [string]$Destination='',
- [string]$Fault=''
+ [string]$GamePath='', [string]$Locale='ru', [string]$Fault=''
 )
 Set-StrictMode -Version Latest
-$ErrorActionPreference='Stop'
-$ProgressPreference='SilentlyContinue'
+$ErrorActionPreference='Stop';$ProgressPreference='SilentlyContinue'
+$identity='VNRevival.ThisIsThePolice.Windows.InPlace.v1';$meta='.vnrevival-police'
+$lock=$null;$root=$null;$manifest=$null
 function Hash([string]$p){(Get-FileHash -LiteralPath $p -Algorithm SHA256).Hash.ToLowerInvariant()}
-function Write-Json([string]$p,$value){[IO.File]::WriteAllText($p,($value | ConvertTo-Json -Depth 30),[Text.UTF8Encoding]::new($false))}
-function Safe([string]$root,[string]$relative){
- if([IO.Path]::IsPathRooted($relative) -or $relative -match '(^|[\\/])\.\.?([\\/]|$)' -or $relative.Contains(':')){throw 'Unsafe package path'}
- $p=[IO.Path]::GetFullPath((Join-Path $root $relative));$r=[IO.Path]::GetFullPath($root).TrimEnd('\')+'\'
+function Safe([string]$base,[string]$relative){
+ if(!$relative -or [IO.Path]::IsPathRooted($relative) -or $relative -match '(^|[\\/])\.\.?([\\/]|$)' -or $relative.Contains(':')){throw 'Unsafe package path'}
+ $p=[IO.Path]::GetFullPath((Join-Path $base $relative));$r=[IO.Path]::GetFullPath($base).TrimEnd('\')+'\'
  if(!$p.StartsWith($r,[StringComparison]::OrdinalIgnoreCase)){throw 'Unsafe package path'}
  $cursor=$p
- while($cursor){if([IO.File]::Exists($cursor) -or [IO.Directory]::Exists($cursor)){if(([IO.File]::GetAttributes($cursor) -band [IO.FileAttributes]::ReparsePoint) -ne 0){throw 'Unsafe link preserved'}};$cursor=[IO.Path]::GetDirectoryName($cursor)}
+ while($cursor){if(Test-Path -LiteralPath $cursor){if(([IO.File]::GetAttributes($cursor) -band [IO.FileAttributes]::ReparsePoint) -ne 0){throw 'Unsafe link preserved'}};$cursor=[IO.Path]::GetDirectoryName($cursor)}
  return $p
 }
-function Paths([string]$root){
- $result=[Collections.Generic.List[string]]::new();$queue=[Collections.Generic.Queue[string]]::new();$queue.Enqueue($root)
- while($queue.Count){$dir=$queue.Dequeue();foreach($f in Get-ChildItem -LiteralPath $dir -Force){
-  if(($f.Attributes -band [IO.FileAttributes]::ReparsePoint) -ne 0){throw 'Unsafe link preserved'}
-  if($f.PSIsContainer){$queue.Enqueue($f.FullName)}else{$rel=$f.FullName.Substring($root.Length+1).Replace('\','/');if($rel -ne '.vnr-ownership.json'){$result.Add($rel)}}
- }}
- return $result.ToArray()
-}
-function Owned-Path([string]$relative){
- return $relative -in @('Police.exe','Police_Data/globalgamemanagers','selected-locale.txt','original-game.txt') -or $relative -in @($manifest.entries.path) -or $relative.StartsWith('VNRevivalLicenses/') -or $relative.StartsWith('VNRevivalLanguages/')
-}
-function Owned-Names($owned){
- if($owned.PSObject.Properties['fileNames']){return @($owned.fileNames)}
- return @($owned.files.PSObject.Properties.Name)
-}
-function Inventory([string]$root){
- $result=@{}
- foreach($relative in (Paths $root)){if(Owned-Path $relative){$result[$relative]=Hash (Safe $root $relative)}}
- return $result
-}
-function Test-Inventory([string]$root,$owned){
- $actual=@(Paths $root);$expected=@(Owned-Names $owned)
- if($actual.Count -ne $expected.Count -or @($actual | Where-Object {$_ -notin $expected}).Count){throw 'The existing localized copy has changed and will be preserved.'}
- foreach($relative in $actual){
-  if((Owned-Path $relative) -and !$owned.files.PSObject.Properties[$relative]){throw 'The existing localized copy has changed and will be preserved.'}
- }
- foreach($file in $owned.files.PSObject.Properties){
-  if((Owned-Path $file.Name) -and (Hash (Safe $root $file.Name)) -ne $file.Value){throw 'The existing localized copy has changed and will be preserved.'}
+function Replace-File([string]$src,[string]$dst){
+ [IO.Directory]::CreateDirectory((Split-Path $dst)) | Out-Null
+ # Frozen payloads may arrive over SMB as read-only. Only the prepared file
+ # and exact installer-owned destination are adjusted; original backups remain immutable.
+ $sourceAttributes=[IO.File]::GetAttributes($src)
+ if(($sourceAttributes -band [IO.FileAttributes]::ReadOnly) -ne 0){[IO.File]::SetAttributes($src,($sourceAttributes -band (-bnot [IO.FileAttributes]::ReadOnly)))}
+ $restoreReadOnly=$false
+ if([IO.File]::Exists($dst)){$attributes=[IO.File]::GetAttributes($dst);$restoreReadOnly=(($attributes -band [IO.FileAttributes]::ReadOnly) -ne 0)}
+ try{
+  if($restoreReadOnly){[IO.File]::SetAttributes($dst,($attributes -band (-bnot [IO.FileAttributes]::ReadOnly)))}
+  if($restoreReadOnly -and $Fault -eq 'crash-readonly-before-replace'){[Environment]::Exit(73)}
+  # NullString is required: PowerShell 5.1 binds $null as an empty backup path.
+  if([IO.File]::Exists($dst)){[IO.File]::Replace($src,$dst,[NullString]::Value)}else{[IO.File]::Move($src,$dst)}
+ }catch{throw ('Could not replace '+$dst+': '+$_.Exception.Message)}
+ finally{
+  if($restoreReadOnly -and [IO.File]::Exists($dst)){[IO.File]::SetAttributes($dst,([IO.File]::GetAttributes($dst) -bor [IO.FileAttributes]::ReadOnly))}
  }
 }
-function Assert-NotRunning([string]$root){
- foreach($p in Get-Process Police -ErrorAction SilentlyContinue){if(!$p.Path -or $p.Path.StartsWith($root+'\',[StringComparison]::OrdinalIgnoreCase)){throw 'Close the localized game before updating it.'}}
+function Write-Json([string]$p,$value){
+ $tmp=$p+'.tmp-'+[Guid]::NewGuid().ToString('N')
+ $bytes=[Text.Encoding]::UTF8.GetBytes(($value | ConvertTo-Json -Depth 40))
+ $f=[IO.File]::Open($tmp,[IO.FileMode]::CreateNew,[IO.FileAccess]::Write,[IO.FileShare]::None)
+ try{$f.Write($bytes,0,$bytes.Length);$f.Flush($true)}finally{$f.Dispose()}
+ Replace-File $tmp $p
 }
-$lock=$null;$stage=$null;$backup=$null;$journal=$null;$published=$false;$hadDestination=$false;$reuseOwned=$false
+function Read-Json([string]$p){Get-Content -LiteralPath $p -Raw -Encoding UTF8 | ConvertFrom-Json}
+function Map($value){$h=@{};foreach($p in $value.PSObject.Properties){$h[$p.Name]=[string]$p.Value};return $h}
+function Assert-NotRunning{
+ foreach($p in Get-Process Police -ErrorAction SilentlyContinue){if(!$p.Path -or $p.Path.Equals((Join-Path $GamePath 'Police.exe'),[StringComparison]::OrdinalIgnoreCase)){throw 'Close This Is the Police before installing or changing language.'}}
+}
+function Allowed([string]$name){return $name -in @($manifest.entries.path) -or $name -eq "$meta/state.json" -or $name.StartsWith("$meta/licenses/",[StringComparison]::Ordinal)}
+function Matches($files){foreach($name in $files.Keys){if((Hash (Safe $GamePath $name)) -ne $files[$name]){throw 'An installed translation or backup has changed and will be preserved.'}}}
+function Recover{
+ $txn=Safe $root 'transaction'
+ if(!(Test-Path -LiteralPath $txn)){return}
+ $token=[IO.File]::ReadAllText((Safe $txn 'owner-token'));$parsed=[Guid]::Empty
+ if(![Guid]::TryParse($token,[ref]$parsed)){throw 'Unsafe recovery journal.'}
+ $journal=Safe $txn 'journal.json'
+ # No journal means no game files have been published yet.
+ if(!(Test-Path -LiteralPath $journal)){Remove-Item -LiteralPath $txn -Recurse -Force;return}
+ $j=Read-Json $journal
+ if($j.gamePath -ne $GamePath -or $j.token -ne $token){throw 'Unsafe recovery journal.'}
+ $before=Map $j.before;$after=Map $j.after;$paths=@(@($before.Keys)+@($after.Keys)|Sort-Object -Unique)
+ foreach($name in $paths){
+  if(!(Allowed $name)){throw 'Unsafe recovery journal.'}
+  $file=Safe $GamePath $name
+  if(Test-Path -LiteralPath $file){
+   $digest=Hash $file
+   if($j.committed){if(!$after.ContainsKey($name) -or $digest -ne $after[$name]){throw 'An installed translation has changed; recovery preserved it.'}}
+   elseif($digest -ne $before[$name] -and $digest -ne $after[$name]){throw 'An installed translation has changed; recovery preserved it.'}
+  }elseif($j.committed -and $after.ContainsKey($name)){throw 'An installed translation is missing; recovery remains pending.'}
+ }
+ if(!$j.committed){
+  foreach($name in $before.Keys){if((Hash (Safe $txn ('previous/'+$name))) -ne $before[$name]){throw 'Recovery backup verification failed.'}}
+  $n=0
+  foreach($name in $paths){
+   $target=Safe $GamePath $name
+   if($before.ContainsKey($name)){
+    $snapshot=Safe $txn ('previous/'+$name)
+    $originalReadOnly=(([IO.File]::GetAttributes($snapshot) -band [IO.FileAttributes]::ReadOnly) -ne 0)
+    if(!(Test-Path -LiteralPath $target) -or (Hash $target) -ne $before[$name]){
+     $temp=Safe $txn ('restore-'+$n);$n++
+     Copy-Item -LiteralPath $snapshot -Destination $temp -Force
+     Replace-File $temp $target
+    }
+    # A process may die after clearing ReadOnly but before replacing bytes.
+    # Restore the prior flag even when the old bytes already match.
+    $attributes=[IO.File]::GetAttributes($target)
+    if($originalReadOnly){[IO.File]::SetAttributes($target,($attributes -bor [IO.FileAttributes]::ReadOnly))}
+    else{[IO.File]::SetAttributes($target,($attributes -band (-bnot [IO.FileAttributes]::ReadOnly)))}
+   }elseif(Test-Path -LiteralPath $target){Remove-Item -LiteralPath $target -Force}
+  }
+ }
+ Remove-Item -LiteralPath $txn -Recurse -Force
+}
 try {
  $payload=Join-Path $BaseDirectory 'Resources\ModPayload'
- $catalog=Get-Content -LiteralPath (Join-Path $payload 'catalog.json') -Raw -Encoding UTF8 | ConvertFrom-Json
+ $catalog=Read-Json (Safe $payload 'catalog.json')
  if($catalog.schemaVersion -ne 1 -or @($catalog.languages).Count -ne 24){throw 'The translation package is damaged.'}
- $language=@($catalog.languages | Where-Object siteLocale -eq $Locale)
+ $language=@($catalog.languages|Where-Object siteLocale -eq $Locale)
  if($language.Count -ne 1){throw 'Unknown localization language.'}
  foreach($file in $catalog.files.PSObject.Properties){if((Hash (Safe $payload $file.Name)) -ne $file.Value){throw 'The translation package is damaged.'}}
- $manifest=Get-Content -LiteralPath (Safe $payload $language[0].manifest) -Raw -Encoding UTF8 | ConvertFrom-Json
- if($manifest.siteLocale -ne $Locale -or $manifest.schemaVersion -ne 2 -or @($manifest.entries).Count -lt 1){throw 'The translation package is damaged.'}
+ $manifestPath=Safe $payload $language[0].manifest;$manifest=Read-Json $manifestPath
+ if($manifest.siteLocale -ne $Locale -or $manifest.schemaVersion -ne 2 -or @($manifest.entries).Count -lt 1 -or @($manifest.entries.path|Sort-Object -Unique).Count -ne @($manifest.entries).Count){throw 'The translation package is damaged.'}
  if(!$GamePath){
-  $remembered=Join-Path $env:LOCALAPPDATA 'VNRevival\ThisIsThePolice\Game\original-game.txt'
-  if(Test-Path -LiteralPath $remembered){$GamePath=[IO.File]::ReadAllText($remembered)}
+  $remembered=Join-Path $env:LOCALAPPDATA 'VNRevival\ThisIsThePolice\installed-game.txt'
+  $legacy=Join-Path $env:LOCALAPPDATA 'VNRevival\ThisIsThePolice\Game\original-game.txt'
+  if(Test-Path -LiteralPath $remembered){$GamePath=[IO.File]::ReadAllText($remembered)}elseif(Test-Path -LiteralPath $legacy){$GamePath=[IO.File]::ReadAllText($legacy)}
  }
  if(!$GamePath){
   foreach($r in @('HKLM:\SOFTWARE\WOW6432Node\GOG.com\Games','HKLM:\SOFTWARE\GOG.com\Games')){
@@ -72,126 +113,127 @@ try {
   if(!$GamePath){$GamePath='C:\Program Files\GOG Galaxy\Games\This Is the Police'}
  }
  $GamePath=[IO.Path]::GetFullPath($GamePath).TrimEnd('\')
- if(!$Destination){$Destination=Join-Path $env:LOCALAPPDATA 'VNRevival\ThisIsThePolice\Game'}
- $Destination=[IO.Path]::GetFullPath($Destination).TrimEnd('\')
- if($Destination -eq $GamePath -or $Destination.StartsWith($GamePath+'\',[StringComparison]::OrdinalIgnoreCase) -or $GamePath.StartsWith($Destination+'\',[StringComparison]::OrdinalIgnoreCase)){throw 'Original and localized game folders must be separate.'}
- if((Hash (Safe $GamePath 'Police.exe')) -ne $manifest.sourceAppIdentity.executableSha256 -or (Hash (Safe $GamePath 'Police_Data/globalgamemanagers')) -ne $manifest.sourceAppIdentity.globalGameManagersSha256){throw 'Choose the supported original GOG Windows version of This Is the Police.'}
- foreach($license in $manifest.licenseFiles.PSObject.Properties){if((Hash (Safe $payload ('LICENSES/'+$license.Name))) -ne $license.Value){throw 'The translation package is damaged.'}}
- foreach($entry in $manifest.entries){$src=Safe $GamePath $entry.path;if($entry.operation -eq 'new-file'){if(Test-Path -LiteralPath $src){throw 'An unknown mod file will be preserved.'}}elseif((Hash $src) -ne $entry.sourceSha256){throw 'The original game version differs from this package.'}}
- $null=Safe (Split-Path $Destination) (Split-Path $Destination -Leaf)
- $parent=Split-Path $Destination;[IO.Directory]::CreateDirectory($parent) | Out-Null
- $lock=[IO.File]::Open($Destination+'.lock',[IO.FileMode]::OpenOrCreate,[IO.FileAccess]::ReadWrite,[IO.FileShare]::None)
- $journal=$Destination+'.journal.json'
- if(Test-Path -LiteralPath $journal){
-  $j=Get-Content -LiteralPath $journal -Raw | ConvertFrom-Json
-  if($j.destination -ne $Destination -or !$j.stage.StartsWith($Destination+'.stage-') -or !$j.backup.StartsWith($Destination+'.backup-')){throw 'Unsafe recovery journal.'}
-  if((Test-Path -LiteralPath $j.backup) -and !(Test-Path -LiteralPath $Destination)){Move-Item -LiteralPath $j.backup -Destination $Destination}
-  if(Test-Path -LiteralPath $j.backup){throw 'A previous installation needs recovery; its backup was preserved.'}
-  if(Test-Path -LiteralPath $j.stage){Remove-Item -LiteralPath $j.stage -Recurse -Force}
-  Remove-Item -LiteralPath $journal
+ Assert-NotRunning
+ if((Test-Path -LiteralPath (Join-Path $GamePath '.vnr-ownership.json')) -or (Hash (Safe $GamePath 'Police.exe')) -ne $manifest.sourceAppIdentity.executableSha256 -or (Hash (Safe $GamePath 'Police_Data/globalgamemanagers')) -ne $manifest.sourceAppIdentity.globalGameManagersSha256){throw 'Choose the supported installed GOG Windows version of This Is the Police.'}
+ $originals=@{};$added=@()
+ foreach($e in $manifest.entries){
+  $null=Safe $GamePath $e.path
+  if($e.operation -eq 'new-file'){$added+=,$e.path}else{$originals[$e.path]=$e.sourceSha256}
  }
- Assert-NotRunning $Destination
- if(Test-Path -LiteralPath $Destination){
-  $own=Join-Path $Destination '.vnr-ownership.json'
-  if(!(Test-Path -LiteralPath $own)){throw 'The destination belongs to another application and will be preserved.'}
-  $owned=Get-Content -LiteralPath $own -Raw -Encoding UTF8 | ConvertFrom-Json
-  if($owned.uniqueID -ne 'VNRevival.ThisIsThePolice.Windows'){throw 'The destination belongs to another application and will be preserved.'}
-  Test-Inventory $Destination $owned
-  $hadDestination=$true
-  $reuseOwned=($owned.catalogSha256 -eq (Hash (Join-Path $payload 'catalog.json')) -and [IO.File]::ReadAllText((Join-Path $Destination 'original-game.txt')) -eq $GamePath)
-  $licensesPresent=$true
-  foreach($license in $manifest.licenseFiles.PSObject.Properties){$key='VNRevivalLicenses/'+$license.Name;if(!$owned.files.PSObject.Properties[$key] -or $owned.files.($key) -ne $license.Value){$licensesPresent=$false}}
-  # Verify every installer-owned translation/launch file. Untouched assets are
-  # preserved by file identity rather than repeatedly hashing gigabytes of movies.
-  # Reopening must not copy the entire original game again.
-  if($owned.PSObject.Properties['fileNames'] -and $licensesPresent -and $owned.catalogSha256 -eq (Hash (Join-Path $payload 'catalog.json')) -and $owned.siteLocale -eq $Locale -and !(Test-Path -LiteralPath (Join-Path $Destination 'VNRevivalLanguages')) -and [IO.File]::ReadAllText((Join-Path $Destination 'original-game.txt')) -eq $GamePath){
-   [IO.File]::WriteAllText($GamePathFile,$Destination,[Text.UTF8Encoding]::new($false))
-   [IO.File]::WriteAllText($StatusFile,'Selected language installed',[Text.UTF8Encoding]::new($false))
-   exit 0
-  }
-
- }
- $token=[Guid]::NewGuid().ToString('N');$stage=$Destination+'.stage-'+$token;$backup=$Destination+'.backup-'+$token
- Write-Json $journal @{destination=$Destination;stage=$stage;backup=$backup}
- [IO.Directory]::CreateDirectory($stage) | Out-Null
- foreach($reserved in @('VNRevivalLanguages','VNRevivalLicenses','.vnr-ownership.json','selected-locale.txt','original-game.txt')){if(Test-Path -LiteralPath (Join-Path $GamePath $reserved)){throw 'Unknown installer-owned path in source is preserved.'}}
- if($reuseOwned){
-  # Stage only from the verified installer-owned copy, never hard-link the original.
-  # All replacements below unlink their staged name before writing, so rollback
-  # retains the prior bytes even when unchanged files share an NTFS file object.
-  foreach($rel in (Owned-Names $owned)){
-   if($rel.StartsWith('VNRevivalLanguages/')){continue}
-   $target=Safe $stage $rel
-   [IO.Directory]::CreateDirectory((Split-Path $target)) | Out-Null
-   New-Item -ItemType HardLink -Path $target -Target (Safe $Destination $rel) -ErrorAction Stop | Out-Null
-  }
+ $root=Safe $GamePath $meta
+ if(Test-Path -LiteralPath $root){
+  $owner=Read-Json (Safe $root 'owner.json')
+  if($owner.uniqueID -ne $identity -or $owner.gamePath -ne $GamePath){throw 'Unknown backup folder preserved.'}
  }else{
-  $sourceBefore=@(Paths $GamePath)
-  foreach($f in Get-ChildItem -LiteralPath $GamePath -Force){Copy-Item -LiteralPath $f.FullName -Destination $stage -Recurse -Force}
-  $sourceAfter=@(Paths $GamePath)
-  if($sourceBefore.Count -ne $sourceAfter.Count){throw 'Source changed during installation.'}
-  if(@($sourceBefore|Where-Object {$_ -notin $sourceAfter}).Count){throw 'Source changed during installation.'}
-  foreach($entry in $manifest.entries){if($entry.operation -ne 'new-file' -and (Hash (Safe $GamePath $entry.path)) -ne $entry.sourceSha256){throw 'Source changed during installation.'}}
+  foreach($e in $manifest.entries){$file=Safe $GamePath $e.path;if($e.operation -eq 'new-file'){if(Test-Path -LiteralPath $file){throw 'An unknown mod file will be preserved.'}}elseif((Hash $file) -ne $e.sourceSha256){throw 'The original game version differs from this package.'}}
+  [IO.Directory]::CreateDirectory($root)|Out-Null
+  Write-Json (Safe $root 'owner.json') @{uniqueID=$identity;gamePath=$GamePath}
  }
- Add-Type -AssemblyName System.IO.Compression.FileSystem
- Add-Type -Path (Join-Path $BaseDirectory 'Resources\Patch.cs') -ReferencedAssemblies System.IO.Compression,System.IO.Compression.FileSystem
- foreach($entry in $manifest.entries){
-  if($reuseOwned -and $owned.files.PSObject.Properties[$entry.path] -and $owned.files.($entry.path) -eq $entry.outputSha256){continue}
-  $target=Safe $stage $entry.path;$src=Safe $GamePath $entry.path;$blob=Safe $payload $entry.payload
-  if(Test-Path -LiteralPath $target){Remove-Item -LiteralPath $target -Force}
-  if($entry.operation -eq 'new-file'){if($entry.PSObject.Properties['compressed'] -and $entry.compressed){[VnrPatch]::Extract($blob,$target)}else{Copy-Item -LiteralPath $blob -Destination $target}}else{
-   $patchsrc=$src;$base=$null
-   if($entry.PSObject.Properties['base']){$base=$target+'.base';$b=$entry.base;if((Hash (Safe $payload $b.payload)) -ne $b.patchSha256){throw 'Damaged base patch'};[VnrPatch]::Apply($src,(Safe $payload $b.payload),$base);if((Hash $base) -ne $b.outputSha256){throw 'Base patch output differs'};$patchsrc=$base}
-   [VnrPatch]::Apply($patchsrc,$blob,$target);if($base){Remove-Item -LiteralPath $base}
+ $lock=[IO.File]::Open((Safe $root 'lock'),[IO.FileMode]::OpenOrCreate,[IO.FileAccess]::ReadWrite,[IO.FileShare]::None)
+ Recover
+ $originalIndex=Safe $root 'originals.json'
+ if(Test-Path -LiteralPath $originalIndex){
+  $o=Read-Json $originalIndex;$saved=Map $o.files
+  if($saved.Count -ne $originals.Count -or @($o.added).Count -ne $added.Count -or @($added|Where-Object {$_ -notin @($o.added)}).Count){throw 'Backup does not match this game version.'}
+  foreach($name in $originals.Keys){if($saved[$name] -ne $originals[$name]){throw 'Backup does not match this game version.'}}
+ }else{
+  foreach($name in $originals.Keys){
+   $src=Safe $GamePath $name;$dst=Safe $root ('originals/'+$name)
+   if((Hash $src) -ne $originals[$name]){throw 'The original game version differs from this package.'}
+   if(!(Test-Path -LiteralPath $dst)){[IO.Directory]::CreateDirectory((Split-Path $dst))|Out-Null;Copy-Item -LiteralPath $src -Destination $dst}
+   if((Hash $dst) -ne $originals[$name]){throw 'Original backup verification failed.'}
   }
-  if((Hash $target) -ne $entry.outputSha256){throw 'Localized file verification failed.'}
+  foreach($name in $added){if(Test-Path -LiteralPath (Safe $GamePath $name)){throw 'An unknown mod file will be preserved.'}}
+  Write-Json $originalIndex @{files=$originals;added=@($added)}
  }
- foreach($license in $manifest.licenseFiles.PSObject.Properties){
-  $relative='VNRevivalLicenses/'+$license.Name;$target=Safe $stage $relative
-  if($reuseOwned -and $owned.files.PSObject.Properties[$relative] -and $owned.files.($relative) -eq $license.Value){continue}
-  [IO.Directory]::CreateDirectory((Split-Path $target)) | Out-Null
-  if(Test-Path -LiteralPath $target){Remove-Item -LiteralPath $target -Force}
-  Copy-Item -LiteralPath (Safe $payload ('LICENSES/'+$license.Name)) -Destination $target
-  if((Hash $target) -ne $license.Value){throw 'Localized license verification failed.'}
+ foreach($name in $originals.Keys){if((Hash (Safe $root ('originals/'+$name))) -ne $originals[$name]){throw 'Original backup verification failed.'}}
+ $state=Safe $root 'state.json';$oldFiles=@{};$fingerprint=Hash $manifestPath;$unchanged=$false
+ if(Test-Path -LiteralPath $state){
+  $old=Read-Json $state;$oldFiles=Map $old.files
+  if($old.uniqueID -ne $identity){throw 'Unknown translation state preserved.'}
+  foreach($name in @($manifest.entries.path)){if(!$oldFiles.ContainsKey($name)){throw 'Installed translation inventory is incomplete.'}}
+  foreach($name in $oldFiles.Keys){if(!(Allowed $name) -or $name -eq "$meta/state.json"){throw 'Unsafe translation inventory.'}}
+  Matches $oldFiles
+  $unchanged=($old.siteLocale -eq $Locale -and $old.packageSha256 -eq $fingerprint)
+ }else{
+  Matches $originals
+  foreach($name in $added){if(Test-Path -LiteralPath (Safe $GamePath $name)){throw 'An unknown mod file will be preserved.'}}
  }
- foreach($metadata in @('selected-locale.txt','original-game.txt')){
-  $path=Join-Path $stage $metadata
-  if(Test-Path -LiteralPath $path){Remove-Item -LiteralPath $path -Force}
- }
- [IO.File]::WriteAllText((Join-Path $stage 'selected-locale.txt'),$Locale,[Text.UTF8Encoding]::new($false))
- [IO.File]::WriteAllText((Join-Path $stage 'original-game.txt'),$GamePath,[Text.UTF8Encoding]::new($false))
- $stagedFiles=Inventory $stage
- if($reuseOwned){
-  $replaced=@{};foreach($entry in $manifest.entries){$replaced[$entry.path]=$entry.outputSha256}
-  foreach($license in $manifest.licenseFiles.PSObject.Properties){$replaced['VNRevivalLicenses/'+$license.Name]=$license.Value}
-  foreach($file in $owned.files.PSObject.Properties){
-   if(!(Owned-Path $file.Name) -or $file.Name -in @('selected-locale.txt','original-game.txt') -or $file.Name.StartsWith('VNRevivalLanguages/')){continue}
-   $expected=if($replaced.ContainsKey($file.Name)){$replaced[$file.Name]}else{$file.Value}
-   if($stagedFiles[$file.Name] -ne $expected){throw 'The localized copy changed during language selection; prior files were preserved.'}
+ if(!$unchanged){
+  $txn=Safe $root 'transaction';[IO.Directory]::CreateDirectory($txn)|Out-Null
+  $token=[Guid]::NewGuid().ToString();[IO.File]::WriteAllText((Safe $txn 'owner-token'),$token)
+  $next=@{}
+  Add-Type -AssemblyName System.IO.Compression.FileSystem
+  Add-Type -Path (Join-Path $BaseDirectory 'Resources\Patch.cs') -ReferencedAssemblies System.IO.Compression,System.IO.Compression.FileSystem
+  $n=0
+  foreach($e in $manifest.entries){
+   $dst=Safe $txn ('staged/'+$e.path);[IO.Directory]::CreateDirectory((Split-Path $dst))|Out-Null
+   $blob=Safe $payload $e.payload
+   if($e.operation -eq 'new-file'){
+    if($e.PSObject.Properties['compressed'] -and $e.compressed){[VnrPatch]::Extract($blob,$dst)}else{Copy-Item -LiteralPath $blob -Destination $dst}
+   }else{
+    $src=Safe $root ('originals/'+$e.path)
+    if($e.PSObject.Properties['base']){
+     $intermediate=Safe $txn ('base-'+$n);$b=$e.base
+     if((Hash (Safe $payload $b.payload)) -ne $b.patchSha256){throw 'Damaged base patch'}
+     [VnrPatch]::Apply($src,(Safe $payload $b.payload),$intermediate)
+     if((Hash $intermediate) -ne $b.outputSha256){throw 'Base patch output differs'};$src=$intermediate
+    }
+    [VnrPatch]::Apply($src,$blob,$dst)
+   }
+   if((Hash $dst) -ne $e.outputSha256){throw 'Localized file verification failed.'}
+   $next[$e.path]=$e.outputSha256
+   if($Fault -eq ('after-stage-'+$n)){throw ('Injected '+$Fault+' failure')};$n++
   }
+  foreach($license in $manifest.licenseFiles.PSObject.Properties){
+   $name="$meta/licenses/"+$license.Name;$dst=Safe $txn ('staged/'+$name)
+   [IO.Directory]::CreateDirectory((Split-Path $dst))|Out-Null
+   Copy-Item -LiteralPath (Safe $payload ('LICENSES/'+$license.Name)) -Destination $dst
+   if((Hash $dst) -ne $license.Value){throw 'License verification failed.'};$next[$name]=$license.Value
+  }
+  $stateName="$meta/state.json";$newState=Safe $txn ('staged/'+$stateName)
+  [IO.Directory]::CreateDirectory((Split-Path $newState))|Out-Null
+  Write-Json $newState @{uniqueID=$identity;siteLocale=$Locale;runtimeLocale=$manifest.runtimeLocale;packageSha256=$fingerprint;files=$next.Clone()}
+  $next[$stateName]=Hash $newState
+  $before=$oldFiles.Clone()
+  if(Test-Path -LiteralPath $state){$before[$stateName]=Hash $state}
+  if(!$oldFiles.Count){foreach($name in $originals.Keys){$before[$name]=$originals[$name]}}
+  $paths=@(@($before.Keys)+@($next.Keys)|Sort-Object -Unique)
+  foreach($name in $paths){
+   $file=Safe $GamePath $name
+   if($before.ContainsKey($name)){
+    if((Hash $file) -ne $before[$name]){throw 'The installed game changed during preparation.'}
+    $saved=Safe $txn ('previous/'+$name);[IO.Directory]::CreateDirectory((Split-Path $saved))|Out-Null
+    Copy-Item -LiteralPath $file -Destination $saved
+    if((Hash $saved) -ne $before[$name]){throw 'Rollback snapshot verification failed.'}
+   }elseif(Test-Path -LiteralPath $file){throw 'An unknown mod file will be preserved.'}
+  }
+  $j=@{token=$token;gamePath=$GamePath;before=$before;after=$next;committed=$false};$journal=Safe $txn 'journal.json'
+  Write-Json $journal $j
+  Assert-NotRunning
+  if($Fault -eq 'before-publish'){throw 'Injected before-publish failure'}
+  $publication=@($paths|Where-Object {$_ -ne $stateName})+@($stateName);$n=0
+  foreach($name in $publication){
+   $target=Safe $GamePath $name
+   if($before.ContainsKey($name)){if((Hash $target) -ne $before[$name]){throw 'The installed game changed during publication.'}}
+   elseif(Test-Path -LiteralPath $target){throw 'An unknown mod file will be preserved.'}
+   if($next.ContainsKey($name)){Replace-File (Safe $txn ('staged/'+$name)) $target}elseif(Test-Path -LiteralPath $target){Remove-Item -LiteralPath $target -Force}
+   if($Fault -eq ('crash-after-file-'+$n)){[Environment]::Exit(73)}
+   if($Fault -eq ('after-file-'+$n)){throw ('Injected '+$Fault+' failure')};$n++
+  }
+  if($Fault -eq 'after-publish'){throw 'Injected after-publish failure'}
+  Matches $next
+  $j.committed=$true;Write-Json $journal $j
+  if($Fault -eq 'crash-after-commit'){[Environment]::Exit(73)}
+  Recover
  }
- Write-Json (Join-Path $stage '.vnr-ownership.json') @{uniqueID='VNRevival.ThisIsThePolice.Windows';siteLocale=$Locale;runtimeLocale=$manifest.runtimeLocale;catalogSha256=(Hash (Join-Path $payload 'catalog.json'));files=$stagedFiles;fileNames=@(Paths $stage);inventoryScope='translation-and-launch-files-v2'}
- if($Fault -eq 'before-publish'){throw 'Injected before-publish failure'}
- Assert-NotRunning $Destination
- if(Test-Path -LiteralPath $Destination){Move-Item -LiteralPath $Destination -Destination $backup}
- if($Fault -eq 'between-renames'){throw 'Injected between-renames failure'}
- Move-Item -LiteralPath $stage -Destination $Destination;$stage=$null;$published=$true
- if($Fault -eq 'after-publish'){throw 'Injected after-publish failure'}
- [IO.File]::WriteAllText($GamePathFile,$Destination,[Text.UTF8Encoding]::new($false))
- [IO.File]::WriteAllText($StatusFile,'Selected language installed',[Text.UTF8Encoding]::new($false))
- if(Test-Path -LiteralPath $backup){Remove-Item -LiteralPath $backup -Recurse -Force};$backup=$null
- Remove-Item -LiteralPath $journal
- exit 0
-} catch {
+ $remembered=Join-Path $env:LOCALAPPDATA 'VNRevival\ThisIsThePolice\installed-game.txt'
+ [IO.Directory]::CreateDirectory((Split-Path $remembered))|Out-Null
+ [IO.File]::WriteAllText($remembered,$GamePath,[Text.UTF8Encoding]::new($false))
+ [IO.File]::WriteAllText($GamePathFile,$GamePath,[Text.UTF8Encoding]::new($false))
+ [IO.File]::WriteAllText($StatusFile,'Selected language installed',[Text.UTF8Encoding]::new($false));exit 0
+}catch{
  $message=$_.Exception.Message
- try {
-  if($backup -and (Test-Path -LiteralPath $backup)){
-   if(Test-Path -LiteralPath $Destination){Remove-Item -LiteralPath $Destination -Recurse -Force}
-   Move-Item -LiteralPath $backup -Destination $Destination;$backup=$null
-  }
-  if($published -and !$hadDestination -and (Test-Path -LiteralPath $Destination)){Remove-Item -LiteralPath $Destination -Recurse -Force}
-  if($stage -and (Test-Path -LiteralPath $stage)){Remove-Item -LiteralPath $stage -Recurse -Force}
-  if($journal -and (Test-Path -LiteralPath $journal) -and !$backup){Remove-Item -LiteralPath $journal}
- } catch {$message+=' Recovery remains pending; files were preserved.'}
+ if($lock){try{Recover}catch{$message+=' Recovery remains pending; backups and changed files were preserved.'}}
  [IO.File]::WriteAllText($StatusFile,$message,[Text.UTF8Encoding]::new($false));exit 1
-} finally {if($lock){$lock.Dispose()}}
+}finally{if($lock){$lock.Dispose()}}

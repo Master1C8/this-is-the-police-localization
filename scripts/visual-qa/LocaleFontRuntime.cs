@@ -49,7 +49,12 @@ public static class VnrFontRuntime {
                 throw new IOException("Invalid packaged font record: "+file);
             pending.Add(record.name,record);
         }
-        if(pending.Count!=16 || !pending.ContainsKey("*"))throw new IOException("Expected fifteen original records and one locale fallback");
+        int baseRecords=0;
+        foreach(var key in pending.Keys) {
+            if(!key.StartsWith("*:",StringComparison.Ordinal))baseRecords++;
+            else if(!pending.ContainsKey(key.Substring(2)))throw new IOException("Unknown fallback face: "+key);
+        }
+        if(baseRecords!=16 || !pending.ContainsKey("*"))throw new IOException("Expected fifteen original records and one locale fallback");
         foreach(var item in pending)records.Add(item.Key,item.Value);
         loaded=true;
     }
@@ -101,7 +106,7 @@ public static class VnrFontRuntime {
         replacements.Add(source,target);originals.Add(target,source);
         if(source.fallbackFontAssets!=null)
             foreach(var fallback in source.fallbackFontAssets)target.fallbackFontAssets.Add(ResolveFont(fallback));
-        if(record.name!="*") {
+        if(record.name!="*" && !record.name.StartsWith("*:",StringComparison.Ordinal)) {
             // The shared record is reached only after all existing glyphs and
             // fallback routes. Build it without recursively cloning this face.
             target.fallbackFontAssets.Add(CreateShared(source));
@@ -112,6 +117,9 @@ public static class VnrFontRuntime {
     }
     public static void ApplyTo(TMP_Text text) {
         if(text==null)return;
+        // Native labels are reused when switching out of the installed locale.
+        // Restore adapter-owned direction even before their next geometry pass.
+        if(!active)VNRevival.TextShaper.RestoreDirection(text);
         var next=ResolveFont(text.font);
         if(next!=text.font)text.font=next;
         // Resource cards keep a fixed header rectangle. Let native TMP fit
@@ -198,7 +206,8 @@ public static class VnrFontRuntime {
         TMP_FontAsset cached;if(shared.TryGetValue(source.material,out cached))return cached;
         // A temporary name chooses the wildcard record. No serialized asset is
         // altered; the cache guarantees one construction per source material.
-        var seed=UnityEngine.Object.Instantiate(source);seed.name="VNRevivalSharedSeed";
+        var seed=UnityEngine.Object.Instantiate(source);
+        seed.name=records.ContainsKey("*:"+source.name) ? "*:"+source.name : "VNRevivalSharedSeed";
         seed.fallbackFontAssets=new List<TMP_FontAsset>();
         var result=ResolveFont(seed);
         // This game's legacy TMP searches direct fallbacks only. Return the

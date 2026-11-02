@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "capturedAt": "2026-10-24T01:19:46.175Z",
+  "releases": [
+    {
+      "game": "this-is-the-police",
+      "platform": "windows",
+      "version": "1.1.0",
+      "fileId": "59",
+      "filename": "this-is-the-police-windows-ff21f4a62e6f.zip",
+      "sizeBytes": 75986118,
+      "fileUpdatedAt": "2026-10-24T01:17:00.339Z",
+      "sha256": "ff21f4a62e6f6b6253fd2cb0199bf8576e44cb06eff9d6ab2c5c2f9c03f5dd47",
+      "sourceCommit": null
+    },
+    {
+      "game": "this-is-the-police",
+      "platform": "macos",
+      "version": "1.1.0",
+      "fileId": "60",
+      "filename": "this-is-the-police-macos-bbf8d9e3e546.zip",
+      "sizeBytes": 69124132,
+      "fileUpdatedAt": "2026-10-24T01:17:56.132Z",
+      "sha256": "bbf8d9e3e546fef16bab346b0dc19852406c03917e4b9f95858523059c2b6e90",
+      "sourceCommit": null
+    }
+  ],
+  "missingEvidence": [
+    {
+      "game": "this-is-the-police",
+      "platform": "windows",
+      "filename": "this-is-the-police-windows-ff21f4a62e6f.zip"
+    },
+    {
+      "game": "this-is-the-police",
+      "platform": "macos",
+      "filename": "this-is-the-police-macos-bbf8d9e3e546.zip"
+    }
+  ]
+}

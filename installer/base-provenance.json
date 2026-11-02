@@ -11,10 +11,17 @@
   "adaptation": {
     "InstallerApp.swift": "Retain native SwiftUI flow; add the explicit owner-requested startup-language menu above Launch game.",
     "AppState.swift": "Retain automatic discovery/install, folder choice, retry and launch; select and remember startup locale and original-game path.",
-    "InstallerCore.swift": "Retain separate owned app, staging/hash/backup/journal protection. Install only the selected locale and atomically publish its owned app; shared verified base patch avoids repeating original resources.",
+    "InstallerCore.swift": "Retain manifest/hash/patch mechanisms; install selected outputs into the supported installed app using immutable original-file backups and journalled per-file staging/rollback. No game copy.",
     "Dependencies": "No player dependencies. Embedded locale/font runtimes and system bspatch; no QA hooks or profile modifications.",
-    "launch": "Launch separate patched GOG app through NSWorkspace; source game and Settings/saves untouched by installer."
+    "launch": "Launch the same installed GOG app through NSWorkspace; game resources are patched in place, settings and saves are not edited by the installer."
   },
-  "scope": "macOS GOG1.1.3.0 only; all24 current localizations; source game/base project read-only; no deployment",
-  "releaseStatus": "Installer development delivery; each pinned locale retains its own editorial/runtime acceptance status."
+  "scope": "macOS GOG 1.1.3.0; all 24 current language choices, only selected locale installed; installed game intentionally patched with original-file backups; base project unchanged; no publication or deployment.",
+  "releaseStatus": "Installer development delivery; each pinned locale retains its own editorial/runtime acceptance status.",
+  "inPlaceRevision": {
+    "date": "2026-10-24",
+    "authorization": "Owner explicitly requested both installers to modify the installed game directly, with backups of overwritten originals.",
+    "mechanism": "Retain native UI, selected-language manifests, SHA-256 validation and patch engine; replace full-game copy with immutable per-file originals, prepared outputs, prior-file snapshots and journalled in-place publication/recovery.",
+    "launch": "Launch the same installed game path returned by installation.",
+    "scope": "Original game resources intentionally patched; saves, settings, unrelated mods and old separately localized copies preserved."
+  }
 }

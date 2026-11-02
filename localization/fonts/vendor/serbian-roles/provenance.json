@@ -1,0 +1,34 @@
+{
+  "license": "Roboto/RobotoSlab: Apache-2.0; OpenSans/Lato/MarckScript: OFL-1.1; see bundled license files",
+  "upstream": "https://github.com/google/fonts and https://github.com/googlefonts/roboto-2; downloaded 2026-10-24",
+  "embeddedRoboto": "Original game fonts at localization/assets/fonts/sharedassets0.assets/{95,96,97}.ttf; unchanged bytes",
+  "files": {
+    "localization/fonts/vendor/serbian-roles/RobotoSlab.ttf": "786ae192477447d33c6672c3055fba7cbfe45184c9a79e77a14f15716ca05b16",
+    "localization/fonts/vendor/serbian-roles/Lato-Black.ttf": "808c62839c62dbce7de689af7603666fc7f8b81e0df537d8a5212c87580d4337",
+    "localization/fonts/vendor/serbian-roles/MarckScript-OFL.txt": "f22a2beea88d631a620b15683fd03e79f13ad3297ad97fa5e42283c0b1a3a038",
+    "localization/fonts/vendor/serbian-roles/OpenSans-OFL.txt": "fbbbcfef55318de350562559b671360de6d597112ecc5c73881b05092db89602",
+    "localization/fonts/vendor/serbian-roles/Roboto-LICENSE.txt": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "localization/fonts/vendor/serbian-roles/Roboto-Regular.ttf": "56a45233d29f11b4dfb86d248e921939d115778f87325e7ae8cc108383d6664d",
+    "localization/fonts/vendor/serbian-roles/Lato-OFL.txt": "74ba064d03f1f1c4a952da936c3eb71866c34404916734de3cae73b34357e59e",
+    "localization/fonts/vendor/serbian-roles/MarckScript-Regular.ttf": "504de8cc6f919163bc9afb67b9bc208d258230c5e8d00cb82ec52474f9fafc3b",
+    "localization/fonts/vendor/serbian-roles/RobotoCondensed-Regular.ttf": "a9603db0f52e244064de480253ab7f48e6c21c22e24528207cab06d39abc7bb7",
+    "localization/fonts/vendor/serbian-roles/OpenSans.ttf": "36643644f318a812aab2d2ed3bb98f8cf0872527f835fe9398d95fe6b9adb878",
+    "localization/fonts/vendor/serbian-roles/RobotoSlab-LICENSE.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "localization/assets/fonts/sharedassets0.assets/97.ttf": "3b7a6691d978e81adfc92913cdfae58973151985b072df2a1b119ea937ba917e",
+    "localization/assets/fonts/sharedassets0.assets/96.ttf": "9287925cae90ac480804094ff0876832065e2db116470da1f524d79ed9c18b70",
+    "localization/assets/fonts/sharedassets0.assets/95.ttf": "b6a38ddfb6b7d92a644da3a175cab3858438b3c791486aeeca2094a611430f27"
+  },
+  "sources": {
+    "Roboto-Regular.ttf": "https://raw.githubusercontent.com/googlefonts/roboto-2/main/src/hinted/Roboto-Regular.ttf",
+    "RobotoCondensed-Regular.ttf": "https://raw.githubusercontent.com/googlefonts/roboto-2/main/src/hinted/RobotoCondensed-Regular.ttf",
+    "Roboto-LICENSE.txt": "https://raw.githubusercontent.com/googlefonts/roboto-2/main/LICENSE",
+    "OpenSans.ttf": "https://raw.githubusercontent.com/google/fonts/main/ofl/opensans/OpenSans%5Bwdth,wght%5D.ttf",
+    "OpenSans-OFL.txt": "https://raw.githubusercontent.com/google/fonts/main/ofl/opensans/OFL.txt",
+    "Lato-Black.ttf": "https://raw.githubusercontent.com/google/fonts/main/ofl/lato/Lato-Black.ttf",
+    "Lato-OFL.txt": "https://raw.githubusercontent.com/google/fonts/main/ofl/lato/OFL.txt",
+    "RobotoSlab.ttf": "https://raw.githubusercontent.com/google/fonts/main/apache/robotoslab/RobotoSlab%5Bwght%5D.ttf",
+    "RobotoSlab-LICENSE.txt": "https://raw.githubusercontent.com/google/fonts/main/apache/robotoslab/LICENSE.txt",
+    "MarckScript-Regular.ttf": "https://raw.githubusercontent.com/google/fonts/main/ofl/marckscript/MarckScript-Regular.ttf",
+    "MarckScript-OFL.txt": "https://raw.githubusercontent.com/google/fonts/main/ofl/marckscript/OFL.txt"
+  }
+}

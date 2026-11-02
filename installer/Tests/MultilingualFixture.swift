@@ -2,47 +2,51 @@ import Foundation
 
 @main
 struct MultilingualFixture {
-    static func snapshot(_ root: URL) throws -> [String: String] {
-        let files = FileManager.default.enumerator(at: root, includingPropertiesForKeys: [.isRegularFileKey,.isSymbolicLinkKey])!
-        var result = [String: String]()
-        for case let file as URL in files {
-            let key = String(file.path.dropFirst(root.path.count + 1))
-            let flags = try file.resourceValues(forKeys: [.isRegularFileKey,.isSymbolicLinkKey])
-            if flags.isSymbolicLink == true { result[key] = "symlink:" + (try FileManager.default.destinationOfSymbolicLink(atPath: file.path)) }
-            else if flags.isRegularFile == true { result[key] = try InstallerCore.hash(file) }
-        }
-        return result
-    }
     static func main() throws {
-        let args = CommandLine.arguments
-        precondition(args.count == 5 || (args.count == 6 && args[5] == "--resume"))
-        let source = URL(fileURLWithPath: args[1]).standardizedFileURL
-        let payload = URL(fileURLWithPath: args[2]).standardizedFileURL
-        let output = URL(fileURLWithPath: args[3]).standardizedFileURL
-        let catalog = try LanguageCatalog.load(payload)
-        let locales = args[4] == "all" ? catalog.languages.map(\.siteLocale) : args[4].split(separator: ",").map(String.init)
-        let resuming = args.count == 6
-        precondition(resuming || !FileManager.default.fileExists(atPath: output.path))
-        let original = try snapshot(source), destination = output.appendingPathComponent("This Is the Police VN Revival.app")
+        let a = CommandLine.arguments
+        precondition(a.count == 5)
+        let game = URL(fileURLWithPath: a[1]).standardizedFileURL
+        let payload = URL(fileURLWithPath: a[2]).standardizedFileURL
+        let output = URL(fileURLWithPath: a[3]).standardizedFileURL
+        let fm = FileManager.default
+        precondition(!fm.fileExists(atPath: output.path))
+        try fm.createDirectory(at: output, withIntermediateDirectories: true)
+        let library = try LanguageCatalog.load(payload)
+        let locales = a[4] == "all" ? library.languages.map(\.siteLocale) : a[4].split(separator: ",").map(String.init)
+        // File identity and modification time detect copying or edits without hashing
+        // unrelated gigabytes of art. Exact hashes cover every changed file/backup.
+        var untouched = [String: [String]]()
+        let paths = Set(try library.package(for: locales[0], at: payload).entries.map(\.path))
+        for case let file as URL in fm.enumerator(at: game, includingPropertiesForKeys: [.isRegularFileKey])! {
+            let name = String(file.path.dropFirst(game.path.count + 1))
+            if name.hasPrefix(InstallerCore.metadata + "/") || paths.contains(name) { continue }
+            let attrs = try fm.attributesOfItem(atPath: file.path)
+            if attrs[.type] as? FileAttributeType == .typeRegular {
+                untouched[name] = [String(describing: attrs[.size]!), String(describing: attrs[.systemFileNumber]!), String(describing: attrs[.modificationDate]!)]
+            }
+        }
         var results = [[String: Any]]()
         for locale in locales {
-            let package = try catalog.package(for: locale, at: payload)
-            _ = try InstallerCore(destination: destination).install(source: source, payload: payload, package: package, library: catalog)
-            let installed = try snapshot(destination)
-            for entry in package.entries { precondition(installed[entry.path] == entry.outputSha256) }
-            let selected = Set(package.entries.map(\.path))
-            for (name,digest) in original where !selected.contains(name) { precondition(installed[name] == digest, "Original file changed: " + name) }
-            let installedLibrary = destination.appendingPathComponent("Contents/Resources/VNRevivalLanguages")
-            precondition(!FileManager.default.fileExists(atPath: installedLibrary.path))
-            let record = try JSONSerialization.jsonObject(with: Data(contentsOf: destination.appendingPathComponent("manifest.json"))) as! [String: Any]
-            precondition(record["siteLocale"] as? String == locale && record["runtimeLocale"] as? String == package.runtimeLocale)
-            results.append(["locale": locale, "outputsExact": true, "onlySelectedLanguageInstalled": true, "selectedPairPersisted": true, "unselectedSourceFilesExact": true])
-            print("Installed and verified \(locale) (\(results.count)/\(locales.count))")
+            let package = try library.package(for: locale, at: payload)
+            let start = Date()
+            let installed = try InstallerCore().install(source: game, payload: payload, package: package, library: library)
+            precondition(installed == game)
+            for e in package.entries {
+                let actual = try InstallerCore.hash(game.appendingPathComponent(e.path)); precondition(actual == e.outputSha256)
+                if let original = e.sourceSha256 { let saved = try InstallerCore.hash(game.appendingPathComponent(InstallerCore.metadata + "/originals/" + e.path)); precondition(saved == original) }
+            }
+            for (name, values) in untouched {
+                let attrs = try fm.attributesOfItem(atPath: game.appendingPathComponent(name).path)
+                precondition(values == [String(describing: attrs[.size]!), String(describing: attrs[.systemFileNumber]!), String(describing: attrs[.modificationDate]!)], "Unselected original changed: " + name)
+            }
+            precondition(!fm.fileExists(atPath: game.appendingPathComponent("Contents/Resources/VNRevivalLanguages").path))
+            let state = try JSONSerialization.jsonObject(with: Data(contentsOf: game.appendingPathComponent(InstallerCore.metadata + "/state.json"))) as! [String: Any]
+            precondition(state["siteLocale"] as? String == locale && state["runtimeLocale"] as? String == package.runtimeLocale)
+            results.append(["locale": locale, "outputsExact": true, "originalBackupsExact": true, "sameGamePath": true, "unchangedFileIdentities": untouched.count, "seconds": Date().timeIntervalSince(start)])
+            print("Installed and verified \(locale) directly in \(game.path)")
         }
-        let sourceAfter = try snapshot(source)
-        precondition(sourceAfter == original, "Source installation changed")
-        let receipt: [String: Any] = ["status": "pass", "source": source.path, "installedApp": destination.path, "catalogSha256": catalog.fingerprint!, "sourceUnchanged": true, "sourceInventory": original, "sourceFileCount": original.count, "resumedExistingOwnedCopy": resuming, "results": results,
-            "boundary": "Real installer core, actual game inputs and system bspatch; all unchanged source files and only the selected locale installed and verified. Does not launch Unity or test GUI."]
-        try JSONSerialization.data(withJSONObject: receipt, options: [.prettyPrinted,.sortedKeys]).write(to: output.appendingPathComponent("install-checks.json"))
+        let receipt: [String: Any] = ["status": "pass", "installedGame": game.path, "catalogSha256": library.fingerprint!, "results": results,
+            "boundary": "Real GOG game resources, system bspatch, per-file backups, in-place publication and unselected file identities. Does not launch Unity or exercise GUI."]
+        try JSONSerialization.data(withJSONObject: receipt, options: [.prettyPrinted, .sortedKeys]).write(to: output.appendingPathComponent("install-checks.json"))
     }
 }

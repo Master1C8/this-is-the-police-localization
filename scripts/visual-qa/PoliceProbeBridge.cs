@@ -75,7 +75,8 @@ public static class PoliceProbeBridge
         File.Delete(request);
         try
         {
-            if (command.StartsWith("protocol:")) ScreenshotProtocol.Process(root,command);
+            if (command.StartsWith("direction:")) { RequireReadyMenu(); DirectionContracts.Process(root,command); }
+            else if (command.StartsWith("protocol:")) ScreenshotProtocol.Process(root,command);
             else if (command == "snapshot")
             {
                 var s = new StringBuilder();

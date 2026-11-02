@@ -1,0 +1,20 @@
+{
+  "authorizedScope": "Repair original-language RTL regression and replace both published installers; previous owner publication authorization retained.",
+  "github": {
+    "account": "Master1C8",
+    "repositoryVerifiedPrivate": true,
+    "storedProjectLinkDryRun": "No content changes",
+    "projectLinkManifestSha256": "b952640fa216100f9ce6da8a8a0b9f89605aabcf7252ccd027ff050f3a83e3cc",
+    "localGitIntentionallyAbsent": true,
+    "sourceCommit": null
+  },
+  "modelUsage": {
+    "verificationLog": "localization/checks/direction-repair-20261024/usage-plan.log",
+    "action": "SKIP; exact existing confirmed records reused",
+    "records": 46,
+    "scope": "Previously measured translation and editorial work, unchanged in repaired artifacts.",
+    "newEngineeringUsage": "Not measured by this publication manifest; no invented telemetry or duplicated rows."
+  },
+  "runtimeEvidence": "localization/checks/direction-repair-20261024/result.json",
+  "runtimeEvidenceSha256": "ea223108c40763f828ea67818f1ab850070c8c203ee5ed3bdc03019c91ff5273"
+}

@@ -21,6 +21,7 @@ def main():
     names=['resources.assets','level5','level12','level13','level18','level20','Managed/UnityEngine.dll','Managed/Assembly-CSharp.dll']
     for name in names+['globalgamemanagers']:
         p=source/'Contents/Resources/Data'/name;p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(('original '+name).encode())
+    (source/'owner-save.sav').write_text('preserve my save')
     exe=source/'Contents/MacOS/Police';exe.parent.mkdir(parents=True);exe.write_bytes(b'fixture-not-executable')
     license=payload/'LICENSES/OFL.txt';license.parent.mkdir();license.write_text('Synthetic test license\n')
     identity={'executableSha256':sha(exe),'globalGameManagersSha256':sha(source/'Contents/Resources/Data/globalgamemanagers')}
@@ -43,4 +44,7 @@ def main():
     binary=root/'checks'
     subprocess.run(['/usr/bin/swiftc','-O','-whole-module-optimization','-j1','-target','arm64-apple-macosx14.0',str(ROOT/'installer/Sources/InstallerCore.swift'),str(ROOT/'installer/Sources/LanguageCatalog.swift'),str(ROOT/'installer/Tests/LanguageChecks.swift'),'-o',str(binary)],check=True)
     subprocess.run([str(binary),str(root)],check=True)
+    process_binary=root/'process-checks'
+    subprocess.run(['/usr/bin/swiftc','-O','-whole-module-optimization','-j1','-target','arm64-apple-macosx14.0',str(ROOT/'installer/Sources/InstallerCore.swift'),str(ROOT/'installer/Sources/LanguageCatalog.swift'),str(ROOT/'installer/Tests/CoreChecks.swift'),'-o',str(process_binary)],check=True)
+    subprocess.run([str(process_binary),str(root)],check=True)
 if __name__=='__main__':main()
