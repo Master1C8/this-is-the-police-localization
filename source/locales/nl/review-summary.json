@@ -1,0 +1,474 @@
+{
+  "schemaVersion": 1,
+  "locale": "nl",
+  "status": "needs-owner-decisions",
+  "entries": 80,
+  "createdAt": "2026-10-20T19:12:45.041754+00:00",
+  "source": {
+    "path": "/Users/antonkrutov/Desktop/This is police/tasks/glossaries/runs/parallel-sol-20261021/source-80.json",
+    "rawSha256": "f763ac1a3cc869a123464834b35687c1d3e1d23b37758eb98b7579b8043e28cd",
+    "cliFingerprint": "1ac8f64c523d866e6af1b579d1b23256c5bdc0bc0405fb331ba46079f70c38da",
+    "authority": "Owner-selected exact curated 80-entry source; historical larger-source editorial acceptance is not claimed."
+  },
+  "target": {
+    "path": "/Users/antonkrutov/Desktop/This is police/source/locales/nl/glossary-translations.json",
+    "sha256": "a2dd19d56dce47b6496b19f6320e90e1b1b9b8592d8c8d4958da978ae652567b",
+    "orderedIds": [
+      "jack-boyd",
+      "stewart-rogers",
+      "francis-kendrick",
+      "christopher-sand",
+      "vicus-varga",
+      "laura-boyd",
+      "sally-markham",
+      "lana-berman",
+      "troy-starr",
+      "kevin-paulsen",
+      "eugene-chaffee",
+      "mr-fry",
+      "freeburg",
+      "city-hall",
+      "sands",
+      "vargas",
+      "prosecutors-office",
+      "professionalism",
+      "stripes",
+      "officer",
+      "detective",
+      "swat",
+      "paddy-wagon",
+      "job-slot",
+      "investigation",
+      "frame",
+      "snitch",
+      "informant",
+      "municipal-assignment",
+      "mafia-assignment",
+      "crime-trap",
+      "investigation-trap",
+      "hearing",
+      "political-views",
+      "assault-operation",
+      "assaulter",
+      "breacher",
+      "water-assaulter",
+      "mercutio-pond",
+      "iago-stadium",
+      "chaffee-house",
+      "st-johns-cathedral",
+      "university-of-freeburg",
+      "museum-of-feelings",
+      "corn-monument",
+      "atticus-tower",
+      "bank-of-freeburg",
+      "rubinovich-casino",
+      "brodvell-asylum",
+      "desire-park",
+      "diamond-dogs",
+      "freeburg-tribune",
+      "red-masks",
+      "atala-funeral-home",
+      "keylesses",
+      "the-church-gang",
+      "snow-warriors",
+      "pagangsters",
+      "wheels-of-empire",
+      "uterus-magna",
+      "traveling-circus",
+      "guardian-angels",
+      "flesh-and-bone",
+      "emma",
+      "martin-stett",
+      "ethan-palmer",
+      "kruchinsky",
+      "steve",
+      "agent-avrahami",
+      "agent-roberts",
+      "original-dentist",
+      "jordan-dawson",
+      "ron-atticus",
+      "bishop-of-freeburg",
+      "atticus-corp",
+      "labor-union",
+      "church-institution",
+      "copcake",
+      "jackass-comic",
+      "eleonora-waterbury"
+    ],
+    "fields": [
+      "term",
+      "meaning"
+    ]
+  },
+  "review": {
+    "reviewer": "Assigned translator; both layers are author self-reviews, with no independent reviewer or external translation service.",
+    "layers": [
+      {
+        "layer": 1,
+        "receipt": "/Users/antonkrutov/Desktop/This is police/source/locales/nl/review-layer1.json",
+        "receiptSha256": "daa3fc63dede93a95b9cde4c42c87bc2c04632aa24ae824483960e0750630c42",
+        "fidelityEntries": 80,
+        "nativeReadEntries": 80,
+        "fieldsPerEntry": [
+          "term",
+          "meaning"
+        ]
+      },
+      {
+        "layer": 2,
+        "receipt": "/Users/antonkrutov/Desktop/This is police/source/locales/nl/review-layer2.json",
+        "receiptSha256": "a6324d9a172a9926454ae4db3723be2d4bb85fc3585fe587880a922e44dcbf5a",
+        "fidelityEntries": 80,
+        "nativeReadEntries": 80,
+        "fieldsPerEntry": [
+          "term",
+          "meaning"
+        ]
+      }
+    ],
+    "corrections": [
+      {
+        "id": "lana-berman",
+        "field": "meaning",
+        "finding": "Draft deputy chief prosecutor added an unsupported chief rank.",
+        "repair": "Plaatsvervangend aanklager die hoofdaanklager wil worden"
+      },
+      {
+        "id": "atticus-corp",
+        "field": "term",
+        "finding": "Draft Atticus omitted the corporation category.",
+        "repair": "Atticusconcern"
+      },
+      {
+        "id": "ron-atticus",
+        "field": "meaning",
+        "finding": "Atticus reference needed the repaired company term.",
+        "repair": "Hoofd van het Atticusconcern."
+      },
+      {
+        "id": "labor-union",
+        "field": "meaning",
+        "finding": "Draft wording for police employment services was cumbersome.",
+        "repair": "diensten rond politiebanen en politiek"
+      }
+    ],
+    "repairClosureIds": [
+      "lana-berman",
+      "prosecutors-office",
+      "hearing",
+      "ron-atticus",
+      "atticus-corp",
+      "atticus-tower",
+      "labor-union",
+      "job-slot",
+      "officer",
+      "detective",
+      "municipal-assignment",
+      "political-views"
+    ],
+    "secondLayerNewObjectiveFindings": [],
+    "objectiveFindingsRemaining": [],
+    "conceptClosure": "Full-target readings covered all inflections and references, including prosecutor ranks; Atticus; original/copycat Dentist and concealment timing; both Churches; police staff statistics and job roles; snitch versus informant; honorifics; established versus unknown gender/pronouns; cop/cupcake wordplay. Layer 1 additionally reread the 12-ID repair closure bilingually."
+  },
+  "editorialFindings": [
+    {
+      "decisionId": "copcake",
+      "status": "pending-owner",
+      "affectedIds": [
+        "copcake"
+      ],
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "finding": "Meaningful-name rendering requires owner selection; concrete proposal, alternatives where viable and tradeoffs are in decisions.json.",
+      "blocksFinalAcceptance": true
+    },
+    {
+      "decisionId": "original-dentist",
+      "status": "pending-owner",
+      "affectedIds": [
+        "original-dentist",
+        "ethan-palmer",
+        "jordan-dawson"
+      ],
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "finding": "Meaningful-name rendering requires owner selection; concrete proposal, alternatives where viable and tradeoffs are in decisions.json.",
+      "blocksFinalAcceptance": true
+    },
+    {
+      "decisionId": "jackass-comic",
+      "status": "pending-owner",
+      "affectedIds": [
+        "jackass-comic"
+      ],
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "finding": "Meaningful-name rendering requires owner selection; concrete proposal, alternatives where viable and tradeoffs are in decisions.json.",
+      "blocksFinalAcceptance": true
+    },
+    {
+      "decisionId": "pagangsters",
+      "status": "pending-owner",
+      "affectedIds": [
+        "pagangsters"
+      ],
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "finding": "Meaningful-name rendering requires owner selection; concrete proposal, alternatives where viable and tradeoffs are in decisions.json.",
+      "blocksFinalAcceptance": true
+    },
+    {
+      "decisionId": "keylesses",
+      "status": "pending-owner",
+      "affectedIds": [
+        "keylesses"
+      ],
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "finding": "Meaningful-name rendering requires owner selection; concrete proposal, alternatives where viable and tradeoffs are in decisions.json.",
+      "blocksFinalAcceptance": true
+    },
+    {
+      "decisionId": "the-church-gang",
+      "status": "pending-owner",
+      "affectedIds": [
+        "the-church-gang",
+        "church-institution",
+        "bishop-of-freeburg"
+      ],
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "finding": "Meaningful-name rendering requires owner selection; concrete proposal, alternatives where viable and tradeoffs are in decisions.json.",
+      "blocksFinalAcceptance": true
+    },
+    {
+      "decisionId": "red-masks",
+      "status": "pending-owner",
+      "affectedIds": [
+        "red-masks"
+      ],
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "finding": "Meaningful-name rendering requires owner selection; concrete proposal, alternatives where viable and tradeoffs are in decisions.json.",
+      "blocksFinalAcceptance": true
+    },
+    {
+      "decisionId": "snow-warriors",
+      "status": "pending-owner",
+      "affectedIds": [
+        "snow-warriors"
+      ],
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "finding": "Meaningful-name rendering requires owner selection; concrete proposal, alternatives where viable and tradeoffs are in decisions.json.",
+      "blocksFinalAcceptance": true
+    },
+    {
+      "decisionId": "wheels-of-empire",
+      "status": "pending-owner",
+      "affectedIds": [
+        "wheels-of-empire"
+      ],
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "finding": "Meaningful-name rendering requires owner selection; concrete proposal, alternatives where viable and tradeoffs are in decisions.json.",
+      "blocksFinalAcceptance": true
+    },
+    {
+      "decisionId": "traveling-circus",
+      "status": "pending-owner",
+      "affectedIds": [
+        "traveling-circus"
+      ],
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "finding": "Meaningful-name rendering requires owner selection; concrete proposal, alternatives where viable and tradeoffs are in decisions.json.",
+      "blocksFinalAcceptance": true
+    },
+    {
+      "decisionId": "guardian-angels",
+      "status": "pending-owner",
+      "affectedIds": [
+        "guardian-angels"
+      ],
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "finding": "Meaningful-name rendering requires owner selection; concrete proposal, alternatives where viable and tradeoffs are in decisions.json.",
+      "blocksFinalAcceptance": true
+    },
+    {
+      "decisionId": "flesh-and-bone",
+      "status": "pending-owner",
+      "affectedIds": [
+        "flesh-and-bone"
+      ],
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "finding": "Meaningful-name rendering requires owner selection; concrete proposal, alternatives where viable and tradeoffs are in decisions.json.",
+      "blocksFinalAcceptance": true
+    },
+    {
+      "decisionId": "diamond-dogs",
+      "status": "pending-owner",
+      "affectedIds": [
+        "diamond-dogs"
+      ],
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "finding": "Meaningful-name rendering requires owner selection; concrete proposal, alternatives where viable and tradeoffs are in decisions.json.",
+      "blocksFinalAcceptance": true
+    },
+    {
+      "decisionId": "desire-park",
+      "status": "pending-owner",
+      "affectedIds": [
+        "desire-park"
+      ],
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "finding": "Meaningful-name rendering requires owner selection; concrete proposal, alternatives where viable and tradeoffs are in decisions.json.",
+      "blocksFinalAcceptance": true
+    },
+    {
+      "decisionId": "museum-of-feelings",
+      "status": "pending-owner",
+      "affectedIds": [
+        "museum-of-feelings"
+      ],
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "finding": "Meaningful-name rendering requires owner selection; concrete proposal, alternatives where viable and tradeoffs are in decisions.json.",
+      "blocksFinalAcceptance": true
+    },
+    {
+      "decisionId": "corn-monument",
+      "status": "pending-owner",
+      "affectedIds": [
+        "corn-monument"
+      ],
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "finding": "Meaningful-name rendering requires owner selection; concrete proposal, alternatives where viable and tradeoffs are in decisions.json.",
+      "blocksFinalAcceptance": true
+    },
+    {
+      "decisionId": "chaffee-house",
+      "status": "pending-owner",
+      "affectedIds": [
+        "chaffee-house"
+      ],
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "finding": "Meaningful-name rendering requires owner selection; concrete proposal, alternatives where viable and tradeoffs are in decisions.json.",
+      "blocksFinalAcceptance": true
+    },
+    {
+      "decisionId": "atala-funeral-home",
+      "status": "pending-owner",
+      "affectedIds": [
+        "atala-funeral-home"
+      ],
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "finding": "Meaningful-name rendering requires owner selection; concrete proposal, alternatives where viable and tradeoffs are in decisions.json.",
+      "blocksFinalAcceptance": true
+    }
+  ],
+  "pendingDecisions": [
+    "copcake",
+    "original-dentist",
+    "jackass-comic",
+    "pagangsters",
+    "keylesses",
+    "the-church-gang",
+    "red-masks",
+    "snow-warriors",
+    "wheels-of-empire",
+    "traveling-circus",
+    "guardian-angels",
+    "flesh-and-bone",
+    "diamond-dogs",
+    "desire-park",
+    "museum-of-feelings",
+    "corn-monument",
+    "chaffee-house",
+    "atala-funeral-home"
+  ],
+  "validation": [
+    {
+      "command": "vnrevival glossary guide",
+      "result": "Read workflow guidance."
+    },
+    {
+      "command": "vnrevival glossary work this-is-the-police nl",
+      "result": "Canonical 80-entry source inspected; canonical Dutch coverage was absent at time of check, expected before coordinator integration. This is not an isolated-output validation failure."
+    },
+    {
+      "command": "vnrevival glossary check",
+      "exitCode": 0,
+      "result": "Canonical repository check passed and confirmed the pinned 80-entry source fingerprint. It does not validate this unintegrated target."
+    },
+    {
+      "command": "vnrevival glossary size --file source-80.json --working-file nl/glossary-translations.json --json",
+      "exitCode": 0,
+      "sourceReferenceTokens": 2148,
+      "sourceRawTokens": 4314,
+      "targetRawTokens": 2707,
+      "encoding": "o200k_base",
+      "notice": "info; no size-driven compression indicated"
+    },
+    {
+      "command": "Focused isolated JSON/hash/linkage checks",
+      "result": "Passed: exact nl envelope, all 80 IDs in source order, exact term/meaning fields, nonempty strings, protected labels, identical Church terms, Dentist cross-references, source and target hashes, 80-entry receipt coverage."
+    }
+  ],
+  "validationAccounting": "An initial metadata probe treated the source array as an object and failed after printing its shape. The subsequent corrected array-aware structural check passed. No glossary wording or source data was generated by validation scripts.",
+  "integration": "Isolated deliverable only. Coordinator owns integration and Git operations. No shared file, source, Git index or production operation was changed by this assignment.",
+  "usage": {
+    "requestInputTokens": null,
+    "cachedInputTokens": null,
+    "requestOutputTokens": null,
+    "requestTotalTokens": null,
+    "note": "Per-request telemetry is unavailable; unknown is not zero. File tokenizer counts above are artifact measurements, not request usage."
+  },
+  "limitations": [
+    "Owner decisions remain pending; translated and reviewed does not mean finally accepted.",
+    "Canonical target integration and post-integration validation belong to the coordinator."
+  ]
+}

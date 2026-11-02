@@ -1,0 +1,273 @@
+{
+  "schemaVersion": 1,
+  "locale": "zh-TW",
+  "status": "needs-owner-decisions",
+  "entries": 80,
+  "createdAt": "2026-10-20T18:52:21.926779+00:00",
+  "artifact": "/Users/antonkrutov/Desktop/This is police/source/locales/zh-TW/glossary-translations.json",
+  "source": {
+    "file": "/Users/antonkrutov/Desktop/This is police/tasks/glossaries/runs/parallel-sol-20261021/source-80.json",
+    "rawSha256": "f763ac1a3cc869a123464834b35687c1d3e1d23b37758eb98b7579b8043e28cd",
+    "cliFingerprint": "1ac8f64c523d866e6af1b579d1b23256c5bdc0bc0405fb331ba46079f70c38da",
+    "authority": "Owner directly selected and published this exact curated 80-entry English universe. No assertion that the former 622/881-entry preparation passed its historical editorial gates."
+  },
+  "targetRawSha256": "6de8ff04884228561e20e210ee7685e3cb5aa9852ab421ef93e247eaf9a4735d",
+  "coverage": {
+    "entryIds": [
+      "jack-boyd",
+      "stewart-rogers",
+      "francis-kendrick",
+      "christopher-sand",
+      "vicus-varga",
+      "laura-boyd",
+      "sally-markham",
+      "lana-berman",
+      "troy-starr",
+      "kevin-paulsen",
+      "eugene-chaffee",
+      "mr-fry",
+      "freeburg",
+      "city-hall",
+      "sands",
+      "vargas",
+      "prosecutors-office",
+      "professionalism",
+      "stripes",
+      "officer",
+      "detective",
+      "swat",
+      "paddy-wagon",
+      "job-slot",
+      "investigation",
+      "frame",
+      "snitch",
+      "informant",
+      "municipal-assignment",
+      "mafia-assignment",
+      "crime-trap",
+      "investigation-trap",
+      "hearing",
+      "political-views",
+      "assault-operation",
+      "assaulter",
+      "breacher",
+      "water-assaulter",
+      "mercutio-pond",
+      "iago-stadium",
+      "chaffee-house",
+      "st-johns-cathedral",
+      "university-of-freeburg",
+      "museum-of-feelings",
+      "corn-monument",
+      "atticus-tower",
+      "bank-of-freeburg",
+      "rubinovich-casino",
+      "brodvell-asylum",
+      "desire-park",
+      "diamond-dogs",
+      "freeburg-tribune",
+      "red-masks",
+      "atala-funeral-home",
+      "keylesses",
+      "the-church-gang",
+      "snow-warriors",
+      "pagangsters",
+      "wheels-of-empire",
+      "uterus-magna",
+      "traveling-circus",
+      "guardian-angels",
+      "flesh-and-bone",
+      "emma",
+      "martin-stett",
+      "ethan-palmer",
+      "kruchinsky",
+      "steve",
+      "agent-avrahami",
+      "agent-roberts",
+      "original-dentist",
+      "jordan-dawson",
+      "ron-atticus",
+      "bishop-of-freeburg",
+      "atticus-corp",
+      "labor-union",
+      "church-institution",
+      "copcake",
+      "jackass-comic",
+      "eleonora-waterbury"
+    ],
+    "fields": [
+      "term",
+      "meaning"
+    ],
+    "layers": 2,
+    "reviewType": "Two complete author self-review layers; not independent reviews",
+    "eachLayer": [
+      "Every English/Chinese term and meaning compared for fidelity",
+      "Separate complete native Traditional Chinese read",
+      "All relevant concept occurrences and cross-references inspected",
+      "Objective repairs followed by both-dimension semantic closure rereads"
+    ],
+    "currentHashCoverage": "80/80 in each layer, verified by entry hashes and immutable receipt chains",
+    "objectiveFindingsRemaining": 0,
+    "ownerApprovalPendingAffectedEntries": [
+      "museum-of-feelings",
+      "desire-park",
+      "diamond-dogs",
+      "red-masks",
+      "keylesses",
+      "the-church-gang",
+      "snow-warriors",
+      "pagangsters",
+      "wheels-of-empire",
+      "traveling-circus",
+      "guardian-angels",
+      "flesh-and-bone",
+      "ethan-palmer",
+      "original-dentist",
+      "jordan-dawson",
+      "bishop-of-freeburg",
+      "church-institution",
+      "copcake",
+      "jackass-comic"
+    ],
+    "finalAccepted": false
+  },
+  "corrections": {
+    "layer1": [
+      "officer dispatch wording",
+      "SWAT support deployment wording",
+      "snitch police-personnel idiom",
+      "political allegiance: remove added power qualifier",
+      "Assault homonym: locate same-name relationship in original English",
+      "Flesh and Bone: make bone explicit",
+      "Snow Warriors: avoid adding terrain",
+      "copcake: make English blend explanation explicit"
+    ],
+    "layer2": [
+      "Martin: explicit Jack possessive and replacement of Kendrick"
+    ],
+    "closureEvidence": "Layer 1 baseline plus 27-entry closure, then five-entry deputy closure; layer 2 fresh all-80 paired and target-only reads, then separate five-entry deputy closure. See immutable receipt chain."
+  },
+  "pendingDecisions": [
+    "copcake",
+    "original-dentist",
+    "jackass-comic",
+    "pagangsters",
+    "keylesses",
+    "flesh-and-bone",
+    "diamond-dogs",
+    "desire-park",
+    "museum-of-feelings",
+    "red-masks",
+    "the-church-gang",
+    "snow-warriors",
+    "wheels-of-empire",
+    "traveling-circus",
+    "guardian-angels"
+  ],
+  "decisionRecord": "decisions.json",
+  "decisionStatus": "All 15 proposals are pending-owner, affecting 19 entries. Native alternatives, source meanings, tradeoffs and recommendations are recorded; no Russian choices reused as approval.",
+  "validation": [
+    {
+      "command": "/Users/antonkrutov/Desktop/SiteForMods/vnrevival glossary guide",
+      "result": "Read before translation; standalone glossary workflow applied."
+    },
+    {
+      "command": "/Users/antonkrutov/Desktop/SiteForMods/vnrevival glossary work this-is-the-police zh-TW",
+      "result": "80-entry source confirmed; missing canonical zh-TW coverage expected before coordinator integration."
+    },
+    {
+      "command": "vnrevival glossary check this-is-the-police",
+      "exitCode": 1,
+      "result": "Initial invocation rejected: check accepts no game or locale. No artifact mutation."
+    },
+    {
+      "command": "/Users/antonkrutov/Desktop/SiteForMods/vnrevival glossary check",
+      "exitCode": 0,
+      "result": "All canonical bundles valid; this-is-the-police has 80 en entries and canonical source fingerprint matches the pin. Does not validate isolated zh-TW semantic quality or integration."
+    },
+    {
+      "command": "vnrevival glossary size --file <pinned-source> --working-file <isolated-target> --json",
+      "exitCode": 0,
+      "result": "See size-measurement.json."
+    },
+    {
+      "command": "Local strict JSON/schema/order/native-script/protected-literal/decision-link checks",
+      "result": "Pass; 80 IDs in original order, exactly term/meaning fields, three protected Latin literal occurrences."
+    },
+    {
+      "command": "Final source/target/entry/decision/receipt-chain hash-link verification",
+      "result": "Pass for both current 80-entry layers."
+    }
+  ],
+  "size": {
+    "encoding": "o200k_base, js-tiktoken 1.0.21",
+    "sourceCompactReferenceTokens": 2148,
+    "sourceRawTokens": 4314,
+    "draftTargetRawTokens": 3008,
+    "finalTargetRawTokens": 2846,
+    "targetTokenDelta": -162,
+    "finalTargetBytes": 9147,
+    "notice": "info: no size-driven compression indicated",
+    "scope": "Local text counts only; formatting and editorial edits affect raw file delta. Not request or billed usage."
+  },
+  "requestUsage": {
+    "inputTokens": null,
+    "cachedInputTokens": null,
+    "outputTokens": null,
+    "totalTokens": null,
+    "status": "unknown: per-request telemetry not exposed; no invented zero or text-length estimate",
+    "subagents": "None used"
+  },
+  "delivery": {
+    "scope": "Isolated worker deliverable only",
+    "integration": "Coordinator-owned and not performed",
+    "publication": "Not performed",
+    "gitOperations": "None",
+    "otherLocales": "Not read as translation pivots or written",
+    "sourceDiscoveryOrGameTextTranslation": "Not performed"
+  },
+  "artifacts": [
+    {
+      "file": "glossary-translations.json",
+      "sha256": "6de8ff04884228561e20e210ee7685e3cb5aa9852ab421ef93e247eaf9a4735d"
+    },
+    {
+      "file": "decisions.json",
+      "sha256": "2949476b2c1c04786f71e9a3a102c115bfa072445aaec10659917326b880a801"
+    },
+    {
+      "file": "review-layer1.json",
+      "sha256": "81b4438c46f471d7250a85684b9b66a840559c893c59c8e1c9ccd3a1d6fa44b3"
+    },
+    {
+      "file": "review-layer2.json",
+      "sha256": "00662a7e9b7183dab9a4ddcb8de32ec16ceab13b459aa929e503bfd11ff212e3"
+    },
+    {
+      "file": "review-layer1-baseline.json",
+      "sha256": "3d744fcdd6b38e850ac0aba16e75c1b496dbf37a7c560fb7558abf3466be737b"
+    },
+    {
+      "file": "review-layer1-before-deputy-repair.json",
+      "sha256": "daa2898a99565832011bffb79a484f1563e98c6d72f8f375c42ad90aed2e5f20"
+    },
+    {
+      "file": "review-layer2-baseline.json",
+      "sha256": "55172b78db0663f7a06f1098026fd9f275602f8225ef2f60ec6059bc4a389dcb"
+    },
+    {
+      "file": "isolated-validation.json",
+      "sha256": "b96d8c0789ad150d90fb83c73d110e0d7085104be4c587f9b194037694ef8183"
+    },
+    {
+      "file": "size-measurement.json",
+      "sha256": "3aa6ac4f687a44b387984c862c5396b09f45a2cb4e2bc4adf4a0d03ee62b7633"
+    }
+  ],
+  "remainingWork": [
+    "Owner chooses meaningful-name and wordplay renderings; affected entries remain needs-review.",
+    "If owner choices change target text, recheck the complete affected semantic closure in both review layers.",
+    "Coordinator performs canonical integration and any later authorized operations."
+  ]
+}

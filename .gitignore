@@ -23,7 +23,14 @@ localization/screenshots/*
 # Concurrent work outside the Russian delivery scope.
 localization/multilingual/
 localization/multilingual-prepare-failed-20261021/
-source/locales/
+source/locales/*/*
+!source/locales/*/decisions.json
+!source/locales/*/draft-corrections.json
+!source/locales/*/glossary-translations.json
+!source/locales/*/layer1-corrections.json
+!source/locales/*/review-correction-record.json
+!source/locales/*/review-layer1-owner-findings.json
+!source/locales/*/review-summary.json
 tasks/
 
 # Historical build archives; final delivery archives are explicitly tracked.

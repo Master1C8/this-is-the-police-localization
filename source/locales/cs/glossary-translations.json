@@ -1,0 +1,324 @@
+{
+  "cs": {
+    "jack-boyd": {
+      "term": "Jack Boyd",
+      "meaning": "Muž; zájmeno „on“. Hráčská postava a policejní náčelník Freeburgu, na začátku čerstvě šedesátiletý. Drsné, sarkastické vyprávění v první osobě."
+    },
+    "stewart-rogers": {
+      "term": "Stewart Rogers",
+      "meaning": "Muž; zájmeno „on“. Starosta Freeburgu; obvykle oslovován jako starosta Rogers."
+    },
+    "francis-kendrick": {
+      "term": "Francis Kendrick",
+      "meaning": "Muž; zájmeno „on“. Na začátku Jackův zástupce."
+    },
+    "christopher-sand": {
+      "term": "Christopher G. Sand",
+      "meaning": "Muž; zájmeno „on“. Hlava zavedeného zločineckého klanu Sandových; formální, obřadná mluva."
+    },
+    "vicus-varga": {
+      "term": "Vicus Varga",
+      "meaning": "Muž; zájmeno „on“. Vůdce konkurenčního zločineckého klanu Vargových."
+    },
+    "laura-boyd": {
+      "term": "Laura Boydová",
+      "meaning": "Žena; zájmeno „ona“. Jackova odcizená manželka."
+    },
+    "sally-markham": {
+      "term": "Sally Markhamová",
+      "meaning": "Žena; zájmeno „ona“. Lauřina matka; oslovována jako paní Markhamová."
+    },
+    "lana-berman": {
+      "term": "Lana Bermanová",
+      "meaning": "Žena; zájmeno „ona“. Zástupkyně prokurátora usilující o post hlavní prokurátorky; zpočátku neznámá volající. Není totožná s Laurou Boydovou."
+    },
+    "troy-starr": {
+      "term": "Troy Starr",
+      "meaning": "Muž; zájmeno „on“. Asistent starosty Rogerse."
+    },
+    "kevin-paulsen": {
+      "term": "Kevin Paulsen",
+      "meaning": "Muž; zájmeno „on“. Navrhovaný nástupce Jacka ve funkci policejního náčelníka."
+    },
+    "eugene-chaffee": {
+      "term": "Eugene Chaffee / Robespierre",
+      "meaning": "Muž; zájmeno „on“. Rogersův politický vyzyvatel; zpočátku známý jako Robespierre. Zachovat pozdější odhalení totožnosti."
+    },
+    "mr-fry": {
+      "term": "Pan Fry",
+      "meaning": "Muž; zájmeno „on“. Zachovat oslovení pan, je-li použito; jeho jednání s Jackem jsou tajná."
+    },
+    "freeburg": {
+      "term": "Freeburg",
+      "meaning": "Město, v němž se hra odehrává."
+    },
+    "city-hall": {
+      "term": "Radnice",
+      "meaning": "Městská správa i její budova; podle kontextu rozlišovat instituci a budovu jako cíl útoku."
+    },
+    "sands": {
+      "term": "Sandovi",
+      "meaning": "Zločinecký klan Christophera G. Sanda."
+    },
+    "vargas": {
+      "term": "Vargovi",
+      "meaning": "Zločinecký klan Vicuse Vargy."
+    },
+    "prosecutors-office": {
+      "term": "Prokuratura",
+      "meaning": "Orgán veřejné žaloby."
+    },
+    "professionalism": {
+      "term": "Odbornost",
+      "meaning": "Ukazatel schopností zaměstnance, nikoli chování či zdvořilosti."
+    },
+    "stripes": {
+      "term": "Frčky",
+      "meaning": "Značky povýšení zaměstnance; interní klíč je „Badges“."
+    },
+    "officer": {
+      "term": "Policista",
+      "meaning": "Zaměstnanec policie vysílaný na výjezdy; odlišovat od detektiva."
+    },
+    "detective": {
+      "term": "Detektiv",
+      "meaning": "Zaměstnanec policie pověřený vyšetřováním."
+    },
+    "swat": {
+      "term": "Zásahová jednotka",
+      "meaning": "Specializovaná policejní jednotka vysílaná jako podpora."
+    },
+    "paddy-wagon": {
+      "term": "Policejní anton",
+      "meaning": "Policejní vozidlo k přepravě vězňů."
+    },
+    "job-slot": {
+      "term": "Služební místo",
+      "meaning": "Schválená personální kapacita pro policistu nebo detektiva."
+    },
+    "investigation": {
+      "term": "Vyšetřování",
+      "meaning": "Detektivní případ zahrnující důkazní obrázky a určení totožnosti podezřelého."
+    },
+    "frame": {
+      "term": "Obrázek",
+      "meaning": "Ilustrovaná verze událostí ve vyšetřování; vybrat správné obrázky a chronologicky je seřadit."
+    },
+    "snitch": {
+      "term": "Práskač",
+      "meaning": "Placený informátor z řad policejního personálu."
+    },
+    "informant": {
+      "term": "Informátor",
+      "meaning": "Zdroj informací pro vyšetřování nebo závěrečnou zteč."
+    },
+    "municipal-assignment": {
+      "term": "Úkol radnice",
+      "meaning": "Úkol zadaný radnicí."
+    },
+    "mafia-assignment": {
+      "term": "Úkol mafie",
+      "meaning": "Úkol vykonávaný pro organizovaný zločin."
+    },
+    "crime-trap": {
+      "term": "Past při výjezdu",
+      "meaning": "Služba mafie využívající fingované hlášení k nastražení pasti."
+    },
+    "investigation-trap": {
+      "term": "Past při vyšetřování",
+      "meaning": "Služba mafie využívající vyšetřování k nastražení pasti."
+    },
+    "hearing": {
+      "term": "Slyšení",
+      "meaning": "Formální výslech vedený prokurátory ohledně policejní operace."
+    },
+    "political-views": {
+      "term": "Politické názory",
+      "meaning": "Příslušnost zaměstnance k jedné ze stran v zápase Rogerse s Robespierrem."
+    },
+    "assault-operation": {
+      "term": "Zteč",
+      "meaning": "Plánovaný taktický útok ve finále; odlišovat od kategorie trestné činnosti Napadení."
+    },
+    "assaulter": {
+      "term": "Člen útočného týmu",
+      "meaning": "Člen týmu pro závěrečnou zteč."
+    },
+    "breacher": {
+      "term": "Specialista na násilné vstupy",
+      "meaning": "Specialista útočného týmu, který násilím zjednává vstup."
+    },
+    "water-assaulter": {
+      "term": "Specialista na útok z vody",
+      "meaning": "Specialista útočného týmu nasazený po vodě."
+    },
+    "mercutio-pond": {
+      "term": "Merkuciův rybník",
+      "meaning": "Orientační bod na taktické mapě finále."
+    },
+    "iago-stadium": {
+      "term": "Jagův stadion",
+      "meaning": "Orientační bod na taktické mapě finále."
+    },
+    "chaffee-house": {
+      "term": "Restaurace Chaffeeho dům",
+      "meaning": "Chaffeeho restaurace a cíl zteče ve finále."
+    },
+    "st-johns-cathedral": {
+      "term": "Katedrála svatého Jana",
+      "meaning": "Freeburská katedrála."
+    },
+    "university-of-freeburg": {
+      "term": "Freeburská univerzita",
+      "meaning": "Univerzita ve Freeburgu."
+    },
+    "museum-of-feelings": {
+      "term": "Muzeum pocitů a výtvarného umění",
+      "meaning": "Muzeum ve Freeburgu."
+    },
+    "corn-monument": {
+      "term": "Pomník kukuřice",
+      "meaning": "Orientační bod ve Freeburgu."
+    },
+    "atticus-tower": {
+      "term": "Věž Atticus",
+      "meaning": "Pojmenovaná budova ve Freeburgu."
+    },
+    "bank-of-freeburg": {
+      "term": "Freeburská banka",
+      "meaning": "Pojmenovaná banka ve Freeburgu."
+    },
+    "rubinovich-casino": {
+      "term": "Kasino Rubinovič",
+      "meaning": "Pojmenované kasino ve Freeburgu."
+    },
+    "brodvell-asylum": {
+      "term": "Brodvellův ústav",
+      "meaning": "Pojmenovaný ústav pro duševně nemocné ve Freeburgu."
+    },
+    "desire-park": {
+      "term": "Park touhy",
+      "meaning": "Pojmenovaný park ve Freeburgu."
+    },
+    "diamond-dogs": {
+      "term": "Státní věznice Diamantoví psi",
+      "meaning": "Pojmenovaná věznice."
+    },
+    "freeburg-tribune": {
+      "term": "Freeburská tribuna",
+      "meaning": "Místní noviny."
+    },
+    "red-masks": {
+      "term": "Červené masky",
+      "meaning": "Zločinecký gang."
+    },
+    "atala-funeral-home": {
+      "term": "Pohřební ústav Atala",
+      "meaning": "Pohřební služba a název zločineckého gangu."
+    },
+    "keylesses": {
+      "term": "Bezklíčníci",
+      "meaning": "Zločinecký gang."
+    },
+    "the-church-gang": {
+      "term": "Církev",
+      "meaning": "Zločinecký gang; v kontextu odlišovat tento název gangu od náboženské instituce."
+    },
+    "snow-warriors": {
+      "term": "Sněžní válečníci",
+      "meaning": "Zločinecký gang."
+    },
+    "pagangsters": {
+      "term": "Pohangsteři",
+      "meaning": "Zločinecký gang; název spojuje slova pohan a gangsteři."
+    },
+    "wheels-of-empire": {
+      "term": "Kola impéria",
+      "meaning": "Zločinecký gang."
+    },
+    "uterus-magna": {
+      "term": "Velká děloha",
+      "meaning": "Zločinecký gang."
+    },
+    "traveling-circus": {
+      "term": "Kočovný cirkus",
+      "meaning": "Zločinecký gang."
+    },
+    "guardian-angels": {
+      "term": "Strážní andělé",
+      "meaning": "Zločinecký gang."
+    },
+    "flesh-and-bone": {
+      "term": "Maso a kosti",
+      "meaning": "Zločinecký gang."
+    },
+    "emma": {
+      "term": "Emma",
+      "meaning": "Žena; zájmeno „ona“. Jackova sekretářka."
+    },
+    "martin-stett": {
+      "term": "Martin Stett",
+      "meaning": "Muž; zájmeno „on“. Jackův nový zástupce po Kendrickovi."
+    },
+    "ethan-palmer": {
+      "term": "Ethan Palmer",
+      "meaning": "Muž; zájmeno „on“. Federální agent vyšetřující Zubařovy vraždy."
+    },
+    "kruchinsky": {
+      "term": "Dr. Kruchinsky",
+      "meaning": "Gender ani zájmena nejsou známy; neutrální formulace. Poskytuje Jackovi lékařskou péči."
+    },
+    "steve": {
+      "term": "Steve",
+      "meaning": "Muž; zájmeno „on“. Svědek Jehovův navštěvující Jacka."
+    },
+    "agent-avrahami": {
+      "term": "Agent Avrahami",
+      "meaning": "Muž; zájmena nejsou doložena; neutrální odkazy. Mluvčí s označením „FEDERAL 1“."
+    },
+    "agent-roberts": {
+      "term": "Agent Roberts",
+      "meaning": "Muž; zájmena nejsou doložena; neutrální odkazy. Mluvčí s označením „FEDERAL 2“."
+    },
+    "original-dentist": {
+      "term": "Zubař",
+      "meaning": "Muž; zájmeno „on“. Původní sériový vrah, odlišný od osoby napodobující jeho činy ve Freeburgu; jeho smrt se odhalí až později."
+    },
+    "jordan-dawson": {
+      "term": "Jordan Dawsonová",
+      "meaning": "Žena; zájmeno „ona“. Napodobitelka stojící za novými Zubařovými vraždami. Zachovat utajenou totožnost i mylný mužský profil, s nímž vyšetřovatelé zpočátku pracují."
+    },
+    "ron-atticus": {
+      "term": "Ron Atticus",
+      "meaning": "Gender ani zájmena nejsou známy; neutrální formulace. Vede společnost Atticus."
+    },
+    "bishop-of-freeburg": {
+      "term": "Freeburský biskup",
+      "meaning": "Muž; zájmena nejsou doložena; neutrální formulace. Kontaktní osoba církve nabízející náboženské služby."
+    },
+    "atticus-corp": {
+      "term": "Společnost Atticus",
+      "meaning": "Korporace nabízející úkoly, personální podporu a další služby."
+    },
+    "labor-union": {
+      "term": "Odbory",
+      "meaning": "Organizace nabízející služby v oblasti policejního zaměstnávání a politiky."
+    },
+    "church-institution": {
+      "term": "Církev",
+      "meaning": "Náboženská instituce nabízející služby prostřednictvím freeburského biskupa; odlišovat od stejnojmenného gangu."
+    },
+    "copcake": {
+      "term": "poldortík",
+      "meaning": "Chaffeeho mazlivé oslovení Jacka; výslovně přiznaná slovní hříčka spojující poldu a dortík v košíčku."
+    },
+    "jackass-comic": {
+      "term": "Osel",
+      "meaning": "Název komiksu ve hře; zachovat funkci názvu i urážlivý význam osla či hlupáka."
+    },
+    "eleonora-waterbury": {
+      "term": "Dr. Eleonora Waterbury",
+      "meaning": "Gender není doložen; zájmeno „ona“. Odborná osoba z oboru psychologie provádějící Jackův test; zachovat titul Dr."
+    }
+  }
+}

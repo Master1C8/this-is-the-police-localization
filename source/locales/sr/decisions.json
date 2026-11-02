@@ -1,0 +1,200 @@
+{
+  "locale": "sr",
+  "status": "pending-owner",
+  "sourceSha256": "f763ac1a3cc869a123464834b35687c1d3e1d23b37758eb98b7579b8043e28cd",
+  "sourceFingerprint": "1ac8f64c523d866e6af1b579d1b23256c5bdc0bc0405fb331ba46079f70c38da",
+  "scope": "Concrete proposals for the coordinator to batch with the owner. No Russian choices were consulted. Proposed terms are present in the complete target but are not owner-approved.",
+  "decisions": [
+    {
+      "id": "copcake",
+      "affectedIds": ["copcake"],
+      "sourceMeaning": "Chaffee's affectionate name for Jack explicitly blends cop and cupcake.",
+      "proposed": "пандурколачић",
+      "alternatives": [
+        {"term":"пандуркејк","tradeoff":"Shorter blend; the borrowed cake element is less immediately affectionate and does not specifically identify a cupcake."},
+        {"term":"пандурски колачић","tradeoff":"Transparent and natural as a phrase, but loses the single coined-word construction."}
+      ],
+      "recommendation": "пандурколачић",
+      "rationale": "Combines the colloquial police word with a diminutive sweet, retaining affectionate incongruity. English sound similarity cannot be reproduced exactly; the meaning explicitly preserves cop/cupcake, including the cupcake's small paper-case cake sense. This is a semantic adaptation, not a claim of identical phonetic wordplay.",
+      "status": "pending-owner"
+    },
+    {
+      "id":"original-dentist",
+      "affectedIds":["original-dentist","ethan-palmer","jordan-dawson"],
+      "sourceMeaning":"An occupational serial-killer nickname; the original killer and the Freeburg copycat are distinct.",
+      "proposed":"Зубар",
+      "alternatives":[{"term":"Стоматолог","tradeoff":"Accurate occupational equivalent, but more clinical and less blunt as a killer's nickname."}],
+      "recommendation":"Зубар",
+      "rationale":"Short, immediately understandable occupational nickname; preserve nickname capitalization and inflected forms Зубара/Зубаревих. It does not make the copycat male or reveal her identity early.",
+      "status":"pending-owner"
+    },
+    {
+      "id":"jackass-comic",
+      "affectedIds":["jackass-comic"],
+      "sourceMeaning":"Comic title with an insulting donkey/fool sense.",
+      "proposed":"Магарац",
+      "alternatives":[{"term":"Магарчина","tradeoff":"More forceful native insult, but increases the contempt and adds an augmentative absent from the source."},{"term":"Будала","tradeoff":"Natural insult, but removes the donkey image."}],
+      "recommendation":"Магарац",
+      "rationale":"A normal Serbian donkey noun that also insults someone's intelligence; works as a title. No additional Jack-name pun is claimed by the source or invented here.",
+      "status":"pending-owner"
+    },
+    {
+      "id":"pagangsters",
+      "affectedIds":["pagangsters"],
+      "sourceMeaning":"Gang name explicitly blends pagan and gangsters.",
+      "proposed":"Пагангстери",
+      "alternatives":[{"term":"Пагански гангстери","tradeoff":"Both components are fully explicit, but the coined blend becomes an ordinary phrase."}],
+      "recommendation":"Пагангстери",
+      "rationale":"The shared sequence lets Serbian пагани and гангстери form the same recognizable blend without extra invented associations.",
+      "status":"pending-owner"
+    },
+    {
+      "id":"keylesses",
+      "affectedIds":["keylesses"],
+      "sourceMeaning":"Gang name with a transparent keyless form; no further origin is established by this source.",
+      "proposed":"Бескључни",
+      "alternatives":[{"term":"Они без кључа","tradeoff":"Immediately explicit but much longer and less compact as a gang name."},{"term":"Килесиз","tradeoff":"Transcribes the English name but conceals the transparent keyless meaning from Serbian readers."}],
+      "recommendation":"Бескључни",
+      "rationale":"Compact coined group adjective, with Serbian consonant assimilation з + к → с + к. No theft, homelessness or other etymology is asserted.",
+      "status":"pending-owner"
+    },
+    {
+      "id":"the-church-gang",
+      "affectedIds":["the-church-gang","church-institution","bishop-of-freeburg"],
+      "sourceMeaning":"A gang named The Church, distinct from the same-named religious institution.",
+      "proposed":"Црква",
+      "alternatives":[{"term":"Банда „Црква“","tradeoff":"Makes the gang explicit in a standalone label, but adds a classifier to the source name."}],
+      "recommendation":"Црква",
+      "rationale":"Preserves the deliberate shared label; context and separate meanings identify gang versus institution. Do not rename the religious institution to manufacture a distinction absent from the source.",
+      "status":"pending-owner"
+    },
+    {
+      "id":"chaffee-house",
+      "affectedIds":["chaffee-house","eugene-chaffee","copcake"],
+      "sourceMeaning":"Chaffee House Restaurant, owned by Chaffee; also an assault target.",
+      "proposed":"Ресторан „Чафи хаус“",
+      "alternatives":[{"term":"Ресторан „Чафијева кућа“","tradeoff":"Translates House transparently, but gives the establishment a more domestic Serbian name."}],
+      "recommendation":"Ресторан „Чафи хаус“",
+      "rationale":"Treats Chaffee House as an establishment name in Cyrillic and translates the business category. Чафи is consistent in the owner name, possessives and nickname explanation. No House-related pun is asserted.",
+      "status":"pending-owner"
+    },
+    {
+      "id":"museum-of-feelings",
+      "affectedIds":["museum-of-feelings"],
+      "sourceMeaning":"Museum of Feelings and Fine Art; both name components are retained.",
+      "proposed":"Музеј осећања и ликовне уметности",
+      "alternatives":[{"term":"Музеј емоција и ликовне уметности","tradeoff":"Емоција is idiomatic but more technical than осећања."}],
+      "recommendation":"Музеј осећања и ликовне уметности",
+      "rationale":"Preserves the unusual feelings/art pairing without inventing an explanation.",
+      "status":"pending-owner"
+    },
+    {
+      "id":"corn-monument",
+      "affectedIds":["corn-monument"],
+      "sourceMeaning":"A landmark called Corn Monument.",
+      "proposed":"Споменик кукурузу",
+      "alternatives":[{"term":"Кукурузни споменик","tradeoff":"Could suggest the monument is made of corn rather than dedicated to it."}],
+      "recommendation":"Споменик кукурузу",
+      "rationale":"Natural Serbian monument naming; no additional symbolism is claimed.",
+      "status":"pending-owner"
+    },
+    {
+      "id":"desire-park",
+      "affectedIds":["desire-park"],
+      "sourceMeaning":"A park called Desire Park.",
+      "proposed":"Парк жеља",
+      "alternatives":[{"term":"Парк жудње","tradeoff":"Preserves a stronger desire sense, but suggests intensity or sensuality not established by the concise source."}],
+      "recommendation":"Парк жеља",
+      "rationale":"Idiomatic park name with the broad desire/wish sense; no backstory is inferred.",
+      "status":"pending-owner"
+    },
+    {
+      "id":"diamond-dogs",
+      "affectedIds":["diamond-dogs"],
+      "sourceMeaning":"State penitentiary named Diamond Dogs.",
+      "proposed":"Државни затвор „Дијамантски пси“",
+      "alternatives":[{"term":"Државни затвор „Дајмонд догс“","tradeoff":"Cyrillic transcription preserves the English proper-name sound but hides the dog/diamond imagery."}],
+      "recommendation":"Државни затвор „Дијамантски пси“",
+      "rationale":"Retains both visible name elements and the prison category. No musical or other allusion is asserted.",
+      "status":"pending-owner"
+    },
+    {
+      "id":"freeburg-tribune",
+      "affectedIds":["freeburg-tribune","freeburg"],
+      "sourceMeaning":"Local newspaper called Freeburg Tribune.",
+      "proposed":"Фрибушка трибина",
+      "alternatives":[{"term":"Фрибург трибјун","tradeoff":"Transcribes the masthead; less natural Serbian and less transparent as a newspaper title."}],
+      "recommendation":"Фрибушка трибина",
+      "rationale":"Uses the natural Serbian city adjective and the established newspaper-title word трибина.",
+      "status":"pending-owner"
+    },
+    {
+      "id":"red-masks",
+      "affectedIds":["red-masks"],
+      "sourceMeaning":"Gang named The Red Masks.",
+      "proposed":"Црвене маске",
+      "alternatives":[{"term":"Ред маскс","tradeoff":"Transcription hides the transparent color and mask imagery."}],
+      "recommendation":"Црвене маске",
+      "rationale":"Direct natural semantic name; no unsupported mask-related history is added.",
+      "status":"pending-owner"
+    },
+    {
+      "id":"snow-warriors",
+      "affectedIds":["snow-warriors"],
+      "sourceMeaning":"Gang named Snow Warriors.",
+      "proposed":"Снежни ратници",
+      "alternatives":[{"term":"Ратници снега","tradeoff":"More poetic possessive construction; slightly changes the plain adjective-like relation."}],
+      "recommendation":"Снежни ратници",
+      "rationale":"Compact descriptive gang name; no inferred slang meaning of snow.",
+      "status":"pending-owner"
+    },
+    {
+      "id":"wheels-of-empire",
+      "affectedIds":["wheels-of-empire"],
+      "sourceMeaning":"Gang named Wheels of Empire.",
+      "proposed":"Точкови царства",
+      "alternatives":[{"term":"Точкови империје","tradeoff":"Equally understandable; uses a loanword with a more overt imperial register."}],
+      "recommendation":"Точкови царства",
+      "rationale":"Preserves the literal wheels/empire image without inventing a vehicle or political affiliation.",
+      "status":"pending-owner"
+    },
+    {
+      "id":"traveling-circus",
+      "affectedIds":["traveling-circus"],
+      "sourceMeaning":"Gang named Traveling Circus.",
+      "proposed":"Путујући циркус",
+      "alternatives":[{"term":"Циркус на путу","tradeoff":"Natural phrase but less like the established category of a traveling circus."}],
+      "recommendation":"Путујући циркус",
+      "rationale":"Normal Serbian phrase preserving the title's literal imagery.",
+      "status":"pending-owner"
+    },
+    {
+      "id":"guardian-angels",
+      "affectedIds":["guardian-angels"],
+      "sourceMeaning":"Gang named Guardian Angels.",
+      "proposed":"Анђели чувари",
+      "alternatives":[{"term":"Анђели заштитници","tradeoff":"Clear protection sense, but less established than the Serbian guardian-angel phrase."}],
+      "recommendation":"Анђели чувари",
+      "rationale":"Established native phrase with the source's plural participant number.",
+      "status":"pending-owner"
+    },
+    {
+      "id":"flesh-and-bone",
+      "affectedIds":["flesh-and-bone"],
+      "sourceMeaning":"Gang named Flesh and Bone.",
+      "proposed":"Месо и кости",
+      "alternatives":[{"term":"Плот и кост","tradeoff":"Closer to singular morphology but archaic and strongly literary or religious in Serbian."}],
+      "recommendation":"Месо и кости",
+      "rationale":"Natural bodily-material wording. Serbian plural кости expresses the bone material idiomatically; it does not introduce additional gang participants. Avoid крв и месо, which substitutes blood for bone.",
+      "status":"pending-owner"
+    }
+  ],
+  "nonDecisionConventions": [
+    "Ordinary personal names are transcribed in Serbian Cyrillic, not translated for speculative etymology. Freeburg is Фрибург; the Sand and Varga families are Сендови and Варге.",
+    "Mercutio, Iago, Robespierre and Atticus use established Serbian forms Меркуцио, Јаго, Робеспјер and Атикус. No new literary wordplay is claimed.",
+    "Uterus Magna is transcribed Утерус магна without interpreting Latin grammar or inventing a gang origin. Atala and the other proper-name stems are likewise transcribed.",
+    "Institution and business categories are translated normally; source honorifics are retained as господин, госпођа and др. SWAT becomes Специјална јединица in the required native script.",
+    "Gender and pronouns are separate evidence dimensions. Unknown gender does not become male from names or professional nouns. Pro-drop and особа wording implement neutrality; Eleonora retains explicit she/her without a gender claim.",
+    "Badges and FEDERAL 1/2 remain unchanged only in quoted internal-identifier positions. Other glossary text is Serbian Cyrillic."
+  ]
+}

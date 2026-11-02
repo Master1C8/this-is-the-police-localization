@@ -1,0 +1,223 @@
+{
+  "schemaVersion": 1,
+  "locale": "it",
+  "status": "needs-owner-decisions",
+  "entries": 80,
+  "recordedAt": "2026-10-20T18:50:31.804809+00:00",
+  "sourceFile": "/Users/antonkrutov/Desktop/This is police/tasks/glossaries/runs/parallel-sol-20261021/source-80.json",
+  "sourceRawSha256": "f763ac1a3cc869a123464834b35687c1d3e1d23b37758eb98b7579b8043e28cd",
+  "sourceCliFingerprint": "1ac8f64c523d866e6af1b579d1b23256c5bdc0bc0405fb331ba46079f70c38da",
+  "artifact": "/Users/antonkrutov/Desktop/This is police/source/locales/it/glossary-translations.json",
+  "targetRawSha256": "5a38f0742ca484f3a56089a6b042249cdef533c2dfed39c99afca5860251a4e1",
+  "receiptHashes": {
+    "decisions.json": "972e850ba1120471afbd0f29678cd66de9eea00a2346e647a63b7877c405f97f",
+    "review-layer1.json": "a9d7685c6b7eda3cf23f28eba0ba48df5e642561534930937e1e0a954fd4e15f",
+    "review-layer2.json": "394263bd522565f039a3561c8287f5c91424f5dede5a47164a50cac1da801165"
+  },
+  "coverage": {
+    "ids": [
+      "jack-boyd",
+      "stewart-rogers",
+      "francis-kendrick",
+      "christopher-sand",
+      "vicus-varga",
+      "laura-boyd",
+      "sally-markham",
+      "lana-berman",
+      "troy-starr",
+      "kevin-paulsen",
+      "eugene-chaffee",
+      "mr-fry",
+      "freeburg",
+      "city-hall",
+      "sands",
+      "vargas",
+      "prosecutors-office",
+      "professionalism",
+      "stripes",
+      "officer",
+      "detective",
+      "swat",
+      "paddy-wagon",
+      "job-slot",
+      "investigation",
+      "frame",
+      "snitch",
+      "informant",
+      "municipal-assignment",
+      "mafia-assignment",
+      "crime-trap",
+      "investigation-trap",
+      "hearing",
+      "political-views",
+      "assault-operation",
+      "assaulter",
+      "breacher",
+      "water-assaulter",
+      "mercutio-pond",
+      "iago-stadium",
+      "chaffee-house",
+      "st-johns-cathedral",
+      "university-of-freeburg",
+      "museum-of-feelings",
+      "corn-monument",
+      "atticus-tower",
+      "bank-of-freeburg",
+      "rubinovich-casino",
+      "brodvell-asylum",
+      "desire-park",
+      "diamond-dogs",
+      "freeburg-tribune",
+      "red-masks",
+      "atala-funeral-home",
+      "keylesses",
+      "the-church-gang",
+      "snow-warriors",
+      "pagangsters",
+      "wheels-of-empire",
+      "uterus-magna",
+      "traveling-circus",
+      "guardian-angels",
+      "flesh-and-bone",
+      "emma",
+      "martin-stett",
+      "ethan-palmer",
+      "kruchinsky",
+      "steve",
+      "agent-avrahami",
+      "agent-roberts",
+      "original-dentist",
+      "jordan-dawson",
+      "ron-atticus",
+      "bishop-of-freeburg",
+      "atticus-corp",
+      "labor-union",
+      "church-institution",
+      "copcake",
+      "jackass-comic",
+      "eleonora-waterbury"
+    ],
+    "fields": [
+      "term",
+      "meaning"
+    ],
+    "layers": 2,
+    "fidelityReads": {
+      "layer1": 80,
+      "layer2": 80
+    },
+    "separateItalianReads": {
+      "layer1": 80,
+      "layer2": 80
+    },
+    "reviewer": "Translator author self-reviews; no independent reviewer or additional model",
+    "unreadIds": [],
+    "objectiveOpenFindings": []
+  },
+  "corrections": [
+    {
+      "id": "laura-boyd",
+      "description": "Removed unsupported assignment of estrangement agency to Laura; relationship status remains explicit.",
+      "closureIds": [
+        "laura-boyd",
+        "jack-boyd"
+      ],
+      "recheckedIn": [
+        "layer1 repair closure and separate native read",
+        "layer2 full fidelity and separate native reads"
+      ]
+    }
+  ],
+  "pendingOwnerDecisions": [
+    "copcake",
+    "original-dentist",
+    "jackass-comic",
+    "pagangsters",
+    "keylesses",
+    "the-church-gang",
+    "red-masks",
+    "snow-warriors",
+    "wheels-of-empire",
+    "uterus-magna",
+    "traveling-circus",
+    "guardian-angels",
+    "flesh-and-bone",
+    "diamond-dogs",
+    "desire-park",
+    "chaffee-house",
+    "museum-of-feelings",
+    "corn-monument"
+  ],
+  "pendingAffectedIds": [
+    "jack-boyd",
+    "eugene-chaffee",
+    "chaffee-house",
+    "museum-of-feelings",
+    "corn-monument",
+    "desire-park",
+    "diamond-dogs",
+    "red-masks",
+    "keylesses",
+    "the-church-gang",
+    "snow-warriors",
+    "pagangsters",
+    "wheels-of-empire",
+    "uterus-magna",
+    "traveling-circus",
+    "guardian-angels",
+    "flesh-and-bone",
+    "ethan-palmer",
+    "original-dentist",
+    "jordan-dawson",
+    "bishop-of-freeburg",
+    "church-institution",
+    "copcake",
+    "jackass-comic"
+  ],
+  "acceptance": "Complete editorial coverage; meaningful-name proposals remain pending-owner and affected findings remain needs-review. No final acceptance claimed. Approved changes require dependency-aware closure reads in both layers.",
+  "checks": [
+    {
+      "command": "vnrevival glossary guide",
+      "result": "Read."
+    },
+    {
+      "command": "vnrevival glossary work this-is-the-police it",
+      "result": "Canonical 80-entry source verified. Missing canonical Italian coverage expected before isolated integration."
+    },
+    {
+      "command": "vnrevival glossary check this-is-the-police it",
+      "exitCode": 1,
+      "result": "Rejected syntax: no game/locale arguments supported; corrected below."
+    },
+    {
+      "command": "vnrevival glossary check",
+      "exitCode": 0,
+      "result": "Canonical bundles valid; this-is-the-police source 80 entries, 1 existing locale, matching CLI fingerprint. This check does not validate isolated Italian output."
+    },
+    {
+      "command": "vnrevival glossary size --file source-80.json --working-file glossary-translations.json --json",
+      "exitCode": 0,
+      "result": "Source reference: 2148 o200k_base tokens. Source file: 4314 tokens, 14859 bytes. Final target: 3406 tokens, 11942 bytes. Both INFO; no size-driven compression indicated."
+    },
+    {
+      "command": "Focused isolated structural validation",
+      "exitCode": 0,
+      "result": "Exactly it root, 80 keys in source order, nonempty term/meaning fields, no control/bidi/replacement characters, quoted Badges and FEDERAL 1/2 retained."
+    },
+    {
+      "command": "Review receipt linkage validation",
+      "exitCode": 0,
+      "result": "Both receipts match every current source/target entry digest and exact source order. Layer 1 digest encoding preserves JSON key order; layer 2 sorts keys; both use compact UTF-8 JSON. Initial comparison assumed the same encoding and failed; corrected validator verified existing immutable receipts without rewriting either. Scripts establish structure/linkage, not semantic quality."
+    }
+  ],
+  "conceptClosure": "Every occurrence, inflection and cross-reference read in the full target: Dentist/original/copycat; Churches/bishop; Atticus; investigative staff and frames; assault roles and targets; informer distinctions; competence and promotion statistics; honorifics; gender/pronoun evidence and reveal timing. See actual read receipts.",
+  "usage": {
+    "inputTokens": null,
+    "cachedInputTokens": null,
+    "outputTokens": null,
+    "totalTokens": null,
+    "reason": "Actual request telemetry unavailable. Glossary size is not request usage; unknown is not zero.",
+    "subagents": "None."
+  },
+  "deliveryBoundary": "Only assigned locale directory written. No shared translation/source/checkpoint/index changes, integration, Git, production, publication or deployment. Coordinator owns integration."
+}

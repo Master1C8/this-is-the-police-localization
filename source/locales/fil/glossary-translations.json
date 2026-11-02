@@ -1,0 +1,324 @@
+{
+  "fil": {
+    "jack-boyd": {
+      "term": "Jack Boyd",
+      "meaning": "Lalaki; panlalaki ang mga panghalip sa orihinal. Tauhang ginagampanan ng manlalaro at hepe ng pulisya ng Freeburg; katutungtong lang sa edad na animnapu sa simula. Magaspang at mapang-uyam ang pagsasalaysay sa unang panauhan."
+    },
+    "stewart-rogers": {
+      "term": "Stewart Rogers",
+      "meaning": "Lalaki; panlalaki ang mga panghalip sa orihinal. Alkalde ng Freeburg; karaniwang tinatawag na Alkalde Rogers."
+    },
+    "francis-kendrick": {
+      "term": "Francis Kendrick",
+      "meaning": "Lalaki; panlalaki ang mga panghalip sa orihinal. Pangalawa kay Jack sa pamunuan sa simula."
+    },
+    "christopher-sand": {
+      "term": "Christopher G. Sand",
+      "meaning": "Lalaki; panlalaki ang mga panghalip sa orihinal. Pinuno ng matagal nang nakatatag na pamilyang kriminal na Sand; pormal at maringal magsalita."
+    },
+    "vicus-varga": {
+      "term": "Vicus Varga",
+      "meaning": "Lalaki; panlalaki ang mga panghalip sa orihinal. Pinuno ng karibal na pamilyang kriminal na Varga."
+    },
+    "laura-boyd": {
+      "term": "Laura Boyd",
+      "meaning": "Babae; pambabae ang mga panghalip sa orihinal. Asawa ni Jack na may lamat na ang relasyon sa kanya."
+    },
+    "sally-markham": {
+      "term": "Sally Markham",
+      "meaning": "Babae; pambabae ang mga panghalip sa orihinal. Ina ni Laura; tinatawag na Ginang Markham."
+    },
+    "lana-berman": {
+      "term": "Lana Berman",
+      "meaning": "Babae; pambabae ang mga panghalip sa orihinal. Pangalawang tagausig na naghahangad ng puwesto ng punong tagausig; sa simula ay hindi pa kilalang tumatawag. Ibang tao kay Laura Boyd."
+    },
+    "troy-starr": {
+      "term": "Troy Starr",
+      "meaning": "Lalaki; panlalaki ang mga panghalip sa orihinal. Katulong ni Alkalde Rogers."
+    },
+    "kevin-paulsen": {
+      "term": "Kevin Paulsen",
+      "meaning": "Lalaki; panlalaki ang mga panghalip sa orihinal. Iminungkahing kapalit ni Jack bilang hepe ng pulisya."
+    },
+    "eugene-chaffee": {
+      "term": "Eugene Chaffee / Robespierre",
+      "meaning": "Lalaki; panlalaki ang mga panghalip sa orihinal. Katunggali ni Rogers sa politika; unang kilala bilang Robespierre. Panatilihin ang pagsisiwalat ng pagkakakilanlan sa bandang huli."
+    },
+    "mr-fry": {
+      "term": "Ginoong Fry",
+      "meaning": "Lalaki; panlalaki ang mga panghalip sa orihinal. Panatilihin ang titulo kapag ginagamit; lihim ang mga pakikipagtransaksiyon niya kay Jack."
+    },
+    "freeburg": {
+      "term": "Freeburg",
+      "meaning": "Lungsod na pinangyayarihan ng laro."
+    },
+    "city-hall": {
+      "term": "Munisipyo",
+      "meaning": "Pamahalaang panlungsod at gusali nito; ibukod ang institusyon sa gusaling puntirya ng paglusob kapag kailangan sa konteksto."
+    },
+    "sands": {
+      "term": "Ang mga Sand",
+      "meaning": "Pamilyang kriminal ni Christopher G. Sand."
+    },
+    "vargas": {
+      "term": "Ang mga Varga",
+      "meaning": "Pamilyang kriminal ni Vicus Varga."
+    },
+    "prosecutors-office": {
+      "term": "Tanggapan ng Tagausig",
+      "meaning": "Awtoridad sa pag-uusig sa ngalan ng bayan."
+    },
+    "professionalism": {
+      "term": "Kahusayan",
+      "meaning": "Estadistika ng kakayahan ng empleyado, hindi ng asal o paggalang."
+    },
+    "stripes": {
+      "term": "Mga guhit ng ranggo",
+      "meaning": "Mga tanda ng promosyon ng empleyado; ang panloob na susi ay “Badges”."
+    },
+    "officer": {
+      "term": "Pulis",
+      "meaning": "Empleyado ng pulisya na ipinapadala sa mga tawag; iba sa detektib."
+    },
+    "detective": {
+      "term": "Detektib",
+      "meaning": "Empleyado ng pulisya na itinatalaga sa mga imbestigasyon."
+    },
+    "swat": {
+      "term": "Espesyal na yunit ng pulisya",
+      "meaning": "Dalubhasang yunit ng pulisya na ipinapadala bilang suporta."
+    },
+    "paddy-wagon": {
+      "term": "Sasakyang panghakot ng bilanggo",
+      "meaning": "Sasakyan ng pulisya para sa pagdadala ng mga bilanggo."
+    },
+    "job-slot": {
+      "term": "Puwesto sa plantilla",
+      "meaning": "Pinahihintulutang puwesto para sa isang pulis o detektib."
+    },
+    "investigation": {
+      "term": "Imbestigasyon",
+      "meaning": "Kaso ng detektib na gumagamit ng mga larawang ebidensiya at pagtukoy sa suspek."
+    },
+    "frame": {
+      "term": "Larawan ng pangyayari",
+      "meaning": "Isinalarawang bersiyon ng mga pangyayari sa isang imbestigasyon; piliin ang mga tamang larawan at ayusin ayon sa pagkakasunod-sunod sa oras."
+    },
+    "snitch": {
+      "term": "Bayarang tagasumbong",
+      "meaning": "Bayarang impormante sa hanay ng mga kawani ng pulisya."
+    },
+    "informant": {
+      "term": "Impormante",
+      "meaning": "Pinagmumulan ng impormasyong pang-imbestigasyon o para sa huling paglusob."
+    },
+    "municipal-assignment": {
+      "term": "Gawain ng munisipyo",
+      "meaning": "Gawaing mula sa munisipyo."
+    },
+    "mafia-assignment": {
+      "term": "Gawain ng mapya",
+      "meaning": "Gawaing isinasagawa para sa organisadong krimen."
+    },
+    "crime-trap": {
+      "term": "Bitag sa tawag na krimen",
+      "meaning": "Serbisyo ng mapya na gumagamit ng huwad na tawag upang magtakda ng bitag."
+    },
+    "investigation-trap": {
+      "term": "Bitag sa imbestigasyon",
+      "meaning": "Serbisyo ng mapya na gumagamit ng imbestigasyon upang magtakda ng bitag."
+    },
+    "hearing": {
+      "term": "Pagdinig",
+      "meaning": "Pormal na pagtatanong ng mga tagausig tungkol sa isang operasyon ng pulisya."
+    },
+    "political-views": {
+      "term": "Mga pananaw sa politika",
+      "meaning": "Panig na sinusuportahan ng empleyado sa tunggalian nina Rogers at Robespierre."
+    },
+    "assault-operation": {
+      "term": "Paglusob",
+      "meaning": "Planadong taktikal na pag-atake sa katapusan; iba sa kategorya ng krimen na pananakit."
+    },
+    "assaulter": {
+      "term": "Tagalusob",
+      "meaning": "Kasapi ng pangkat na lulusob sa katapusan."
+    },
+    "breacher": {
+      "term": "Tagabukas ng pasukan",
+      "meaning": "Espesyalista sa paglusob na sapilitang nagbubukas ng daan papasok."
+    },
+    "water-assaulter": {
+      "term": "Tagalusob sa tubig",
+      "meaning": "Espesyalista sa paglusob na ipinapadala sa rutang pantubig."
+    },
+    "mercutio-pond": {
+      "term": "Sanaw ng Mercutio",
+      "meaning": "Palatandaan sa taktikal na mapa sa katapusan."
+    },
+    "iago-stadium": {
+      "term": "Estadyum ng Iago",
+      "meaning": "Palatandaan sa taktikal na mapa sa katapusan."
+    },
+    "chaffee-house": {
+      "term": "Restawran ng Bahay Chaffee",
+      "meaning": "Restawran ni Chaffee at isang puntirya ng paglusob sa katapusan."
+    },
+    "st-johns-cathedral": {
+      "term": "Katedral ni San Juan",
+      "meaning": "Katedral sa Freeburg."
+    },
+    "university-of-freeburg": {
+      "term": "Unibersidad ng Freeburg",
+      "meaning": "Unibersidad sa Freeburg."
+    },
+    "museum-of-feelings": {
+      "term": "Museo ng Damdamin at Pinong Sining",
+      "meaning": "Museo sa Freeburg."
+    },
+    "corn-monument": {
+      "term": "Bantayog ng Mais",
+      "meaning": "Palatandaan sa Freeburg."
+    },
+    "atticus-tower": {
+      "term": "Tore ng Atticus",
+      "meaning": "Pinangalanang gusali sa Freeburg."
+    },
+    "bank-of-freeburg": {
+      "term": "Bangko ng Freeburg",
+      "meaning": "Pinangalanang bangko sa Freeburg."
+    },
+    "rubinovich-casino": {
+      "term": "Kasino ng Rubinovich",
+      "meaning": "Pinangalanang kasino sa Freeburg."
+    },
+    "brodvell-asylum": {
+      "term": "Ospital sa Kalusugang Pangkaisipan ng Brodvell",
+      "meaning": "Pinangalanang ospital sa kalusugang pangkaisipan sa Freeburg."
+    },
+    "desire-park": {
+      "term": "Liwasan ng Pagnanasa",
+      "meaning": "Pinangalanang liwasan sa Freeburg."
+    },
+    "diamond-dogs": {
+      "term": "Bilangguang Pang-estado ng mga Asong Diyamante",
+      "meaning": "Pinangalanang bilangguan."
+    },
+    "freeburg-tribune": {
+      "term": "Tribuna ng Freeburg",
+      "meaning": "Lokal na pahayagan."
+    },
+    "red-masks": {
+      "term": "Ang mga Pulang Maskara",
+      "meaning": "Gang ng mga kriminal."
+    },
+    "atala-funeral-home": {
+      "term": "Punerarya Atala",
+      "meaning": "Negosyong punerarya at pangalan ng isang gang ng mga kriminal."
+    },
+    "keylesses": {
+      "term": "Mga Walang Susi",
+      "meaning": "Gang ng mga kriminal."
+    },
+    "the-church-gang": {
+      "term": "Ang Simbahan",
+      "meaning": "Gang ng mga kriminal; ibukod sa konteksto ang pangalan ng gang na ito sa institusyong panrelihiyon."
+    },
+    "snow-warriors": {
+      "term": "Mga Mandirigma ng Niyebe",
+      "meaning": "Gang ng mga kriminal."
+    },
+    "pagangsters": {
+      "term": "Ang mga Paganstero",
+      "meaning": "Gang ng mga kriminal; pinaghalo sa pangalan ang pagano at gangster."
+    },
+    "wheels-of-empire": {
+      "term": "Mga Gulong ng Imperyo",
+      "meaning": "Gang ng mga kriminal."
+    },
+    "uterus-magna": {
+      "term": "Dakilang Matris",
+      "meaning": "Gang ng mga kriminal."
+    },
+    "traveling-circus": {
+      "term": "Naglalakbay na Sirko",
+      "meaning": "Gang ng mga kriminal."
+    },
+    "guardian-angels": {
+      "term": "Mga Anghel na Tagapangalaga",
+      "meaning": "Gang ng mga kriminal."
+    },
+    "flesh-and-bone": {
+      "term": "Laman at Buto",
+      "meaning": "Gang ng mga kriminal."
+    },
+    "emma": {
+      "term": "Emma",
+      "meaning": "Babae; pambabae ang mga panghalip sa orihinal. Kalihim ni Jack."
+    },
+    "martin-stett": {
+      "term": "Martin Stett",
+      "meaning": "Lalaki; panlalaki ang mga panghalip sa orihinal. Pumalit kay Kendrick bilang pangalawa kay Jack sa pamunuan."
+    },
+    "ethan-palmer": {
+      "term": "Ethan Palmer",
+      "meaning": "Lalaki; panlalaki ang mga panghalip sa orihinal. Ahenteng pederal na nag-iimbestiga sa mga pagpatay ng Dentista."
+    },
+    "kruchinsky": {
+      "term": "Dr. Kruchinsky",
+      "meaning": "Hindi tiyak ang kasarian at mga panghalip; gumamit ng neutral na pananalita. Doktor ni Jack."
+    },
+    "steve": {
+      "term": "Steve",
+      "meaning": "Lalaki; panlalaki ang mga panghalip sa orihinal. Saksi ni Jehova na bumibisita kay Jack."
+    },
+    "agent-avrahami": {
+      "term": "Ahente Avrahami",
+      "meaning": "Lalaki; hindi pa natitiyak ang mga panghalip; gumamit ng neutral na pagtukoy. Tagapagsalitang may tatak na “FEDERAL 1”."
+    },
+    "agent-roberts": {
+      "term": "Ahente Roberts",
+      "meaning": "Lalaki; hindi pa natitiyak ang mga panghalip; gumamit ng neutral na pagtukoy. Tagapagsalitang may tatak na “FEDERAL 2”."
+    },
+    "original-dentist": {
+      "term": "Ang Dentista",
+      "meaning": "Lalaki; panlalaki ang mga panghalip sa orihinal. Orihinal na mamamatay-taong sunod-sunod na pumapatay, iba sa nanggagaya sa Freeburg; sa bandang huli lamang isinisiwalat ang pagkamatay niya."
+    },
+    "jordan-dawson": {
+      "term": "Jordan Dawson",
+      "meaning": "Babae; pambabae ang mga panghalip sa orihinal. Nanggagayang may kagagawan ng mga bagong pagpatay ng Dentista. Panatilihing lihim ang pagkakakilanlan at ang maling paunang palagay ng mga imbestigador na lalaki ang salarin."
+    },
+    "ron-atticus": {
+      "term": "Ron Atticus",
+      "meaning": "Hindi tiyak ang kasarian at mga panghalip; gumamit ng neutral na pananalita. Pinuno ng Korporasyong Atticus."
+    },
+    "bishop-of-freeburg": {
+      "term": "Ang Obispo ng Freeburg",
+      "meaning": "Lalaki; hindi pa natitiyak ang mga panghalip; gumamit ng neutral na pananalita. Kontak sa Simbahan na nag-aalok ng mga serbisyong panrelihiyon."
+    },
+    "atticus-corp": {
+      "term": "Korporasyong Atticus",
+      "meaning": "Korporasyong nag-aalok ng mga gawain, suporta sa paglalaan ng kawani at iba pang serbisyo."
+    },
+    "labor-union": {
+      "term": "Ang Unyon ng mga Manggagawa",
+      "meaning": "Organisasyong nag-aalok ng mga serbisyo sa trabaho sa pulisya at sa politika."
+    },
+    "church-institution": {
+      "term": "Ang Simbahan",
+      "meaning": "Institusyong panrelihiyon na nag-aalok ng mga serbisyo sa pamamagitan ng Obispo ng Freeburg; iba sa gang na kapangalan nito."
+    },
+    "copcake": {
+      "term": "puliskeyk",
+      "meaning": "Palayaw ng paglalambing ni Chaffee kay Jack; pinaghalong pulis at kapkeyk, na tahasang kinikilalang laro sa salita."
+    },
+    "jackass-comic": {
+      "term": "Ang Asnong Tanga",
+      "meaning": "Pamagat ng komiks sa laro; panatilihin bilang pamagat at ang mapanlait na diwang asno o tanga."
+    },
+    "eleonora-waterbury": {
+      "term": "Dr. Eleonora Waterbury",
+      "meaning": "Hindi pa natitiyak ang kasarian; pambabae ang mga panghalip sa orihinal. Sikologong nagsasagawa ng pagsusulit kay Jack; panatilihin ang Dr."
+    }
+  }
+}

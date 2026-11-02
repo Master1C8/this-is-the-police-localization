@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "locale": "bg",
+  "status": "needs-owner-decisions",
+  "entries": 80,
+  "completedAt": "2026-10-20T19:28:09.526957+00:00",
+  "scope": "Direct English-to-Bulgarian translation of the owner-selected curated 80-entry universe; no Russian pivot, game-text translation, delegation or external translation service.",
+  "source": {
+    "file": "/Users/antonkrutov/Desktop/This is police/tasks/glossaries/runs/parallel-sol-20261021/source-80.json",
+    "rawSha256": "f763ac1a3cc869a123464834b35687c1d3e1d23b37758eb98b7579b8043e28cd",
+    "cliFingerprint": "1ac8f64c523d866e6af1b579d1b23256c5bdc0bc0405fb331ba46079f70c38da",
+    "authority": "Owner instruction of October 21, 2026 supersedes former source-acceptance and preceding-locale gates for this exact curated source. No retrospective acceptance of the former large draft is asserted."
+  },
+  "artifacts": {
+    "glossary-translations.json": {
+      "path": "/Users/antonkrutov/Desktop/This is police/source/locales/bg/glossary-translations.json",
+      "sha256": "5beff7dfba8530aac8de38391d91076b450676c64eb73adcac6f0a1dcd4f1613"
+    },
+    "decisions.json": {
+      "path": "/Users/antonkrutov/Desktop/This is police/source/locales/bg/decisions.json",
+      "sha256": "d7bf9a5624e6f48afff3dee7ada61d3c9ee61e17f6033db17a9c50ee87b27af3"
+    },
+    "review-layer1.json": {
+      "path": "/Users/antonkrutov/Desktop/This is police/source/locales/bg/review-layer1.json",
+      "sha256": "3a89f80cae7d0a2506392a6eb768368678308dadb003d25a4707714a25a9b089"
+    },
+    "review-layer2.json": {
+      "path": "/Users/antonkrutov/Desktop/This is police/source/locales/bg/review-layer2.json",
+      "sha256": "a448b53148f2255456ddf30292e7c836ef494511bb0163606171d27cf4d6042f"
+    }
+  },
+  "coverage": {
+    "entries": 80,
+    "fields": [
+      "term",
+      "meaning"
+    ],
+    "layers": 2,
+    "perLayer": {
+      "fidelityFieldsActuallyRead": 160,
+      "separateBulgarianLanguageFieldsActuallyRead": 160
+    },
+    "reviewer": "Assigned translator, two author self-review layers; not independent reviewers.",
+    "actualIdLists": "review-layer1.json coverage.actualIds and review-layer2.json coverage.fidelityActualIds/nativeLanguageActualIds",
+    "entryFieldHashBindings": "review-layer2.json entryBindings binds all 80 source entries and all source/target term/meaning fields. Both sealed receipts have the same current source/target/decision hashes."
+  },
+  "corrections": [
+    {
+      "ids": [
+        "kruchinsky",
+        "ron-atticus",
+        "eleonora-waterbury",
+        "agent-avrahami",
+        "agent-roberts",
+        "bishop-of-freeburg"
+      ],
+      "note": "Checked the full unknown-gender/pronoun dependency class: neutral doctor phrasing, restored psychologist role, no invented gender for Eleonora."
+    },
+    {
+      "ids": [
+        "original-dentist",
+        "ethan-palmer",
+        "jordan-dawson"
+      ],
+      "note": "Standalone full article; syntactic short article in references; original entry avoids a new female copycat reference. Original/copycat identity and reveal constraints rechecked together."
+    },
+    {
+      "ids": [
+        "lana-berman",
+        "laura-boyd"
+      ],
+      "note": "Natural unidentified-caller wording without claiming voluntary anonymity; separate identity retained."
+    },
+    {
+      "ids": [
+        "investigation",
+        "frame",
+        "investigation-trap",
+        "informant",
+        "detective"
+      ],
+      "note": "Improved investigation syntax; checked every linked investigative sense."
+    },
+    {
+      "ids": [
+        "mercutio-pond"
+      ],
+      "note": "Езерцето retains the small-water-body sense of pond; no change to tactical-map role."
+    },
+    {
+      "ids": [
+        "labor-union"
+      ],
+      "note": "Replaced stiff employment phrasing with трудови въпроси в полицията; political service preserved."
+    }
+  ],
+  "layer2Corrections": [],
+  "dependencyRechecks": "Both layers checked full semantic closures after layer1 corrections. Layer2 records Dentist/copycat/reveal, both Churches, gender/pronouns, mechanics and all inflected names/cross-references.",
+  "objectiveFindingsOpen": [],
+  "pendingDecisions": [
+    "copcake",
+    "original-dentist",
+    "jackass-comic",
+    "pagangsters",
+    "keylesses",
+    "desire-park",
+    "diamond-dogs",
+    "red-masks",
+    "the-church-gang",
+    "church-institution",
+    "snow-warriors",
+    "wheels-of-empire",
+    "uterus-magna",
+    "traveling-circus",
+    "guardian-angels",
+    "flesh-and-bone",
+    "chaffee-house",
+    "museum-of-feelings",
+    "corn-monument",
+    "freeburg-tribune"
+  ],
+  "decisionDetail": "All 20 proposals have source sense, concrete Bulgarian proposal, alternatives where viable, tradeoffs and recommendation in decisions.json; affected editorial findings remain pending-owner in both layers. No final acceptance claimed.",
+  "checks": [
+    {
+      "check": "vnrevival glossary guide",
+      "result": "Read; instructions reused within the same task."
+    },
+    {
+      "check": "vnrevival glossary work this-is-the-police bg",
+      "result": "80 canonical English entries; isolated worker target not yet integrated. Missing canonical target coverage at that point was expected."
+    },
+    {
+      "check": "vnrevival glossary size --file source-80.json --working-file glossary-translations.json --json",
+      "result": "Passed; source reference 2148 tokens, source raw 4314 tokens / 14859 bytes; target raw 3983 tokens / 17074 bytes. js-tiktoken 1.0.21, o200k_base; informational threshold, no size-driven compression indicated."
+    },
+    {
+      "check": "Focused isolated structural validation",
+      "result": "Passed exact 80 IDs, original source order, canonical bg wrapper, exactly term/meaning per entry, 160 nonempty fields, target-script Latin whitelist limited to Badges and FEDERAL 1/2, pinned raw source SHA and unchanged target hash from layer1."
+    },
+    {
+      "check": "vnrevival glossary check this-is-the-police",
+      "result": "Rejected because check accepts no game/locale argument; no validation credited to this attempt."
+    },
+    {
+      "check": "vnrevival glossary check",
+      "result": "Passed, exit 0. Canonical This Is the Police has 80 English entries and source fingerprint 1ac8f64c523d866e6af1b579d1b23256c5bdc0bc0405fb331ba46079f70c38da. This validates canonical bundles, not this isolated target; focused isolated validation supplies that structural check."
+    },
+    {
+      "check": "Receipt linkage",
+      "result": "Passed both current target and decision hashes, actual 80-ID coverage, prior receipt hash and layer2 per-entry field bindings. Hash/structure checks do not establish semantic quality."
+    }
+  ],
+  "integration": {
+    "owner": "Root coordinator",
+    "state": "Isolated output prepared for owner decisions and coordinator integration. Worker performed no Git/index/shared translation file writes, publication, deployment or server operations."
+  },
+  "requestUsage": {
+    "inputTokens": null,
+    "cachedInputTokens": null,
+    "outputTokens": null,
+    "totalTokens": null,
+    "note": "Per-request model telemetry is unavailable; unknown is not zero. Glossary token counts measure local text only, not model usage. Reporting tail is unmeasured."
+  }
+}

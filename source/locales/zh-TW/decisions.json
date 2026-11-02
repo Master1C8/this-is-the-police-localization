@@ -1,0 +1,325 @@
+{
+  "locale": "zh-TW",
+  "sourceRawSha256": "f763ac1a3cc869a123464834b35687c1d3e1d23b37758eb98b7579b8043e28cd",
+  "sourceCliFingerprint": "1ac8f64c523d866e6af1b579d1b23256c5bdc0bc0405fb331ba46079f70c38da",
+  "approvalScope": "Proposals only. No zh-TW owner approval supplied. No Russian translation consulted.",
+  "decisions": [
+    {
+      "id": "copcake",
+      "status": "pending-owner",
+      "affectedIds": [
+        "copcake"
+      ],
+      "sourceMeaning": "Chaffee's affectionate nickname for Jack explicitly blends cop and cupcake.",
+      "proposal": "小警蛋糕",
+      "alternatives": [
+        {
+          "term": "警察杯子蛋糕",
+          "tradeoff": "Makes both source components explicit, but is cumbersome as an affectionate form of address."
+        },
+        {
+          "term": "小警甜心",
+          "tradeoff": "Natural affection and a police cue, but loses the cupcake image."
+        }
+      ],
+      "tradeoff": "小警 gives an affectionate police cue and 蛋糕 retains cake; the cup component is explained in the meaning rather than encoded in the short nickname. This is an adaptation, not a Chinese homophone of the English pun.",
+      "recommendation": "小警蛋糕; preserve the explicit police/cupcake explanation when the dialogue acknowledges the joke."
+    },
+    {
+      "id": "original-dentist",
+      "status": "pending-owner",
+      "affectedIds": [
+        "original-dentist",
+        "ethan-palmer",
+        "jordan-dawson"
+      ],
+      "sourceMeaning": "The Dentist is a killer epithet shared with the later copycat, not evidence of a dental occupation. The original killer's death is revealed later.",
+      "proposal": "牙醫",
+      "alternatives": [
+        {
+          "term": "牙科醫師",
+          "tradeoff": "Accurate occupational image but longer and more clinical as an epithet."
+        }
+      ],
+      "tradeoff": "The short everyday word works as a sinister sobriquet. Do not append original or copycat to the public name before the relevant reveal.",
+      "recommendation": "牙醫 consistently in the epithet and both murder references."
+    },
+    {
+      "id": "jackass-comic",
+      "status": "pending-owner",
+      "affectedIds": [
+        "jackass-comic"
+      ],
+      "sourceMeaning": "An in-game comic title combining the donkey image and an insult meaning fool.",
+      "proposal": "《蠢驢》",
+      "alternatives": [
+        {
+          "term": "《笨驢》",
+          "tradeoff": "Also retains donkey and stupidity, with a slightly milder tone."
+        },
+        {
+          "term": "《蠢蛋》",
+          "tradeoff": "Natural insult but discards the donkey image."
+        }
+      ],
+      "tradeoff": "蠢驢 carries both required senses; book-title marks make the title function explicit. No unproven allusion to another franchise is assumed.",
+      "recommendation": "《蠢驢》."
+    },
+    {
+      "id": "pagangsters",
+      "status": "pending-owner",
+      "affectedIds": [
+        "pagangsters"
+      ],
+      "sourceMeaning": "The source expressly blends pagan and gangsters.",
+      "proposal": "異教黑幫",
+      "alternatives": [
+        {
+          "term": "異教幫徒",
+          "tradeoff": "More visibly joins a religious label to gang members, but is less idiomatic as an organization name."
+        }
+      ],
+      "tradeoff": "Natural Chinese composition preserves both ideas but does not reproduce the English overlapping letters. The concise meaning explicitly preserves the blend.",
+      "recommendation": "異教黑幫; do not invent a separate religious backstory."
+    },
+    {
+      "id": "keylesses",
+      "status": "pending-owner",
+      "affectedIds": [
+        "keylesses"
+      ],
+      "sourceMeaning": "Gang name with the transparent English keyless component; no further etymology is established by this source.",
+      "proposal": "無鑰者",
+      "alternatives": [
+        {
+          "term": "無鑰幫",
+          "tradeoff": "More overtly a gang, but adds a gang suffix absent from the source name."
+        }
+      ],
+      "tradeoff": "者 allows a collective name without inventing why the gang lacks keys.",
+      "recommendation": "無鑰者."
+    },
+    {
+      "id": "flesh-and-bone",
+      "status": "pending-owner",
+      "affectedIds": [
+        "flesh-and-bone"
+      ],
+      "sourceMeaning": "Gang name consisting of flesh and bone; no allusion is established.",
+      "proposal": "血肉與骨骼",
+      "alternatives": [
+        {
+          "term": "血肉之軀",
+          "tradeoff": "Idiomatic bodily expression, but bone is only implicit."
+        },
+        {
+          "term": "肉與骨",
+          "tradeoff": "Direct component wording, but less idiomatic as a Chinese name."
+        }
+      ],
+      "tradeoff": "血肉與骨骼 explicitly retains both bodily components without adding a corpse or skeleton implication.",
+      "recommendation": "血肉與骨骼; prefer explicit component fidelity."
+    },
+    {
+      "id": "diamond-dogs",
+      "status": "pending-owner",
+      "affectedIds": [
+        "diamond-dogs"
+      ],
+      "sourceMeaning": "Prison name containing Diamond Dogs. The source establishes no cultural allusion.",
+      "proposal": "鑽石犬州立監獄",
+      "alternatives": [
+        {
+          "term": "鑽石獵犬州立監獄",
+          "tradeoff": "More vivid but narrows dogs to hounds without source support."
+        }
+      ],
+      "tradeoff": "鑽石犬 keeps the unusual image and leaves possible allusions uninterpreted; Chinese does not require a plural suffix.",
+      "recommendation": "鑽石犬州立監獄."
+    },
+    {
+      "id": "desire-park",
+      "status": "pending-owner",
+      "affectedIds": [
+        "desire-park"
+      ],
+      "sourceMeaning": "Park named Desire; no additional symbolic meaning is established.",
+      "proposal": "欲望公園",
+      "alternatives": [
+        {
+          "term": "願望公園",
+          "tradeoff": "Softer and more hopeful, but changes the connotations of desire."
+        }
+      ],
+      "tradeoff": "欲望 preserves the direct semantic name without asserting a backstory.",
+      "recommendation": "欲望公園."
+    },
+    {
+      "id": "museum-of-feelings",
+      "status": "pending-owner",
+      "affectedIds": [
+        "museum-of-feelings"
+      ],
+      "sourceMeaning": "Museum name joins feelings and fine art.",
+      "proposal": "情感與美術博物館",
+      "alternatives": [
+        {
+          "term": "感受與美術博物館",
+          "tradeoff": "Broader experiential reading of feelings; less clearly emotional."
+        }
+      ],
+      "tradeoff": "情感 is a natural reading of feelings in this paired museum title.",
+      "recommendation": "情感與美術博物館."
+    },
+    {
+      "id": "red-masks",
+      "status": "pending-owner",
+      "affectedIds": [
+        "red-masks"
+      ],
+      "sourceMeaning": "Descriptive gang name: red masks.",
+      "proposal": "紅面具",
+      "alternatives": [
+        {
+          "term": "赤面具",
+          "tradeoff": "More literary and stylized; same core image."
+        }
+      ],
+      "tradeoff": "紅面具 is direct and idiomatic; plurality is supplied by the gang context, without inventing a wearing practice.",
+      "recommendation": "紅面具."
+    },
+    {
+      "id": "the-church-gang",
+      "status": "pending-owner",
+      "affectedIds": [
+        "the-church-gang",
+        "church-institution",
+        "bishop-of-freeburg"
+      ],
+      "sourceMeaning": "A criminal gang and a religious institution share the name The Church; their identities remain separate.",
+      "proposal": "教會",
+      "alternatives": [
+        {
+          "term": "教會幫／教會",
+          "tradeoff": "Easier to distinguish immediately but destroys the exact shared-name relation by adding a suffix to one."
+        }
+      ],
+      "tradeoff": "Use 教會 for both, disambiguating through context and the separate meanings. The Bishop belongs to the religious institution, not the gang.",
+      "recommendation": "教會 for both canonical entries."
+    },
+    {
+      "id": "snow-warriors",
+      "status": "pending-owner",
+      "affectedIds": [
+        "snow-warriors"
+      ],
+      "sourceMeaning": "Descriptive gang name: Snow Warriors; no geographical backstory is established.",
+      "proposal": "雪之戰士",
+      "alternatives": [
+        {
+          "term": "雪地戰士",
+          "tradeoff": "Natural Chinese name but adds a snowy-terrain relationship not fixed by the source."
+        }
+      ],
+      "tradeoff": "雪之戰士 keeps the relation to snow open without inventing geographical lore.",
+      "recommendation": "雪之戰士; retain the open snow relationship."
+    },
+    {
+      "id": "wheels-of-empire",
+      "status": "pending-owner",
+      "affectedIds": [
+        "wheels-of-empire"
+      ],
+      "sourceMeaning": "Gang name: Wheels of Empire; no vehicle type or imperial affiliation is established.",
+      "proposal": "帝國之輪",
+      "alternatives": [
+        {
+          "term": "帝國車輪",
+          "tradeoff": "More concretely mechanical; potentially narrows the image."
+        }
+      ],
+      "tradeoff": "之輪 keeps the metaphor open and does not invent an affiliation.",
+      "recommendation": "帝國之輪."
+    },
+    {
+      "id": "traveling-circus",
+      "status": "pending-owner",
+      "affectedIds": [
+        "traveling-circus"
+      ],
+      "sourceMeaning": "Gang name uses the ordinary phrase Traveling Circus; not evidence that the gang actually operates a circus.",
+      "proposal": "巡迴馬戲團",
+      "alternatives": [
+        {
+          "term": "流動馬戲團",
+          "tradeoff": "Accurate but less idiomatic for a touring entertainment company."
+        }
+      ],
+      "tradeoff": "巡迴馬戲團 preserves the descriptive name; the meaning remains only criminal gang.",
+      "recommendation": "巡迴馬戲團."
+    },
+    {
+      "id": "guardian-angels",
+      "status": "pending-owner",
+      "affectedIds": [
+        "guardian-angels"
+      ],
+      "sourceMeaning": "Gang name: Guardian Angels. No historical organization or religious connection is established.",
+      "proposal": "守護天使",
+      "alternatives": [
+        {
+          "term": "守護天使幫",
+          "tradeoff": "Adds explicit gang classification to the name."
+        }
+      ],
+      "tradeoff": "The standard expression keeps the name's benevolent image without supplying an invented origin.",
+      "recommendation": "守護天使."
+    }
+  ],
+  "routineChoices": [
+    {
+      "ids": [
+        "christopher-sand",
+        "sands"
+      ],
+      "choice": "克里斯多福・吉・桑德",
+      "basis": "吉 transcribes the spoken English middle initial G; it does not expand it into an invented full middle name. Both occurrences match. Other personal names use consistent Traditional Chinese phonetic forms."
+    },
+    {
+      "ids": [
+        "eugene-chaffee",
+        "political-views"
+      ],
+      "choice": "羅伯斯比",
+      "basis": "Established Traditional Chinese historical-name form; does not claim any further historical parallel. Preserve the alias and delayed identity revelation."
+    },
+    {
+      "ids": [
+        "uterus-magna"
+      ],
+      "choice": "烏特魯斯・馬格納",
+      "basis": "Phonetic rendering of the supplied name. This source provides no name gloss; no Latin grammar, etymology or gang backstory has been invented."
+    },
+    {
+      "ids": [
+        "corn-monument",
+        "chaffee-house",
+        "freeburg-tribune"
+      ],
+      "choice": "玉米紀念碑；查菲之家餐廳；弗里堡論壇報",
+      "basis": "Ordinary transparent place/publication naming conventions, with no evidenced extra wordplay. No cultural allusion is asserted."
+    },
+    {
+      "ids": [
+        "kruchinsky",
+        "ron-atticus",
+        "agent-avrahami",
+        "agent-roberts",
+        "bishop-of-freeburg",
+        "eleonora-waterbury"
+      ],
+      "choice": "Use neutral role nouns and omit personal pronouns in references whose pronouns are unestablished; retain explicit source facts separately.",
+      "basis": "Chinese permits neutral noun references. Eleonora retains feminine 她 despite unestablished gender; the agents and Bishop retain male gender despite unestablished pronouns. Dr. is 醫師 for Jack's doctor and 博士 for the psychologist; neither title supplies gender."
+    }
+  ]
+}

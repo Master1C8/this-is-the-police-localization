@@ -1,0 +1,227 @@
+{
+  "schemaVersion": 1,
+  "locale": "es-419",
+  "status": "needs-owner-decisions",
+  "entries": 80,
+  "recordedAt": "2026-10-20T18:40:51.253173+00:00",
+  "source": {
+    "path": "/Users/antonkrutov/Desktop/This is police/tasks/glossaries/runs/parallel-sol-20261021/source-80.json",
+    "rawSha256": "f763ac1a3cc869a123464834b35687c1d3e1d23b37758eb98b7579b8043e28cd",
+    "cliFingerprint": "1ac8f64c523d866e6af1b579d1b23256c5bdc0bc0405fb331ba46079f70c38da",
+    "authority": "Exact curated source selected by the owner on October 21, 2026; former draft-source and sequential-locale gates superseded for this assignment."
+  },
+  "artifact": {
+    "path": "/Users/antonkrutov/Desktop/This is police/source/locales/es-419/glossary-translations.json",
+    "sha256": "6a3cdc3e0ad3cb6b6ead085917bc443ab73a61861f5fe890f111ddc4f30d8dc6",
+    "bytes": 12090
+  },
+  "coverage": {
+    "ids": [
+      "jack-boyd",
+      "stewart-rogers",
+      "francis-kendrick",
+      "christopher-sand",
+      "vicus-varga",
+      "laura-boyd",
+      "sally-markham",
+      "lana-berman",
+      "troy-starr",
+      "kevin-paulsen",
+      "eugene-chaffee",
+      "mr-fry",
+      "freeburg",
+      "city-hall",
+      "sands",
+      "vargas",
+      "prosecutors-office",
+      "professionalism",
+      "stripes",
+      "officer",
+      "detective",
+      "swat",
+      "paddy-wagon",
+      "job-slot",
+      "investigation",
+      "frame",
+      "snitch",
+      "informant",
+      "municipal-assignment",
+      "mafia-assignment",
+      "crime-trap",
+      "investigation-trap",
+      "hearing",
+      "political-views",
+      "assault-operation",
+      "assaulter",
+      "breacher",
+      "water-assaulter",
+      "mercutio-pond",
+      "iago-stadium",
+      "chaffee-house",
+      "st-johns-cathedral",
+      "university-of-freeburg",
+      "museum-of-feelings",
+      "corn-monument",
+      "atticus-tower",
+      "bank-of-freeburg",
+      "rubinovich-casino",
+      "brodvell-asylum",
+      "desire-park",
+      "diamond-dogs",
+      "freeburg-tribune",
+      "red-masks",
+      "atala-funeral-home",
+      "keylesses",
+      "the-church-gang",
+      "snow-warriors",
+      "pagangsters",
+      "wheels-of-empire",
+      "uterus-magna",
+      "traveling-circus",
+      "guardian-angels",
+      "flesh-and-bone",
+      "emma",
+      "martin-stett",
+      "ethan-palmer",
+      "kruchinsky",
+      "steve",
+      "agent-avrahami",
+      "agent-roberts",
+      "original-dentist",
+      "jordan-dawson",
+      "ron-atticus",
+      "bishop-of-freeburg",
+      "atticus-corp",
+      "labor-union",
+      "church-institution",
+      "copcake",
+      "jackass-comic",
+      "eleonora-waterbury"
+    ],
+    "fields": [
+      "term",
+      "meaning"
+    ],
+    "missingIds": [],
+    "extraIds": [],
+    "orderMatchesSource": true,
+    "emptyFields": 0
+  },
+  "reviewLayers": [
+    {
+      "path": "/Users/antonkrutov/Desktop/This is police/source/locales/es-419/review-layer1.json",
+      "sha256": "ab5c50a2cbcc0490f0f2bede155cdcd78a3a2106e5a3475cb3f97df14790a737",
+      "type": "author self-review",
+      "entries": 80,
+      "fidelityReadComplete": true,
+      "separateNativeReadComplete": true
+    },
+    {
+      "path": "/Users/antonkrutov/Desktop/This is police/source/locales/es-419/review-layer2.json",
+      "sha256": "fe265dedc0d0e1f6407547690127c3738f3d365d7ef2fe876d029f973e4ce117",
+      "type": "author self-review",
+      "entries": 80,
+      "fidelityReadComplete": true,
+      "separateNativeReadComplete": true
+    }
+  ],
+  "corrections": [
+    {
+      "ids": [
+        "jack-boyd"
+      ],
+      "change": "Replaced literal player-character phrasing with idiomatic personaje jugable."
+    },
+    {
+      "ids": [
+        "laura-boyd"
+      ],
+      "change": "Used distanciada rather than asserting a stronger separation status."
+    },
+    {
+      "ids": [
+        "lana-berman"
+      ],
+      "change": "Chief prosecutor is jefa de la fiscalía, not an assumed fiscal general office; unidentified caller does not assert deliberate refusal to identify herself."
+    },
+    {
+      "ids": [
+        "crime-trap"
+      ],
+      "change": "A staged call is llamada simulada, without an extra claim that its content is false."
+    },
+    {
+      "ids": [
+        "copcake"
+      ],
+      "change": "Specified the individual topped cake sense in the proposed adaptation; owner approval remains required."
+    },
+    {
+      "ids": [
+        "jackass-comic"
+      ],
+      "change": "Applied Spanish title capitalization."
+    },
+    {
+      "ids": [
+        "bishop-of-freeburg",
+        "church-institution"
+      ],
+      "change": "Lowercased obispo consistently as a role title and cross-reference."
+    }
+  ],
+  "objectiveFindingsRemaining": 0,
+  "pendingDecisions": [
+    "copcake",
+    "original-dentist",
+    "jackass-comic",
+    "pagangsters",
+    "church-names",
+    "keylesses",
+    "diamond-dogs",
+    "desire-park",
+    "red-masks",
+    "snow-warriors",
+    "wheels-of-empire",
+    "uterus-magna",
+    "traveling-circus",
+    "guardian-angels",
+    "flesh-and-bone",
+    "freeburg-tribune"
+  ],
+  "decisions": {
+    "path": "/Users/antonkrutov/Desktop/This is police/source/locales/es-419/decisions.json",
+    "sha256": "4db240952243d51abf888bb4e6902951f1196eb697f723e3d52da6f0fb0fd3a9",
+    "status": "pending-owner",
+    "proposalsAreFinalAccepted": false
+  },
+  "validation": [
+    {
+      "check": "Canonical glossary guide and work command",
+      "result": "Read current guidance; missing canonical es-419 coverage was expected before coordinator integration."
+    },
+    {
+      "check": "Canonical CLI glossary status with isolated symlink-only VNREVIVAL_GLOSSARY_ROOT",
+      "result": "Passed: 80 source / 80 target, source order matched, missing 0, extra 0, empty 0. Fixture removed after validation. Structural result does not assert editorial acceptance.",
+      "evidence": "661b95"
+    },
+    {
+      "check": "Focused JSON structure, source hash, ID/order/field linkage and receipt hashes",
+      "result": "Passed."
+    },
+    {
+      "check": "Canonical CLI glossary size",
+      "result": "Source reference: 2148 o200k_base tokens; source artifact: 4314 tokens / 14859 bytes. Target: 3256 tokens / 12090 bytes. INFO size notice; no compression indicated. Tokenizer js-tiktoken 1.0.21."
+    }
+  ],
+  "deliveryBoundary": "Isolated worker files only. No shared glossary, source, Git index, commit, push, publication or deployment was changed. Coordinator owns integration and batched owner decisions.",
+  "requestUsage": {
+    "inputTokens": null,
+    "cachedInputTokens": null,
+    "outputTokens": null,
+    "totalTokens": null,
+    "status": "unknown; per-request telemetry not exposed. Glossary size measurements are not request usage."
+  },
+  "finalAcceptance": false,
+  "remainingWork": "Owner decisions for the listed meaningful names; apply any selected changes and re-review their full semantic closure before coordinator integration."
+}

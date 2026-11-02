@@ -1,0 +1,286 @@
+{
+  "schemaVersion": 1,
+  "locale": "he",
+  "game": "this-is-the-police",
+  "status": "needs-owner-decisions",
+  "entries": 80,
+  "intendedUse": "standard localization",
+  "artifact": "/Users/antonkrutov/Desktop/This is police/source/locales/he/glossary-translations.json",
+  "source": {
+    "path": "/Users/antonkrutov/Desktop/This is police/tasks/glossaries/runs/parallel-sol-20261021/source-80.json",
+    "rawSha256": "f763ac1a3cc869a123464834b35687c1d3e1d23b37758eb98b7579b8043e28cd",
+    "parsedContentSha256": "366ae14dd3e7c7b638af15bfda008db5bc83cbfddedf413c4157ef3ad5c42ea4",
+    "parsedDigestConvention": "UTF-8 JSON sorted object keys, compact separators, preserve array order, no trailing newline",
+    "cliSourceFingerprint": "1ac8f64c523d866e6af1b579d1b23256c5bdc0bc0405fb331ba46079f70c38da",
+    "authority": "Exact owner-selected curated English source, not the former 622/881-entry draft."
+  },
+  "target": {
+    "path": "/Users/antonkrutov/Desktop/This is police/source/locales/he/glossary-translations.json",
+    "rawSha256": "049218040c0272762b3056c85544fd14551dd3f972285676e8d4c675c68e9799",
+    "parsedContentSha256": "977f4efa229160e0a7443199f3a7bcd6dc3589700c543d68a60423a1e1e57007"
+  },
+  "orderedIds": [
+    "jack-boyd",
+    "stewart-rogers",
+    "francis-kendrick",
+    "christopher-sand",
+    "vicus-varga",
+    "laura-boyd",
+    "sally-markham",
+    "lana-berman",
+    "troy-starr",
+    "kevin-paulsen",
+    "eugene-chaffee",
+    "mr-fry",
+    "freeburg",
+    "city-hall",
+    "sands",
+    "vargas",
+    "prosecutors-office",
+    "professionalism",
+    "stripes",
+    "officer",
+    "detective",
+    "swat",
+    "paddy-wagon",
+    "job-slot",
+    "investigation",
+    "frame",
+    "snitch",
+    "informant",
+    "municipal-assignment",
+    "mafia-assignment",
+    "crime-trap",
+    "investigation-trap",
+    "hearing",
+    "political-views",
+    "assault-operation",
+    "assaulter",
+    "breacher",
+    "water-assaulter",
+    "mercutio-pond",
+    "iago-stadium",
+    "chaffee-house",
+    "st-johns-cathedral",
+    "university-of-freeburg",
+    "museum-of-feelings",
+    "corn-monument",
+    "atticus-tower",
+    "bank-of-freeburg",
+    "rubinovich-casino",
+    "brodvell-asylum",
+    "desire-park",
+    "diamond-dogs",
+    "freeburg-tribune",
+    "red-masks",
+    "atala-funeral-home",
+    "keylesses",
+    "the-church-gang",
+    "snow-warriors",
+    "pagangsters",
+    "wheels-of-empire",
+    "uterus-magna",
+    "traveling-circus",
+    "guardian-angels",
+    "flesh-and-bone",
+    "emma",
+    "martin-stett",
+    "ethan-palmer",
+    "kruchinsky",
+    "steve",
+    "agent-avrahami",
+    "agent-roberts",
+    "original-dentist",
+    "jordan-dawson",
+    "ron-atticus",
+    "bishop-of-freeburg",
+    "atticus-corp",
+    "labor-union",
+    "church-institution",
+    "copcake",
+    "jackass-comic",
+    "eleonora-waterbury"
+  ],
+  "fields": [
+    "term",
+    "meaning"
+  ],
+  "dimensions": [
+    "all-entry English-to-Hebrew fidelity",
+    "separate complete Hebrew grammar/idiom/agreement read",
+    "all-occurrence concept and cross-reference consistency",
+    "gender/pronoun evidence and neutral agreement",
+    "identity, agency, number and reveal timing",
+    "name and wordplay decision linkage"
+  ],
+  "coverage": {
+    "layer1": {
+      "receipt": "/Users/antonkrutov/Desktop/This is police/source/locales/he/review-layer1.json",
+      "rawSha256": "473d8a43939a9f230824e99f3edadd87bedf3ce3a91ecc6392b16a8a15c08021",
+      "entries": 80,
+      "fieldsPerEntry": 2,
+      "fidelityComplete": true,
+      "separateNativeReadComplete": true,
+      "reviewType": "author-self-review",
+      "independent": false
+    },
+    "layer2": {
+      "receipt": "/Users/antonkrutov/Desktop/This is police/source/locales/he/review-layer2.json",
+      "rawSha256": "a83b15c4fd9fe05658ab6d39ddcd7e854fedac5ea70026019f8b7032776e6e42",
+      "entries": 80,
+      "fieldsPerEntry": 2,
+      "fidelityComplete": true,
+      "separateNativeReadComplete": true,
+      "reviewType": "author-self-review",
+      "independent": false
+    },
+    "unreadIds": [],
+    "staleReceipts": [],
+    "objectiveDefectsRemaining": [],
+    "accepted": false,
+    "limitation": "Both layers are actual author self-reviews; no independent reviewer was used or authorized. Pending owner choices prevent final acceptance."
+  },
+  "corrections": [
+    {
+      "stage": "before final clean coverage",
+      "ids": [
+        "atticus-tower",
+        "bank-of-freeburg",
+        "rubinovich-casino",
+        "brodvell-asylum",
+        "desire-park",
+        "diamond-dogs"
+      ],
+      "description": "Removed unintended renowned/famous sense for named entities. Full source names remain translated in terms; concise place meanings retain function/location."
+    },
+    {
+      "stage": "before final clean coverage",
+      "ids": [
+        "original-dentist"
+      ],
+      "description": "Used neutral reference to the Freeburg copycat so this entry does not disclose the copycat gender. Full Palmer/Dentist/Jordan closure re-read in both layers."
+    },
+    {
+      "stage": "before final clean coverage",
+      "ids": [
+        "laura-boyd"
+      ],
+      "description": "Replaced explicit living-apart wording with estranged-wife wording. Full Jack/Laura/Sally/Lana relationship closure re-read in both final layers."
+    }
+  ],
+  "repairCoverage": "Both final layers cover the complete corrected target, every source ID and both fields. No pre-correction receipt is retained as final coverage.",
+  "decisions": {
+    "artifact": "/Users/antonkrutov/Desktop/This is police/source/locales/he/decisions.json",
+    "rawSha256": "ec8d949012589d5d0e819fdda24e61f4a36a25f636e398653f5a5be188ab3921",
+    "status": "pending-owner",
+    "pendingIds": [
+      "copcake",
+      "original-dentist",
+      "jackass-comic",
+      "pagangsters",
+      "keylesses",
+      "the-church-gang",
+      "desire-park",
+      "diamond-dogs",
+      "red-masks",
+      "snow-warriors",
+      "wheels-of-empire",
+      "uterus-magna",
+      "traveling-circus",
+      "guardian-angels",
+      "flesh-and-bone",
+      "museum-of-feelings",
+      "corn-monument"
+    ],
+    "affectedIdsInSourceOrder": [
+      "museum-of-feelings",
+      "corn-monument",
+      "desire-park",
+      "diamond-dogs",
+      "red-masks",
+      "keylesses",
+      "the-church-gang",
+      "snow-warriors",
+      "pagangsters",
+      "wheels-of-empire",
+      "uterus-magna",
+      "traveling-circus",
+      "guardian-angels",
+      "flesh-and-bone",
+      "ethan-palmer",
+      "original-dentist",
+      "jordan-dawson",
+      "bishop-of-freeburg",
+      "church-institution",
+      "copcake",
+      "jackass-comic"
+    ],
+    "coordinatorAction": "Batch the concrete proposals and alternatives for the owner. Any adopted change requires dependency-aware fidelity and Hebrew rechecks in both layers; do not treat these proposals as approval."
+  },
+  "checks": [
+    {
+      "command": "vnrevival glossary guide",
+      "result": "Read owning CLI guide."
+    },
+    {
+      "command": "vnrevival glossary work this-is-the-police he",
+      "result": "80 English entries; Hebrew canonical coverage missing at worker start, expected for isolated output. Not an editorial blocker."
+    },
+    {
+      "command": "vnrevival glossary size this-is-the-police --working-file <artifact> --json",
+      "result": "Passed; final exact file measured in CLI output 4ec388."
+    },
+    {
+      "command": "vnrevival glossary check",
+      "result": "Exit 0. Canonical This Is the Police source has 80 entries and required CLI fingerprint. This is a repository check; it does not validate an unintegrated isolated Hebrew file or certify its semantics.",
+      "evidence": [
+        "ad01d2",
+        "0895c1"
+      ]
+    },
+    {
+      "command": "local structural/linkage validation",
+      "result": "Passed exact source raw hash, he-only canonical target schema, exact 80 IDs and order, 160 nonempty Hebrew fields, allowed Latin literals only, no hidden bidi controls, all 17 proposals matching terms and existing affected IDs.",
+      "evidence": "f4a396"
+    }
+  ],
+  "size": {
+    "tokenizer": {
+      "package": "js-tiktoken",
+      "version": "1.0.21",
+      "encoding": "o200k_base"
+    },
+    "sourceEntries": 80,
+    "sourceRaw": {
+      "sha256": "f763ac1a3cc869a123464834b35687c1d3e1d23b37758eb98b7579b8043e28cd",
+      "bytes": 14859,
+      "tokens": 4314
+    },
+    "sourceCompactReference": {
+      "sha256": "8fdb566e8c9678ba7d86492fee0bdc33b114ad8060d79342c3f2721bf06db45e",
+      "tokens": 2148,
+      "format": "source-reference-v1: compact JSON {sourceLocale,entries:[{id,term,meaning}]}, original order, no trailing newline"
+    },
+    "targetWorkingFile": {
+      "sha256": "049218040c0272762b3056c85544fd14551dd3f972285676e8d4c675c68e9799",
+      "bytes": 13912,
+      "tokens": 3665
+    },
+    "previousTargetRawTokens": 3121,
+    "rawTokenDelta": 544,
+    "deltaNote": "Raw file delta includes indentation/serialization changes and editorial repairs; it is not a semantic-verbosity comparison or request-usage measurement.",
+    "notice": "info; both compact source and target working file below 5000 tokens; no size-driven compression needed.",
+    "necessaryOutliers": "No meaning requires extended biography; retained age/voice, identity, agreement and gameplay distinctions are source-required."
+  },
+  "requestUsage": {
+    "inputTokens": null,
+    "cachedInputTokens": null,
+    "outputTokens": null,
+    "totalTokens": null,
+    "status": "unknown; per-request model telemetry not exposed in this worker context; tokenizer counts are not model usage.",
+    "subagents": "None used.",
+    "reportingTail": "No claim to measure the final reporting tail or platform overhead."
+  },
+  "scope": "Worker wrote only in its exclusive he directory. No source changes, Russian pivot, game-text translation, shared translation/index writes, Git operations, publication, deployment or server lifecycle actions.",
+  "handoff": "All 80 translations and both complete author review layers delivered. Coordinator owns owner decisions, integration and Git. Canonical Hebrew integration is intentionally not performed by this worker."
+}

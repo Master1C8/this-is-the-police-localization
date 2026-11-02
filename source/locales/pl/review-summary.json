@@ -1,0 +1,220 @@
+{
+  "schemaVersion": 1,
+  "locale": "pl",
+  "status": "needs-owner-decisions",
+  "entries": 80,
+  "completedAt": "2026-10-20T18:47:15.856785+00:00",
+  "source": {
+    "path": "/Users/antonkrutov/Desktop/This is police/tasks/glossaries/runs/parallel-sol-20261021/source-80.json",
+    "rawSha256": "f763ac1a3cc869a123464834b35687c1d3e1d23b37758eb98b7579b8043e28cd",
+    "cliFingerprint": "1ac8f64c523d866e6af1b579d1b23256c5bdc0bc0405fb331ba46079f70c38da",
+    "authorization": "Owner-selected exact curated 80-entry English source; earlier source-history prerequisites superseded for this assignment.",
+    "metadata": "All IDs and source order preserved. Source metadata remains in the English source; target uses canonical term/meaning-only format."
+  },
+  "artifact": {
+    "path": "/Users/antonkrutov/Desktop/This is police/source/locales/pl/glossary-translations.json",
+    "rawSha256": "34f7038f02570fe23f3a78cadda8f3d803b2390e956cd9bc5f6000a9d614269a",
+    "locale": "pl",
+    "ids": [
+      "jack-boyd",
+      "stewart-rogers",
+      "francis-kendrick",
+      "christopher-sand",
+      "vicus-varga",
+      "laura-boyd",
+      "sally-markham",
+      "lana-berman",
+      "troy-starr",
+      "kevin-paulsen",
+      "eugene-chaffee",
+      "mr-fry",
+      "freeburg",
+      "city-hall",
+      "sands",
+      "vargas",
+      "prosecutors-office",
+      "professionalism",
+      "stripes",
+      "officer",
+      "detective",
+      "swat",
+      "paddy-wagon",
+      "job-slot",
+      "investigation",
+      "frame",
+      "snitch",
+      "informant",
+      "municipal-assignment",
+      "mafia-assignment",
+      "crime-trap",
+      "investigation-trap",
+      "hearing",
+      "political-views",
+      "assault-operation",
+      "assaulter",
+      "breacher",
+      "water-assaulter",
+      "mercutio-pond",
+      "iago-stadium",
+      "chaffee-house",
+      "st-johns-cathedral",
+      "university-of-freeburg",
+      "museum-of-feelings",
+      "corn-monument",
+      "atticus-tower",
+      "bank-of-freeburg",
+      "rubinovich-casino",
+      "brodvell-asylum",
+      "desire-park",
+      "diamond-dogs",
+      "freeburg-tribune",
+      "red-masks",
+      "atala-funeral-home",
+      "keylesses",
+      "the-church-gang",
+      "snow-warriors",
+      "pagangsters",
+      "wheels-of-empire",
+      "uterus-magna",
+      "traveling-circus",
+      "guardian-angels",
+      "flesh-and-bone",
+      "emma",
+      "martin-stett",
+      "ethan-palmer",
+      "kruchinsky",
+      "steve",
+      "agent-avrahami",
+      "agent-roberts",
+      "original-dentist",
+      "jordan-dawson",
+      "ron-atticus",
+      "bishop-of-freeburg",
+      "atticus-corp",
+      "labor-union",
+      "church-institution",
+      "copcake",
+      "jackass-comic",
+      "eleonora-waterbury"
+    ]
+  },
+  "reviews": {
+    "kind": "Two genuine complete author self-review layers, not independent reviewers",
+    "fields": [
+      "term",
+      "meaning"
+    ],
+    "layer1": {
+      "path": "/Users/antonkrutov/Desktop/This is police/source/locales/pl/review-layer1.json",
+      "sha256": "b9a70c3401888e0375f6935ad8f9a46f14be2486fb3a65a6f4f62035c47a3534",
+      "fidelityEntries": 80,
+      "separateNativeReadEntries": 80
+    },
+    "layer2": {
+      "path": "/Users/antonkrutov/Desktop/This is police/source/locales/pl/review-layer2.json",
+      "sha256": "4bd1b321c0836e394abf8f64d86a0f39ec29d55b38419b2c22f7da7a63243c38",
+      "fidelityEntries": 80,
+      "separateNativeReadEntries": 80
+    },
+    "objectiveFindingsRemaining": [],
+    "acceptance": "Not accepted while owner choices remain unresolved."
+  },
+  "corrections": {
+    "preReviewDraftRefinements": [
+      {
+        "id": "laura-boyd",
+        "change": "Avoided a Polish formulation that could imply formal legal separation."
+      },
+      {
+        "id": "bishop-of-freeburg",
+        "change": "Preserved the contact offering religious services while retaining neutral pronoun wording."
+      },
+      {
+        "id": "eleonora-waterbury",
+        "change": "Explicitly preserved psychologist role and established she/her without establishing gender."
+      }
+    ],
+    "duringFormalLayers": [],
+    "targetChangedAfterLayer1": false
+  },
+  "pendingDecisions": [
+    "copcake",
+    "original-dentist",
+    "jackass-comic",
+    "pagangsters",
+    "chaffee-house",
+    "museum-of-feelings",
+    "corn-monument",
+    "desire-park",
+    "diamond-dogs",
+    "freeburg-tribune",
+    "red-masks",
+    "atala-funeral-home",
+    "keylesses",
+    "the-church-gang",
+    "snow-warriors",
+    "wheels-of-empire",
+    "uterus-magna",
+    "traveling-circus",
+    "guardian-angels",
+    "flesh-and-bone"
+  ],
+  "affectedEditorialIdsInSourceOrder": [
+    "chaffee-house",
+    "museum-of-feelings",
+    "corn-monument",
+    "desire-park",
+    "diamond-dogs",
+    "freeburg-tribune",
+    "red-masks",
+    "atala-funeral-home",
+    "keylesses",
+    "the-church-gang",
+    "snow-warriors",
+    "pagangsters",
+    "wheels-of-empire",
+    "uterus-magna",
+    "traveling-circus",
+    "guardian-angels",
+    "flesh-and-bone",
+    "ethan-palmer",
+    "original-dentist",
+    "jordan-dawson",
+    "bishop-of-freeburg",
+    "church-institution",
+    "copcake",
+    "jackass-comic"
+  ],
+  "decisionRecord": {
+    "path": "/Users/antonkrutov/Desktop/This is police/source/locales/pl/decisions.json",
+    "sha256": "d7b581ae9fb06ab0bbf5e3e061cd9931155bf7f1c3aa241f39c53080ee6c6df8",
+    "status": "pending-owner",
+    "note": "Concrete native proposals, alternatives, source meanings, tradeoffs and recommendations; no Russian pivot or assumed approval."
+  },
+  "validation": [
+    {
+      "check": "Canonical CLI glossary guide and glossary work this-is-the-police pl",
+      "result": "Executed; missing canonical Polish coverage is expected before coordinator integration."
+    },
+    {
+      "check": "Canonical CLI glossary check",
+      "result": "Passed, exit 0; validates canonical bundles, not the isolated Polish artifact or editorial quality."
+    },
+    {
+      "check": "Local isolated JSON structure and linkage",
+      "result": "Passed: duplicate-key rejection, 80 exact IDs in source order, term/meaning-only schema, nonempty strings, NFC, no invisible format characters, exact protected internal identifiers, decision proposal linkage, layer 1 per-entry and whole-artifact hashes."
+    },
+    {
+      "check": "Canonical CLI glossary size with source and isolated working file",
+      "result": "Passed; source reference 2148 tokens; target working file 3778 tokens, 11859 UTF-8 bytes; o200k_base via js-tiktoken 1.0.21. Both notices INFO; no size compression indicated."
+    }
+  ],
+  "requestUsage": {
+    "inputTokens": null,
+    "cachedInputTokens": null,
+    "outputTokens": null,
+    "totalTokens": null,
+    "note": "Actual request telemetry is not exposed. File-token counts are not request usage; unknown is not zero."
+  },
+  "deliveryBoundary": "Only isolated Polish output written. No shared translations, source, registry, Git index, integration, publication, deployment or production operation. Coordinator owns integration."
+}

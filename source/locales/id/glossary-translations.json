@@ -1,0 +1,324 @@
+{
+  "id": {
+    "jack-boyd": {
+      "term": "Jack Boyd",
+      "meaning": "Laki-laki; pronomina maskulin. Tokoh pemain dan kepala kepolisian Freeburg, baru berusia enam puluh tahun pada awal cerita. Narasi orang pertama yang ketus dan sinis."
+    },
+    "stewart-rogers": {
+      "term": "Stewart Rogers",
+      "meaning": "Laki-laki; pronomina maskulin. Wali kota Freeburg; biasanya disapa Wali Kota Rogers."
+    },
+    "francis-kendrick": {
+      "term": "Francis Kendrick",
+      "meaning": "Laki-laki; pronomina maskulin. Wakil Jack pada awal cerita."
+    },
+    "christopher-sand": {
+      "term": "Christopher G. Sand",
+      "meaning": "Laki-laki; pronomina maskulin. Pemimpin keluarga kriminal Sand yang sudah mapan; berbicara dengan gaya resmi dan penuh tata krama."
+    },
+    "vicus-varga": {
+      "term": "Vicus Varga",
+      "meaning": "Laki-laki; pronomina maskulin. Pemimpin keluarga kriminal Varga, pihak saingan."
+    },
+    "laura-boyd": {
+      "term": "Laura Boyd",
+      "meaning": "Perempuan; pronomina feminin. Istri Jack; hubungan mereka telah renggang."
+    },
+    "sally-markham": {
+      "term": "Sally Markham",
+      "meaning": "Perempuan; pronomina feminin. Ibu Laura; disapa Nyonya Markham."
+    },
+    "lana-berman": {
+      "term": "Lana Berman",
+      "meaning": "Perempuan; pronomina feminin. Wakil jaksa penuntut yang mengincar jabatan kepala kejaksaan; awalnya penelepon tak dikenal. Berbeda dari Laura Boyd."
+    },
+    "troy-starr": {
+      "term": "Troy Starr",
+      "meaning": "Laki-laki; pronomina maskulin. Asisten Wali Kota Rogers."
+    },
+    "kevin-paulsen": {
+      "term": "Kevin Paulsen",
+      "meaning": "Laki-laki; pronomina maskulin. Calon pengganti Jack sebagai kepala kepolisian."
+    },
+    "eugene-chaffee": {
+      "term": "Eugene Chaffee / Robespierre",
+      "meaning": "Laki-laki; pronomina maskulin. Penantang politik Rogers; awalnya dikenal sebagai Robespierre. Pertahankan pengungkapan identitasnya yang terjadi belakangan."
+    },
+    "mr-fry": {
+      "term": "Tuan Fry",
+      "meaning": "Laki-laki; pronomina maskulin. Pertahankan sapaan saat digunakan; urusannya dengan Jack bersifat rahasia."
+    },
+    "freeburg": {
+      "term": "Freeburg",
+      "meaning": "Kota tempat berlangsungnya cerita gim."
+    },
+    "city-hall": {
+      "term": "Balai Kota",
+      "meaning": "Pemerintah kota beserta gedungnya; bedakan lembaga dan sasaran penyerbuan jika konteks mengharuskannya."
+    },
+    "sands": {
+      "term": "Keluarga Sand",
+      "meaning": "Keluarga kriminal pimpinan Christopher G. Sand."
+    },
+    "vargas": {
+      "term": "Keluarga Varga",
+      "meaning": "Keluarga kriminal pimpinan Vicus Varga."
+    },
+    "prosecutors-office": {
+      "term": "Kejaksaan",
+      "meaning": "Lembaga penuntutan umum."
+    },
+    "professionalism": {
+      "term": "Profesionalisme",
+      "meaning": "Statistik kecakapan pegawai, bukan perilaku atau kesopanan."
+    },
+    "stripes": {
+      "term": "Garis Pangkat",
+      "meaning": "Tanda kenaikan pangkat pegawai; kunci internalnya adalah «Badges»."
+    },
+    "officer": {
+      "term": "Petugas Polisi",
+      "meaning": "Pegawai kepolisian yang dikerahkan untuk menangani laporan; berbeda dari detektif."
+    },
+    "detective": {
+      "term": "Detektif",
+      "meaning": "Pegawai kepolisian yang ditugaskan menyelidiki kasus."
+    },
+    "swat": {
+      "term": "Unit Taktis Khusus",
+      "meaning": "Unit khusus kepolisian yang dikerahkan sebagai bantuan."
+    },
+    "paddy-wagon": {
+      "term": "Mobil Tahanan",
+      "meaning": "Kendaraan polisi untuk mengangkut tahanan."
+    },
+    "job-slot": {
+      "term": "Formasi Jabatan",
+      "meaning": "Kuota kepegawaian yang diizinkan untuk petugas polisi atau detektif."
+    },
+    "investigation": {
+      "term": "Penyelidikan",
+      "meaning": "Kasus detektif yang melibatkan panel bukti dan identifikasi tersangka."
+    },
+    "frame": {
+      "term": "Panel Bukti",
+      "meaning": "Ilustrasi versi kejadian dalam penyelidikan; pilih panel yang benar dan susun secara kronologis."
+    },
+    "snitch": {
+      "term": "Cepu",
+      "meaning": "Informan berbayar di kalangan staf kepolisian."
+    },
+    "informant": {
+      "term": "Informan",
+      "meaning": "Sumber informasi intelijen untuk penyelidikan atau penyerbuan akhir."
+    },
+    "municipal-assignment": {
+      "term": "Tugas Balai Kota",
+      "meaning": "Tugas dari Balai Kota."
+    },
+    "mafia-assignment": {
+      "term": "Tugas Mafia",
+      "meaning": "Tugas yang dilaksanakan untuk kelompok kejahatan terorganisasi."
+    },
+    "crime-trap": {
+      "term": "Jebakan Laporan Kejahatan",
+      "meaning": "Layanan mafia yang memasang jebakan melalui laporan rekayasa."
+    },
+    "investigation-trap": {
+      "term": "Jebakan Penyelidikan",
+      "meaning": "Layanan mafia yang memasang jebakan melalui penyelidikan."
+    },
+    "hearing": {
+      "term": "Sidang Pemeriksaan",
+      "meaning": "Pemeriksaan resmi oleh jaksa mengenai suatu operasi kepolisian."
+    },
+    "political-views": {
+      "term": "Pandangan Politik",
+      "meaning": "Keberpihakan pegawai dalam persaingan Rogers–Robespierre."
+    },
+    "assault-operation": {
+      "term": "Penyerbuan",
+      "meaning": "Serangan taktis terencana pada akhir cerita; berbeda dari kategori kejahatan penganiayaan."
+    },
+    "assaulter": {
+      "term": "Anggota Tim Penyerbu",
+      "meaning": "Anggota tim penyerbuan pada akhir cerita."
+    },
+    "breacher": {
+      "term": "Spesialis Pendobrak",
+      "meaning": "Spesialis penyerbuan yang membuka jalan masuk secara paksa."
+    },
+    "water-assaulter": {
+      "term": "Penyerbu Perairan",
+      "meaning": "Spesialis penyerbuan yang dikerahkan melalui perairan."
+    },
+    "mercutio-pond": {
+      "term": "Kolam Mercutio",
+      "meaning": "Tengara pada peta taktis akhir cerita."
+    },
+    "iago-stadium": {
+      "term": "Stadion Iago",
+      "meaning": "Tengara pada peta taktis akhir cerita."
+    },
+    "chaffee-house": {
+      "term": "Restoran Rumah Chaffee",
+      "meaning": "Restoran milik Chaffee dan sasaran penyerbuan pada akhir cerita."
+    },
+    "st-johns-cathedral": {
+      "term": "Katedral Santo Yohanes",
+      "meaning": "Katedral di Freeburg."
+    },
+    "university-of-freeburg": {
+      "term": "Universitas Freeburg",
+      "meaning": "Universitas di Freeburg."
+    },
+    "museum-of-feelings": {
+      "term": "Museum Perasaan dan Seni Rupa",
+      "meaning": "Museum di Freeburg."
+    },
+    "corn-monument": {
+      "term": "Monumen Jagung",
+      "meaning": "Tengara di Freeburg."
+    },
+    "atticus-tower": {
+      "term": "Menara Atticus",
+      "meaning": "Nama sebuah gedung di Freeburg."
+    },
+    "bank-of-freeburg": {
+      "term": "Bank Freeburg",
+      "meaning": "Nama sebuah bank di Freeburg."
+    },
+    "rubinovich-casino": {
+      "term": "Kasino Rubinovich",
+      "meaning": "Nama sebuah kasino di Freeburg."
+    },
+    "brodvell-asylum": {
+      "term": "Rumah Sakit Jiwa Brodvell",
+      "meaning": "Nama sebuah rumah sakit jiwa di Freeburg."
+    },
+    "desire-park": {
+      "term": "Taman Hasrat",
+      "meaning": "Nama sebuah taman di Freeburg."
+    },
+    "diamond-dogs": {
+      "term": "Lembaga Pemasyarakatan Negara Bagian Anjing Berlian",
+      "meaning": "Nama sebuah penjara."
+    },
+    "freeburg-tribune": {
+      "term": "Tribun Freeburg",
+      "meaning": "Surat kabar setempat."
+    },
+    "red-masks": {
+      "term": "Topeng Merah",
+      "meaning": "Geng kriminal."
+    },
+    "atala-funeral-home": {
+      "term": "Rumah Duka Atala",
+      "meaning": "Usaha jasa pemakaman sekaligus nama geng kriminal."
+    },
+    "keylesses": {
+      "term": "Kaum Tanpa Kunci",
+      "meaning": "Geng kriminal."
+    },
+    "the-church-gang": {
+      "term": "Gereja",
+      "meaning": "Geng kriminal; bedakan nama geng ini dari lembaga keagamaan sesuai konteks."
+    },
+    "snow-warriors": {
+      "term": "Prajurit Salju",
+      "meaning": "Geng kriminal."
+    },
+    "pagangsters": {
+      "term": "Pagangster",
+      "meaning": "Geng kriminal; namanya memadukan kata pagan dan gangster."
+    },
+    "wheels-of-empire": {
+      "term": "Roda Imperium",
+      "meaning": "Geng kriminal."
+    },
+    "uterus-magna": {
+      "term": "Uterus Magna",
+      "meaning": "Geng kriminal."
+    },
+    "traveling-circus": {
+      "term": "Sirkus Keliling",
+      "meaning": "Geng kriminal."
+    },
+    "guardian-angels": {
+      "term": "Malaikat Pelindung",
+      "meaning": "Geng kriminal."
+    },
+    "flesh-and-bone": {
+      "term": "Daging dan Tulang",
+      "meaning": "Geng kriminal."
+    },
+    "emma": {
+      "term": "Emma",
+      "meaning": "Perempuan; pronomina feminin. Sekretaris Jack."
+    },
+    "martin-stett": {
+      "term": "Martin Stett",
+      "meaning": "Laki-laki; pronomina maskulin. Pengganti Kendrick sebagai wakil Jack."
+    },
+    "ethan-palmer": {
+      "term": "Ethan Palmer",
+      "meaning": "Laki-laki; pronomina maskulin. Agen federal yang menyelidiki pembunuhan oleh si Dokter Gigi."
+    },
+    "kruchinsky": {
+      "term": "dr. Kruchinsky",
+      "meaning": "Gender dan pronomina belum diketahui; gunakan ungkapan netral. Dokter Jack."
+    },
+    "steve": {
+      "term": "Steve",
+      "meaning": "Laki-laki; pronomina maskulin. Saksi Yehuwa yang mengunjungi Jack."
+    },
+    "agent-avrahami": {
+      "term": "Agen Avrahami",
+      "meaning": "Laki-laki; pronomina belum dipastikan; rujuk secara netral. Penutur berlabel «FEDERAL 1»."
+    },
+    "agent-roberts": {
+      "term": "Agen Roberts",
+      "meaning": "Laki-laki; pronomina belum dipastikan; rujuk secara netral. Penutur berlabel «FEDERAL 2»."
+    },
+    "original-dentist": {
+      "term": "Si Dokter Gigi",
+      "meaning": "Laki-laki; pronomina maskulin. Pembunuh berantai asli, berbeda dari penirunya di Freeburg; kematiannya baru diungkap belakangan."
+    },
+    "jordan-dawson": {
+      "term": "Jordan Dawson",
+      "meaning": "Perempuan; pronomina feminin. Peniru di balik pembunuhan baru oleh si Dokter Gigi. Pertahankan penyembunyian identitasnya dan profil laki-laki yang keliru dari para penyelidik pada awalnya."
+    },
+    "ron-atticus": {
+      "term": "Ron Atticus",
+      "meaning": "Gender dan pronomina belum diketahui; gunakan ungkapan netral. Pemimpin Perusahaan Atticus."
+    },
+    "bishop-of-freeburg": {
+      "term": "Uskup Freeburg",
+      "meaning": "Laki-laki; pronomina belum dipastikan; gunakan ungkapan netral. Penghubung Gereja yang menawarkan layanan keagamaan."
+    },
+    "atticus-corp": {
+      "term": "Perusahaan Atticus",
+      "meaning": "Perusahaan yang menawarkan tugas, bantuan kepegawaian, dan layanan lainnya."
+    },
+    "labor-union": {
+      "term": "Serikat Pekerja",
+      "meaning": "Organisasi yang menawarkan layanan ketenagakerjaan kepolisian dan politik."
+    },
+    "church-institution": {
+      "term": "Gereja",
+      "meaning": "Lembaga keagamaan yang menawarkan layanan melalui Uskup Freeburg; berbeda dari geng dengan nama yang sama."
+    },
+    "copcake": {
+      "term": "polisikue",
+      "meaning": "Panggilan sayang Chaffee untuk Jack; permainan kata yang diakui secara eksplisit, dari «cop» (polisi) dan «cupcake» (kue mangkuk)."
+    },
+    "jackass-comic": {
+      "term": "Si Keledai Dungu",
+      "meaning": "Judul komik di dalam gim; pertahankan fungsinya sebagai judul serta makna hinaan keledai atau orang bodoh."
+    },
+    "eleonora-waterbury": {
+      "term": "Dr. Eleonora Waterbury",
+      "meaning": "Gender belum dipastikan; pronomina feminin. Psikolog yang melakukan tes terhadap Jack; pertahankan gelar Dr."
+    }
+  }
+}

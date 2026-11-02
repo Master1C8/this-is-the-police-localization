@@ -1,0 +1,643 @@
+{
+  "schemaVersion": 1,
+  "locale": "ko",
+  "reviewType": "author self-review",
+  "recordedAt": "2026-10-20T18:42:24.265902+00:00",
+  "sourceRawSha256": "f763ac1a3cc869a123464834b35687c1d3e1d23b37758eb98b7579b8043e28cd",
+  "sourceFingerprint": "1ac8f64c523d866e6af1b579d1b23256c5bdc0bc0405fb331ba46079f70c38da",
+  "targetRawSha256": "c6e5f7fc9bd28fa4f26fc46ce516ce5c4bfcc68c4c2c4c5325d332ab597cf6ce",
+  "decisionsRawSha256": "e66c95f6201a76145e7c74a753043c11800df259bdb7a57d7572918cf4e70224",
+  "instructionFileHashes": {
+    "/Users/antonkrutov/.codex/instructions/sitefor-mods.md": "d79826050374557f6dd9b945090859aaba23f9a92f6dee3635bbbf500091a5ed",
+    "/Users/antonkrutov/Desktop/SiteForMods/AGENTS.md": "87a54e14a8552271e4c55de0e3224571da3854edd236bf3b760fadb2bc0e7167",
+    "/Users/antonkrutov/.codex/skills/vn-glossary-localize/SKILL.md": "598a69706c03719df629a0edcfd325413e102708ddadca130352eca5e150b621",
+    "/Users/antonkrutov/Desktop/SiteForMods/docs/GLOSSARY-WORKFLOW.md": "ff539799f9791a10fc9a498b7afec98a95de6e53bfa1fa989af0828d9df6604a",
+    "/Users/antonkrutov/Desktop/SiteForMods/tools/codex-skills/shared/GLOSSARY-REVIEW.md": "5319d645d57ec7abc0c2b136d42ce4d2b14ce1e7f2e64a621bc64d62d63ef03a"
+  },
+  "status": "needs-owner-decisions",
+  "entries": 80,
+  "artifact": "/Users/antonkrutov/Desktop/This is police/source/locales/ko/glossary-translations.json",
+  "source": "/Users/antonkrutov/Desktop/This is police/tasks/glossaries/runs/parallel-sol-20261021/source-80.json",
+  "size": {
+    "tokenizer": "js-tiktoken 1.0.21; o200k_base",
+    "sourceReferenceTokens": 2148,
+    "sourceFileTokens": 4314,
+    "sourceBytes": 14859,
+    "targetFileTokens": 3581,
+    "targetBytes": 12327,
+    "notice": "INFO: report drafting milestones; no size-driven compression indicated.",
+    "comparison": "No previous accepted Korean target supplied; no claimed reduction."
+  },
+  "coverage": {
+    "fidelityLayers": 2,
+    "separateNativeLayers": 2,
+    "entriesPerLayer": 80,
+    "fieldsPerEntry": [
+      "term",
+      "meaning"
+    ],
+    "ids": [
+      "jack-boyd",
+      "stewart-rogers",
+      "francis-kendrick",
+      "christopher-sand",
+      "vicus-varga",
+      "laura-boyd",
+      "sally-markham",
+      "lana-berman",
+      "troy-starr",
+      "kevin-paulsen",
+      "eugene-chaffee",
+      "mr-fry",
+      "freeburg",
+      "city-hall",
+      "sands",
+      "vargas",
+      "prosecutors-office",
+      "professionalism",
+      "stripes",
+      "officer",
+      "detective",
+      "swat",
+      "paddy-wagon",
+      "job-slot",
+      "investigation",
+      "frame",
+      "snitch",
+      "informant",
+      "municipal-assignment",
+      "mafia-assignment",
+      "crime-trap",
+      "investigation-trap",
+      "hearing",
+      "political-views",
+      "assault-operation",
+      "assaulter",
+      "breacher",
+      "water-assaulter",
+      "mercutio-pond",
+      "iago-stadium",
+      "chaffee-house",
+      "st-johns-cathedral",
+      "university-of-freeburg",
+      "museum-of-feelings",
+      "corn-monument",
+      "atticus-tower",
+      "bank-of-freeburg",
+      "rubinovich-casino",
+      "brodvell-asylum",
+      "desire-park",
+      "diamond-dogs",
+      "freeburg-tribune",
+      "red-masks",
+      "atala-funeral-home",
+      "keylesses",
+      "the-church-gang",
+      "snow-warriors",
+      "pagangsters",
+      "wheels-of-empire",
+      "uterus-magna",
+      "traveling-circus",
+      "guardian-angels",
+      "flesh-and-bone",
+      "emma",
+      "martin-stett",
+      "ethan-palmer",
+      "kruchinsky",
+      "steve",
+      "agent-avrahami",
+      "agent-roberts",
+      "original-dentist",
+      "jordan-dawson",
+      "ron-atticus",
+      "bishop-of-freeburg",
+      "atticus-corp",
+      "labor-union",
+      "church-institution",
+      "copcake",
+      "jackass-comic",
+      "eleonora-waterbury"
+    ],
+    "currentTargetHashBoundInBothLayers": true,
+    "layer1Method": "Baseline full fidelity and separate native read, followed by rereading all repaired entries and semantic closure; unchanged coverage retained.",
+    "layer2Method": "Distinct fresh full fidelity read followed by a distinct full Korean-only read of the final target.",
+    "reviewers": "Translator author self-reviews; no independent reviewer authorized."
+  },
+  "receipts": {
+    "review-layer1-baseline.json": "9fcd2842f5896ee0725068060d1a13f982d8e1cf55fb9533bcb366f1aaa26299",
+    "review-layer1.json": "31bee592de2bc786bb019e8a460801abcc75230ce65af1cffc7d41e30078a201",
+    "review-layer2.json": "3d6294b733d32d2af62b1d4e2045bccf71bb029512a018ed223f1cd3ddb05b45"
+  },
+  "corrections": [
+    {
+      "layer": 1,
+      "id": "assault-operation",
+      "change": "Removed implication that planning occurs during finale."
+    },
+    {
+      "layer": 1,
+      "id": "copcake",
+      "change": "Passive acknowledgement avoids assigning the actor."
+    }
+  ],
+  "editorialFindingsByLayer": {
+    "1": [
+      {
+        "decisionId": "copcake",
+        "status": "needs-review",
+        "reason": "Meaningful name/wordplay proposal awaits owner selection; no locale approval inferred from another language.",
+        "affectedIds": [
+          "copcake"
+        ],
+        "fields": [
+          "term",
+          "meaning"
+        ]
+      },
+      {
+        "decisionId": "original-dentist",
+        "status": "needs-review",
+        "reason": "Meaningful name/wordplay proposal awaits owner selection; no locale approval inferred from another language.",
+        "affectedIds": [
+          "ethan-palmer",
+          "original-dentist",
+          "jordan-dawson"
+        ],
+        "fields": [
+          "term",
+          "meaning"
+        ]
+      },
+      {
+        "decisionId": "jackass-comic",
+        "status": "needs-review",
+        "reason": "Meaningful name/wordplay proposal awaits owner selection; no locale approval inferred from another language.",
+        "affectedIds": [
+          "jackass-comic"
+        ],
+        "fields": [
+          "term",
+          "meaning"
+        ]
+      },
+      {
+        "decisionId": "museum-of-feelings",
+        "status": "needs-review",
+        "reason": "Meaningful name/wordplay proposal awaits owner selection; no locale approval inferred from another language.",
+        "affectedIds": [
+          "museum-of-feelings"
+        ],
+        "fields": [
+          "term",
+          "meaning"
+        ]
+      },
+      {
+        "decisionId": "corn-monument",
+        "status": "needs-review",
+        "reason": "Meaningful name/wordplay proposal awaits owner selection; no locale approval inferred from another language.",
+        "affectedIds": [
+          "corn-monument"
+        ],
+        "fields": [
+          "term",
+          "meaning"
+        ]
+      },
+      {
+        "decisionId": "desire-park",
+        "status": "needs-review",
+        "reason": "Meaningful name/wordplay proposal awaits owner selection; no locale approval inferred from another language.",
+        "affectedIds": [
+          "desire-park"
+        ],
+        "fields": [
+          "term",
+          "meaning"
+        ]
+      },
+      {
+        "decisionId": "diamond-dogs",
+        "status": "needs-review",
+        "reason": "Meaningful name/wordplay proposal awaits owner selection; no locale approval inferred from another language.",
+        "affectedIds": [
+          "diamond-dogs"
+        ],
+        "fields": [
+          "term",
+          "meaning"
+        ]
+      },
+      {
+        "decisionId": "red-masks",
+        "status": "needs-review",
+        "reason": "Meaningful name/wordplay proposal awaits owner selection; no locale approval inferred from another language.",
+        "affectedIds": [
+          "red-masks"
+        ],
+        "fields": [
+          "term",
+          "meaning"
+        ]
+      },
+      {
+        "decisionId": "atala-funeral-home",
+        "status": "needs-review",
+        "reason": "Meaningful name/wordplay proposal awaits owner selection; no locale approval inferred from another language.",
+        "affectedIds": [
+          "atala-funeral-home"
+        ],
+        "fields": [
+          "term",
+          "meaning"
+        ]
+      },
+      {
+        "decisionId": "keylesses",
+        "status": "needs-review",
+        "reason": "Meaningful name/wordplay proposal awaits owner selection; no locale approval inferred from another language.",
+        "affectedIds": [
+          "keylesses"
+        ],
+        "fields": [
+          "term",
+          "meaning"
+        ]
+      },
+      {
+        "decisionId": "the-church-gang",
+        "status": "needs-review",
+        "reason": "Meaningful name/wordplay proposal awaits owner selection; no locale approval inferred from another language.",
+        "affectedIds": [
+          "the-church-gang",
+          "church-institution",
+          "bishop-of-freeburg"
+        ],
+        "fields": [
+          "term",
+          "meaning"
+        ]
+      },
+      {
+        "decisionId": "snow-warriors",
+        "status": "needs-review",
+        "reason": "Meaningful name/wordplay proposal awaits owner selection; no locale approval inferred from another language.",
+        "affectedIds": [
+          "snow-warriors"
+        ],
+        "fields": [
+          "term",
+          "meaning"
+        ]
+      },
+      {
+        "decisionId": "pagangsters",
+        "status": "needs-review",
+        "reason": "Meaningful name/wordplay proposal awaits owner selection; no locale approval inferred from another language.",
+        "affectedIds": [
+          "pagangsters"
+        ],
+        "fields": [
+          "term",
+          "meaning"
+        ]
+      },
+      {
+        "decisionId": "wheels-of-empire",
+        "status": "needs-review",
+        "reason": "Meaningful name/wordplay proposal awaits owner selection; no locale approval inferred from another language.",
+        "affectedIds": [
+          "wheels-of-empire"
+        ],
+        "fields": [
+          "term",
+          "meaning"
+        ]
+      },
+      {
+        "decisionId": "traveling-circus",
+        "status": "needs-review",
+        "reason": "Meaningful name/wordplay proposal awaits owner selection; no locale approval inferred from another language.",
+        "affectedIds": [
+          "traveling-circus"
+        ],
+        "fields": [
+          "term",
+          "meaning"
+        ]
+      },
+      {
+        "decisionId": "guardian-angels",
+        "status": "needs-review",
+        "reason": "Meaningful name/wordplay proposal awaits owner selection; no locale approval inferred from another language.",
+        "affectedIds": [
+          "guardian-angels"
+        ],
+        "fields": [
+          "term",
+          "meaning"
+        ]
+      },
+      {
+        "decisionId": "flesh-and-bone",
+        "status": "needs-review",
+        "reason": "Meaningful name/wordplay proposal awaits owner selection; no locale approval inferred from another language.",
+        "affectedIds": [
+          "flesh-and-bone"
+        ],
+        "fields": [
+          "term",
+          "meaning"
+        ]
+      }
+    ],
+    "2": [
+      {
+        "decisionId": "copcake",
+        "status": "needs-review",
+        "reason": "Meaningful name/wordplay proposal awaits owner selection; no locale approval inferred from another language.",
+        "affectedIds": [
+          "copcake"
+        ],
+        "fields": [
+          "term",
+          "meaning"
+        ]
+      },
+      {
+        "decisionId": "original-dentist",
+        "status": "needs-review",
+        "reason": "Meaningful name/wordplay proposal awaits owner selection; no locale approval inferred from another language.",
+        "affectedIds": [
+          "ethan-palmer",
+          "original-dentist",
+          "jordan-dawson"
+        ],
+        "fields": [
+          "term",
+          "meaning"
+        ]
+      },
+      {
+        "decisionId": "jackass-comic",
+        "status": "needs-review",
+        "reason": "Meaningful name/wordplay proposal awaits owner selection; no locale approval inferred from another language.",
+        "affectedIds": [
+          "jackass-comic"
+        ],
+        "fields": [
+          "term",
+          "meaning"
+        ]
+      },
+      {
+        "decisionId": "museum-of-feelings",
+        "status": "needs-review",
+        "reason": "Meaningful name/wordplay proposal awaits owner selection; no locale approval inferred from another language.",
+        "affectedIds": [
+          "museum-of-feelings"
+        ],
+        "fields": [
+          "term",
+          "meaning"
+        ]
+      },
+      {
+        "decisionId": "corn-monument",
+        "status": "needs-review",
+        "reason": "Meaningful name/wordplay proposal awaits owner selection; no locale approval inferred from another language.",
+        "affectedIds": [
+          "corn-monument"
+        ],
+        "fields": [
+          "term",
+          "meaning"
+        ]
+      },
+      {
+        "decisionId": "desire-park",
+        "status": "needs-review",
+        "reason": "Meaningful name/wordplay proposal awaits owner selection; no locale approval inferred from another language.",
+        "affectedIds": [
+          "desire-park"
+        ],
+        "fields": [
+          "term",
+          "meaning"
+        ]
+      },
+      {
+        "decisionId": "diamond-dogs",
+        "status": "needs-review",
+        "reason": "Meaningful name/wordplay proposal awaits owner selection; no locale approval inferred from another language.",
+        "affectedIds": [
+          "diamond-dogs"
+        ],
+        "fields": [
+          "term",
+          "meaning"
+        ]
+      },
+      {
+        "decisionId": "red-masks",
+        "status": "needs-review",
+        "reason": "Meaningful name/wordplay proposal awaits owner selection; no locale approval inferred from another language.",
+        "affectedIds": [
+          "red-masks"
+        ],
+        "fields": [
+          "term",
+          "meaning"
+        ]
+      },
+      {
+        "decisionId": "atala-funeral-home",
+        "status": "needs-review",
+        "reason": "Meaningful name/wordplay proposal awaits owner selection; no locale approval inferred from another language.",
+        "affectedIds": [
+          "atala-funeral-home"
+        ],
+        "fields": [
+          "term",
+          "meaning"
+        ]
+      },
+      {
+        "decisionId": "keylesses",
+        "status": "needs-review",
+        "reason": "Meaningful name/wordplay proposal awaits owner selection; no locale approval inferred from another language.",
+        "affectedIds": [
+          "keylesses"
+        ],
+        "fields": [
+          "term",
+          "meaning"
+        ]
+      },
+      {
+        "decisionId": "the-church-gang",
+        "status": "needs-review",
+        "reason": "Meaningful name/wordplay proposal awaits owner selection; no locale approval inferred from another language.",
+        "affectedIds": [
+          "the-church-gang",
+          "church-institution",
+          "bishop-of-freeburg"
+        ],
+        "fields": [
+          "term",
+          "meaning"
+        ]
+      },
+      {
+        "decisionId": "snow-warriors",
+        "status": "needs-review",
+        "reason": "Meaningful name/wordplay proposal awaits owner selection; no locale approval inferred from another language.",
+        "affectedIds": [
+          "snow-warriors"
+        ],
+        "fields": [
+          "term",
+          "meaning"
+        ]
+      },
+      {
+        "decisionId": "pagangsters",
+        "status": "needs-review",
+        "reason": "Meaningful name/wordplay proposal awaits owner selection; no locale approval inferred from another language.",
+        "affectedIds": [
+          "pagangsters"
+        ],
+        "fields": [
+          "term",
+          "meaning"
+        ]
+      },
+      {
+        "decisionId": "wheels-of-empire",
+        "status": "needs-review",
+        "reason": "Meaningful name/wordplay proposal awaits owner selection; no locale approval inferred from another language.",
+        "affectedIds": [
+          "wheels-of-empire"
+        ],
+        "fields": [
+          "term",
+          "meaning"
+        ]
+      },
+      {
+        "decisionId": "traveling-circus",
+        "status": "needs-review",
+        "reason": "Meaningful name/wordplay proposal awaits owner selection; no locale approval inferred from another language.",
+        "affectedIds": [
+          "traveling-circus"
+        ],
+        "fields": [
+          "term",
+          "meaning"
+        ]
+      },
+      {
+        "decisionId": "guardian-angels",
+        "status": "needs-review",
+        "reason": "Meaningful name/wordplay proposal awaits owner selection; no locale approval inferred from another language.",
+        "affectedIds": [
+          "guardian-angels"
+        ],
+        "fields": [
+          "term",
+          "meaning"
+        ]
+      },
+      {
+        "decisionId": "flesh-and-bone",
+        "status": "needs-review",
+        "reason": "Meaningful name/wordplay proposal awaits owner selection; no locale approval inferred from another language.",
+        "affectedIds": [
+          "flesh-and-bone"
+        ],
+        "fields": [
+          "term",
+          "meaning"
+        ]
+      }
+    ]
+  },
+  "pendingDecisions": [
+    "copcake",
+    "original-dentist",
+    "jackass-comic",
+    "museum-of-feelings",
+    "corn-monument",
+    "desire-park",
+    "diamond-dogs",
+    "red-masks",
+    "atala-funeral-home",
+    "keylesses",
+    "the-church-gang",
+    "snow-warriors",
+    "pagangsters",
+    "wheels-of-empire",
+    "traveling-circus",
+    "guardian-angels",
+    "flesh-and-bone"
+  ],
+  "needsReviewEntryIds": [
+    "museum-of-feelings",
+    "corn-monument",
+    "desire-park",
+    "diamond-dogs",
+    "red-masks",
+    "atala-funeral-home",
+    "keylesses",
+    "the-church-gang",
+    "snow-warriors",
+    "pagangsters",
+    "wheels-of-empire",
+    "traveling-circus",
+    "guardian-angels",
+    "flesh-and-bone",
+    "ethan-palmer",
+    "original-dentist",
+    "jordan-dawson",
+    "bishop-of-freeburg",
+    "church-institution",
+    "copcake",
+    "jackass-comic"
+  ],
+  "objectiveFindingsRemaining": [],
+  "unreadEntries": [],
+  "staleReceipts": [],
+  "checks": [
+    {
+      "command": "vnrevival glossary guide",
+      "result": "Read workflow guidance."
+    },
+    {
+      "command": "vnrevival glossary work this-is-the-police ko",
+      "result": "Canonical source 80; canonical ko coverage absent, expected for isolated output."
+    },
+    {
+      "command": "vnrevival glossary check this-is-the-police --locale ko",
+      "result": "CLI rejected unsupported arguments; no validation claimed for that attempt."
+    },
+    {
+      "command": "vnrevival glossary check",
+      "result": "PASS; canonical this-is-the-police source fingerprint matches pinned fingerprint. Does not validate isolated Korean output."
+    },
+    {
+      "command": "vnrevival glossary size --file source-80.json --working-file glossary-translations.json --json",
+      "result": "PASS; measured source and exact final target as reported."
+    },
+    {
+      "command": "Local structural and linkage validation",
+      "result": "PASS: ko wrapper, 80 exact ordered IDs, exact term/meaning fields, nonempty strings, NFC, no control/bidi/replacement characters, only three permitted exact Latin identifiers, decision/target linkage. Semantic conclusions come from actual reads, not this script."
+    }
+  ],
+  "delivery": "Isolated worker output only. Canonical integration and owner decision collection belong to coordinator. No shared files, index, commits, publication or production operations.",
+  "acceptance": false,
+  "usage": {
+    "requestTokens": null,
+    "status": "unknown",
+    "note": "Per-request input/cache/output telemetry is not exposed here. Local tokenizer counts above are artifact size, not request usage. Unmeasured reporting tail remains unknown."
+  }
+}

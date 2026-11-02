@@ -1,0 +1,233 @@
+{
+  "locale": "hi",
+  "status": "needs-owner-decisions",
+  "entries": 80,
+  "artifact": "/Users/antonkrutov/Desktop/This is police/source/locales/hi/glossary-translations.json",
+  "sourceRawSha256": "f763ac1a3cc869a123464834b35687c1d3e1d23b37758eb98b7579b8043e28cd",
+  "cliSourceFingerprint": "1ac8f64c523d866e6af1b579d1b23256c5bdc0bc0405fb331ba46079f70c38da",
+  "targetRawSha256": "d9a5858f90171ace24d6892c5fcc1b27b9f8fa299d7c720715cade95f0c64ce5",
+  "orderedIds": [
+    "jack-boyd",
+    "stewart-rogers",
+    "francis-kendrick",
+    "christopher-sand",
+    "vicus-varga",
+    "laura-boyd",
+    "sally-markham",
+    "lana-berman",
+    "troy-starr",
+    "kevin-paulsen",
+    "eugene-chaffee",
+    "mr-fry",
+    "freeburg",
+    "city-hall",
+    "sands",
+    "vargas",
+    "prosecutors-office",
+    "professionalism",
+    "stripes",
+    "officer",
+    "detective",
+    "swat",
+    "paddy-wagon",
+    "job-slot",
+    "investigation",
+    "frame",
+    "snitch",
+    "informant",
+    "municipal-assignment",
+    "mafia-assignment",
+    "crime-trap",
+    "investigation-trap",
+    "hearing",
+    "political-views",
+    "assault-operation",
+    "assaulter",
+    "breacher",
+    "water-assaulter",
+    "mercutio-pond",
+    "iago-stadium",
+    "chaffee-house",
+    "st-johns-cathedral",
+    "university-of-freeburg",
+    "museum-of-feelings",
+    "corn-monument",
+    "atticus-tower",
+    "bank-of-freeburg",
+    "rubinovich-casino",
+    "brodvell-asylum",
+    "desire-park",
+    "diamond-dogs",
+    "freeburg-tribune",
+    "red-masks",
+    "atala-funeral-home",
+    "keylesses",
+    "the-church-gang",
+    "snow-warriors",
+    "pagangsters",
+    "wheels-of-empire",
+    "uterus-magna",
+    "traveling-circus",
+    "guardian-angels",
+    "flesh-and-bone",
+    "emma",
+    "martin-stett",
+    "ethan-palmer",
+    "kruchinsky",
+    "steve",
+    "agent-avrahami",
+    "agent-roberts",
+    "original-dentist",
+    "jordan-dawson",
+    "ron-atticus",
+    "bishop-of-freeburg",
+    "atticus-corp",
+    "labor-union",
+    "church-institution",
+    "copcake",
+    "jackass-comic",
+    "eleonora-waterbury"
+  ],
+  "coverage": {
+    "layers": 2,
+    "entriesPerLayer": 80,
+    "fieldsPerEntry": [
+      "term",
+      "meaning"
+    ],
+    "dimensionsPerLayer": [
+      "all-entry-en-hi-fidelity",
+      "separate-native-hi-read"
+    ],
+    "reviewType": "Two genuine author self-review layers, not independent reviews",
+    "objectiveOpenFindings": 0,
+    "pendingOwnerFindings": 18,
+    "unreadIds": [],
+    "staleReceipts": []
+  },
+  "receipts": [
+    {
+      "path": "/Users/antonkrutov/Desktop/This is police/source/locales/hi/review-layer1.json",
+      "sha256": "dff5ea51d4b470e864054d41a927d592196a8c120f784e88b3790b013967fea3"
+    },
+    {
+      "path": "/Users/antonkrutov/Desktop/This is police/source/locales/hi/review-layer2.json",
+      "sha256": "76292d7202d1fec2adfd38fe1e973f98b83b118760cc7ddf278c16e4b79530d7"
+    }
+  ],
+  "baselineSnapshot": {
+    "path": "/Users/antonkrutov/Desktop/This is police/source/locales/hi/review-input-layer1.json",
+    "sha256": "a920b46171775c8803420cdc30348658bef459b9f282bf1f72966fe43ea15379"
+  },
+  "decisions": {
+    "path": "/Users/antonkrutov/Desktop/This is police/source/locales/hi/decisions.json",
+    "sha256": "bb4906181866c2d2a6448fe9246e376223be226926ebe8622356fc4d965e03e5",
+    "pendingIds": [
+      "copcake",
+      "original-dentist",
+      "jackass-comic",
+      "pagangsters",
+      "museum-of-feelings",
+      "corn-monument",
+      "desire-park",
+      "diamond-dogs",
+      "red-masks",
+      "atala-funeral-home",
+      "keylesses",
+      "the-church-gang",
+      "snow-warriors",
+      "wheels-of-empire",
+      "uterus-magna",
+      "traveling-circus",
+      "guardian-angels",
+      "flesh-and-bone"
+    ]
+  },
+  "corrections": [
+    {
+      "id": "L1-01",
+      "ids": [
+        "lana-berman"
+      ],
+      "finding": "Masculine caller construction could reveal a gendered profile while the caller is initially unidentified.",
+      "repair": "Removed the masculine caller participle; identity remains unknown initially.",
+      "status": "corrected-and-reread"
+    },
+    {
+      "id": "L1-02",
+      "ids": [
+        "job-slot"
+      ],
+      "finding": "Abstract literal capacity was awkward for an authorized hiring slot.",
+      "repair": "Used an authorized post, preserving officer/detective alternatives.",
+      "status": "corrected-and-reread"
+    },
+    {
+      "id": "L1-03",
+      "ids": [
+        "crime-trap"
+      ],
+      "finding": "False event information was less exact than a staged call.",
+      "repair": "Explicit staged call, retaining Mafia agency and trap purpose.",
+      "status": "corrected-and-reread"
+    },
+    {
+      "id": "L1-04",
+      "ids": [
+        "breacher"
+      ],
+      "finding": "Entry-breaching compound was awkward and the obstacle wording unnecessarily narrowed forced entry.",
+      "repair": "Natural forced-entry specialist wording without specifying an obstacle.",
+      "status": "corrected-and-reread"
+    },
+    {
+      "id": "L1-05",
+      "ids": [
+        "ethan-palmer",
+        "jordan-dawson",
+        "original-dentist"
+      ],
+      "finding": "Dentist-murder compound could read as an ordinary occupational category.",
+      "repair": "Quoted the shared epithet in both cross-references; reread original/copycat identity and reveal timing as one closure.",
+      "status": "corrected-and-reread"
+    }
+  ],
+  "draftingNotes": "Before the review baseline, revised Keylesses transliteration, pagan/gangster component wording, exact cop/cupcake component names, and neutral nominal Ron/Eleonora descriptions. These drafting edits are not counted as review closures.",
+  "conceptOccurrenceReview": "Both complete paired reads and both separate Hindi reads included inflected forms and cross-references. L1 repair closure explicitly reread all three Dentist-related entries. No source gender/identity inferred from names, voices or roles.",
+  "checks": [
+    {
+      "command": "vnrevival glossary guide",
+      "result": "Read current guidance."
+    },
+    {
+      "command": "vnrevival glossary work this-is-the-police hi",
+      "result": "Run; missing canonical Hindi expected for this isolated worker output."
+    },
+    {
+      "command": "vnrevival glossary check --help",
+      "result": "Exit 1: check accepts no game or locale. No file-validation support inferred."
+    },
+    {
+      "command": "vnrevival glossary check",
+      "result": "Exit 0; canonical source is 80 entries and fingerprint matches. This checks existing canonical bundles, not isolated Hindi integration."
+    },
+    {
+      "command": "vnrevival glossary size --file <source-80.json> --working-file <hi/glossary-translations.json> --json",
+      "result": "Exit 0; source 2148 compact reference tokens / 4314 raw tokens, target 3844 raw tokens / 21156 bytes, info threshold, js-tiktoken 1.0.21 o200k_base."
+    },
+    {
+      "check": "Focused isolated structure",
+      "result": "Exact 80 source IDs in original order; one hi locale; nonempty term/meaning only; all content in Devanagari except quoted Badges and FEDERAL 1/2 identifiers. Hash/receipt linkage checked separately; scripts do not assess semantic quality."
+    }
+  ],
+  "requestUsage": {
+    "inputTokens": null,
+    "cachedInputTokens": null,
+    "outputTokens": null,
+    "totalTokens": null,
+    "status": "unknown; per-request telemetry not exposed. Artifact tokenizer counts are not request usage."
+  },
+  "integration": "Not performed; canonical SiteForMods and Git index untouched. Coordinator owns integration.",
+  "publication": "Not performed.",
+  "acceptance": "Not final acceptance: owner decisions remain pending."
+}

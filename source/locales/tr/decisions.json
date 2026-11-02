@@ -1,0 +1,209 @@
+{
+  "locale": "tr",
+  "sourceRawSha256": "f763ac1a3cc869a123464834b35687c1d3e1d23b37758eb98b7579b8043e28cd",
+  "sourceCliFingerprint": "1ac8f64c523d866e6af1b579d1b23256c5bdc0bc0405fb331ba46079f70c38da",
+  "scope": "Owner-selected 80-entry source, direct English-to-Turkish author translation. No Russian consulted. Proposals below are not owner approvals.",
+  "decisions": [
+    {
+      "id": "copcake",
+      "status": "pending-owner",
+      "sourceTerm": "copcake",
+      "sourceMeaning": "Chaffee's affectionate name for Jack explicitly combines cop and cupcake. Both the police reference and the small cake/endearment association matter.",
+      "proposed": "Poliskek",
+      "alternatives": [
+        {"term": "Poliskapkek", "tradeoff": "Keeps the exact Turkish words polis and kapkek visible, but the five-syllable construction is cumbersome as a pet name."},
+        {"term": "Poliskekim", "tradeoff": "Adds the affectionate Turkish possessive, making the address warmer; the base nickname becomes inflected and adds a possessive not explicit in the English form."}
+      ],
+      "recommendation": "Poliskek",
+      "rationale": "A pronounceable blend of polis and kek. The compact form sacrifices the explicit cupcake subtype; the meaning preserves the exact source police/cupcake mechanism as polis/kapkek. Use Poliskekim only as a contextual form of address, if approved.",
+      "affectedIds": ["copcake"],
+      "requiredOwnerChoice": "Approve the compact adaptation or prefer the fully explicit Poliskapkek. Neither is presented as an exact lexical reproduction of both English components."
+    },
+    {
+      "id": "original-dentist",
+      "status": "pending-owner",
+      "sourceTerm": "The Dentist",
+      "sourceMeaning": "Occupational serial-killer alias; the original killer is distinct from the Freeburg copycat and the original's death is revealed later.",
+      "proposed": "Dişçi",
+      "alternatives": [
+        {"term": "Diş Hekimi", "tradeoff": "Equally denotes the occupation, but sounds more formal and clinical; less compact as a recurring killer alias."}
+      ],
+      "recommendation": "Dişçi",
+      "rationale": "Natural and concise occupational nickname. Turkish has no definite article to reproduce The. Keep this same alias in Palmer's and Dawson's meanings without merging their identities or advancing the reveal.",
+      "affectedIds": ["ethan-palmer", "original-dentist", "jordan-dawson"]
+    },
+    {
+      "id": "jackass-comic",
+      "status": "pending-owner",
+      "sourceTerm": "The Jackass",
+      "sourceMeaning": "Comic title carrying an insulting donkey/fool sense. No additional etymology or Jack-name pun is established by the selected source.",
+      "proposed": "Eşek",
+      "alternatives": [
+        {"term": "Budala", "tradeoff": "Natural insult for a fool, but drops the donkey image."},
+        {"term": "Eşek Kafalı", "tradeoff": "Makes the foolishness explicit in a familiar Turkish insult, but changes the bare animal title into an adjective phrase."}
+      ],
+      "recommendation": "Eşek",
+      "rationale": "Eşek works as both the animal name and a Turkish insult. It preserves the short title and its two required senses without adding an unsupported allusion.",
+      "affectedIds": ["jackass-comic"]
+    },
+    {
+      "id": "pagangsters",
+      "status": "pending-owner",
+      "sourceTerm": "The Pagangsters",
+      "sourceMeaning": "Gang name explicitly blending pagan and gangsters.",
+      "proposed": "Pagangsterler",
+      "alternatives": [
+        {"term": "Pagan Gangsterler", "tradeoff": "Transparent and idiomatic, but separates the words and loses the coined blend."}
+      ],
+      "recommendation": "Pagangsterler",
+      "rationale": "Both pagan and gangster are recognizable Turkish words; the overlapping blend and Turkish plural preserve the source mechanism and group number.",
+      "affectedIds": ["pagangsters"]
+    },
+    {
+      "id": "keylesses",
+      "status": "pending-owner",
+      "sourceTerm": "Keylesses",
+      "sourceMeaning": "Gang name formed from keyless. The source supplies no further explanation of what the absence of keys signifies.",
+      "proposed": "Anahtarsızlar",
+      "alternatives": [
+        {"term": "Anahtarı Olmayanlar", "tradeoff": "Explicit natural paraphrase, but much longer and less effective as a gang name."}
+      ],
+      "recommendation": "Anahtarsızlar",
+      "rationale": "Preserves the absence-of-keys sense and plural membership without inventing a backstory.",
+      "affectedIds": ["keylesses"]
+    },
+    {
+      "id": "the-church-gang",
+      "status": "pending-owner",
+      "sourceTerm": "The Church (gang and institution)",
+      "sourceMeaning": "The criminal gang and the religious institution deliberately share a name and must remain distinguishable by context.",
+      "proposed": "Kilise",
+      "alternatives": [
+        {"term": "Kilise Çetesi", "tradeoff": "Disambiguates the gang immediately, but replaces the shared name with an explanatory label and erases the intended same-name relationship."}
+      ],
+      "recommendation": "Kilise for both entries",
+      "rationale": "Retains the shared name; meanings explicitly distinguish gang and religious institution. The Bishop's reference uses Kilise for the institution.",
+      "affectedIds": ["the-church-gang", "bishop-of-freeburg", "church-institution"]
+    },
+    {
+      "id": "freeburg-tribune",
+      "status": "pending-owner",
+      "sourceTerm": "Freeburg Tribune",
+      "sourceMeaning": "Local newspaper title; no specific historical or metaphorical sense of Tribune is explained.",
+      "proposed": "Freeburg Kürsüsü",
+      "alternatives": [
+        {"term": "Freeburg Tribune", "tradeoff": "Retains the exact proper title in the shared Latin script and avoids choosing a specific sense; leaves its descriptive element foreign."},
+        {"term": "Freeburg Tribünü", "tradeoff": "Adapts the spelling to a Turkish loanword, but tribün strongly evokes spectator stands and can misdirect the title's association."}
+      ],
+      "recommendation": "Freeburg Kürsüsü",
+      "rationale": "A readable Turkish newspaper title suggesting a public platform. This is a title adaptation, not a claim that the source establishes that etymology; retaining the original is the conservative alternative.",
+      "affectedIds": ["freeburg-tribune"]
+    },
+    {
+      "id": "uterus-magna",
+      "status": "pending-owner",
+      "sourceTerm": "Uterus Magna",
+      "sourceMeaning": "Gang proper name in Latin form; the selected source does not explain an etymology, joke or intended translation.",
+      "proposed": "Uterus Magna",
+      "alternatives": [],
+      "recommendation": "Uterus Magna",
+      "rationale": "Retain the proper name in the Turkish Latin script. A draft literal rendering Büyük Rahim was withdrawn because the selected source does not establish that as the intended interpretation. No invented etymology is added to the glossary.",
+      "affectedIds": ["uterus-magna"]
+    },
+    {
+      "id": "desire-park",
+      "status": "pending-owner",
+      "sourceTerm": "Desire Park",
+      "sourceMeaning": "Named park; desire is the descriptive element, with no additional allusion established.",
+      "proposed": "Arzu Parkı",
+      "alternatives": [{"term": "İstek Parkı", "tradeoff": "Preserves a general wish sense but sounds less natural as an evocative park name."}],
+      "recommendation": "Arzu Parkı",
+      "rationale": "Concise semantic localization; no additional romantic or historical explanation is asserted.",
+      "affectedIds": ["desire-park"]
+    },
+    {
+      "id": "diamond-dogs",
+      "status": "pending-owner",
+      "sourceTerm": "Diamond Dogs State Penitentiary",
+      "sourceMeaning": "Named prison. No external cultural allusion is established by this source.",
+      "proposed": "Elmas Köpekler Eyalet Cezaevi",
+      "alternatives": [{"term": "Diamond Dogs Eyalet Cezaevi", "tradeoff": "Retains the distinctive name but leaves its meaningful words foreign."}],
+      "recommendation": "Elmas Köpekler Eyalet Cezaevi",
+      "rationale": "Preserves the concrete name, plural dogs and state-prison category without inventing an allusion.",
+      "affectedIds": ["diamond-dogs"]
+    },
+    {
+      "id": "red-masks",
+      "status": "pending-owner",
+      "sourceTerm": "The Red Masks",
+      "sourceMeaning": "Descriptive plural gang name.",
+      "proposed": "Kızıl Maskeler",
+      "alternatives": [{"term": "Kırmızı Maskeler", "tradeoff": "More everyday color wording; slightly less terse in sound, equally literal."}],
+      "recommendation": "Kızıl Maskeler",
+      "rationale": "Natural compact gang name retaining the color and plural masks. No political association is asserted.",
+      "affectedIds": ["red-masks"]
+    },
+    {
+      "id": "snow-warriors",
+      "status": "pending-owner",
+      "sourceTerm": "Snow Warriors",
+      "sourceMeaning": "Descriptive plural gang name.",
+      "proposed": "Kar Savaşçıları",
+      "alternatives": [],
+      "recommendation": "Kar Savaşçıları",
+      "rationale": "Direct idiomatic Turkish compound preserving snow, warriors and group number; no special association is established.",
+      "affectedIds": ["snow-warriors"]
+    },
+    {
+      "id": "wheels-of-empire",
+      "status": "pending-owner",
+      "sourceTerm": "Wheels of Empire",
+      "sourceMeaning": "Descriptive gang name; no specific vehicle or metaphor is explained.",
+      "proposed": "İmparatorluğun Tekerlekleri",
+      "alternatives": [{"term": "İmparatorluğun Çarkları", "tradeoff": "Idiomatic for an empire's machinery, but changes literal wheels to cogs and chooses a metaphor not established in the source."}],
+      "recommendation": "İmparatorluğun Tekerlekleri",
+      "rationale": "Preserves the concrete image and plural without asserting an unsupported interpretation.",
+      "affectedIds": ["wheels-of-empire"]
+    },
+    {
+      "id": "traveling-circus",
+      "status": "pending-owner",
+      "sourceTerm": "Traveling Circus",
+      "sourceMeaning": "Descriptive gang name.",
+      "proposed": "Gezici Sirk",
+      "alternatives": [{"term": "Seyyar Sirk", "tradeoff": "Viable Turkish synonym with a more colloquial or older register."}],
+      "recommendation": "Gezici Sirk",
+      "rationale": "Neutral natural phrase retaining the traveling-circus image.",
+      "affectedIds": ["traveling-circus"]
+    },
+    {
+      "id": "guardian-angels",
+      "status": "pending-owner",
+      "sourceTerm": "Guardian Angels",
+      "sourceMeaning": "Descriptive plural gang name; no real-world organization identification is supplied.",
+      "proposed": "Koruyucu Melekler",
+      "alternatives": [{"term": "Koruyan Melekler", "tradeoff": "Grammatical paraphrase, but loses the familiar fixed guardian-angel expression."}],
+      "recommendation": "Koruyucu Melekler",
+      "rationale": "Established ordinary Turkish expression; preserves plural and protective function without adding external history.",
+      "affectedIds": ["guardian-angels"]
+    },
+    {
+      "id": "flesh-and-bone",
+      "status": "pending-owner",
+      "sourceTerm": "Flesh and Bone",
+      "sourceMeaning": "Descriptive gang name.",
+      "proposed": "Et ve Kemik",
+      "alternatives": [{"term": "Eti Kemiğiyle", "tradeoff": "Idiomatic bodily expression but changes the noun-pair title into an adverbial phrase."}],
+      "recommendation": "Et ve Kemik",
+      "rationale": "Retains the paired bodily nouns and compact name form.",
+      "affectedIds": ["flesh-and-bone"]
+    }
+  ],
+  "routineChoices": [
+    {"ids": ["mr-fry", "sally-markham", "eleonora-waterbury", "kruchinsky"], "choice": "Bay Fry; Bayan Markham; Dr. retained for both doctors", "basis": "Translate the source forms of address conventionally. Turkish Bayan does not encode married status; the source's female honorific is retained as an address form, without inventing a spouse. Dr. is also the Turkish abbreviation."},
+    {"ids": ["mercutio-pond", "iago-stadium", "st-johns-cathedral"], "choice": "Mercutio Göleti; Iago Stadyumu; Aziz Yuhanna Katedrali", "basis": "Retain personal-name spellings in the shared Latin script; use the conventional Turkish biblical form Yuhanna for John. No specific saint identity or new literary allusion is added."},
+    {"ids": ["museum-of-feelings", "corn-monument", "chaffee-house", "atala-funeral-home"], "choice": "Duygular ve Güzel Sanatlar Müzesi; Mısır Anıtı; Chaffee Evi Restoranı; Atala Cenaze Evi", "basis": "Translate transparent location/business descriptors. Atala remains a shared business/gang name; both functions are explicitly preserved. No further pun or etymology is evidenced."},
+    {"ids": ["professionalism", "stripes", "snitch", "informant", "assault-operation", "hearing"], "choice": "Mesleki yeterlilik; Terfi şeritleri; İspiyoncu; Muhbir; Baskın; Sorgu oturumu", "basis": "Preserve competence-statistic and promotion-mark senses; distinguish paid police-staff informer from investigative intelligence source, tactical finale assault from crime-category Saldırı, and prosecutor questioning from a court trial."},
+    {"ids": ["agent-avrahami", "agent-roberts", "bishop-of-freeburg", "kruchinsky", "ron-atticus", "eleonora-waterbury"], "choice": "Keep evidence about gender separate from source pronouns; use gender-neutral Turkish references and occupational words.", "basis": "Turkish third-person pronouns do not mark gender. Explicit source-evidence statements preserve known gender, unknown/unestablished pronouns and Eleonora's feminine source pronouns without inferring gender."}
+  ]
+}

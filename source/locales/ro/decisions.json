@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "locale": "ro",
+  "scope": "Owner-selected curated 80-entry English glossary; no Russian pivot or external wording source.",
+  "approval": "No locale-specific owner approval has been supplied. The selected target terms are reviewable proposals, not accepted decisions.",
+  "decisions": [
+    {
+      "id": "copcake",
+      "status": "pending-owner",
+      "sourceMeaning": "Chaffee's affectionate name for Jack explicitly combines cop and cupcake; the police and small sweet-cake senses must both remain available.",
+      "proposal": "polițibrioșă",
+      "alternatives": [
+        {"term": "polițibrioșă", "tradeoff": "Combines a recognizable police stem with brioșă. Playful and pronounceable; the exact English cupcake is more specifically a brioșă cu cremă, explained in the meaning."},
+        {"term": "brioșist", "tradeoff": "Shorter blend of brioșă and polițist, but the police component is less recognizable and the ending can suggest a profession."},
+        {"term": "brioșa mea de polițist", "tradeoff": "The affection and both concepts are explicit, but the compact coined-word joke is lost and a possessive is introduced into the address."}
+      ],
+      "recommendation": "polițibrioșă",
+      "rationale": "Retains the cop/cupcake mechanism rather than substituting another dessert. The original English pair is quoted and glossed in Romanian in the meaning; grammatical feminine in the nickname does not change Jack's established gender.",
+      "affectedIds": ["copcake", "jack-boyd", "eugene-chaffee"]
+    },
+    {
+      "id": "original-dentist",
+      "status": "pending-owner",
+      "sourceMeaning": "The Dentist is the original male serial killer's occupational nickname. His death is revealed later; the Freeburg copycat is distinct.",
+      "proposal": "Dentistul",
+      "alternatives": [
+        {"term": "Dentistul", "tradeoff": "Direct, idiomatic occupational nickname, recognizable in dialogue and naturally inflected as Dentistului."},
+        {"term": "Stomatologul", "tradeoff": "Equally comprehensible occupation, but more clinical and less close in register and sound."}
+      ],
+      "recommendation": "Dentistul",
+      "rationale": "Preserves the occupational name without adding brutality or revealing the copycat's identity. No added explanation of why the killer has this name is warranted by this source.",
+      "affectedIds": ["original-dentist", "ethan-palmer", "jordan-dawson"]
+    },
+    {
+      "id": "jackass-comic",
+      "status": "pending-owner",
+      "sourceMeaning": "An in-game comic title with the insulting donkey/fool sense; title function is essential.",
+      "proposal": "Măgarul",
+      "alternatives": [
+        {"term": "Măgarul", "tradeoff": "An idiomatic insult and the actual animal in one word; in Romanian the insult can emphasize rude conduct more than stupidity."},
+        {"term": "Măgăroiul", "tradeoff": "A stronger, more mocking animal insult, but adds an augmentative nuance absent from the source."},
+        {"term": "Prostănacul", "tradeoff": "Makes foolishness explicit but loses the donkey image."}
+      ],
+      "recommendation": "Măgarul",
+      "rationale": "Best preserves both evidenced senses and the definite title shape. No additional Jack-name pun is assumed.",
+      "affectedIds": ["jackass-comic"]
+    },
+    {
+      "id": "pagangsters",
+      "status": "pending-owner",
+      "sourceMeaning": "Criminal gang name explicitly blending pagan and gangsters.",
+      "proposal": "Păgângsterii",
+      "alternatives": [
+        {"term": "Păgângsterii", "tradeoff": "A deliberate blend of păgân and gangsteri, preserving the two source components; its unusual spelling signals a coined name."},
+        {"term": "Gangsterii Păgâni", "tradeoff": "Immediately clear and natural, but replaces the blend with an ordinary phrase."},
+        {"term": "Păgangsterii", "tradeoff": "Smoother visual transition into gangsterii, but weakens the complete păgân stem."}
+      ],
+      "recommendation": "Păgângsterii",
+      "rationale": "Preserves the evidenced blending mechanism, explained concisely in the meaning, without invented religious background.",
+      "affectedIds": ["pagangsters"]
+    },
+    {"id": "chaffee-house", "status": "pending-owner", "sourceMeaning": "Restaurant name containing Chaffee House; Chaffee's restaurant and a final assault target.", "proposal": "Restaurantul Casa Chaffee", "alternatives": [{"term": "Restaurantul Casa Chaffee", "tradeoff": "Localizes the descriptive House element naturally while retaining the surname."}, {"term": "Restaurantul Chaffee House", "tradeoff": "Retains the foreign brand form, but leaves House untranslated."}], "recommendation": "Restaurantul Casa Chaffee", "rationale": "Transparent restaurant naming; no other sense or etymology is asserted.", "affectedIds": ["chaffee-house", "eugene-chaffee"]},
+    {"id": "museum-of-feelings", "status": "pending-owner", "sourceMeaning": "Museum name combining feelings and fine art; no additional allusion is established.", "proposal": "Muzeul Sentimentelor și al Artelor Plastice", "alternatives": [{"term": "Muzeul Sentimentelor și al Artelor Plastice", "tradeoff": "Natural museum terminology; arte plastice is the idiomatic visual fine-art category."}, {"term": "Muzeul Sentimentelor și al Artelor Frumoase", "tradeoff": "Closer lexical rendering, with a more traditional and broader-sounding fine-arts label."}], "recommendation": "Muzeul Sentimentelor și al Artelor Plastice", "rationale": "Keeps both named subjects without adding a biography or museum collection.", "affectedIds": ["museum-of-feelings"]},
+    {"id": "corn-monument", "status": "pending-owner", "sourceMeaning": "Landmark named Corn Monument.", "proposal": "Monumentul Porumbului", "alternatives": [{"term": "Monumentul Porumbului", "tradeoff": "Direct Romanian naming; keeps the crop image."}, {"term": "Monumentul dedicat porumbului", "tradeoff": "Clear descriptive phrase, but less compact as a map name."}], "recommendation": "Monumentul Porumbului", "rationale": "No symbolic or historical explanation is established by the source.", "affectedIds": ["corn-monument"]},
+    {"id": "desire-park", "status": "pending-owner", "sourceMeaning": "Park named Desire Park.", "proposal": "Parcul Dorinței", "alternatives": [{"term": "Parcul Dorinței", "tradeoff": "Direct and natural, preserving the abstract singular desire."}, {"term": "Parcul Năzuinței", "tradeoff": "More literary and aspirational, narrowing the broad source concept."}], "recommendation": "Parcul Dorinței", "rationale": "Preserves the broad name without inventing an allusion.", "affectedIds": ["desire-park"]},
+    {"id": "diamond-dogs", "status": "pending-owner", "sourceMeaning": "State penitentiary named Diamond Dogs; no external cultural allusion is established here.", "proposal": "Penitenciarul de stat Câinii de Diamant", "alternatives": [{"term": "Penitenciarul de stat Câinii de Diamant", "tradeoff": "Translates the image and preserves the institutional type."}, {"term": "Penitenciarul de stat Diamond Dogs", "tradeoff": "Retains the foreign proper name, but makes its lexical image opaque to some readers."}], "recommendation": "Penitenciarul de stat Câinii de Diamant", "rationale": "Translates the evidenced words without attributing an unverified reference.", "affectedIds": ["diamond-dogs"]},
+    {"id": "freeburg-tribune", "status": "pending-owner", "sourceMeaning": "Local newspaper named Freeburg Tribune.", "proposal": "Tribuna din Freeburg", "alternatives": [{"term": "Tribuna din Freeburg", "tradeoff": "Uses a natural Romanian newspaper-title form."}, {"term": "Tribuna Freeburgului", "tradeoff": "Compact possessive form, but creates an inflected city name."}], "recommendation": "Tribuna din Freeburg", "rationale": "Preserves newspaper naming and the unchanged city name.", "affectedIds": ["freeburg-tribune", "freeburg"]},
+    {"id": "red-masks", "status": "pending-owner", "sourceMeaning": "Criminal gang named The Red Masks.", "proposal": "Măștile Roșii", "alternatives": [{"term": "Măștile Roșii", "tradeoff": "Direct name preserving both the masks and their color."}, {"term": "Cei cu Măști Roșii", "tradeoff": "Natural reference to members, but expands the name and replaces its metonymic form."}], "recommendation": "Măștile Roșii", "rationale": "Preserves the collective plural name without explaining an unsupported practice.", "affectedIds": ["red-masks"]},
+    {"id": "atala-funeral-home", "status": "pending-owner", "sourceMeaning": "Funeral business name also used by a criminal gang.", "proposal": "Casa funerară Atala", "alternatives": [{"term": "Casa funerară Atala", "tradeoff": "Natural compact business name; can also designate the gang."}, {"term": "Servicii funerare Atala", "tradeoff": "Natural business wording, but less close to the named establishment."}], "recommendation": "Casa funerară Atala", "rationale": "One rendering serves both source referents; no origin of Atala is assumed.", "affectedIds": ["atala-funeral-home"]},
+    {"id": "keylesses", "status": "pending-owner", "sourceMeaning": "Criminal gang with a coined plural name expressing lack of keys; source gives no further explanation.", "proposal": "Cei fără Chei", "alternatives": [{"term": "Cei fără Chei", "tradeoff": "Natural Romanian collective phrase retaining the lexical image; loses the English coined single-word form."}, {"term": "Fără-Chei", "tradeoff": "More compact as an invented gang label, but less natural as a plural group name."}], "recommendation": "Cei fără Chei", "rationale": "Prioritizes legibility; does not invent a connection with locks, homelessness or vehicles.", "affectedIds": ["keylesses"]},
+    {"id": "the-church-gang", "status": "pending-owner", "sourceMeaning": "The gang and the religious institution are both called The Church; they remain distinct referents.", "proposal": "Biserica", "alternatives": [{"term": "Biserica", "tradeoff": "Preserves the shared source name; context and the separate meanings must disambiguate."}, {"term": "Banda Biserica", "tradeoff": "Makes the gang explicit, but adds a label to the name and weakens the deliberately shared naming."}], "recommendation": "Biserica", "rationale": "Use Biserica for both names, with contextual disambiguation rather than an invented different gang name.", "affectedIds": ["the-church-gang", "church-institution", "bishop-of-freeburg"]},
+    {"id": "snow-warriors", "status": "pending-owner", "sourceMeaning": "Criminal gang named Snow Warriors.", "proposal": "Războinicii Zăpezii", "alternatives": [{"term": "Războinicii Zăpezii", "tradeoff": "Natural name retaining the source image."}, {"term": "Luptătorii Zăpezii", "tradeoff": "Natural but softens warriors into the broader fighters."}], "recommendation": "Războinicii Zăpezii", "rationale": "Preserves the lexical name without adding an explanation of snow.", "affectedIds": ["snow-warriors"]},
+    {"id": "wheels-of-empire", "status": "pending-owner", "sourceMeaning": "Criminal gang named Wheels of Empire.", "proposal": "Roțile Imperiului", "alternatives": [{"term": "Roțile Imperiului", "tradeoff": "Direct, compact name; keeps the image and leaves its interpretation open."}, {"term": "Roțile unui Imperiu", "tradeoff": "Introduces indefinite reference, making the name less close to the source."}], "recommendation": "Roțile Imperiului", "rationale": "No particular empire, vehicle or metaphorical mechanism is invented.", "affectedIds": ["wheels-of-empire"]},
+    {"id": "uterus-magna", "status": "pending-owner", "sourceMeaning": "A criminal gang's Latin-form proper name, Uterus Magna. The compact source gives no etymology or narrative explanation.", "proposal": "Uterus Magna", "alternatives": [{"term": "Uterus Magna", "tradeoff": "Preserves the non-English name in its existing Latin script, including its exact morphology; its lexical suggestion is less transparent in Romanian."}, {"term": "Uterul Mare", "tradeoff": "Makes a possible literal reading transparent, but interprets and normalizes a name whose intended Latin form is not explained by this source."}], "recommendation": "Uterus Magna", "rationale": "Retention is a deliberate proper-name choice, not untranslated English prose. No etymology or corrected Latin is asserted.", "affectedIds": ["uterus-magna"]},
+    {"id": "traveling-circus", "status": "pending-owner", "sourceMeaning": "Criminal gang named Traveling Circus.", "proposal": "Circul Ambulant", "alternatives": [{"term": "Circul Ambulant", "tradeoff": "Idiomatic Romanian phrase preserving the traveling circus image."}, {"term": "Circul Călător", "tradeoff": "Understandable but more fanciful and less idiomatic."}], "recommendation": "Circul Ambulant", "rationale": "Does not assert that the gang operates an actual circus.", "affectedIds": ["traveling-circus"]},
+    {"id": "guardian-angels", "status": "pending-owner", "sourceMeaning": "Criminal gang named Guardian Angels.", "proposal": "Îngerii Păzitori", "alternatives": [{"term": "Îngerii Păzitori", "tradeoff": "Established Romanian expression with the same protective religious image."}, {"term": "Îngerii Ocrotitori", "tradeoff": "Natural alternative, but less close to the fixed expression."}], "recommendation": "Îngerii Păzitori", "rationale": "Preserves the name without assuming a real-world organization or religious affiliation.", "affectedIds": ["guardian-angels"]},
+    {"id": "flesh-and-bone", "status": "pending-owner", "sourceMeaning": "Criminal gang named Flesh and Bone.", "proposal": "Carne și Oase", "alternatives": [{"term": "Carne și Oase", "tradeoff": "Natural Romanian coordination retaining both bodily elements; oase uses the idiomatic plural."}, {"term": "Carne și Os", "tradeoff": "Preserves the source singular literally, but is less idiomatic."}], "recommendation": "Carne și Oase", "rationale": "A grammatical idiom choice only; no added gang symbolism or biography.", "affectedIds": ["flesh-and-bone"]}
+  ],
+  "routineChoices": [
+    {"ids": ["eugene-chaffee", "mercutio-pond", "iago-stadium"], "note": "Robespierre and Iago retain their standard forms; Mercuțio uses the established Romanian literary form. No new wordplay or etymology is inferred."},
+    {"ids": ["christopher-sand", "sands", "mr-fry", "freeburg"], "note": "Retain personal surnames and the fictional city. The source does not establish a meaningful-name joke for Sand, Fry or Freeburg; none is invented."},
+    {"ids": ["mr-fry", "kruchinsky", "eleonora-waterbury"], "note": "Translate Mr. as Domnul. Retain the gender-neutral written abbreviation Dr.; explicit role descriptions avoid selecting an unestablished gender."},
+    {"ids": ["st-johns-cathedral", "university-of-freeburg", "atticus-tower", "bank-of-freeburg", "rubinovich-casino", "brodvell-asylum", "atticus-corp"], "note": "Translate institutional/building categories and use Sfântul Ioan; preserve nonhistorical personal names. These introduce no new claimed allusion."},
+    {"ids": ["stripes", "agent-avrahami", "agent-roberts"], "note": "Badges and FEDERAL 1/2 occur only as quoted exact internal identifiers, not as localized UI terms."}
+  ]
+}

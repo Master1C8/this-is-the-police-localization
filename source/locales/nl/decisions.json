@@ -1,0 +1,308 @@
+{
+  "schemaVersion": 1,
+  "locale": "nl",
+  "sourceSha256": "f763ac1a3cc869a123464834b35687c1d3e1d23b37758eb98b7579b8043e28cd",
+  "targetSha256": "a2dd19d56dce47b6496b19f6320e90e1b1b9b8592d8c8d4958da978ae652567b",
+  "authority": "Owner will decide via coordinator; proposals are not approvals.",
+  "decisions": [
+    {
+      "id": "copcake",
+      "status": "pending-owner",
+      "sourceMeaning": "Chaffee's affectionate name for Jack explicitly combines cop and cupcake.",
+      "proposed": "smeriscake",
+      "alternatives": [
+        "flikcake",
+        "agentencake"
+      ],
+      "recommendation": "smeriscake",
+      "tradeoffs": "The recommendation joins Dutch police slang smeris to cake. It preserves the police/food joke and informal address, but does not reproduce the exact English vowel substitution; smeris is rougher than neutral cop. Flikcake is more regionally Belgian; agentencake is clearer but cumbersome and loses the compact joke.",
+      "affectedIds": [
+        "copcake"
+      ],
+      "approval": null
+    },
+    {
+      "id": "original-dentist",
+      "status": "pending-owner",
+      "sourceMeaning": "The original killer's alias is The Dentist; a separate copycat commits the new murders.",
+      "proposed": "De Tandarts",
+      "alternatives": [
+        "De Gebitsdokter"
+      ],
+      "recommendation": "De Tandarts",
+      "tradeoffs": "De Tandarts is the ordinary Dutch occupational noun and a natural ominous alias. De Gebitsdokter sounds jocular and less idiomatic. Keep the same Tandarts root in murder references, without revealing the copycat's identity early.",
+      "affectedIds": [
+        "original-dentist",
+        "ethan-palmer",
+        "jordan-dawson"
+      ],
+      "approval": null
+    },
+    {
+      "id": "jackass-comic",
+      "status": "pending-owner",
+      "sourceMeaning": "Comic title with a donkey/fool insult.",
+      "proposed": "De Ezel",
+      "alternatives": [
+        "De Domkop"
+      ],
+      "recommendation": "De Ezel",
+      "tradeoffs": "Ezel denotes the animal and can insult a foolish person, preserving both senses and the title. Domkop retains only the insult. No unprovided comic plot or visual evidence is assumed.",
+      "affectedIds": [
+        "jackass-comic"
+      ],
+      "approval": null
+    },
+    {
+      "id": "pagangsters",
+      "status": "pending-owner",
+      "sourceMeaning": "Gang name blends pagans and gangsters.",
+      "proposed": "De Heidangsters",
+      "alternatives": [
+        "De Heidengangsters"
+      ],
+      "recommendation": "De Heidangsters",
+      "tradeoffs": "Heidangsters compresses heiden and gangsters into a conspicuous blend. Heidengangsters is more immediately transparent but is a compound rather than a tight blend. Neither adds religious backstory.",
+      "affectedIds": [
+        "pagangsters"
+      ],
+      "approval": null
+    },
+    {
+      "id": "keylesses",
+      "status": "pending-owner",
+      "sourceMeaning": "The Keylesses is a gang name.",
+      "proposed": "De Sleutellozen",
+      "alternatives": [
+        "De Sleutelloze Bende"
+      ],
+      "recommendation": "De Sleutellozen",
+      "tradeoffs": "The nominalized plural preserves the literal lack-of-keys image without inferring its cause. The alternative adds an explicit gang label absent from the name.",
+      "affectedIds": [
+        "keylesses"
+      ],
+      "approval": null
+    },
+    {
+      "id": "the-church-gang",
+      "status": "pending-owner",
+      "sourceMeaning": "The gang and religious institution share the name The Church.",
+      "proposed": "De Kerk",
+      "alternatives": [
+        "De Kerkbende"
+      ],
+      "recommendation": "De Kerk",
+      "tradeoffs": "Use De Kerk for both; the meanings distinguish their referents. Kerkbende makes the distinction explicit in the term but loses the deliberately identical name.",
+      "affectedIds": [
+        "the-church-gang",
+        "church-institution",
+        "bishop-of-freeburg"
+      ],
+      "approval": null
+    },
+    {
+      "id": "red-masks",
+      "status": "pending-owner",
+      "sourceMeaning": "Descriptive gang name The Red Masks.",
+      "proposed": "De Rode Maskers",
+      "alternatives": [
+        "De Roodmaskers"
+      ],
+      "recommendation": "De Rode Maskers",
+      "tradeoffs": "The recommendation preserves the adjective and plural object transparently. Roodmaskers sounds more like a coined collective name.",
+      "affectedIds": [
+        "red-masks"
+      ],
+      "approval": null
+    },
+    {
+      "id": "snow-warriors",
+      "status": "pending-owner",
+      "sourceMeaning": "Descriptive gang name The Snow Warriors.",
+      "proposed": "De Sneeuwkrijgers",
+      "alternatives": [
+        "De Sneeuwstrijders"
+      ],
+      "recommendation": "De Sneeuwkrijgers",
+      "tradeoffs": "Both preserve snow and warriors; krijgers gives a stronger martial name, while strijders is broader. No climate or origin story is inferred.",
+      "affectedIds": [
+        "snow-warriors"
+      ],
+      "approval": null
+    },
+    {
+      "id": "wheels-of-empire",
+      "status": "pending-owner",
+      "sourceMeaning": "Gang name Wheels of Empire.",
+      "proposed": "De Wielen van het Rijk",
+      "alternatives": [
+        "De Rijkswielen"
+      ],
+      "recommendation": "De Wielen van het Rijk",
+      "tradeoffs": "The recommendation preserves the separate wheel and empire images. Rijkswielen is terser but can suggest an official state affiliation not established by the source.",
+      "affectedIds": [
+        "wheels-of-empire"
+      ],
+      "approval": null
+    },
+    {
+      "id": "traveling-circus",
+      "status": "pending-owner",
+      "sourceMeaning": "Gang name The Traveling Circus.",
+      "proposed": "Het Rondreizende Circus",
+      "alternatives": [
+        "Het Reizende Circus"
+      ],
+      "recommendation": "Het Rondreizende Circus",
+      "tradeoffs": "Both are idiomatic; rondreizende clearly suggests a touring circus. The name does not establish actual circus membership.",
+      "affectedIds": [
+        "traveling-circus"
+      ],
+      "approval": null
+    },
+    {
+      "id": "guardian-angels",
+      "status": "pending-owner",
+      "sourceMeaning": "Gang name The Guardian Angels.",
+      "proposed": "De Beschermengelen",
+      "alternatives": [],
+      "recommendation": "De Beschermengelen",
+      "tradeoffs": "Beschermengelen is the established Dutch equivalent. No equally natural alternative preserves the expression as closely; the benevolent surface image contrasts with the gang category without added lore.",
+      "affectedIds": [
+        "guardian-angels"
+      ],
+      "approval": null
+    },
+    {
+      "id": "flesh-and-bone",
+      "status": "pending-owner",
+      "sourceMeaning": "Gang name Flesh and Bone.",
+      "proposed": "Vlees en Been",
+      "alternatives": [
+        "Vlees en Botten"
+      ],
+      "recommendation": "Vlees en Been",
+      "tradeoffs": "The recommendation preserves the singular mass-like pairing. The alternative is concrete but changes bone to a plural and weakens the name's cadence.",
+      "affectedIds": [
+        "flesh-and-bone"
+      ],
+      "approval": null
+    },
+    {
+      "id": "diamond-dogs",
+      "status": "pending-owner",
+      "sourceMeaning": "Named state prison Diamond Dogs State Penitentiary.",
+      "proposed": "Staatsgevangenis De Diamanten Honden",
+      "alternatives": [
+        "Staatsgevangenis De Diamanthonden"
+      ],
+      "recommendation": "Staatsgevangenis De Diamanten Honden",
+      "tradeoffs": "The recommendation preserves the diamond/dog image and prison category. The compound alternative sounds more like a coined breed or group. No musical allusion is asserted.",
+      "affectedIds": [
+        "diamond-dogs"
+      ],
+      "approval": null
+    },
+    {
+      "id": "desire-park",
+      "status": "pending-owner",
+      "sourceMeaning": "Named location Desire Park.",
+      "proposed": "Verlangenpark",
+      "alternatives": [
+        "Park van het Verlangen"
+      ],
+      "recommendation": "Verlangenpark",
+      "tradeoffs": "Both convey desire without narrowing it to sexual desire. The compound is concise and natural on a map; the alternative is more literary.",
+      "affectedIds": [
+        "desire-park"
+      ],
+      "approval": null
+    },
+    {
+      "id": "museum-of-feelings",
+      "status": "pending-owner",
+      "sourceMeaning": "Named Museum of Feelings and Fine Arts.",
+      "proposed": "Museum voor Gevoelens en Schone Kunsten",
+      "alternatives": [
+        "Museum van Gevoelens en Schone Kunsten"
+      ],
+      "recommendation": "Museum voor Gevoelens en Schone Kunsten",
+      "tradeoffs": "Both preserve the unusual feelings/fine-arts pairing; voor reads naturally as the scope of a museum, while van follows the English syntax more closely.",
+      "affectedIds": [
+        "museum-of-feelings"
+      ],
+      "approval": null
+    },
+    {
+      "id": "corn-monument",
+      "status": "pending-owner",
+      "sourceMeaning": "Named Corn Monument landmark.",
+      "proposed": "Maïsmonument",
+      "alternatives": [],
+      "recommendation": "Maïsmonument",
+      "tradeoffs": "Maïsmonument preserves the crop and monument. The source does not justify replacing monument with statue or inventing a dedication.",
+      "affectedIds": [
+        "corn-monument"
+      ],
+      "approval": null
+    },
+    {
+      "id": "chaffee-house",
+      "status": "pending-owner",
+      "sourceMeaning": "Chaffee's House restaurant; a final-assault target.",
+      "proposed": "Restaurant Huize Chaffee",
+      "alternatives": [
+        "Restaurant Chaffeehuis"
+      ],
+      "recommendation": "Restaurant Huize Chaffee",
+      "tradeoffs": "Huize Chaffee sounds like a Dutch establishment name and preserves house plus the personal name. Chaffeehuis is more compact but less natural. Restaurant keeps the supplied category.",
+      "affectedIds": [
+        "chaffee-house"
+      ],
+      "approval": null
+    },
+    {
+      "id": "atala-funeral-home",
+      "status": "pending-owner",
+      "sourceMeaning": "Funeral business and gang of the same name.",
+      "proposed": "Uitvaartonderneming Atala",
+      "alternatives": [
+        "Uitvaartcentrum Atala"
+      ],
+      "recommendation": "Uitvaartonderneming Atala",
+      "tradeoffs": "Uitvaartonderneming preserves the business sense and shared name. Uitvaartcentrum suggests a particular venue more strongly than the source warrants.",
+      "affectedIds": [
+        "atala-funeral-home"
+      ],
+      "approval": null
+    }
+  ],
+  "routineChoices": [
+    {
+      "ids": [
+        "uterus-magna"
+      ],
+      "choice": "Uterus Magna",
+      "note": "Retained fixed Latin proper name; no unestablished etymology, joke or backstory is asserted."
+    },
+    {
+      "ids": [
+        "freeburg",
+        "sands",
+        "vargas",
+        "mercutio-pond",
+        "iago-stadium",
+        "eugene-chaffee"
+      ],
+      "note": "Personal and city names retained; established Mercutio, Iago and Robespierre forms retained. Dutch compounds and family labels localize categories without inventing surname meanings."
+    },
+    {
+      "ids": [
+        "agent-avrahami",
+        "agent-roberts",
+        "stripes"
+      ],
+      "note": "FEDERAL 1, FEDERAL 2 and Badges retained only as quoted exact internal labels."
+    }
+  ]
+}

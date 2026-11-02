@@ -1,0 +1,435 @@
+{
+  "locale": "hu",
+  "createdAt": "2026-10-20T19:05:04.319609+00:00",
+  "basis": "Exact owner-selected 80-entry English source; no Russian pivot, external research, or invented etymology. Proposed choices are not owner approvals.",
+  "decisions": [
+    {
+      "id": "copcake",
+      "locale": "hu",
+      "status": "pending-owner",
+      "sourceMeaning": "cop + cupcake; Chaffee uses this affectionate police/sweet-food pun for Jack.",
+      "proposed": "zsarumuffin",
+      "alternatives": [
+        {
+          "term": "zsarusüti",
+          "tradeoff": "Natural affectionate compound; loses the specific small-cake image."
+        },
+        {
+          "term": "zsarutorta",
+          "tradeoff": "Preserves police and cake; sounds less like a pet name."
+        }
+      ],
+      "recommendation": "zsarumuffin",
+      "rationale": "Recognizable zsaru plus a familiar individual cake word; muffin is a culinary approximation, not an exact cupcake equivalent. The meaning preserves the exact English cop/cupcake mechanism.",
+      "affectedIds": [
+        "copcake"
+      ]
+    },
+    {
+      "id": "original-dentist",
+      "locale": "hu",
+      "status": "pending-owner",
+      "sourceMeaning": "The Dentist is the original serial killer’s descriptive alias, not the Freeburg copycat.",
+      "proposed": "A Fogorvos",
+      "alternatives": [
+        {
+          "term": "A Fogász",
+          "tradeoff": "Shorter, but less neutral and less direct as an occupation label."
+        }
+      ],
+      "recommendation": "A Fogorvos",
+      "rationale": "Direct, idiomatic occupational alias; no extra identity or premature death disclosure.",
+      "affectedIds": [
+        "original-dentist",
+        "ethan-palmer",
+        "jordan-dawson"
+      ]
+    },
+    {
+      "id": "jackass-comic",
+      "locale": "hu",
+      "status": "pending-owner",
+      "sourceMeaning": "Comic title with the insulting donkey/fool sense.",
+      "proposed": "A Szamár",
+      "alternatives": [
+        {
+          "term": "A Seggfej",
+          "tradeoff": "Stronger insult but loses the donkey."
+        },
+        {
+          "term": "A Balfácán",
+          "tradeoff": "Idiomatic fool, but replaces the donkey with another animal."
+        }
+      ],
+      "recommendation": "A Szamár",
+      "rationale": "Szamár denotes the donkey and can insult a foolish person, retaining both senses and title function.",
+      "affectedIds": [
+        "jackass-comic"
+      ]
+    },
+    {
+      "id": "pagangsters",
+      "locale": "hu",
+      "status": "pending-owner",
+      "sourceMeaning": "Source explicitly blends pagan and gangsters.",
+      "proposed": "Pogányszterek",
+      "alternatives": [
+        {
+          "term": "Pogány gengszterek",
+          "tradeoff": "Fully transparent but loses the blend."
+        },
+        {
+          "term": "Pogengszterek",
+          "tradeoff": "Closer shared sound, but the pagan component is harder to recognize."
+        }
+      ],
+      "recommendation": "Pogányszterek",
+      "rationale": "Keeps recognizable pogány and the gangster ending in one coined plural name.",
+      "affectedIds": [
+        "pagangsters"
+      ]
+    },
+    {
+      "id": "keylesses",
+      "locale": "hu",
+      "status": "pending-owner",
+      "sourceMeaning": "Gang name transparently describes being without keys; no further interpretation is evidenced.",
+      "proposed": "Kulcstalanok",
+      "alternatives": [
+        {
+          "term": "Kulcsnélküliek",
+          "tradeoff": "More explicit, but less compact as a gang name."
+        }
+      ],
+      "recommendation": "Kulcstalanok",
+      "rationale": "Compact nominal plural; does not invent what the keys symbolize.",
+      "affectedIds": [
+        "keylesses"
+      ]
+    },
+    {
+      "id": "uterus-magna",
+      "locale": "hu",
+      "status": "pending-owner",
+      "sourceMeaning": "Latin-form proper gang name; the source gives no etymology or further explanation.",
+      "proposed": "Uterus Magna",
+      "alternatives": [
+        {
+          "term": "Nagy Méh",
+          "tradeoff": "Hungarian semantic possibility, but méh also means bee and interpretation is not established by the source."
+        }
+      ],
+      "recommendation": "Uterus Magna",
+      "rationale": "Retain the Latin proper name in the Hungarian Latin script; do not silently normalize its Latin grammar or invent a backstory.",
+      "affectedIds": [
+        "uterus-magna"
+      ]
+    },
+    {
+      "id": "the-church-gang",
+      "locale": "hu",
+      "status": "pending-owner",
+      "sourceMeaning": "The Church is a gang name, also used by a distinct religious institution.",
+      "proposed": "Az Egyház",
+      "alternatives": [
+        {
+          "term": "A Templom",
+          "tradeoff": "Can suggest a building rather than the religious organization."
+        }
+      ],
+      "recommendation": "Az Egyház",
+      "rationale": "Same Hungarian name for both referents preserves the shared name; meanings explicitly distinguish them.",
+      "affectedIds": [
+        "the-church-gang",
+        "church-institution",
+        "bishop-of-freeburg"
+      ]
+    },
+    {
+      "id": "church-institution",
+      "locale": "hu",
+      "status": "pending-owner",
+      "sourceMeaning": "Religious institution sharing its name with the gang.",
+      "proposed": "Az Egyház",
+      "alternatives": [
+        {
+          "term": "A Templom",
+          "tradeoff": "Less suitable for an institution offering services."
+        }
+      ],
+      "recommendation": "Az Egyház",
+      "rationale": "Pair with the gang decision; keep the religious institution distinct in context.",
+      "affectedIds": [
+        "the-church-gang",
+        "church-institution",
+        "bishop-of-freeburg"
+      ]
+    },
+    {
+      "id": "mercutio-pond",
+      "locale": "hu",
+      "status": "pending-owner",
+      "sourceMeaning": "Named pond; no further allusion is established in the supplied source.",
+      "proposed": "Mercutio-tó",
+      "alternatives": [
+        {
+          "term": "Mercutio-tavacska",
+          "tradeoff": "Preserves small size more explicitly but sounds diminutive."
+        }
+      ],
+      "recommendation": "Mercutio-tó",
+      "rationale": "Use the normal Hungarian geographic compound, retaining Mercutio.",
+      "affectedIds": [
+        "mercutio-pond"
+      ]
+    },
+    {
+      "id": "iago-stadium",
+      "locale": "hu",
+      "status": "pending-owner",
+      "sourceMeaning": "Named stadium; the source establishes no additional allusion.",
+      "proposed": "Iago Stadion",
+      "alternatives": [
+        {
+          "term": "Iago-stadion",
+          "tradeoff": "Alternative name-like compound spelling."
+        }
+      ],
+      "recommendation": "Iago Stadion",
+      "rationale": "Retain Iago rather than assuming an identity behind the name.",
+      "affectedIds": [
+        "iago-stadium"
+      ]
+    },
+    {
+      "id": "chaffee-house",
+      "locale": "hu",
+      "status": "pending-owner",
+      "sourceMeaning": "Chaffee House Restaurant is Chaffee’s restaurant.",
+      "proposed": "Chaffee-ház Étterem",
+      "alternatives": [
+        {
+          "term": "Chaffee Háza Étterem",
+          "tradeoff": "More transparent possession, less compact as a business name."
+        }
+      ],
+      "recommendation": "Chaffee-ház Étterem",
+      "rationale": "Retain the surname and translate the house and restaurant components.",
+      "affectedIds": [
+        "chaffee-house",
+        "eugene-chaffee"
+      ]
+    },
+    {
+      "id": "museum-of-feelings",
+      "locale": "hu",
+      "status": "pending-owner",
+      "sourceMeaning": "Museum of Feelings and Fine Art names a museum.",
+      "proposed": "Érzelmek és Szépművészet Múzeuma",
+      "alternatives": [],
+      "recommendation": "Érzelmek és Szépművészet Múzeuma",
+      "rationale": "Direct semantic institutional name; no unsupported association.",
+      "affectedIds": [
+        "museum-of-feelings"
+      ]
+    },
+    {
+      "id": "corn-monument",
+      "locale": "hu",
+      "status": "pending-owner",
+      "sourceMeaning": "Corn Monument names a landmark.",
+      "proposed": "Kukorica-emlékmű",
+      "alternatives": [],
+      "recommendation": "Kukorica-emlékmű",
+      "rationale": "Compact Hungarian semantic compound.",
+      "affectedIds": [
+        "corn-monument"
+      ]
+    },
+    {
+      "id": "desire-park",
+      "locale": "hu",
+      "status": "pending-owner",
+      "sourceMeaning": "Desire Park names a park.",
+      "proposed": "Vágy park",
+      "alternatives": [
+        {
+          "term": "Vágyak parkja",
+          "tradeoff": "More lyrical; shifts singular desire to plural."
+        }
+      ],
+      "recommendation": "Vágy park",
+      "rationale": "Preserves the singular concept without adding a romantic or sexual interpretation.",
+      "affectedIds": [
+        "desire-park"
+      ]
+    },
+    {
+      "id": "diamond-dogs",
+      "locale": "hu",
+      "status": "pending-owner",
+      "sourceMeaning": "Diamond Dogs State Penitentiary names a prison; no allusion is established.",
+      "proposed": "Gyémántkutyák Állami Fegyház",
+      "alternatives": [
+        {
+          "term": "Gyémánt Kutyák Állami Fegyház",
+          "tradeoff": "Separates the components but weakens the coined-name unity."
+        }
+      ],
+      "recommendation": "Gyémántkutyák Állami Fegyház",
+      "rationale": "Preserves both name components and the state penitentiary function without claiming an external reference.",
+      "affectedIds": [
+        "diamond-dogs"
+      ]
+    },
+    {
+      "id": "freeburg-tribune",
+      "locale": "hu",
+      "status": "pending-owner",
+      "sourceMeaning": "Freeburg Tribune is a local newspaper.",
+      "proposed": "Freeburgi Tribün",
+      "alternatives": [
+        {
+          "term": "Freeburgi Hírlap",
+          "tradeoff": "Natural newspaper name but replaces the Tribune name component."
+        }
+      ],
+      "recommendation": "Freeburgi Tribün",
+      "rationale": "Hungarian-form newspaper title retaining the Tribune component through Tribün.",
+      "affectedIds": [
+        "freeburg-tribune"
+      ]
+    },
+    {
+      "id": "red-masks",
+      "locale": "hu",
+      "status": "pending-owner",
+      "sourceMeaning": "Descriptive criminal gang name.",
+      "proposed": "Vörös Maszkok",
+      "alternatives": [
+        {
+          "term": "Piros Maszkok",
+          "tradeoff": "More everyday color word, less forceful as a gang name."
+        }
+      ],
+      "recommendation": "Vörös Maszkok",
+      "rationale": "Vörös is idiomatic for a striking named group; preserves masks.",
+      "affectedIds": [
+        "red-masks"
+      ]
+    },
+    {
+      "id": "atala-funeral-home",
+      "locale": "hu",
+      "status": "pending-owner",
+      "sourceMeaning": "One name denotes a funeral business and a gang.",
+      "proposed": "Atala Temetkezési Vállalat",
+      "alternatives": [
+        {
+          "term": "Atala Ravatalozó",
+          "tradeoff": "Narrower: suggests a funeral building rather than the business."
+        }
+      ],
+      "recommendation": "Atala Temetkezési Vállalat",
+      "rationale": "Preserves business function and the same gang/business name.",
+      "affectedIds": [
+        "atala-funeral-home"
+      ]
+    },
+    {
+      "id": "snow-warriors",
+      "locale": "hu",
+      "status": "pending-owner",
+      "sourceMeaning": "Descriptive criminal gang name.",
+      "proposed": "Hóharcosok",
+      "alternatives": [
+        {
+          "term": "A Hó Harcosai",
+          "tradeoff": "More ceremonial and longer."
+        }
+      ],
+      "recommendation": "Hóharcosok",
+      "rationale": "Compact compound preserving snow and warriors.",
+      "affectedIds": [
+        "snow-warriors"
+      ]
+    },
+    {
+      "id": "wheels-of-empire",
+      "locale": "hu",
+      "status": "pending-owner",
+      "sourceMeaning": "Descriptive gang name; no metaphor beyond its wording is evidenced.",
+      "proposed": "A Birodalom Kerekei",
+      "alternatives": [
+        {
+          "term": "Birodalmi Kerekek",
+          "tradeoff": "Shorter but alters the possessive relation."
+        }
+      ],
+      "recommendation": "A Birodalom Kerekei",
+      "rationale": "Preserves the possessive image; does not explain an unevidenced metaphor.",
+      "affectedIds": [
+        "wheels-of-empire"
+      ]
+    },
+    {
+      "id": "traveling-circus",
+      "locale": "hu",
+      "status": "pending-owner",
+      "sourceMeaning": "Descriptive criminal gang name.",
+      "proposed": "Vándorcirkusz",
+      "alternatives": [
+        {
+          "term": "Utazó Cirkusz",
+          "tradeoff": "Literal but less idiomatic Hungarian."
+        }
+      ],
+      "recommendation": "Vándorcirkusz",
+      "rationale": "Established idiomatic compound for a traveling circus.",
+      "affectedIds": [
+        "traveling-circus"
+      ]
+    },
+    {
+      "id": "guardian-angels",
+      "locale": "hu",
+      "status": "pending-owner",
+      "sourceMeaning": "Descriptive criminal gang name.",
+      "proposed": "Őrangyalok",
+      "alternatives": [
+        {
+          "term": "Védőangyalok",
+          "tradeoff": "Understandable but less conventional for guardian angels."
+        }
+      ],
+      "recommendation": "Őrangyalok",
+      "rationale": "Conventional Hungarian equivalent; the gang meaning remains explicit.",
+      "affectedIds": [
+        "guardian-angels"
+      ]
+    },
+    {
+      "id": "flesh-and-bone",
+      "locale": "hu",
+      "status": "pending-owner",
+      "sourceMeaning": "Descriptive criminal gang name.",
+      "proposed": "Hús és Csont",
+      "alternatives": [
+        {
+          "term": "Test és Csont",
+          "tradeoff": "Smoother for some contexts but shifts flesh to body."
+        }
+      ],
+      "recommendation": "Hús és Csont",
+      "rationale": "Retains the two concrete components and conjunction.",
+      "affectedIds": [
+        "flesh-and-bone"
+      ]
+    }
+  ],
+  "routinePolicies": {
+    "personalNames": "Retain supplied Latin-script personal names in their original order; translate honorifics (úr, dr., ügynök). Robespierre retained as the established historical form.",
+    "gender": "Hungarian ő and occupational nouns are grammatically neutral; explicit meanings distinguish established gender from English pronoun evidence. Unknown remains unknown.",
+    "identifiers": "Badges and FEDERAL 1/2 retained exactly as internal identifiers. Quoted cop/cupcake are source lexical evidence of the required exact pun, not untranslated explanatory prose."
+  }
+}

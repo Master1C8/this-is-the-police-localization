@@ -1,0 +1,324 @@
+{
+  "es-419": {
+    "jack-boyd": {
+      "term": "Jack Boyd",
+      "meaning": "Hombre; pronombre: él. Personaje jugable y jefe de policía de Freeburg; acaba de cumplir sesenta años al inicio. Narración en primera persona, brusca y sardónica."
+    },
+    "stewart-rogers": {
+      "term": "Stewart Rogers",
+      "meaning": "Hombre; pronombre: él. Alcalde de Freeburg; suelen dirigirse a él como alcalde Rogers."
+    },
+    "francis-kendrick": {
+      "term": "Francis Kendrick",
+      "meaning": "Hombre; pronombre: él. Subjefe de Jack al inicio."
+    },
+    "christopher-sand": {
+      "term": "Christopher G. Sand",
+      "meaning": "Hombre; pronombre: él. Jefe de la consolidada familia criminal Sand; habla de manera formal y ceremoniosa."
+    },
+    "vicus-varga": {
+      "term": "Vicus Varga",
+      "meaning": "Hombre; pronombre: él. Líder de la familia criminal rival Varga."
+    },
+    "laura-boyd": {
+      "term": "Laura Boyd",
+      "meaning": "Mujer; pronombre: ella. Esposa distanciada de Jack."
+    },
+    "sally-markham": {
+      "term": "Sally Markham",
+      "meaning": "Mujer; pronombre: ella. Madre de Laura; se le da el tratamiento de señora Markham."
+    },
+    "lana-berman": {
+      "term": "Lana Berman",
+      "meaning": "Mujer; pronombre: ella. Fiscal adjunta que aspira al cargo de jefa de la fiscalía; al principio no se conoce su identidad cuando llama por teléfono. No confundir con Laura Boyd."
+    },
+    "troy-starr": {
+      "term": "Troy Starr",
+      "meaning": "Hombre; pronombre: él. Asistente del alcalde Rogers."
+    },
+    "kevin-paulsen": {
+      "term": "Kevin Paulsen",
+      "meaning": "Hombre; pronombre: él. Reemplazo propuesto para Jack como jefe de policía."
+    },
+    "eugene-chaffee": {
+      "term": "Eugene Chaffee / Robespierre",
+      "meaning": "Hombre; pronombre: él. Rival político de Rogers; al principio se le conoce como Robespierre. Conservar la revelación posterior de su identidad."
+    },
+    "mr-fry": {
+      "term": "Sr. Fry",
+      "meaning": "Hombre; pronombre: él. Conservar el tratamiento cuando se use; sus tratos con Jack son clandestinos."
+    },
+    "freeburg": {
+      "term": "Freeburg",
+      "meaning": "Ciudad donde transcurre el juego."
+    },
+    "city-hall": {
+      "term": "Alcaldía",
+      "meaning": "Gobierno municipal y su edificio; distinguir la institución del objetivo del asalto cuando el contexto lo requiera."
+    },
+    "sands": {
+      "term": "Los Sand",
+      "meaning": "Familia criminal de Christopher G. Sand."
+    },
+    "vargas": {
+      "term": "Los Varga",
+      "meaning": "Familia criminal de Vicus Varga."
+    },
+    "prosecutors-office": {
+      "term": "Fiscalía",
+      "meaning": "Autoridad encargada de la acusación pública."
+    },
+    "professionalism": {
+      "term": "Profesionalismo",
+      "meaning": "Estadística de competencia del personal, no de conducta ni cortesía."
+    },
+    "stripes": {
+      "term": "Galones",
+      "meaning": "Marcas de ascenso del personal; la clave interna es «Badges»."
+    },
+    "officer": {
+      "term": "Agente de policía",
+      "meaning": "Integrante del personal policial que se envía a atender llamadas; distinto de detective."
+    },
+    "detective": {
+      "term": "Detective",
+      "meaning": "Integrante del personal policial que se asigna a investigaciones."
+    },
+    "swat": {
+      "term": "Unidad táctica especial",
+      "meaning": "Unidad policial especializada que se envía como apoyo."
+    },
+    "paddy-wagon": {
+      "term": "Furgón policial",
+      "meaning": "Vehículo policial para transportar personas detenidas."
+    },
+    "job-slot": {
+      "term": "Plaza",
+      "meaning": "Cupo autorizado en la plantilla para un agente de policía o detective."
+    },
+    "investigation": {
+      "term": "Investigación",
+      "meaning": "Caso de detectives que incluye viñetas de pruebas e identificación de sospechosos."
+    },
+    "frame": {
+      "term": "Viñeta",
+      "meaning": "Versión ilustrada de los hechos de una investigación; hay que elegir las viñetas correctas y ordenarlas cronológicamente."
+    },
+    "snitch": {
+      "term": "Soplón",
+      "meaning": "Informante a sueldo dentro del personal policial."
+    },
+    "informant": {
+      "term": "Informante",
+      "meaning": "Fuente de información para una investigación o el asalto final."
+    },
+    "municipal-assignment": {
+      "term": "Encargo municipal",
+      "meaning": "Encargo de la Alcaldía."
+    },
+    "mafia-assignment": {
+      "term": "Encargo de la mafia",
+      "meaning": "Encargo que se realiza para el crimen organizado."
+    },
+    "crime-trap": {
+      "term": "Trampa mediante una llamada",
+      "meaning": "Servicio de la mafia que usa una llamada simulada para tender una trampa."
+    },
+    "investigation-trap": {
+      "term": "Trampa mediante una investigación",
+      "meaning": "Servicio de la mafia que usa una investigación para tender una trampa."
+    },
+    "hearing": {
+      "term": "Audiencia",
+      "meaning": "Interrogatorio formal de la fiscalía sobre una operación policial."
+    },
+    "political-views": {
+      "term": "Afinidad política",
+      "meaning": "Lealtad del personal en la pugna entre Rogers y Robespierre."
+    },
+    "assault-operation": {
+      "term": "Asalto",
+      "meaning": "Ataque táctico planificado en el desenlace; distinto de la categoría delictiva «Agresión»."
+    },
+    "assaulter": {
+      "term": "Integrante del equipo de asalto",
+      "meaning": "Integrante del equipo de asalto del desenlace."
+    },
+    "breacher": {
+      "term": "Especialista en apertura forzada",
+      "meaning": "Especialista del asalto que abre paso por la fuerza."
+    },
+    "water-assaulter": {
+      "term": "Especialista de asalto por agua",
+      "meaning": "Especialista del asalto que se despliega por vía acuática."
+    },
+    "mercutio-pond": {
+      "term": "Estanque Mercucio",
+      "meaning": "Punto de referencia en el mapa táctico del desenlace."
+    },
+    "iago-stadium": {
+      "term": "Estadio Yago",
+      "meaning": "Punto de referencia en el mapa táctico del desenlace."
+    },
+    "chaffee-house": {
+      "term": "Restaurante Casa Chaffee",
+      "meaning": "Restaurante de Chaffee y uno de los objetivos del asalto del desenlace."
+    },
+    "st-johns-cathedral": {
+      "term": "Catedral de San Juan",
+      "meaning": "Catedral de Freeburg."
+    },
+    "university-of-freeburg": {
+      "term": "Universidad de Freeburg",
+      "meaning": "Universidad de Freeburg."
+    },
+    "museum-of-feelings": {
+      "term": "Museo de los Sentimientos y las Bellas Artes",
+      "meaning": "Museo de Freeburg."
+    },
+    "corn-monument": {
+      "term": "Monumento al Maíz",
+      "meaning": "Punto de referencia de Freeburg."
+    },
+    "atticus-tower": {
+      "term": "Torre Atticus",
+      "meaning": "Edificio con nombre propio en Freeburg."
+    },
+    "bank-of-freeburg": {
+      "term": "Banco de Freeburg",
+      "meaning": "Banco con nombre propio en Freeburg."
+    },
+    "rubinovich-casino": {
+      "term": "Casino Rubinovich",
+      "meaning": "Casino con nombre propio en Freeburg."
+    },
+    "brodvell-asylum": {
+      "term": "Hospital Psiquiátrico Brodvell",
+      "meaning": "Hospital psiquiátrico con nombre propio en Freeburg."
+    },
+    "desire-park": {
+      "term": "Parque del Deseo",
+      "meaning": "Parque con nombre propio en Freeburg."
+    },
+    "diamond-dogs": {
+      "term": "Penitenciaría Estatal Perros de Diamante",
+      "meaning": "Prisión con nombre propio."
+    },
+    "freeburg-tribune": {
+      "term": "La Tribuna de Freeburg",
+      "meaning": "Periódico local."
+    },
+    "red-masks": {
+      "term": "Las Máscaras Rojas",
+      "meaning": "Banda criminal."
+    },
+    "atala-funeral-home": {
+      "term": "Funeraria Atala",
+      "meaning": "Empresa funeraria y nombre de una banda criminal."
+    },
+    "keylesses": {
+      "term": "Los Sin Llave",
+      "meaning": "Banda criminal."
+    },
+    "the-church-gang": {
+      "term": "La Iglesia",
+      "meaning": "Banda criminal; distinguir este nombre de la institución religiosa según el contexto."
+    },
+    "snow-warriors": {
+      "term": "Guerreros de la Nieve",
+      "meaning": "Banda criminal."
+    },
+    "pagangsters": {
+      "term": "Los Pagánsteres",
+      "meaning": "Banda criminal; el nombre combina «pagano» y «gánsteres»."
+    },
+    "wheels-of-empire": {
+      "term": "Ruedas del Imperio",
+      "meaning": "Banda criminal."
+    },
+    "uterus-magna": {
+      "term": "Útero Magno",
+      "meaning": "Banda criminal."
+    },
+    "traveling-circus": {
+      "term": "Circo Ambulante",
+      "meaning": "Banda criminal."
+    },
+    "guardian-angels": {
+      "term": "Ángeles Guardianes",
+      "meaning": "Banda criminal."
+    },
+    "flesh-and-bone": {
+      "term": "Carne y Hueso",
+      "meaning": "Banda criminal."
+    },
+    "emma": {
+      "term": "Emma",
+      "meaning": "Mujer; pronombre: ella. Secretaria de Jack."
+    },
+    "martin-stett": {
+      "term": "Martin Stett",
+      "meaning": "Hombre; pronombre: él. Reemplaza a Kendrick como subjefe de Jack."
+    },
+    "ethan-palmer": {
+      "term": "Ethan Palmer",
+      "meaning": "Hombre; pronombre: él. Agente federal que investiga los asesinatos del Dentista."
+    },
+    "kruchinsky": {
+      "term": "Dr. Kruchinsky",
+      "meaning": "Género y pronombres desconocidos; usar redacción neutra. Profesional de medicina que atiende a Jack."
+    },
+    "steve": {
+      "term": "Steve",
+      "meaning": "Hombre; pronombre: él. Testigo de Jehová que visita a Jack."
+    },
+    "agent-avrahami": {
+      "term": "Agente Avrahami",
+      "meaning": "Hombre; pronombres no establecidos; usar referencias neutras. Personaje que habla bajo la etiqueta «FEDERAL 1»."
+    },
+    "agent-roberts": {
+      "term": "Agente Roberts",
+      "meaning": "Hombre; pronombres no establecidos; usar referencias neutras. Personaje que habla bajo la etiqueta «FEDERAL 2»."
+    },
+    "original-dentist": {
+      "term": "El Dentista",
+      "meaning": "Hombre; pronombre: él. Asesino serial original, distinto de quien lo imita en Freeburg; su muerte solo se revela más adelante."
+    },
+    "jordan-dawson": {
+      "term": "Jordan Dawson",
+      "meaning": "Mujer; pronombre: ella. Imitadora responsable de los nuevos asesinatos del Dentista. Conservar la identidad oculta y el perfil masculino erróneo que manejan inicialmente quienes investigan."
+    },
+    "ron-atticus": {
+      "term": "Ron Atticus",
+      "meaning": "Género y pronombres desconocidos; usar redacción neutra. Al frente de la Corporación Atticus."
+    },
+    "bishop-of-freeburg": {
+      "term": "El obispo de Freeburg",
+      "meaning": "Hombre; pronombres no establecidos; usar redacción neutra. Contacto de la Iglesia que ofrece servicios religiosos."
+    },
+    "atticus-corp": {
+      "term": "Corporación Atticus",
+      "meaning": "Corporación que ofrece encargos, apoyo de personal y otros servicios."
+    },
+    "labor-union": {
+      "term": "El Sindicato",
+      "meaning": "Organización que ofrece servicios laborales para la policía y servicios políticos."
+    },
+    "church-institution": {
+      "term": "La Iglesia",
+      "meaning": "Institución religiosa que ofrece servicios a través del obispo de Freeburg; distinta de la banda del mismo nombre."
+    },
+    "copcake": {
+      "term": "polipastelito",
+      "meaning": "Apodo cariñoso que Chaffee le da a Jack; juego explícito de palabras entre «poli» (policía) y «pastelito» (pastel individual con cobertura)."
+    },
+    "jackass-comic": {
+      "term": "El burro",
+      "meaning": "Título de un cómic del juego; conservar su función de título y el sentido insultante de burro o tonto."
+    },
+    "eleonora-waterbury": {
+      "term": "Dr. Eleonora Waterbury",
+      "meaning": "Género no establecido; pronombre: ella. Profesional de psicología que le hace la prueba a Jack; conservar el tratamiento «Dr.»."
+    }
+  }
+}

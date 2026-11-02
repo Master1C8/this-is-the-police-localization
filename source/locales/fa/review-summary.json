@@ -1,0 +1,262 @@
+{
+  "schemaVersion": 1,
+  "locale": "fa",
+  "status": "needs-owner-decisions",
+  "entries": 80,
+  "completedAtUtc": "2026-10-20T19:15:33.280896+00:00",
+  "scope": "Exact owner-selected curated 80-entry English source, translated directly into Persian by the assigned translator. No Russian pivot, external translation service, additional LLM or spawned reviewer used.",
+  "source": {
+    "path": "/Users/antonkrutov/Desktop/This is police/tasks/glossaries/runs/parallel-sol-20261021/source-80.json",
+    "rawSha256": "f763ac1a3cc869a123464834b35687c1d3e1d23b37758eb98b7579b8043e28cd",
+    "cliFingerprint": "1ac8f64c523d866e6af1b579d1b23256c5bdc0bc0405fb331ba46079f70c38da",
+    "acceptanceBasis": "Owner explicitly selected and published this exact curated 80-entry source. No claim that historical 622/881-entry source editorial work was accepted."
+  },
+  "artifact": {
+    "path": "/Users/antonkrutov/Desktop/This is police/source/locales/fa/glossary-translations.json",
+    "rawSha256": "f31e3de726f472e1c17f3b5985b2815b4d1314cd7b463dac11798ae2edcc4aca",
+    "format": "fa → source ID → term/meaning",
+    "entries": 80,
+    "sourceOrderPreserved": true
+  },
+  "reviewCoverage": {
+    "reviewType": "author-self-review",
+    "independentReviewer": false,
+    "completeLayers": 2,
+    "fidelityReads": {
+      "entriesPerLayer": 80,
+      "fields": [
+        "term",
+        "meaning"
+      ]
+    },
+    "separatePersianReads": {
+      "entriesPerLayer": 80,
+      "fields": [
+        "term",
+        "meaning"
+      ]
+    },
+    "layer2FidelityOrder": "reverse source order",
+    "layer2PersianOrder": "original source order",
+    "objectiveOpenFindings": 0,
+    "finalOwnerAcceptance": false,
+    "receipts": [
+      {
+        "path": "/Users/antonkrutov/Desktop/This is police/source/locales/fa/review-layer1.json",
+        "rawSha256": "9ea34a43d1167d6957806ffc2fdc4d979341c6c32b0b0a55f8d16cb670e78464",
+        "targetRawSha256": "f31e3de726f472e1c17f3b5985b2815b4d1314cd7b463dac11798ae2edcc4aca"
+      },
+      {
+        "path": "/Users/antonkrutov/Desktop/This is police/source/locales/fa/review-layer2.json",
+        "rawSha256": "dcc3e5a3c414eeadd848a7b249bfce3c92b90a0e429dcd1c5b44d43164d449a1",
+        "targetRawSha256": "f31e3de726f472e1c17f3b5985b2815b4d1314cd7b463dac11798ae2edcc4aca"
+      }
+    ],
+    "limits": "Structural scripts validate shape, coverage and linkage; they do not establish semantic quality. Both full editorial layers were actual author reads."
+  },
+  "corrections": [
+    {
+      "id": "fa-l1-c1",
+      "entryIds": [
+        "lana-berman"
+      ],
+      "before": "دادستان کل",
+      "after": "دادستان ارشد",
+      "reason": "Avoid introducing a national attorney-general scope absent from chief prosecutor.",
+      "closureIds": [
+        "lana-berman",
+        "prosecutors-office",
+        "hearing",
+        "laura-boyd"
+      ],
+      "recheckedFields": [
+        "term",
+        "meaning"
+      ],
+      "recheckedDimensions": [
+        "fidelity",
+        "Persian idiom",
+        "roles and relationships"
+      ],
+      "status": "repaired-rechecked"
+    },
+    {
+      "id": "fa-l1-c2",
+      "entryIds": [
+        "laura-boyd"
+      ],
+      "before": "رابطه‌اش با او به سردی گراییده است",
+      "after": "رابطهٔ زناشویی‌شان از هم گسیخته است",
+      "reason": "Retain stronger estrangement without claiming legal divorce.",
+      "closureIds": [
+        "laura-boyd",
+        "lana-berman"
+      ],
+      "recheckedFields": [
+        "term",
+        "meaning"
+      ],
+      "recheckedDimensions": [
+        "fidelity",
+        "Persian idiom",
+        "identity and relationship"
+      ],
+      "status": "repaired-rechecked"
+    },
+    {
+      "id": "fa-l1-c3",
+      "entryIds": [
+        "snitch"
+      ],
+      "before": "خبرچین حقوق‌بگیر",
+      "after": "خبرچینی از میان کارکنان پلیس که در ازای اطلاعات پول می‌گیرد",
+      "reason": "Paid does not establish a salaried arrangement.",
+      "closureIds": [
+        "snitch",
+        "informant"
+      ],
+      "recheckedFields": [
+        "term",
+        "meaning"
+      ],
+      "recheckedDimensions": [
+        "fidelity",
+        "Persian idiom",
+        "informer distinction"
+      ],
+      "status": "repaired-rechecked"
+    },
+    {
+      "id": "fa-l1-c4",
+      "entryIds": [
+        "pagangsters"
+      ],
+      "before": "مشرک‌گانگسترها / مشرک",
+      "after": "پاگانگسترها / بت‌پرست",
+      "reason": "Keep the original overlapping sound and explain both source components; avoid broader religiously charged adaptation as default. Rendering remains an owner choice.",
+      "closureIds": [
+        "pagangsters"
+      ],
+      "recheckedFields": [
+        "term",
+        "meaning"
+      ],
+      "recheckedDimensions": [
+        "fidelity",
+        "native script",
+        "wordplay",
+        "Persian idiom"
+      ],
+      "status": "objective-repair-rechecked-owner-choice-pending"
+    },
+    {
+      "id": "fa-l1-c5",
+      "entryIds": [
+        "crime-trap",
+        "investigation-trap"
+      ],
+      "before": "خدمتی از مافیا که ... تله می‌گذارد",
+      "after": "خدمت مافیا برای تله‌گذاری با استفاده از ...",
+      "reason": "Use natural concise service definitions rather than make the service itself act as the trap setter.",
+      "closureIds": [
+        "crime-trap",
+        "investigation-trap",
+        "mafia-assignment",
+        "investigation",
+        "frame"
+      ],
+      "recheckedFields": [
+        "term",
+        "meaning"
+      ],
+      "recheckedDimensions": [
+        "fidelity",
+        "Persian idiom",
+        "mechanics and cross-references"
+      ],
+      "status": "repaired-rechecked"
+    }
+  ],
+  "closure": "Layer 1 repaired chief-prosecutor scope, estrangement wording, paid-staff snitch wording, the pagan/gangster name proposal and both trap definitions. Affected semantic dependencies were reread in layer 1; the final complete bilingual and Persian reads in layer 2 rechecked all entries without further correction.",
+  "pendingDecisions": [
+    "copcake",
+    "original-dentist",
+    "jackass-comic",
+    "pagangsters",
+    "church-name",
+    "desire-park",
+    "diamond-dogs",
+    "red-masks",
+    "snow-warriors",
+    "wheels-of-empire",
+    "traveling-circus",
+    "guardian-angels",
+    "flesh-and-bone",
+    "museum-of-feelings",
+    "corn-monument",
+    "chaffee-house",
+    "keylesses"
+  ],
+  "decisionRecord": {
+    "path": "/Users/antonkrutov/Desktop/This is police/source/locales/fa/decisions.json",
+    "rawSha256": "958d5ad675d4721ba1d11997de9794a14c40d048faf59a023a23b06d65e6bf12",
+    "pending": 17,
+    "status": "pending-owner",
+    "editorialTreatment": "Affected renderings are provisional and recorded as needs-review in both layers. The coordinator must obtain owner decisions before final acceptance."
+  },
+  "checks": [
+    {
+      "command": "/Users/antonkrutov/Desktop/SiteForMods/vnrevival help",
+      "exitCode": 0,
+      "result": "CLI entry point read."
+    },
+    {
+      "command": "/Users/antonkrutov/Desktop/SiteForMods/vnrevival glossary guide",
+      "exitCode": 0,
+      "result": "Glossary contract read."
+    },
+    {
+      "command": "/Users/antonkrutov/Desktop/SiteForMods/vnrevival glossary work this-is-the-police fa",
+      "exitCode": 1,
+      "result": "Canonical source has 80 entries; shared canonical fa coverage is absent (0/80). Expected for this isolated worker; not an isolated-artifact failure."
+    },
+    {
+      "command": "/Users/antonkrutov/Desktop/SiteForMods/vnrevival glossary size --file /Users/antonkrutov/Desktop/This is police/tasks/glossaries/runs/parallel-sol-20261021/source-80.json --working-file /Users/antonkrutov/Desktop/This is police/source/locales/fa/glossary-translations.json --json",
+      "exitCode": 0,
+      "result": "Source reference 2148 o200k_base tokens; source file 4314 tokens / 14859 bytes; final target file 3728 tokens / 15092 bytes. No size-driven compression required."
+    },
+    {
+      "command": "Focused local Python validation of isolated JSON files",
+      "exitCode": 0,
+      "result": "Exact source raw hash; only fa wrapper; exactly 80 source IDs in original order; 160 nonempty native-script fields; exact term/meaning keys; only allowed Latin internal identifiers; 17 valid pending decision records; all four read receipts have actual complete IDs and term/meaning fields; source and final target hashes match both review layers."
+    }
+  ],
+  "size": {
+    "tokenizer": "o200k_base",
+    "sourceReferenceTokens": 2148,
+    "sourceFileTokens": 4314,
+    "sourceBytes": 14859,
+    "targetFileTokens": 3728,
+    "targetBytes": 15092,
+    "note": "Artifact size measurements are not model request usage."
+  },
+  "usage": {
+    "requestInputTokens": null,
+    "requestCachedInputTokens": null,
+    "requestOutputTokens": null,
+    "requestTotalTokens": null,
+    "status": "unknown: per-request model telemetry not exposed; not recorded as zero"
+  },
+  "integration": {
+    "status": "coordinator-owned, not performed",
+    "sharedFilesWritten": false,
+    "gitOperationsPerformed": false,
+    "publicationPerformed": false,
+    "deploymentPerformed": false
+  },
+  "limitations": [
+    "Seventeen meaningful-name/wordplay proposals require owner approval; no final acceptance is claimed.",
+    "Canonical fa integration and canonical coverage validation remain with the root coordinator.",
+    "No game-text, runtime, font or rendering work was performed."
+  ]
+}

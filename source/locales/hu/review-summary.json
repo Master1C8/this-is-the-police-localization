@@ -1,0 +1,138 @@
+{
+  "locale": "hu",
+  "status": "needs-owner-decisions",
+  "entries": 80,
+  "createdAt": "2026-10-20T19:08:01.453701+00:00",
+  "sourcePath": "/Users/antonkrutov/Desktop/This is police/tasks/glossaries/runs/parallel-sol-20261021/source-80.json",
+  "sourceRawSha256": "f763ac1a3cc869a123464834b35687c1d3e1d23b37758eb98b7579b8043e28cd",
+  "sourceCliFingerprint": "1ac8f64c523d866e6af1b579d1b23256c5bdc0bc0405fb331ba46079f70c38da",
+  "targetPath": "/Users/antonkrutov/Desktop/This is police/source/locales/hu/glossary-translations.json",
+  "targetRawSha256": "d6fb64b2be8110596f6382055037530756a33bbe426c0df7fd94639f7cad2b87",
+  "scope": "Exact curated 80-entry English glossary translated directly by the author. No Russian pivot, lookup roster, game-text translation, external translation service, other model or delegation.",
+  "coverage": {
+    "layer1": {
+      "fidelityEntries": 80,
+      "nativeReadEntries": 80,
+      "fieldsPerEntry": [
+        "term",
+        "meaning"
+      ],
+      "receipt": "review-layer1.json"
+    },
+    "layer2": {
+      "fidelityEntries": 80,
+      "nativeReadEntries": 80,
+      "fieldsPerEntry": [
+        "term",
+        "meaning"
+      ],
+      "receipt": "review-layer2.json"
+    },
+    "reviewType": "Two complete author self-review layers; not independent reviews.",
+    "objectiveFindingsRemaining": 0,
+    "correctedEntries": [
+      "pagangsters",
+      "emma",
+      "copcake",
+      "breacher",
+      "eleonora-waterbury"
+    ]
+  },
+  "pendingDecisions": [
+    "copcake",
+    "original-dentist",
+    "jackass-comic",
+    "pagangsters",
+    "keylesses",
+    "uterus-magna",
+    "the-church-gang",
+    "church-institution",
+    "mercutio-pond",
+    "iago-stadium",
+    "chaffee-house",
+    "museum-of-feelings",
+    "corn-monument",
+    "desire-park",
+    "diamond-dogs",
+    "freeburg-tribune",
+    "red-masks",
+    "atala-funeral-home",
+    "snow-warriors",
+    "wheels-of-empire",
+    "traveling-circus",
+    "guardian-angels",
+    "flesh-and-bone"
+  ],
+  "affectedIdsNeedingReview": [
+    "copcake",
+    "original-dentist",
+    "ethan-palmer",
+    "jordan-dawson",
+    "jackass-comic",
+    "pagangsters",
+    "keylesses",
+    "uterus-magna",
+    "the-church-gang",
+    "church-institution",
+    "bishop-of-freeburg",
+    "mercutio-pond",
+    "iago-stadium",
+    "chaffee-house",
+    "eugene-chaffee",
+    "museum-of-feelings",
+    "corn-monument",
+    "desire-park",
+    "diamond-dogs",
+    "freeburg-tribune",
+    "red-masks",
+    "atala-funeral-home",
+    "snow-warriors",
+    "wheels-of-empire",
+    "traveling-circus",
+    "guardian-angels",
+    "flesh-and-bone"
+  ],
+  "decisionRecord": "decisions.json",
+  "acceptance": "Owner choice pending; not final accepted. Recheck full semantic closure after any owner-selected change.",
+  "checks": [
+    {
+      "check": "glossary guide",
+      "result": "passed"
+    },
+    {
+      "check": "glossary work this-is-the-police hu",
+      "result": "Expected missing canonical hu coverage before coordinator integration; isolated worker output is not integrated."
+    },
+    {
+      "check": "glossary check",
+      "result": "exit 0; canonical game reports 80 English entries, fingerprint matches authorized source. This does not validate semantic quality or isolated hu coverage."
+    },
+    {
+      "check": "glossary size --file source-80.json --working-file glossary-translations.json --json",
+      "result": "passed",
+      "tokenizer": "js-tiktoken 1.0.21 / o200k_base",
+      "sourceReferenceTokens": 2148,
+      "sourceFileTokens": 4314,
+      "sourceBytes": 14859,
+      "workingFileTokens": 4089,
+      "workingBytes": 12702,
+      "thresholdsCrossed": []
+    },
+    {
+      "check": "isolated structural validation",
+      "result": "passed: UTF-8 JSON; exactly hu; 80 IDs in exact source order; term/meaning only; nonempty strings; source and target hashes pinned."
+    }
+  ],
+  "limitations": [
+    "No canonical integration or publication by this worker.",
+    "Canonical work command cannot credit isolated output until integration.",
+    "No independent native reviewer was used."
+  ],
+  "usage": {
+    "inputTokens": null,
+    "cachedInputTokens": null,
+    "outputTokens": null,
+    "totalTokens": null,
+    "note": "Per-request model telemetry is not exposed here; unknown is not zero. Tokenizer artifact sizes are not request usage."
+  }
+}

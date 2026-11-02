@@ -1,0 +1,238 @@
+{
+  "locale": "sr",
+  "status": "needs-owner-decisions",
+  "entries": 80,
+  "recordedAtUtc": "2026-10-20T19:29:06.309210+00:00",
+  "sourceSelection": "Owner-selected exact curated English 80-entry source. Older source-preparation history is not represented as editorial acceptance and is not a gate against this direct assignment.",
+  "source": {
+    "path": "/Users/antonkrutov/Desktop/This is police/tasks/glossaries/runs/parallel-sol-20261021/source-80.json",
+    "rawSha256": "f763ac1a3cc869a123464834b35687c1d3e1d23b37758eb98b7579b8043e28cd",
+    "cliSourceFingerprint": "1ac8f64c523d866e6af1b579d1b23256c5bdc0bc0405fb331ba46079f70c38da"
+  },
+  "target": {
+    "path": "/Users/antonkrutov/Desktop/This is police/source/locales/sr/glossary-translations.json",
+    "rawSha256": "60a9311df21d258074083180e350ee148d8b6e14e9d343b753b624e7403a76cd"
+  },
+  "artifacts": {
+    "glossary-translations.json": {
+      "path": "/Users/antonkrutov/Desktop/This is police/source/locales/sr/glossary-translations.json",
+      "sha256": "60a9311df21d258074083180e350ee148d8b6e14e9d343b753b624e7403a76cd"
+    },
+    "decisions.json": {
+      "path": "/Users/antonkrutov/Desktop/This is police/source/locales/sr/decisions.json",
+      "sha256": "971a5753eb867182a30f8126b3ebb85208684f2623bfbce6b1aea45708814e70"
+    },
+    "review-layer1.json": {
+      "path": "/Users/antonkrutov/Desktop/This is police/source/locales/sr/review-layer1.json",
+      "sha256": "41d8f8e7f12c9950cffb23d391f6acd79b4bb9bf5e2fbca98432eddbd6d9a114"
+    },
+    "review-layer2.json": {
+      "path": "/Users/antonkrutov/Desktop/This is police/source/locales/sr/review-layer2.json",
+      "sha256": "1653ac6a413838e6b708de8a70124bc16ac40e77a875593d32b3f8bc13d761c9"
+    }
+  },
+  "coverage": {
+    "entries": 80,
+    "ids": [
+      "jack-boyd",
+      "stewart-rogers",
+      "francis-kendrick",
+      "christopher-sand",
+      "vicus-varga",
+      "laura-boyd",
+      "sally-markham",
+      "lana-berman",
+      "troy-starr",
+      "kevin-paulsen",
+      "eugene-chaffee",
+      "mr-fry",
+      "freeburg",
+      "city-hall",
+      "sands",
+      "vargas",
+      "prosecutors-office",
+      "professionalism",
+      "stripes",
+      "officer",
+      "detective",
+      "swat",
+      "paddy-wagon",
+      "job-slot",
+      "investigation",
+      "frame",
+      "snitch",
+      "informant",
+      "municipal-assignment",
+      "mafia-assignment",
+      "crime-trap",
+      "investigation-trap",
+      "hearing",
+      "political-views",
+      "assault-operation",
+      "assaulter",
+      "breacher",
+      "water-assaulter",
+      "mercutio-pond",
+      "iago-stadium",
+      "chaffee-house",
+      "st-johns-cathedral",
+      "university-of-freeburg",
+      "museum-of-feelings",
+      "corn-monument",
+      "atticus-tower",
+      "bank-of-freeburg",
+      "rubinovich-casino",
+      "brodvell-asylum",
+      "desire-park",
+      "diamond-dogs",
+      "freeburg-tribune",
+      "red-masks",
+      "atala-funeral-home",
+      "keylesses",
+      "the-church-gang",
+      "snow-warriors",
+      "pagangsters",
+      "wheels-of-empire",
+      "uterus-magna",
+      "traveling-circus",
+      "guardian-angels",
+      "flesh-and-bone",
+      "emma",
+      "martin-stett",
+      "ethan-palmer",
+      "kruchinsky",
+      "steve",
+      "agent-avrahami",
+      "agent-roberts",
+      "original-dentist",
+      "jordan-dawson",
+      "ron-atticus",
+      "bishop-of-freeburg",
+      "atticus-corp",
+      "labor-union",
+      "church-institution",
+      "copcake",
+      "jackass-comic",
+      "eleonora-waterbury"
+    ],
+    "fields": [
+      "term",
+      "meaning"
+    ],
+    "layers": [
+      {
+        "layer": 1,
+        "reviewType": "author self-review",
+        "fidelityEntries": 80,
+        "separateNativeReadEntries": 80,
+        "objectiveFindingsRemaining": 0,
+        "pendingOwnerFindings": 18
+      },
+      {
+        "layer": 2,
+        "reviewType": "author self-review; fresh reverse-order comparison and native read",
+        "fidelityEntries": 80,
+        "separateNativeReadEntries": 80,
+        "objectiveFindingsRemaining": 0,
+        "pendingOwnerFindings": 18
+      }
+    ],
+    "dimensions": [
+      "meaning and omissions/additions",
+      "identity, agency and participant number",
+      "gender versus pronoun evidence and neutral strategy",
+      "honorifics and register",
+      "reveal timing",
+      "terminology, distinctions, inflections and cross-references",
+      "names and exact wordplay",
+      "Serbian grammar",
+      "idiom and concise register",
+      "Cyrillic orthography and inflection",
+      "gender-sensitive agreement",
+      "consistent concepts across full target"
+    ]
+  },
+  "corrections": {
+    "beforeFinalReviewBaseline": [
+      "Corrected Serbian consonant assimilation in Бескључни.",
+      "Rephrased Laura’s estrangement idiomatically.",
+      "Used neutral finite wording for the Bishop without supplying unestablished pronouns.",
+      "Rephrased Eleonora’s role without inferring gender from she/her.",
+      "Made the exact English cop/cupcake components explicit in Cyrillic phonetic glosses."
+    ],
+    "duringLayer1": [],
+    "duringLayer2": [],
+    "postReviewWordingChanges": []
+  },
+  "pendingDecisions": [
+    "copcake",
+    "original-dentist",
+    "jackass-comic",
+    "pagangsters",
+    "keylesses",
+    "the-church-gang",
+    "chaffee-house",
+    "museum-of-feelings",
+    "corn-monument",
+    "desire-park",
+    "diamond-dogs",
+    "freeburg-tribune",
+    "red-masks",
+    "snow-warriors",
+    "wheels-of-empire",
+    "traveling-circus",
+    "guardian-angels",
+    "flesh-and-bone"
+  ],
+  "pendingDecisionPolicy": "Concrete proposals, native alternatives, meanings, tradeoffs and recommendations are in decisions.json. Every proposal remains pending-owner in both review receipts. No locale-specific approval was inferred from Russian. Any changed rendering requires both-layer review of its complete semantic dependency closure and new immutable receipts.",
+  "checks": [
+    {
+      "command": "./vnrevival glossary guide",
+      "result": "completed; workflow guidance read"
+    },
+    {
+      "command": "./vnrevival glossary work this-is-the-police sr",
+      "result": "completed; canonical English source has 80 entries; isolated sr not integrated at time of initial check"
+    },
+    {
+      "command": "./vnrevival glossary size --file <pinned-source> --working-file <isolated-target> --json",
+      "result": "completed; exact source and working-file measurement recorded below"
+    },
+    {
+      "command": "./vnrevival glossary check this-is-the-police --json",
+      "result": "rejected with exit 1: check does not accept a game or locale; no mutation"
+    },
+    {
+      "command": "./vnrevival glossary check",
+      "result": "passed, exit 0; all canonical bundles valid; This Is the Police 80-entry source fingerprint matches. This validates canonical bundles, not isolated sr semantic quality."
+    },
+    {
+      "command": "Focused isolated-output Python validation",
+      "result": "passed: exact 80 unique IDs and original order, sr-only canonical shape, nonempty term/meaning, matching decision proposals and affected IDs, source and target hashes, Cyrillic text with only permitted Latin internal identifiers. Structure/linkage only."
+    }
+  ],
+  "size": {
+    "encoding": "o200k_base",
+    "tokenizer": "js-tiktoken 1.0.21",
+    "sourceReferenceTokens": 2148,
+    "sourceRawFileTokens": 4314,
+    "sourceRawBytes": 14859,
+    "targetRawFileTokens": 4018,
+    "targetRawBytes": 16361,
+    "sourceReferenceDelta": 0,
+    "notice": "INFO: no size-driven compression indicated. File counts are artifact tokenization, not request usage."
+  },
+  "requestUsage": {
+    "inputTokens": null,
+    "cachedInputTokens": null,
+    "outputTokens": null,
+    "totalTokens": null,
+    "reason": "Per-request telemetry unavailable; unknown is not zero."
+  },
+  "remainingGaps": [
+    "Owner approval of 18 meaningful-name and wordplay proposals.",
+    "Coordinator integration and canonical validation after insertion; worker did not write shared translations, Git index or repository history."
+  ],
+  "acceptance": "Not finally accepted. Completed isolated translation and two full author editorial layers; needs owner decisions.",
+  "operations": "No publication, production operations, deployment, Git operations, delegated model work or Russian pivot. Only assigned directory files were written."
+}

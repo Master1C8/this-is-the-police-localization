@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "locale": "el",
+  "status": "needs-owner-decisions",
+  "sourceSha256": "f763ac1a3cc869a123464834b35687c1d3e1d23b37758eb98b7579b8043e28cd",
+  "sourceFingerprint": "1ac8f64c523d866e6af1b579d1b23256c5bdc0bc0405fb331ba46079f70c38da",
+  "approvalScope": "Proposals only; no Greek meaningful-name decision has been represented as owner-approved. The coordinator will batch these choices.",
+  "decisions": [
+    {
+      "id": "copcake",
+      "status": "pending-owner",
+      "sourceTerm": "copcake",
+      "proposed": "Μπατσοκεκάκι",
+      "alternatives": [
+        "Αστυνομεκάκι",
+        "Μπατσογλυκάκι"
+      ],
+      "sourceMeaning": "Chaffee affectionately calls Jack a cop/cupcake blend; the text expressly recognizes the pun.",
+      "tradeoffs": "Μπατσοκεκάκι visibly combines μπάτσος with κεκάκι (a small cake/cupcake), preserves the diminutive affection and allows the wordplay to be discussed. Μπάτσος is more slangy than neutral αστυνομικός, but fits cop; Αστυνομεκάκι is less immediately legible as cake, while Μπατσογλυκάκι loses the specific cake.",
+      "recommendation": "Recommend Μπατσοκεκάκι; approval needed for the slang register and coined blend.",
+      "affectedIds": [
+        "copcake",
+        "eugene-chaffee",
+        "jack-boyd"
+      ]
+    },
+    {
+      "id": "original-dentist",
+      "status": "pending-owner",
+      "sourceTerm": "The Dentist",
+      "proposed": "Ο Οδοντίατρος",
+      "alternatives": [
+        "Ο Δοντάς"
+      ],
+      "sourceMeaning": "Occupational serial-killer nickname, shared by the original killer and the copycat murders; the original is male, but the new killer is secretly a woman.",
+      "tradeoffs": "Ο Οδοντίατρος is the neutral occupational noun and preserves a plausible public nickname. Ο Δοντάς is colloquial and adds a comic tone. Keep the masculine public label before the reveal without applying male facts to Jordan.",
+      "recommendation": "Recommend Ο Οδοντίατρος, with inflected Οδοντιάτρου/Οδοντίατρο in cross-references; do not reveal Jordan early.",
+      "affectedIds": [
+        "original-dentist",
+        "ethan-palmer",
+        "jordan-dawson"
+      ]
+    },
+    {
+      "id": "jackass-comic",
+      "status": "pending-owner",
+      "sourceTerm": "The Jackass",
+      "proposed": "Ο Γάιδαρος",
+      "alternatives": [
+        "Ο Γαϊδαράκος",
+        "Ο Ηλίθιος"
+      ],
+      "sourceMeaning": "Comic title containing both donkey and insulting fool senses.",
+      "tradeoffs": "Ο Γάιδαρος works as a title and an everyday insult while preserving the animal. Ο Γαϊδαράκος softens the insult with a diminutive; Ο Ηλίθιος loses the donkey. The proposal does not invent a separate Jack-name pun.",
+      "recommendation": "Recommend Ο Γάιδαρος.",
+      "affectedIds": [
+        "jackass-comic"
+      ]
+    },
+    {
+      "id": "pagangsters",
+      "status": "pending-owner",
+      "sourceTerm": "The Pagangsters",
+      "proposed": "Οι Παγανγκστέρ",
+      "alternatives": [
+        "Οι Παγανιστές Γκάνγκστερ"
+      ],
+      "sourceMeaning": "Criminal gang name explicitly blends pagan and gangsters.",
+      "tradeoffs": "Παγανγκστέρ combines the recognizable start of παγανιστές with γκάνγκστερ in one invented label. The two-word alternative is clearer but discards the blend. No religion or etymology beyond the source blend is added.",
+      "recommendation": "Recommend Οι Παγανγκστέρ, retaining the blend explanation in the meaning.",
+      "affectedIds": [
+        "pagangsters"
+      ]
+    },
+    {
+      "id": "chaffee-house",
+      "status": "pending-owner",
+      "sourceTerm": "Chaffee House Restaurant",
+      "proposed": "Εστιατόριο «Το Σπίτι του Τσάφι»",
+      "alternatives": [
+        "Εστιατόριο «Οίκος Τσάφι»"
+      ],
+      "sourceMeaning": "Restaurant name built from Chaffee and House; a finale target.",
+      "tradeoffs": "Σπίτι is natural and accessible; Οίκος is more formal and may sound like an institution. Both retain the owner name and restaurant function.",
+      "recommendation": "Recommend Εστιατόριο «Το Σπίτι του Τσάφι».",
+      "affectedIds": [
+        "chaffee-house",
+        "eugene-chaffee",
+        "copcake"
+      ]
+    },
+    {
+      "id": "museum-of-feelings",
+      "status": "pending-owner",
+      "sourceTerm": "Museum of Feelings and Fine Art",
+      "proposed": "Μουσείο Συναισθημάτων και Καλών Τεχνών",
+      "alternatives": [
+        "Μουσείο Αισθημάτων και Καλών Τεχνών"
+      ],
+      "sourceMeaning": "Museum name explicitly pairs feelings and fine art.",
+      "tradeoffs": "Συναισθημάτων is the ordinary broad term; Αισθημάτων is more literary. Both preserve both halves without adding a history.",
+      "recommendation": "Recommend Μουσείο Συναισθημάτων και Καλών Τεχνών.",
+      "affectedIds": [
+        "museum-of-feelings"
+      ]
+    },
+    {
+      "id": "corn-monument",
+      "status": "pending-owner",
+      "sourceTerm": "Corn Monument",
+      "proposed": "Μνημείο του Καλαμποκιού",
+      "alternatives": [
+        "Μνημείο Αραβοσίτου"
+      ],
+      "sourceMeaning": "Landmark name containing corn.",
+      "tradeoffs": "Καλαμπόκι is ordinary Greek; αραβόσιτος is formal/agricultural. Neither proposal invents the monument’s appearance.",
+      "recommendation": "Recommend Μνημείο του Καλαμποκιού.",
+      "affectedIds": [
+        "corn-monument"
+      ]
+    },
+    {
+      "id": "desire-park",
+      "status": "pending-owner",
+      "sourceTerm": "Desire Park",
+      "proposed": "Πάρκο της Επιθυμίας",
+      "alternatives": [
+        "Πάρκο του Πόθου"
+      ],
+      "sourceMeaning": "Park name containing desire.",
+      "tradeoffs": "Επιθυμία preserves the broad sense; πόθος gives a more intense or erotic shade that the source does not establish.",
+      "recommendation": "Recommend Πάρκο της Επιθυμίας.",
+      "affectedIds": [
+        "desire-park"
+      ]
+    },
+    {
+      "id": "diamond-dogs",
+      "status": "pending-owner",
+      "sourceTerm": "Diamond Dogs State Penitentiary",
+      "proposed": "Πολιτειακές Φυλακές «Διαμαντένια Σκυλιά»",
+      "alternatives": [
+        "Πολιτειακές Φυλακές «Διαμαντένιοι Σκύλοι»"
+      ],
+      "sourceMeaning": "Prison title with the name Diamond Dogs and state-penitentiary function.",
+      "tradeoffs": "Σκυλιά is plainer and rougher; σκύλοι more formal. Both preserve diamond and dog imagery; no musical or other external reference is asserted.",
+      "recommendation": "Recommend Πολιτειακές Φυλακές «Διαμαντένια Σκυλιά».",
+      "affectedIds": [
+        "diamond-dogs"
+      ]
+    },
+    {
+      "id": "freeburg-tribune",
+      "status": "pending-owner",
+      "sourceTerm": "Freeburg Tribune",
+      "proposed": "Το Βήμα του Φρίμπεργκ",
+      "alternatives": [
+        "Η Τριμπούνα του Φρίμπεργκ"
+      ],
+      "sourceMeaning": "Local newspaper title.",
+      "tradeoffs": "Βήμα is idiomatic for a newspaper’s public voice but adapts Tribune; Τριμπούνα retains the cognate more literally but sounds less natural as a Greek paper title. This is a title proposal, not identification with a real paper.",
+      "recommendation": "Recommend Το Βήμα του Φρίμπεργκ.",
+      "affectedIds": [
+        "freeburg-tribune",
+        "freeburg"
+      ]
+    },
+    {
+      "id": "red-masks",
+      "status": "pending-owner",
+      "sourceTerm": "The Red Masks",
+      "proposed": "Οι Κόκκινες Μάσκες",
+      "alternatives": [
+        "Οι Ερυθρές Μάσκες"
+      ],
+      "sourceMeaning": "Criminal gang name with red/mask imagery.",
+      "tradeoffs": "Κόκκινες is direct and everyday; Ερυθρές is formal. No extra symbolism is claimed.",
+      "recommendation": "Recommend Οι Κόκκινες Μάσκες.",
+      "affectedIds": [
+        "red-masks"
+      ]
+    },
+    {
+      "id": "keylesses",
+      "status": "pending-owner",
+      "sourceTerm": "Keylesses",
+      "proposed": "Οι Χωρίς Κλειδιά",
+      "alternatives": [
+        "Οι Άκλειδοι"
+      ],
+      "sourceMeaning": "Criminal gang name built on keyless.",
+      "tradeoffs": "Χωρίς Κλειδιά clearly denotes lacking keys; Άκλειδοι is compact but may be mistaken for unlocked rather than keyless. No method of crime is inferred.",
+      "recommendation": "Recommend Οι Χωρίς Κλειδιά.",
+      "affectedIds": [
+        "keylesses"
+      ]
+    },
+    {
+      "id": "the-church-gang",
+      "status": "pending-owner",
+      "sourceTerm": "The Church",
+      "proposed": "Η Εκκλησία",
+      "alternatives": [
+        "Η Εκκλησιά"
+      ],
+      "sourceMeaning": "A gang and a separate religious institution share the same source name.",
+      "tradeoffs": "Εκκλησία is standard for both the institutional label and the gang’s borrowed name. Εκκλησιά is more colloquial and can suggest the building. Retain the same label in both entries and keep the meanings distinct.",
+      "recommendation": "Recommend Η Εκκλησία for both entries, without adding a gang qualifier to the name.",
+      "affectedIds": [
+        "the-church-gang",
+        "church-institution",
+        "bishop-of-freeburg"
+      ]
+    },
+    {
+      "id": "snow-warriors",
+      "status": "pending-owner",
+      "sourceTerm": "Snow Warriors",
+      "proposed": "Πολεμιστές του Χιονιού",
+      "alternatives": [
+        "Χιονοπολεμιστές"
+      ],
+      "sourceMeaning": "Criminal gang with snow/warrior imagery.",
+      "tradeoffs": "The phrase is transparent; the compound is compact but sounds more like a fantasy unit. Neither adds a gang origin.",
+      "recommendation": "Recommend Πολεμιστές του Χιονιού.",
+      "affectedIds": [
+        "snow-warriors"
+      ]
+    },
+    {
+      "id": "wheels-of-empire",
+      "status": "pending-owner",
+      "sourceTerm": "Wheels of Empire",
+      "proposed": "Τροχοί της Αυτοκρατορίας",
+      "alternatives": [
+        "Ρόδες της Αυτοκρατορίας"
+      ],
+      "sourceMeaning": "Criminal gang name containing wheels and empire.",
+      "tradeoffs": "Τροχοί is a more elevated label; Ρόδες is colloquial. No vehicle or political affiliation is inferred.",
+      "recommendation": "Recommend Τροχοί της Αυτοκρατορίας.",
+      "affectedIds": [
+        "wheels-of-empire"
+      ]
+    },
+    {
+      "id": "uterus-magna",
+      "status": "pending-owner",
+      "sourceTerm": "Uterus Magna",
+      "proposed": "Ούτερους Μάγκνα",
+      "alternatives": [
+        "Μεγάλη Μήτρα"
+      ],
+      "sourceMeaning": "Foreign-form gang name; source meaning supplies only the gang category.",
+      "tradeoffs": "The Greek-script transcription preserves the foreign label without repairing its Latin form. Μεγάλη Μήτρα exposes the lexical uterus/magna imagery but domesticates it. No lore, Latin-grammar correction or hidden etymology is asserted.",
+      "recommendation": "Recommend Ούτερους Μάγκνα pending owner choice about retaining a foreign-form label.",
+      "affectedIds": [
+        "uterus-magna"
+      ]
+    },
+    {
+      "id": "traveling-circus",
+      "status": "pending-owner",
+      "sourceTerm": "Traveling Circus",
+      "proposed": "Περιοδεύον Τσίρκο",
+      "alternatives": [
+        "Πλανόδιο Τσίρκο"
+      ],
+      "sourceMeaning": "Criminal gang with a traveling-circus name.",
+      "tradeoffs": "Περιοδεύον is idiomatic for a circus on tour; Πλανόδιο emphasizes itinerancy. No literal circus activity is inferred.",
+      "recommendation": "Recommend Περιοδεύον Τσίρκο.",
+      "affectedIds": [
+        "traveling-circus"
+      ]
+    },
+    {
+      "id": "guardian-angels",
+      "status": "pending-owner",
+      "sourceTerm": "Guardian Angels",
+      "proposed": "Φύλακες Άγγελοι",
+      "alternatives": [
+        "Προστάτες Άγγελοι"
+      ],
+      "sourceMeaning": "Criminal gang using the guardian-angel expression.",
+      "tradeoffs": "Φύλακες Άγγελοι is the established Greek idiom; Προστάτες Άγγελοι is understandable but less idiomatic. The name does not establish benevolent behavior.",
+      "recommendation": "Recommend Φύλακες Άγγελοι.",
+      "affectedIds": [
+        "guardian-angels"
+      ]
+    },
+    {
+      "id": "flesh-and-bone",
+      "status": "pending-owner",
+      "sourceTerm": "Flesh and Bone",
+      "proposed": "Σάρκα και Οστά",
+      "alternatives": [
+        "Σάρκα και Κόκαλα"
+      ],
+      "sourceMeaning": "Criminal gang with a flesh/bone name.",
+      "tradeoffs": "Σάρκα και Οστά is a familiar Greek expression preserving both components; Κόκαλα is more concrete and rougher. No source backstory is inferred.",
+      "recommendation": "Recommend Σάρκα και Οστά.",
+      "affectedIds": [
+        "flesh-and-bone"
+      ]
+    },
+    {
+      "id": "church-institution",
+      "status": "pending-owner",
+      "sourceTerm": "The Church",
+      "proposed": "Η Εκκλησία",
+      "alternatives": [
+        "Η Εκκλησιά"
+      ],
+      "sourceMeaning": "Religious institution; same name as the separate gang.",
+      "tradeoffs": "Coupled choice with the-church-gang. Keep the shared label and distinguish the referents in the meanings.",
+      "recommendation": "Recommend Η Εκκλησία for both.",
+      "affectedIds": [
+        "the-church-gang",
+        "church-institution",
+        "bishop-of-freeburg"
+      ]
+    }
+  ],
+  "recordedNonDecisionChoices": [
+    {
+      "ids": [
+        "eugene-chaffee",
+        "mercutio-pond",
+        "iago-stadium"
+      ],
+      "note": "Use Ροβεσπιέρος, Μερκούτιος (genitive Μερκούτιου), Ιάγος (genitive Ιάγου) as familiar Greek name forms. No new pun is asserted."
+    },
+    {
+      "ids": [
+        "freeburg",
+        "jack-boyd",
+        "christopher-sand",
+        "sands",
+        "vicus-varga",
+        "vargas",
+        "atticus-tower",
+        "ron-atticus",
+        "atticus-corp",
+        "atala-funeral-home"
+      ],
+      "note": "Greek-script name transcription; repeated family/company roots are stable. Do not translate Sand as sand or infer etymology from any personal name. Functional nouns such as tower, corporation and funeral home are translated."
+    },
+    {
+      "ids": [
+        "kruchinsky",
+        "ron-atticus",
+        "eleonora-waterbury",
+        "agent-avrahami",
+        "agent-roberts",
+        "bishop-of-freeburg"
+      ],
+      "note": "Unknown gender and unknown pronouns remain separate. Article-free Γιατρός, Επικεφαλής and verb-led ψυχολόγος wording avoid adding sex facts; documented male titles remain male without supplying unestablished pronouns."
+    }
+  ]
+}

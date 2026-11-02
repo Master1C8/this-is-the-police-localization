@@ -1,0 +1,43 @@
+{
+  "stage": "Drafting and pre-review repairs; not a clean-layer receipt",
+  "priorTargetSha256": "b391a62e3213d0ddebb18f9282876fc20a87457a8312ad9ef16163028d602303",
+  "currentTargetSha256": "07748f7a529c4af6005dc3e465a92ca07ef1de8d24612c478bd09c386458ae59",
+  "corrections": [
+    {
+      "id": "officer",
+      "change": "Use vysílaný na výjezdy rather than k výjezdům.",
+      "closure": [
+        "officer",
+        "job-slot",
+        "detective",
+        "municipal-assignment",
+        "crime-trap"
+      ],
+      "reason": "Natural Czech dispatch collocation."
+    },
+    {
+      "id": "original-dentist",
+      "change": "Replace a gendered reference to the Freeburg copycat with osoby napodobující jeho činy ve Freeburgu.",
+      "closure": [
+        "original-dentist",
+        "jordan-dawson",
+        "ethan-palmer"
+      ],
+      "reason": "Preserve identity concealment and avoid leaking the later female identity into the original-killer distinction."
+    },
+    {
+      "id": "eleonora-waterbury",
+      "before": "Gender není doložen; zájmeno „ona“. Působí v psychologii a provádí Jackův test; zachovat titul Dr.",
+      "after": "Gender není doložen; zájmeno „ona“. Odborná osoba z oboru psychologie provádějící Jackův test; zachovat titul Dr.",
+      "closure": [
+        "eleonora-waterbury",
+        "kruchinsky",
+        "ron-atticus",
+        "agent-avrahami",
+        "agent-roberts",
+        "bishop-of-freeburg"
+      ],
+      "reason": "Make the professional psychologist role explicit while retaining a neutral occupational construction and the independent she/her evidence."
+    }
+  ]
+}

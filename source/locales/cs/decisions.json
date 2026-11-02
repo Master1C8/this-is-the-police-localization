@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "locale": "cs",
+  "sourceRawSha256": "f763ac1a3cc869a123464834b35687c1d3e1d23b37758eb98b7579b8043e28cd",
+  "sourceCliFingerprint": "1ac8f64c523d866e6af1b579d1b23256c5bdc0bc0405fb331ba46079f70c38da",
+  "authority": "Author proposals only. No Czech meaningful-name choice has owner approval. Coordinator will batch these choices for the owner.",
+  "style": {
+    "personalNames": "Retain Latin-script personal names; use ordinary Czech inflection. Apply -ová to the four explicitly female surnames Boyd, Markham, Berman and Dawson. Do not add it to Waterbury: gender is unestablished despite she/her. Kruchinsky and Ron Atticus likewise receive no inferred gender.",
+    "pronouns": "Translate established he/him and she/her as the nominative lemma on or ona, including its normal Czech case paradigm. Distinguish gender from pronoun evidence. For male characters with unestablished pronouns, use their title/name and neutral references, without inventing personal pronouns.",
+    "titles": "Translate Mr./Mrs. as pan/paní, retain Dr. where required. Translate functional titles and institution names; no imported American legal acronym.",
+    "capitalization": "Czech sentence capitalization for UI concepts; Czech proper-name capitalization for named entities. Lowercase role references in meanings.",
+    "historicalNames": "Use established Czech Shakespearean forms Merkucio and Jago in the two landmark names; retain Robespierre. These are native-form choices, not invented explanations of the names.",
+    "ordinaryNameForms": "Freeburg remains Freeburg; adjective freeburský. Rubinovich becomes Rubinovič as a Czech-script transcription. No claim about nationality or original etymology. Věž Atticus avoids an unsupported identification of its namesake. Chaffeeho is the Czech possessive form.",
+    "mechanics": "Odbornost denotes competence, Frčky promotion marks, Obrázek an investigation frame, Zteč the finale operation versus Napadení the crime. Práskač is the paid staff informer; Informátor is the investigation/finale source.",
+    "identifiers": "Only Badges and FEDERAL 1/2 are retained as quoted exact internal identifiers."
+  },
+  "decisions": [
+    {
+      "id": "copcake", "status": "pending-owner", "affectedIds": ["copcake"],
+      "sourceMeaning": "Chaffee's pet name for Jack explicitly combines cop and cupcake and acknowledges the joke.",
+      "proposed": "poldortík",
+      "alternatives": [
+        {"term":"poldortík","tradeoff":"Blends colloquial polda (cop) and diminutive dortík (small cake); affectionate, compact and usable as vocative poldortíku. The cupcake's paper-case specificity remains in the meaning."},
+        {"term":"poldíček","tradeoff":"Natural affectionate cop diminutive, but loses the cupcake half; not recommended for the source's explicit pun."},
+        {"term":"poldí dortíček","tradeoff":"Both components are transparent, but this becomes a phrase rather than a compact blend."}
+      ],
+      "recommendation": "poldortík; retain the explicit cop/cupcake explanation in Czech."
+    },
+    {
+      "id": "original-dentist", "status": "pending-owner", "affectedIds": ["original-dentist","ethan-palmer","jordan-dawson"],
+      "sourceMeaning": "Serial-killer alias meaning dentist. The original is male and distinct from the Freeburg copycat. Preserve the later death disclosure and the initially mistaken male profile of the new killer.",
+      "proposed": "Zubař",
+      "alternatives": [
+        {"term":"Zubař","tradeoff":"Immediate, idiomatic Czech occupational alias, suitable for a threatening nickname."},
+        {"term":"Dentista","tradeoff":"Also understandable, but more clinical and less ordinary in Czech."}
+      ],
+      "recommendation": "Zubař. Keep the alias masculine even for the concealed copycat; do not reveal identity by changing it to Zubařka. All three occurrences use this alias."
+    },
+    {
+      "id": "jackass-comic", "status": "pending-owner", "affectedIds": ["jackass-comic"],
+      "sourceMeaning": "An in-game comic title with the insulting donkey/fool sense, rather than just a generic insult.",
+      "proposed": "Osel",
+      "alternatives": [
+        {"term":"Osel","tradeoff":"Normal Czech word for donkey and a foolish person; concise and usable as a comic title."},
+        {"term":"Pitomec","tradeoff":"Idiomatic insult, but discards the donkey meaning."},
+        {"term":"Oslí hlava","tradeoff":"Idiomatic foolish-person insult with donkey imagery, but expands the one-word title."}
+      ],
+      "recommendation": "Osel; the meaning explicitly preserves title function and both senses. No unsupported Jack-name pun is asserted."
+    },
+    {
+      "id": "pagangsters", "status": "pending-owner", "affectedIds": ["pagangsters"],
+      "sourceMeaning": "The gang name explicitly blends pagan and gangsters.",
+      "proposed": "Pohangsteři",
+      "alternatives": [
+        {"term":"Pohangsteři","tradeoff":"Compact blend of pohan and gangsteři, maintaining the recognizable ending and the source blend mechanism."},
+        {"term":"Pohanští gangsteři","tradeoff":"Fully transparent Czech meaning, but loses the coined-name blend."},
+        {"term":"Pohangangsteři","tradeoff":"Keeps more letters from both components, but is cumbersome to say."}
+      ],
+      "recommendation": "Pohangsteři, with the two source components explained in the meaning."
+    },
+    {
+      "id": "keylesses", "status": "pending-owner", "affectedIds": ["keylesses"],
+      "sourceMeaning": "Gang name built on the English form keyless; the source supplies no further gang lore or etymology.",
+      "proposed": "Bezklíčníci",
+      "alternatives": [
+        {"term":"Bezklíčníci","tradeoff":"A compact Czech coined collective based on being without keys; keeps the unusual name quality."},
+        {"term":"Lidé bez klíčů","tradeoff":"Transparent but long and less distinctive as a gang name."},
+        {"term":"Bez klíčů","tradeoff":"Short, but becomes a phrase rather than a collective noun."}
+      ],
+      "recommendation": "Bezklíčníci. This is a lexical rendering, not a claim about the gang's origin or activities."
+    },
+    {
+      "id": "church-name", "status": "pending-owner", "affectedIds": ["the-church-gang","church-institution","bishop-of-freeburg"],
+      "sourceMeaning": "The same English name denotes a gang and a separate religious institution. The latter provides services through the bishop.",
+      "proposed": "Církev",
+      "alternatives": [
+        {"term":"Církev","tradeoff":"Natural for the institution; using the same gang name preserves the deliberate naming overlap. Context and meanings distinguish them."},
+        {"term":"Kostel","tradeoff":"Would primarily suggest a building, weakening the institution sense; not recommended."}
+      ],
+      "recommendation": "Církev for both names, with explicit contextual distinction; církev in ordinary lower-case institutional references."
+    },
+    {
+      "id": "descriptive-proper-names", "status": "pending-owner",
+      "sourceMeaning": "Transparent named places, publication and gangs: preserve the literal name content without inventing referents, origin stories or allusions.",
+      "affectedIds": ["chaffee-house","museum-of-feelings","corn-monument","desire-park","diamond-dogs","freeburg-tribune","red-masks","snow-warriors","wheels-of-empire","uterus-magna","traveling-circus","guardian-angels","flesh-and-bone"],
+      "proposals": [
+        {"id":"chaffee-house","source":"Chaffee House Restaurant","proposed":"Restaurace Chaffeeho dům","alternative":"Restaurace Dům Chaffee","tradeoff":"Recommended possessive form is idiomatic and retains House, rather than reducing the name to the owner's surname."},
+        {"id":"museum-of-feelings","source":"Museum of Feelings and Fine Art","proposed":"Muzeum pocitů a výtvarného umění","alternative":"Muzeum citů a výtvarného umění","tradeoff":"Pocitů is broader than emotional citů; recommended to avoid narrowing feelings without evidence."},
+        {"id":"corn-monument","source":"Corn Monument","proposed":"Pomník kukuřice","alternative":"Kukuřičný pomník","tradeoff":"Recommended genitive clearly identifies the subject without implying the material is corn."},
+        {"id":"desire-park","source":"Desire Park","proposed":"Park touhy","alternative":"Park přání","tradeoff":"Touha keeps the stronger desire sense; přání softens it to a wish."},
+        {"id":"diamond-dogs","source":"Diamond Dogs State Penitentiary","proposed":"Státní věznice Diamantoví psi","alternative":"Státní káznice Diamantoví psi","tradeoff":"Věznice is current, neutral Czech; káznice adds an old-fashioned punitive tone. No cultural allusion is claimed."},
+        {"id":"freeburg-tribune","source":"Freeburg Tribune","proposed":"Freeburská tribuna","alternative":"Freeburský tribun","tradeoff":"Tribuna works as a Czech newspaper title; tribun suggests a person. No political association is asserted."},
+        {"id":"red-masks","source":"The Red Masks","proposed":"Červené masky","alternative":"Rudé masky","tradeoff":"Červené is the neutral color; rudé is more intense and may carry unwanted associations."},
+        {"id":"snow-warriors","source":"Snow Warriors","proposed":"Sněžní válečníci","alternative":"Válečníci sněhu","tradeoff":"Recommended adjective is more idiomatic; the alternative is more ceremonious."},
+        {"id":"wheels-of-empire","source":"Wheels of Empire","proposed":"Kola impéria","alternative":"Kola říše","tradeoff":"Impérium retains the grand tone without selecting a particular historical state."},
+        {"id":"uterus-magna","source":"Uterus Magna","proposed":"Velká děloha","alternative":"Mohutná děloha","tradeoff":"Velká is the direct plain rendering; mohutná adds emphasis. The Latin-form source is localized rather than left untranslated; no etymological story is added."},
+        {"id":"traveling-circus","source":"Traveling Circus","proposed":"Kočovný cirkus","alternative":"Putovní cirkus","tradeoff":"Both are viable; kočovný is the familiar Czech collocation."},
+        {"id":"guardian-angels","source":"Guardian Angels","proposed":"Strážní andělé","alternative":"Andělé strážní","tradeoff":"Same content; recommended order is neutral while the alternative has a more devotional cadence."},
+        {"id":"flesh-and-bone","source":"Flesh and Bone","proposed":"Maso a kosti","alternative":"Tělo a kost","tradeoff":"Recommended wording retains physical flesh and bone imagery in idiomatic Czech; the alternative is more literal in number but less natural. No additional idiom or backstory is claimed."}
+      ],
+      "recommendation": "Use the proposed Czech names as a consistent literal-localization set, subject to owner approval. Generic place-type translations and established personal-name forms are documented separately in style."
+    }
+  ]
+}

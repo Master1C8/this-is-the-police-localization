@@ -1,0 +1,310 @@
+{
+  "schemaVersion": 1,
+  "locale": "tr",
+  "status": "needs-owner-decisions",
+  "entries": 80,
+  "standard": "standard localization",
+  "recordedAtUtc": "2026-10-20T18:43:34.848858+00:00",
+  "source": {
+    "path": "/Users/antonkrutov/Desktop/This is police/tasks/glossaries/runs/parallel-sol-20261021/source-80.json",
+    "rawSha256": "f763ac1a3cc869a123464834b35687c1d3e1d23b37758eb98b7579b8043e28cd",
+    "cliFingerprint": "1ac8f64c523d866e6af1b579d1b23256c5bdc0bc0405fb331ba46079f70c38da",
+    "authority": "Current direct owner selection of this exact published curated 80-entry English source supersedes former draft-source and sequential-locale gates. No claim is made about old 622/881-entry editorial acceptance.",
+    "sourceChanged": false
+  },
+  "artifacts": {
+    "glossary-translations.json": {
+      "path": "/Users/antonkrutov/Desktop/This is police/source/locales/tr/glossary-translations.json",
+      "sha256": "fd93f1f2a7197ccd0914d3394e20f9f10c19cc795fcfb669be69eab9f32bb93d"
+    },
+    "decisions.json": {
+      "path": "/Users/antonkrutov/Desktop/This is police/source/locales/tr/decisions.json",
+      "sha256": "d59be4884a4761521fc45d0a7e9d6a4dc60df55ca947aca990f6227e17396fed"
+    },
+    "review-layer1.json": {
+      "path": "/Users/antonkrutov/Desktop/This is police/source/locales/tr/review-layer1.json",
+      "sha256": "a61059352fc2fa3538a830245e91a775c4dbd94b4a8d2f8490a34cdccfdabd53"
+    },
+    "review-layer2.json": {
+      "path": "/Users/antonkrutov/Desktop/This is police/source/locales/tr/review-layer2.json",
+      "sha256": "9f88b7f42597030c989f0b70154c2d933886759784de49115c2b5fe1e60a5cb9"
+    }
+  },
+  "coverage": {
+    "actualIds": [
+      "jack-boyd",
+      "stewart-rogers",
+      "francis-kendrick",
+      "christopher-sand",
+      "vicus-varga",
+      "laura-boyd",
+      "sally-markham",
+      "lana-berman",
+      "troy-starr",
+      "kevin-paulsen",
+      "eugene-chaffee",
+      "mr-fry",
+      "freeburg",
+      "city-hall",
+      "sands",
+      "vargas",
+      "prosecutors-office",
+      "professionalism",
+      "stripes",
+      "officer",
+      "detective",
+      "swat",
+      "paddy-wagon",
+      "job-slot",
+      "investigation",
+      "frame",
+      "snitch",
+      "informant",
+      "municipal-assignment",
+      "mafia-assignment",
+      "crime-trap",
+      "investigation-trap",
+      "hearing",
+      "political-views",
+      "assault-operation",
+      "assaulter",
+      "breacher",
+      "water-assaulter",
+      "mercutio-pond",
+      "iago-stadium",
+      "chaffee-house",
+      "st-johns-cathedral",
+      "university-of-freeburg",
+      "museum-of-feelings",
+      "corn-monument",
+      "atticus-tower",
+      "bank-of-freeburg",
+      "rubinovich-casino",
+      "brodvell-asylum",
+      "desire-park",
+      "diamond-dogs",
+      "freeburg-tribune",
+      "red-masks",
+      "atala-funeral-home",
+      "keylesses",
+      "the-church-gang",
+      "snow-warriors",
+      "pagangsters",
+      "wheels-of-empire",
+      "uterus-magna",
+      "traveling-circus",
+      "guardian-angels",
+      "flesh-and-bone",
+      "emma",
+      "martin-stett",
+      "ethan-palmer",
+      "kruchinsky",
+      "steve",
+      "agent-avrahami",
+      "agent-roberts",
+      "original-dentist",
+      "jordan-dawson",
+      "ron-atticus",
+      "bishop-of-freeburg",
+      "atticus-corp",
+      "labor-union",
+      "church-institution",
+      "copcake",
+      "jackass-comic",
+      "eleonora-waterbury"
+    ],
+    "targetFields": 160,
+    "layers": [
+      {
+        "layer": 1,
+        "reviewType": "author self-review; not independent",
+        "fidelityReadEntries": 80,
+        "separateTurkishReadEntries": 80,
+        "currentVersionCoverageEntries": 80,
+        "repairedClosureIds": [
+          "laura-boyd",
+          "lana-berman",
+          "prosecutors-office",
+          "stripes",
+          "officer",
+          "detective",
+          "investigation",
+          "frame",
+          "informant",
+          "investigation-trap",
+          "atticus-tower",
+          "bank-of-freeburg",
+          "rubinovich-casino",
+          "brodvell-asylum",
+          "desire-park",
+          "diamond-dogs",
+          "uterus-magna",
+          "ethan-palmer",
+          "jordan-dawson"
+        ],
+        "unchangedCoverageRetainedEntries": 61,
+        "objectiveFindingsRemaining": 0
+      },
+      {
+        "layer": 2,
+        "reviewType": "author self-review; not independent",
+        "fidelityReadEntries": 80,
+        "fidelityReadOrder": "reverse source order",
+        "separateTurkishReadEntries": 80,
+        "nativeReadOrder": "source order",
+        "currentVersionCoverageEntries": 80,
+        "objectiveFindingsRemaining": 0
+      }
+    ],
+    "semanticEvidence": "Actual complete manual paired reads and separate complete native reads; scripts only validate structure and receipt linkage. Pending name decisions prevent final acceptance."
+  },
+  "corrections": [
+    {
+      "ids": [
+        "lana-berman"
+      ],
+      "fields": [
+        "meaning"
+      ],
+      "finding": "Avoid the more specific deputy-chief-prosecutor rank and unnatural telephone-caller nominalization.",
+      "repair": "Use savcı yardımcısı, preserve the chief-prosecutor ambition and initially unknown caller identity."
+    },
+    {
+      "ids": [
+        "stripes"
+      ],
+      "fields": [
+        "meaning"
+      ],
+      "finding": "Awkward suffix attached to quoted internal English identifier.",
+      "repair": "Use an unsuffixed exact quoted identifier in a nominal definition."
+    },
+    {
+      "ids": [
+        "investigation"
+      ],
+      "fields": [
+        "meaning"
+      ],
+      "finding": "Evidence function of frames was not explicit and coordinated syntax obscured the identity-identification action.",
+      "repair": "State both evidence frames and suspect identification explicitly."
+    },
+    {
+      "ids": [
+        "atticus-tower",
+        "bank-of-freeburg",
+        "rubinovich-casino",
+        "brodvell-asylum",
+        "desire-park",
+        "diamond-dogs"
+      ],
+      "fields": [
+        "meaning"
+      ],
+      "finding": "Literal named-as-mentioned wording reads as a translation calque.",
+      "repair": "Use bu adı taşıyan, preserving named-entity function and location."
+    },
+    {
+      "ids": [
+        "uterus-magna"
+      ],
+      "fields": [
+        "term"
+      ],
+      "finding": "Literal Latin interpretation not established as intended by the selected source.",
+      "repair": "Retain the proper name; record the unapproved interpretation choice separately."
+    }
+  ],
+  "layer2Corrections": [],
+  "pendingDecisions": [
+    "copcake",
+    "original-dentist",
+    "jackass-comic",
+    "pagangsters",
+    "keylesses",
+    "the-church-gang",
+    "freeburg-tribune",
+    "uterus-magna",
+    "desire-park",
+    "diamond-dogs",
+    "red-masks",
+    "snow-warriors",
+    "wheels-of-empire",
+    "traveling-circus",
+    "guardian-angels",
+    "flesh-and-bone"
+  ],
+  "pendingAffectedIds": [
+    "desire-park",
+    "diamond-dogs",
+    "freeburg-tribune",
+    "red-masks",
+    "keylesses",
+    "the-church-gang",
+    "snow-warriors",
+    "pagangsters",
+    "wheels-of-empire",
+    "uterus-magna",
+    "traveling-circus",
+    "guardian-angels",
+    "flesh-and-bone",
+    "ethan-palmer",
+    "original-dentist",
+    "jordan-dawson",
+    "bishop-of-freeburg",
+    "church-institution",
+    "copcake",
+    "jackass-comic"
+  ],
+  "decisionHandling": "Concrete Turkish proposals, viable native alternatives, source meaning, tradeoffs and recommendations are in decisions.json. All 16 choices remain pending-owner and both layers retain needs-review findings. Recheck every affected occurrence in both layers after owner-directed changes.",
+  "validation": {
+    "isolatedStructure": "pass",
+    "checks": [
+      "Exact 80 source IDs and original order; only tr locale",
+      "Exactly term and meaning, nonempty strings for every entry",
+      "NFC Unicode, no control characters, no placeholder markers",
+      "Exact quoted Badges, FEDERAL 1 and FEDERAL 2 identifiers",
+      "All decision IDs and affected IDs resolve to source IDs",
+      "Current source/target/decision hashes and both editorial coverage receipts reconcile"
+    ],
+    "validationEvidence": "tool output c161df",
+    "canonicalCli": [
+      {
+        "command": "./vnrevival glossary guide",
+        "result": "Read successfully."
+      },
+      {
+        "command": "./vnrevival glossary work this-is-the-police tr",
+        "result": "Canonical Turkish coverage absent, expected before coordinator integration; isolated authoring continued as instructed."
+      },
+      {
+        "command": "./vnrevival glossary size --file <exact source-80.json> --working-file <isolated tr/glossary-translations.json> --json",
+        "result": "Passed; source and working target info notices, no compression indicated."
+      }
+    ],
+    "scopeLimitation": "Canonical Turkish integration and subsequent canonical coverage validation belong to the root coordinator; no shared file or Git operation was performed."
+  },
+  "size": {
+    "tokenizer": "js-tiktoken 1.0.21 / o200k_base",
+    "sourceRawBytes": 14859,
+    "sourceRawTokens": 4314,
+    "sourceReferenceTokens": 2148,
+    "sourceReferenceFormat": "source-reference-v1 compact JSON {sourceLocale,entries:[{id,term,meaning}]} without trailing newline",
+    "sourceReferenceSha256": "8fdb566e8c9678ba7d86492fee0bdc33b114ad8060d79342c3f2721bf06db45e",
+    "sourceMeaningTokensDiagnosticOnly": 883,
+    "targetRawBytes": 10658,
+    "targetRawTokens": 3261,
+    "thresholdNotices": "info; no compression indicated",
+    "growth": "Selected source unchanged. No comparable prior Turkish artifact used; target growth percentage unavailable.",
+    "interpretation": "Reference and artifact token counts are not measured model request usage."
+  },
+  "requestUsage": {
+    "inputTokens": null,
+    "cachedInputTokens": null,
+    "outputTokens": null,
+    "totalTokens": null,
+    "status": "unknown; per-request telemetry not exposed, not zero"
+  },
+  "delivery": "Isolated deliverable only; no integration, staging, commit, push, publication, deployment or server lifecycle operation. No Russian pivot, delegation, external translation service or generated-wording script used.",
+  "remaining": "Owner decisions, then any affected wording repairs and both-layer dependency rechecks; root coordinator integration and canonical validation."
+}

@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "locale": "el",
+  "status": "needs-owner-decisions",
+  "recordedAtUtc": "2026-10-20T19:26:40.848084+00:00",
+  "entries": 80,
+  "artifact": "/Users/antonkrutov/Desktop/This is police/source/locales/el/glossary-translations.json",
+  "sourceFile": "/Users/antonkrutov/Desktop/This is police/tasks/glossaries/runs/parallel-sol-20261021/source-80.json",
+  "sourceSha256": "f763ac1a3cc869a123464834b35687c1d3e1d23b37758eb98b7579b8043e28cd",
+  "sourceFingerprint": "1ac8f64c523d866e6af1b579d1b23256c5bdc0bc0405fb331ba46079f70c38da",
+  "targetSha256": "3c8ec27db65983cc671f3ba1acd47d585fa60ce97d0c5d6b05d4d8b40ab75444",
+  "sourceAuthority": "Owner-selected exact curated 80-entry source; previous 622/881-entry preparation and sequential-locale gates superseded by the October 21 assignment. No historical acceptance claims are made.",
+  "translationMethod": "All Greek terms and meanings written directly from English by the assigned translator. No pivot, translation service, other model, spawned reviewer or generated-wording script.",
+  "reviews": [
+    {
+      "file": "/Users/antonkrutov/Desktop/This is police/source/locales/el/review-layer1.json",
+      "sha256": "7f35f114107a33b3ee6ff8e534df16f29c5a74dc75c0a2902868f028b42a5d70",
+      "layer": 1,
+      "reviewer": "author self-review",
+      "fidelityEntries": 80,
+      "separateGreekReadEntries": 80,
+      "objectiveOpenFindings": 0,
+      "pendingOwnerFindings": 20
+    },
+    {
+      "file": "/Users/antonkrutov/Desktop/This is police/source/locales/el/review-layer2.json",
+      "sha256": "0963bd565409eb064673260674fef54b02610ec6381dca23eb6f2fa12a76cef4",
+      "layer": 2,
+      "reviewer": "author self-review",
+      "fidelityEntries": 80,
+      "separateGreekReadEntries": 80,
+      "objectiveOpenFindings": 0,
+      "pendingOwnerFindings": 20
+    }
+  ],
+  "corrections": {
+    "layer1": 5,
+    "layer2": 0,
+    "detailsFile": "review-layer1.json",
+    "closure": "Layer 1 rechecked the complete 15-entry semantic closure and separately read all 80 Greek entries. Layer 2 freshly compared all 80 bilingual pairs and separately read all 80 Greek entries at the unchanged final hash."
+  },
+  "pendingDecisions": [
+    "copcake",
+    "original-dentist",
+    "jackass-comic",
+    "pagangsters",
+    "chaffee-house",
+    "museum-of-feelings",
+    "corn-monument",
+    "desire-park",
+    "diamond-dogs",
+    "freeburg-tribune",
+    "red-masks",
+    "keylesses",
+    "the-church-gang",
+    "snow-warriors",
+    "wheels-of-empire",
+    "uterus-magna",
+    "traveling-circus",
+    "guardian-angels",
+    "flesh-and-bone",
+    "church-institution"
+  ],
+  "decisionsFile": "/Users/antonkrutov/Desktop/This is police/source/locales/el/decisions.json",
+  "decisionsSha256": "6677bf105de7ac706d2884e37aa63185dc8afadf586150f37ba18a6a0dbd3eb7",
+  "approval": "No final acceptance claimed. Pending choices are recorded with concrete Greek proposals, alternatives, source meaning, tradeoffs and recommendations for coordinator batching.",
+  "validation": [
+    {
+      "check": "vnrevival glossary guide",
+      "result": "passed; workflow guidance read"
+    },
+    {
+      "check": "vnrevival glossary work this-is-the-police el",
+      "result": "passed; missing canonical coverage expected before isolated integration"
+    },
+    {
+      "check": "vnrevival glossary size with exact source and working target",
+      "result": "passed; measured values retained below for unchanged hashes"
+    },
+    {
+      "check": "vnrevival glossary check",
+      "exitCode": 0,
+      "result": "canonical bundles valid; this-is-the-police has 80 English entries and matching pinned fingerprint. This command checks canonical files, not the isolated Greek artifact."
+    },
+    {
+      "check": "isolated focused validation",
+      "result": "passed: exact locale wrapper, 80 source IDs in source order, unique IDs, term/meaning only, nonempty strings, NFC, no Cyrillic or bidi controls, Latin restricted to quoted Badges and FEDERAL 1/2, all decision proposals match current terms"
+    },
+    {
+      "check": "receipt linkage",
+      "result": "passed: both immutable receipts cover all 80 IDs and both fields, current raw source/target hashes and per-entry hashes match; all pending findings link to decisions"
+    }
+  ],
+  "size": {
+    "tokenizer": "o200k_base",
+    "implementation": "js-tiktoken 1.0.21",
+    "sourceReferenceTokens": 2148,
+    "sourceReferenceSha256": "8fdb566e8c9678ba7d86492fee0bdc33b114ad8060d79342c3f2721bf06db45e",
+    "sourceFileTokens": 4314,
+    "sourceFileBytes": 14859,
+    "targetFileTokens": 4591,
+    "targetFileBytes": 18501,
+    "severity": "INFO",
+    "notice": "No size-driven compression indicated. Source and target file token counts use different representations from the source reference count.",
+    "growth": "No comparable previous measured target milestone; growth unknown."
+  },
+  "integration": "Isolated worker output only; coordinator owns canonical integration and Git. No shared translation file, Git index, publication or deployment modified.",
+  "requestUsage": {
+    "measured": false,
+    "inputTokens": null,
+    "cachedInputTokens": null,
+    "outputTokens": null,
+    "totalTokens": null,
+    "note": "Per-request model telemetry is not exposed in this assignment; unknown is not zero. File tokenizer counts above are artifact sizes, not request usage."
+  },
+  "blocker": null
+}

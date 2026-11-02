@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "locale": "ko",
+  "sourceRawSha256": "f763ac1a3cc869a123464834b35687c1d3e1d23b37758eb98b7579b8043e28cd",
+  "sourceCliFingerprint": "1ac8f64c523d866e6af1b579d1b23256c5bdc0bc0405fb331ba46079f70c38da",
+  "decisionAuthority": "Owner decision pending; proposals are not approvals. The coordinator will present these choices to the owner.",
+  "decisions": [
+    {
+      "id": "copcake",
+      "status": "pending-owner",
+      "sourceMeaning": "Chaffee's pet name for Jack; an explicitly acknowledged blend of cop and cupcake.",
+      "proposed": "캅케이크",
+      "alternatives": [
+        {"term":"경찰 컵케이크","tradeoff":"Makes both police and cupcake explicit in Korean, but loses the compact blended nickname."},
+        {"term":"컵케이크 순경님","tradeoff":"Sounds affectionate and keeps the cake image, but adds a rank/address and loses the actual blend; not recommended."}
+      ],
+      "recommendation": "Use 캅케이크: 캅 is a recognizable Korean rendering of cop in coined names, while 케이크 preserves the cake association and the sound remains close to 컵케이크. The meaning states both ingredients; this does not guarantee that the pun is self-evident in dialogue.",
+      "affectedIds": ["copcake"]
+    },
+    {
+      "id": "original-dentist",
+      "status": "pending-owner",
+      "sourceMeaning": "Descriptive alias The Dentist. Original male killer is distinct from the Freeburg copycat; his death is revealed later.",
+      "proposed": "치과의사",
+      "alternatives": [{"term":"덴티스트","tradeoff":"Marks a foreign alias clearly, but hides its occupational meaning from readers unfamiliar with English."}],
+      "recommendation": "Use 치과의사. It preserves the plain occupational alias without adding a motive, method, rank or epithet. Quotation marks identify the alias in cross-references. Keep the copycat and later death disclosure distinct.",
+      "affectedIds": ["ethan-palmer","original-dentist","jordan-dawson"]
+    },
+    {
+      "id": "jackass-comic",
+      "status": "pending-owner",
+      "sourceMeaning": "In-game comic title with the insulting donkey/fool sense of jackass.",
+      "proposed": "멍청한 당나귀",
+      "alternatives": [
+        {"term":"얼간이 당나귀","tradeoff":"Punchier comic-title insult; also preserves both donkey and fool, with a slightly more colloquial voice."},
+        {"term":"잭애스","tradeoff":"Preserves the foreign sound, but neither the donkey nor fool sense is clear in Korean."}
+      ],
+      "recommendation": "Use 멍청한 당나귀 to make both required senses immediately legible as a comic title. No claim is made about an additional pun on Jack's name.",
+      "affectedIds": ["jackass-comic"]
+    },
+    {
+      "id":"museum-of-feelings","status":"pending-owner","sourceMeaning":"Place name combining feelings and fine art; no additional wordplay is established by the source.","proposed":"감정·미술 박물관",
+      "alternatives":[{"term":"감정과 미술 박물관","tradeoff":"Spells out the conjunction but is less compact and can momentarily blur the museum-name boundary."}],
+      "recommendation":"Use 감정·미술 박물관, a compact Korean institution-name form retaining both components.","affectedIds":["museum-of-feelings"]
+    },
+    {
+      "id":"corn-monument","status":"pending-owner","sourceMeaning":"Landmark named Corn Monument; no further explanation is supplied.","proposed":"옥수수 기념비",
+      "alternatives":[{"term":"콘 모뉴먼트","tradeoff":"Retains the foreign-name sound but obscures the ordinary object and landmark type."}],
+      "recommendation":"Use the transparent 옥수수 기념비; do not invent what the monument commemorates.","affectedIds":["corn-monument"]
+    },
+    {
+      "id":"desire-park","status":"pending-owner","sourceMeaning":"Park named Desire Park; no specific allusion is established.","proposed":"욕망 공원",
+      "alternatives":[{"term":"디자이어 공원","tradeoff":"Sounds like a foreign proper name, but drops the immediately understandable meaning of desire."}],
+      "recommendation":"Use 욕망 공원 to retain the descriptive name. No literary allusion is asserted.","affectedIds":["desire-park"]
+    },
+    {
+      "id":"diamond-dogs","status":"pending-owner","sourceMeaning":"Prison name Diamond Dogs State Penitentiary; no origin or allusion is explained.","proposed":"다이아몬드 독스 주립 교도소",
+      "alternatives":[{"term":"다이아몬드 개들 주립 교도소","tradeoff":"Makes dogs explicit, but sounds awkward as a Korean prison name and can suggest dogs made of diamond."}],
+      "recommendation":"Keep the coined name as 다이아몬드 독스 and translate the institution type. This preserves sound at the cost of immediate access to dogs; no unsupported cultural allusion is claimed.","affectedIds":["diamond-dogs"]
+    },
+    {
+      "id":"red-masks","status":"pending-owner","sourceMeaning":"Gang name The Red Masks, lexically red masks; no further motive is supplied.","proposed":"붉은 가면단",
+      "alternatives":[{"term":"붉은 가면들","tradeoff":"Closer to the literal plural; less idiomatic as an organization name."},{"term":"레드 마스크","tradeoff":"Natural loanword-style name, but weakens the transparent plural-group reading."}],
+      "recommendation":"Use 붉은 가면단; 단 identifies the already-established gang without adding membership facts.","affectedIds":["red-masks"]
+    },
+    {
+      "id":"atala-funeral-home","status":"pending-owner","sourceMeaning":"Both a funeral business name and a criminal gang name.","proposed":"아탈라 장례식장",
+      "alternatives":[{"term":"아탈라 장례사","tradeoff":"Can mean a funeral business but also a funeral worker; creates avoidable ambiguity."}],
+      "recommendation":"Use 아탈라 장례식장 for both references; keep the business/gang dual function in the meaning.","affectedIds":["atala-funeral-home"]
+    },
+    {
+      "id":"keylesses","status":"pending-owner","sourceMeaning":"Gang name formed from keyless; no explanation of what keys signify is supplied.","proposed":"열쇠 없는 자들",
+      "alternatives":[{"term":"키리스","tradeoff":"Compact foreign-name form; loses the transparent lack-of-keys sense and plural people reading."}],
+      "recommendation":"Use 열쇠 없는 자들. Do not infer homelessness, car theft or an in-world origin.","affectedIds":["keylesses"]
+    },
+    {
+      "id":"the-church-gang","status":"pending-owner","sourceMeaning":"Gang called The Church, distinct from the religious institution also called The Church.","proposed":"교회",
+      "alternatives":[{"term":"처치","tradeoff":"Separates the gang visually from 교회, but erases the shared name and religious lexical meaning."},{"term":"교회단","tradeoff":"Signals an organization, but adds a suffix absent from the religious institution's name and weakens the intended collision."}],
+      "recommendation":"Use 교회 for both names, distinguishing the gang and religious institution through context and their separate entries, not an invented rename.","affectedIds":["the-church-gang","church-institution","bishop-of-freeburg"]
+    },
+    {
+      "id":"snow-warriors","status":"pending-owner","sourceMeaning":"Gang name Snow Warriors; no further name origin is supplied.","proposed":"눈의 전사들",
+      "alternatives":[{"term":"스노 워리어스","tradeoff":"Foreign-name sound is clear; ordinary Korean readers lose immediate access to snow and warriors."}],
+      "recommendation":"Use 눈의 전사들. The context supplies snow rather than the homonymous Korean word for eye; do not add a snowfield or invented backstory.","affectedIds":["snow-warriors"]
+    },
+    {
+      "id":"pagangsters","status":"pending-owner","sourceMeaning":"Gang name explicitly blending pagan and gangsters.","proposed":"이교갱단",
+      "alternatives":[{"term":"이교도 갱단","tradeoff":"Very transparent meaning, but presents a descriptive phrase rather than a coined blend."},{"term":"페이갱스터즈","tradeoff":"Mimics the foreign blend's sound, but the pagan component is opaque in Korean."}],
+      "recommendation":"Use 이교갱단, a compact coinage joining the Korean pagan element to gang. The meaning retains the explicitly established blend; do not infer members' actual beliefs.","affectedIds":["pagangsters"]
+    },
+    {
+      "id":"wheels-of-empire","status":"pending-owner","sourceMeaning":"Gang name Wheels of Empire; no specific kind of wheel or metaphor is explained.","proposed":"제국의 바퀴",
+      "alternatives":[{"term":"제국의 수레바퀴","tradeoff":"More evocative, but narrows wheels to wagon wheels without evidence."},{"term":"휠스 오브 엠파이어","tradeoff":"Retains sound, but hides the ordinary lexical meaning."}],
+      "recommendation":"Use 제국의 바퀴; Korean need not explicitly mark plural here. Avoid the unsupported wagon-wheel specialization.","affectedIds":["wheels-of-empire"]
+    },
+    {
+      "id":"traveling-circus","status":"pending-owner","sourceMeaning":"Gang name Traveling Circus; no additional metaphor is established.","proposed":"유랑 서커스",
+      "alternatives":[{"term":"떠돌이 서커스단","tradeoff":"More colloquial and explicitly collective, but adds a slightly derogatory wanderer tone."}],
+      "recommendation":"Use 유랑 서커스 for the ordinary traveling-circus image without added characterization.","affectedIds":["traveling-circus"]
+    },
+    {
+      "id":"guardian-angels","status":"pending-owner","sourceMeaning":"Gang name Guardian Angels; no specific religious or cultural allusion is established.","proposed":"수호천사단",
+      "alternatives":[{"term":"수호천사들","tradeoff":"Closer to the literal plural; less immediately recognizable as a group name."}],
+      "recommendation":"Use 수호천사단, retaining the angel/protection image and established group status without inventing motives.","affectedIds":["guardian-angels"]
+    },
+    {
+      "id":"flesh-and-bone","status":"pending-owner","sourceMeaning":"Gang name Flesh and Bone; no in-world explanation is supplied.","proposed":"살과 뼈",
+      "alternatives":[{"term":"혈육","tradeoff":"Compact Korean idiom for flesh and blood/kin, but changes bone to blood and introduces kinship; reject."},{"term":"플레시 앤 본","tradeoff":"Foreign-name sound survives, but the bodily image is opaque."}],
+      "recommendation":"Use 살과 뼈, preserving the two actual components rather than substituting the different Korean kinship idiom.","affectedIds":["flesh-and-bone"]
+    }
+  ],
+  "recordedConventions": [
+    {"scope":"Gender and pronouns","choice":"Known gender and source pronoun evidence are separate. 남성/여성 records gender; 원문 대명사는 남성형/여성형 records the evidenced pronoun class. Unknown facts remain 확인되지 않음. Korean referential wording is neutral where instructed. Eleonora's feminine source pronouns do not establish gender."},
+    {"scope":"Ordinary names","choice":"Use Korean-script transliterations consistently: 프리버그, 채피, 샌드, 바르가, 애티커스. No semantic etymology is asserted for surnames or Freeburg. The G initial is rendered 지. Robespierre uses 로베스피에르; the concealed identity remains delayed."},
+    {"scope":"Uterus Magna","choice":"우테루스 마그나 preserves the supplied proper name in Korean script. The source establishes only a gang name, not an etymology or pun; no invented explanation is added."},
+    {"scope":"Names and titles","choice":"성 요한 uses the established Korean biblical name. 머큐시오 and 이아고 are Korean-script name forms; no additional Shakespeare-related game facts are asserted. 닥터 retains Dr. without inferring a degree or gender; 프라이 씨 and 마컴 부인 preserve source address distinctions."},
+    {"scope":"Mechanics","choice":"전문성 is competence, 계급장 promotion marks, 정원 authorized staffing capacity. 경찰관 and 형사 stay distinct; 내부 밀고자 is paid police staff, 정보원 is the investigation/finale intelligence source. 습격 is the finale operation and 폭행 the crime."},
+    {"scope":"Protected literals","choice":"Only quoted exact internal identifiers remain Latin-script in target content: Badges, FEDERAL 1, FEDERAL 2. SWAT is rendered 경찰특공대."}
+  ]
+}

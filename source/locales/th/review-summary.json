@@ -1,0 +1,191 @@
+{
+  "sourceRawSha256": "f763ac1a3cc869a123464834b35687c1d3e1d23b37758eb98b7579b8043e28cd",
+  "sourceCliFingerprint": "1ac8f64c523d866e6af1b579d1b23256c5bdc0bc0405fb331ba46079f70c38da",
+  "targetRawSha256": "c24cac781317de1dc225acc7db862007ffc7a0ebe1cbd30f323087abfa2b975f",
+  "decisionsRawSha256": "bb1d651b5ac9cf54b55b82e1447bc085ffa1fafaddcf20995b5fa165efb82897",
+  "ruleFilePins": [
+    {
+      "path": "/Users/antonkrutov/.codex/skills/vn-glossary-localize/SKILL.md",
+      "sha256": "598a69706c03719df629a0edcfd325413e102708ddadca130352eca5e150b621"
+    },
+    {
+      "path": "/Users/antonkrutov/Desktop/SiteForMods/tools/codex-skills/shared/GLOSSARY-REVIEW.md",
+      "sha256": "5319d645d57ec7abc0c2b136d42ce4d2b14ce1e7f2e64a621bc64d62d63ef03a"
+    },
+    {
+      "path": "/Users/antonkrutov/Desktop/SiteForMods/docs/GLOSSARY-WORKFLOW.md",
+      "sha256": "ff539799f9791a10fc9a498b7afec98a95de6e53bfa1fa989af0828d9df6604a"
+    }
+  ],
+  "locale": "th",
+  "status": "needs-owner-decisions",
+  "entries": 80,
+  "artifact": "/Users/antonkrutov/Desktop/This is police/source/locales/th/glossary-translations.json",
+  "coverage": {
+    "layer1": {
+      "fidelity": 80,
+      "nativeLanguage": 80,
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "repairRecheck": "All 80 in both dimensions after 11 corrected entries"
+    },
+    "layer2": {
+      "fidelity": 80,
+      "nativeLanguage": 80,
+      "fields": [
+        "term",
+        "meaning"
+      ],
+      "method": "Distinct fresh reverse-order comparison and separate Thai-only read"
+    },
+    "reviewerType": "author self-review in both layers; no independent reviewer used"
+  },
+  "corrections": {
+    "findingClasses": 8,
+    "correctedEntries": [
+      "christopher-sand",
+      "officer",
+      "mafia-assignment",
+      "martin-stett",
+      "breacher",
+      "atticus-tower",
+      "the-church-gang",
+      "ethan-palmer",
+      "jordan-dawson",
+      "snitch",
+      "copcake"
+    ],
+    "receipt": "review-correction-record.json",
+    "remainingObjectiveFindings": []
+  },
+  "pendingDecisions": [
+    "copcake",
+    "original-dentist",
+    "jackass-comic",
+    "pagangsters",
+    "church-name",
+    "descriptive-place-names",
+    "descriptive-gang-names"
+  ],
+  "pendingFindings": [
+    {
+      "decisionId": "copcake",
+      "status": "pending-owner",
+      "affectedIds": [
+        "copcake"
+      ],
+      "dimension": "meaningful-name/wordplay approval",
+      "finding": "Concrete Thai recommendation and alternatives supplied in decisions.json; owner approval absent. Proposed rendering is not final acceptance."
+    },
+    {
+      "decisionId": "original-dentist",
+      "status": "pending-owner",
+      "affectedIds": [
+        "original-dentist",
+        "ethan-palmer",
+        "jordan-dawson"
+      ],
+      "dimension": "meaningful-name/wordplay approval",
+      "finding": "Concrete Thai recommendation and alternatives supplied in decisions.json; owner approval absent. Proposed rendering is not final acceptance."
+    },
+    {
+      "decisionId": "jackass-comic",
+      "status": "pending-owner",
+      "affectedIds": [
+        "jackass-comic"
+      ],
+      "dimension": "meaningful-name/wordplay approval",
+      "finding": "Concrete Thai recommendation and alternatives supplied in decisions.json; owner approval absent. Proposed rendering is not final acceptance."
+    },
+    {
+      "decisionId": "pagangsters",
+      "status": "pending-owner",
+      "affectedIds": [
+        "pagangsters"
+      ],
+      "dimension": "meaningful-name/wordplay approval",
+      "finding": "Concrete Thai recommendation and alternatives supplied in decisions.json; owner approval absent. Proposed rendering is not final acceptance."
+    },
+    {
+      "decisionId": "church-name",
+      "status": "pending-owner",
+      "affectedIds": [
+        "the-church-gang",
+        "church-institution",
+        "bishop-of-freeburg"
+      ],
+      "dimension": "meaningful-name/wordplay approval",
+      "finding": "Concrete Thai recommendation and alternatives supplied in decisions.json; owner approval absent. Proposed rendering is not final acceptance."
+    },
+    {
+      "decisionId": "descriptive-place-names",
+      "status": "pending-owner",
+      "affectedIds": [
+        "museum-of-feelings",
+        "corn-monument",
+        "desire-park",
+        "diamond-dogs"
+      ],
+      "dimension": "meaningful-name/wordplay approval",
+      "finding": "Concrete Thai recommendation and alternatives supplied in decisions.json; owner approval absent. Proposed rendering is not final acceptance."
+    },
+    {
+      "decisionId": "descriptive-gang-names",
+      "status": "pending-owner",
+      "affectedIds": [
+        "red-masks",
+        "snow-warriors",
+        "wheels-of-empire",
+        "traveling-circus",
+        "guardian-angels",
+        "flesh-and-bone"
+      ],
+      "dimension": "meaningful-name/wordplay approval",
+      "finding": "Concrete Thai recommendation and alternatives supplied in decisions.json; owner approval absent. Proposed rendering is not final acceptance."
+    }
+  ],
+  "size": {
+    "encoding": "o200k_base",
+    "sourceReferenceTokens": 2148,
+    "sourceRawFileTokens": 4314,
+    "targetRawFileTokens": 4186,
+    "targetBytes": 21475,
+    "notice": "info; no size-driven compression indicated",
+    "notRequestUsage": true
+  },
+  "validation": "validation.json",
+  "receiptPins": [
+    {
+      "path": "review-layer1-baseline.json",
+      "sha256": "12b31c918fa252496ccb354281be4d6e55a43aefeeb3c1bd7114d157ebe12045"
+    },
+    {
+      "path": "review-correction-record.json",
+      "sha256": "c255f450ef4b5aef53aaf1151b56db5fd9c0560071db725526a7e53074f5d021"
+    },
+    {
+      "path": "review-layer1.json",
+      "sha256": "956996238eef2540a4bb799a21ed7a123fd76bec5747a777336b61e3aa42743b"
+    },
+    {
+      "path": "review-layer1-owner-findings.json",
+      "sha256": "14affbf259534062da66867eea1d37cfd2ecb62ff7fa1f33bc522b260adc0210"
+    },
+    {
+      "path": "review-layer2.json",
+      "sha256": "79ea6400c7f94a279cd4758994622192204f660a7210c5b236a8012cf185ad64"
+    },
+    {
+      "path": "validation.json",
+      "sha256": "50d57326a325f14b1bccbc6cd6520926217213655bfa51219533ed1bded13586"
+    }
+  ],
+  "integration": "Isolated worker deliverable only. No SiteForMods writes, shared translation changes, staging, commits, pushes, publication or deployment.",
+  "acceptance": "Not final acceptance: coordinator must obtain owner choices and invalidate/recheck affected closures after any chosen wording changes.",
+  "requestUsage": {
+    "measuredTokens": null,
+    "status": "unknown; per-request telemetry not exposed. Local tokenizer sizes are not request usage."
+  }
+}

@@ -30,3 +30,11 @@ helper in ProjectStorageAudit. Original saves/game data are not selected.
 Historical screenshot reviews and old delivery metadata remain in Git
 `b03f10a4adb97b9f99fef8432677ad82c6a5eea6`; current compact acceptance/index pins
 remain here and original evidence stays recoverable from the existing draft.
+
+Canonical additional-locale glossary translations, decisions, explicit corrections
+and compact review summaries under `source/locales/` are now retained in Git.
+Old glossary worker queues and raw excluded artwork/font extraction are not
+editable translation inputs. Recreate vanilla extraction when needed with
+`scripts/prepare-localization-assets.py` against the matching original game;
+the retained installation/output manifests pin its inputs. Current source text,
+final authored translations and editable vendor fonts remain in this checkout.

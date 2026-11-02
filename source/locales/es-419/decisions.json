@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 1,
+  "locale": "es-419",
+  "sourceRawSha256": "f763ac1a3cc869a123464834b35687c1d3e1d23b37758eb98b7579b8043e28cd",
+  "sourceCliFingerprint": "1ac8f64c523d866e6af1b579d1b23256c5bdc0bc0405fb331ba46079f70c38da",
+  "authority": "Current owner-selected 80-entry English source. No approval imported from Russian or another locale.",
+  "status": "pending-owner",
+  "decisions": [
+    {
+      "id": "copcake",
+      "affectedIds": ["copcake"],
+      "sourceMeaning": "Chaffee's affectionate name for Jack explicitly blends cop and cupcake; it must remain recognizable wordplay.",
+      "proposal": "polipastelito",
+      "alternatives": [
+        {"term":"poliquequito","tradeoff":"Keeps police plus a diminutive cake, but quequito is regionally marked and may suggest an undecorated cake."},
+        {"term":"polimadalena","tradeoff":"Suggests a small cake and a visible blend, but the pastry and the word are less suitable across Latin America and need not have cupcake frosting."}
+      ],
+      "recommendation": "polipastelito",
+      "tradeoffs": "Poli is a colloquial cop and pastelito is an affectionate small cake. Pastelito alone is broader than cupcake; the meaning explicitly specifies an individual cake with topping. This is a proposed Spanish adaptation of the exact cop/cupcake mechanism, not an established Spanish nickname.",
+      "status": "pending-owner"
+    },
+    {
+      "id": "original-dentist",
+      "affectedIds": ["original-dentist","ethan-palmer","jordan-dawson"],
+      "sourceMeaning": "The Dentist is the original male serial killer's epithet; the Freeburg murderer is a separate copycat. Death and identity reveals remain timed.",
+      "proposal": "El Dentista",
+      "alternatives": [{"term":"El Odontólogo","tradeoff":"Accurate profession but more clinical and less immediate as a threatening epithet."}],
+      "recommendation": "El Dentista",
+      "tradeoffs": "Direct, familiar professional epithet. Masculine article reflects established facts about the original and the early mistaken male profile; it must not expose the copycat's identity. All three occurrences use Dentista.",
+      "status": "pending-owner"
+    },
+    {
+      "id": "jackass-comic",
+      "affectedIds": ["jackass-comic"],
+      "sourceMeaning": "A comic title with both donkey and insulting fool senses; no further allusion is established.",
+      "proposal": "El burro",
+      "alternatives": [{"term":"El asno","tradeoff":"Preserves animal and fool senses but sounds more literary."},{"term":"El idiota","tradeoff":"Clear insult but loses the donkey; not recommended."}],
+      "recommendation": "El burro",
+      "tradeoffs": "Common across Latin America as both animal and insult; may emphasize stupidity rather than the broader obnoxiousness of jackass. Spanish title capitalization is used.",
+      "status": "pending-owner"
+    },
+    {
+      "id": "pagangsters",
+      "affectedIds": ["pagangsters"],
+      "sourceMeaning": "A gang name explicitly blending pagan and gangsters.",
+      "proposal": "Los Pagánsteres",
+      "alternatives": [{"term":"Los Paganos Gánsteres","tradeoff":"Makes both concepts clear but loses the single-word blend."},{"term":"Los Pagangánsteres","tradeoff":"Makes more of pagano visible but produces a longer, clumsier blend."}],
+      "recommendation": "Los Pagánsteres",
+      "tradeoffs": "Compact invented blend of pagano and gánsteres with Spanish stress marking. The meaning explains the construction. No additional religious history is claimed.",
+      "status": "pending-owner"
+    },
+    {
+      "id": "church-names",
+      "affectedIds": ["the-church-gang","church-institution","bishop-of-freeburg"],
+      "sourceMeaning": "A criminal gang and a separate religious institution share the name The Church.",
+      "proposal": "La Iglesia",
+      "alternatives": [{"term":"La Congregación","tradeoff":"Can name a religious collective but narrows or shifts Church; using it for only one entity would erase the shared name."}],
+      "recommendation": "La Iglesia for both names",
+      "tradeoffs": "Preserves the intentional same-name distinction through meanings and context rather than inventing separate names. The bishop's cross-reference also uses Iglesia.",
+      "status": "pending-owner"
+    },
+    {
+      "id": "keylesses",
+      "affectedIds": ["keylesses"],
+      "sourceMeaning": "Gang name formed from keyless; no reason for that name is supplied.",
+      "proposal": "Los Sin Llave",
+      "alternatives": [{"term":"Los Desllavados","tradeoff":"Invented and compact, but may suggest that someone removed their keys and is less transparent."}],
+      "recommendation": "Los Sin Llave",
+      "tradeoffs": "Natural descriptive name. It does not invent a lockpicking, homelessness or car-theft backstory.",
+      "status": "pending-owner"
+    },
+    {
+      "id": "diamond-dogs",
+      "affectedIds": ["diamond-dogs"],
+      "sourceMeaning": "Diamond Dogs is the meaningful component of a state penitentiary's name; no external reference is established.",
+      "proposal": "Penitenciaría Estatal Perros de Diamante",
+      "alternatives": [{"term":"Penitenciaría Estatal Canes de Diamante","tradeoff":"Keeps the same image but sounds more formal and less direct."}],
+      "recommendation": "Penitenciaría Estatal Perros de Diamante",
+      "tradeoffs": "Preserves the dog/diamond image and state-prison function without claiming an allusion.",
+      "status": "pending-owner"
+    },
+    {
+      "id": "desire-park",
+      "affectedIds": ["desire-park"],
+      "sourceMeaning": "A park named Desire, without further established symbolism.",
+      "proposal": "Parque del Deseo",
+      "alternatives": [{"term":"Parque del Anhelo","tradeoff":"Natural name but narrows desire toward longing."}],
+      "recommendation": "Parque del Deseo",
+      "tradeoffs": "Keeps the broad sense of desire and a natural park-name construction.",
+      "status": "pending-owner"
+    },
+    {
+      "id": "red-masks",
+      "affectedIds": ["red-masks"],
+      "sourceMeaning": "A gang named The Red Masks; no symbolism or equipment facts are supplied.",
+      "proposal": "Las Máscaras Rojas",
+      "alternatives": [{"term":"Las Caretas Rojas","tradeoff":"Viable, but careta can suggest a particular face covering or hypocrisy."}],
+      "recommendation": "Las Máscaras Rojas",
+      "tradeoffs": "Direct image, number and color preserved without added lore.",
+      "status": "pending-owner"
+    },
+    {
+      "id": "snow-warriors",
+      "affectedIds": ["snow-warriors"],
+      "sourceMeaning": "Gang named Snow Warriors.",
+      "proposal": "Guerreros de la Nieve",
+      "alternatives": [{"term":"Guerreros Nevados","tradeoff":"Can imply snow-covered warriors rather than affiliation with snow."}],
+      "recommendation": "Guerreros de la Nieve",
+      "tradeoffs": "Transparent image; grammatical masculine plural does not establish the gang members' individual genders.",
+      "status": "pending-owner"
+    },
+    {
+      "id": "wheels-of-empire",
+      "affectedIds": ["wheels-of-empire"],
+      "sourceMeaning": "Gang named Wheels of Empire.",
+      "proposal": "Ruedas del Imperio",
+      "alternatives": [{"term":"Ruedas Imperiales","tradeoff":"Compact but converts the possessive relation into an adjective."}],
+      "recommendation": "Ruedas del Imperio",
+      "tradeoffs": "Preserves both images and their relation without inventing a vehicle or political affiliation.",
+      "status": "pending-owner"
+    },
+    {
+      "id": "uterus-magna",
+      "affectedIds": ["uterus-magna"],
+      "sourceMeaning": "Gang named Uterus Magna; no etymology beyond the visible name is established.",
+      "proposal": "Útero Magno",
+      "alternatives": [{"term":"Gran Útero","tradeoff":"Plain-language order, less ceremonious."}],
+      "recommendation": "Útero Magno",
+      "tradeoffs": "Uses Spanish spelling and masculine adjective agreement for útero; grammatical agreement does not assert anyone's gender. Does not preserve the source's Latin-looking form verbatim or claim why it was chosen.",
+      "status": "pending-owner"
+    },
+    {
+      "id": "traveling-circus",
+      "affectedIds": ["traveling-circus"],
+      "sourceMeaning": "Gang named Traveling Circus.",
+      "proposal": "Circo Ambulante",
+      "alternatives": [{"term":"Circo Itinerante","tradeoff":"Equally accurate but more formal."}],
+      "recommendation": "Circo Ambulante",
+      "tradeoffs": "Idiomatic and concise, retaining the traveling circus image without claiming the members are performers.",
+      "status": "pending-owner"
+    },
+    {
+      "id": "guardian-angels",
+      "affectedIds": ["guardian-angels"],
+      "sourceMeaning": "Gang named Guardian Angels; no relationship to any real group is established.",
+      "proposal": "Ángeles Guardianes",
+      "alternatives": [{"term":"Ángeles de la Guarda","tradeoff":"Conventional religious expression, with a stronger devotional association."}],
+      "recommendation": "Ángeles Guardianes",
+      "tradeoffs": "Keeps both protector and angel concepts in a compact gang name.",
+      "status": "pending-owner"
+    },
+    {
+      "id": "flesh-and-bone",
+      "affectedIds": ["flesh-and-bone"],
+      "sourceMeaning": "Gang named Flesh and Bone.",
+      "proposal": "Carne y Hueso",
+      "alternatives": [{"term":"Carne y Huesos","tradeoff":"Natural plural but changes the source's singular bone component."}],
+      "recommendation": "Carne y Hueso",
+      "tradeoffs": "Preserves the paired bodily images and singular bone. Does not invent a family relationship or other etymology.",
+      "status": "pending-owner"
+    },
+    {
+      "id": "freeburg-tribune",
+      "affectedIds": ["freeburg-tribune"],
+      "sourceMeaning": "Local newspaper named Freeburg Tribune.",
+      "proposal": "La Tribuna de Freeburg",
+      "alternatives": [{"term":"Tribuna de Freeburg","tradeoff":"Same meaning with a terser masthead style."}],
+      "recommendation": "La Tribuna de Freeburg",
+      "tradeoffs": "Uses a familiar Spanish newspaper-name pattern; retains Freeburg unchanged.",
+      "status": "pending-owner"
+    }
+  ],
+  "routineRenderingNotes": [
+    "Personal and family names remain unchanged in Latin script; Sand and Varga surnames remain invariable after Los. No surname pun is inferred, including Fry.",
+    "Mercucio, Yago, San Juan and Robespierre use conventional Spanish forms or spelling. These forms do not establish any otherwise unsupported literary or historical allusion.",
+    "Descriptive institution and building components are translated compositionally: Alcaldía, Fiscalía, Restaurante Casa Chaffee, Museo de los Sentimientos y las Bellas Artes, Monumento al Maíz, Torre, Banco, Casino, Hospital Psiquiátrico, Funeraria, Corporación and Sindicato. No new name etymology is asserted.",
+    "Dr. is retained for Kruchinsky and Eleonora as a supplied honorific; no Dra. or gendered professional noun is introduced. Ella is retained for Eleonora independently of the unestablished gender field.",
+    "Generic grammatical gender in role labels is not evidence of an individual's gender. Established male/female facts and unestablished pronouns are recorded separately.",
+    "SWAT is rendered by the Spanish unit designation Unidad táctica especial; Badges and FEDERAL 1/2 remain exact quoted internal identifiers."
+  ]
+}

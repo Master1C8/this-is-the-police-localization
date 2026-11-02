@@ -1,0 +1,324 @@
+{
+  "ko": {
+    "jack-boyd": {
+      "term": "잭 보이드",
+      "meaning": "남성. 원문 대명사는 남성형. 플레이어 캐릭터이자 프리버그 경찰서장으로, 도입부에서 갓 예순이 되었다. 퉁명스럽고 냉소적인 일인칭 서술을 한다."
+    },
+    "stewart-rogers": {
+      "term": "스튜어트 로저스",
+      "meaning": "남성. 원문 대명사는 남성형. 프리버그 시장. 보통 로저스 시장으로 불린다."
+    },
+    "francis-kendrick": {
+      "term": "프랜시스 켄드릭",
+      "meaning": "남성. 원문 대명사는 남성형. 도입부에서 잭의 부서장이다."
+    },
+    "christopher-sand": {
+      "term": "크리스토퍼 지 샌드",
+      "meaning": "남성. 원문 대명사는 남성형. 기존 세력인 샌드 범죄 가문의 수장. 격식을 차리고 의례적인 말투를 쓴다."
+    },
+    "vicus-varga": {
+      "term": "비쿠스 바르가",
+      "meaning": "남성. 원문 대명사는 남성형. 경쟁 세력인 바르가 범죄 가문의 수장."
+    },
+    "laura-boyd": {
+      "term": "로라 보이드",
+      "meaning": "여성. 원문 대명사는 여성형. 잭과 소원해진 아내."
+    },
+    "sally-markham": {
+      "term": "샐리 마컴",
+      "meaning": "여성. 원문 대명사는 여성형. 로라의 어머니. 마컴 부인으로 불린다."
+    },
+    "lana-berman": {
+      "term": "라나 버먼",
+      "meaning": "여성. 원문 대명사는 여성형. 검사장 자리를 노리는 차장검사로, 처음에는 신원 미상의 전화 상대다. 로라 보이드와는 다른 인물이다."
+    },
+    "troy-starr": {
+      "term": "트로이 스타",
+      "meaning": "남성. 원문 대명사는 남성형. 로저스 시장의 보좌관."
+    },
+    "kevin-paulsen": {
+      "term": "케빈 폴슨",
+      "meaning": "남성. 원문 대명사는 남성형. 잭의 후임 경찰서장으로 제안된 인물."
+    },
+    "eugene-chaffee": {
+      "term": "유진 채피 / 로베스피에르",
+      "meaning": "남성. 원문 대명사는 남성형. 로저스의 정치적 대항마. 처음에는 로베스피에르로 알려져 있다. 나중에 정체가 밝혀지는 순서를 지킨다."
+    },
+    "mr-fry": {
+      "term": "프라이 씨",
+      "meaning": "남성. 원문 대명사는 남성형. 호칭이 쓰인 곳에서는 이를 유지한다. 잭과의 거래는 비밀리에 이루어진다."
+    },
+    "freeburg": {
+      "term": "프리버그",
+      "meaning": "게임의 무대가 되는 도시."
+    },
+    "city-hall": {
+      "term": "시청",
+      "meaning": "시 정부와 그 청사. 문맥에 따라 행정 기관과 습격 대상 건물을 구별한다."
+    },
+    "sands": {
+      "term": "샌드 가문",
+      "meaning": "크리스토퍼 지 샌드가 이끄는 범죄 가문."
+    },
+    "vargas": {
+      "term": "바르가 가문",
+      "meaning": "비쿠스 바르가가 이끄는 범죄 가문."
+    },
+    "prosecutors-office": {
+      "term": "검찰청",
+      "meaning": "공소를 담당하는 검찰 기관."
+    },
+    "professionalism": {
+      "term": "전문성",
+      "meaning": "직원의 업무 능력 수치. 품행이나 예의를 뜻하지 않는다."
+    },
+    "stripes": {
+      "term": "계급장",
+      "meaning": "직원의 승진 표식. 내부 키는 ‘Badges’다."
+    },
+    "officer": {
+      "term": "경찰관",
+      "meaning": "신고 현장에 출동하는 경찰 직원. 형사와 구별한다."
+    },
+    "detective": {
+      "term": "형사",
+      "meaning": "수사를 담당하는 경찰 직원."
+    },
+    "swat": {
+      "term": "경찰특공대",
+      "meaning": "지원 병력으로 출동하는 경찰 전문 부대."
+    },
+    "paddy-wagon": {
+      "term": "호송차",
+      "meaning": "피구금자를 수송하는 경찰 차량."
+    },
+    "job-slot": {
+      "term": "정원",
+      "meaning": "경찰관이나 형사를 채용할 수 있도록 승인된 인원수."
+    },
+    "investigation": {
+      "term": "수사",
+      "meaning": "증거 장면과 용의자 식별을 다루는 형사 사건 수사."
+    },
+    "frame": {
+      "term": "장면",
+      "meaning": "수사에서 사건 전개를 그림으로 제시한 것. 올바른 장면을 골라 시간순으로 배치한다."
+    },
+    "snitch": {
+      "term": "내부 밀고자",
+      "meaning": "경찰 직원 중 돈을 받고 정보를 제공하는 사람."
+    },
+    "informant": {
+      "term": "정보원",
+      "meaning": "수사나 최종 습격에 필요한 정보를 제공하는 사람."
+    },
+    "municipal-assignment": {
+      "term": "시청 의뢰",
+      "meaning": "시청에서 맡기는 일."
+    },
+    "mafia-assignment": {
+      "term": "마피아 의뢰",
+      "meaning": "조직범죄 세력을 위해 수행하는 일."
+    },
+    "crime-trap": {
+      "term": "범죄 함정",
+      "meaning": "위장 신고로 함정을 설치하는 마피아 서비스."
+    },
+    "investigation-trap": {
+      "term": "수사 함정",
+      "meaning": "수사를 이용해 함정을 설치하는 마피아 서비스."
+    },
+    "hearing": {
+      "term": "청문회",
+      "meaning": "경찰 작전에 관해 검찰이 진행하는 공식 심문."
+    },
+    "political-views": {
+      "term": "정치 성향",
+      "meaning": "로저스와 로베스피에르의 대립에서 직원이 지지하는 편."
+    },
+    "assault-operation": {
+      "term": "습격",
+      "meaning": "결말부의 계획된 전술 공격. 범죄 유형인 폭행과 구별한다."
+    },
+    "assaulter": {
+      "term": "습격 대원",
+      "meaning": "결말부 습격팀의 구성원."
+    },
+    "breacher": {
+      "term": "돌입 전문가",
+      "meaning": "강제로 진입하는 습격 전문 요원."
+    },
+    "water-assaulter": {
+      "term": "수상 습격 대원",
+      "meaning": "수상으로 투입되는 습격 전문 요원."
+    },
+    "mercutio-pond": {
+      "term": "머큐시오 연못",
+      "meaning": "결말부 전술 지도의 지형지물."
+    },
+    "iago-stadium": {
+      "term": "이아고 경기장",
+      "meaning": "결말부 전술 지도의 지형지물."
+    },
+    "chaffee-house": {
+      "term": "채피 하우스 레스토랑",
+      "meaning": "채피의 식당이자 결말부 습격 대상."
+    },
+    "st-johns-cathedral": {
+      "term": "성 요한 대성당",
+      "meaning": "프리버그의 대성당."
+    },
+    "university-of-freeburg": {
+      "term": "프리버그 대학교",
+      "meaning": "프리버그의 대학교."
+    },
+    "museum-of-feelings": {
+      "term": "감정·미술 박물관",
+      "meaning": "프리버그의 박물관."
+    },
+    "corn-monument": {
+      "term": "옥수수 기념비",
+      "meaning": "프리버그의 지형지물."
+    },
+    "atticus-tower": {
+      "term": "애티커스 타워",
+      "meaning": "프리버그에 있는 건물의 이름."
+    },
+    "bank-of-freeburg": {
+      "term": "프리버그 은행",
+      "meaning": "프리버그에 있는 은행의 이름."
+    },
+    "rubinovich-casino": {
+      "term": "루비노비치 카지노",
+      "meaning": "프리버그에 있는 카지노의 이름."
+    },
+    "brodvell-asylum": {
+      "term": "브로드벨 정신병원",
+      "meaning": "프리버그에 있는 정신병원의 이름."
+    },
+    "desire-park": {
+      "term": "욕망 공원",
+      "meaning": "프리버그에 있는 공원의 이름."
+    },
+    "diamond-dogs": {
+      "term": "다이아몬드 독스 주립 교도소",
+      "meaning": "교도소의 이름."
+    },
+    "freeburg-tribune": {
+      "term": "프리버그 트리뷴",
+      "meaning": "지역 신문."
+    },
+    "red-masks": {
+      "term": "붉은 가면단",
+      "meaning": "범죄 조직."
+    },
+    "atala-funeral-home": {
+      "term": "아탈라 장례식장",
+      "meaning": "장례 업체이자 범죄 조직의 이름."
+    },
+    "keylesses": {
+      "term": "열쇠 없는 자들",
+      "meaning": "범죄 조직."
+    },
+    "the-church-gang": {
+      "term": "교회",
+      "meaning": "범죄 조직. 문맥에 따라 이 조직 이름과 종교 기관을 구별한다."
+    },
+    "snow-warriors": {
+      "term": "눈의 전사들",
+      "meaning": "범죄 조직."
+    },
+    "pagangsters": {
+      "term": "이교갱단",
+      "meaning": "범죄 조직. 이교도와 갱단을 합친 이름이다."
+    },
+    "wheels-of-empire": {
+      "term": "제국의 바퀴",
+      "meaning": "범죄 조직."
+    },
+    "uterus-magna": {
+      "term": "우테루스 마그나",
+      "meaning": "범죄 조직."
+    },
+    "traveling-circus": {
+      "term": "유랑 서커스",
+      "meaning": "범죄 조직."
+    },
+    "guardian-angels": {
+      "term": "수호천사단",
+      "meaning": "범죄 조직."
+    },
+    "flesh-and-bone": {
+      "term": "살과 뼈",
+      "meaning": "범죄 조직."
+    },
+    "emma": {
+      "term": "엠마",
+      "meaning": "여성. 원문 대명사는 여성형. 잭의 비서."
+    },
+    "martin-stett": {
+      "term": "마틴 스테트",
+      "meaning": "남성. 원문 대명사는 남성형. 켄드릭의 뒤를 이은 잭의 부서장."
+    },
+    "ethan-palmer": {
+      "term": "이선 파머",
+      "meaning": "남성. 원문 대명사는 남성형. ‘치과의사’ 살인 사건들을 수사하는 연방 요원."
+    },
+    "kruchinsky": {
+      "term": "닥터 크루친스키",
+      "meaning": "성별과 대명사는 확인되지 않음. 성별을 드러내지 않는 표현 사용. 잭의 의사."
+    },
+    "steve": {
+      "term": "스티브",
+      "meaning": "남성. 원문 대명사는 남성형. 잭을 방문하는 여호와의 증인."
+    },
+    "agent-avrahami": {
+      "term": "아브라하미 요원",
+      "meaning": "남성. 대명사는 확인되지 않음. 성별을 드러내지 않고 지칭한다. 화자 표기는 ‘FEDERAL 1’."
+    },
+    "agent-roberts": {
+      "term": "로버츠 요원",
+      "meaning": "남성. 대명사는 확인되지 않음. 성별을 드러내지 않고 지칭한다. 화자 표기는 ‘FEDERAL 2’."
+    },
+    "original-dentist": {
+      "term": "치과의사",
+      "meaning": "남성. 원문 대명사는 남성형. 원조 연쇄살인범으로, 프리버그의 모방범과 구별한다. 사망 사실은 나중에야 밝혀진다."
+    },
+    "jordan-dawson": {
+      "term": "조던 도슨",
+      "meaning": "여성. 원문 대명사는 여성형. 새로운 ‘치과의사’ 살인 사건들을 저지른 모방범. 정체가 숨겨져 있다는 점과 수사 초기에 범인을 남성으로 잘못 추정한다는 점을 유지한다."
+    },
+    "ron-atticus": {
+      "term": "론 애티커스",
+      "meaning": "성별과 대명사는 확인되지 않음. 성별을 드러내지 않는 표현 사용. 애티커스사의 수장."
+    },
+    "bishop-of-freeburg": {
+      "term": "프리버그 주교",
+      "meaning": "남성. 대명사는 확인되지 않음. 성별을 드러내지 않는 표현 사용. 종교 서비스를 제공하는 교회 측 연락책."
+    },
+    "atticus-corp": {
+      "term": "애티커스사",
+      "meaning": "의뢰, 인력 지원 및 기타 서비스를 제공하는 기업."
+    },
+    "labor-union": {
+      "term": "노동조합",
+      "meaning": "경찰 고용 및 정치 관련 서비스를 제공하는 조직."
+    },
+    "church-institution": {
+      "term": "교회",
+      "meaning": "프리버그 주교를 통해 서비스를 제공하는 종교 기관. 같은 이름의 범죄 조직과 구별한다."
+    },
+    "copcake": {
+      "term": "캅케이크",
+      "meaning": "채피가 잭을 부르는 애칭. 경찰을 뜻하는 ‘캅’과 ‘컵케이크’를 합친 말로, 말장난이라는 점이 명시적으로 언급된다."
+    },
+    "jackass-comic": {
+      "term": "멍청한 당나귀",
+      "meaning": "게임 속 만화 제목. 제목으로서의 기능과 당나귀 및 바보를 뜻하는 모욕적 의미를 유지한다."
+    },
+    "eleonora-waterbury": {
+      "term": "닥터 엘레오노라 워터베리",
+      "meaning": "성별은 확인되지 않음. 원문 대명사는 여성형. 잭의 검사를 진행하는 심리학자. 닥터 호칭을 유지한다."
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "sourceRawSha256": "f763ac1a3cc869a123464834b35687c1d3e1d23b37758eb98b7579b8043e28cd",
+  "sourceCliFingerprint": "1ac8f64c523d866e6af1b579d1b23256c5bdc0bc0405fb331ba46079f70c38da",
+  "targetRawSha256": "c24cac781317de1dc225acc7db862007ffc7a0ebe1cbd30f323087abfa2b975f",
+  "decisionsRawSha256": "bb1d651b5ac9cf54b55b82e1447bc085ffa1fafaddcf20995b5fa165efb82897",
+  "ruleFilePins": [
+    {
+      "path": "/Users/antonkrutov/.codex/skills/vn-glossary-localize/SKILL.md",
+      "sha256": "598a69706c03719df629a0edcfd325413e102708ddadca130352eca5e150b621"
+    },
+    {
+      "path": "/Users/antonkrutov/Desktop/SiteForMods/tools/codex-skills/shared/GLOSSARY-REVIEW.md",
+      "sha256": "5319d645d57ec7abc0c2b136d42ce4d2b14ce1e7f2e64a621bc64d62d63ef03a"
+    },
+    {
+      "path": "/Users/antonkrutov/Desktop/SiteForMods/docs/GLOSSARY-WORKFLOW.md",
+      "sha256": "ff539799f9791a10fc9a498b7afec98a95de6e53bfa1fa989af0828d9df6604a"
+    }
+  ],
+  "kind": "immutable-layer1-owner-findings-addendum",
+  "layer": 1,
+  "pendingFindings": [
+    {
+      "decisionId": "copcake",
+      "status": "pending-owner",
+      "affectedIds": [
+        "copcake"
+      ],
+      "dimension": "meaningful-name/wordplay approval",
+      "finding": "Concrete Thai recommendation and alternatives supplied in decisions.json; owner approval absent. Proposed rendering is not final acceptance."
+    },
+    {
+      "decisionId": "original-dentist",
+      "status": "pending-owner",
+      "affectedIds": [
+        "original-dentist",
+        "ethan-palmer",
+        "jordan-dawson"
+      ],
+      "dimension": "meaningful-name/wordplay approval",
+      "finding": "Concrete Thai recommendation and alternatives supplied in decisions.json; owner approval absent. Proposed rendering is not final acceptance."
+    },
+    {
+      "decisionId": "jackass-comic",
+      "status": "pending-owner",
+      "affectedIds": [
+        "jackass-comic"
+      ],
+      "dimension": "meaningful-name/wordplay approval",
+      "finding": "Concrete Thai recommendation and alternatives supplied in decisions.json; owner approval absent. Proposed rendering is not final acceptance."
+    },
+    {
+      "decisionId": "pagangsters",
+      "status": "pending-owner",
+      "affectedIds": [
+        "pagangsters"
+      ],
+      "dimension": "meaningful-name/wordplay approval",
+      "finding": "Concrete Thai recommendation and alternatives supplied in decisions.json; owner approval absent. Proposed rendering is not final acceptance."
+    },
+    {
+      "decisionId": "church-name",
+      "status": "pending-owner",
+      "affectedIds": [
+        "the-church-gang",
+        "church-institution",
+        "bishop-of-freeburg"
+      ],
+      "dimension": "meaningful-name/wordplay approval",
+      "finding": "Concrete Thai recommendation and alternatives supplied in decisions.json; owner approval absent. Proposed rendering is not final acceptance."
+    },
+    {
+      "decisionId": "descriptive-place-names",
+      "status": "pending-owner",
+      "affectedIds": [
+        "museum-of-feelings",
+        "corn-monument",
+        "desire-park",
+        "diamond-dogs"
+      ],
+      "dimension": "meaningful-name/wordplay approval",
+      "finding": "Concrete Thai recommendation and alternatives supplied in decisions.json; owner approval absent. Proposed rendering is not final acceptance."
+    },
+    {
+      "decisionId": "descriptive-gang-names",
+      "status": "pending-owner",
+      "affectedIds": [
+        "red-masks",
+        "snow-warriors",
+        "wheels-of-empire",
+        "traveling-circus",
+        "guardian-angels",
+        "flesh-and-bone"
+      ],
+      "dimension": "meaningful-name/wordplay approval",
+      "finding": "Concrete Thai recommendation and alternatives supplied in decisions.json; owner approval absent. Proposed rendering is not final acceptance."
+    }
+  ],
+  "note": "Explicit affected-entry index for owner choices referenced in review-layer1.json. Does not replace or alter the completed read receipt."
+}

@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "locale": "id",
+  "game": "this-is-the-police",
+  "status": "needs-owner-decisions",
+  "entries": 80,
+  "recordedAt": "2026-10-20T19:00:39.304128+00:00",
+  "versions": {
+    "sourcePath": "/Users/antonkrutov/Desktop/This is police/tasks/glossaries/runs/parallel-sol-20261021/source-80.json",
+    "sourceRawSha256": "f763ac1a3cc869a123464834b35687c1d3e1d23b37758eb98b7579b8043e28cd",
+    "sourceFingerprint": "1ac8f64c523d866e6af1b579d1b23256c5bdc0bc0405fb331ba46079f70c38da",
+    "targetPath": "/Users/antonkrutov/Desktop/This is police/source/locales/id/glossary-translations.json",
+    "targetRawSha256": "48f6c324eb94997fcbf225ccd78aa47f5fd7d2ce039e0cf981c2e6f346e41e24",
+    "decisionsRawSha256": "f72bd4136097fa572c60f1cc7708e379eb46831e0f5bcabbdbe61e101344c80e",
+    "protocolHashes": {
+      "/Users/antonkrutov/.codex/skills/vn-glossary-localize/SKILL.md": "598a69706c03719df629a0edcfd325413e102708ddadca130352eca5e150b621",
+      "/Users/antonkrutov/.codex/skills/vn-glossary-localize/references/COMMON.md": "39597ff18ac3f69a16b9c7eab43b0164690f7abac4933f23ef8c66de6aa2ac2a",
+      "/Users/antonkrutov/.codex/skills/vn-glossary-localize/references/WORKFLOW.md": "fa9ff8481a67043e491efc5078e83a0846d6f061a6497f0654e50f313d5f86ac",
+      "/Users/antonkrutov/Desktop/SiteForMods/docs/GLOSSARY-WORKFLOW.md": "ff539799f9791a10fc9a498b7afec98a95de6e53bfa1fa989af0828d9df6604a",
+      "/Users/antonkrutov/Desktop/SiteForMods/tools/codex-skills/shared/GLOSSARY-REVIEW.md": "5319d645d57ec7abc0c2b136d42ce4d2b14ce1e7f2e64a621bc64d62d63ef03a"
+    }
+  },
+  "artifact": "/Users/antonkrutov/Desktop/This is police/source/locales/id/glossary-translations.json",
+  "decisions": "/Users/antonkrutov/Desktop/This is police/source/locales/id/decisions.json",
+  "pendingDecisions": [
+    "copcake",
+    "original-dentist",
+    "jackass-comic",
+    "pagangsters",
+    "chaffee-house",
+    "desire-park",
+    "diamond-dogs",
+    "red-masks",
+    "keylesses",
+    "the-church-gang",
+    "snow-warriors",
+    "wheels-of-empire",
+    "uterus-magna",
+    "traveling-circus",
+    "guardian-angels",
+    "flesh-and-bone",
+    "freeburg-tribune"
+  ],
+  "pendingAffectedIds": [
+    "chaffee-house",
+    "desire-park",
+    "diamond-dogs",
+    "freeburg-tribune",
+    "red-masks",
+    "keylesses",
+    "the-church-gang",
+    "snow-warriors",
+    "pagangsters",
+    "wheels-of-empire",
+    "uterus-magna",
+    "traveling-circus",
+    "guardian-angels",
+    "flesh-and-bone",
+    "ethan-palmer",
+    "original-dentist",
+    "jordan-dawson",
+    "bishop-of-freeburg",
+    "church-institution",
+    "copcake",
+    "jackass-comic"
+  ],
+  "reviews": [
+    {
+      "layer": 1,
+      "path": "/Users/antonkrutov/Desktop/This is police/source/locales/id/review-layer1.json",
+      "sha256": "f2c581811c632d6d333d38b44e11df7a16d69d1593689ef1bd6a1f90f043aad6",
+      "fidelityEntries": 80,
+      "nativeLanguageEntries": 80,
+      "fieldsPerEntry": [
+        "term",
+        "meaning"
+      ],
+      "reviewer": "author self-review",
+      "unread": 0,
+      "staleCoverage": 0,
+      "objectiveDefectsRemaining": 0,
+      "pendingOwnerChoices": 17
+    },
+    {
+      "layer": 2,
+      "path": "/Users/antonkrutov/Desktop/This is police/source/locales/id/review-layer2.json",
+      "sha256": "7f537376b47c5662a28fd3e8f0da304180abaf755deb8f616b3ec14427ab032a",
+      "fidelityEntries": 80,
+      "nativeLanguageEntries": 80,
+      "fieldsPerEntry": [
+        "term",
+        "meaning"
+      ],
+      "reviewer": "author self-review",
+      "unread": 0,
+      "staleCoverage": 0,
+      "objectiveDefectsRemaining": 0,
+      "pendingOwnerChoices": 17
+    }
+  ],
+  "corrections": [
+    {
+      "id": "lana-berman",
+      "field": "meaning",
+      "finding": "Deputy-head phrasing over-specified deputy prosecutor.",
+      "repair": "Wakil jaksa penuntut; retain chief-post aspiration, unidentified caller and Laura distinction."
+    },
+    {
+      "id": "laura-boyd",
+      "field": "meaning",
+      "finding": "Estranged-wife clause was cumbersome.",
+      "repair": "Two concise clauses preserving marriage and estrangement."
+    },
+    {
+      "id": "stripes",
+      "field": "term",
+      "finding": "Setrip Pangkat was awkward.",
+      "repair": "Garis Pangkat; exact Badges retained."
+    },
+    {
+      "id": "job-slot",
+      "field": "meaning",
+      "finding": "Kapasitas pegawai could mean personal ability.",
+      "repair": "Kuota kepegawaian yang diizinkan; retain officer/detective scope."
+    },
+    {
+      "id": "frame",
+      "field": "meaning",
+      "finding": "Gambaran did not explicitly identify the illustration.",
+      "repair": "Ilustrasi; retain correct-panel selection and chronology."
+    },
+    {
+      "id": "pagangsters",
+      "field": "term",
+      "finding": "Gangster Pagan flattened the blend.",
+      "repair": "Propose Pagangster; pending-owner."
+    },
+    {
+      "id": "copcake",
+      "field": "meaning",
+      "finding": "Indirect description did not show the exact English construction.",
+      "repair": "Quote cop/cupcake with Indonesian glosses; adaptation pending-owner."
+    }
+  ],
+  "conceptClosure": {
+    "layer1Ids": [
+      "laura-boyd",
+      "lana-berman",
+      "sally-markham",
+      "prosecutors-office",
+      "hearing",
+      "stripes",
+      "job-slot",
+      "officer",
+      "detective",
+      "atticus-corp",
+      "labor-union",
+      "frame",
+      "investigation",
+      "investigation-trap",
+      "pagangsters",
+      "copcake",
+      "eugene-chaffee",
+      "jack-boyd",
+      "chaffee-house"
+    ],
+    "layer2Ids": [
+      "eleonora-waterbury",
+      "jackass-comic",
+      "copcake",
+      "church-institution",
+      "labor-union",
+      "atticus-corp",
+      "bishop-of-freeburg",
+      "ron-atticus",
+      "jordan-dawson",
+      "original-dentist",
+      "agent-roberts",
+      "agent-avrahami",
+      "steve",
+      "kruchinsky",
+      "ethan-palmer",
+      "martin-stett",
+      "emma",
+      "flesh-and-bone",
+      "guardian-angels",
+      "traveling-circus",
+      "uterus-magna",
+      "wheels-of-empire",
+      "pagangsters",
+      "snow-warriors",
+      "the-church-gang",
+      "keylesses",
+      "atala-funeral-home",
+      "red-masks",
+      "freeburg-tribune",
+      "diamond-dogs",
+      "desire-park",
+      "brodvell-asylum",
+      "rubinovich-casino",
+      "bank-of-freeburg",
+      "atticus-tower",
+      "corn-monument",
+      "museum-of-feelings",
+      "university-of-freeburg",
+      "st-johns-cathedral",
+      "chaffee-house",
+      "iago-stadium",
+      "mercutio-pond",
+      "water-assaulter",
+      "breacher",
+      "assaulter",
+      "assault-operation",
+      "political-views",
+      "hearing",
+      "investigation-trap",
+      "crime-trap",
+      "mafia-assignment",
+      "municipal-assignment",
+      "informant",
+      "snitch",
+      "frame",
+      "investigation",
+      "job-slot",
+      "paddy-wagon",
+      "swat",
+      "detective",
+      "officer",
+      "stripes",
+      "professionalism",
+      "prosecutors-office",
+      "vargas",
+      "sands",
+      "city-hall",
+      "freeburg",
+      "mr-fry",
+      "eugene-chaffee",
+      "kevin-paulsen",
+      "troy-starr",
+      "lana-berman",
+      "sally-markham",
+      "laura-boyd",
+      "vicus-varga",
+      "christopher-sand",
+      "francis-kendrick",
+      "stewart-rogers",
+      "jack-boyd"
+    ],
+    "notes": [
+      "Dentist checked at original-dentist, ethan-palmer and jordan-dawson: original death reveal, hidden female copycat and mistaken early male profile preserved.",
+      "Gereja checked at gang, institution and bishop without merging the entities.",
+      "All gender/pronoun clauses read separately; male facts do not establish pronouns, and feminine pronouns do not establish Waterbury’s gender.",
+      "Every concept occurrence and cross-reference inspected in full readings, not merely exact-term search.",
+      "Professionalism remains a statistic; staffing capacity and promotion marks distinct. Cepu is the informal paid internal source; Informan the broader intelligence source."
+    ]
+  },
+  "checks": {
+    "canonicalGuide": "Successfully read earlier in this assignment.",
+    "canonicalWork": {
+      "command": "vnrevival glossary work this-is-the-police id",
+      "exitCode": 1,
+      "result": "80 source entries; canonical id layer has 0 entries, expected before coordinator integration. Isolated output is not integrated."
+    },
+    "isolatedStructure": {
+      "result": "passed",
+      "checks": [
+        "strict duplicate-key rejection",
+        "only id root",
+        "exact 80 IDs in source order",
+        "only nonempty term and meaning fields",
+        "source raw hash matches",
+        "all decision references resolve",
+        "quoted internal identifiers present"
+      ],
+      "semanticQuality": "not inferred by script"
+    },
+    "canonicalSize": {
+      "result": "info; no size-driven compression indicated",
+      "sourceEntries": 80,
+      "sourceRawTokens": 4314,
+      "sourceReferenceTokens": 2148,
+      "sourceReferenceSha256": "8fdb566e8c9678ba7d86492fee0bdc33b114ad8060d79342c3f2721bf06db45e",
+      "targetRawTokens": 3367,
+      "targetRawBytes": 11659,
+      "previousDraftRawTokens": 3042,
+      "rawTokenDelta": 325,
+      "deltaNote": "Includes indentation reserialization and seven repairs; not request usage.",
+      "tokenizer": {
+        "package": "js-tiktoken",
+        "version": "1.0.21",
+        "encoding": "o200k_base"
+      }
+    },
+    "receiptPreparation": "First serialization attempt stopped before writing any receipts because the protocol path omitted references/. Exact skill links resolved and corrected; no target changes or repeated semantic review claimed."
+  },
+  "usage": {
+    "inputTokens": null,
+    "cachedInputTokens": null,
+    "outputTokens": null,
+    "totalTokens": null,
+    "status": "unknown; per-request telemetry not exposed",
+    "agents": "none used"
+  },
+  "remainingGaps": [
+    "Owner selection for 17 proposed meaningful-name decisions.",
+    "Coordinator integration and canonical locale validation after decisions."
+  ],
+  "scope": "Only assigned locale directory written. No shared translations, Git, publication, production operations, deployment, extra model calls or source expansion."
+}

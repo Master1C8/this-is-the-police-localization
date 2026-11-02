@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "locale": "ar",
+  "sourceRawSha256": "f763ac1a3cc869a123464834b35687c1d3e1d23b37758eb98b7579b8043e28cd",
+  "sourceFingerprint": "1ac8f64c523d866e6af1b579d1b23256c5bdc0bc0405fb331ba46079f70c38da",
+  "authority": "Owner selected the exact curated 80-entry English source on 2026-10-21. No approval of Arabic meaningful-name choices has been supplied. These are concrete proposals for coordinator batching, not accepted decisions.",
+  "decisions": [
+    {
+      "id": "copcake", "status": "pending-owner", "affectedIds": ["copcake"],
+      "sourceTerm": "copcake", "sourceMeaning": "Chaffee's affectionate name for Jack; explicitly acknowledged cop/cupcake wordplay.",
+      "proposed": "شرطيكة",
+      "alternatives": [{"term":"كب كيك الشرطة","tradeoff":"Transparent police/cupcake combination, but a phrase rather than a compact blended nickname."},{"term":"كوبكيك","tradeoff":"Resembles the source sound but does not convey the Arabic word for a police officer; weak without explanation."}],
+      "recommendation": "Use شرطيكة, an intentionally coined blend of شرطي and كيكة. Keep the meaning's explicit cop/cupcake explanation. This adapts the small-cake image rather than pretending the Arabic coinage literally contains the English words.",
+      "tradeoff": "Compact affectionate wordplay and a recognizable police root; the invented ending may need owner approval for tone and readability. No claim of an established Arabic idiom."
+    },
+    {
+      "id": "original-dentist", "status": "pending-owner", "affectedIds": ["original-dentist","ethan-palmer","jordan-dawson"],
+      "sourceTerm": "The Dentist", "sourceMeaning": "Occupational epithet of the original male serial killer, distinct from the Freeburg copycat; death revealed later.",
+      "proposed": "طبيب الأسنان",
+      "alternatives": [{"term":"طبيب أسنان","tradeoff":"Same occupation but indefinite, making it less recognizable as a specific epithet."},{"term":"دكتور الأسنان","tradeoff":"Colloquially familiar but less consistent with the formal Arabic register."}],
+      "recommendation": "Use the definite طبيب الأسنان throughout all three entries. Keep quotation marks where the alias appears in a description.",
+      "tradeoff": "Preserves the occupational image and epithet function without inventing a professional credential or changing the original/copycat distinction. The ordinary phrase is also a job title; context must retain its alias function."
+    },
+    {
+      "id": "jackass-comic", "status": "pending-owner", "affectedIds": ["jackass-comic"],
+      "sourceTerm": "The Jackass", "sourceMeaning": "In-game comic title with the insulting donkey/fool sense.",
+      "proposed": "الحمار",
+      "alternatives": [{"term":"الأحمق","tradeoff":"Preserves the insult but removes the donkey image."},{"term":"الحمار الأحمق","tradeoff":"Makes both senses explicit but adds an adjective absent from the title."}],
+      "recommendation": "Use الحمار as the title; Arabic supports both the animal and an insulting reference to a fool.",
+      "tradeoff": "Retains both evidenced senses in a concise title. No unsupported claim of a pun on Jack's name or any external comic is made."
+    },
+    {
+      "id":"pagangsters", "status":"pending-owner", "affectedIds":["pagangsters"],
+      "sourceTerm":"The Pagangsters", "sourceMeaning":"Gang name blending pagan and gangsters.",
+      "proposed":"عصابة الوثنيين",
+      "alternatives":[{"term":"وثنصابة","tradeoff":"Experimental blend of وثن and عصابة; compact but unfamiliar and difficult to parse as people."},{"term":"الوثنيون المجرمون","tradeoff":"Clearly denotes pagan criminals but weakens the specific gang sense and loses the blend."}],
+      "recommendation":"Use عصابة الوثنيين for clear meaning and retain the explicit source-blend explanation in the meaning.",
+      "tradeoff":"Preserves both concepts and a single gang, but does not reproduce the source's one-word morphology. The coined alternative is offered for consideration, not claimed to be an Arabic word."
+    },
+    {
+      "id":"chaffee-house", "status":"pending-owner", "affectedIds":["chaffee-house"],
+      "sourceTerm":"Chaffee House Restaurant", "sourceMeaning":"Named restaurant and finale assault target.",
+      "proposed":"مطعم بيت تشافي", "alternatives":[{"term":"مطعم دار تشافي","tradeoff":"More formal use of house; equally keeps the restaurant label."}],
+      "recommendation":"Use مطعم بيت تشافي; بيت is direct and natural in a restaurant name.", "tradeoff":"Translates House as part of the name without turning the location into a residence."
+    },
+    {
+      "id":"museum-of-feelings", "status":"pending-owner", "affectedIds":["museum-of-feelings"],
+      "sourceTerm":"Museum of Feelings and Fine Art", "sourceMeaning":"Freeburg museum; both named components belong in the title.",
+      "proposed":"متحف المشاعر والفنون الجميلة", "alternatives":[{"term":"متحف الأحاسيس والفنون الجميلة","tradeoff":"أحاسيس can emphasize sensations, whereas مشاعر more directly conveys feelings."}],
+      "recommendation":"Use متحف المشاعر والفنون الجميلة, preserving both components.", "tradeoff":"Direct semantic title; no additional artistic allusion is asserted."
+    },
+    {
+      "id":"corn-monument", "status":"pending-owner", "affectedIds":["corn-monument"],
+      "sourceTerm":"Corn Monument", "sourceMeaning":"Freeburg landmark bearing this name.",
+      "proposed":"نصب الذرة", "alternatives":[{"term":"نصب الذرة التذكاري","tradeoff":"A conventional rendering of monument but adds an explicitly commemorative implication."}],
+      "recommendation":"Use نصب الذرة, concise and faithful to the named object.", "tradeoff":"No invented background or symbolism for the corn image."
+    },
+    {
+      "id":"desire-park", "status":"pending-owner", "affectedIds":["desire-park"],
+      "sourceTerm":"Desire Park", "sourceMeaning":"Named Freeburg park.",
+      "proposed":"حديقة الرغبة", "alternatives":[{"term":"حديقة الأماني","tradeoff":"Softer and idiomatic, but shifts desire toward wishes."}],
+      "recommendation":"Use حديقة الرغبة for the direct semantic name.", "tradeoff":"Retains the broad desire concept without assigning a specific motive or interpretation."
+    },
+    {
+      "id":"diamond-dogs", "status":"pending-owner", "affectedIds":["diamond-dogs"],
+      "sourceTerm":"Diamond Dogs State Penitentiary", "sourceMeaning":"Named prison; the title contains Diamond Dogs and State Penitentiary.",
+      "proposed":"سجن الولاية «كلاب الألماس»", "alternatives":[{"term":"سجن الولاية «الكلاب الماسية»","tradeoff":"More adjectival and compact, but suggests diamond-like dogs rather than the source's open noun compound."}],
+      "recommendation":"Use سجن الولاية «كلاب الألماس», separating institution type from quoted name.", "tradeoff":"Preserves the literal dog/diamond images without asserting an external cultural reference."
+    },
+    {
+      "id":"red-masks", "status":"pending-owner", "affectedIds":["red-masks"],
+      "sourceTerm":"The Red Masks", "sourceMeaning":"Criminal gang name.",
+      "proposed":"الأقنعة الحمراء", "alternatives":[{"term":"ذوو الأقنعة الحمراء","tradeoff":"Clarifies people wearing masks but introduces that interpretation into the title."}],
+      "recommendation":"Use الأقنعة الحمراء, retaining the plural and color.", "tradeoff":"The gang identity is supplied by the meaning rather than adding an unwitnessed description of its members."
+    },
+    {
+      "id":"atala-funeral-home", "status":"pending-owner", "affectedIds":["atala-funeral-home"],
+      "sourceTerm":"Atala Funeral Home", "sourceMeaning":"Funeral business and criminal gang name.",
+      "proposed":"دار أتالا للجنائز", "alternatives":[{"term":"مؤسسة أتالا لخدمات الجنائز","tradeoff":"Explicit business sense but a longer, less name-like rendering."}],
+      "recommendation":"Use دار أتالا للجنائز for both name uses; retain the two functions in the meaning.", "tradeoff":"Renders the business descriptor idiomatically without inventing an etymology for Atala."
+    },
+    {
+      "id":"keylesses", "status":"pending-owner", "affectedIds":["keylesses"],
+      "sourceTerm":"Keylesses", "sourceMeaning":"Criminal gang name with a visible keyless formation; no further etymology supplied.",
+      "proposed":"بلا مفاتيح", "alternatives":[{"term":"عديمو المفاتيح","tradeoff":"Explicit plural of people but stiffer as a gang name."}],
+      "recommendation":"Use بلا مفاتيح as an elliptical group name; the meaning explicitly says it is a gang.", "tradeoff":"Natural concise phrase; does not reproduce the unusual English plural ending or invent what the keys signify."
+    },
+    {
+      "id":"the-church-gang", "status":"pending-owner", "affectedIds":["the-church-gang","church-institution","bishop-of-freeburg"],
+      "sourceTerm":"The Church", "sourceMeaning":"Gang sharing a name with a separate religious institution.",
+      "proposed":"الكنيسة", "alternatives":[{"term":"عصابة الكنيسة","tradeoff":"Disambiguates immediately but adds gang to the actual title and weakens the deliberately shared name."}],
+      "recommendation":"Use الكنيسة for both titles, retaining the explicit institution/gang distinction in both meanings and the Bishop's institutional role.", "tradeoff":"Preserves the shared name; contextual disambiguation remains necessary."
+    },
+    {
+      "id":"snow-warriors", "status":"pending-owner", "affectedIds":["snow-warriors"],
+      "sourceTerm":"Snow Warriors", "sourceMeaning":"Criminal gang name.",
+      "proposed":"محاربو الثلج", "alternatives":[{"term":"مقاتلو الثلج","tradeoff":"Natural but focuses on fighters rather than warriors."}],
+      "recommendation":"Use محاربو الثلج with plural human agreement.", "tradeoff":"Literal name; no climate, ethnicity or mythology is inferred."
+    },
+    {
+      "id":"wheels-of-empire", "status":"pending-owner", "affectedIds":["wheels-of-empire"],
+      "sourceTerm":"Wheels of Empire", "sourceMeaning":"Criminal gang name.",
+      "proposed":"عجلات الإمبراطورية", "alternatives":[{"term":"دواليب الإمبراطورية","tradeoff":"Can suggest wheels or machinery but دواليب is regionally ambiguous with cupboards."}],
+      "recommendation":"Use عجلات الإمبراطورية for a widely intelligible literal image.", "tradeoff":"Avoids choosing an unsupported figurative mechanism or historical empire."
+    },
+    {
+      "id":"traveling-circus", "status":"pending-owner", "affectedIds":["traveling-circus"],
+      "sourceTerm":"Traveling Circus", "sourceMeaning":"Criminal gang name.",
+      "proposed":"السيرك المتنقل", "alternatives":[{"term":"السيرك الجوال","tradeoff":"Also natural; slightly more literary emphasis on roaming."}],
+      "recommendation":"Use السيرك المتنقل as the ordinary Arabic phrase.", "tradeoff":"Preserves the circus image without claiming the gang actually operates a circus."
+    },
+    {
+      "id":"guardian-angels", "status":"pending-owner", "affectedIds":["guardian-angels"],
+      "sourceTerm":"Guardian Angels", "sourceMeaning":"Criminal gang name.",
+      "proposed":"الملائكة الحارسة", "alternatives":[{"term":"الملائكة الحراس","tradeoff":"Explicit personal guardians; more strongly humanized masculine plural."}],
+      "recommendation":"Use الملائكة الحارسة as a familiar Arabic expression for the image.", "tradeoff":"Retains the protective angel sense without inventing a religious affiliation."
+    },
+    {
+      "id":"flesh-and-bone", "status":"pending-owner", "affectedIds":["flesh-and-bone"],
+      "sourceTerm":"Flesh and Bone", "sourceMeaning":"Criminal gang name.",
+      "proposed":"لحم وعظم", "alternatives":[{"term":"اللحم والعظم","tradeoff":"Definite form sounds more categorical; same literal components."}],
+      "recommendation":"Use لحم وعظم for a short idiomatic paired phrase.", "tradeoff":"Preserves flesh and bone, without replacing them with the different blood-and-flesh idiom or inventing a metaphor."
+    }
+  ],
+  "recordedRoutineChoices": [
+    {"ids":["freeburg","eugene-chaffee","mercutio-pond","iago-stadium","uterus-magna"],"status":"translator-choice","note":"Use Arabic-script name forms فريبورغ، يوجين تشافي / روبسبيير، بركة مركوتيو، ملعب ياغو، أوتيروس ماغنا. Robespierre uses the conventional Arabic historical name. No additional etymology or allusion is inferred for the other names; Uterus Magna remains a transliteration because the supplied meaning only identifies a gang."},
+    {"ids":["kruchinsky","ron-atticus","agent-avrahami","agent-roberts","bishop-of-freeburg","eleonora-waterbury"],"status":"source-strategy-preserved","note":"Unknown gender and unestablished pronouns remain separate facts. Use nominal role descriptions where both are unknown, no inferred personal pronouns for the agents or bishop, and feminine professional agreement for Waterbury's established she/her without asserting female gender. Keep د. as the unmarked abbreviation of Dr."},
+    {"ids":["stripes","agent-avrahami","agent-roberts"],"status":"source-literals-preserved","note":"Badges, FEDERAL 1 and FEDERAL 2 occur only as quoted exact internal identifiers. All other terms and meanings use Arabic script."}
+  ]
+}

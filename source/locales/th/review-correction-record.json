@@ -1,0 +1,41 @@
+{
+  "previousTargetRawSha256": "37b033398980cf4b11b07f54f9679c92183929dca58801d39d73e75e98efda4d",
+  "currentTargetRawSha256": "c24cac781317de1dc225acc7db862007ffc7a0ebe1cbd30f323087abfa2b975f",
+  "corrections": {
+    "christopher-sand": {
+      "meaning": "ชาย; ใช้สรรพนามชาย หัวหน้าตระกูลอาชญากรแซนด์ที่ตั้งตัวมานานแล้ว พูดเป็นทางการและมีพิธีรีตอง"
+    },
+    "officer": {
+      "meaning": "บุคลากรตำรวจที่ส่งออกปฏิบัติงานตามเหตุที่ได้รับแจ้ง แตกต่างจากตำรวจสืบสวน"
+    },
+    "mafia-assignment": {
+      "meaning": "งานที่ทำให้กับองค์กรอาชญากรรม"
+    },
+    "martin-stett": {
+      "meaning": "ชาย; ใช้สรรพนามชาย รองผู้บัญชาการของแจ็กที่มารับตำแหน่งแทนเคนดริก"
+    },
+    "breacher": {
+      "term": "เจ้าหน้าที่เจาะทางเข้า"
+    },
+    "atticus-tower": {
+      "term": "หอคอยแอตติคัส"
+    },
+    "the-church-gang": {
+      "term": "ศาสนจักร"
+    },
+    "ethan-palmer": {
+      "meaning": "ชาย; ใช้สรรพนามชาย เจ้าหน้าที่รัฐบาลกลางที่สืบสวนคดีฆาตกรรมของ “ทันตแพทย์”"
+    },
+    "jordan-dawson": {
+      "meaning": "หญิง; ใช้สรรพนามหญิง ผู้เลียนแบบที่อยู่เบื้องหลังคดีฆาตกรรมครั้งใหม่ในนาม “ทันตแพทย์” คงการปิดบังตัวตนและข้อสันนิษฐานที่ผิดของผู้สืบสวนในช่วงแรกว่าเป็นชาย"
+    },
+    "snitch": {
+      "term": "สายข่าวในหน่วย"
+    },
+    "copcake": {
+      "meaning": "ชื่อเอ็นดูที่แชฟฟีใช้เรียกแจ็ก เล่นคำผสมเสียง คอป ที่แปลว่า ตำรวจ กับ คัพเค้ก และมีการกล่าวชัดเจนว่าเป็นการเล่นคำ"
+    }
+  },
+  "baselineReceipt": "review-layer1-baseline.json",
+  "note": "All replacement Thai wording authored directly by assigned translator. Script only serializes explicit supplied replacements; no generated translation."
+}

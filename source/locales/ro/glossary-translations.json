@@ -1,0 +1,324 @@
+{
+  "ro": {
+    "jack-boyd": {
+      "term": "Jack Boyd",
+      "meaning": "Bărbat; pronume: el. Personajul jucătorului și șeful poliției din Freeburg; la început tocmai a împlinit șaizeci de ani. Narațiune la persoana întâi, cu un ton aspru și sardonic."
+    },
+    "stewart-rogers": {
+      "term": "Stewart Rogers",
+      "meaning": "Bărbat; pronume: el. Primarul orașului Freeburg; de obicei i se adresează cu formula «domnule primar Rogers»."
+    },
+    "francis-kendrick": {
+      "term": "Francis Kendrick",
+      "meaning": "Bărbat; pronume: el. Adjunctul lui Jack la începutul jocului."
+    },
+    "christopher-sand": {
+      "term": "Christopher G. Sand",
+      "meaning": "Bărbat; pronume: el. Capul familiei mafiote Sand, deja bine înrădăcinată; vorbește formal și ceremonios."
+    },
+    "vicus-varga": {
+      "term": "Vicus Varga",
+      "meaning": "Bărbat; pronume: el. Conducătorul familiei mafiote rivale Varga."
+    },
+    "laura-boyd": {
+      "term": "Laura Boyd",
+      "meaning": "Femeie; pronume: ea. Soția lui Jack; cei doi sunt înstrăinați."
+    },
+    "sally-markham": {
+      "term": "Sally Markham",
+      "meaning": "Femeie; pronume: ea. Mama Laurei; i se adresează cu formula «doamnă Markham»."
+    },
+    "lana-berman": {
+      "term": "Lana Berman",
+      "meaning": "Femeie; pronume: ea. Procuroare adjunctă care aspiră la postul de procuror-șef; inițial, identitatea sa la telefon nu este cunoscută. Nu este Laura Boyd."
+    },
+    "troy-starr": {
+      "term": "Troy Starr",
+      "meaning": "Bărbat; pronume: el. Asistentul primarului Rogers."
+    },
+    "kevin-paulsen": {
+      "term": "Kevin Paulsen",
+      "meaning": "Bărbat; pronume: el. Propus să-l înlocuiască pe Jack ca șef al poliției."
+    },
+    "eugene-chaffee": {
+      "term": "Eugene Chaffee / Robespierre",
+      "meaning": "Bărbat; pronume: el. Adversarul politic al lui Rogers; cunoscut inițial drept Robespierre. Păstrați dezvăluirea identității pentru momentul ulterior prevăzut."
+    },
+    "mr-fry": {
+      "term": "Domnul Fry",
+      "meaning": "Bărbat; pronume: el. Păstrați titlul când este folosit; afacerile sale cu Jack sunt clandestine."
+    },
+    "freeburg": {
+      "term": "Freeburg",
+      "meaning": "Orașul în care se desfășoară jocul."
+    },
+    "city-hall": {
+      "term": "Primăria",
+      "meaning": "Administrația municipală și clădirea acesteia; distingeți instituția de clădirea vizată de asalt când contextul o cere."
+    },
+    "sands": {
+      "term": "Familia Sand",
+      "meaning": "Familia mafiotă a lui Christopher G. Sand."
+    },
+    "vargas": {
+      "term": "Familia Varga",
+      "meaning": "Familia mafiotă a lui Vicus Varga."
+    },
+    "prosecutors-office": {
+      "term": "Parchetul",
+      "meaning": "Autoritatea de urmărire penală."
+    },
+    "professionalism": {
+      "term": "Profesionalism",
+      "meaning": "Indicator al competenței angajatului, nu al conduitei sau al politeții."
+    },
+    "stripes": {
+      "term": "Trese",
+      "meaning": "Însemne de promovare ale angajaților; cheia internă este «Badges»."
+    },
+    "officer": {
+      "term": "Polițist",
+      "meaning": "Angajat al poliției trimis la intervenții; distinct de detectiv."
+    },
+    "detective": {
+      "term": "Detectiv",
+      "meaning": "Angajat al poliției însărcinat cu anchete."
+    },
+    "swat": {
+      "term": "Trupe speciale",
+      "meaning": "Unitate specializată a poliției, trimisă ca sprijin."
+    },
+    "paddy-wagon": {
+      "term": "Dubă de poliție",
+      "meaning": "Vehicul al poliției pentru transportul deținuților."
+    },
+    "job-slot": {
+      "term": "Post",
+      "meaning": "Loc autorizat în schema de personal pentru un polițist sau un detectiv."
+    },
+    "investigation": {
+      "term": "Anchetă",
+      "meaning": "Caz investigat de detectivi, care implică folosirea unor cadre ca probe și identificarea suspecților."
+    },
+    "frame": {
+      "term": "Cadru",
+      "meaning": "Versiune ilustrată a evenimentelor dintr-o anchetă; selectați cadrele corecte și ordonați-le cronologic."
+    },
+    "snitch": {
+      "term": "Turnător",
+      "meaning": "Informator plătit din rândul personalului poliției."
+    },
+    "informant": {
+      "term": "Informator",
+      "meaning": "Sursă de informații pentru o anchetă sau pentru asaltul final."
+    },
+    "municipal-assignment": {
+      "term": "Misiune municipală",
+      "meaning": "Misiune primită de la Primărie."
+    },
+    "mafia-assignment": {
+      "term": "Misiune mafiotă",
+      "meaning": "Misiune îndeplinită pentru crima organizată."
+    },
+    "crime-trap": {
+      "term": "Capcană la intervenție",
+      "meaning": "Serviciu al mafiei care folosește un apel înscenat pentru a întinde o capcană."
+    },
+    "investigation-trap": {
+      "term": "Capcană în anchetă",
+      "meaning": "Serviciu al mafiei care folosește o anchetă pentru a întinde o capcană."
+    },
+    "hearing": {
+      "term": "Audiere",
+      "meaning": "Interogare oficială de către procurori cu privire la o operațiune a poliției."
+    },
+    "political-views": {
+      "term": "Opțiuni politice",
+      "meaning": "Tabăra susținută de angajat în lupta dintre Rogers și Robespierre."
+    },
+    "assault-operation": {
+      "term": "Asalt",
+      "meaning": "Atac tactic planificat în finalul jocului; distinct de categoria de infracțiuni «Agresiune»."
+    },
+    "assaulter": {
+      "term": "Membru al echipei de asalt",
+      "meaning": "Membru al echipei de asalt din finalul jocului."
+    },
+    "breacher": {
+      "term": "Specialist în forțarea accesului",
+      "meaning": "Specialist al echipei de asalt care forțează intrarea."
+    },
+    "water-assaulter": {
+      "term": "Specialist în asalt pe apă",
+      "meaning": "Specialist al echipei de asalt care ajunge pe apă la obiectiv."
+    },
+    "mercutio-pond": {
+      "term": "Iazul Mercuțio",
+      "meaning": "Reper pe harta tactică din finalul jocului."
+    },
+    "iago-stadium": {
+      "term": "Stadionul Iago",
+      "meaning": "Reper pe harta tactică din finalul jocului."
+    },
+    "chaffee-house": {
+      "term": "Restaurantul Casa Chaffee",
+      "meaning": "Restaurantul lui Chaffee și o țintă a asaltului din finalul jocului."
+    },
+    "st-johns-cathedral": {
+      "term": "Catedrala Sfântul Ioan",
+      "meaning": "Catedrală din Freeburg."
+    },
+    "university-of-freeburg": {
+      "term": "Universitatea din Freeburg",
+      "meaning": "Universitate din Freeburg."
+    },
+    "museum-of-feelings": {
+      "term": "Muzeul Sentimentelor și al Artelor Plastice",
+      "meaning": "Muzeu din Freeburg."
+    },
+    "corn-monument": {
+      "term": "Monumentul Porumbului",
+      "meaning": "Reper din Freeburg."
+    },
+    "atticus-tower": {
+      "term": "Turnul Atticus",
+      "meaning": "Clădire cu nume propriu din Freeburg."
+    },
+    "bank-of-freeburg": {
+      "term": "Banca din Freeburg",
+      "meaning": "Bancă cu nume propriu din Freeburg."
+    },
+    "rubinovich-casino": {
+      "term": "Cazinoul Rubinovich",
+      "meaning": "Cazinou cu nume propriu din Freeburg."
+    },
+    "brodvell-asylum": {
+      "term": "Azilul Brodvell",
+      "meaning": "Azil cu nume propriu din Freeburg."
+    },
+    "desire-park": {
+      "term": "Parcul Dorinței",
+      "meaning": "Parc cu nume propriu din Freeburg."
+    },
+    "diamond-dogs": {
+      "term": "Penitenciarul de stat Câinii de Diamant",
+      "meaning": "Închisoare cu nume propriu."
+    },
+    "freeburg-tribune": {
+      "term": "Tribuna din Freeburg",
+      "meaning": "Ziar local."
+    },
+    "red-masks": {
+      "term": "Măștile Roșii",
+      "meaning": "Bandă criminală."
+    },
+    "atala-funeral-home": {
+      "term": "Casa funerară Atala",
+      "meaning": "Firmă de servicii funerare și numele unei bande criminale."
+    },
+    "keylesses": {
+      "term": "Cei fără Chei",
+      "meaning": "Bandă criminală."
+    },
+    "the-church-gang": {
+      "term": "Biserica",
+      "meaning": "Bandă criminală; distingeți în context acest nume de bandă de instituția religioasă."
+    },
+    "snow-warriors": {
+      "term": "Războinicii Zăpezii",
+      "meaning": "Bandă criminală."
+    },
+    "pagangsters": {
+      "term": "Păgângsterii",
+      "meaning": "Bandă criminală; numele îmbină cuvintele «păgân» și «gangsteri»."
+    },
+    "wheels-of-empire": {
+      "term": "Roțile Imperiului",
+      "meaning": "Bandă criminală."
+    },
+    "uterus-magna": {
+      "term": "Uterus Magna",
+      "meaning": "Bandă criminală."
+    },
+    "traveling-circus": {
+      "term": "Circul Ambulant",
+      "meaning": "Bandă criminală."
+    },
+    "guardian-angels": {
+      "term": "Îngerii Păzitori",
+      "meaning": "Bandă criminală."
+    },
+    "flesh-and-bone": {
+      "term": "Carne și Oase",
+      "meaning": "Bandă criminală."
+    },
+    "emma": {
+      "term": "Emma",
+      "meaning": "Femeie; pronume: ea. Secretara lui Jack."
+    },
+    "martin-stett": {
+      "term": "Martin Stett",
+      "meaning": "Bărbat; pronume: el. Adjunctul lui Jack care îl înlocuiește pe Kendrick."
+    },
+    "ethan-palmer": {
+      "term": "Ethan Palmer",
+      "meaning": "Bărbat; pronume: el. Agent federal care anchetează crimele Dentistului."
+    },
+    "kruchinsky": {
+      "term": "Dr. Kruchinsky",
+      "meaning": "Gen și pronume necunoscute; formulări neutre. Profesia: medic; îl are pe Jack în îngrijire."
+    },
+    "steve": {
+      "term": "Steve",
+      "meaning": "Bărbat; pronume: el. Martor al lui Iehova care îl vizitează pe Jack."
+    },
+    "agent-avrahami": {
+      "term": "Agentul Avrahami",
+      "meaning": "Bărbat; pronume nestabilite; referiri neutre. Vorbitor cu eticheta «FEDERAL 1»."
+    },
+    "agent-roberts": {
+      "term": "Agentul Roberts",
+      "meaning": "Bărbat; pronume nestabilite; referiri neutre. Vorbitor cu eticheta «FEDERAL 2»."
+    },
+    "original-dentist": {
+      "term": "Dentistul",
+      "meaning": "Bărbat; pronume: el. Ucigașul în serie original, distinct de persoana din Freeburg care îl imită; moartea sa este dezvăluită abia mai târziu."
+    },
+    "jordan-dawson": {
+      "term": "Jordan Dawson",
+      "meaning": "Femeie; pronume: ea. Imitatoarea din spatele noilor crime ale Dentistului. Păstrați identitatea ascunsă și profilul masculin eronat folosit inițial de anchetatori."
+    },
+    "ron-atticus": {
+      "term": "Ron Atticus",
+      "meaning": "Gen și pronume necunoscute; formulări neutre. Conduce Corporația Atticus."
+    },
+    "bishop-of-freeburg": {
+      "term": "Episcopul de Freeburg",
+      "meaning": "Bărbat; pronume nestabilite; formulări neutre. Persoană de contact din partea Bisericii, care oferă servicii religioase."
+    },
+    "atticus-corp": {
+      "term": "Corporația Atticus",
+      "meaning": "Corporație care oferă misiuni, sprijin cu personal și alte servicii."
+    },
+    "labor-union": {
+      "term": "Sindicatul",
+      "meaning": "Organizație care oferă servicii legate de angajarea în poliție și de politică."
+    },
+    "church-institution": {
+      "term": "Biserica",
+      "meaning": "Instituție religioasă care oferă servicii prin Episcopul de Freeburg; distinctă de banda cu același nume."
+    },
+    "copcake": {
+      "term": "polițibrioșă",
+      "meaning": "Alintul folosit de Chaffee pentru Jack; joc de cuvinte recunoscut explicit, între «cop» (polițist) și «cupcake» (brioșă cu cremă)."
+    },
+    "jackass-comic": {
+      "term": "Măgarul",
+      "meaning": "Titlul unei benzi desenate din joc; păstrați funcția de titlu și sensul insultător de măgar sau prost."
+    },
+    "eleonora-waterbury": {
+      "term": "Dr. Eleonora Waterbury",
+      "meaning": "Gen nestabilit; pronume: ea. Profesia: psiholog; îi administrează testul lui Jack. Păstrați titlul Dr."
+    }
+  }
+}

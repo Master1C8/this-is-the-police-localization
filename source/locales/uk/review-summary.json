@@ -1,0 +1,242 @@
+{
+  "locale": "uk",
+  "status": "needs-owner-decisions",
+  "entries": 80,
+  "recordedAt": "2026-10-20T19:00:43.368757+00:00",
+  "scope": "Exact owner-selected curated English 80-entry universe. Worker output only; no integration or publication.",
+  "source": {
+    "path": "/Users/antonkrutov/Desktop/This is police/tasks/glossaries/runs/parallel-sol-20261021/source-80.json",
+    "sha256": "f763ac1a3cc869a123464834b35687c1d3e1d23b37758eb98b7579b8043e28cd",
+    "cliFingerprint": "1ac8f64c523d866e6af1b579d1b23256c5bdc0bc0405fb331ba46079f70c38da"
+  },
+  "target": {
+    "path": "/Users/antonkrutov/Desktop/This is police/source/locales/uk/glossary-translations.json",
+    "sha256": "79f2a930fd4544b5cd463aa5b2fef19b2e72811d93e6c62ba12fb0c72931e2fe"
+  },
+  "artifacts": [
+    {
+      "file": "glossary-translations.json",
+      "sha256": "79f2a930fd4544b5cd463aa5b2fef19b2e72811d93e6c62ba12fb0c72931e2fe"
+    },
+    {
+      "file": "decisions.json",
+      "sha256": "ae589bab247d5e6a8a7e14853152452507e585e844925cad8f1d020ef3846204"
+    },
+    {
+      "file": "review-layer1.json",
+      "sha256": "d29525ac3d97a58e6043d3e5c1e37de957eee92038e0823459ee3f2cd3ea3e8a"
+    },
+    {
+      "file": "review-layer2.json",
+      "sha256": "83df789ad8cb6b6979ffd71663d00da4d9c4668072b732cd1f3a01c0fba233a6"
+    }
+  ],
+  "coverage": {
+    "sourceIds": [
+      "jack-boyd",
+      "stewart-rogers",
+      "francis-kendrick",
+      "christopher-sand",
+      "vicus-varga",
+      "laura-boyd",
+      "sally-markham",
+      "lana-berman",
+      "troy-starr",
+      "kevin-paulsen",
+      "eugene-chaffee",
+      "mr-fry",
+      "freeburg",
+      "city-hall",
+      "sands",
+      "vargas",
+      "prosecutors-office",
+      "professionalism",
+      "stripes",
+      "officer",
+      "detective",
+      "swat",
+      "paddy-wagon",
+      "job-slot",
+      "investigation",
+      "frame",
+      "snitch",
+      "informant",
+      "municipal-assignment",
+      "mafia-assignment",
+      "crime-trap",
+      "investigation-trap",
+      "hearing",
+      "political-views",
+      "assault-operation",
+      "assaulter",
+      "breacher",
+      "water-assaulter",
+      "mercutio-pond",
+      "iago-stadium",
+      "chaffee-house",
+      "st-johns-cathedral",
+      "university-of-freeburg",
+      "museum-of-feelings",
+      "corn-monument",
+      "atticus-tower",
+      "bank-of-freeburg",
+      "rubinovich-casino",
+      "brodvell-asylum",
+      "desire-park",
+      "diamond-dogs",
+      "freeburg-tribune",
+      "red-masks",
+      "atala-funeral-home",
+      "keylesses",
+      "the-church-gang",
+      "snow-warriors",
+      "pagangsters",
+      "wheels-of-empire",
+      "uterus-magna",
+      "traveling-circus",
+      "guardian-angels",
+      "flesh-and-bone",
+      "emma",
+      "martin-stett",
+      "ethan-palmer",
+      "kruchinsky",
+      "steve",
+      "agent-avrahami",
+      "agent-roberts",
+      "original-dentist",
+      "jordan-dawson",
+      "ron-atticus",
+      "bishop-of-freeburg",
+      "atticus-corp",
+      "labor-union",
+      "church-institution",
+      "copcake",
+      "jackass-comic",
+      "eleonora-waterbury"
+    ],
+    "fields": [
+      "term",
+      "meaning"
+    ],
+    "layers": [
+      {
+        "layer": 1,
+        "bilingualEntries": 80,
+        "separateNativeEntries": 80,
+        "reviewer": "author self-review"
+      },
+      {
+        "layer": 2,
+        "bilingualEntries": 80,
+        "separateNativeEntries": 80,
+        "reviewer": "author self-review"
+      }
+    ],
+    "totalFieldReads": 640,
+    "note": "Two complete layers, each with a bilingual read and a separate target-language read. Counts describe actual reads, not a semantic result inferred from a validator."
+  },
+  "corrections": [
+    {
+      "ids": [
+        "christopher-sand",
+        "vicus-varga"
+      ],
+      "detail": "Restored established status and rival crime-family sense without replacing them with influential or hostile."
+    },
+    {
+      "ids": [
+        "laura-boyd"
+      ],
+      "detail": "Repaired Ukrainian agreement in estranged-wife description without asserting divorce or separation."
+    },
+    {
+      "ids": [
+        "lana-berman"
+      ],
+      "detail": "Replaced intentional anonymous calling with unidentified caller status."
+    },
+    {
+      "ids": [
+        "original-dentist"
+      ],
+      "detail": "Removed premature feminine copycat reference; kept original/copycat distinction and delayed death disclosure."
+    },
+    {
+      "ids": [
+        "atticus-tower",
+        "bank-of-freeburg",
+        "rubinovich-casino",
+        "brodvell-asylum",
+        "desire-park",
+        "diamond-dogs"
+      ],
+      "detail": "Replaced unnatural named-entity calque with native wording retaining the named status."
+    },
+    {
+      "ids": [
+        "eleonora-waterbury"
+      ],
+      "detail": "Made psychology role explicit while retaining gender unestablished and she/her evidence separately."
+    }
+  ],
+  "secondLayerCorrections": [],
+  "objectiveFindingsRemaining": [],
+  "pendingDecisions": [
+    "copcake",
+    "original-dentist",
+    "jackass-comic",
+    "pagangsters",
+    "keylesses",
+    "chaffee-house",
+    "museum-of-feelings",
+    "corn-monument",
+    "desire-park",
+    "diamond-dogs",
+    "freeburg-tribune",
+    "red-masks",
+    "the-church-gang",
+    "snow-warriors",
+    "wheels-of-empire",
+    "traveling-circus",
+    "guardian-angels",
+    "flesh-and-bone"
+  ],
+  "acceptance": "Owner choices remain pending. No final editorial acceptance claimed.",
+  "checks": [
+    {
+      "check": "Canonical CLI glossary guide",
+      "result": "passed",
+      "exitCode": 0
+    },
+    {
+      "check": "Canonical CLI glossary work this-is-the-police uk",
+      "result": "expected missing canonical locale coverage; isolated target is not integrated",
+      "exitCode": 1
+    },
+    {
+      "check": "Canonical CLI glossary size with exact source and isolated working file",
+      "result": "passed",
+      "exitCode": 0
+    },
+    {
+      "check": "Local duplicate-key, 80-entry ordered ID equality, term/meaning fields, nonempty values, Latin-literal restriction and receipt hash/coverage/decision linkage",
+      "result": "passed",
+      "boundary": "Structural linkage only; does not assess semantic quality"
+    }
+  ],
+  "size": {
+    "tokenizer": "o200k_base",
+    "sourceReferenceTokens": 2148,
+    "sourceRawArtifactTokens": 4314,
+    "sourceRawBytes": 14859,
+    "targetRawArtifactTokens": 4083,
+    "targetRawBytes": 16728,
+    "notice": "info; no compression required",
+    "referenceSizeIsRequestUsage": false
+  },
+  "usage": {
+    "actualRequestTokens": "unknown",
+    "reason": "Per-request telemetry is not exposed in this assignment. Reference token counts are not actual request usage."
+  },
+  "handoff": "Coordinator owns integration and any Git operations. Keep pending names provisional; any owner-selected changes require semantic-closure recheck in both review layers with new immutable receipts."
+}

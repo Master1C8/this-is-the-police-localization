@@ -1,0 +1,192 @@
+{
+  "schemaVersion": 1,
+  "locale": "ro",
+  "game": "this-is-the-police",
+  "status": "needs-owner-decisions",
+  "entries": 80,
+  "source": {
+    "path": "/Users/antonkrutov/Desktop/This is police/tasks/glossaries/runs/parallel-sol-20261021/source-80.json",
+    "sha256": "f763ac1a3cc869a123464834b35687c1d3e1d23b37758eb98b7579b8043e28cd",
+    "canonicalCliFingerprint": "1ac8f64c523d866e6af1b579d1b23256c5bdc0bc0405fb331ba46079f70c38da",
+    "acceptanceBasis": "Owner explicitly selected and published this exact curated 80-entry source; this receipt does not assert acceptance of older source drafts."
+  },
+  "target": {
+    "path": "/Users/antonkrutov/Desktop/This is police/source/locales/ro/glossary-translations.json",
+    "sha256": "c35f4c083c614f5022512ce3043579239cac312d137939dc6070b845ec2d440c"
+  },
+  "artifact": "/Users/antonkrutov/Desktop/This is police/source/locales/ro/glossary-translations.json",
+  "decisions": {
+    "path": "/Users/antonkrutov/Desktop/This is police/source/locales/ro/decisions.json",
+    "sha256": "135dda24adcf2dd13eaf996c567e714e3dcbbb064cc07f40c340485788fa4b99",
+    "pendingIds": [
+      "copcake",
+      "original-dentist",
+      "jackass-comic",
+      "pagangsters",
+      "chaffee-house",
+      "museum-of-feelings",
+      "corn-monument",
+      "desire-park",
+      "diamond-dogs",
+      "freeburg-tribune",
+      "red-masks",
+      "atala-funeral-home",
+      "keylesses",
+      "the-church-gang",
+      "snow-warriors",
+      "wheels-of-empire",
+      "uterus-magna",
+      "traveling-circus",
+      "guardian-angels",
+      "flesh-and-bone"
+    ],
+    "pendingCount": 20
+  },
+  "reviews": [
+    {
+      "layer": 1,
+      "path": "/Users/antonkrutov/Desktop/This is police/source/locales/ro/review-layer1.json",
+      "sha256": "ad2ce90fc2e263b625f4fdaf070e9b7a820d220d36f2936cfcee7f152346082f",
+      "type": "author-self-review",
+      "fidelityEntries": 80,
+      "nativeReadEntries": 80,
+      "fieldsPerEntry": [
+        "term",
+        "meaning"
+      ],
+      "unreadIds": [],
+      "staleCoverageIds": [],
+      "unresolvedObjectiveFindings": 0,
+      "pendingOwnerChoices": 20
+    },
+    {
+      "layer": 2,
+      "path": "/Users/antonkrutov/Desktop/This is police/source/locales/ro/review-layer2.json",
+      "sha256": "97d276ec6e4c8d67054c4b47c3581081453abc402861ba6f7d484745faba7db5",
+      "type": "author-self-review",
+      "fidelityEntries": 80,
+      "nativeReadEntries": 80,
+      "fieldsPerEntry": [
+        "term",
+        "meaning"
+      ],
+      "unreadIds": [],
+      "staleCoverageIds": [],
+      "unresolvedObjectiveFindings": 0,
+      "pendingOwnerChoices": 20
+    }
+  ],
+  "corrections": [
+    {
+      "id": "laura-boyd",
+      "finding": "Earlier wording assigned estrangement agency to Jack.",
+      "resolution": "Use mutual estrangement without assigning blame or an initiating actor."
+    },
+    {
+      "id": "lana-berman",
+      "finding": "Earlier occupational agreement was less natural for the explicitly female character.",
+      "resolution": "Use procuroare adjunctă; retain the chief-prosecutor post and initial hidden caller identity."
+    },
+    {
+      "id": "kruchinsky",
+      "finding": "Earlier neutral paraphrase weakened the explicit doctor occupation.",
+      "resolution": "Use the neutral profession label Profesia: medic, retaining Dr. and no inferred gender/pronouns."
+    },
+    {
+      "id": "copcake",
+      "finding": "Earlier explanation localized both components without retaining the exact cop/cupcake pair.",
+      "resolution": "Quote cop and cupcake with Romanian glosses; keep the proposal pending owner approval."
+    },
+    {
+      "id": "eleonora-waterbury",
+      "finding": "Earlier neutral paraphrase weakened psychologist and test administration.",
+      "resolution": "Use Profesia: psiholog and îi administrează testul, retaining Dr., established ea and unestablished gender."
+    }
+  ],
+  "conceptClosureChecks": {
+    "genderVsPronouns": [
+      "kruchinsky",
+      "ron-atticus",
+      "eleonora-waterbury",
+      "agent-avrahami",
+      "agent-roberts",
+      "bishop-of-freeburg"
+    ],
+    "identityAndReveal": [
+      "lana-berman",
+      "laura-boyd",
+      "eugene-chaffee",
+      "original-dentist",
+      "ethan-palmer",
+      "jordan-dawson"
+    ],
+    "twoChurches": [
+      "the-church-gang",
+      "church-institution",
+      "bishop-of-freeburg"
+    ],
+    "staffAndInformerSenses": [
+      "professionalism",
+      "stripes",
+      "officer",
+      "detective",
+      "job-slot",
+      "snitch",
+      "informant"
+    ],
+    "assaultAndFrames": [
+      "city-hall",
+      "investigation",
+      "frame",
+      "crime-trap",
+      "investigation-trap",
+      "assault-operation",
+      "assaulter",
+      "breacher",
+      "water-assaulter",
+      "chaffee-house"
+    ],
+    "wordplay": [
+      "copcake",
+      "pagangsters",
+      "jackass-comic"
+    ],
+    "method": "All occurrences, inflections and cross-references were inspected during the complete reads. Dependency-closure reread followed the five corrections; layer 2 reviewed the full final text afresh."
+  },
+  "size": {
+    "tokenizer": "js-tiktoken",
+    "version": "1.0.21",
+    "encoding": "o200k_base",
+    "sourceReferenceTokens": 2148,
+    "sourceReferenceSha256": "8fdb566e8c9678ba7d86492fee0bdc33b114ad8060d79342c3f2721bf06db45e",
+    "sourceRawTokens": 4314,
+    "sourceRawBytes": 14859,
+    "targetRawTokens": 3635,
+    "targetRawBytes": 12043,
+    "notice": "INFO; no size-driven compression indicated.",
+    "previousComparable80EntryVersion": null
+  },
+  "checks": {
+    "canonicalCliGuide": "passed",
+    "canonicalCliWork": "passed; missing canonical ro coverage was expected for isolated worker output",
+    "canonicalCliSize": "passed",
+    "canonicalCliCheck": "passed; verified this-is-the-police 80-entry source fingerprint 1ac8f64c523d866e6af1b579d1b23256c5bdc0bc0405fb331ba46079f70c38da; checks existing shared canonical bundles, not this isolated Romanian artifact",
+    "cliInvocationCorrection": "glossary check this-is-the-police was rejected as unsupported; the documented no-argument glossary check then passed.",
+    "isolatedStructure": "passed: exact locale, 80 IDs in source order, term/meaning fields only, nonempty NFC strings, no bidi controls, decision linkage/proposal parity, quoted protected identifiers",
+    "semanticLimit": "Mechanical scripts check structure and hashes only; editorial claims above refer to actual author reads."
+  },
+  "delivery": {
+    "sharedFilesWritten": false,
+    "gitOperationsPerformed": false,
+    "publicationPerformed": false,
+    "integration": "Coordinator-owned; isolated deliverable only.",
+    "ownerAcceptance": "Pending the recorded meaningful-name choices; no final acceptance claimed."
+  },
+  "requestUsage": {
+    "inputTokens": null,
+    "cachedInputTokens": null,
+    "outputTokens": null,
+    "totalTokens": null,
+    "note": "Per-request telemetry was not exposed to this worker; unknown is not zero. No subagents were used."
+  }
+}

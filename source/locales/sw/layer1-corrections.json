@@ -1,0 +1,86 @@
+{
+  "previousTargetRawSha256": "9eb44a85fdc6d10d0e96c9b160403b9e9084b702045da098d1d41810f7044e7f",
+  "currentTargetRawSha256": "074ab392a0d768630951af963bec0d633aed9949f9e2f833146fc8a80af35fdd",
+  "changed": {
+    "jack-boyd": {
+      "before": {
+        "term": "Jack Boyd",
+        "meaning": "Mwanamume; viwakilishi vya kiume katika chanzo. Mhusika anayechezwa na mchezaji na mkuu wa polisi wa Freeburg, aliyetimiza miaka sitini mwanzoni. Anasimulia kwa nafsi ya kwanza, kwa ukali na kejeli."
+      },
+      "after": {
+        "term": "Jack Boyd",
+        "meaning": "Mwanamume; viwakilishi vya kiume katika chanzo. Mhusika wa mchezaji na mkuu wa polisi wa Freeburg; mwanzoni ametimiza miaka sitini punde. Anasimulia kwa nafsi ya kwanza, kwa ukali na kejeli."
+      }
+    },
+    "eugene-chaffee": {
+      "before": {
+        "term": "Eugene Chaffee / Robespierre",
+        "meaning": "Mwanamume; viwakilishi vya kiume katika chanzo. Mpinzani wa kisiasa wa Rogers; mwanzoni anajulikana kama Robespierre. Hifadhi ufichuzi wa utambulisho wake kwa wakati wake wa baadaye."
+      },
+      "after": {
+        "term": "Eugene Chaffee / Robespierre",
+        "meaning": "Mwanamume; viwakilishi vya kiume katika chanzo. Mpinzani wa kisiasa wa Rogers; mwanzoni anajulikana kama Robespierre. Utambulisho wake ufichuliwe baadaye tu."
+      }
+    },
+    "freeburg": {
+      "before": {
+        "term": "Freeburg",
+        "meaning": "Jiji ambamo mchezo unatokea."
+      },
+      "after": {
+        "term": "Freeburg",
+        "meaning": "Jiji ambamo matukio ya mchezo yanatokea."
+      }
+    },
+    "museum-of-feelings": {
+      "before": {
+        "term": "Makumbusho ya Hisia na Sanaa Nzuri",
+        "meaning": "Makumbusho ya Freeburg."
+      },
+      "after": {
+        "term": "Makumbusho ya Hisia na Sanaa za Urembo",
+        "meaning": "Makumbusho ya Freeburg."
+      }
+    },
+    "red-masks": {
+      "before": {
+        "term": "Vinyago Vyekundu",
+        "meaning": "Genge la wahalifu."
+      },
+      "after": {
+        "term": "Barakoa Nyekundu",
+        "meaning": "Genge la wahalifu."
+      }
+    },
+    "snow-warriors": {
+      "before": {
+        "term": "Mashujaa wa Theluji",
+        "meaning": "Genge la wahalifu."
+      },
+      "after": {
+        "term": "Wapiganaji wa Theluji",
+        "meaning": "Genge la wahalifu."
+      }
+    },
+    "martin-stett": {
+      "before": {
+        "term": "Martin Stett",
+        "meaning": "Mwanamume; viwakilishi vya kiume katika chanzo. Naibu anayechukua nafasi ya Kendrick kwa Jack."
+      },
+      "after": {
+        "term": "Martin Stett",
+        "meaning": "Mwanamume; viwakilishi vya kiume katika chanzo. Naibu mpya wa Jack baada ya Kendrick."
+      }
+    },
+    "jackass-comic": {
+      "before": {
+        "term": "Punda",
+        "meaning": "Jina la katuni ndani ya mchezo; hifadhi matumizi yake kama jina la kazi na maana yake ya tusi la punda au mpumbavu."
+      },
+      "after": {
+        "term": "Punda",
+        "meaning": "Jina la kazi ya vibonzo ndani ya mchezo; hifadhi matumizi yake kama jina la kazi na maana yake ya tusi la punda au mpumbavu."
+      }
+    }
+  }
+}

@@ -1,0 +1,324 @@
+{
+  "sw": {
+    "jack-boyd": {
+      "term": "Jack Boyd",
+      "meaning": "Mwanamume; viwakilishi vya kiume katika chanzo. Mhusika wa mchezaji na mkuu wa polisi wa Freeburg; mwanzoni ametimiza miaka sitini punde. Anasimulia kwa nafsi ya kwanza, kwa ukali na kejeli."
+    },
+    "stewart-rogers": {
+      "term": "Stewart Rogers",
+      "meaning": "Mwanamume; viwakilishi vya kiume katika chanzo. Meya wa Freeburg; kwa kawaida huitwa Meya Rogers."
+    },
+    "francis-kendrick": {
+      "term": "Francis Kendrick",
+      "meaning": "Mwanamume; viwakilishi vya kiume katika chanzo. Naibu wa Jack mwanzoni."
+    },
+    "christopher-sand": {
+      "term": "Christopher G. Sand",
+      "meaning": "Mwanamume; viwakilishi vya kiume katika chanzo. Mkuu wa familia ya kihalifu ya Sand yenye mizizi imara; huzungumza kwa lugha rasmi yenye taratibu nyingi za heshima."
+    },
+    "vicus-varga": {
+      "term": "Vicus Varga",
+      "meaning": "Mwanamume; viwakilishi vya kiume katika chanzo. Kiongozi wa familia pinzani ya kihalifu ya Varga."
+    },
+    "laura-boyd": {
+      "term": "Laura Boyd",
+      "meaning": "Mwanamke; viwakilishi vya kike katika chanzo. Mke wa Jack ambaye ametengana naye."
+    },
+    "sally-markham": {
+      "term": "Sally Markham",
+      "meaning": "Mwanamke; viwakilishi vya kike katika chanzo. Mama wa Laura; huitwa Bi. Markham."
+    },
+    "lana-berman": {
+      "term": "Lana Berman",
+      "meaning": "Mwanamke; viwakilishi vya kike katika chanzo. Naibu mwendesha mashtaka anayetaka cheo cha mwendesha mashtaka mkuu; mwanzoni ni mpigaji simu asiyejulikana. Ni mtu tofauti na Laura Boyd."
+    },
+    "troy-starr": {
+      "term": "Troy Starr",
+      "meaning": "Mwanamume; viwakilishi vya kiume katika chanzo. Msaidizi wa Meya Rogers."
+    },
+    "kevin-paulsen": {
+      "term": "Kevin Paulsen",
+      "meaning": "Mwanamume; viwakilishi vya kiume katika chanzo. Anapendekezwa kuchukua nafasi ya Jack kama mkuu wa polisi."
+    },
+    "eugene-chaffee": {
+      "term": "Eugene Chaffee / Robespierre",
+      "meaning": "Mwanamume; viwakilishi vya kiume katika chanzo. Mpinzani wa kisiasa wa Rogers; mwanzoni anajulikana kama Robespierre. Utambulisho wake ufichuliwe baadaye tu."
+    },
+    "mr-fry": {
+      "term": "Bw. Fry",
+      "meaning": "Mwanamume; viwakilishi vya kiume katika chanzo. Hifadhi cheo chake kinapotumiwa; shughuli zake na Jack ni za siri."
+    },
+    "freeburg": {
+      "term": "Freeburg",
+      "meaning": "Jiji ambamo matukio ya mchezo yanatokea."
+    },
+    "city-hall": {
+      "term": "Halmashauri ya Jiji",
+      "meaning": "Serikali ya jiji na jengo lake; tofautisha taasisi na jengo linalolengwa kwa shambulio inapohitajika katika muktadha."
+    },
+    "sands": {
+      "term": "Familia ya Sand",
+      "meaning": "Familia ya kihalifu ya Christopher G. Sand."
+    },
+    "vargas": {
+      "term": "Familia ya Varga",
+      "meaning": "Familia ya kihalifu ya Vicus Varga."
+    },
+    "prosecutors-office": {
+      "term": "Ofisi ya Mwendesha Mashtaka",
+      "meaning": "Mamlaka ya kuendesha mashtaka ya umma."
+    },
+    "professionalism": {
+      "term": "Umahiri",
+      "meaning": "Kipimo cha uwezo wa mfanyakazi, si tabia wala adabu."
+    },
+    "stripes": {
+      "term": "Alama za Kupandishwa Cheo",
+      "meaning": "Alama za kupandishwa cheo kwa mfanyakazi; ufunguo wa ndani ni «Badges»."
+    },
+    "officer": {
+      "term": "Askari Polisi",
+      "meaning": "Mfanyakazi wa polisi anayetumwa kushughulikia miito; tofauti na mpelelezi."
+    },
+    "detective": {
+      "term": "Mpelelezi",
+      "meaning": "Mfanyakazi wa polisi anayepewa kazi ya upelelezi."
+    },
+    "swat": {
+      "term": "Kikosi Maalumu cha Polisi",
+      "meaning": "Kikosi cha polisi chenye utaalamu maalumu kinachotumwa kutoa msaada."
+    },
+    "paddy-wagon": {
+      "term": "Gari la Polisi la Kusafirisha Wafungwa",
+      "meaning": "Gari la polisi la kusafirisha wafungwa."
+    },
+    "job-slot": {
+      "term": "Nafasi ya Ajira",
+      "meaning": "Nafasi iliyoidhinishwa katika idadi ya askari polisi au wapelelezi wanaoweza kuajiriwa."
+    },
+    "investigation": {
+      "term": "Upelelezi",
+      "meaning": "Kesi ya mpelelezi inayohusisha picha za ushahidi na utambuzi wa mshukiwa."
+    },
+    "frame": {
+      "term": "Picha ya Tukio",
+      "meaning": "Picha inayoonyesha namna matukio yalivyoweza kutokea katika upelelezi; chagua picha sahihi na uzipange kwa mfuatano wa wakati."
+    },
+    "snitch": {
+      "term": "Mtoa Siri wa Kulipwa",
+      "meaning": "Mtoa taarifa anayelipwa miongoni mwa wafanyakazi wa polisi."
+    },
+    "informant": {
+      "term": "Mtoa Taarifa",
+      "meaning": "Chanzo cha taarifa za kiintelijensia kwa upelelezi au shambulio la mwisho."
+    },
+    "municipal-assignment": {
+      "term": "Kazi ya Halmashauri",
+      "meaning": "Kazi kutoka Halmashauri ya Jiji."
+    },
+    "mafia-assignment": {
+      "term": "Kazi ya Mafia",
+      "meaning": "Kazi inayofanywa kwa ajili ya uhalifu uliopangwa."
+    },
+    "crime-trap": {
+      "term": "Mtego wa Uhalifu",
+      "meaning": "Huduma ya mafia inayotumia mwito wa kutengenezwa ili kuweka mtego."
+    },
+    "investigation-trap": {
+      "term": "Mtego wa Upelelezi",
+      "meaning": "Huduma ya mafia inayotumia upelelezi ili kuweka mtego."
+    },
+    "hearing": {
+      "term": "Kikao cha Kuhojiwa",
+      "meaning": "Mahojiano rasmi yanayoendeshwa na waendesha mashtaka kuhusu operesheni ya polisi."
+    },
+    "political-views": {
+      "term": "Mitazamo ya Kisiasa",
+      "meaning": "Upande anaounga mkono mfanyakazi katika mvutano kati ya Rogers na Robespierre."
+    },
+    "assault-operation": {
+      "term": "Shambulio",
+      "meaning": "Shambulio la kimbinu lililopangwa katika mwisho wa mchezo; tofauti na aina ya uhalifu ya Shambulio."
+    },
+    "assaulter": {
+      "term": "Mshambuliaji",
+      "meaning": "Mwanachama wa kikosi cha shambulio la mwisho wa mchezo."
+    },
+    "breacher": {
+      "term": "Mtaalamu wa Kuvunja Njia ya Kuingia",
+      "meaning": "Mtaalamu wa shambulio anayefungua njia ya kuingia kwa nguvu."
+    },
+    "water-assaulter": {
+      "term": "Mshambuliaji wa Majini",
+      "meaning": "Mtaalamu wa shambulio anayetumwa kupitia majini."
+    },
+    "mercutio-pond": {
+      "term": "Bwawa la Mercutio",
+      "meaning": "Alama ya eneo kwenye ramani ya mbinu za shambulio la mwisho wa mchezo."
+    },
+    "iago-stadium": {
+      "term": "Uwanja wa Iago",
+      "meaning": "Alama ya eneo kwenye ramani ya mbinu za shambulio la mwisho wa mchezo."
+    },
+    "chaffee-house": {
+      "term": "Mkahawa wa Nyumba ya Chaffee",
+      "meaning": "Mkahawa wa Chaffee na lengo la shambulio la mwisho wa mchezo."
+    },
+    "st-johns-cathedral": {
+      "term": "Kanisa Kuu la Mtakatifu Yohane",
+      "meaning": "Kanisa kuu la Freeburg."
+    },
+    "university-of-freeburg": {
+      "term": "Chuo Kikuu cha Freeburg",
+      "meaning": "Chuo kikuu cha Freeburg."
+    },
+    "museum-of-feelings": {
+      "term": "Makumbusho ya Hisia na Sanaa za Urembo",
+      "meaning": "Makumbusho ya Freeburg."
+    },
+    "corn-monument": {
+      "term": "Mnara wa Kumbukumbu wa Mahindi",
+      "meaning": "Alama ya eneo katika Freeburg."
+    },
+    "atticus-tower": {
+      "term": "Mnara wa Atticus",
+      "meaning": "Jengo lenye jina hili katika Freeburg."
+    },
+    "bank-of-freeburg": {
+      "term": "Benki ya Freeburg",
+      "meaning": "Benki yenye jina hili katika Freeburg."
+    },
+    "rubinovich-casino": {
+      "term": "Kasino ya Rubinovich",
+      "meaning": "Kasino yenye jina hili katika Freeburg."
+    },
+    "brodvell-asylum": {
+      "term": "Hospitali ya Magonjwa ya Akili ya Brodvell",
+      "meaning": "Hospitali ya magonjwa ya akili yenye jina hili katika Freeburg."
+    },
+    "desire-park": {
+      "term": "Bustani ya Tamaa",
+      "meaning": "Bustani yenye jina hili katika Freeburg."
+    },
+    "diamond-dogs": {
+      "term": "Gereza la Jimbo la Mbwa wa Almasi",
+      "meaning": "Gereza lenye jina hili."
+    },
+    "freeburg-tribune": {
+      "term": "Jukwaa la Freeburg",
+      "meaning": "Gazeti la eneo hili."
+    },
+    "red-masks": {
+      "term": "Barakoa Nyekundu",
+      "meaning": "Genge la wahalifu."
+    },
+    "atala-funeral-home": {
+      "term": "Huduma za Mazishi za Atala",
+      "meaning": "Biashara ya mazishi na jina la genge la wahalifu."
+    },
+    "keylesses": {
+      "term": "Wasio na Funguo",
+      "meaning": "Genge la wahalifu."
+    },
+    "the-church-gang": {
+      "term": "Kanisa",
+      "meaning": "Genge la wahalifu; tofautisha jina la genge hili na taasisi ya kidini kulingana na muktadha."
+    },
+    "snow-warriors": {
+      "term": "Wapiganaji wa Theluji",
+      "meaning": "Genge la wahalifu."
+    },
+    "pagangsters": {
+      "term": "Wapagangsta",
+      "meaning": "Genge la wahalifu; jina linaunganisha maneno yenye maana ya wapagani na majambazi."
+    },
+    "wheels-of-empire": {
+      "term": "Magurudumu ya Dola",
+      "meaning": "Genge la wahalifu."
+    },
+    "uterus-magna": {
+      "term": "Tumbo Kubwa la Uzazi",
+      "meaning": "Genge la wahalifu."
+    },
+    "traveling-circus": {
+      "term": "Sarakasi Inayozunguka",
+      "meaning": "Genge la wahalifu."
+    },
+    "guardian-angels": {
+      "term": "Malaika Walinzi",
+      "meaning": "Genge la wahalifu."
+    },
+    "flesh-and-bone": {
+      "term": "Nyama na Mfupa",
+      "meaning": "Genge la wahalifu."
+    },
+    "emma": {
+      "term": "Emma",
+      "meaning": "Mwanamke; viwakilishi vya kike katika chanzo. Katibu wa Jack."
+    },
+    "martin-stett": {
+      "term": "Martin Stett",
+      "meaning": "Mwanamume; viwakilishi vya kiume katika chanzo. Naibu mpya wa Jack baada ya Kendrick."
+    },
+    "ethan-palmer": {
+      "term": "Ethan Palmer",
+      "meaning": "Mwanamume; viwakilishi vya kiume katika chanzo. Ajenti wa shirikisho anayechunguza mauaji ya Daktari wa Meno."
+    },
+    "kruchinsky": {
+      "term": "Dkt. Kruchinsky",
+      "meaning": "Jinsia na viwakilishi havijulikani; tumia lugha isiyobainisha jinsia. Daktari wa Jack."
+    },
+    "steve": {
+      "term": "Steve",
+      "meaning": "Mwanamume; viwakilishi vya kiume katika chanzo. Shahidi wa Yehova anayemtembelea Jack."
+    },
+    "agent-avrahami": {
+      "term": "Ajenti Avrahami",
+      "meaning": "Mwanamume; viwakilishi havijathibitishwa; tumia marejeo yasiyobainisha jinsia. Mzungumzaji mwenye lebo «FEDERAL 1»."
+    },
+    "agent-roberts": {
+      "term": "Ajenti Roberts",
+      "meaning": "Mwanamume; viwakilishi havijathibitishwa; tumia marejeo yasiyobainisha jinsia. Mzungumzaji mwenye lebo «FEDERAL 2»."
+    },
+    "original-dentist": {
+      "term": "Daktari wa Meno",
+      "meaning": "Mwanamume; viwakilishi vya kiume katika chanzo. Muuaji wa mfululizo wa awali, tofauti na mwigaji wa Freeburg; kifo chake kinafichuliwa baadaye tu."
+    },
+    "jordan-dawson": {
+      "term": "Jordan Dawson",
+      "meaning": "Mwanamke; viwakilishi vya kike katika chanzo. Mwigaji anayehusika na mauaji mapya ya Daktari wa Meno. Hifadhi utambulisho uliofichwa na dhana ya awali ya wachunguzi iliyomwelezea kimakosa kama mwanamume."
+    },
+    "ron-atticus": {
+      "term": "Ron Atticus",
+      "meaning": "Jinsia na viwakilishi havijulikani; tumia lugha isiyobainisha jinsia. Mkuu wa Kampuni ya Atticus."
+    },
+    "bishop-of-freeburg": {
+      "term": "Askofu wa Freeburg",
+      "meaning": "Mwanamume; viwakilishi havijathibitishwa; tumia lugha isiyobainisha jinsia. Mtu wa kuwasiliana naye Kanisani anayetoa huduma za kidini."
+    },
+    "atticus-corp": {
+      "term": "Kampuni ya Atticus",
+      "meaning": "Kampuni inayotoa kazi, msaada wa wafanyakazi na huduma nyingine."
+    },
+    "labor-union": {
+      "term": "Chama cha Wafanyakazi",
+      "meaning": "Shirika linalotoa huduma za ajira za polisi na huduma za kisiasa."
+    },
+    "church-institution": {
+      "term": "Kanisa",
+      "meaning": "Taasisi ya kidini inayotoa huduma kupitia Askofu wa Freeburg; tofauti na genge lenye jina hilohilo."
+    },
+    "copcake": {
+      "term": "poliskeki",
+      "meaning": "Jina la kubembeleza la Chaffee kwa Jack; mchezo wa maneno unaounganisha polisi na keki ndogo, unaotambuliwa wazi kuwa mchezo wa maneno."
+    },
+    "jackass-comic": {
+      "term": "Punda",
+      "meaning": "Jina la kazi ya vibonzo ndani ya mchezo; hifadhi matumizi yake kama jina la kazi na maana yake ya tusi la punda au mpumbavu."
+    },
+    "eleonora-waterbury": {
+      "term": "Dkt. Eleonora Waterbury",
+      "meaning": "Jinsia haijathibitishwa; viwakilishi vya kike katika chanzo. Mwanasaikolojia anayeendesha kipimo cha Jack; hifadhi cheo cha Dkt."
+    }
+  }
+}

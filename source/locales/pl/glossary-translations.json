@@ -1,0 +1,324 @@
+{
+  "pl": {
+    "jack-boyd": {
+      "term": "Jack Boyd",
+      "meaning": "Mężczyzna; zaimki: on/jego. Postać gracza i szef policji we Freeburgu; na początku gry właśnie skończył sześćdziesiąt lat. Szorstka, sardoniczna narracja pierwszoosobowa."
+    },
+    "stewart-rogers": {
+      "term": "Stewart Rogers",
+      "meaning": "Mężczyzna; zaimki: on/jego. Burmistrz Freeburga; zwykle tytułowany burmistrzem Rogersem."
+    },
+    "francis-kendrick": {
+      "term": "Francis Kendrick",
+      "meaning": "Mężczyzna; zaimki: on/jego. Zastępca Jacka na początku gry."
+    },
+    "christopher-sand": {
+      "term": "Christopher G. Sand",
+      "meaning": "Mężczyzna; zaimki: on/jego. Głowa rodziny mafijnej Sandów o ugruntowanej pozycji; mówi formalnie i ceremonialnie."
+    },
+    "vicus-varga": {
+      "term": "Vicus Varga",
+      "meaning": "Mężczyzna; zaimki: on/jego. Przywódca rywalizującej rodziny mafijnej Vargów."
+    },
+    "laura-boyd": {
+      "term": "Laura Boyd",
+      "meaning": "Kobieta; zaimki: ona/jej. Żona Jacka, z którą żyje w rozłące."
+    },
+    "sally-markham": {
+      "term": "Sally Markham",
+      "meaning": "Kobieta; zaimki: ona/jej. Matka Laury; tytułowana panią Markham."
+    },
+    "lana-berman": {
+      "term": "Lana Berman",
+      "meaning": "Kobieta; zaimki: ona/jej. Zastępczyni prokuratora naczelnego ubiegająca się o jego stanowisko; początkowo niezidentyfikowana rozmówczyni telefoniczna. To nie Laura Boyd."
+    },
+    "troy-starr": {
+      "term": "Troy Starr",
+      "meaning": "Mężczyzna; zaimki: on/jego. Asystent burmistrza Rogersa."
+    },
+    "kevin-paulsen": {
+      "term": "Kevin Paulsen",
+      "meaning": "Mężczyzna; zaimki: on/jego. Proponowany następca Jacka na stanowisku szefa policji."
+    },
+    "eugene-chaffee": {
+      "term": "Eugene Chaffee / Robespierre",
+      "meaning": "Mężczyzna; zaimki: on/jego. Polityczny rywal Rogersa; początkowo znany jako Robespierre. Zachować późniejsze ujawnienie tożsamości."
+    },
+    "mr-fry": {
+      "term": "Pan Fry",
+      "meaning": "Mężczyzna; zaimki: on/jego. Zachowywać tytuł, gdy występuje; jego interesy z Jackiem są potajemne."
+    },
+    "freeburg": {
+      "term": "Freeburg",
+      "meaning": "Miasto, w którym rozgrywa się gra."
+    },
+    "city-hall": {
+      "term": "Ratusz",
+      "meaning": "Władze miejskie i ich siedziba; gdy wymaga tego kontekst, odróżniać instytucję od budynku będącego celem szturmu."
+    },
+    "sands": {
+      "term": "Sandowie",
+      "meaning": "Rodzina mafijna Christophera G. Sanda."
+    },
+    "vargas": {
+      "term": "Vargowie",
+      "meaning": "Rodzina mafijna Vicusa Vargi."
+    },
+    "prosecutors-office": {
+      "term": "Prokuratura",
+      "meaning": "Organ oskarżenia publicznego."
+    },
+    "professionalism": {
+      "term": "Profesjonalizm",
+      "meaning": "Statystyka kompetencji pracownika, nie zachowania ani uprzejmości."
+    },
+    "stripes": {
+      "term": "Belki",
+      "meaning": "Oznaczenia awansu pracownika; klucz wewnętrzny to „Badges”."
+    },
+    "officer": {
+      "term": "Policjant",
+      "meaning": "Pracownik policji wysyłany do zgłoszeń; odrębny od śledczego."
+    },
+    "detective": {
+      "term": "Śledczy",
+      "meaning": "Pracownik policji przydzielany do śledztw."
+    },
+    "swat": {
+      "term": "SWAT",
+      "meaning": "Wyspecjalizowany oddział policji wysyłany jako wsparcie."
+    },
+    "paddy-wagon": {
+      "term": "Więźniarka",
+      "meaning": "Policyjny pojazd do przewozu zatrzymanych."
+    },
+    "job-slot": {
+      "term": "Etat",
+      "meaning": "Zatwierdzone miejsce w obsadzie dla policjanta lub śledczego."
+    },
+    "investigation": {
+      "term": "Śledztwo",
+      "meaning": "Sprawa prowadzona przez śledczych, obejmująca kadry dowodowe i identyfikację podejrzanego."
+    },
+    "frame": {
+      "term": "Kadr",
+      "meaning": "Ilustrowana wersja wydarzeń w śledztwie; należy wybrać prawidłowe kadry i ułożyć je chronologicznie."
+    },
+    "snitch": {
+      "term": "Donosiciel",
+      "meaning": "Opłacany informator wśród pracowników policji."
+    },
+    "informant": {
+      "term": "Informator",
+      "meaning": "Źródło informacji na potrzeby śledztwa lub finałowego szturmu."
+    },
+    "municipal-assignment": {
+      "term": "Zlecenie miejskie",
+      "meaning": "Zlecenie od Ratusza."
+    },
+    "mafia-assignment": {
+      "term": "Zlecenie mafijne",
+      "meaning": "Zlecenie wykonywane dla przestępczości zorganizowanej."
+    },
+    "crime-trap": {
+      "term": "Pułapka ze zgłoszeniem",
+      "meaning": "Usługa mafii polegająca na zastawieniu pułapki przez upozorowane zgłoszenie."
+    },
+    "investigation-trap": {
+      "term": "Pułapka śledcza",
+      "meaning": "Usługa mafii polegająca na zastawieniu pułapki z wykorzystaniem śledztwa."
+    },
+    "hearing": {
+      "term": "Przesłuchanie",
+      "meaning": "Formalne przesłuchanie przez prokuratorów dotyczące operacji policyjnej."
+    },
+    "political-views": {
+      "term": "Poglądy polityczne",
+      "meaning": "Strona, po której pracownik opowiada się w walce Rogersa z Robespierre’em."
+    },
+    "assault-operation": {
+      "term": "Szturm",
+      "meaning": "Planowany atak taktyczny w finale; odrębny od kategorii przestępstwa „napaść”."
+    },
+    "assaulter": {
+      "term": "Szturmowiec",
+      "meaning": "Członek zespołu szturmowego w finale."
+    },
+    "breacher": {
+      "term": "Specjalista od forsowania wejść",
+      "meaning": "Specjalista zespołu szturmowego, który siłą otwiera drogę do środka."
+    },
+    "water-assaulter": {
+      "term": "Szturmowiec wodny",
+      "meaning": "Specjalista zespołu szturmowego docierający drogą wodną."
+    },
+    "mercutio-pond": {
+      "term": "Staw Merkucja",
+      "meaning": "Punkt orientacyjny na mapie taktycznej finału."
+    },
+    "iago-stadium": {
+      "term": "Stadion Jagona",
+      "meaning": "Punkt orientacyjny na mapie taktycznej finału."
+    },
+    "chaffee-house": {
+      "term": "Restauracja Dom Chaffee’ego",
+      "meaning": "Restauracja Chaffee’ego i cel szturmu w finale."
+    },
+    "st-johns-cathedral": {
+      "term": "Katedra św. Jana",
+      "meaning": "Katedra we Freeburgu."
+    },
+    "university-of-freeburg": {
+      "term": "Uniwersytet we Freeburgu",
+      "meaning": "Uniwersytet we Freeburgu."
+    },
+    "museum-of-feelings": {
+      "term": "Muzeum Uczuć i Sztuk Pięknych",
+      "meaning": "Muzeum we Freeburgu."
+    },
+    "corn-monument": {
+      "term": "Pomnik Kukurydzy",
+      "meaning": "Punkt orientacyjny we Freeburgu."
+    },
+    "atticus-tower": {
+      "term": "Wieża Atticus",
+      "meaning": "Budynek o własnej nazwie we Freeburgu."
+    },
+    "bank-of-freeburg": {
+      "term": "Bank Freeburga",
+      "meaning": "Bank o własnej nazwie we Freeburgu."
+    },
+    "rubinovich-casino": {
+      "term": "Kasyno Rubinovicha",
+      "meaning": "Kasyno o własnej nazwie we Freeburgu."
+    },
+    "brodvell-asylum": {
+      "term": "Zakład Psychiatryczny Brodvell",
+      "meaning": "Zakład psychiatryczny o własnej nazwie we Freeburgu."
+    },
+    "desire-park": {
+      "term": "Park Pragnień",
+      "meaning": "Park o własnej nazwie we Freeburgu."
+    },
+    "diamond-dogs": {
+      "term": "Stanowy Zakład Karny Diamentowe Psy",
+      "meaning": "Więzienie o własnej nazwie."
+    },
+    "freeburg-tribune": {
+      "term": "Trybuna Freeburga",
+      "meaning": "Lokalna gazeta."
+    },
+    "red-masks": {
+      "term": "Czerwone Maski",
+      "meaning": "Gang przestępczy."
+    },
+    "atala-funeral-home": {
+      "term": "Zakład Pogrzebowy Atala",
+      "meaning": "Zakład pogrzebowy i nazwa gangu przestępczego."
+    },
+    "keylesses": {
+      "term": "Bezkluczowi",
+      "meaning": "Gang przestępczy."
+    },
+    "the-church-gang": {
+      "term": "Kościół",
+      "meaning": "Gang przestępczy; w kontekście odróżniać nazwę gangu od instytucji religijnej."
+    },
+    "snow-warriors": {
+      "term": "Śnieżni Wojownicy",
+      "meaning": "Gang przestępczy."
+    },
+    "pagangsters": {
+      "term": "Pogangsterzy",
+      "meaning": "Gang przestępczy; nazwa łączy słowa „poganie” i „gangsterzy”."
+    },
+    "wheels-of-empire": {
+      "term": "Koła Imperium",
+      "meaning": "Gang przestępczy."
+    },
+    "uterus-magna": {
+      "term": "Wielka Macica",
+      "meaning": "Gang przestępczy."
+    },
+    "traveling-circus": {
+      "term": "Wędrowny Cyrk",
+      "meaning": "Gang przestępczy."
+    },
+    "guardian-angels": {
+      "term": "Aniołowie Stróże",
+      "meaning": "Gang przestępczy."
+    },
+    "flesh-and-bone": {
+      "term": "Ciało i Kości",
+      "meaning": "Gang przestępczy."
+    },
+    "emma": {
+      "term": "Emma",
+      "meaning": "Kobieta; zaimki: ona/jej. Sekretarka Jacka."
+    },
+    "martin-stett": {
+      "term": "Martin Stett",
+      "meaning": "Mężczyzna; zaimki: on/jego. Nowy zastępca Jacka po Kendricku."
+    },
+    "ethan-palmer": {
+      "term": "Ethan Palmer",
+      "meaning": "Mężczyzna; zaimki: on/jego. Agent federalny badający morderstwa Dentysty."
+    },
+    "kruchinsky": {
+      "term": "Dr Kruchinsky",
+      "meaning": "Płeć i zaimki nieznane; neutralne sformułowania. Osoba sprawująca opiekę lekarską nad Jackiem."
+    },
+    "steve": {
+      "term": "Steve",
+      "meaning": "Mężczyzna; zaimki: on/jego. Świadek Jehowy odwiedzający Jacka."
+    },
+    "agent-avrahami": {
+      "term": "Agent Avrahami",
+      "meaning": "Mężczyzna; zaimki nieustalone; neutralne odniesienia. Oznaczenie mówcy: „FEDERAL 1”."
+    },
+    "agent-roberts": {
+      "term": "Agent Roberts",
+      "meaning": "Mężczyzna; zaimki nieustalone; neutralne odniesienia. Oznaczenie mówcy: „FEDERAL 2”."
+    },
+    "original-dentist": {
+      "term": "Dentysta",
+      "meaning": "Mężczyzna; zaimki: on/jego. Pierwotny seryjny morderca, odrębny od naśladowcy z Freeburga; jego śmierć zostaje ujawniona dopiero później."
+    },
+    "jordan-dawson": {
+      "term": "Jordan Dawson",
+      "meaning": "Kobieta; zaimki: ona/jej. Naśladowczyni odpowiedzialna za nowe morderstwa Dentysty. Zachować ukrytą tożsamość i początkowy błędny profil mężczyzny przyjęty przez śledczych."
+    },
+    "ron-atticus": {
+      "term": "Ron Atticus",
+      "meaning": "Płeć i zaimki nieznane; neutralne sformułowania. Osoba kierująca Korporacją Atticus."
+    },
+    "bishop-of-freeburg": {
+      "term": "Biskup Freeburga",
+      "meaning": "Mężczyzna; zaimki nieustalone; neutralne sformułowania. Osoba kontaktowa Kościoła oferująca usługi religijne."
+    },
+    "atticus-corp": {
+      "term": "Korporacja Atticus",
+      "meaning": "Korporacja oferująca zlecenia, wsparcie kadrowe i inne usługi."
+    },
+    "labor-union": {
+      "term": "Związek Zawodowy",
+      "meaning": "Organizacja oferująca usługi dotyczące zatrudnienia w policji oraz polityki."
+    },
+    "church-institution": {
+      "term": "Kościół",
+      "meaning": "Instytucja religijna oferująca usługi za pośrednictwem Biskupa Freeburga; odrębna od gangu o tej samej nazwie."
+    },
+    "copcake": {
+      "term": "glinabeczka",
+      "meaning": "Pieszczotliwe określenie Jacka używane przez Chaffee’ego; połączenie słów „glina” i „babeczka”, wprost nazwane grą słów."
+    },
+    "jackass-comic": {
+      "term": "Osioł",
+      "meaning": "Tytuł komiksu w grze; zachować funkcję tytułu i obraźliwy sens osła/głupca."
+    },
+    "eleonora-waterbury": {
+      "term": "Dr Eleonora Waterbury",
+      "meaning": "Płeć nieustalona; zaimki: ona/jej. Osoba przeprowadzająca test Jacka w roli psychologa; zachować tytuł dr."
+    }
+  }
+}

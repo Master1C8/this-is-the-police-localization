@@ -1,0 +1,261 @@
+{
+  "locale": "id",
+  "sourceRawSha256": "f763ac1a3cc869a123464834b35687c1d3e1d23b37758eb98b7579b8043e28cd",
+  "sourceFingerprint": "1ac8f64c523d866e6af1b579d1b23256c5bdc0bc0405fb331ba46079f70c38da",
+  "reviewType": "author proposals; owner decisions not yet received",
+  "decisions": [
+    {
+      "id": "copcake",
+      "status": "pending-owner",
+      "affectedIds": [
+        "copcake"
+      ],
+      "sourceMeaning": "Affectionate cop/cupcake pun spoken by Chaffee to Jack.",
+      "proposed": "polisikue",
+      "alternatives": [
+        "polisi manis",
+        "si polisi kue mangkuk"
+      ],
+      "tradeoffs": "Polisi+kue is a readable coined nickname retaining police and cake, but loses the specific cupcake shape and the shared English syllable. Polisi manis is affectionate but drops cake; the literal alternative is cumbersome. The meaning explicitly preserves the exact English cop/cupcake evidence.",
+      "recommendation": "polisikue"
+    },
+    {
+      "id": "original-dentist",
+      "status": "pending-owner",
+      "affectedIds": [
+        "original-dentist",
+        "ethan-palmer",
+        "jordan-dawson"
+      ],
+      "sourceMeaning": "Serial-killer nickname The Dentist; original and copycat must stay distinct.",
+      "proposed": "Si Dokter Gigi",
+      "alternatives": [
+        "Dokter Gigi"
+      ],
+      "tradeoffs": "Si marks a nickname; the shorter alternative can read as an ordinary occupation. Neither reveals the copycat identity earlier.",
+      "recommendation": "Si Dokter Gigi"
+    },
+    {
+      "id": "jackass-comic",
+      "status": "pending-owner",
+      "affectedIds": [
+        "jackass-comic"
+      ],
+      "sourceMeaning": "In-game comic title carrying donkey/fool insult.",
+      "proposed": "Si Keledai Dungu",
+      "alternatives": [
+        "Si Keledai",
+        "Si Dungu"
+      ],
+      "tradeoffs": "Retains the animal and foolishness explicitly, at greater length; alternatives each leave one component implicit or absent.",
+      "recommendation": "Si Keledai Dungu"
+    },
+    {
+      "id": "pagangsters",
+      "status": "pending-owner",
+      "affectedIds": [
+        "pagangsters"
+      ],
+      "sourceMeaning": "Gang name explicitly blending pagan and gangsters.",
+      "proposed": "Pagangster",
+      "alternatives": [
+        "Gangster Pagan"
+      ],
+      "tradeoffs": "The overlap in pagan/gangster remains visible in the coined singular-form Indonesian name; Indonesian does not require a plural suffix. The alternative is transparent but loses the blend.",
+      "recommendation": "Pagangster"
+    },
+    {
+      "id": "chaffee-house",
+      "status": "pending-owner",
+      "affectedIds": [
+        "chaffee-house"
+      ],
+      "sourceMeaning": "Chaffee House Restaurant, named restaurant.",
+      "proposed": "Restoran Rumah Chaffee",
+      "alternatives": [
+        "Restoran Chaffee House"
+      ],
+      "tradeoffs": "Translates the lexical House while retaining the surname; retaining Chaffee House would preserve the brand form. No architectural or family-history inference is intended.",
+      "recommendation": "Restoran Rumah Chaffee"
+    },
+    {
+      "id": "desire-park",
+      "status": "pending-owner",
+      "affectedIds": [
+        "desire-park"
+      ],
+      "sourceMeaning": "Desire Park, named park; no further etymology established.",
+      "proposed": "Taman Hasrat",
+      "alternatives": [
+        "Taman Keinginan"
+      ],
+      "tradeoffs": "Hasrat has a stronger emotional register; keinginan is broader and plainer. No sexual or narrative allusion is asserted.",
+      "recommendation": "Taman Hasrat"
+    },
+    {
+      "id": "diamond-dogs",
+      "status": "pending-owner",
+      "affectedIds": [
+        "diamond-dogs"
+      ],
+      "sourceMeaning": "Diamond Dogs State Penitentiary, named prison.",
+      "proposed": "Lembaga Pemasyarakatan Negara Bagian Anjing Berlian",
+      "alternatives": [
+        "Penjara Negara Bagian Anjing Berlian",
+        "Lembaga Pemasyarakatan Negara Bagian Diamond Dogs"
+      ],
+      "tradeoffs": "Full institutional wording is long but preserves the institution and lexical name; the shorter option is less formal; retained Diamond Dogs preserves branding. No cultural allusion is established.",
+      "recommendation": "Lembaga Pemasyarakatan Negara Bagian Anjing Berlian"
+    },
+    {
+      "id": "red-masks",
+      "status": "pending-owner",
+      "affectedIds": [
+        "red-masks"
+      ],
+      "sourceMeaning": "Red Masks, criminal gang.",
+      "proposed": "Topeng Merah",
+      "alternatives": [
+        "Geng Topeng Merah"
+      ],
+      "tradeoffs": "Indonesian unmarked nouns allow collective number; adding Geng makes the type explicit but adds a word to the name.",
+      "recommendation": "Topeng Merah"
+    },
+    {
+      "id": "keylesses",
+      "status": "pending-owner",
+      "affectedIds": [
+        "keylesses"
+      ],
+      "sourceMeaning": "The Keylesses, criminal gang.",
+      "proposed": "Kaum Tanpa Kunci",
+      "alternatives": [
+        "Geng Tanpa Kunci"
+      ],
+      "tradeoffs": "Kaum preserves a group of people defined by keylessness; geng makes the criminal grouping explicit. No lore about actual keys is inferred.",
+      "recommendation": "Kaum Tanpa Kunci"
+    },
+    {
+      "id": "the-church-gang",
+      "status": "pending-owner",
+      "affectedIds": [
+        "the-church-gang",
+        "church-institution",
+        "bishop-of-freeburg"
+      ],
+      "sourceMeaning": "The Church is both a gang name and a separate religious institution.",
+      "proposed": "Gereja",
+      "alternatives": [
+        "Geng Gereja / Gereja"
+      ],
+      "tradeoffs": "Same name preserves the deliberate naming overlap; meanings and context distinguish the two. Adding Geng to the term separates them more explicitly but alters the shared name.",
+      "recommendation": "Gereja"
+    },
+    {
+      "id": "snow-warriors",
+      "status": "pending-owner",
+      "affectedIds": [
+        "snow-warriors"
+      ],
+      "sourceMeaning": "Snow Warriors, criminal gang.",
+      "proposed": "Prajurit Salju",
+      "alternatives": [
+        "Kesatria Salju"
+      ],
+      "tradeoffs": "Prajurit is the closer broad warrior term; kesatria suggests knighthood or chivalry not established by the source.",
+      "recommendation": "Prajurit Salju"
+    },
+    {
+      "id": "wheels-of-empire",
+      "status": "pending-owner",
+      "affectedIds": [
+        "wheels-of-empire"
+      ],
+      "sourceMeaning": "Wheels of Empire, criminal gang.",
+      "proposed": "Roda Imperium",
+      "alternatives": [
+        "Roda Kekaisaran"
+      ],
+      "tradeoffs": "Imperium preserves the broad empire sense; kekaisaran more strongly suggests an emperor. No vehicle or political history is inferred.",
+      "recommendation": "Roda Imperium"
+    },
+    {
+      "id": "uterus-magna",
+      "status": "pending-owner",
+      "affectedIds": [
+        "uterus-magna"
+      ],
+      "sourceMeaning": "Uterus Magna, criminal gang; source establishes no etymology.",
+      "proposed": "Uterus Magna",
+      "alternatives": [
+        "Rahim Agung"
+      ],
+      "tradeoffs": "Retain the proper-name spelling in the native Latin script. Rahim Agung is a possible lexical interpretation, not established name history; do not present it as canon.",
+      "recommendation": "Uterus Magna"
+    },
+    {
+      "id": "traveling-circus",
+      "status": "pending-owner",
+      "affectedIds": [
+        "traveling-circus"
+      ],
+      "sourceMeaning": "The Traveling Circus, criminal gang.",
+      "proposed": "Sirkus Keliling",
+      "alternatives": [
+        "Sirkus Berkeliling"
+      ],
+      "tradeoffs": "Sirkus Keliling is the conventional concise descriptive phrase; the alternative emphasizes the action of traveling.",
+      "recommendation": "Sirkus Keliling"
+    },
+    {
+      "id": "guardian-angels",
+      "status": "pending-owner",
+      "affectedIds": [
+        "guardian-angels"
+      ],
+      "sourceMeaning": "Guardian Angels, criminal gang.",
+      "proposed": "Malaikat Pelindung",
+      "alternatives": [
+        "Malaikat Penjaga"
+      ],
+      "tradeoffs": "Pelindung stresses protection; penjaga stresses guarding. Both retain angel imagery without inventing a religious affiliation.",
+      "recommendation": "Malaikat Pelindung"
+    },
+    {
+      "id": "flesh-and-bone",
+      "status": "pending-owner",
+      "affectedIds": [
+        "flesh-and-bone"
+      ],
+      "sourceMeaning": "Flesh and Bone, criminal gang.",
+      "proposed": "Daging dan Tulang",
+      "alternatives": [
+        "Darah dan Daging"
+      ],
+      "tradeoffs": "Literal rendering preserves both source body terms. The more idiomatic alternative replaces bone with blood and is not recommended.",
+      "recommendation": "Daging dan Tulang"
+    },
+    {
+      "id": "freeburg-tribune",
+      "status": "pending-owner",
+      "affectedIds": [
+        "freeburg-tribune"
+      ],
+      "sourceMeaning": "The Freeburg Tribune, local newspaper.",
+      "proposed": "Tribun Freeburg",
+      "alternatives": [
+        "Freeburg Tribune"
+      ],
+      "tradeoffs": "Tribun adapts the newspaper name into Indonesian spelling; retaining Tribune preserves the original masthead. No connection to an Indonesian real-world newspaper is asserted.",
+      "recommendation": "Tribun Freeburg"
+    }
+  ],
+  "recordedRoutineChoices": [
+    "Personal names in the Latin alphabet retain their established spelling; no etymology is inferred from surnames.",
+    "Saint John is rendered with the conventional Indonesian Santo Yohanes; Mercutio, Iago and Robespierre retain their customary Latin spellings.",
+    "Indonesian third-person pronouns do not encode gender. Pronomina maskulin/feminin describes the English pronoun evidence, separately from explicit gender facts; unknown facts remain unknown.",
+    "Honorifics are retained or localized: Mr./Mrs. become Tuan/Nyonya; medical Dr. becomes dr. for Kruchinsky; psychologist Dr. is retained for Waterbury.",
+    "Badges and FEDERAL 1/2 are quoted exact internal identifiers. Cop/cupcake are quoted metalinguistic evidence with Indonesian glosses, not untranslated descriptive prose.",
+    "Ordinary descriptive place and institution names are translated without asserting unestablished puns or biographies."
+  ]
+}

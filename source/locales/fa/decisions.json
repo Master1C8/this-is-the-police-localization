@@ -1,0 +1,187 @@
+{
+  "locale": "fa",
+  "sourceRawSha256": "f763ac1a3cc869a123464834b35687c1d3e1d23b37758eb98b7579b8043e28cd",
+  "sourceFingerprint": "1ac8f64c523d866e6af1b579d1b23256c5bdc0bc0405fb331ba46079f70c38da",
+  "scope": "Proposals for the coordinator's owner decision batch; none is owner-approved for Persian. The completed target uses the recommendations provisionally.",
+  "decisions": [
+    {
+      "id": "copcake",
+      "affectedIds": ["copcake"],
+      "status": "pending-owner",
+      "sourceMeaning": "Chaffee's affectionate nickname for Jack explicitly blends cop and cupcake.",
+      "proposed": "پلیس‌کیک",
+      "alternatives": [{"term":"کاپ‌کیکِ پلیس","tradeoff":"Keeps the full cupcake word and police reference, but becomes a descriptive phrase rather than a coined nickname."},{"term":"کاپ‌کاپ","tradeoff":"Can suggest the English cop/cup sound only with explanation; Persian readers would not reliably recover police or cupcake."}],
+      "recommendation": "پلیس‌کیک",
+      "rationale": "A short affectionate coinage makes police plus cake visible in Persian. The meaning explicitly retains the exact cop/cupcake source mechanism; the rendering sacrifices the cup element and English near-homophony. This is an adaptation proposal, not a claim of full phonetic equivalence."
+    },
+    {
+      "id": "original-dentist",
+      "affectedIds": ["original-dentist","ethan-palmer","jordan-dawson"],
+      "status": "pending-owner",
+      "sourceMeaning": "The Dentist is the original killer's occupational alias; the Freeburg copycat is a different person. Death and identity revelations occur later.",
+      "proposed": "دندان‌پزشک",
+      "alternatives": [{"term":"دندانساز","tradeoff":"Shorter and colloquial, but can mean a dental technician and narrows or shifts the occupation."}],
+      "recommendation": "دندان‌پزشک",
+      "rationale": "The normal Persian occupation retains the alias meaning without adding horror imagery or revealing a personal identity. Use identically in both murder references; keep the original/copycat and reveal instructions."
+    },
+    {
+      "id": "jackass-comic",
+      "affectedIds": ["jackass-comic"],
+      "status": "pending-owner",
+      "sourceMeaning": "Comic title with both donkey and insulting fool senses.",
+      "proposed": "الاغ",
+      "alternatives": [{"term":"خر","tradeoff":"Very idiomatic and forceful as an insult; blunter register than the recommended title."},{"term":"احمق","tradeoff":"Natural insult but loses the donkey image."}],
+      "recommendation": "الاغ",
+      "rationale": "A compact title that can denote the animal and insult a fool. The meaning explicitly preserves the title function and both senses."
+    },
+    {
+      "id": "pagangsters",
+      "affectedIds": ["pagangsters"],
+      "status": "pending-owner",
+      "sourceMeaning": "Gang name explicitly blends pagan and gangsters.",
+      "proposed": "پاگانگسترها",
+      "alternatives": [{"term":"بت‌پرست‌گانگسترها","tradeoff":"Makes both semantic components immediately legible but is a long compound rather than an overlapping sound blend."},{"term":"مشرک‌گانگسترها","tradeoff":"More compact semantic compound, but مشرک has a broader religiously charged sense and does not reproduce the sound overlap."}],
+      "recommendation": "پاگانگسترها",
+      "rationale": "Native-script transcription keeps the source's overlapping gang-name sound; the concise meaning explains pagan as بت‌پرست and gangster as گانگستر. It does require the gloss for readers unfamiliar with pagan."
+    },
+    {
+      "id": "church-name",
+      "affectedIds": ["the-church-gang","church-institution","bishop-of-freeburg"],
+      "status": "pending-owner",
+      "sourceMeaning": "The same name The Church denotes a criminal gang and a separate religious institution.",
+      "proposed": "کلیسا",
+      "alternatives": [{"term":"باند کلیسا / کلیسا","tradeoff":"Disambiguates visibly but adds a descriptor to only one source term and weakens the shared-name effect."}],
+      "recommendation": "کلیسا",
+      "rationale": "Use the same ordinary religious noun in both terms; retain explicit distinction in each meaning. The bishop's contact remains the institution, not the gang."
+    },
+    {
+      "id": "desire-park",
+      "affectedIds": ["desire-park"],
+      "status": "pending-owner",
+      "sourceMeaning": "Park named Desire; source gives no additional etymology.",
+      "proposed": "پارک آرزو",
+      "alternatives": [{"term":"پارک اشتیاق","tradeoff":"Emphasizes longing rather than a wish; also a viable sense of desire."},{"term":"پارک دیزایر","tradeoff":"Preserves foreign sound but hides the ordinary lexical meaning."}],
+      "recommendation": "پارک آرزو",
+      "rationale": "Natural, concise Persian place name. No backstory or sexual connotation is asserted."
+    },
+    {
+      "id": "diamond-dogs",
+      "affectedIds": ["diamond-dogs"],
+      "status": "pending-owner",
+      "sourceMeaning": "State penitentiary named Diamond Dogs; no further allusion is established in the source.",
+      "proposed": "ندامتگاه ایالتی سگ‌های الماسی",
+      "alternatives": [{"term":"ندامتگاه ایالتی دایموند داگز","tradeoff":"Preserves foreign sound but conceals the lexical dog/diamond images."}],
+      "recommendation": "ندامتگاه ایالتی سگ‌های الماسی",
+      "rationale": "Retains the institution type and both lexical name components without inventing an allusion."
+    },
+    {
+      "id": "red-masks",
+      "affectedIds": ["red-masks"],
+      "status": "pending-owner",
+      "sourceMeaning": "Gang named The Red Masks.",
+      "proposed": "نقاب‌های سرخ",
+      "alternatives": [{"term":"نقاب‌های قرمز","tradeoff":"More everyday color word; a less evocative but faithful option."}],
+      "recommendation": "نقاب‌های سرخ",
+      "rationale": "Keeps plural masks and red color in a compact gang title."
+    },
+    {
+      "id": "snow-warriors",
+      "affectedIds": ["snow-warriors"],
+      "status": "pending-owner",
+      "sourceMeaning": "Gang named Snow Warriors.",
+      "proposed": "جنگجویان برف",
+      "alternatives": [{"term":"جنگاوران برف","tradeoff":"A more literary synonym for warriors; same core image."}],
+      "recommendation": "جنگجویان برف",
+      "rationale": "Direct plural lexical title without adding a geographical or historical identity."
+    },
+    {
+      "id": "wheels-of-empire",
+      "affectedIds": ["wheels-of-empire"],
+      "status": "pending-owner",
+      "sourceMeaning": "Gang named Wheels of Empire.",
+      "proposed": "چرخ‌های امپراتوری",
+      "alternatives": [{"term":"چرخ‌های شاهنشاهی","tradeoff":"More Persian historical coloring than the source warrants."}],
+      "recommendation": "چرخ‌های امپراتوری",
+      "rationale": "Keeps the plural wheels and empire components without choosing a particular empire."
+    },
+    {
+      "id": "traveling-circus",
+      "affectedIds": ["traveling-circus"],
+      "status": "pending-owner",
+      "sourceMeaning": "Gang named Traveling Circus.",
+      "proposed": "سیرک سیار",
+      "alternatives": [{"term":"سیرک دوره‌گرد","tradeoff":"More colorful wandering connotation; slightly less neutral."}],
+      "recommendation": "سیرک سیار",
+      "rationale": "Idiomatic Persian for a traveling circus, used as a gang title."
+    },
+    {
+      "id": "guardian-angels",
+      "affectedIds": ["guardian-angels"],
+      "status": "pending-owner",
+      "sourceMeaning": "Gang named Guardian Angels.",
+      "proposed": "فرشتگان نگهبان",
+      "alternatives": [{"term":"فرشته‌های محافظ","tradeoff":"A more conversational noun form with a protection emphasis."}],
+      "recommendation": "فرشتگان نگهبان",
+      "rationale": "Natural plural religious image; no real-world organization is identified."
+    },
+    {
+      "id": "flesh-and-bone",
+      "affectedIds": ["flesh-and-bone"],
+      "status": "pending-owner",
+      "sourceMeaning": "Gang named Flesh and Bone.",
+      "proposed": "گوشت و استخوان",
+      "alternatives": [{"term":"تن و استخوان","tradeoff":"More literary, but تن means body rather than flesh."}],
+      "recommendation": "گوشت و استخوان",
+      "rationale": "Retains the two bodily components and their conjunction."
+    },
+    {
+      "id": "museum-of-feelings",
+      "affectedIds": ["museum-of-feelings"],
+      "status": "pending-owner",
+      "sourceMeaning": "Museum named Museum of Feelings and Fine Art.",
+      "proposed": "موزهٔ احساسات و هنرهای زیبا",
+      "alternatives": [{"term":"موزهٔ عواطف و هنرهای زیبا","tradeoff":"عواطف emphasizes emotions; احساسات is the broader ordinary equivalent of feelings."}],
+      "recommendation": "موزهٔ احساسات و هنرهای زیبا",
+      "rationale": "Retains both coordinated subjects and uses the established Persian expression for fine art."
+    },
+    {
+      "id": "corn-monument",
+      "affectedIds": ["corn-monument"],
+      "status": "pending-owner",
+      "sourceMeaning": "Landmark named Corn Monument.",
+      "proposed": "یادمان ذرت",
+      "alternatives": [{"term":"بنای یادبود ذرت","tradeoff":"More explicit but longer; no extra historical claim intended."}],
+      "recommendation": "یادمان ذرت",
+      "rationale": "Preserves monument and corn without asserting its shape or origin."
+    },
+    {
+      "id": "chaffee-house",
+      "affectedIds": ["chaffee-house"],
+      "status": "pending-owner",
+      "sourceMeaning": "Chaffee House Restaurant is Chaffee's restaurant and a finale target.",
+      "proposed": "رستوران خانهٔ چفی",
+      "alternatives": [{"term":"رستوران چفی هاوس","tradeoff":"Keeps the foreign establishment-name sound, but leaves House untranslated."}],
+      "recommendation": "رستوران خانهٔ چفی",
+      "rationale": "Translates the visible house component while preserving the surname and restaurant function."
+    },
+    {
+      "id": "keylesses",
+      "affectedIds": ["keylesses"],
+      "status": "pending-owner",
+      "sourceMeaning": "Gang title Keylesses; the source does not explain its origin.",
+      "proposed": "کی‌لسز",
+      "alternatives": [{"term":"بی‌کلیدها","tradeoff":"Makes the visible English keyless component meaningful in Persian, but interprets a coined proper name whose origin the source does not establish."}],
+      "recommendation": "کی‌لسز",
+      "rationale": "Conservative native-script transcription pending owner preference; no gang biography or etymology is invented."
+    }
+  ],
+  "recordedStrategies": [
+    {"scope":"Personal names and source honorifics","decision":"Native-script transcription; retain آقای, خانم, دکتر, شهردار, مأمور and اسقف as applicable. No name, role, voice or relationship is used to infer gender."},
+    {"scope":"Established literary/historical names","decision":"Use روبسپیر, مرکوتیو and یاگو without inventing a local pun or asserting an unrecorded story connection."},
+    {"scope":"Unexplained foreign proper titles","decision":"اوتروس ماگنا and فریبرگ تریبیون retain native-script name sounds; no etymology or external allusion is asserted."},
+    {"scope":"Gender and pronoun evidence","decision":"Persian personal pronouns and ordinary role nouns are not grammatically gendered. Explicit English-pronoun evidence is rendered as ضمیرهای انگلیسی: مذکر/مؤنث; unknown pronouns and unknown gender remain separate statements. Eleonora's feminine pronouns do not establish gender."},
+    {"scope":"Mechanics","decision":"Use مهارت حرفه‌ای for competence statistic, نشان‌های ترفیع for promotion marks, خبرچین داخلی for the paid staff informer, منبع اطلاعاتی for investigation/finale intelligence, یورش for the tactical finale and ضرب‌وجرح for the crime category."}
+  ],
+  "priorLocaleApprovalsUsed": false,
+  "externalTranslationOrModelUsed": false
+}

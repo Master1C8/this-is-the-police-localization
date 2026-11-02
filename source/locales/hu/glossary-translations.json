@@ -1,0 +1,324 @@
+{
+  "hu": {
+    "jack-boyd": {
+      "term": "Jack Boyd",
+      "meaning": "Férfi; az angolban hímnemű névmásokkal utalnak rá. A játékos karaktere, Freeburg rendőrfőnöke; a történet kezdetén nemrég töltötte be a hatvanat. Nyers, szarkasztikus, egyes szám első személyű elbeszélés."
+    },
+    "stewart-rogers": {
+      "term": "Stewart Rogers",
+      "meaning": "Férfi; az angolban hímnemű névmásokkal utalnak rá. Freeburg polgármestere; általában Rogers polgármesterként szólítják meg."
+    },
+    "francis-kendrick": {
+      "term": "Francis Kendrick",
+      "meaning": "Férfi; az angolban hímnemű névmásokkal utalnak rá. Jack helyettese a történet kezdetén."
+    },
+    "christopher-sand": {
+      "term": "Christopher G. Sand",
+      "meaning": "Férfi; az angolban hímnemű névmásokkal utalnak rá. A régi Sand bűnözőcsalád feje; formális, szertartásos beszédmód."
+    },
+    "vicus-varga": {
+      "term": "Vicus Varga",
+      "meaning": "Férfi; az angolban hímnemű névmásokkal utalnak rá. A rivális Varga bűnözőcsalád vezetője."
+    },
+    "laura-boyd": {
+      "term": "Laura Boyd",
+      "meaning": "Nő; az angolban nőnemű névmásokkal utalnak rá. Jack elhidegült felesége."
+    },
+    "sally-markham": {
+      "term": "Sally Markham",
+      "meaning": "Nő; az angolban nőnemű névmásokkal utalnak rá. Laura anyja; Markham asszonyként szólítják meg."
+    },
+    "lana-berman": {
+      "term": "Lana Berman",
+      "meaning": "Nő; az angolban nőnemű névmásokkal utalnak rá. A főügyészi posztra pályázó ügyészhelyettes; kezdetben ismeretlen telefonáló. Nem azonos Laura Boyddal."
+    },
+    "troy-starr": {
+      "term": "Troy Starr",
+      "meaning": "Férfi; az angolban hímnemű névmásokkal utalnak rá. Rogers polgármester asszisztense."
+    },
+    "kevin-paulsen": {
+      "term": "Kevin Paulsen",
+      "meaning": "Férfi; az angolban hímnemű névmásokkal utalnak rá. Jack javasolt utódja a rendőrfőnöki poszton."
+    },
+    "eugene-chaffee": {
+      "term": "Eugene Chaffee / Robespierre",
+      "meaning": "Férfi; az angolban hímnemű névmásokkal utalnak rá. Rogers politikai kihívója; kezdetben Robespierre néven ismert. Kilétét csak a későbbi leleplezéskor szabad felfedni."
+    },
+    "mr-fry": {
+      "term": "Fry úr",
+      "meaning": "Férfi; az angolban hímnemű névmásokkal utalnak rá. A megszólításban szereplő címet meg kell tartani; Jackkel titokban üzletel."
+    },
+    "freeburg": {
+      "term": "Freeburg",
+      "meaning": "A játék helyszínéül szolgáló város."
+    },
+    "city-hall": {
+      "term": "Városháza",
+      "meaning": "Az önkormányzat és annak épülete; ahol a szövegkörnyezet megkívánja, külön kell választani az intézményt a roham célpontjától."
+    },
+    "sands": {
+      "term": "A Sand család",
+      "meaning": "Christopher G. Sand bűnözőcsaládja."
+    },
+    "vargas": {
+      "term": "A Varga család",
+      "meaning": "Vicus Varga bűnözőcsaládja."
+    },
+    "prosecutors-office": {
+      "term": "Ügyészség",
+      "meaning": "A közvádat képviselő hatóság."
+    },
+    "professionalism": {
+      "term": "Szakértelem",
+      "meaning": "Az alkalmazott hozzáértését mérő érték, nem a viselkedését vagy az udvariasságát jelöli."
+    },
+    "stripes": {
+      "term": "Rangjelzések",
+      "meaning": "Az alkalmazott előléptetését jelző sávok; belső kulcsuk: Badges."
+    },
+    "officer": {
+      "term": "Rendőr",
+      "meaning": "Bejelentésekhez kiküldhető rendőrségi alkalmazott; nem azonos a nyomozóval."
+    },
+    "detective": {
+      "term": "Nyomozó",
+      "meaning": "Nyomozásokhoz beosztott rendőrségi alkalmazott."
+    },
+    "swat": {
+      "term": "Kommandó",
+      "meaning": "Támogatásként kiküldhető különleges rendőri egység."
+    },
+    "paddy-wagon": {
+      "term": "Rabszállító",
+      "meaning": "Fogvatartottak szállítására szolgáló rendőrségi jármű."
+    },
+    "job-slot": {
+      "term": "Álláshely",
+      "meaning": "Engedélyezett létszámkeret rendőr vagy nyomozó foglalkoztatására."
+    },
+    "investigation": {
+      "term": "Nyomozás",
+      "meaning": "Nyomozói ügy, amelyben bizonyítékként szolgáló képkockák és a gyanúsított azonosítása szerepel."
+    },
+    "frame": {
+      "term": "Képkocka",
+      "meaning": "Az események egyik lehetséges menetét ábrázoló kép a nyomozásban; a helyes képkockákat kell kiválasztani és időrendbe rendezni."
+    },
+    "snitch": {
+      "term": "Besúgó",
+      "meaning": "Fizetett informátor a rendőrség állományán belül."
+    },
+    "informant": {
+      "term": "Informátor",
+      "meaning": "Nyomozáshoz vagy a végső rohamhoz értesüléseket szolgáltató személy."
+    },
+    "municipal-assignment": {
+      "term": "Önkormányzati megbízás",
+      "meaning": "A Városházától kapott megbízás."
+    },
+    "mafia-assignment": {
+      "term": "Maffiamegbízás",
+      "meaning": "A szervezett bűnözés számára végzett megbízás."
+    },
+    "crime-trap": {
+      "term": "Bejelentési csapda",
+      "meaning": "Maffiaszolgáltatás, amelyben megrendezett bejelentéssel állítanak csapdát."
+    },
+    "investigation-trap": {
+      "term": "Nyomozási csapda",
+      "meaning": "Maffiaszolgáltatás, amelyben nyomozást használnak csapdaállításra."
+    },
+    "hearing": {
+      "term": "Meghallgatás",
+      "meaning": "Ügyészek által végzett hivatalos kikérdezés egy rendőrségi műveletről."
+    },
+    "political-views": {
+      "term": "Politikai nézetek",
+      "meaning": "Az alkalmazott hovatartozása a Rogers és Robespierre közötti küzdelemben."
+    },
+    "assault-operation": {
+      "term": "Roham",
+      "meaning": "A finálé tervezett taktikai támadása; nem azonos a testi sértés bűncselekményi kategóriájával."
+    },
+    "assaulter": {
+      "term": "Rohamozó",
+      "meaning": "A finálé rohamcsapatának tagja."
+    },
+    "breacher": {
+      "term": "Behatoló",
+      "meaning": "A bejutást erővel biztosító rohamspecialista."
+    },
+    "water-assaulter": {
+      "term": "Vízi rohamozó",
+      "meaning": "Vízi úton bevetett rohamspecialista."
+    },
+    "mercutio-pond": {
+      "term": "Mercutio-tó",
+      "meaning": "Nevezetesség a finálé taktikai térképén."
+    },
+    "iago-stadium": {
+      "term": "Iago Stadion",
+      "meaning": "Nevezetesség a finálé taktikai térképén."
+    },
+    "chaffee-house": {
+      "term": "Chaffee-ház Étterem",
+      "meaning": "Chaffee étterme, a finálé rohamának egyik célpontja."
+    },
+    "st-johns-cathedral": {
+      "term": "Szent János-székesegyház",
+      "meaning": "Freeburg székesegyháza."
+    },
+    "university-of-freeburg": {
+      "term": "Freeburgi Egyetem",
+      "meaning": "Freeburg egyeteme."
+    },
+    "museum-of-feelings": {
+      "term": "Érzelmek és Szépművészet Múzeuma",
+      "meaning": "Freeburg múzeuma."
+    },
+    "corn-monument": {
+      "term": "Kukorica-emlékmű",
+      "meaning": "Freeburg egyik nevezetessége."
+    },
+    "atticus-tower": {
+      "term": "Atticus-torony",
+      "meaning": "Ezen a néven ismert épület Freeburgban."
+    },
+    "bank-of-freeburg": {
+      "term": "Freeburgi Bank",
+      "meaning": "Ezen a néven ismert bank Freeburgban."
+    },
+    "rubinovich-casino": {
+      "term": "Rubinovich Kaszinó",
+      "meaning": "Ezen a néven ismert kaszinó Freeburgban."
+    },
+    "brodvell-asylum": {
+      "term": "Brodvell Elmegyógyintézet",
+      "meaning": "Ezen a néven ismert elmegyógyintézet Freeburgban."
+    },
+    "desire-park": {
+      "term": "Vágy park",
+      "meaning": "Ezen a néven ismert park Freeburgban."
+    },
+    "diamond-dogs": {
+      "term": "Gyémántkutyák Állami Fegyház",
+      "meaning": "Ezen a néven ismert börtön."
+    },
+    "freeburg-tribune": {
+      "term": "Freeburgi Tribün",
+      "meaning": "Helyi újság."
+    },
+    "red-masks": {
+      "term": "Vörös Maszkok",
+      "meaning": "Bűnbanda."
+    },
+    "atala-funeral-home": {
+      "term": "Atala Temetkezési Vállalat",
+      "meaning": "Temetkezési vállalkozás és egy bűnbanda neve."
+    },
+    "keylesses": {
+      "term": "Kulcstalanok",
+      "meaning": "Bűnbanda."
+    },
+    "the-church-gang": {
+      "term": "Az Egyház",
+      "meaning": "Bűnbanda; a szövegkörnyezetben meg kell különböztetni ezt a bandanevet a vallási intézménytől."
+    },
+    "snow-warriors": {
+      "term": "Hóharcosok",
+      "meaning": "Bűnbanda."
+    },
+    "pagangsters": {
+      "term": "Pogányszterek",
+      "meaning": "Bűnbanda; a név a pogány és a gengszter szavak összevonása."
+    },
+    "wheels-of-empire": {
+      "term": "A Birodalom Kerekei",
+      "meaning": "Bűnbanda."
+    },
+    "uterus-magna": {
+      "term": "Uterus Magna",
+      "meaning": "Bűnbanda."
+    },
+    "traveling-circus": {
+      "term": "Vándorcirkusz",
+      "meaning": "Bűnbanda."
+    },
+    "guardian-angels": {
+      "term": "Őrangyalok",
+      "meaning": "Bűnbanda."
+    },
+    "flesh-and-bone": {
+      "term": "Hús és Csont",
+      "meaning": "Bűnbanda."
+    },
+    "emma": {
+      "term": "Emma",
+      "meaning": "Nő; az angolban nőnemű névmásokkal utalnak rá. Jack titkárnője."
+    },
+    "martin-stett": {
+      "term": "Martin Stett",
+      "meaning": "Férfi; az angolban hímnemű névmásokkal utalnak rá. Kendrick után Jack új helyettese."
+    },
+    "ethan-palmer": {
+      "term": "Ethan Palmer",
+      "meaning": "Férfi; az angolban hímnemű névmásokkal utalnak rá. A Fogorvos gyilkosságai után nyomozó szövetségi ügynök."
+    },
+    "kruchinsky": {
+      "term": "dr. Kruchinsky",
+      "meaning": "Neme és névmáshasználata ismeretlen; semleges megfogalmazás szükséges. Jack orvosa."
+    },
+    "steve": {
+      "term": "Steve",
+      "meaning": "Férfi; az angolban hímnemű névmásokkal utalnak rá. Jacket felkereső Jehova tanúja."
+    },
+    "agent-avrahami": {
+      "term": "Avrahami ügynök",
+      "meaning": "Férfi; névmáshasználata nem tisztázott; semleges utalás szükséges. A beszélő jelölése: FEDERAL 1."
+    },
+    "agent-roberts": {
+      "term": "Roberts ügynök",
+      "meaning": "Férfi; névmáshasználata nem tisztázott; semleges utalás szükséges. A beszélő jelölése: FEDERAL 2."
+    },
+    "original-dentist": {
+      "term": "A Fogorvos",
+      "meaning": "Férfi; az angolban hímnemű névmásokkal utalnak rá. Az eredeti sorozatgyilkos, nem a freeburgi utánzó; halála csak később derül ki."
+    },
+    "jordan-dawson": {
+      "term": "Jordan Dawson",
+      "meaning": "Nő; az angolban nőnemű névmásokkal utalnak rá. Az új Fogorvos-gyilkosságok mögött álló utánzó. Meg kell őrizni kilétének titkát és a nyomozók kezdeti, téves férfiprofilját."
+    },
+    "ron-atticus": {
+      "term": "Ron Atticus",
+      "meaning": "Neme és névmáshasználata ismeretlen; semleges megfogalmazás szükséges. Az Atticus vállalat vezetője."
+    },
+    "bishop-of-freeburg": {
+      "term": "Freeburg püspöke",
+      "meaning": "Férfi; névmáshasználata nem tisztázott; semleges megfogalmazás szükséges. Az egyházi kapcsolattartó, aki vallási szolgáltatásokat kínál."
+    },
+    "atticus-corp": {
+      "term": "Atticus vállalat",
+      "meaning": "Megbízásokat, személyzeti támogatást és egyéb szolgáltatásokat kínáló vállalat."
+    },
+    "labor-union": {
+      "term": "A Szakszervezet",
+      "meaning": "Rendőrségi foglalkoztatási és politikai szolgáltatásokat kínáló szervezet."
+    },
+    "church-institution": {
+      "term": "Az Egyház",
+      "meaning": "Vallási intézmény, amely Freeburg püspökén keresztül kínál szolgáltatásokat; nem azonos az ugyanilyen nevű bandával."
+    },
+    "copcake": {
+      "term": "zsarumuffin",
+      "meaning": "Chaffee kedveskedő megszólítása Jacknek; az angol „cop” (zsaru) és „cupcake” (minitorta) szavakra épülő, kifejezetten szójátékként említett becenév."
+    },
+    "jackass-comic": {
+      "term": "A Szamár",
+      "meaning": "Játékon belüli képregény címe; címként kell kezelni, és meg kell őrizni a sértő szamár, ostoba ember jelentést."
+    },
+    "eleonora-waterbury": {
+      "term": "dr. Eleonora Waterbury",
+      "meaning": "Neme nem tisztázott; az angolban nőnemű névmásokkal utalnak rá. Jack tesztjét végző pszichológus; a doktori címet meg kell tartani."
+    }
+  }
+}

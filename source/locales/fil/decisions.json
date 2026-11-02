@@ -1,0 +1,303 @@
+{
+  "locale": "fil",
+  "sourceSha256": "f763ac1a3cc869a123464834b35687c1d3e1d23b37758eb98b7579b8043e28cd",
+  "sourceFingerprint": "1ac8f64c523d866e6af1b579d1b23256c5bdc0bc0405fb331ba46079f70c38da",
+  "policy": {
+    "script": "Filipino Latin script; personal names retain source spelling. Dr. retained as instructed; Ginoong, Ginang, Ahente and Alkalde localize titles. Proper-name capitalization retained; mechanic labels use sentence case.",
+    "gender": "Filipino siya/niya, verbs and role nouns are gender-neutral. Explicit source male/female facts and masculine/feminine source-pronoun evidence are described separately. Unknown gender or pronouns remain unknown; she/her does not establish Waterbury’s gender.",
+    "names": "No surname etymology inferred. San Juan is the standard localized saint name. Generic building descriptors are translated. Proposed meaningful names below are provisional, not owner-approved.",
+    "scope": "Direct English-to-Filipino author translation, no pivot or external translation. Owner-selected curated 80-entry source; no historical source acceptance claim."
+  },
+  "decisions": [
+    {
+      "id": "copcake",
+      "status": "pending-owner",
+      "sourceMeaning": "Affectionate cop/cupcake blend addressed to Jack.",
+      "alternatives": [
+        "puliskeyk",
+        "pulis-kapkeyk"
+      ],
+      "recommendation": "puliskeyk",
+      "provisionalRendering": "puliskeyk",
+      "tradeoffs": "Compact and affectionate; pulis is explicit but keyk alone can mean cake generally. The meaning explicitly retains kapkeyk. The hyphenated alternative preserves cupcake more transparently but sounds explanatory.",
+      "affectedIds": [
+        "copcake"
+      ]
+    },
+    {
+      "id": "original-dentist",
+      "status": "pending-owner",
+      "sourceMeaning": "Occupational nickname of the original serial killer; reused for copycat murders.",
+      "alternatives": [
+        "Ang Dentista",
+        "Ang Manggagamot ng Ngipin"
+      ],
+      "recommendation": "Ang Dentista",
+      "provisionalRendering": "Ang Dentista",
+      "tradeoffs": "Natural short occupational noun; alternative is cumbersome. This choice does not reveal Jordan or the original killer’s death.",
+      "affectedIds": [
+        "original-dentist",
+        "ethan-palmer",
+        "jordan-dawson"
+      ]
+    },
+    {
+      "id": "jackass-comic",
+      "status": "pending-owner",
+      "sourceMeaning": "Comic title with donkey/fool insult.",
+      "alternatives": [
+        "Ang Asnong Tanga",
+        "Ang Asno",
+        "Ang Tanga"
+      ],
+      "recommendation": "Ang Asnong Tanga",
+      "provisionalRendering": "Ang Asnong Tanga",
+      "tradeoffs": "Explicitly carries animal and insult together; slightly more explicit than English. Asno alone weakens the insult; Tanga alone loses the donkey.",
+      "affectedIds": [
+        "jackass-comic"
+      ]
+    },
+    {
+      "id": "pagangsters",
+      "status": "pending-owner",
+      "sourceMeaning": "Gang name blending pagan and gangsters.",
+      "alternatives": [
+        "Ang mga Paganstero",
+        "Ang mga Paganong Gangster"
+      ],
+      "recommendation": "Ang mga Paganstero",
+      "provisionalRendering": "Ang mga Paganstero",
+      "tradeoffs": "Coined Filipino-shaped blend; less immediate gangster recognition than the explicit alternative, which loses the blend.",
+      "affectedIds": [
+        "pagangsters"
+      ]
+    },
+    {
+      "id": "the-church-gang",
+      "status": "pending-owner",
+      "sourceMeaning": "Gang name identical to the religious institution’s name.",
+      "alternatives": [
+        "Ang Simbahan",
+        "Ang Iglesya"
+      ],
+      "recommendation": "Ang Simbahan",
+      "provisionalRendering": "Ang Simbahan",
+      "tradeoffs": "Use the same noun for both entries and distinguish by context, never invent a distinct gang title.",
+      "affectedIds": [
+        "the-church-gang",
+        "church-institution",
+        "bishop-of-freeburg"
+      ]
+    },
+    {
+      "id": "desire-park",
+      "status": "pending-owner",
+      "sourceMeaning": "Park name containing Desire.",
+      "alternatives": [
+        "Liwasan ng Pagnanasa",
+        "Liwasan ng Paghahangad"
+      ],
+      "recommendation": "Liwasan ng Pagnanasa",
+      "provisionalRendering": "Liwasan ng Pagnanasa",
+      "tradeoffs": "Pagnanasa preserves the strong desire sense; Paghahangad is broader and less sensual. No historical allusion is asserted.",
+      "affectedIds": [
+        "desire-park"
+      ]
+    },
+    {
+      "id": "diamond-dogs",
+      "status": "pending-owner",
+      "sourceMeaning": "Prison name containing Diamond Dogs.",
+      "alternatives": [
+        "Bilangguang Pang-estado ng mga Asong Diyamante",
+        "Bilangguang Pang-estado ng mga Diyamanteng Aso"
+      ],
+      "recommendation": "Bilangguang Pang-estado ng mga Asong Diyamante",
+      "provisionalRendering": "Bilangguang Pang-estado ng mga Asong Diyamante",
+      "tradeoffs": "Literal image and plural dogs retained; no unproven cultural allusion added.",
+      "affectedIds": [
+        "diamond-dogs"
+      ]
+    },
+    {
+      "id": "red-masks",
+      "status": "pending-owner",
+      "sourceMeaning": "Plural criminal gang name.",
+      "alternatives": [
+        "Ang mga Pulang Maskara",
+        "Mga Maskarang Pula"
+      ],
+      "recommendation": "Ang mga Pulang Maskara",
+      "provisionalRendering": "Ang mga Pulang Maskara",
+      "tradeoffs": "Straightforward literal plural name.",
+      "affectedIds": [
+        "red-masks"
+      ]
+    },
+    {
+      "id": "keylesses",
+      "status": "pending-owner",
+      "sourceMeaning": "Gang name referring to those without keys.",
+      "alternatives": [
+        "Mga Walang Susi",
+        "Ang mga Walang Susi"
+      ],
+      "recommendation": "Mga Walang Susi",
+      "provisionalRendering": "Mga Walang Susi",
+      "tradeoffs": "Natural plural nominal phrase; preserves absence of keys without supplying a backstory.",
+      "affectedIds": [
+        "keylesses"
+      ]
+    },
+    {
+      "id": "snow-warriors",
+      "status": "pending-owner",
+      "sourceMeaning": "Gang name containing snow and warriors.",
+      "alternatives": [
+        "Mga Mandirigma ng Niyebe",
+        "Mga Mandirigma sa Niyebe"
+      ],
+      "recommendation": "Mga Mandirigma ng Niyebe",
+      "provisionalRendering": "Mga Mandirigma ng Niyebe",
+      "tradeoffs": "Preserves name’s imagery; sa implies location more strongly.",
+      "affectedIds": [
+        "snow-warriors"
+      ]
+    },
+    {
+      "id": "wheels-of-empire",
+      "status": "pending-owner",
+      "sourceMeaning": "Gang name containing wheels and empire.",
+      "alternatives": [
+        "Mga Gulong ng Imperyo",
+        "Mga Gulong ng Kaharian"
+      ],
+      "recommendation": "Mga Gulong ng Imperyo",
+      "provisionalRendering": "Mga Gulong ng Imperyo",
+      "tradeoffs": "Imperyo preserves empire; Kaharian would narrow the political form.",
+      "affectedIds": [
+        "wheels-of-empire"
+      ]
+    },
+    {
+      "id": "uterus-magna",
+      "status": "pending-owner",
+      "sourceMeaning": "Gang’s Latin-form name.",
+      "alternatives": [
+        "Dakilang Matris",
+        "Malaking Matris"
+      ],
+      "recommendation": "Dakilang Matris",
+      "provisionalRendering": "Dakilang Matris",
+      "tradeoffs": "Literal Filipino proposal; great versus large nuance remains an owner choice. No invented origin or narrative significance.",
+      "affectedIds": [
+        "uterus-magna"
+      ]
+    },
+    {
+      "id": "traveling-circus",
+      "status": "pending-owner",
+      "sourceMeaning": "Gang name with traveling circus image.",
+      "alternatives": [
+        "Naglalakbay na Sirko",
+        "Sirko sa Paglalakbay"
+      ],
+      "recommendation": "Naglalakbay na Sirko",
+      "provisionalRendering": "Naglalakbay na Sirko",
+      "tradeoffs": "Natural active modifying phrase.",
+      "affectedIds": [
+        "traveling-circus"
+      ]
+    },
+    {
+      "id": "guardian-angels",
+      "status": "pending-owner",
+      "sourceMeaning": "Gang name with guardian angels image.",
+      "alternatives": [
+        "Mga Anghel na Tagapangalaga",
+        "Mga Anghel na Tagabantay"
+      ],
+      "recommendation": "Mga Anghel na Tagapangalaga",
+      "provisionalRendering": "Mga Anghel na Tagapangalaga",
+      "tradeoffs": "Common protective sense; alternative emphasizes watching.",
+      "affectedIds": [
+        "guardian-angels"
+      ]
+    },
+    {
+      "id": "flesh-and-bone",
+      "status": "pending-owner",
+      "sourceMeaning": "Gang name with flesh/bone image.",
+      "alternatives": [
+        "Laman at Buto",
+        "Kalamnan at Buto"
+      ],
+      "recommendation": "Laman at Buto",
+      "provisionalRendering": "Laman at Buto",
+      "tradeoffs": "Natural bodily phrase; Kalamnan narrows flesh to muscle.",
+      "affectedIds": [
+        "flesh-and-bone"
+      ]
+    },
+    {
+      "id": "museum-of-feelings",
+      "status": "pending-owner",
+      "sourceMeaning": "Descriptive museum proper name.",
+      "alternatives": [
+        "Museo ng Damdamin at Pinong Sining",
+        "Museo ng mga Damdamin at Pinong Sining"
+      ],
+      "recommendation": "Museo ng Damdamin at Pinong Sining",
+      "provisionalRendering": "Museo ng Damdamin at Pinong Sining",
+      "tradeoffs": "Damdamin can collectively cover feelings; Pinong Sining preserves Fine Art.",
+      "affectedIds": [
+        "museum-of-feelings"
+      ]
+    },
+    {
+      "id": "corn-monument",
+      "status": "pending-owner",
+      "sourceMeaning": "Descriptive landmark proper name.",
+      "alternatives": [
+        "Bantayog ng Mais",
+        "Monumento ng Mais"
+      ],
+      "recommendation": "Bantayog ng Mais",
+      "provisionalRendering": "Bantayog ng Mais",
+      "tradeoffs": "Native idiomatic monument noun; no additional symbolism asserted.",
+      "affectedIds": [
+        "corn-monument"
+      ]
+    },
+    {
+      "id": "chaffee-house",
+      "status": "pending-owner",
+      "sourceMeaning": "Restaurant proper name containing House and Chaffee.",
+      "alternatives": [
+        "Restawran ng Bahay Chaffee",
+        "Restawrang Bahay Chaffee"
+      ],
+      "recommendation": "Restawran ng Bahay Chaffee",
+      "provisionalRendering": "Restawran ng Bahay Chaffee",
+      "tradeoffs": "Retains House rather than reducing the name to Chaffee’s restaurant; alternative is a more compact title.",
+      "affectedIds": [
+        "chaffee-house"
+      ]
+    },
+    {
+      "id": "freeburg-tribune",
+      "status": "pending-owner",
+      "sourceMeaning": "Local newspaper title.",
+      "alternatives": [
+        "Tribuna ng Freeburg",
+        "Ang Tribuna ng Freeburg"
+      ],
+      "recommendation": "Tribuna ng Freeburg",
+      "provisionalRendering": "Tribuna ng Freeburg",
+      "tradeoffs": "Localized title noun; no claim about a historical publication.",
+      "affectedIds": [
+        "freeburg-tribune"
+      ]
+    }
+  ]
+}

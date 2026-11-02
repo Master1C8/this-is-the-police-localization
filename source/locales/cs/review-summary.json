@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "locale": "cs",
+  "status": "needs-owner-decisions",
+  "entries": 80,
+  "source": {
+    "path": "/Users/antonkrutov/Desktop/This is police/tasks/glossaries/runs/parallel-sol-20261021/source-80.json",
+    "rawSha256": "f763ac1a3cc869a123464834b35687c1d3e1d23b37758eb98b7579b8043e28cd",
+    "cliFingerprint": "1ac8f64c523d866e6af1b579d1b23256c5bdc0bc0405fb331ba46079f70c38da",
+    "authority": "Owner-selected exact curated 80-entry English source; old source preparation history is not represented as editorial acceptance."
+  },
+  "target": {
+    "path": "/Users/antonkrutov/Desktop/This is police/source/locales/cs/glossary-translations.json",
+    "rawSha256": "07748f7a529c4af6005dc3e465a92ca07ef1de8d24612c478bd09c386458ae59"
+  },
+  "coverage": {
+    "layers": 2,
+    "reviewType": "Author self-reviews, not independent reviewer passes",
+    "perLayer": {
+      "fidelityEntries": 80,
+      "fidelityFields": 160,
+      "separateNativeEntries": 80,
+      "separateNativeFields": 160
+    },
+    "objectiveUnresolvedFindings": 0,
+    "ownerChoiceFindings": "needs-review"
+  },
+  "receipts": [
+    {
+      "path": "/Users/antonkrutov/Desktop/This is police/source/locales/cs/review-layer1.json",
+      "sha256": "c99c70d858f73f9e30fd5d72133019c5d77d49080e237064e4f557e0202f70b9"
+    },
+    {
+      "path": "/Users/antonkrutov/Desktop/This is police/source/locales/cs/review-layer2.json",
+      "sha256": "50d471d297ea651d12a5e3cfdca34b2d482c27aacb251632aafce0ed4d5a3a8f"
+    }
+  ],
+  "draftCorrections": {
+    "path": "/Users/antonkrutov/Desktop/This is police/source/locales/cs/draft-corrections.json",
+    "sha256": "ddb15559d84c14fe87ceac2b613dc4667bb4dffc054fe2e001ee951dd6e30b0d",
+    "timing": "Before both clean full review layers; dependency closure read in both."
+  },
+  "decisions": {
+    "path": "/Users/antonkrutov/Desktop/This is police/source/locales/cs/decisions.json",
+    "sha256": "6b38c034dca94ba745a34842f8add66117152f5a17408988e498dea92a5a8ba1",
+    "pendingIds": [
+      "copcake",
+      "original-dentist",
+      "jackass-comic",
+      "pagangsters",
+      "keylesses",
+      "church-name",
+      "descriptive-proper-names"
+    ],
+    "findings": [
+      {
+        "decisionId": "copcake",
+        "status": "needs-review",
+        "affectedIds": [
+          "copcake"
+        ]
+      },
+      {
+        "decisionId": "original-dentist",
+        "status": "needs-review",
+        "affectedIds": [
+          "original-dentist",
+          "ethan-palmer",
+          "jordan-dawson"
+        ]
+      },
+      {
+        "decisionId": "jackass-comic",
+        "status": "needs-review",
+        "affectedIds": [
+          "jackass-comic"
+        ]
+      },
+      {
+        "decisionId": "pagangsters",
+        "status": "needs-review",
+        "affectedIds": [
+          "pagangsters"
+        ]
+      },
+      {
+        "decisionId": "keylesses",
+        "status": "needs-review",
+        "affectedIds": [
+          "keylesses"
+        ]
+      },
+      {
+        "decisionId": "church-name",
+        "status": "needs-review",
+        "affectedIds": [
+          "the-church-gang",
+          "church-institution",
+          "bishop-of-freeburg"
+        ]
+      },
+      {
+        "decisionId": "descriptive-proper-names",
+        "status": "needs-review",
+        "affectedIds": [
+          "chaffee-house",
+          "museum-of-feelings",
+          "corn-monument",
+          "desire-park",
+          "diamond-dogs",
+          "freeburg-tribune",
+          "red-masks",
+          "snow-warriors",
+          "wheels-of-empire",
+          "uterus-magna",
+          "traveling-circus",
+          "guardian-angels",
+          "flesh-and-bone"
+        ]
+      }
+    ]
+  },
+  "checks": {
+    "validationReport": "/Users/antonkrutov/Desktop/This is police/source/locales/cs/validation-report.json",
+    "canonicalCliGuide": "Completed successfully",
+    "canonicalCliWorkCs": "Completed successfully; missing canonical cs coverage expected for isolated output",
+    "canonicalCliSize": {
+      "exitCode": 0,
+      "referenceTokens": 3040,
+      "notice": {
+        "level": "info",
+        "message": "Report size at drafting milestones; no size-driven compression is indicated."
+      },
+      "report": "/Users/antonkrutov/Desktop/This is police/source/locales/cs/size-report.json"
+    },
+    "limits": "No canonical integration, publication or deployment performed. Shared canonical translation check is coordinator-owned."
+  },
+  "usage": {
+    "requestInputTokens": null,
+    "requestCachedInputTokens": null,
+    "requestOutputTokens": null,
+    "requestTotalTokens": null,
+    "note": "Per-request telemetry not exposed; unknown, not zero. CLI text counts are not request usage. No subagents used."
+  },
+  "acceptance": "All target wording and both complete objective-clean author layers are delivered. Owner approval of the listed meaningful-name choices remains required; no final acceptance claimed.",
+  "delivery": "Isolated worker output ready for coordinator review and integration."
+}
