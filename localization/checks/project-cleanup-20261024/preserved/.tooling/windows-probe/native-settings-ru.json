@@ -1,5 +1,0 @@
-{
-    "stdout":  "WARNING: The runtime version supported by this application is unavailable.\r\nUsing default runtime: v1.1.4322\r\nThe assembly mscorlib.dll was not found or could not be loaded.\r\nIt should have been installed in the `C:\\Program Files\\GOG Galaxy\\Games\\This Is the Police\\Police_Data\\Managed\\mono\\1.0\\mscorlib.dll\u0027 directory.\r\n",
-    "stderr":  "",
-    "exit":  1
-}

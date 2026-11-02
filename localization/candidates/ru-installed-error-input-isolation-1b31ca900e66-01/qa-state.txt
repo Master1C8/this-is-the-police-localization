@@ -1,5 +1,0 @@
-locale=RussianVNRevival
-scene=Startup
-mainMenuInitialized=False introPlaying=True startupPresent=True
-languageCount=9
-label=HoldToSkip; object=Text

@@ -1,9 +1,0 @@
-{
-  "status": "compiled-runtime-pending",
-  "dllSha256": "0dbcdb9ea97b005f1173aeeb03af1104da3116f1a37b37a48064c25a935c9f30",
-  "sources": {
-    "FontProbe.cs": "f18a1420e6df124fbaf4a9fd4954301054786ab50810f386d31184d5964f6a5d",
-    "PoliceProbeBridge.cs": "aabd8696af41d266b1e3295e56f743cbba9c3aa86e6781bb38e339493b26c469"
-  },
-  "mustNotShip": true
-}

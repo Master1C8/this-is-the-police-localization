@@ -1,4 +1,0 @@
-locale=RussianVNRevival
-scene=Startup
-mainMenuInitialized=False introPlaying=False startupPresent=True
-languageCount=9

@@ -1,1 +1,0 @@
-PASS fbf7a6b529ba48bfa92034b0b9bb5c46|capture:native:ru-06-vizor-mafia-hidden.png

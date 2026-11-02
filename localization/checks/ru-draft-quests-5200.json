@@ -1,9 +1,0 @@
-{
-  "status": "passed-structure-not-semantic-acceptance",
-  "family": "QUEST5001..QUEST5200",
-  "occurrences": 1228,
-  "completeFourFieldStages": 307,
-  "missingOrNullFamilyTargets": [],
-  "draftSha256": "fd55e3041336b0230e9a0bb1c71ba3185da5b768dc2b93a877525fae6bab36a4",
-  "limits": "All existing source IDs and four-field stage groups covered. Does not infer nonexistent numeric cases, prove actual game outcomes, final layout or full semantic accuracy."
-}

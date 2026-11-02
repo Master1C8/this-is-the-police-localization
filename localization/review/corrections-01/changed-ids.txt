@@ -1,3 +1,0 @@
-ComingSoonDateSubtitle
-PreorderBuyMessage
-PokerQuitMessage

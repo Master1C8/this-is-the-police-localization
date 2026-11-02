@@ -1,2 +1,0 @@
-FAIL 96c9c92eefef4578b4d12c08b77f128f|sample:pixel System.Exception: No expected pixel-role source labels found
-  at PoliceProbeBridge.ProcessFrame () [0x00000] in <filename unknown>:0 

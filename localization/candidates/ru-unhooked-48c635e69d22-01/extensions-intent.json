@@ -1,5 +1,0 @@
-{
-  "candidateSha256": "48c635e69d223b7bf954c8675303760062d4aebd82d909c95b3130faae983971",
-  "adapterEvidenceSha256": "e089c83c12842eada5ed44de9154ec3e4a0dd56e990fdb7b3e9e22aea736cbb1",
-  "commitBoundary": "Per-asset atomic replacement; not a multi-file transaction. No launch permitted until extensions-evidence.json commits complete staging."
-}

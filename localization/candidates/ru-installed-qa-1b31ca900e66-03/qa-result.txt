@@ -1,1 +1,0 @@
-PASS d5d24b9ff7f04681b23f5843d9652e66|capture:native:ru-01-installed-pixel-glyphs.png

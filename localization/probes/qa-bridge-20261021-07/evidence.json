@@ -1,9 +1,0 @@
-{
-  "status": "compiled-runtime-pending",
-  "mustNotShip": true,
-  "hashes": {
-    "PoliceProbeBridge.dll": "6da567d0a1620fae7f153405a0f6edc703bb69815a9c0f948b143209c6ac6ca2",
-    "FontProbe.cs": "f18a1420e6df124fbaf4a9fd4954301054786ab50810f386d31184d5964f6a5d",
-    "PoliceProbeBridge.cs": "000defd40dee2032ed34f79341848c0d70766e08362113007153610b3f0c81f2"
-  }
-}

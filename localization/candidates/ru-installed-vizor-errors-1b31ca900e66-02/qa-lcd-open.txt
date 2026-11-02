@@ -1,1 +1,0 @@
-branch=VNR_CODE_CDPlayer_UpdateLCD_open text= ОТКР.  length=7 font=LCDMonoWinTT SDF VN Revival currentTime=0

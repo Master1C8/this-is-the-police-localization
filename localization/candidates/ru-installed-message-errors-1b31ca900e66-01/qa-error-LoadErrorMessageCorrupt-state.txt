@@ -1,4 +1,0 @@
-fixture=LoadErrorMessageCorrupt
-MessageText=Файл сохранения повреждён.
-Option1Text=Повторить
-Option2Text=ПРОДОЛЖИТЬ

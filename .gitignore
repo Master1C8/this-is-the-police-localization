@@ -35,3 +35,7 @@ dist/*
 /localization/screenshots/**/*.jpeg
 /localization/screenshots/**/*.webp
 /.recovery/
+
+# Historical generated evidence is indexed in ARCHIVAL-EVIDENCE.json.
+/localization/review/
+/localization/checks/

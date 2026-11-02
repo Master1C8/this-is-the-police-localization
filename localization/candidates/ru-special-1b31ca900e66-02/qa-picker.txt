@@ -1,1 +1,0 @@
-count=9 index=8 language=RussianVNRevival label=Русский (VN Revival)

@@ -1,2 +1,0 @@
-{"payload": "6c24e9383fb7470993eb4999866922c3|snapshot", "pid": 20600, "result": "PASS 6c24e9383fb7470993eb4999866922c3|snapshot", "status": "pass"}
-{"payload": "fecb8020082b472a88ca285476a759d2|special:map:english-extended", "pid": 20600, "result": "FAIL fecb8020082b472a88ca285476a759d2|special:map:english-extended System.Exception: Extended control requires English and nine locales\n  at PoliceProbeBridge.ProcessFrame () [0x00000] in <filename unknown>:0 ", "status": "fail"}

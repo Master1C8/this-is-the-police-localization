@@ -1,5 +1,0 @@
-id=QUEST5001_1 locale=RussianVNRevival callback=
-description=Две стриптизёрши сцепились на сцене: от перебранки уже перешли к настоящей драке. Вышибала крепко спит, явно слишком пьян, чтобы вмешаться. Подвыпившие посетители с удовольствием наблюдают.
-option=0 semantic=Wrong text=Достать табельное оружие. font=Roboto-Bold SDF VN Revival
-option=1 semantic=Right text=Выключить музыку и включить яркий свет. font=Roboto-Bold SDF VN Revival
-option=2 semantic=Neutral text=«Слушайте, девочки, хватит дурить, пока не начались серьёзные неприятности». font=Roboto-Bold SDF VN Revival

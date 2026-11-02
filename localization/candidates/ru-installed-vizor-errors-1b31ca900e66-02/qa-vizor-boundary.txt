@@ -1,4 +1,0 @@
-day=62 visible=False
-day=63 visible=True
-day=177 visible=True
-day=178 visible=False

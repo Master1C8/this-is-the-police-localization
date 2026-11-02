@@ -1,7 +1,0 @@
-{
-  "at": "2026-10-22T15:01:32.292163+00:00",
-  "status": "pass",
-  "negative": "Injected copy failure after two real PNG writes leaves neither published output nor staging.",
-  "positive": "Delivered19-locale133-frame bundle separately verified against hashes, pixel checkpoints and133HTML image links.",
-  "boundary": "Whole output directory rename; per-file copies happen only inside unpublished staging. No website transfer."
-}

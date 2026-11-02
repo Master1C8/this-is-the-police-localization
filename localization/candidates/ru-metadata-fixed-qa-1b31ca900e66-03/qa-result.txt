@@ -1,1 +1,0 @@
-PASS b3744923cac44bb78a0fe3bd42f28d21|capture:native:ru-01-story-branch-two.png

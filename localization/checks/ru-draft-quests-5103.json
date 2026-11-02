@@ -1,9 +1,0 @@
-{
-  "status": "passed-structure-not-semantic-acceptance",
-  "family": "QUEST5001..QUEST5103",
-  "occurrences": 640,
-  "completeFourFieldStages": 160,
-  "missingOrNullFamilyTargets": [],
-  "draftSha256": "0232a90888cf27fbfd003d60b7aea86bc2228675d11d397eaf00949161e29d56",
-  "limits": "Confirms all existing English source IDs in the numeric range are assigned, and every source stage retains all four fields. Does not infer missing numeric cases or validate actual in-game outcomes, final layout or complete semantic accuracy."
-}

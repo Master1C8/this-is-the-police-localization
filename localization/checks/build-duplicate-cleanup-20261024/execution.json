@@ -1,6 +1,0 @@
-{
-  "scope": "Exact owner-authorized 337 MiB selection only. Preserve released payloads, rebuild inputs, source, final translations and installers.",
-  "helperSha256": "ef635bcbe2de26840c5f9d3a119dfe4f9d9053e2334048b05dddf5849b620b2b",
-  "reviewedSelectionSha256": "2ef42cfda33ab47c8bd9d007a2df4e80aee866fabe2034512a98d12ab9bdec9d",
-  "compressedPlanSha256": "b30cc60dfcb78235fdad26e8186372e2819537ca00c073852fa1fb9596251f7d"
-}

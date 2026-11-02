@@ -1,9 +1,0 @@
-{
-  "parentReceipt": "/Users/antonkrutov/Desktop/This is police/localization/candidates/windows-installer-20261023-01/payload-receipt.json",
-  "parentReceiptSha256": "5f9e96b79ce8df6c317d198d2991725d766003a04abc05a4178cc4c971d6b8b0",
-  "catalogSha256": "0b5d424110779d5e154faa13cc5754327c74136250f2e00c4618d113a1cb6be8",
-  "payloadBytes": 77697191,
-  "compressedHelpers": 24,
-  "allInstalledOutputHashesUnchanged": true,
-  "compressedHelpersReadback": "byte-exact"
-}

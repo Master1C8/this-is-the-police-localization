@@ -1,6 +1,0 @@
-{"payload": "a876aa2e68274d098522a09e6be539ee|snapshot", "pid": 25156, "result": null, "status": "pending"}
-{"payload": "a876aa2e68274d098522a09e6be539ee|snapshot", "pid": 25156, "result": "PASS a876aa2e68274d098522a09e6be539ee|snapshot", "status": "pass", "reconciled": true}
-{"payload": "8d5206c5145c48558f5a152ed0cbda68|startup:skip", "pid": 25156, "result": "PASS 8d5206c5145c48558f5a152ed0cbda68|startup:skip", "status": "pass"}
-{"payload": "20d086fb483444b69ee8a9b97ddf6083|minigame:DrBoyd", "pid": 25156, "result": "PASS 20d086fb483444b69ee8a9b97ddf6083|minigame:DrBoyd", "status": "pass"}
-{"payload": "85e744e5614f4735968c55d793010386|sample:pixel", "pid": 25156, "result": "PASS 85e744e5614f4735968c55d793010386|sample:pixel", "status": "pass"}
-{"payload": "d5d24b9ff7f04681b23f5843d9652e66|capture:native:ru-01-installed-pixel-glyphs.png", "pid": 25156, "result": "PASS d5d24b9ff7f04681b23f5843d9652e66|capture:native:ru-01-installed-pixel-glyphs.png", "status": "pass"}

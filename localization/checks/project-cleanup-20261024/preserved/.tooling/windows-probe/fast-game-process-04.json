@@ -1,7 +1,0 @@
-{
-    "path":  "C:\\Users\\antonkrutov\\AppData\\Local\\VNRevival\\ThisIsThePolice\\Game\\Police.exe",
-    "pid":  5288,
-    "startedUtc":  "2026-10-23T17:53:00.4263220Z",
-    "log":  "C:\\Users\\antonkrutov\\AppData\\Local\\VNRevival\\ThisIsThePolice\\game.log",
-    "boundary":  "Direct launch of the actual installed game with the same executable, arguments and working directory as the native shell; not a substitute for a successful native button click."
-}
