@@ -1,6 +1,6 @@
 # Source-only archival
 
-Keep the 24 final authored translation files and glossaries, source text/role inventory, editable fonts/licenses, current code and build tools. `ARCHIVAL-EVIDENCE.json` pins every final source file to its released candidate SHA-256 and indexes historical audit evidence from Git `36a60a30fa5e32d719d6e6df30057fd4d47801ee`.
+Keep the 24 final authored translation files and glossaries, source text/role inventory, editable vendor fonts/licenses, current code and build tools. `ARCHIVAL-EVIDENCE.json` pins every final source file to its released candidate SHA-256 and indexes historical audit evidence from Git `36a60a30fa5e32d719d6e6df30057fd4d47801ee`. Canonical code is in the root installer/scripts trees; historical job snapshots and generated font/runtime variants are not separate source checkouts.
 
 ## Restore and build
 

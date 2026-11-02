@@ -1,1 +1,0 @@
-@(Get-Process 'Police Translation Installer' -ErrorAction SilentlyContinue|ForEach-Object{@{pid=$_.Id;path=$_.Path;startedUtc=$_.StartTime.ToUniversalTime().ToString('o');responding=$_.Responding}})|ConvertTo-Json|Set-Content '\\Mac\Home\Desktop\This is police\.tooling\windows-probe\installer-identities-01.json'
