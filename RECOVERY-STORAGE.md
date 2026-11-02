@@ -20,3 +20,17 @@ unzip -n ".recovery/Police-Original-Screenshot-Evidence.zip" -d .
 ```
 
 `unzip -n` preserves existing files; reconcile them separately before claiming an exact historical restore. Git clone does not automatically download draft assets. Other historical inputs remain recoverable with `git restore --source=<revision> --worktree -- <exact-path>`. The original installed game and toolchain may still be required for full patch regeneration. Storage verification does not establish a new runtime, signing, editorial or visual acceptance.
+
+## Installer build inputs
+
+Run `python3 -B scripts/restore-release-payloads.py` before the README packaging
+commands. It restores both frozen `ModPayload` directories from the exact stored
+1.1.3 installer archives. The helper verifies pinned archive/catalog/member hashes
+before publishing a new input directory and validates existing directories without
+overwriting them. It uses the local original archives when available and the private
+GitHub draft assets otherwise. `--platform macos --download` explicitly exercises
+the authenticated download path. This restores packaging inputs; generating new
+game patches still needs the original game and its applicable build workflow.
+Each platform is verified and published independently. If the second platform
+fails, an already restored first platform remains available; no partial failing
+payload directory is published.

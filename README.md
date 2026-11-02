@@ -183,16 +183,27 @@ verification records are in `localization/checks/build-duplicate-cleanup-2026102
 Both released payload trees, their canonical font/source inputs and the final
 installers remain byte-identical.
 
-The two retained frozen payloads below are sufficient for rebuilding the installers.
+The two frozen payloads below are sufficient for rebuilding the installers.
+Restore missing payloads from the checksummed stored 1.1.3 installers first:
+
+```sh
+python3 -B scripts/restore-release-payloads.py
+```
+
+The recovery recipe uses an unchanged local release archive when available, otherwise
+downloads the pinned asset from the maintainer-only draft GitHub release. It verifies
+the archive, catalog and every payload member, preserves existing input directories,
+and requires the authenticated `Master1C8` account for private downloads. The pins are
+in `scripts/release-inputs.json`; large reproducible payload copies stay outside Git.
 The released icon is preserved in `installer/Assets/`, so packaging does not need an
 installed game or any removed QA game copy. Use fresh output/build paths:
 
 ```sh
-python3 scripts/build-ru-installer.py --version 1.1.1 --build-number 111 \
+python3 scripts/build-ru-installer.py --version 1.1.3 --build-number 113 \
   --payload localization/candidates/direction-repair-macos-20261024-01/ModPayload \
   --build .tooling/rebuild/macos \
   --output 'dist/rebuild/macos/This Is the Police Languages.app'
-python3 scripts/build-windows-installer.py --version 1.1.1 \
+python3 scripts/build-windows-installer.py --version 1.1.3 \
   --payload localization/candidates/direction-repair-windows-20261024-01/ModPayload \
   --build .tooling/rebuild/windows \
   --output 'dist/rebuild/windows/This Is the Police Languages'
@@ -208,7 +219,7 @@ use the already verified released patches.
 Both apps adapt the pinned Stardew base recorded in `installer/base-provenance.json`
 and `installer/Windows/base-provenance.json`. The base checkout is unchanged.
 Frozen current macOS catalog SHA-256:
-`3a19d0ea7494a5ba0b1760fa5a7aa8551ec297fb9fe4dabccf204bc4439ab721`.
+`64da0362429563bb0da1abb581be6c619a01e690146443444dbf04ac485973b8`.
 The universal compiler, signature and archive checks run in that recipe.
 
 For regenerating Windows game patches, capture exact original inputs with

@@ -1,0 +1,28 @@
+{
+  "repository": "Master1C8/this-is-the-police-localization",
+  "releaseTag": "storage-recovery-2026-11-03",
+  "platforms": [
+    {
+      "platform": "macos",
+      "assetName": "Police-Languages-macOS-1.1.3.zip",
+      "archiveSha256": "0fc08264efb2e2e65bba3932598f93f9650488b4dc07f39b677a14eaf10358e6",
+      "localArchive": "dist/1.1.3/macos/This Is the Police Languages.zip",
+      "archivePrefix": "This Is the Police Languages.app/Contents/Resources/ModPayload/",
+      "payloadPath": "localization/candidates/direction-repair-macos-20261024-01/ModPayload",
+      "catalogSha256": "64da0362429563bb0da1abb581be6c619a01e690146443444dbf04ac485973b8",
+      "files": 144,
+      "bytes": 93295207
+    },
+    {
+      "platform": "windows",
+      "assetName": "Police-Languages-Windows-1.1.3.zip",
+      "archiveSha256": "ca2a90b9cea9dfc17964b7ebcbe1955acb81138585a6b71a3e7b13afb6693009",
+      "localArchive": "dist/1.1.3/windows/This Is the Police Languages.zip",
+      "archivePrefix": "This Is the Police Languages/Resources/ModPayload/",
+      "payloadPath": "localization/candidates/direction-repair-windows-20261024-01/ModPayload",
+      "catalogSha256": "d5eac15cccdeaecede0499fe6055abbdd8dcae118b959fec67541472d0eb17a9",
+      "files": 143,
+      "bytes": 78378001
+    }
+  ]
+}
