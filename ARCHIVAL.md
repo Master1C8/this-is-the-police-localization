@@ -16,16 +16,18 @@ Current scripts and authored data support later changes; regenerating changed Un
 
 After verification remove restored ModPayloads, generated candidate/extraction data, `.tooling/`, `dist/`, caches and historical review intermediates again. Preserve authored source, editable fonts/assets, compact acceptance indexes and normal Git metadata. No publication, deployment or new game launch is part of this archive.
 
-## Remaining privileged cleanup
+## Final source-only verification
 
-All verified writable generated outputs were removed after the current source-only
-restore and macOS/Windows rebuilds. Two obsolete root-owned QA trees remain:
-`localization/checks/windows-installer-20261023/native-runtime` and
-`localization/checks/in-place-installer-20261024/windows-real` (32 files,
-32,227 logical bytes). No ordinary user write access and no noninteractive sudo
-permission were available. Final archival remains pending their narrow removal;
-they were not relocated. The audit supplies a fingerprinted administrator cleanup
-helper in ProjectStorageAudit. Original saves/game data are not selected.
+Final cleanup completed on 2026-11-03. The fingerprinted administrator helper ran
+through direct sudo in Terminal and removed the two remaining obsolete QA trees
+(32 files,32,227 logical bytes). Their exact paths were independently verified absent.
+The normal restoration/macOS/Windows build gates above remain valid: only retired
+QA output and this documentation changed, while all 24 final authored translation
+hashes were rechecked unchanged against the accepted release pins.
+
+The laptop now retains canonical editable source and normal Git metadata. Current
+accepted installers and indispensable build inputs remain recoverable from GitHub.
+No installed game, save, credential or unrelated project was selected.
 
 Historical screenshot reviews and old delivery metadata remain in Git
 `b03f10a4adb97b9f99fef8432677ad82c6a5eea6`; current compact acceptance/index pins
