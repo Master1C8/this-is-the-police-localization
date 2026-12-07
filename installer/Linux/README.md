@@ -4,6 +4,24 @@ This build targets the GOG Linux offline installer `gog_this_is_the_police_2.16.
 game version 1.1.3.0. The files in `gog-1.1.3.0.json` identify the original game.
 The installer carries the 24 existing VN Revival translations from release 1.1.3.
 
+## Graphical installer
+
+On the installed Ubuntu system, open **This Is The Police Languages** in the
+game folder. The window shows the installed language and lets you install a
+different one or start the game. Installation uses the same verified backend
+as the command-line interface.
+
+To build only the graphical launcher on Ubuntu, use the installed package
+directory (the folder containing `gui.py` and `ModPayload`):
+
+```sh
+sh build-app.sh "../This Is The Police Languages"
+```
+
+The build needs a C compiler. The application needs Python 3, PyGObject and
+GTK 3 (Ubuntu packages `python3-gi` and `gir1.2-gtk-3.0`). Compiling or
+updating the interface does not require rebuilding the language payload.
+
 ## Install and launch
 
 From the built package, run these commands as the owner of the game files.

@@ -115,6 +115,8 @@ def main():
         build(args, distribution / "ModPayload", work, pins)
         for path in (ROOT / "installer/Linux").glob("*.py"):
             shutil.copyfile(path, distribution / path.name)
+        for name in ("build-app.sh", "launcher.c"):
+            shutil.copyfile(ROOT / "installer/Linux" / name, distribution / name)
         shutil.copyfile(LINUX_PINS, distribution / LINUX_PINS.name)
         catalog = distribution / "ModPayload/catalog.json"
         (distribution / "catalog.sha256").write_text(sha256(catalog) + "\n")

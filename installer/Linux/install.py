@@ -46,13 +46,19 @@ def check_not_running(game):
             raise ValueError("Close This Is the Police before changing its language")
 
 
-def select_manifest(package, locale):
+def read_catalog(package):
     catalog_path = package / "catalog.json"
     verify(catalog_path, (package.parent / "catalog.sha256").read_text().strip())
     catalog = json.loads(catalog_path.read_text())
     languages = catalog["languages"]
     if catalog["schemaVersion"] != 1 or len({item["siteLocale"] for item in languages}) != 24:
         raise ValueError("Invalid language catalog")
+    return catalog
+
+
+def select_manifest(package, locale):
+    catalog = read_catalog(package)
+    languages = catalog["languages"]
     if not locale:
         for language in languages:
             print(f"{language['siteLocale']:>5}  {language['displayName']}")
