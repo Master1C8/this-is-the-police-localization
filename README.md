@@ -1,5 +1,7 @@
 # This Is the Police localization
 
+[Linux GOG installation and rebuild](installer/Linux/README.md).
+
 ## RTL paragraph alignment repair — October 24, 2026
 
 Version **1.1.3** is under `dist/1.1.3/` for macOS and Windows. The shared RTL
