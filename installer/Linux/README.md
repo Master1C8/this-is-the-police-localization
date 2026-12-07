@@ -22,6 +22,21 @@ The build needs a C compiler. The application needs Python 3, PyGObject and
 GTK 3 (Ubuntu packages `python3-gi` and `gir1.2-gtk-3.0`). Compiling or
 updating the interface does not require rebuilding the language payload.
 
+## Package the Linux ZIP
+
+Build both launchers from `launcher.c`. Use the native Ubuntu compiler for
+ARM64 and a Linux x86-64 compiler for the Intel/AMD launcher. The packaging
+recipe checks both ELF architectures, the exact Linux payload catalog and every
+payload file. Run it from the clean committed checkout.
+
+```sh
+python3 -B scripts/package-linux-installer.py \
+  --payload /path/to/verified/ModPayload \
+  --x86-64 /path/to/x86-64-launcher \
+  --arm64 /path/to/arm64-launcher \
+  --output dist/This-Is-The-Police-Languages-Linux-1.1.3.zip
+```
+
 ## Install and launch
 
 From the built package, run these commands as the owner of the game files.

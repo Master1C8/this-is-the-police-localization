@@ -14,6 +14,15 @@ from install import HERE, META, DATA_NAME, check_not_running, read_catalog
 from patch import member
 
 TITLE = "This Is The Police Languages"
+LANGUAGE_NAMES = {
+    "ar": "Arabic", "bg": "Bulgarian", "cs": "Czech", "el": "Greek",
+    "es-419": "Latin American Spanish", "fa": "Persian", "fil": "Filipino",
+    "he": "Hebrew", "hi": "Hindi", "hu": "Hungarian", "id": "Indonesian",
+    "it": "Italian", "ko": "Korean", "nl": "Dutch", "pl": "Polish",
+    "ro": "Romanian", "ru": "Russian", "sr": "Serbian", "sw": "Swahili",
+    "th": "Thai", "tr": "Turkish", "uk": "Ukrainian", "vi": "Vietnamese",
+    "zh-TW": "Traditional Chinese",
+}
 
 
 class Installer(Gtk.Application):
@@ -57,13 +66,13 @@ class Installer(Gtk.Application):
         attributes.insert(Pango.attr_scale_new(1.35))
         title.set_attributes(attributes)
         heading.pack_start(title, False, False, 0)
-        subtitle = Gtk.Label(label="Установщик переводов VN Revival", xalign=0)
+        subtitle = Gtk.Label(label="VN Revival translation installer", xalign=0)
         subtitle.get_style_context().add_class("dim-label")
         heading.pack_start(subtitle, False, False, 0)
 
         field = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=6)
         layout.pack_start(field, False, False, 0)
-        label = Gtk.Label.new_with_mnemonic("_Язык перевода")
+        label = Gtk.Label.new_with_mnemonic("_Translation language")
         label.set_xalign(0)
         field.pack_start(label, False, False, 0)
         self.languages = Gtk.ComboBoxText()
@@ -79,8 +88,8 @@ class Installer(Gtk.Application):
 
         footer = Gtk.Box(spacing=8, halign=Gtk.Align.END)
         layout.pack_end(footer, False, False, 0)
-        self.play = Gtk.Button(label="Запустить игру")
-        self.apply = Gtk.Button(label="Установить язык")
+        self.play = Gtk.Button(label="Launch Game")
+        self.apply = Gtk.Button(label="Install Language")
         self.apply.get_style_context().add_class("suggested-action")
         footer.pack_start(self.play, False, False, 0)
         footer.pack_start(self.apply, False, False, 0)
@@ -90,15 +99,17 @@ class Installer(Gtk.Application):
 
         try:
             catalog = read_catalog(self.package)
-            self.names = {row["siteLocale"]: row["displayName"] for row in catalog["languages"]}
+            self.names = {row["siteLocale"]: LANGUAGE_NAMES[row["siteLocale"]]
+                          for row in catalog["languages"]}
             self.refresh_current()
             for code, name in sorted(self.names.items(), key=lambda row: row[1].casefold()):
                 self.languages.append(code, name)
-            self.languages.set_active_id(self.installed or "ru")
+            if self.installed:
+                self.languages.set_active_id(self.installed)
             self.poll_game()
             GLib.timeout_add_seconds(1, self.poll_game)
         except (OSError, ValueError, KeyError) as error:
-            self.status.set_text(f"Не удалось открыть установщик. {error}")
+            self.status.set_text(f"Could not open the installer. {error}")
             for control in (self.languages, self.apply, self.play):
                 control.set_sensitive(False)
         self.window.show_all()
@@ -107,7 +118,7 @@ class Installer(Gtk.Application):
         state = member(self.game, f"{DATA_NAME}/{META}/state.json")
         self.installed = json.loads(state.read_text())["siteLocale"] if state.is_file() else None
         language = self.names.get(self.installed, self.installed) if self.installed else None
-        self.current.set_text(f"Установлен: {language}" if language else "Мод ещё не установлен")
+        self.current.set_text(f"Installed language: {language}" if language else "No translation installed")
 
     def poll_game(self):
         was_running = self.running
@@ -118,7 +129,7 @@ class Installer(Gtk.Application):
             self.running = True
         if not self.busy:
             if self.running:
-                self.status.set_text("Закройте игру, чтобы изменить язык.")
+                self.status.set_text("Close the game before changing the language.")
             elif was_running:
                 self.status.set_text("")
             self.update_controls()
@@ -137,7 +148,7 @@ class Installer(Gtk.Application):
     def apply_language(self, *_):
         locale = self.languages.get_active_id()
         self.busy = True
-        self.status.set_text(f"Устанавливаю перевод: {self.names[locale]}…")
+        self.status.set_text(f"Installing {self.names[locale]}…")
         self.update_controls()
         try:
             process = Gio.Subprocess.new(
@@ -146,18 +157,18 @@ class Installer(Gtk.Application):
             )
             process.communicate_utf8_async(None, None, self.install_finished, locale)
         except GLib.Error as error:
-            self.finish(f"Не удалось запустить установку. {error.message}")
+            self.finish(f"Could not start the installation. {error.message}")
 
     def install_finished(self, process, result, locale):
         try:
             _, _, error = process.communicate_utf8_finish(result)
             if process.get_successful():
                 self.refresh_current()
-                self.finish(f"Перевод установлен: {self.names[locale]}.")
+                self.finish(f"Installed {self.names[locale]}.")
             else:
-                self.finish(f"Не удалось установить перевод. {error.strip()}")
+                self.finish(f"Could not install the translation. {error.strip()}")
         except (GLib.Error, OSError, ValueError, KeyError) as error:
-            self.finish(f"Не удалось завершить установку. {error}")
+            self.finish(f"Could not finish the installation. {error}")
 
     def finish(self, message):
         self.busy = False
@@ -166,27 +177,27 @@ class Installer(Gtk.Application):
 
     def play_game(self, *_):
         if self.languages.get_active_id() != self.installed and self.installed is not None:
-            self.status.set_text("Сначала установите выбранный язык.")
+            self.status.set_text("Install the selected language first.")
             return
         launcher = self.game.parent / "launch.sh"
         command = [str(launcher)] if launcher.is_file() else self.command("--launch")
         try:
             process = Gio.Subprocess.new(command, Gio.SubprocessFlags.NONE)
             self.running = True
-            self.status.set_text("Запускаю игру…")
+            self.status.set_text("Launching the game…")
             self.update_controls()
             process.wait_async(None, self.game_exited)
         except GLib.Error as error:
-            self.status.set_text(f"Не удалось запустить игру. {error.message}")
+            self.status.set_text(f"Could not launch the game. {error.message}")
 
     def game_exited(self, process, result):
         try:
             process.wait_finish(result)
             self.poll_game()
             if not process.get_successful():
-                self.status.set_text("Игра завершилась с ошибкой.")
+                self.status.set_text("The game exited with an error.")
         except GLib.Error as error:
-            self.status.set_text(f"Не удалось проверить запуск игры. {error.message}")
+            self.status.set_text(f"Could not check whether the game launched. {error.message}")
 
 
 def main():
